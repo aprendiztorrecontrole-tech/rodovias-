@@ -1,0 +1,38 @@
+name: Atualizar dados das rotas
+
+# Executa a cada 10 minutos (UTC) e também manualmente pela aba Actions.
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Coletar notícias, ocorrências e clima
+        run: python scripts/update_all.py
+
+      - name: Commit e push dos dados
+        run: |
+          git config user.name "via-dupla-bot"
+          git config user.email "bot@viadupla.com"
+          git add data/noticias.json data/clima.json data/meta.json
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração nos dados."
+          else
+            git commit -m "🔄 Atualização automática de dados — $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
