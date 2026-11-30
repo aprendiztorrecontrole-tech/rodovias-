@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B0B0C" />
+  <meta name="description" content="Segurança na Rota — Via Dupla Transportes. Monitoramento automático de rodovias, acidentes, bloqueios, obras e clima nas rotas, atualizado a cada 10 minutos." />
+  <title>Segurança na Rota | Via Dupla Transportes</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <header class="topo">
+    <div class="topo-inner">
+      <div class="marca">
+        <img src="assets/logo-viadupla.png" alt="Via Dupla Transportes" class="logo" />
+        <div class="marca-texto">
+          <h1>Segurança na Rota</h1>
+          <p>Monitoramento de rodovias · ocorrências · clima — atualizado a cada 10 minutos</p>
+        </div>
+      </div>
+      <div class="topo-status">
+        <span class="badge-live"><span class="pulso"></span> AO VIVO</span>
+        <div class="atualizacao" id="status-atualizacao">
+          <span id="texto-atualizacao">carregando dados…</span>
+          <div class="barra-progresso"><div id="barra-ciclo"></div></div>
+        </div>
+        <button class="btn-recarregar" id="btn-recarregar" title="Atualizar agora">⟳ Atualizar</button>
+      </div>
+    </div>
+
+    <!-- faixa de emergência -->
+    <div class="faixa-emergencia">
+      <div class="faixa-inner">
+        <span class="faixa-titulo">EMERGÊNCIA</span>
+        <a class="chip-emergencia" href="tel:191"><b>PRF</b> 191</a>
+        <a class="chip-emergencia" href="tel:193"><b>Bombeiros</b> 193</a>
+        <a class="chip-emergencia" href="tel:192"><b>SAMU</b> 192</a>
+        <a class="chip-emergencia" href="tel:08002770153"><b>EPR Litoral Pioneiro</b> 0800 277 0153</a>
+        <span class="lema">“Segurança em Primeiro Lugar”</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== ALERTA CRÍTICO ===================== -->
+  <div class="alerta-critico hidden" id="alerta-critico">
+    <div class="faixa-inner">
+      ⚠ <span id="alerta-critico-texto"></span>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- ===================== KPIs ===================== -->
+    <section class="kpis" id="kpis">
+      <div class="kpi">
+        <span class="kpi-valor" id="kpi-total">–</span>
+        <span class="kpi-label">Ocorrências monitoradas (5 dias)</span>
+      </div>
+      <div class="kpi kpi-critico">
+        <span class="kpi-valor" id="kpi-criticas">–</span>
+        <span class="kpi-label">Notícias críticas</span>
+      </div>
+      <div class="kpi">
+        <span class="kpi-valor" id="kpi-eixos">–</span>
+        <span class="kpi-label">Eixos / BRs monitorados</span>
+      </div>
+      <div class="kpi">
+        <span class="kpi-valor" id="kpi-rotas">–</span>
+        <span class="kpi-label">Rotas da frota mapeadas</span>
+      </div>
+      <div class="kpi kpi-alerta">
+        <span class="kpi-valor" id="kpi-clima">–</span>
+        <span class="kpi-label">Cidades com alerta de clima</span>
+      </div>
+    </section>
+
+    <!-- ===================== FEED + CLIMA ===================== -->
+    <section class="grade-principal">
+
+      <!-- feed de notícias -->
+      <div class="painel">
+        <div class="painel-cabecalho">
+          <h2>🚨 Alertas &amp; Ocorrências</h2>
+          <div class="filtros" id="filtros-severidade">
+            <button class="filtro ativo" data-filtro="todos">Todos</button>
+            <button class="filtro filtro-critico" data-filtro="critico">Crítico</button>
+            <button class="filtro filtro-alto" data-filtro="alto">Alto</button>
+            <button class="filtro filtro-medio" data-filtro="medio">Médio</button>
+          </div>
+        </div>
+        <div class="feed" id="feed">
+          <div class="carregando">Carregando ocorrências…</div>
+        </div>
+      </div>
+
+      <!-- clima -->
+      <aside class="painel painel-clima">
+        <div class="painel-cabecalho">
+          <h2>🌧️ Clima nas Rotas</h2>
+          <span class="mini-legenda">chuva · vento · alertas</span>
+        </div>
+        <div class="clima-lista" id="clima-lista">
+          <div class="carregando">Carregando clima…</div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ===================== EIXOS ===================== -->
+    <section class="painel">
+      <div class="painel-cabecalho">
+        <h2>🛣️ Eixos Monitorados</h2>
+        <span class="mini-legenda">PRF · concessionárias · ocorrências por rodovia</span>
+      </div>
+      <div class="eixos-grade" id="eixos-grade"></div>
+    </section>
+
+    <!-- ===================== ROTAS DA FROTA ===================== -->
+    <section class="painel">
+      <div class="painel-cabecalho">
+        <h2>🚚 Rotas da Frota</h2>
+        <input type="search" id="busca-rota" class="busca" placeholder="Buscar rota, cliente, cidade ou BR…" />
+      </div>
+      <div class="rotas-lista" id="rotas-lista"></div>
+    </section>
+
+    <!-- ===================== FONTES ===================== -->
+    <section class="painel">
+      <div class="painel-cabecalho">
+        <h2>📡 Fontes de Monitoramento</h2>
+        <span class="mini-legenda">consulte também os canais oficiais</span>
+      </div>
+      <div class="fontes-grade" id="fontes-grade"></div>
+    </section>
+
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="rodape">
+    <div class="container rodape-grade">
+      <div>
+        <img src="assets/logo-viadupla.png" alt="Via Dupla" class="logo-rodape" />
+        <p class="rodape-desc">Transporte de produtos perigosos com excelência e segurança desde 1958.</p>
+        <p class="rodape-endereco" id="rodape-endereco"></p>
+      </div>
+      <div>
+        <h3>Contatos</h3>
+        <div id="rodape-contatos"></div>
+      </div>
+      <div>
+        <h3>Este portal</h3>
+        <p>Dados coletados automaticamente a cada <b>10 minutos</b> por GitHub Actions, a partir do Google News (ocorrências e notícias) e Open-Meteo (clima).</p>
+        <p class="rodape-aviso">Sempre confirme informações críticas nos canais oficiais da PRF e das concessionárias antes de seguir viagem.</p>
+        <div class="redes" id="rodape-redes"></div>
+      </div>
+    </div>
+    <div class="rodape-base">© <span id="ano"></span> Via Dupla Transportes Rodoviários LTDA · Segurança em Primeiro Lugar</div>
+  </footer>
+
+  <script src="js/demo-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
