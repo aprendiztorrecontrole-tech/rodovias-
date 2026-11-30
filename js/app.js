@@ -1,0 +1,385 @@
+/* ============================================================
+   Segurança na Rota — Via Dupla Transportes
+   Painel que lê data/*.json atualizados pelo GitHub Actions
+   a cada 10 minutos e renova a tela automaticamente.
+   ============================================================ */
+
+"use strict";
+
+const CICLO_MINUTOS = 10;
+const RELOAD_MS = 60_000; // reconsulta os JSONs a cada 60 s
+
+const estado = {
+  noticias: null,
+  clima: null,
+  rotas: null,
+  meta: null,
+  filtro: "todos",
+  busca: "",
+  ultimaCarga: null,
+  erro: false,
+};
+
+/* ------------------------- utilidades ------------------------- */
+
+const $ = (id) => document.getElementById(id);
+
+function escapar(texto) {
+  return String(texto ?? "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#39;");
+}
+
+function tempoRelativo(iso) {
+  if (!iso) return "";
+  const alvo = new Date(iso);
+  if (Number.isNaN(alvo.getTime())) return "";
+  const seg = Math.max(0, (Date.now() - alvo.getTime()) / 1000);
+  if (seg < 60) return "agora há pouco";
+  const min = Math.floor(seg / 60);
+  if (min < 60) return `há ${min} min`;
+  const h = Math.floor(min / 60);
+  if (h < 24) return `há ${h} h`;
+  const d = Math.floor(h / 24);
+  return `há ${d} dia${d > 1 ? "s" : ""}`;
+}
+
+function dataCurta(iso) {
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return "";
+  return d.toLocaleString("pt-BR", {
+    day: "2-digit",
+    month: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+  });
+}
+
+function textoSeveridade(sev) {
+  return { critico: "CRÍTICO", alto: "ALTO", medio: "MÉDIO", baixo: "INFO" }[sev] || "INFO";
+}
+
+/* ------------------------- carregamento ------------------------- */
+
+async function buscarJson(caminho) {
+  const resp = await fetch(`${caminho}?t=${Date.now()}`, { cache: "no-store" });
+  if (!resp.ok) throw new Error(`${caminho}: HTTP ${resp.status}`);
+  return resp.json();
+}
+
+async function carregarTudo() {
+  try {
+    const [noticias, clima, rotas, meta] = await Promise.all([
+      buscarJson("data/noticias.json"),
+      buscarJson("data/clima.json"),
+      buscarJson("data/rotas.json"),
+      buscarJson("data/meta.json"),
+    ]);
+    estado.noticias = noticias;
+    estado.clima = clima;
+    estado.rotas = rotas;
+    estado.meta = meta;
+    estado.erro = false;
+  } catch (erro) {
+    console.error("Falha ao carregar dados:", erro);
+    estado.erro = true;
+    // fallback: dados de demonstração embutidos (pré-visualização offline)
+    if (!estado.noticias && window.DADOS_DEMO) {
+      estado.noticias = window.DADOS_DEMO.noticias;
+      estado.clima = window.DADOS_DEMO.clima;
+      estado.rotas = window.DADOS_DEMO.rotas;
+      estado.meta = window.DADOS_DEMO.meta;
+    }
+  }
+  estado.ultimaCarga = new Date();
+  renderizar();
+}
+
+/* ------------------------- renderização ------------------------- */
+
+function renderizar() {
+  renderizarStatus();
+  renderizarKPIs();
+  renderizarAlertaCritico();
+  renderizarFeed();
+  renderizarClima();
+  renderizarEixos();
+  renderizarRotas();
+  renderizarFontes();
+  renderizarRodape();
+}
+
+function renderizarStatus() {
+  const alvo = $("texto-atualizacao");
+  if (estado.erro && !estado.meta) {
+    alvo.textContent = "⚠ não foi possível carregar os dados";
+    return;
+  }
+  const origem = estado.meta?.atualizado_em
+    ? `dados de ${tempoRelativo(estado.meta.atualizado_em)}`
+    : "";
+  alvo.innerHTML = `atualização automática a cada ${CICLO_MINUTOS} min · ${origem}${
+    estado.erro ? ' · <span style="color:var(--alto)">exibindo última cópia</span>' : ""
+  }`;
+}
+
+function renderizarBarraCiclo() {
+  const barra = $("barra-ciclo");
+  if (!barra) return;
+  const meta = estado.meta?.atualizado_em ? new Date(state_meta_ms()) : null;
+  if (!meta) {
+    barra.style.width = "100%";
+    return;
+  }
+  const decorrido = (Date.now() - meta.getTime()) / 1000;
+  const ciclo = CICLO_MINUTOS * 60;
+  const pct = Math.min(100, Math.max(0, (decorrido / ciclo) * 100));
+  barra.style.width = `${pct}%`;
+}
+
+function state_meta_ms() {
+  return estado.meta.atualizado_em;
+}
+
+function renderizarKPIs() {
+  const est = estado.noticias?.estatisticas ?? {};
+  const total = estado.noticias?.itens?.length ?? 0;
+  const climaCidades = estado.clima?.cidades ?? [];
+  const comAlerta = climaCidades.filter((c) => c.alerta).length;
+
+  $("kpi-total").textContent = total;
+  $("kpi-criticas").textContent = est.critico ?? 0;
+  $("kpi-eixos").textContent = estado.rotas?.eixos?.length ?? "–";
+  $("kpi-rotas").textContent = estado.rotas?.rotas?.length ?? "–";
+  $("kpi-clima").textContent = comAlerta;
+}
+
+function renderizarAlertaCritico() {
+  const faixa = $("alerta-critico");
+  const criticas = (estado.noticias?.itens ?? []).filter((i) => i.severidade === "critico");
+  const alertasClima = (estado.clima?.cidades ?? []).filter((c) => c.alerta).length;
+  if (criticas.length === 0 && alertasClima === 0) {
+    faixa.classList.add("hidden");
+    return;
+  }
+  faixa.classList.remove("hidden");
+  const partes = [];
+  if (criticas.length) {
+    partes.push(
+      `${criticas.length} ocorrência${criticas.length > 1 ? "s" : ""} crítica${
+        criticas.length > 1 ? "s" : ""
+      } nas últimas notícias — revise o feed antes de planejar a viagem.`
+    );
+  }
+  if (alertasClima) {
+    partes.push(
+      `${alertasClima} cidade${alertasClima > 1 ? "s" : ""} com alerta de clima nas rotas.`
+    );
+  }
+  $("alerta-critico-texto").textContent = partes.join(" ");
+}
+
+function renderizarFeed() {
+  const feed = $("feed");
+  const itens = (estado.noticias?.itens ?? []).filter(
+    (i) => estado.filtro === "todos" || i.severidade === estado.filtro
+  );
+  if (!itens.length) {
+    feed.innerHTML = `<div class="sem-resultado">Nenhuma ocorrência para este filtro.</div>`;
+    return;
+  }
+  feed.innerHTML = itens
+    .map((i) => {
+      const eixos = (i.eixos ?? [])
+        .map((e) => `<span class="chip-eixo">${escapar(e)}</span>`)
+        .join("");
+      return `
+      <article class="item-noticia sev-${escapar(i.severidade)}">
+        <span class="selotipo sev-${escapar(i.severidade)}">${textoSeveridade(i.severidade)}</span>
+        <div class="item-corpo">
+          <a href="${escapar(i.link)}" target="_blank" rel="noopener">${escapar(i.titulo)}</a>
+          ${i.resumo ? `<p class="item-resumo">${escapar(i.resumo)}</p>` : ""}
+          <div class="item-meta">
+            <span>📰 ${escapar(i.fonte)}</span>
+            <span>🕐 ${tempoRelativo(i.publicado_em)}</span>
+            ${eixos}
+          </div>
+        </div>
+      </article>`;
+    })
+    .join("");
+}
+
+function renderizarClima() {
+  const lista = $("clima-lista");
+  const cidades = estado.clima?.cidades ?? [];
+  if (!cidades.length) {
+    lista.innerHTML = `<div class="sem-resultado">Sem dados de clima no momento.</div>`;
+    return;
+  }
+  // cidades com alerta primeiro
+  const ordenadas = [...cidades].sort(
+    (a, b) => (b.alerta ? 1 : 0) - (a.alerta ? 1 : 0) || a.cidade.localeCompare(b.cidade)
+  );
+  lista.innerHTML = ordenadas
+    .map((c) => {
+      const vento = c.vento_kmh != null ? `${Math.round(c.vento_kmh)} km/h` : "–";
+      const chuva = c.prob_chuva != null ? `${c.prob_chuva}%` : "–";
+      return `
+      <div class="clima-item ${c.alerta ? "com-alerta" : ""}">
+        <span class="clima-icone">${c.icone || "🌡️"}</span>
+        <div>
+          <div class="clima-cidade">${escapar(c.cidade)}/${escapar(c.uf)}</div>
+          <div class="clima-detalhe">${escapar(c.condicao)} · vento ${vento} · chuva ${chuva}</div>
+        </div>
+        <div class="clima-temp">${c.temp != null ? Math.round(c.temp) + "°" : "–"}</div>
+        ${c.alerta ? `<div class="clima-alerta">⚠ ${escapar(c.alerta)}</div>` : ""}
+      </div>`;
+    })
+    .join("");
+}
+
+function renderizarEixos() {
+  const grade = $("eixos-grade");
+  const eixos = estado.rotas?.eixos ?? [];
+  const itens = estado.noticias?.itens ?? [];
+  grade.innerHTML = eixos
+    .map((e) => {
+      const relacionados = itens.filter((i) => (i.eixos ?? []).includes(e.id));
+      const criticos = relacionados.filter((i) => i.severidade === "critico").length;
+      const altos = relacionados.filter((i) => i.severidade === "alto").length;
+      let classe = "";
+      let texto = `${relacionados.length} notícia${relacionados.length === 1 ? "" : "s"}`;
+      if (criticos) {
+        classe = "tem-critico";
+        texto += ` · ${criticos} crítica${criticos > 1 ? "s" : ""}`;
+      } else if (altos) {
+        classe = "tem-alto";
+        texto += ` · ${altos} alta${altos > 1 ? "s" : ""}`;
+      }
+      const operadores = (e.operadores ?? [])
+        .map((o) => `<span class="chip-eixo borda-neutra">${escapar(o)}</span>`)
+        .join("");
+      return `
+      <div class="eixo-card">
+        <div class="eixo-nome">${escapar(e.nome)}</div>
+        <p class="eixo-desc">${escapar(e.descricao)}</p>
+        <div class="eixo-operadores">${operadores}</div>
+        <div class="eixo-rodape">
+          <span class="eixo-contagem ${classe}">${texto}</span>
+          <span>${criticos || altos ? "🔴 atenção" : "🟢 normal"}</span>
+        </div>
+      </div>`;
+    })
+    .join("");
+}
+
+function renderizarRotas() {
+  const lista = $("rotas-lista");
+  const rotas = estado.rotas?.rotas ?? [];
+  const termo = estado.busca.trim().toLowerCase();
+  const filtradas = rotas.filter((r) => {
+    if (!termo) return true;
+    const alvo = `${r.nome} ${r.origem} ${r.destino} ${r.corredor ?? ""} ${(r.eixos ?? []).join(" ")}`.toLowerCase();
+    return alvo.includes(termo);
+  });
+  if (!filtradas.length) {
+    lista.innerHTML = `<div class="sem-resultado">Nenhuma rota encontrada para “${escapar(estado.busca)}”.</div>`;
+    return;
+  }
+  lista.innerHTML = filtradas
+    .map((r) => {
+      const mapaUrl =
+        "https://www.google.com/maps/dir/?api=1&origin=" +
+        encodeURIComponent(r.origem) +
+        "&destination=" +
+        encodeURIComponent(r.destino);
+      const eixos = (r.eixos ?? [])
+        .map((e) => `<span class="chip-eixo">${escapar(e)}</span>`)
+        .join("");
+      return `
+      <div class="rota-item">
+        <div>
+          <div class="rota-nome">${escapar(r.nome)}</div>
+          <div class="rota-trajeto"><b>${escapar(r.origem)}</b> → <b>${escapar(r.destino)}</b></div>
+          <div class="rota-chips">
+            ${r.corredor ? `<span class="chip-corredor">${escapar(r.corredor)}</span>` : ""}
+            ${eixos}
+          </div>
+        </div>
+        <a class="btn-mapa" href="${escapar(mapaUrl)}" target="_blank" rel="noopener">📍 Abrir rota</a>
+      </div>`;
+    })
+    .join("");
+}
+
+function renderizarFontes() {
+  const grade = $("fontes-grade");
+  const fontes = estado.rotas?.fontes ?? [];
+  grade.innerHTML = fontes
+    .map(
+      (f) => `
+    <div class="fonte-card">
+      <span class="fonte-tipo">${escapar(f.tipo)}</span>
+      <span class="fonte-nome">${escapar(f.nome)}</span>
+      <span class="fonte-jurisdicao">${escapar(f.jurisdicao)}</span>
+      <a class="fonte-link" href="${escapar(f.url)}" target="_blank" rel="noopener">Acessar canal oficial →</a>
+    </div>`
+    )
+    .join("");
+}
+
+function renderizarRodape() {
+  const contatos = estado.rotas?.contatos;
+  if (!contatos) return;
+  $("rodape-endereco").textContent = contatos.endereco ?? "";
+  $("rodape-contatos").innerHTML = (contatos.empresa ?? [])
+    .map(
+      (c) => `
+    <div class="contato-linha">
+      <b>${escapar(c.nome)}</b>
+      <a href="tel:${escapar(c.numero.replace(/\D/g, ""))}">${escapar(c.numero)}</a>
+    </div>`
+    )
+    .join("");
+  $("rodape-redes").innerHTML = `
+    <a href="${escapar(contatos.site)}" target="_blank" rel="noopener">viadupla.com</a>
+    <a href="${escapar(contatos.instagram)}" target="_blank" rel="noopener">Instagram</a>
+    <a href="${escapar(contatos.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>`;
+  $("ano").textContent = new Date().getFullYear();
+}
+
+/* ------------------------- eventos ------------------------- */
+
+$("filtros-severidade").addEventListener("click", (evento) => {
+  const botao = evento.target.closest(".filtro");
+  if (!botao) return;
+  document.querySelectorAll(".filtro").forEach((b) => b.classList.remove("ativo"));
+  botao.classList.add("ativo");
+  estado.filtro = botao.dataset.filtro;
+  renderizarFeed();
+});
+
+$("busca-rota").addEventListener("input", (evento) => {
+  estado.busca = evento.target.value;
+  renderizarRotas();
+});
+
+$("btn-recarregar").addEventListener("click", () => {
+  const botao = $("btn-recarregar");
+  botao.disabled = true;
+  botao.textContent = "⟳ atualizando…";
+  carregarTudo().finally(() => {
+    botao.disabled = false;
+    botao.textContent = "⟳ Atualizar";
+  });
+});
+
+/* ------------------------- ciclo de vida ------------------------- */
+
+carregarTudo();
+setInterval(carregarTudo, RELOAD_MS);
+setInterval(renderizarBarraCiclo, 1000);
