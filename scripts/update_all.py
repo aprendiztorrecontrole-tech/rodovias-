@@ -12,6 +12,7 @@ Somente biblioteca padrão do Python — roda direto no GitHub Actions.
 
 from __future__ import annotations
 
+import html
 import json
 import re
 import sys
@@ -140,6 +141,8 @@ REGEX_EIXO = re.compile(r"\b(BR|PR|SP|SC|RS|MG)\s?-?(\d{3})\b", re.IGNORECASE)
 
 def classificar_severidade(texto: str) -> str:
     t = sem_acentos(texto)
+    if any(p in t for p in ("simulado", "simulacao", "simulacro", "treinamento")):
+        return "medio"  # exercício/treinamento não é ocorrência real
     for p in PALAVRAS_CRITICAS:
         if p in t:
             return "critico"
@@ -166,7 +169,10 @@ def extrair_eixos(texto: str) -> list[str]:
 
 
 def limpar_html(fragmento: str) -> str:
-    return re.sub(r"<[^>]+>", " ", fragmento or "").strip()
+    texto = re.sub(r"<[^>]+>", " ", fragmento or "")
+    texto = html.unescape(html.unescape(texto))  # tira &amp;nbsp; e cia
+    texto = texto.replace("\xa0", " ").replace("&nbsp;", " ")
+    return re.sub(r"\s+", " ", texto).strip()
 
 
 def coletar_noticias() -> dict:
@@ -196,7 +202,15 @@ def coletar_noticias() -> dict:
             link = (item.findtext("link") or "").strip()
             fonte = (item.findtext("source") or "").strip()
             bruto_data = (item.findtext("pubDate") or "").strip()
-            resumo = limpar_html(item.findtext("description") or "")[:240]
+            resumo = limpar_html(item.findtext("description") or "")
+            # a descrição do Google News repete o título (sem " - fonte") + a fonte
+            base = limpar_html(titulo).split(" - ")[0].strip()
+            if base and sem_acentos(resumo).lower().startswith(sem_acentos(base).lower()):
+                resumo = resumo[len(base):]
+            if fonte:
+                resumo = re.sub(re.escape(fonte), " ", resumo, flags=re.IGNORECASE)
+            resumo = re.sub(r"\s+", " ", resumo).strip(" \t•-–—|.·")
+            resumo = resumo[:240].strip()
             if not titulo:
                 continue
             try:
@@ -260,8 +274,8 @@ CODIGOS_CLIMA = {
     71: ("Neve fraca", "🌨️"), 73: ("Neve", "🌨️"), 75: ("Neve forte", "❄️"),
     77: ("Grãos de neve", "❄️"),
     80: ("Pancadas de chuva", "🌦️"), 81: ("Pancadas de chuva", "🌧️"),
-    82: ("Pancadas de chuva fortes", "⛈️"),
-    85: ("Pancadas de neve", "🌨️"), 86: ("Pancadas de neve fortes", "❄️"),
+    82: ("Pancadas de chuva fortes", "⛈️"), 85: ("Pancadas de neve", "🌨️"),
+    86: ("Pancadas de neve fortes", "❄️"),
     95: ("Tempestade", "⛈️"), 96: ("Tempestade com granizo", "⛈️"),
     99: ("Tempestade forte com granizo", "⛈️"),
 }
@@ -334,7 +348,7 @@ def coletar_clima(cidades: list[dict]) -> dict:
 
 
 # ---------------------------------------------------------------------------
-# Rotina principal
+# Rotinas principal
 # ---------------------------------------------------------------------------
 
 def main() -> int:
@@ -344,7 +358,7 @@ def main() -> int:
 
     falhas = 0
 
-      try:
+    try:
         dados = coletar_noticias()
         # mantém apenas notícias que citam alguma BR/rodovia das rotas
         interesse = {e["id"] for e in rotas.get("eixos", [])}
