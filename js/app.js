@@ -71,29 +71,20 @@ async function buscarJson(caminho) {
 }
 
 async function carregarTudo() {
-  try {
-    const [noticias, clima, rotas, meta] = await Promise.all([
-      buscarJson("data/noticias.json"),
-      buscarJson("data/clima.json"),
-      buscarJson("data/rotas.json"),
-      buscarJson("data/meta.json"),
-    ]);
-    estado.noticias = noticias;
-    estado.clima = clima;
-    estado.rotas = rotas;
-    estado.meta = meta;
-    estado.erro = false;
-  } catch (erro) {
-    console.error("Falha ao carregar dados:", erro);
-    estado.erro = true;
-    // fallback: dados de demonstração embutidos (pré-visualização offline)
-    if (!estado.noticias && window.DADOS_DEMO) {
-      estado.noticias = window.DADOS_DEMO.noticias;
-      estado.clima = window.DADOS_DEMO.clima;
-      estado.rotas = window.DADOS_DEMO.rotas;
-      estado.meta = window.DADOS_DEMO.meta;
-    }
-  }
+  // cada arquivo é carregado de forma independente:
+  // se um ainda não existe (ex.: antes da 1ª coleta), os demais continuam aparecendo
+  const resultados = await Promise.allSettled([
+    buscarJson("data/noticias.json"),
+    buscarJson("data/clima.json"),
+    buscarJson("data/rotas.json"),
+    buscarJson("data/meta.json"),
+  ]);
+  const [noticias, clima, rotas, meta] = resultados;
+  if (noticias.status === "fulfilled") estado.noticias = noticias.value;
+  if (clima.status === "fulfilled") estado.clima = clima.value;
+  if (rotas.status === "fulfilled") estado.rotas = rotas.value;
+  if (meta.status === "fulfilled") estado.meta = meta.value;
+  estado.erro = resultados.every((r) => r.status === "rejected");
   estado.ultimaCarga = new Date();
   renderizar();
 }
@@ -114,22 +105,23 @@ function renderizar() {
 
 function renderizarStatus() {
   const alvo = $("texto-atualizacao");
-  if (estado.erro && !estado.meta) {
+  if (estado.erro) {
     alvo.textContent = "⚠ não foi possível carregar os dados";
     return;
   }
-  const origem = estado.meta?.atualizado_em
-    ? `dados de ${tempoRelativo(estado.meta.atualizado_em)}`
-    : "";
-  alvo.innerHTML = `atualização automática a cada ${CICLO_MINUTOS} min · ${origem}${
-    estado.erro ? ' · <span style="color:var(--alto)">exibindo última cópia</span>' : ""
-  }`;
+  if (!estado.meta?.atualizado_em) {
+    alvo.textContent = "aguardando a primeira coleta do robô (roda a cada 10 min)…";
+    return;
+  }
+  alvo.textContent =
+    `atualização automática a cada ${CICLO_MINUTOS} min · dados de ` +
+    `${tempoRelativo(estado.meta.atualizado_em)}`;
 }
 
 function renderizarBarraCiclo() {
   const barra = $("barra-ciclo");
   if (!barra) return;
-  const meta = estado.meta?.atualizado_em ? new Date(state_meta_ms()) : null;
+  const meta = estado.meta?.atualizado_em ? new Date(estado.meta.atualizado_em) : null;
   if (!meta) {
     barra.style.width = "100%";
     return;
@@ -138,10 +130,6 @@ function renderizarBarraCiclo() {
   const ciclo = CICLO_MINUTOS * 60;
   const pct = Math.min(100, Math.max(0, (decorrido / ciclo) * 100));
   barra.style.width = `${pct}%`;
-}
-
-function state_meta_ms() {
-  return estado.meta.atualizado_em;
 }
 
 function renderizarKPIs() {
@@ -184,7 +172,13 @@ function renderizarAlertaCritico() {
 
 function renderizarFeed() {
   const feed = $("feed");
-  const itens = (estado.noticias?.itens ?? []).filter(
+  if (!estado.noticias) {
+    feed.innerHTML = `<div class="sem-resultado">Aguardando a primeira coleta do robô de notícias.<br>
+      Rode o workflow <b>“Atualizar dados das rotas”</b> (aba Actions do GitHub)
+      ou execute <b>python scripts/update_all.py</b> no terminal.</div>`;
+    return;
+  }
+  const itens = (estado.noticias.itens ?? []).filter(
     (i) => estado.filtro === "todos" || i.severidade === estado.filtro
   );
   if (!itens.length) {
@@ -243,7 +237,7 @@ function renderizarClima() {
   const lista = $("clima-lista");
   const cidades = estado.clima?.cidades ?? [];
   if (!cidades.length) {
-    lista.innerHTML = `<div class="sem-resultado">Sem dados de clima no momento.</div>`;
+    lista.innerHTML = `<div class="sem-resultado">Sem dados de clima ainda — aguardando a primeira coleta do robô.</div>`;
     return;
   }
   // cidades com alerta primeiro
