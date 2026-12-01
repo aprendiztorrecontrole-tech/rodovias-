@@ -15,6 +15,7 @@ const estado = {
   rotas: null,
   meta: null,
   filtro: "todos",
+  eixoFiltro: null,
   busca: "",
   ultimaCarga: null,
   erro: false,
@@ -178,11 +179,15 @@ function renderizarFeed() {
       ou execute <b>python scripts/update_all.py</b> no terminal.</div>`;
     return;
   }
+  renderizarChipEixo();
   const itens = (estado.noticias.itens ?? []).filter(
-    (i) => estado.filtro === "todos" || i.severidade === estado.filtro
+    (i) =>
+      (estado.filtro === "todos" || i.severidade === estado.filtro) &&
+      (!estado.eixoFiltro || (i.eixos ?? []).includes(estado.eixoFiltro))
   );
   if (!itens.length) {
-    feed.innerHTML = `<div class="sem-resultado">Nenhuma ocorrência para este filtro.</div>`;
+    const alvo = estado.eixoFiltro ? ` na ${escapar(estado.eixoFiltro)}` : "";
+    feed.innerHTML = `<div class="sem-resultado">Nenhuma ocorrência${alvo} para este filtro.</div>`;
     return;
   }
   feed.innerHTML = itens
@@ -231,6 +236,33 @@ function renderizarFeed() {
       botao.classList.toggle("aberto");
     });
   });
+}
+
+function renderizarChipEixo() {
+  const caixa = $("filtro-eixo-ativo");
+  if (!caixa) return;
+  if (!estado.eixoFiltro) {
+    caixa.innerHTML = "";
+    caixa.hidden = true;
+    return;
+  }
+  caixa.hidden = false;
+  caixa.innerHTML = `<span class="chip-filtro-eixo">
+      Mostrando só <b>${escapar(estado.eixoFiltro)}</b>
+      <button type="button" class="chip-fechar" id="limpar-eixo" title="Ver todas as rodovias">✕</button>
+    </span>`;
+  $("limpar-eixo").addEventListener("click", () => selecionarEixo(null));
+}
+
+function selecionarEixo(id) {
+  estado.eixoFiltro = estado.eixoFiltro === id ? null : id;
+  renderizarFeed();
+  renderizarEixos();
+  if (estado.eixoFiltro) {
+    document.getElementById("feed")
+      ?.closest(".painel")
+      ?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
 }
 
 function renderizarClima() {
@@ -283,8 +315,10 @@ function renderizarEixos() {
       const operadores = (e.operadores ?? [])
         .map((o) => `<span class="chip-eixo borda-neutra">${escapar(o)}</span>`)
         .join("");
+      const ativo = estado.eixoFiltro === e.id ? " ativo" : "";
       return `
-      <div class="eixo-card">
+      <div class="eixo-card${ativo}" data-eixo="${escapar(e.id)}" role="button" tabindex="0"
+           title="Clique para ver só as ocorrências da ${escapar(e.nome)}">
         <div class="eixo-nome">${escapar(e.nome)}</div>
         <p class="eixo-desc">${escapar(e.descricao)}</p>
         <div class="eixo-operadores">${operadores}</div>
@@ -292,6 +326,7 @@ function renderizarEixos() {
           <span class="eixo-contagem ${classe}">${texto}</span>
           <span>${criticos || altos ? "🔴 atenção" : "🟢 normal"}</span>
         </div>
+        <div class="eixo-acao">${ativo ? "✕ limpar filtro" : "ver ocorrências ↑"}</div>
       </div>`;
     })
     .join("");
@@ -381,6 +416,16 @@ $("filtros-severidade").addEventListener("click", (evento) => {
   botao.classList.add("ativo");
   estado.filtro = botao.dataset.filtro;
   renderizarFeed();
+});
+
+$("eixos-grade").addEventListener("click", (evento) => {
+  const card = evento.target.closest(".eixo-card");
+  if (card) selecionarEixo(card.dataset.eixo);
+});
+$("eixos-grade").addEventListener("keydown", (evento) => {
+  if (evento.key !== "Enter" && evento.key !== " ") return;
+  const card = evento.target.closest(".eixo-card");
+  if (card) { evento.preventDefault(); selecionarEixo(card.dataset.eixo); }
 });
 
 $("busca-rota").addEventListener("input", (evento) => {
