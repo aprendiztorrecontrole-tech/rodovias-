@@ -1,6 +1,5 @@
 name: Atualizar dados das rotas
 
-# Executa a cada 10 minutos (UTC) e também manualmente pela aba Actions.
 on:
   schedule:
     - cron: "*/10 * * * *"
@@ -33,6 +32,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nenhuma alteração nos dados."
           else
-            git commit -m "🔄 Atualização automática de dados — $(date -u '+%Y-%m-%d %H:%M UTC')"
+             git commit -m "Atualizacao automatica de dados - $(date -u '+%Y-%m-%d %H:%M UTC')"
             git push
           fi
