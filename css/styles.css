@@ -370,13 +370,89 @@ a:hover { text-decoration: underline; }
 .selotipo.sev-medio   { background: var(--amarelo-suave); color: var(--medio); }
 .selotipo.sev-baixo   { background: rgba(107, 107, 118, 0.18); color: var(--texto-suave); }
 
-.item-corpo a {
+/* título clicável (expande detalhes) */
+.item-corpo .item-titulo {
+  display: block;
+  width: 100%;
+  font-family: inherit;
+  background: none;
+  border: none;
+  text-align: left;
   color: var(--texto);
   font-weight: 700;
   font-size: 0.95rem;
   line-height: 1.4;
+  cursor: pointer;
+  padding: 0;
+  position: relative;
+  padding-right: 1.5rem;
 }
-.item-corpo a:hover { color: var(--amarelo); }
+.item-corpo .item-titulo:hover { color: var(--amarelo); }
+.item-titulo::after {
+  content: "▸";
+  position: absolute;
+  right: 0.2rem;
+  top: 50%;
+  transform: translateY(-50%) rotate(0deg);
+  transition: transform 0.2s ease;
+  font-size: 0.75rem;
+  color: var(--texto-suave);
+}
+.item-titulo.aberto::after { transform: translateY(-50%) rotate(90deg); }
+
+/* painel de detalhes expandido */
+.item-detalhe {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--borda);
+}
+
+.detalhe-resumo {
+  font-size: 0.84rem;
+  color: var(--texto);
+  margin-bottom: 0.6rem;
+  line-height: 1.5;
+}
+
+.detalhe-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.1rem;
+  font-size: 0.78rem;
+  color: var(--texto-suave);
+}
+.detalhe-info b { color: var(--texto); font-weight: 600; }
+
+.detalhe-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.7rem;
+}
+
+.btn-detalhe {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid;
+  transition: all 0.15s ease;
+}
+
+.btn-fonte {
+  background: var(--amarelo);
+  color: var(--preto);
+  border-color: var(--amarelo);
+}
+.btn-fonte:hover { filter: brightness(1.08); text-decoration: none; }
+
+.btn-mapa-detalhe {
+  background: transparent;
+  color: var(--amarelo);
+  border-color: var(--amarelo);
+}
+.btn-mapa-detalhe:hover { background: var(--amarelo-suave); text-decoration: none; }
 
 .item-resumo {
   font-size: 0.82rem;

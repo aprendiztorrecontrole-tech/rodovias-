@@ -192,25 +192,51 @@ function renderizarFeed() {
     return;
   }
   feed.innerHTML = itens
-    .map((i) => {
+    .map((i, indice) => {
       const eixos = (i.eixos ?? [])
         .map((e) => `<span class="chip-eixo">${escapar(e)}</span>`)
         .join("");
+      const eixoPrincipal = i.eixos?.[0] ?? "";
+      const mapaUrl =
+        "https://www.google.com/maps/search/" +
+        encodeURIComponent(`${eixoPrincipal} rodovia`);
       return `
       <article class="item-noticia sev-${escapar(i.severidade)}">
         <span class="selotipo sev-${escapar(i.severidade)}">${textoSeveridade(i.severidade)}</span>
         <div class="item-corpo">
-          <a href="${escapar(i.link)}" target="_blank" rel="noopener">${escapar(i.titulo)}</a>
+          <button type="button" class="item-titulo" data-expandir="${indice}">${escapar(i.titulo)}</button>
           ${i.resumo ? `<p class="item-resumo">${escapar(i.resumo)}</p>` : ""}
           <div class="item-meta">
             <span>📰 ${escapar(i.fonte)}</span>
             <span>🕐 ${tempoRelativo(i.publicado_em)}</span>
             ${eixos}
           </div>
+          <div class="item-detalhe hidden" data-detalhe="${indice}">
+            ${i.resumo ? `<p class="detalhe-resumo">${escapar(i.resumo)}</p>` : ""}
+            <div class="detalhe-info">
+              <span>🛣️ <b>Eixo:</b> ${escapar(eixoPrincipal || "abrangência geral")}</span>
+              <span>🏷️ <b>Severidade:</b> ${textoSeveridade(i.severidade)}</span>
+              <span>🏛️ <b>Fonte:</b> ${escapar(i.fonte)}</span>
+              <span>📅 <b>Publicado:</b> ${dataCurta(i.publicado_em)}</span>
+            </div>
+            <div class="detalhe-botoes">
+              <a class="btn-detalhe btn-fonte" href="${escapar(i.link)}" target="_blank" rel="noopener">Ver notícia completa ↗</a>
+              ${eixoPrincipal ? `<a class="btn-detalhe btn-mapa-detalhe" href="${escapar(mapaUrl)}" target="_blank" rel="noopener">📍 Ver ${escapar(eixoPrincipal)} no mapa</a>` : ""}
+            </div>
+          </div>
         </div>
       </article>`;
     })
     .join("");
+
+  // clique no título abre/fecha o painel de detalhes da notícia
+  feed.querySelectorAll("[data-expandir]").forEach((botao) => {
+    botao.addEventListener("click", () => {
+      const alvo = feed.querySelector(`[data-detalhe="${botao.dataset.expandir}"]`);
+      alvo?.classList.toggle("hidden");
+      botao.classList.toggle("aberto");
+    });
+  });
 }
 
 function renderizarClima() {
