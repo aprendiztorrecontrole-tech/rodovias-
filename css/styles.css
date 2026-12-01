@@ -573,7 +573,48 @@ a:hover { text-decoration: underline; }
 }
 
 .eixo-card:hover { transform: translateY(-2px); border-color: var(--amarelo-borda); }
+.eixo-card { cursor: pointer; position: relative; }
+.eixo-card:focus-visible { outline: 2px solid var(--amarelo); outline-offset: 2px; }
+.eixo-card.ativo { border-color: var(--amarelo); box-shadow: 0 0 0 1px var(--amarelo) inset, 0 8px 24px rgba(246, 204, 0, 0.12); }
+.eixo-acao {
+  margin-top: 0.7rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--amarelo);
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+.eixo-card:hover .eixo-acao, .eixo-card.ativo .eixo-acao { opacity: 1; }
 
+/* chip do filtro por rodovia (acima do feed) */
+.filtro-eixo-ativo { margin: 0 0 0.8rem; }
+.chip-filtro-eixo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: rgba(246, 204, 0, 0.12);
+  border: 1px solid var(--amarelo);
+  color: var(--texto);
+  border-radius: 999px;
+  padding: 0.35rem 0.5rem 0.35rem 0.9rem;
+  font-size: 0.82rem;
+}
+.chip-filtro-eixo b { color: var(--amarelo); }
+.chip-fechar {
+  font-family: var(--fonte);
+  background: var(--amarelo);
+  color: var(--preto);
+  border: 0;
+  border-radius: 999px;
+  width: 1.5rem;
+  height: 1.5rem;
+  font-weight: 800;
+  cursor: pointer;
+  line-height: 1;
+}
+.chip-fechar:hover { filter: brightness(1.1); }
 .eixo-nome {
   font-size: 1.35rem;
   font-weight: 800;
