@@ -344,8 +344,23 @@ def main() -> int:
 
     falhas = 0
 
-    try:
-        salvar_json("noticias.json", coletar_noticias())
+      try:
+        dados = coletar_noticias()
+        # mantém apenas notícias que citam alguma BR/rodovia das rotas
+        interesse = {e["id"] for e in rotas.get("eixos", [])}
+        for r in rotas.get("rotas", []):
+            interesse.update(r.get("eixos", []))
+        antes = len(dados["itens"])
+        dados["itens"] = [
+            i for i in dados["itens"]
+            if any(e in interesse for e in i.get("eixos", []))
+        ]
+        estatisticas = {"critico": 0, "alto": 0, "medio": 0, "baixo": 0}
+        for i in dados["itens"]:
+            estatisticas[i["severidade"]] += 1
+        dados["estatisticas"] = estatisticas
+        print(f"  ✔ filtro por BRs das rotas: {antes} → {len(dados['itens'])} notícias")
+        salvar_json("noticias.json", dados)
     except Exception as exc:  # noqa: BLE001
         falhas += 1
         print(f"  ✗ falha total em notícias: {exc}")
