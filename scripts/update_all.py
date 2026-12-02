@@ -75,35 +75,32 @@ def salvar_json(nome: str, payload: dict) -> None:
 # Notícias (Google News RSS)
 # ---------------------------------------------------------------------------
 
-QUERIES = [
-    # por eixo monitorado
-    '"BR-116" (acidente OR bloqueio OR interdição OR lentidão) when:5d',
-    '"BR-277" (acidente OR bloqueio OR interdição OR serra do mar) when:5d',
-    '"BR-153" (acidente OR bloqueio OR interdição) when:5d',
-    '"BR-369" (acidente OR bloqueio OR interdição) when:5d',
-    '"BR-376" (acidente OR bloqueio OR interdição) when:5d',
-    '"BR-476" (acidente OR bloqueio OR interdição) when:5d',
-    '"BR-381" (acidente OR bloqueio OR fernão dias) when:5d',
-    '"PR-423" (acidente OR obras OR trânsito) when:5d',
-    '"PR-151" (acidente OR bloqueio OR interdição) when:5d',
-    # gerais / concessionárias / carga perigosa
-    'PRF acidente Paraná when:3d',
-    'PRF acidente "Santa Catarina" rodovia when:3d',
-    'acidente rodovia "São Paulo" PRF when:3d',
-    'bloqueio rodovia Sul when:3d',
-    'acidente serra do mar when:3d',
-    '"fernão dias" acidente OR lentidão when:3d',
-    'bandeirantes OR anhanguera trânsito acidente when:3d',
-    '"carga perigosa" OR "produto perigoso" acidente when:5d',
-    'caminhão tombo OR tombamento rodovia when:3d',
-    '"EPR Litoral Pioneiro" when:7d',
-    '"Via Araucária" when:7d',
+# buscas gerais — janela curta: só últimas 24 horas
+QUERIES_GERAIS = [
+    'PRF acidente Paraná when:1d',
+    'PRF acidente "Santa Catarina" rodovia when:1d',
+    'acidente rodovia "São Paulo" PRF when:1d',
+    'bloqueio rodovia Sul when:1d',
+    'acidente serra do mar when:1d',
+    '"fernão dias" acidente OR lentidão when:1d',
+    'bandeirantes OR anhanguera trânsito acidente when:1d',
+    '"carga perigosa" OR "produto perigoso" acidente when:1d',
+    'caminhão tombo OR tombamento rodovia when:1d',
+    '"EPR Litoral Pioneiro" when:1d',
+    '"Via Araucária" when:1d',
 ]
 
-# fallback simplificado caso a busca com parênteses não retorne nada
-QUERIES_FALLBACK = {
-    q: re.sub(r"\([^)]*\)", "acidente", q).replace("  ", " ").strip() for q in QUERIES
-}
+
+def queries_de_eixos(ids: list[str]) -> list[str]:
+    """Uma busca por rodovia cadastrada em data/rotas.json (cadastrou lá, busca aqui)."""
+    return [
+        f'"{e}" (acidente OR bloqueio OR interdição OR lentidão OR obras) when:1d'
+        for e in ids
+    ]
+
+
+def sem_parenteses(query: str) -> str:
+    return re.sub(r"\([^)]*\)", "acidente", query).replace("  ", " ").strip()
 
 PALAVRAS_CRITICAS = [
     "morte", "mortos", "morto", "obito", "obitos", "ferido grave", "feridos graves",
@@ -175,7 +172,7 @@ def limpar_html(fragmento: str) -> str:
     return re.sub(r"\s+", " ", texto).strip()
 
 
-def coletar_noticias() -> dict:
+def coletar_noticias(eixos_ids: list[str]) -> dict:
     print("▸ Coletando notícias (Google News RSS)...")
     itens: list[dict] = []
     vistos: set[str] = set()
@@ -228,10 +225,10 @@ def coletar_noticias() -> dict:
             )
         return encontrados
 
-    for query in QUERIES:
+    for query in queries_de_eixos(eixos_ids) + QUERIES_GERAIS:
         achados = buscar(query)
-        if not achados and query in QUERIES_FALLBACK:
-            achados = buscar(QUERIES_FALLBACK[query])
+        if not achados:
+            achados = buscar(sem_parenteses(query))
         for item in achados:
             chave = sem_acentos(item["titulo"])[:120]
             chave = re.sub(r"[^a-z0-9 ]", "", chave).strip()
@@ -244,6 +241,9 @@ def coletar_noticias() -> dict:
             itens.append(item)
         time.sleep(0.4)
 
+    # só últimas 24 h
+    corte = agora() - timedelta(hours=24)
+    itens = [i for i in itens if datetime.fromisoformat(i["publicado_em"]) >= corte]
     itens.sort(key=lambda x: x["publicado_em"], reverse=True)
     itens = itens[:150]
 
@@ -359,7 +359,7 @@ def main() -> int:
     falhas = 0
 
     try:
-        dados = coletar_noticias()
+        dados = coletar_noticias([e["id"] for e in rotas.get("eixos", [])])
         # mantém apenas notícias que citam alguma BR/rodovia das rotas
         interesse = {e["id"] for e in rotas.get("eixos", [])}
         for r in rotas.get("rotas", []):
