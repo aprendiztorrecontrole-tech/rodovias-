@@ -100,6 +100,7 @@ function renderizar() {
   renderizarClima();
   renderizarEixos();
   renderizarRotas();
+  renderizarMapas();
   renderizarFontes();
   renderizarRodape();
 }
@@ -369,6 +370,35 @@ function renderizarRotas() {
       </div>`;
     })
     .join("");
+}
+
+function montarEmbedMyMaps(url) {
+  // se já for link de incorporação, usa do jeito que veio
+  if (url.includes("embed") && url.includes("mid=")) return url;
+  // senão, converte o link compartilhado no formato embutível
+  const m = url.match(/mid=([\w-]+)/);
+  return m ? `https://www.google.com/maps/d/embed?mid=${m[1]}` : url;
+}
+
+function renderizarMapas() {
+  const secao = $("mapas");
+  const area = $("my-maps-area");
+  if (!secao || !area) return;
+  const url = (estado.rotas?.my_maps ?? "").trim();
+  if (!url) {
+    secao.hidden = true;
+    return;
+  }
+  secao.hidden = false;
+  const embed = montarEmbedMyMaps(url);
+  area.innerHTML = `
+    <div class="my-maps-botoes">
+      <a class="btn-mapa" href="${escapar(url)}" target="_blank" rel="noopener">🗺️ Abrir no Google My Maps</a>
+    </div>
+    <div class="my-maps-frame">
+      <iframe src="${escapar(embed)}" loading="lazy" allowfullscreen
+        title="Mapas da frota — Google My Maps"></iframe>
+    </div>`;
 }
 
 function renderizarFontes() {
