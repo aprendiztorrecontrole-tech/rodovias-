@@ -1,6 +1,6 @@
 {
   "atualizado_manualmente_em": "2026-11-30",
-  "observacao": "Edite este arquivo para ajustar eixos, rotas, cidades e fontes.",
+  "observacao": "Edite este arquivo para ajustar eixos, rotas, cidades e fontes. As rotas abaixo foram montadas a partir das rotas operacionais enviadas pela Via Dupla.",
   "eixos": [
     { "id": "BR-116", "nome": "BR-116", "descricao": "Régis Bittencourt / Dutra — Curitiba ↔ São José dos Campos e Sul", "operadores": ["PRF", "EPR Litoral Pioneiro"] },
     { "id": "BR-277", "nome": "BR-277", "descricao": "Serra do Mar e interior do PR — Curitiba ↔ Paranaguá ↔ Lapa", "operadores": ["PRF", "EPR Litoral Pioneiro", "Via Araucária"] },
@@ -22,8 +22,13 @@
     { "nome": "EPR Litoral Pioneiro", "tipo": "Concessionária", "jurisdicao": "BR-153/277/369 e PR-092/151/239/407/408/411/508/804/855", "url": "https://eprlpioneiro.com.br/" },
     { "nome": "Via Araucária", "tipo": "Concessionária", "jurisdicao": "BR-277/373/376/476 e PR-418/423/427", "url": "https://viaaraucaria.com.br/" },
     { "nome": "Motiva Minas-SP (EcoRioMinas)", "tipo": "Concessionária", "jurisdicao": "BR-381 — Fernão Dias (MG/SP)", "url": "https://rodovias.motiva.com.br/minas-sp/" },
-    { "nome": "CCR AutoBAn", "tipo": "Concessionária", "jurisdicao": "Anhanguera (SP-330) e Bandeirantes (SP-348)", "url": "https://www.autoban.com.br/" }
+    { "nome": "CCR AutoBAn", "tipo": "Concessionária", "jurisdicao": "Anhanguera (SP-330) e Bandeirantes (SP-348)", "url": "https://www.autoban.com.br/" },
+    { "nome": "G1", "tipo": "Portal de notícias", "jurisdicao": "Nacional — ocorrências e trânsito", "url": "https://g1.globo.com/" },
+    { "nome": "Folha de S.Paulo", "tipo": "Portal de notícias", "jurisdicao": "Nacional — trânsito e rodovias", "url": "https://www.folha.uol.com.br/" },
+    { "nome": "UOL Notícias", "tipo": "Portal de notícias", "jurisdicao": "Nacional — trânsito e rodovias", "url": "https://noticias.uol.com.br/" },
+    { "nome": "Band", "tipo": "Portal de notícias", "jurisdicao": "Nacional — trânsito e rodovias", "url": "https://www.band.uol.com.br/" }
   ],
+  "my_maps": "https://www.google.com/maps/d/u/0/embed?mid=1Bjx5sTNkZwq_9GAohce96vNIyLICA4I",
   "cidades": [
     { "cidade": "Araucária", "uf": "PR", "lat": -25.5927, "lon": -49.4076 },
     { "cidade": "Curitiba", "uf": "PR", "lat": -25.4284, "lon": -49.2733 },
