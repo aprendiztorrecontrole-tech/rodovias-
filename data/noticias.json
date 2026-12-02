@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-02T02:52:54.137969-03:00",
+  "atualizado_em": "2026-12-02T05:10:26.171070-03:00",
   "estatisticas": {
-    "critico": 17,
-    "alto": 26,
+    "critico": 18,
+    "alto": 25,
     "medio": 8,
-    "baixo": 32
+    "baixo": 33
   },
   "itens": [
     {
@@ -71,6 +71,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Motociclista de 45 anos morre ao bater na traseira de carreta na BR-101, em Palhoça - CLICSC",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdWxEVS1TRW9zTl84bUstQXZTZzBfeXJFeEZaSkxmeUlpVFJ4TDdEdTNGeHdibDNJZm93cUFJb3IyeWVBWkh5ZnpReE9BMzJhNlBEZm5TbEQxWDNNLTVxeTBwTGZxbXRjTG8zYmRLd3BPQjlIa096dWdDcENXMkJ4SlgyZklkRTQ?oc=5",
+      "fonte": "CLICSC",
+      "publicado_em": "2026-12-01T16:13:11-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
@@ -627,17 +638,6 @@
       ]
     },
     {
-      "titulo": "Motociclista morre e motorista fica em estado grave em acidente na BR 101, em Jaguaré - A Gazeta",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV3djaG1FY2JWTlI0Wk9DeVlrbGhCLVptdmd6UDduU3FMZll3OTVydXR3VnBGZU5PTTYtSXJhclJqeHJqYWZTc1VVcXJZWnZaOVY4N0NOSUVXc1pLMTJPUEJNN3l0Z2pRbGtEZ0RoNmNyVmM0bWlwYU1wNWhMUXZFS0paU0ppNjFkemdfcEZFRFNEMnd6c2ZndFU5WWxCRWZTUEZnb25LdUZ3RXVmNXd2THpWN1E3TFhhaDdNcXJzUQ?oc=5",
-      "fonte": "A Gazeta",
-      "publicado_em": "2026-11-30T10:09:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
       "titulo": "Dupla em moto roubada morre em acidente na BR-101 - G1",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYjJjNGxlREktNzQtcFZ6RHVsNnNDNnJ0eVpmUjZaYnc0NHBJT3ZXVFBDUXl6eDBOY2tvT2EzRGRPNFJiV3NwNHhBU0dsY1UzUVF3WEEwaGY5Z3lidnY0aHFpWGJjdXlwVFg3dklNa045MzhLaFJ5amtVdU1VVGFyR1RGWEd2SHFYdEdEbG45MjVGUG9MLW1lM2oxU0dZQ0c0ZkpIRlUteTBNcGRJbmfSAbwBQVVfeXFMTnZLbGE4VHN5T3hKbU15SjBqWlBUU3A0bEM0dy1paGh3UlZWZzdtUm9GcTVQalJqLWZmQjctZGV4UHloTFlfc0h0YUdHYnlENVVsV01KTG5SNW1fOHdKd3Vsa2RiaWdUZXZlWEdfUjZCS05pMWY5ZWhxR1Bray1LU29iclMxQUpYWERNX1hPVHYzOWRjSWcweDgxRThhRkVBSGZxOXdWVTBHUk9Ec1pZejdEbDZYdlRnT1VIUzI?oc=5",
       "fonte": "G1",
@@ -690,17 +690,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Após congestionamento por acidente com caminhão, BR-277 tem tráfego normalizado na Serra do Mar - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSTZXYVJMVklvMERGU1lnNDJxVGY0cktNWER6QkJ6VDA1bl9qbTVHMEs4Tlp4VG9wdGN5cVUwVG9aWWxONmNFandDMGJ0WmtONVBnZTFxQTd1TGxFV0JNZlR1bU1GM2VxbWNvQkFGa0lGQ2hDODZ2UU92THdYMVZZOEJHR3d0SHJVQTczSDlIQWtQUkVPYUdVbzRyTGg4Y3AyV29yaTNoS29BWVdEd25ST2FDMTNWM3FkeEdIUmJuRE5uTVRhVVZzdjZqTQ?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-11-30T07:56:01-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -917,6 +906,28 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNjVZWWpkSjlqRXNsZ2R4anltdWNHOG0xSzJqYUNqMWlDbUVGYm5XNXRBM3VDMmtFUWJ5OENmQXVDOWJ3Q0gteEo0aVhRdzkyWFpJTWpUdzA5S3Ezd2xlTzJMVG82ZnVRd254Y3E3Z01UR01McUZkbVo4R0FSOUxZNHZWQVpOVmhNOVpXcG1nQW9SWlF1dFNOck1LamJDSTJTelo3MWo1ZEFkZlVrbGhoZ1RoVENJcmo4cnNTbVdZQ0FyLXdfd1NTeA?oc=5",
       "fonte": "R7",
       "publicado_em": "2026-11-28T10:42:52-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Van sai da pista e deixa quatro feridos na PR-151 em Castro - BNT - Boca no Trombone",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObnkybjNNeFNjZ05hazYtdTBoUm42YVRJUEZ1WXJBSlNDRmJCTnhkcWlPYUJidW9uaTUxZkgxQlMydk9iTGJmT3hBdEhQMUNBUG4yN0VFZXpwOTFvRlpTNmpFQmlxMlpneHBoRFllYXdEOEdjdE5hc25ocEdJZWZGNldjZ3hsZ0hCWVAtalZR?oc=5",
+      "fonte": "BNT - Boca no Trombone",
+      "publicado_em": "2026-11-28T10:20:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Tragédia e cenário de guerra: motorista morre e carretas ficam destruídas após acidente na BR-116 - Hoje em Dia",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMmExMUdtbGExcFFqSzA2S2xxMzgtRjFLeVh0R3RRQ0lVVmktVzM3aEdWeEhDRldPLUt4VXFzVnYxSFR2LUlaOUJCczVxQUhLVVRnZjJDVlBDcURWVGdydlZqSzloQUgwSVJFY0tTd1dSa1JsSXpOd3hCWGpLRkVwWTZ1bXo0LUd1cHVESWFENW15dWlkNU9COXhnQXB3OXFIaHNhVDY0VlhPempoUnNMZDk0WUZEMzBFSmwzXzVieVE1dFpqNGR4Y1FuTTZaeWdFN3BfaEdmc2w?oc=5",
+      "fonte": "Hoje em Dia",
+      "publicado_em": "2026-11-28T10:09:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
