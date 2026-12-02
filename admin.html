@@ -1,1 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>⚙️ Gerenciar BRs e Rotas | Via Dupla</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="css/styles.css" />
+<style>
+  .admin-wrap { max-width: 920px; margin: 0 auto; padding: 1.2rem; }
+  .admin-topo { display: flex; align-items: center; gap: 0.9rem; margin: 0.4rem 0 1.2rem; }
+  .admin-topo img { height: 44px; }
+  .admin-topo h1 { font-size: 1.25rem; }
+  .admin-topo a { color: var(--amarelo); font-size: 0.85rem; margin-left: auto; }
+  .admin-card {
+    background: var(--painel); border: 1px solid var(--borda);
+    border-radius: 14px; padding: 1.1rem 1.2rem; margin-bottom: 1.1rem;
+  }
+  .admin-card h2 { font-size: 1.02rem; color: var(--amarelo); margin: 0 0 0.25rem; }
+  .admin-card .dica { font-size: 0.84rem; color: var(--texto-suave); margin: 0 0 0.85rem; }
+  .admin-grade { display: grid; grid-template-columns: 1fr 1fr; gap: 0.65rem; }
+  .admin-grade label { font-size: 0.76rem; color: var(--texto-suave); display: block; margin-bottom: 0.22rem; }
+  .admin-grade input {
+    width: 100%; background: var(--painel-2); color: var(--texto);
+    border: 1px solid var(--borda); border-radius: 9px; padding: 0.55rem 0.7rem; font-size: 0.92rem;
+  }
+  .admin-grade input:focus { outline: 2px solid var(--amarelo); border-color: var(--amarelo); }
+  .admin-acoes { display: flex; gap: 0.6rem; margin-top: 0.8rem; flex-wrap: wrap; align-items: center; }
+  .btn-amarelo {
+    background: var(--amarelo); color: var(--preto); font-weight: 800; border: 0;
+    border-radius: 10px; padding: 0.6rem 1.2rem; cursor: pointer; font-size: 0.9rem;
+  }
+  .btn-amarelo:hover { filter: brightness(1.08); }
+  .btn-fantasma {
+    background: transparent; color: var(--texto); border: 1px solid var(--borda);
+    border-radius: 10px; padding: 0.6rem 1.1rem; cursor: pointer; font-size: 0.9rem;
+  }
+  .chips-adicionados { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.8rem; }
+  .chip-add {
+    display: inline-flex; align-items: center; gap: 0.45rem;
+    background: var(--amarelo-suave); border: 1px solid var(--amarelo-borda);
+    color: var(--texto); border-radius: 999px; padding: 0.28rem 0.45rem 0.28rem 0.75rem; font-size: 0.8rem;
+  }
+  .chip-add button {
+    background: var(--amarelo); color: var(--preto); border: 0; border-radius: 999px;
+    width: 1.35rem; height: 1.35rem; font-weight: 800; cursor: pointer; line-height: 1;
+  }
+  .admin-saida {
+    width: 100%; min-height: 150px; margin-top: 0.75rem;
+    background: var(--preto); color: var(--amarelo); border: 1px solid var(--amarelo-borda);
+    border-radius: 10px; padding: 0.75rem; font-family: ui-monospace, monospace; font-size: 0.78rem; resize: vertical;
+  }
+  .estado-carga {
+    font-size: 0.85rem; margin-bottom: 1rem; padding: 0.6rem 0.85rem;
+    border-radius: 10px; border: 1px solid var(--borda); color: var(--texto-suave);
+  }
+  .estado-carga.ok { border-color: var(--amarelo-borda); color: var(--texto); }
+  .estado-carga.erro { border-color: var(--critico); color: var(--critico); }
+  .passos { font-size: 0.9rem; line-height: 1.75; }
+  .passos a { color: var(--amarelo); }
+  .aviso { color: var(--medio); font-size: 0.82rem; }
+  @media (max-width: 640px) { .admin-grade { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="admin-wrap">
 
+  <div class="admin-topo">
+    <img src="assets/logo-viadupla.png" alt="Via Dupla" />
+    <h1>⚙️ Gerenciar BRs e Rotas</h1>
+    <a href="index.html">← voltar ao painel</a>
+  </div>
+
+  <div id="estado-carga" class="estado-carga">Carregando a configuração atual…</div>
+
+  <!-- ============ MY MAPS ============ -->
+  <div class="admin-card">
+    <h2>🗺️ Link do Google My Maps</h2>
+    <p class="dica">No My Maps, abra o mapa de vocês → <b>Compartilhar</b> → <b>Incorporar no meu site</b> → copie o endereço que aparece (ele tem <b>mid=</b> no meio). Cole abaixo.</p>
+    <div class="admin-grade">
+      <div>
+        <label for="mymaps-url">Link do mapa</label>
+        <input id="mymaps-url" placeholder="https://www.google.com/maps/d/embed?mid=..." />
+      </div>
+    </div>
+    <div class="admin-acoes">
+      <button class="btn-amarelo" id="btn-mymaps">Usar este link</button>
+      <span class="aviso" id="mymaps-aviso"></span>
+    </div>
+  </div>
+
+  <!-- ============ RODOVIA ============ -->
+  <div class="admin-card">
+    <h2>🛣️ Adicionar rodovia (BR / PR / SP…)</h2>
+    <p class="dica">A rodovia passa a aparecer em “Eixos Monitorados” e o robô começa a buscar notícias dela automaticamente.</p>
+    <div class="admin-grade">
+      <div>
+        <label for="eixo-id">Código da rodovia</label>
+        <input id="eixo-id" placeholder="BR-290" />
+      </div>
+      <div>
+        <label for="eixo-ops">Operadores / concessionárias (separe com vírgula)</label>
+        <input id="eixo-ops" placeholder="PRF, EPR Sul" />
+      </div>
+      <div style="grid-column: 1 / -1;">
+        <label for="eixo-desc">Descrição (trecho / ligação)</label>
+        <input id="eixo-desc" placeholder="Litoral gaúcho — Porto Alegre ⇄ Osório" />
+      </div>
+    </div>
+    <div class="admin-acoes">
+      <button class="btn-amarelo" id="btn-eixo">＋ Adicionar rodovia</button>
+    </div>
+  </div>
+
+  <!-- ============ ROTA ============ -->
+  <div class="admin-card">
+    <h2>🚚 Adicionar rota da frota</h2>
+    <p class="dica">Aparece em “Rotas da Frota”, com botão de abrir o trajeto no Google Maps.</p>
+    <div class="admin-grade">
+      <div>
+        <label for="rota-nome">Nome da rota</label>
+        <input id="rota-nome" placeholder="Cascavel ⇄ Curitiba" />
+      </div>
+      <div>
+        <label for="rota-corredor">Corredor</label>
+        <input id="rota-corredor" placeholder="BR-277" />
+      </div>
+      <div>
+        <label for="rota-origem">Origem</label>
+        <input id="rota-origem" placeholder="Cascavel/PR" />
+      </div>
+      <div>
+        <label for="rota-destino">Destino</label>
+        <input id="rota-destino" placeholder="Curitiba/PR" />
+      </div>
+      <div style="grid-column: 1 / -1;">
+        <label for="rota-eixos">Eixos do trajeto (separe com vírgula)</label>
+        <input id="rota-eixos" placeholder="BR-277, PR-466" />
+      </div>
+    </div>
+    <div class="admin-acoes">
+      <button class="btn-amarelo" id="btn-rota">＋ Adicionar rota</button>
+    </div>
+  </div>
+
+  <!-- ============ CANAL ============ -->
+  <div class="admin-card">
+    <h2>📡 Adicionar canal oficial</h2>
+    <p class="dica">Aparece em “Fontes de Monitoramento” (ex.: G1, jornais, concessionárias).</p>
+    <div class="admin-grade">
+      <div>
+        <label for="fonte-nome">Nome do canal</label>
+        <input id="fonte-nome" placeholder="G1" />
+      </div>
+      <div>
+        <label for="fonte-tipo">Tipo</label>
+        <input id="fonte-tipo" placeholder="Portal de notícias" />
+      </div>
+      <div>
+        <label for="fonte-jur">Cobertura</label>
+        <input id="fonte-jur" placeholder="Nacional — ocorrências e trânsito" />
+      </div>
+      <div>
+        <label for="fonte-url">Endereço (URL)</label>
+        <input id="fonte-url" placeholder="https://g1.globo.com/" />
+      </div>
+    </div>
+    <div class="admin-acoes">
+      <button class="btn-amarelo" id="btn-fonte">＋ Adicionar canal</button>
+    </div>
+  </div>
+
+  <!-- ============ ADICIONADOS + SAÍDA ============ -->
+  <div class="admin-card">
+    <h2>📦 Itens adicionados nesta sessão</h2>
+    <div class="chips-adicionados" id="chips"><span class="dica">Nada adicionado ainda.</span></div>
+    <h2 style="margin-top: 1.1rem;">📄 Arquivo novo — copie e cole no GitHub</h2>
+    <p class="dica">Este é o conteúdo completo do <b>data/rotas.json</b> com as alterações. O JSON já sai válido — é só substituir o arquivo inteiro.</p>
+    <textarea class="admin-saida" id="saida" readonly></textarea>
+    <div class="admin-acoes">
+      <button class="btn-amarelo" id="btn-copiar">📋 Copiar tudo</button>
+      <button class="btn-fantasma" id="btn-baixar">⬇ Baixar rotas.json</button>
+      <span class="aviso" id="saida-aviso"></span>
+    </div>
+  </div>
+
+  <!-- ============ COMO COLOCAR NO SITE ============ -->
+  <div class="admin-card">
+    <h2>🚀 Como colocar no site (3 passos)</h2>
+    <p class="passos">
+      <b>1.</b> Clique em <b>📋 Copiar tudo</b> acima.<br />
+      <b>2.</b> Abra este link: <a href="https://github.com/aprendiztorrecontrole-tech/rodovias-/edit/main/data/rotas.json" target="_blank" rel="noopener">editar data/rotas.json no GitHub</a> → <b>Ctrl+A</b> → <b>Delete</b> → cole → <b>Commit changes</b>.<br />
+      <b>3.</b> Rode o robô: <a href="https://github.com/aprendiztorrecontrole-tech/rodovias-/actions/workflows/atualiza-dados.yml" target="_blank" rel="noopener">Run workflow</a> → pronto! As mudanças aparecem no site em ~1 minuto.
+    </p>
+    <p class="dica">Dica: a busca de notícias usa as rodovias cadastradas — rodovia nova entra na busca automática sozinha, sem mexer em mais nada.</p>
+  </div>
+
+</div>
+
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+let config = null;
+const adicionados = []; // {tipo, rotulo, remover()}
+
+function mostrarEstado(msg, classe) {
+  const el = $("estado-carga");
+  el.textContent = msg;
+  el.className = "estado-carga " + (classe || "");
+}
+
+function regerarSaida() {
+  if (!config) { $("saida").value = ""; return; }
+  $("saida").value = JSON.stringify(config, null, 2);
+}
+
+function regerarChips() {
+  const caixa = $("chips");
+  if (!adicionados.length) {
+    caixa.innerHTML = '<span class="dica">Nada adicionado ainda.</span>';
+    return;
+  }
+  caixa.innerHTML = "";
+  adicionados.forEach((item, idx) => {
+    const span = document.createElement("span");
+    span.className = "chip-add";
+    span.innerHTML = `${item.tipo}: <b>${item.rotulo}</b> `;
+    const btn = document.createElement("button");
+    btn.textContent = "✕";
+    btn.title = "Remover";
+    btn.addEventListener("click", () => {
+      item.remover();
+      adicionados.splice(idx, 1);
+      regerarChips();
+      regerarSaida();
+    });
+    span.appendChild(btn);
+    caixa.appendChild(span);
+  });
+}
+
+function exigir(campo, nome) {
+  const v = campo.value.trim();
+  if (!v) { campo.focus(); alert("Preencha: " + nome); return null; }
+  return v;
+}
+
+async function carregarConfig() {
+  try {
+    const resp = await fetch("data/rotas.json?t=" + Date.now(), { cache: "no-store" });
+    if (!resp.ok) throw new Error("HTTP " + resp.status);
+    config = await resp.json();
+    mostrarEstado(
+      `✔ Configuração atual carregada — ${config.eixos?.length ?? 0} rodovias · ` +
+      `${config.rotas?.length ?? 0} rotas · ${config.fontes?.length ?? 0} canais`,
+      "ok"
+    );
+    if (config.my_maps) $("mymaps-url").value = config.my_maps;
+    regerarSaida();
+  } catch (erro) {
+    mostrarEstado(
+      "⚠ Não consegui carregar o data/rotas.json. Abra esta página pelo site publicado " +
+      "(aprendiztorrecontrole-tech.github.io/rodovias-/admin.html). Detalhe: " + erro.message,
+      "erro"
+    );
+  }
+}
+
+$("btn-mymaps").addEventListener("click", () => {
+  if (!config) return alert("A configuração ainda não carregou.");
+  const url = $("mymaps-url").value.trim();
+  const aviso = $("mymaps-aviso");
+  if (!url) { aviso.textContent = "Cole o link do mapa."; return; }
+  if (!url.includes("google.com/maps")) { aviso.textContent = "Esse link não parece do Google Maps."; return; }
+  if (!url.includes("mid=")) {
+    aviso.textContent = "⚠ Esse link não é de um mapa específico. Abra o mapa de vocês → Compartilhar → Incorporar (o link tem mid=).";
+    return;
+  }
+  config.my_maps = url;
+  aviso.textContent = "✔ Link salvo na configuração!";
+  regerarSaida();
+});
+
+$("btn-eixo").addEventListener("click", () => {
+  if (!config) return alert("A configuração ainda não carregou.");
+  const id = exigir($("eixo-id"), "código da rodovia") || "";
+  if (!id) return;
+  const codigo = id.toUpperCase().replace(/\s+/g, "");
+  if (!/^(BR|PR|SP|SC|RS|MG)-\d{3}$/.test(codigo)) {
+    alert("Use o formato BR-290, PR-151, SP-330…");
+    return;
+  }
+  const item = {
+    id: codigo,
+    nome: codigo,
+    descricao: $("eixo-desc").value.trim() || codigo,
+    operadores: $("eixo-ops").value.split(",").map((s) => s.trim()).filter(Boolean),
+  };
+  config.eixos.push(item);
+  adicionados.push({ tipo: "rodovia", rotulo: codigo, remover: () => {
+    config.eixos = config.eixos.filter((e) => e.id !== codigo);
+  }});
+  ["eixo-id", "eixo-desc", "eixo-ops"].forEach((i) => ($(i).value = ""));
+  regerarChips();
+  regerarSaida();
+});
+
+$("btn-rota").addEventListener("click", () => {
+  if (!config) return alert("A configuração ainda não carregou.");
+  const nome = exigir($("rota-nome"), "nome da rota");
+  const origem = exigir($("rota-origem"), "origem");
+  const destino = exigir($("rota-destino"), "destino");
+  if (!nome || !origem || !destino) return;
+  const item = {
+    nome,
+    origem,
+    destino,
+    corredor: $("rota-corredor").value.trim(),
+    eixos: $("rota-eixos").value.split(",").map((s) => s.trim().toUpperCase()).filter(Boolean),
+  };
+  config.rotas.push(item);
+  adicionados.push({ tipo: "rota", rotulo: nome, remover: () => {
+    config.rotas = config.rotas.filter((r) => r !== item);
+  }});
+  ["rota-nome", "rota-origem", "rota-destino", "rota-corredor", "rota-eixos"].forEach((i) => ($(i).value = ""));
+  regerarChips();
+  regerarSaida();
+});
+
+$("btn-fonte").addEventListener("click", () => {
+  if (!config) return alert("A configuração ainda não carregou.");
+  const nome = exigir($("fonte-nome"), "nome do canal");
+  const url = exigir($("fonte-url"), "endereço (URL)");
+  if (!nome || !url) return;
+  const item = {
+    nome,
+    tipo: $("fonte-tipo").value.trim() || "Portal de notícias",
+    jurisdicao: $("fonte-jur").value.trim() || "Nacional",
+    url: url.startsWith("http") ? url : "https://" + url,
+  };
+  config.fontes.push(item);
+  adicionados.push({ tipo: "canal", rotulo: nome, remover: () => {
+    config.fontes = config.fontes.filter((f) => f !== item);
+  }});
+  ["fonte-nome", "fonte-tipo", "fonte-jur", "fonte-url"].forEach((i) => ($(i).value = ""));
+  regerarChips();
+  regerarSaida();
+});
+
+$("btn-copiar").addEventListener("click", async () => {
+  const texto = $("saida").value;
+  if (!texto) { $("saida-aviso").textContent = "Nada para copiar ainda."; return; }
+  try {
+    await navigator.clipboard.writeText(texto);
+    $("saida-aviso").textContent = "✔ Copiado! Agora é só colar no GitHub.";
+  } catch {
+    $("saida").select();
+    document.execCommand("copy");
+    $("saida-aviso").textContent = "✔ Copiado!";
+  }
+});
+
+$("btn-baixar").addEventListener("click", () => {
+  const texto = $("saida").value;
+  if (!texto) return;
+  const blob = new Blob([texto], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "rotas.json";
+  a.click();
+  URL.revokeObjectURL(a.href);
+});
+
+carregarConfig();
+</script>
+</body>
+</html>
