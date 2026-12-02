@@ -57,7 +57,7 @@
     <section class="kpis" id="kpis">
       <div class="kpi">
         <span class="kpi-valor" id="kpi-total">–</span>
-        <span class="kpi-label">Ocorrências monitoradas (5 dias)</span>
+        <span class="kpi-label">Ocorrências monitoradas (24 h)</span>
       </div>
       <div class="kpi kpi-critico">
         <span class="kpi-valor" id="kpi-criticas">–</span>
@@ -91,7 +91,7 @@
             <button class="filtro filtro-medio" data-filtro="medio">Médio</button>
           </div>
         </div>
-                <div class="filtro-eixo-ativo" id="filtro-eixo-ativo" hidden></div>
+        <div class="filtro-eixo-ativo" id="filtro-eixo-ativo" hidden></div>
         <div class="feed" id="feed">
           <div class="carregando">Carregando ocorrências…</div>
         </div>
@@ -127,6 +127,15 @@
       <div class="rotas-lista" id="rotas-lista"></div>
     </section>
 
+    <!-- ===================== MY MAPS ===================== -->
+    <section class="painel" id="mapas" hidden>
+      <div class="painel-cabecalho">
+        <h2>🗺️ Mapas da Frota</h2>
+        <span class="mini-legenda">rotas prontas para o GPS · Google My Maps</span>
+      </div>
+      <div id="my-maps-area"></div>
+    </section>
+
     <!-- ===================== FONTES ===================== -->
     <section class="painel">
       <div class="painel-cabecalho">
@@ -157,9 +166,9 @@
         <div class="redes" id="rodape-redes"></div>
       </div>
     </div>
-    <div class="rodape-base">© <span id="ano"></span> Via Dupla Transportes Rodoviários LTDA · Segurança em Primeiro Lugar</div>
+    <div class="rodape-base">© <span id="ano"></span> Via Dupla Transportes Rodoviários LTDA · Segurança em Primeiro Lugar · <a href="admin.html">⚙️ Gerenciar BRs e rotas</a></div>
   </footer>
 
-      <script src="js/app.js?v=2"></script>
+  <script src="js/app.js?v=3"></script>
 </body>
 </html>
