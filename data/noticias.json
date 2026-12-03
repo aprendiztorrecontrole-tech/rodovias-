@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-03T00:56:23.165302-03:00",
+  "atualizado_em": "2026-12-03T03:12:20.355708-03:00",
   "estatisticas": {
     "critico": 50,
     "alto": 9,
     "medio": 6,
-    "baixo": 17
+    "baixo": 18
   },
   "itens": [
     {
       "titulo": "BR 101 terá interdição total nesta quarta (2) e quinta-feira (3) em Fundão - A Gazeta",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
       "fonte": "A Gazeta",
-      "publicado_em": "2026-12-03T00:25:19-03:00",
+      "publicado_em": "2026-12-03T02:30:12-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -110,7 +110,7 @@
       "titulo": "Engavetamento na Rodovia Anhanguera deixa motorista ferido e provoca congestionamento em Jundiaí - TVS+ SBT",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSjZpTFVxT3ZVU2hibVVnalN4NV9QQXNhNFZVaTRtZHcyVXZxUGlLRVhRanpkeDJUamZKT0JVQ0JVUG0tSE1MMUptYzNXbFhkOEdwUmVRdklSdVU5NGpsUHVmYUlndVVvWVJqSXFwQkFfRk0zV1FORkZHQmV0MENONHY5SHpDYWgyRWtXamcwalJ4UDl6VkFzNnlUbGFWSEI3VUk1YmhKd1NyRVpZVXFIbVB1U0JMWUNBWXFfcmNKbURaZw?oc=5",
       "fonte": "TVS+ SBT",
-      "publicado_em": "2026-12-02T20:43:00-03:00",
+      "publicado_em": "2026-12-02T20:45:22-03:00",
       "resumo": "",
       "severidade": "medio",
       "eixos": [
@@ -316,6 +316,17 @@
       ]
     },
     {
+      "titulo": "Acidente entre carretas provoca explosão e interdita BR-116 em MG - G1",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdjdjMVEwYk1saGxEdkQ4dVpxMWVYZHRJMzVTdmsxeXhiMWJmR2ljYmgxMS1OQnFFU2JMbnlKb0NrdzBRa1Awb3ZkeWxZV1RITEJWMXZVRS04MmUyTFFsQ090dzU1bVQ4ZXBNN1BrQU1uTWZXZ0RiNmpweUs2NDhmN0ttQnJXVmZSS3RzRXZacnBnQ1ZKWnk4b2U4a2k0WEExeFpPdmRLZ0VkOU5iZTRBeXdmVUh2TWFaODVKeDVtOGFvVkpsZXppZUw2TmlTOUnSAc8BQVVfeXFMT3Y3YzFRMGJNbGhsRHZEOHVacTFlWGR0STM1U3ZrMXl4YjFiZkdpY2JoMTEtTkJxRVNiTG55Sm9Da3cwUWtQMG92ZHlsWVdUSExCVjF2VUUtODJlMkxRbENPdHc1NW1UOGVwTTdQa0FNbk1mV2dEYjZqcHlLNjQ4ZjdLbUJyV1ZmUkt0c0V2WnJwZ0NWSlp5OG9lOGtpNFhBMXhaT3ZkS2dFZDlOYmU0QXl3ZlVIdk1hWjg1Sng1bThhb1ZKbGV6aWVMNk5pUzlJ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-02T16:54:36-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Operação bate-choco e incêndio em caminhão causam lentidão na BR-277, na região da Serra do Mar - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNDVKSW9ZWUtYb3JNMGNGbXVORVFtRVJQLWotVXcwZDRpQVNzRkhuQWR1VXFrYXlPUnBvNzdJTGRaNzNrcktwRlZ4czJuWFNrWDM0MkZ3VTNBamRkVVV4NS1FVjY0RUdERmxJMWR5NkxrcnU0TTBaci1DcWkwRFV0MncxajV1X1g1cDhjV25ZWE1ZTEVFZnQweEJ1WjVaVFVIdk93TWs5dFJzYThYY1lJajlwSURucm5yNjhJOVpscU1XOHByTGVmejFwQQ?oc=5",
       "fonte": "CBN Curitiba",
@@ -346,6 +357,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Gaúchas que morreram em acidente com dois ônibus na BR-153 em SC faziam excursão para assistir circo - NSC Total",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS2d0R1pXb2QxV3M1aWpOS1lpVllQNEdKNU5MNVQ2RDJHT3N1Qzk4bzJPYUFOQVhkNFhsWWd5ZTMwbktlem9UQjFNeTUzYzZIaWxyNkliU0QwOTVheFFRN19LTzR0RksyUVo4M0xoQUkxb3E4aEZTNFVESHdMRzJfTzVyQmtHTWQ3SV9TcWk1VWY0d0RWTGtneVpCVkRFalJ5aERmZVNFUkdhRXhTM0dtQkhRcFNXUkI0bC1tYUhlVzZHM3hlSXNxY0paOVVaM1I5YjIw?oc=5",
+      "fonte": "NSC Total",
+      "publicado_em": "2026-12-02T15:55:05-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -423,6 +445,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motorista fica ferido após Chevrolet Tracker capotar na PR-151 - Mídia Sudoeste",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLTVlSEg1T3gya1pNcEVUOFVmalFKSmNzelJDLXFodG1EVnZiZkpLdXItb2ZJYm04bE1uOE82RDhXLWdfZDlFQjIxV3dzUmZQQ25vcU9zakpZMXBnRmU2cG9hV29YaUdhaGlXWWQ2RzRzbUlwQm9uMnAxc3dCU1FWSlJFUlpZN3JLekZmSVVzejRHc0h0T0VZQW04RTgwV2NLcjV3?oc=5",
+      "fonte": "Mídia Sudoeste",
+      "publicado_em": "2026-12-02T14:45:06-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -533,17 +566,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente entre dois ônibus na BR-153 deixa três mortos e 15 feridos em SC - Grupo Pilau",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb1dISjhWMllQZDRtZEM1UnZNY1BMWHR4TGdScmRTMGxzSVpXd3B3bDVFVXZfX2VVTFMwT2VsSzVpeEliN0kxalVwLTdyMEFvVGRHWW43ZmhpZWJ6Rl9qN1ZGOFV5M0cwWkxiem9raU1uTF9MbWsyTGxRWjVtWEg5RDY4bEg1RUJxR1ZiWnpnRVZONy1EWDZQdEdodnhWTlZnLUpqdlVsVFc3dFVaeXV5VTYxMHhhcHhQbzE0?oc=5",
-      "fonte": "Grupo Pilau",
-      "publicado_em": "2026-12-02T13:20:55-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -849,17 +871,6 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRmZ6Z0RuczBfbVBKZXBSeXNJaXI2RFlCOEJqMVZwVU1uMmU5Nkh6dWlEZEpDODBwY3ZoU0NCQ0tXTk9venJwM1FWNG5HdzZHUFpJWC1uUkxtamozYmJjU0VNdGFqdk1uOXRIbEgwSnVHeUdtZm1VMUpNdFhyY3FtUXo3LTI2ZUhmUW5TMjdvN0EyWnotbWtPQXY3THNkOUl0cjlkRTVOTDAteDdvd3lkdQ?oc=5",
       "fonte": "Oeste Mais",
       "publicado_em": "2026-12-02T07:23:12-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Dois ônibus colidem e três pessoas morrem em grave acidente na BR-153 em SC - NSC Total",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUHBCWG5qOEd1MTFkakhfVTFicmZqYnFscGdsRktOU0ZXeWJyVUpBeWpNNGZicm5OUFpEWGhLc0xFbWtQOHhpcGVRMUR4ZDJCZ3E0SEs2bUdINjJkMi05QWJZV05lajhuSGRwMnNlc0dYdWk1MXZiMURUMGphakx0T1ZEbk9zemhibDZ2QkwzRHhuSkZ1SnVLck1Sc2wzajlBM3I0LU9NZGw3ZVJnVHYwLW9R?oc=5",
-      "fonte": "NSC Total",
-      "publicado_em": "2026-12-02T07:18:14-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
