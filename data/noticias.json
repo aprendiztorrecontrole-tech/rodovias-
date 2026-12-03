@@ -1,12 +1,112 @@
 {
-  "atualizado_em": "2026-12-03T16:59:40.390100-03:00",
+  "atualizado_em": "2026-12-03T18:54:06.070468-03:00",
   "estatisticas": {
-    "critico": 41,
-    "alto": 17,
-    "medio": 5,
+    "critico": 40,
+    "alto": 18,
+    "medio": 4,
     "baixo": 11
   },
   "itens": [
+    {
+      "titulo": "PR-423 tem desvio provisório em Campo Largo até 26 de fevereiro de 2027 por causa da duplicação - União Metropolitana Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHhwNTFqWDBKUHZiNVVwa2g1a3dtUGNhblN6Y2tyYk5DTXF4WDF1SGpCVmFkZUhFQVhsZ2NuSlhWUjlLNjhmc3QwTVpObzJKbTJueHNYTmlzY0N2Mk5ZaUZCWkpueXlDRGlrUXQyamFVV0JiVTZfWWtSZFA1RjdPZUhQZ05WLUpGNFJNNFctOHkxQ1lsTEpkU1UtZ1FxOTQxUjZWMHhVT2RadUZIQklNdjNXVU5KM0ZCUGcwTk0tUkFfZnhWam1KOGtB?oc=5",
+      "fonte": "União Metropolitana Curitiba",
+      "publicado_em": "2026-12-03T18:02:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-423"
+      ]
+    },
+    {
+      "titulo": "Pirassununga (SP): trabalhador morre após desabamento na Anhanguera; entenda o caso - Diário do Estado",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdTNOWnlSblJHdjB0S3RJYlJIMjlsVFBIR2VvYTVJb0xVMm05dV9NSTVNNFNlbE9HelhfRTdRZEJVWnRPaHpNZ2d4SzZBQW9Nc0tkTmhGOW5Pa2lIV1RubUVYel9rbFJYeUxiN3hwVVpRcGtmVmpfXzZaTDk1b0lvY1paQ0NXekFoVk9yMmhOTGl6bnNTcDhaTDdOZTF0TjhCX0JEdG45R1ktM0lkTF9DajVR?oc=5",
+      "fonte": "Diário do Estado",
+      "publicado_em": "2026-12-03T18:00:27-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
+      "titulo": "Motoristas enfrentam 41 km de filas na BR-376 e BR-116 após vazamento de diesel; veja os pontos de lentidão - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRG82UE5kSGVPcWtya2JtNnN6WjRoOUFITV9KOV9BMFo4WWpvYUltNjJTYWY0V0dWWXR1ek9aQXAtRmNuUUVmcW1TMk9zQ0NMcW5weDBjeUZLcUtNblFUTUlxZ1hmM09INkktUGdJd2F5VzNyS2RoQ2x0cHNTanRTR3o1dGhfSDBsaGRKcGR3bnQ5dk1C0gGaAUFVX3lxTE1fMnh0enB3cWtMdk9Va3pUVXE1THdrbTdfajdobU92STJmM3cweTljUS0tZzg3U295M01BY3RlQ2Y1ZkJVME5feHZ2UzhXQnI3THlEV3dWRGtrOEZlcDRkaEdCdEpmRW1DQ2FGRXdfRFVqeXBGcE1kM1RTemc0VW0zQ0pCeXNrbVJFMy1ONkdOc2QxQjV6T3JSNVE?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-03T17:43:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376",
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Motorista morto em colisão entre ônibus na BR-153 recebe homenagens nas redes sociais - Oeste Mais",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT3B0RTlDTzZXX3JaenhJRXJTazZyaFA0aTZWOEM2Q1dCaXFMakJQVzRnT0FJUUZhUGhrdVdJWHhBQThFYTR6UmdJWW5vQ1htaV9lamM5ZVJhdE5KZjR2NzA4SEV4SUs2XzN4UXdJTXdsUkJjay10SzhSR3F1ejhVV2tIR2VIQkhsRW9KeDhxODZoZ21QTGVZZ3htaFhseDJFYktqSjVNUFB5WU9aU1luVk10SzdIbnlia1pkTS1BcVFXcDd1eDN6VWV3VHc?oc=5",
+      "fonte": "Oeste Mais",
+      "publicado_em": "2026-12-03T17:31:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Idoso de 89 anos morre atropelado por caminhão na BR-376 em Mandaguaçu - Portal Nova Santa Rosa",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYzd5MzBKUnozLTBnMno0RkRIcnRTOU9QWUtpYTU1bnIzbXNZY0JUQ1dqNkJYMlpjNW5IcjhhS1hzdTh5TGdVandveTVHN0Q5VDFVWmt5SVJzZ0tqYWk5VnR6ZHF0VkZUeDNyUUZOeVZZa2NmWHpsaEFMYXRpQ1drXzJGZHZDUmNFZkM3T0FKUkNDdW42bVhJVFVTb3NHbmxpNllvTlVBYUoyQmg2VXdVbjV4MA?oc=5",
+      "fonte": "Portal Nova Santa Rosa",
+      "publicado_em": "2026-12-03T17:28:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Rodovias que cortam Grande Curitiba têm 41 km de congestionamento após acidente na BR-376 - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZzJ4UXpUNU1DTGVPM0NWaENuR1ZJVWtvVXRsX1BQRWR0RFg0N1FkYkZMRDlQc2huQnBPSHd3aTYwUGpwbzlpQmtVSGp3eUkySjRLeWhtMzZaQ0FJMXg5a0g0ZFdLeThtQ3ROYlJzcUVOVTN0a1ZjaEhxZmtEUHpNT21LdDZwazM4YXlvc3RmZzhBQUg2WmhmYmxPblBJQ0xXVVRmU2NiZ1RzbjZhYW5Fc1dSaXA?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-03T17:23:41-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Vazamento de combustível de caminhão provoca bloqueio e congestionamento na BR-376 - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQckRPQzBrRzRFaE9iOE9NS0pWSXBkVEE3d3g5a1hSZGFHZGFKb0N4SjAtdEhNVV85V0Z2OGRSSXdkSjdnTHpTRDJ2WWIxQUp2MElkTGRkZHlVNUxsTkZXbTlQN082VUY4Vm5JNGFVRHlSa1N6UWxPNUdYT0xTTGhkQXZEVXg2a1ZSczdnVDRsZVNaWUFOVl9jUzJJZXAyLXJES1pfcWR2OHdEZV81UTlMY2ZDeko?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2026-12-03T17:14:45-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Ciclista morre após batida violenta e acidente provoca lentidão na BR-101 em SC - ND Mais",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BR1BUb2MwWHdLb1E5RlZNYjRMeDJCTWNDSHNLYUFmdlpreUdNWjVjVXVXRDROMFlkTW5RdGZDY2pSVDZRaHRqSEVEck5iZEdwQ0xhcFM4bXRIMzRxVkktS21tOFZocmJiYkM4ZXljbGpCc0E0SGlScmxxLUQ3dw?oc=5",
+      "fonte": "ND Mais",
+      "publicado_em": "2026-12-03T17:13:30-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
+      "titulo": "Idoso de 89 anos morre atropelado por caminhão na BR-376, em Mandaguaçu no PR - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWJOdkR1d0xuZmhZUkJWamcwYlIybFFIUXItZHVzVENvOEVMVk9yek95ZTYxdUlxd05meTV5RVhzUWxZTzluV2tnLTdQSkFyOFRsdGd1dnQ3UEJKeEJGLVgtV2xSMzluaEZMdklMZEcwWEdlSnV1QjBqWWZUQ19DUHIyYU9BR0QwV2VzQlhKcl9EaXhhZllra25tbXJsTjZGMDhOOXRqdGVNLWRsamxpanpn0gG6AUFVX3lxTE91YzdIUmFBUDJMMFVHUkc3TDROZ0dObm45NGlfbTduTnBYb2RPcWI2MDF0SUZVTnFFcFcta0FTT04xZmNjRDFDVVdxSjJ1ZUJsdG1GNERtRFNhdXp3WTlNNDkzLUVPNWp3SkwtS3pmOE9zNFNxQnNXSGg0NzNHTGN0QXdIOEZ5NVAzdEp6Zkx5QTdUZDFhY1MwcEhyZ0hlNDdBSmJyX3lSSE1NRm1nRDFoWGJNc25JQmV5UQ?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-03T16:38:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Idoso de 89 anos morre após ser atropelado por caminhão na BR-376, em Mandaguaçu - Portal da Cidade - Paranavaí / PR",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTjNWb29IR0RLczlXckpyMFNtQkg2ak9oX2M3ZzhYUnlmd0w4VXBiYjAxTkxpSTdEZjd1WjRyVmRZOTRtVFZ4M09ldXZtVFFoRENKSGtRc1RhZkJ0OEZZWldUczFseTJPaFNUX3VDdGVNcGlzTDZJZ3p6R2k2VFNTR05oMXFYcG9mU09KdUgteGpSTVU0Z2JXMnpVT3BybWJ3MWRXNVF5RWVwc2JmYXp3dG80a0VJem54cGthWTVzMXgxd2hrdTByTXZvaDZISDhHYjg0?oc=5",
@@ -20,7 +120,7 @@
     },
     {
       "titulo": "Duas pessoas morrem em acidente envolvendo dois caminhões na BR-116 - Patos em Destaque",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45cXljb09CSEpMa3Z0NmRzcXVSd0I1T3VqbGF4bDY1UVRGaF9TOXBtVy0yTk5tTTc4OGVXYWF0Z2doTDc0alNXRzZ0ZGJiUDRRbGJjSS1iZVpKOFVRbXhzYldjRQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rUURYT3JDZHJOOWNLZGc5MHVrd0M0ODRlSXNRc0psR2M5OWxBSUdhbGFNYy1xZVhyc3AwSzQxUkFfQjkzWFRaelhXRy1zNFJMdHVtRzE3dVJ2LXRINkJ2aHhFbFpxWUtj?oc=5",
       "fonte": "Patos em Destaque",
       "publicado_em": "2026-12-03T16:29:00-03:00",
       "resumo": "",
@@ -41,39 +141,6 @@
       ]
     },
     {
-      "titulo": "Ciclista morre após batida violenta e acidente provoca lentidão na BR-101 em SC - ND Mais",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BR1BUb2MwWHdLb1E5RlZNYjRMeDJCTWNDSHNLYUFmdlpreUdNWjVjVXVXRDROMFlkTW5RdGZDY2pSVDZRaHRqSEVEck5iZEdwQ0xhcFM4bXRIMzRxVkktS21tOFZocmJiYkM4ZXljbGpCc0E0SGlScmxxLUQ3dw?oc=5",
-      "fonte": "ND Mais",
-      "publicado_em": "2026-12-03T16:13:01-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
-      "titulo": "IDOSO DE 89 ANOS MORRE ATROPELADO POR VEÍCULO DE CARGA NA BR-376 - Canal 38",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1lyZmFHemg0ejFGcWEySWtHLXRFLVB2OUUtS0RLQ09wdkRUUHgtMUtyVmxqaTlsSmgzSUFnamlSRjhUTUFWVHBCRU8yamZoQjVoOTllODNFYUlHcmRrclRSeHBWYnQ5akpBQkU1Z2s1eG5palJsR2RkOHBFd0hpUHRqSXRUa2xSLVo3c2Q1WTBhZw?oc=5",
-      "fonte": "Canal 38",
-      "publicado_em": "2026-12-03T15:58:40-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Idoso de 89 anos morre após ser atropelado por veículo de carga na BR-376 - Mídia Sudoeste",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV3BHRTNZa1g2U012OWhfLUkxZmdlZjdyeW12VkZPaHF1VUZNa0hUUTh0bW9UTWtpaHJOd1NxS3llMGRlZEIwNHZWaVNmSjV4eWNPMjNJZ1RXb3d4U2RRdHFVMm5jQzNrZHRKeHBma201aDFwVzF3bWRRMkVrV2R0Wjd6d1JSVTRfbWtseFNmXzluclNSb0pKSnRxdW1naWlWTnN6SV9pVU1aa1FyVUxlcVlR?oc=5",
-      "fonte": "Mídia Sudoeste",
-      "publicado_em": "2026-12-03T15:56:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Idoso de 89 anos morre após ser atropelado por caminhão na BR-376 em Mandaguaçu - SOT",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEhYQ2tfYk53cnVIV01Cd1BFYTZZb1A4dTRYMkZCZUh0Z2RYdHpfT3pCY0k2TEFQSDJ6LXhrN1lXaEVfMEZYOGd6VTVOZ3Z0bEJHY2hqOUQwSlEtOWlabHNqM1ZhTmNDXzVFNjVYOWM4VEZZckFCRy1LdHprMklqdHNhOXBtT0E3YUxYWlE0RjJhQWhHRloxZDZJdWdrOENmMEUyMTU1YnBmVjFKWmdoUFB3?oc=5",
       "fonte": "SOT",
@@ -82,6 +149,28 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Içamento de ponte na BR-153 é remarcado para sexta-feira e suspende interdição em Santo Antônio da Platina - Tá No Site",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNUhNWUcwLXNnODJhQ293Yms4cEFzSTAyVWU0cFJPaUJTc1FVSjAwaW10SlZRdTJQOXNwek91VHhDSGRaX0ZpZnRmNzFWanlyek5zeldvZmlMRE9kUVVPRW5VS1M5MXhuSk9zQzBTbUItZnE0bUZZMGRZVkY0WjVnYktlRDYwMElFSTZDWmlYRDg4MVJpOXNMV1d4R2JvWGY3a1VBN0s4ME1paldNcTZRQzNTdjV3Y1ZQN0hOc0gteDQ1a1JHZzcxRTVlak53b0VqY3U4YjlJZ2pJNGFjM1VMcXJUNW1Vdlk?oc=5",
+      "fonte": "Tá No Site",
+      "publicado_em": "2026-12-03T15:50:21-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro e dois caminhões deixa motorista ferido na BR-381, em Minas Gerais - Patos em Destaque",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJcVFpVmxreXJCUTZFazlqelV1dDJMd3VKMEJiRTVROUZHa3hnR04wazlDbHNNQnk5X2ZQSVpDeVFVQ0MtVmtfMEZTR3R2RGlhY040YVFrcGZNb3FTdjZrREZvaw?oc=5",
+      "fonte": "Patos em Destaque",
+      "publicado_em": "2026-12-03T15:47:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -99,7 +188,7 @@
       "titulo": "Quem era o motorista que morreu em acidente entre ônibus na BR-153 - Oeste Mais",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLVE4MERyY1ROM1dBQmFwZU1NUHBrRGpjY1hlRTdMU25VY2czV2MzTkRVLTAwOTZFai1VUjZzSk9SZ3U2cENwUjdyMElnazkzaTlzWG1TeWJOSEFHeHUtd3BXVG9MQkFPR1NlUzE3S0ZhUkFVQXBBc1hmeEJpZFBkd1B6Y3M3XzNtQWtra3JpTUF4bVEyME55MXZZRGlKUWN2QTA1SWZsZ2h4b3B4UHVqWGJ0MA?oc=5",
       "fonte": "Oeste Mais",
-      "publicado_em": "2026-12-03T14:48:45-03:00",
+      "publicado_em": "2026-12-03T14:53:56-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -151,10 +240,10 @@
       ]
     },
     {
-      "titulo": "Acidente entre carreta e dois carros deixa cinco mortos na Rodovia Dutra, em São Paulo - Surgiu",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2cyaDdFa0piWjAyWFJDTWhyNjktZTdWMm15WkZkZF9qbGYzTVZZT3lNbjN0d3ltSE9WcFZQRGpfQU9FYnB6UExwZzhqb3U1VU5VSUVyZVNLVTlySlFTM2R6RDZxXzlhaHRvNk91TngzRUhPdU96SWgybkpXUDZqOFNDOTVUUm9wTEE3SnhkMTFIcktwRUdTN1RUOHNrTS0teWNmQnJPNktUQ2JRWHVjNkZyc3VvaDdzUTF3?oc=5",
-      "fonte": "Surgiu",
-      "publicado_em": "2026-12-03T13:07:00-03:00",
+      "titulo": "Duas pessoas morrem em acidente na BR-116 - G1",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdVVkM3VfVGM0a1dmZjJHMmxIWnM2R3FTdzVaOUpGU3VLRmpKWGVuc1FLMHNLei1JYWZaT3lheEZTMXZrdGpVV0loSC1uc2tsODQ3X0FuMFRsOGNSSVljdl9IQzVLT3dxd3k2NU04RGtGSkhINzJnZ2FjRzZNcXo0ZzN1R2xVSlJjdVUtR29Lem56Y3lOcFVrTlR1SzJMLWpBZEdKRzZR0gG0AUFVX3lxTE90cnZNdjltb1paVTZGdGdNSWNEY2Y1dWZKa0tlREItTDJPMzlhM1Y3NFBtNnRhZF9MZ1pISTJiMm11VDhaZ09CUXJxdmtRdFF5SUR5SDQzYXRyMFZLRDVOYWpEM0V4ZU9pVGxBeHdTVzBWYmU3U2tPX2VuSTVPbnFEeUpUMHBsTU5nNXJFZ0E4SlNvZGNRdTllQVpFM0lYeTVkWXNFY0hRVXRNX3lTUkxLeXFMVQ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-03T13:05:09-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -206,14 +295,14 @@
       ]
     },
     {
-      "titulo": "Motorista fica preso às ferragens em acidente na BR-116 - G1",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOGItWm1lOEl1dTlDZGhNeE9keEF1T1VjWmZZUFI3VzBxU2pWdjh1MGJQVVFLNWFiaVp3bHUwYTlRWUJ0X2ZzTGFsMDVMWFdCajhvb3RzM3Q5YTdXZWlDTlNXWmN5VVpCVjFtaXQtU3dpRlZKbUFjS3NIOGhialJ5eDFXSlpIc3ZTMkktZ2JjMUlzc1JraDhxVV9vVUlWZG1WdG9VVV9VTnJkalhvTU5lc3NXUkszSldJUTRSemUwakRtblpnVERJZ2xn0gHYAUFVX3lxTE1aa3pOU0toTnNFSkNJRWgxT3dSejB4c0JHelhOUmNtYUlSb2tBVURvQzhkejZocjAxeDN0RDlJeVlNOTgzSm4tYXI0ZVY3aGpGNlM5cHhXc3BseG4wUkZ5LTZ0WEljUHZTbmNkUjVzV3dMaXdBM2dRMVhnajlZazFqYnpEa21UUTV2Z1BYck56RHNraTJ5a3NSVEhTS2tVZ2ZHX2NsSTgtdkx6dzh3OGtzbHI3YTNTLU1LQV9JX1VSem5ldVR3S1Q4UFVqd1ZoZ0M3bjhTNEJ5Qg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-03T12:11:53-03:00",
+      "titulo": "Idoso de 89 anos morre atropelado por caminhão na BR-376, no Paraná - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQnBxQkxOTWJRR3AyNmlNOERsM0p3TGFtWEwwbUZOdW1hMW5RUmZld0dUQTdkR2ZJUnBPU1lhTXFWenNxSkxwZTRJN05vcE02YjNwa0ptd3l3TV8zY1FfWTFWcnFMRzh0VGJNS21vUUVscWJadGRFY09MZzBVSjJldVQzTG5MenYydkFPZ2xJUWd6ZHB3NGxrdm03S1drTU9kcVF3?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-03T12:49:36-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
-        "BR-116"
+        "BR-376"
       ]
     },
     {
@@ -328,17 +417,6 @@
       ]
     },
     {
-      "titulo": "Carro capota na BR-376 em Apucarana após atropelar cachorro - Nova Era News",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbTIwWlhQNVNPWU1Ud2JpNmp3Rm1ldE5BNlN4MDZkTURtenJ6MDlPd3dxRFRsaXJaQ3V1ZExsSUEyTmxUSk5ZN2FHMEU5Z09rSG9zR2MxT1dXajFya1dNeWVPUFVWS0lOSW9kUzZUcVhGOU9IUjIyblk4aXRWR2p2SlpMcUdiRERwWU5ydENpcTc?oc=5",
-      "fonte": "Nova Era News",
-      "publicado_em": "2026-12-03T10:14:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Vídeo: carro fica destruído após bater em dois caminhões na BR-381 - BHAZ",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZzZIUTdzYXdBVDhNOUpSZ0JNdG1YWnNLWk8tMTktS1RtM2hYajNidDE5REdzVHJzOVJFdzhBVVNhcWdxNmNlR1pyb0wyLWhBWmdWR2VDSEs0eDFmclVoZjBZUEFNS1o4dnhzdUxXZ1U4UmIwcG1COWFob2JOckdVQmY2UFd2d3dIRzlmZWxuRzRVQ2ZYWHRDSHpPYXpfYmNJ?oc=5",
       "fonte": "BHAZ",
@@ -358,6 +436,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Caminhoneiro invade a contramão na Via Dutra (BR-116) e mata cinco pessoas - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVnRRX3V6RlRYb1FBM1ZUV2s2MzdTRzBBZXNOTzRVTGhYeVBxcjN4bEstSG9tTGp6TWZlV2ZJZVNTQmstbEdBUjBzZzFIbmRQekJJWHhHSmtlNTluaURyMHJ3Wm13dEdaQ050RVBJTHF2VkNVeU9mcURqTkJKNWpDRFFtNDlFNDdhOE05bUpaM2N0cThCZ2pqTnE1WFUzQQ?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-03T09:49:20-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -449,14 +538,14 @@
       ]
     },
     {
-      "titulo": "VÍDEO: acidente entre carro e dois caminhões deixa motorista ferido na BR-381, em Minas - Hoje em Dia",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcmpDWnhweGpuT3k5VFlfTW1JMVpxZFJIeTU4ZWQ4QmhPd240cUpfSk5lQlRldHpNSWRjSDRlRzhlcWFlaGRpbENQbThldllGODgyX2lQckZzMWtWVzlib1NoSTFIalM5aUlLaE5yMGVGY1lGbVVRZ213RVBBSmJnQjg4X3VrV2JnUVpCajRTYmVoV1VWbmFOM3ZpOGw4NnY0d0huMUxER2I4dXZfT1d3LWEycUZLZ3h6dVN4ME12b1JpcnJwcUxiVXFn?oc=5",
-      "fonte": "Hoje em Dia",
-      "publicado_em": "2026-12-03T09:03:00-03:00",
+      "titulo": "Urgente: Colisão frontal seguida de explosão entre carretas mata duas pessoas na rodovia BR-116. Novas informações - Vitória da Conquista Notícias",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVXFWLTdTdmRPSWdJMzlZVDBlaTRKUGRGQUswcjRaeGdEQzlxUFdiZ21pNjJyZGJfdElLbFFZZ3JEWUh6a1Y1eGZHVVA3blR1MUc0WUhnWkhRdFlXczNUZm9waHpISXBsZkw4YWRQaGxqM2xxSExWVV9KVHRucDBRZnBKVElHdE9GRW9iVVB0cVk4LVFTUm56cGRxUUxHVUl2M3hhT09FZ0dUQy0xckNqalRrcVJDWnhIalNpeXVwdU1pR1I1cVY4V0hsNHV2WV9HY205NEFsM0VkNFlzcVpVYkRxYnN2clVmRzVHcjdXZFJWdERQOVFnTWpCQkREMG5sNV8w?oc=5",
+      "fonte": "Vitória da Conquista Notícias",
+      "publicado_em": "2026-12-03T08:58:56-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
-        "BR-381"
+        "BR-116"
       ]
     },
     {
@@ -504,17 +593,6 @@
       ]
     },
     {
-      "titulo": "Identificada a mulher que morreu em acidente na BR-376 - PPNews",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSDZoeTN2TWZnZUx1MXQtZl96LUdKMkdzN1NDTE52NHljZkh5bTdwYjVTRkE0Q1J2SDVTb2xpLTdMYVJUVmtuOFhRdmYxdTZYS2V1Mnc0SnN2bTNTdDMxalgzQ1RKNWdRZGJaOEQ5M3BuVDhMaFRDSUV4VHE4WGxQc3RzOW8tZw?oc=5",
-      "fonte": "PPNews",
-      "publicado_em": "2026-12-03T07:45:11-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "POL RODOVIÁRIA EST APREENDE QUASE 25 QUILOS DE MACONHA EM ÔNIBUS NA PR-151, EM PIRAÍ DO SUL E UM HOMEM É PRESO. - Blog do Chaguinhas",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1N6aTRNenJNOHduTmJzYkstSGRDOEROOG1sWkdURXYwamM1NHhkb09QV1lGWDdMd0RLYkR4UHJoLW1LdmRGaFcwYy1EWS12cWhaYzZMb20yVldXZ01mMmQxQ3RMallfcFJrQWxmbjFDQnRydW04RHFKeDJ5UjVFSTRUVmREeFBaQlVSZA?oc=5",
       "fonte": "Blog do Chaguinhas",
@@ -523,6 +601,17 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Vídeo - Carro fica completamente destruído após acidente envolvendo dois caminhões na BR-381, em São Gonçalo do Rio Abaixo - Itabira Online",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc2ZVYUdhVWtCYlFXWk1iUU1LYjIyV2lCOFpsLWo2RnB1cjdjblZ5V3Rxb28yNmZzV3pvOXhjZ1FSS1haRXdiTzgwSFFiWjF2U2lDNXlvdHJacUMxNDVyeTJqLURNZG9Tbkh5NHpqUkxJcTJFeXN4N3RtUWlzeXpQRnYtV1BqX3daWWNzS3lMeEdVb0I1ckpDUW5Za1NpLW1BWWJIcFNzaktPM2VJNWQ1WXppS0hHZEthMVBKblRaMUxacUtkWmNGaE15VEFSY0ZzalY4VkVINTNXZDRLMVpnaDdjOW1VcDRuMDJiZTh2bGVTUQ?oc=5",
+      "fonte": "Itabira Online",
+      "publicado_em": "2026-12-03T07:21:32-03:00",
+      "resumo": "Carro fica completamente destruído após acidente envolvendo dois caminhões na BR-381, em São Gonçalo do Rio Abaixo",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -550,17 +639,6 @@
     {
       "titulo": "Trânsito em Curitiba: içamento de vigas na BR-277 e obras em cruzamento no Hauer alteram fluxo - Tribuna do Paraná",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbFNaSUhLUDlwVjdBbmxScjNGdVo4Y0diM0NGeW0xUE9jUk96VVI1MUtpaFVSUldfdmU3Q1Q2WkZXaXk1eVVPWXpJUVF0TlNEQUtJaEVBV1l4bXNMY04xZVhTZFVCSDlKSThzbTI1VVNMN0g0NklqNFdoek53dktiS2o3V19hZjFERnA1b0xsb0YtWDdhaUF1MGtQV1pMdXVNU293bnd0N1RvSHVjQzBNZGhyOW1XOHVaQmRtOTg2eVrSAcYBQVVfeXFMUDJZVUxFMWo1a2VyTG55NFpodkRTSUh4VGRpcEU0eG5uTWExamR0SDBLSzhCdFlQS0U1cC1sbjRVOXMwSl82SHRwMy1SNk90TGQ4NVBtZ0pqcWFMR2pDZDdZTWhqNWxXN2dINFN4MGR3clEtMEtYaTRGb2NCMEpYMFFqWE4yVUZNMk83MVZTTlZ2dmZDdTFUaHdzN1ozdFl0SWxDN29TSnhvQ3BSekpoaFR5bkIyb1VzdFJ6TG9yekp4SVEzbEVB?oc=5",
-      "fonte": "Tribuna do Paraná",
-      "publicado_em": "2026-12-03T07:03:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Trânsito em Curitiba: içamento de vigas na BR-277 e obras em cruzamento no Hauer alteram trânsito - Tribuna do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMllVTEUxajVrZXJMbnk0Wmh2RFNJSHhUZGlwRTR4bm5NYTFqZHRIMEtLOEJ0WVBLRTVwLWxuNFU5czBKXzZIdHAzLVI2T3RMZDg1UG1nSmpxYUxHakNkN1lNaGo1bFc3Z0g0U3gwZHdyUS0wS1hpNEZvY0IwSlgwUWpYTjJVRk0yTzcxVlNOVnZ2ZkN1MVRod3M3WjN0WXRJbEM3b1NKeG9DcFJ6SmhoVHluQjJvVXN0UnpMb3J6SnhJUTNsRUHSAcYBQVVfeXFMUDJZVUxFMWo1a2VyTG55NFpodkRTSUh4VGRpcEU0eG5uTWExamR0SDBLSzhCdFlQS0U1cC1sbjRVOXMwSl82SHRwMy1SNk90TGQ4NVBtZ0pqcWFMR2pDZDdZTWhqNWxXN2dINFN4MGR3clEtMEtYaTRGb2NCMEpYMFFqWE4yVUZNMk83MVZTTlZ2dmZDdTFUaHdzN1ozdFl0SWxDN29TSnhvQ3BSekpoaFR5bkIyb1VzdFJ6TG9yekp4SVEzbEVB?oc=5",
       "fonte": "Tribuna do Paraná",
       "publicado_em": "2026-12-03T07:03:00-03:00",
       "resumo": "",
@@ -625,8 +703,8 @@
       ]
     },
     {
-      "titulo": "Quem eram gaúchas que morreram após acidente com dois ônibus na BR-153, em SC, durante excursão para o Cirque du Soleil - G1",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNXFPRDNzdENNSGU3UlgyU09JUDFFemdNZzk2amhHQU81MDR2dEFmb1BpelA1bE5DYVlOYzd6MTU3R1BQZVdGZWFYSWlKbU9iRGNWdHY2aDI1NGJYcm9Rb2pXWjBIRUItNGNSVHhKMnRtUDFnYmNIaFVzbjNEMFR6WEpJUDZTZUJ4Ty1IVDg2Z18wRzU0SHNkanFNM1RwTzlrV3pheGRLSFpVb0hWY0NTcFYydzNYUWdWVzRV0gHKAUFVX3lxTE1QcWotbXRVT0RwQmR2QmFLOU43dHE3MGpPVnZHYmhkNEVUUEt4NlZRaDBFR0F5QUk2dDB4MUhlNkZGR00yU1NuRWV5eVoyeHVOanBkQmZUMWR6bWdna2JHYm1pTmNMZjFLLXF5UmRoSU4yX1dhVm1IX09JdlEwcW9ZRzV3MkhKV1lCUWVMQlpOalVVTFhVOTFzU3J5czZSUmpuWmd4SnM2MUYyVlo1d0JFQ2p0Qm1ZRGNUTFpaSC02Smt3ZmJoZmhURkE?oc=5",
+      "titulo": "Quem eram gaúchas que morreram após acidente com dois ônibus na BR-153 - G1",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNXFPRDNzdENNSGU3UlgyU09JUDFFemdNZzk2amhHQU81MDR2dEFmb1BpelA1bE5DYVlOYzd6MTU3R1BQZVdGZWFYSWlKbU9iRGNWdHY2aDI1NGJYcm9Rb2pXWjBIRUItNGNSVHhKMnRtUDFnYmNIaFVzbjNEMFR6WEpJUDZTZUJ4Ty1IVDg2Z18wRzU0SHNkanFNM1RwTzlrV3pheGRLSFpVb0hWY0NTcFYydzNYUWdWVzRV?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-03T00:00:00-03:00",
       "resumo": "",
@@ -669,17 +747,6 @@
       ]
     },
     {
-      "titulo": "Mulher morre em colisão na BR-376, em Alto Paraná - CGN",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUx3VnZYWXNzak1iSzNiWFJja19JTkxqYlVoTXFqcTREODIteTZFLTdfWVgxYkNPTGpHcGl2TEU5WDI3ODRUdGUxRFNUV3NXcmR5bUM0TFc2OHhWV0ZwSm9HUGloODltdXhxUi1vQ3J1c0xLNVZiVzRHbE9kbmZSb1oyWFhWN3dxQ3A4?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-02T22:10:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Tragédia na BR-101: mãe e filha morrem após acidente com caminhão no Morro do Boi - Olho Vivo Can",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NcFU1Q1NtZWtTY2FZanREbDZ4LXhfQkFoUG5RWWxJeU1PNEhsSXVLWS1jaHNwY0JuVldRckdBYVJWVW9KZ1pwLXhjNUlGV3F0Wm9yOHQ5NldrajhkMmgxdmU5QXU1cllFdDdabm9Kd3VPc2w5aXp4dU9PVUJjcms?oc=5",
       "fonte": "Olho Vivo Can",
@@ -699,6 +766,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Homem fica ferido após acidente na BR-153, em Guaraí - G1",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdjJOUDhfdTNpQTU5SHZLeU5hd2dyQTdBR0VpaHY0SjFoT19jajdoX3ZseHR5Ti1IUjlkSDBlWF9WZWJnVnY4M2QtampRTU4yM1lEYnRGZVBWSFFmOVNXZmlDanZZbExJeFZOQ1ZpajFUMHZycWdEQmNXYnVTYUhGOTlENTlWand5RzlKVEl6cG5PR3JmbGx6SjlzeXpoN0VBWFI0cXllX2MzYTF3eFpvX0xrOE0tcjBZQzNpaFpQU1NjcFBBcTJZ0gHWAUFVX3lxTE5mOWg4TFFVWUswQXBjNGw2bnpUSmFoenktRVlQbnBtaklLTlBhYzJmWU51WFhUakNnVnFZSXF4WEVDTWM1T1NBaVY3M2dnQVlXTFFhRjIyaFJGbGpVX2xJdGhCcEJvRGRJVmNzTFlZRUpVVGZGcmdGMnFKeUVZQi1SYm5JeERUTmsyWnhQb0F2QnhKWVdOUEZzZGJ4ekpKbnRwUHNlNVdJTWJucGxndmpuelFhemRKeW9EdkxqM0lWUU1WVk5ieXZwTXh5ZTdqakJ3dHBScUE?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-02T20:49:42-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -724,17 +802,6 @@
       ]
     },
     {
-      "titulo": "Motociclista e carona perdem a vida em acidente entre moto e caminhão-tanque na BR-101, no Morro do Boi - O JANELÃO",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTXBxUGdISmtQUjN0ZUpiQXJlSjhhcGd6V3hvbnpGVzA0VTNWbGZTWU9QTmlybDNuMHJ3aGZxLTFZSTd5WmRJS3M5MmJMSV9mdk50S1lVNXBfTkZqQk5LN1F4aVB6dU93N1o5RDNCdEpuMVpxa0NaNjM1MFo4LXlRZFFqRE52d2lhTGhITmdmVHBVRnJRSGtZTzN5aldmdlZkSGR3ekVnQ2o2S3pMd3d3NnIxc0VRTjAtN1VhM0FZV0RpYmpLZW1jNmxZcw?oc=5",
-      "fonte": "O JANELÃO",
-      "publicado_em": "2026-12-02T20:07:10-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
       "titulo": "Mulher de 42 anos morre após carro atingir a traseira de caminhão na BR-376, em Alto Paraná - Jornal Noroeste",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcnQ0VnNjYnd4eUpmSzAtSVZWZGVxOG83dWN6bVdoMFMxLVNSZndwM2NaWVc3ZHRNYVY2TFBJdF83MXM5SmlzSGNCYy0weTk4U2ZKZlpRRVlKRUVpVDdjVllpX1ltLTJLejdTRWZsTDMwcVl5UW9vRnV4b3AwWkJ1SDF6VXdZWVN1OGJXcjZVTTgwTDFwYUFMZ01jVk95YUlQV000aFdDVF9oNXJ0UHB5SFBTUjFUa2JLN2labEhGaUEwOEVJWVVuMw?oc=5",
       "fonte": "Jornal Noroeste",
@@ -743,83 +810,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente entre três caminhões deixa ferido e provoca transtornos na Fernão Dias em Carmo da Cachoeira - Varginha Online",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQblZWNEtTdVN4c3RQQ1dLTzRnUzFBSWZmYTJrWnB4dHAtRzNVV2dCbjc3aEtiVjhESXhnM1hFdkdTb3BJS2w2aHlTNkd1NlJJc1lWQkk1SUtxUmVtVDFoZnQycmZtV2p3THU2eGY2cVkyeU1sNlpQLWpkNXlIa3lXZ2FvYXE3QS1fbF9LTlR1ZUFJMlhFc0xzeA?oc=5",
-      "fonte": "Varginha Online",
-      "publicado_em": "2026-12-02T18:52:17-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Duas pessoas morrem em acidente entre carretas na BR-116; pista está totalmente interditada - drd.com.br",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNmtXTnY0REFKUEVfMzE1cHJLekJkMkxiVmhRendvd1NrMG5FSktnSGtrUXFPRXNSNkMyX2RwS0tnRXZsNG9qY0UxWVpMME9xdlEwNlVOelF0ektPTEpXWC1oeWIwZGc5TWJ5OFh3eGR5NVplSGp5ZjVhOTFaZnJ4Rm1WZXVfdVlPeXZEd29CSHRvdGhRMUxHYkkxcm9KaG11NUdSdkNJbjJwaUo1b1ZN?oc=5",
-      "fonte": "drd.com.br",
-      "publicado_em": "2026-12-02T18:46:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Batida entre carretas bloqueia BR-116 e provoca incêndio perto de Governador Valadares - Plox",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONy1SMmFIaFNDWWJ2b2tSV3BNZTRfcVZxY3MzQUxvM0ZraHllQ2xWTzdvU1k2T2EyaWNTY1JQRXkzN0owTjZaYzFoY0ZYREVtbHlPRE8tLWdBalNMb0RHeXNxOVItRm90VnJLZzUwSkswRjFvTXJ0QmF1eEdCeThhYmNJQVJZV1ZPVF9YV3d5VHhmZG9IZm05bXBSanphdFB1ZDBtU0R3?oc=5",
-      "fonte": "Plox",
-      "publicado_em": "2026-12-02T17:55:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carretas provoca incêndio e bloqueia BR-116, em Engenheiro Caldas - Por Dentro de Minas",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcmpzTkJvQ2M4QkxkNFlIY0ZrbDZYclA2YmJnSHRWMFJBLW91Zkd1UTZjZ2tjM2hLU25EN2x5UWZPTE45SmJ1dzFjelZTRV9ERy0wc29kdEk1SnFJSDZCTDJmZkJiVzVabXNDc19NS0xvZDhHa0ZPTTM1SDd6T0NQa3hBMDZGU3BrZ3Y0V3MtMnNPdTd2M3ByXzR3MjRyTWJzTG5RUFNCc0Z0N3Ytc3haejhSUTk1ejRESGFFd1RmaDZuMWdEdEZfSlhFZE5NblhZbUE?oc=5",
-      "fonte": "Por Dentro de Minas",
-      "publicado_em": "2026-12-02T17:53:33-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Idosas que morreram em acidente na BR-153 viajavam em excursão para Curitiba - Oeste Mais",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNakZFUTdidFQwMXZkRmxwQ1JDdzNHUVNydjJTWUtkVThVZkVxQnFubjNPUm1MbjJFd0lnWkdILXZIajZVeE44bmxoZlh5RV96czhfTVd3U3ExN3lTcHZ4ZHZMRS05NkJPbnJETnhKZldLUTU2RVBsMjlPeDRiRWFKdXpWRHVqMjEtM3IycFdDdzdMMW1xQVd2NWZwMG9fOFNRZ3BFUjlvU1RVbDZ6SG1PQ3ZFWFhWYmFRb3piVk1MSFc?oc=5",
-      "fonte": "Oeste Mais",
-      "publicado_em": "2026-12-02T17:35:57-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Acidente com caminhão e duas carretas fecha Ponte Torta, na BR-381 - Portal Diário do Aço",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWVQtVlpaTTdXTFFDUDVXWEhyaF9kUEE2SkoyRjRVY0dqUWY2WExWeFA2c1Z2RVM2bmthRzNjV3B0UkFKaXNWY0ZHcGdmazc5TXdaVldmTmVUS3FDMkZlbVlObkFtMXh5WjJqYzRlTXgzb01hd0dleW5MQ1RBZHI3b1NtV2llcE5oVmdrVXgxSlJqdHRpZXI3NEtTdEx5dUZsVXdfclVqVkhIT1dGVlRLdw?oc=5",
-      "fonte": "Portal Diário do Aço",
-      "publicado_em": "2026-12-02T17:25:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Idosas morrem em acidente com dois ônibus na BR-153 em SC durante excursão para assistir circo internacional - NSC Total",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV2c3M29XOWdUUERYbHE3ZnZkTFJyd0RBLUJxR2NGQnhFUVFYVkF6MGdYdk1XQXZPdEVtbDRkSWdVUTUzVEtYOFduM09aTG1KQWJxc1RtdGxUVWwzM0hJVmpWeFB1YjVOYThBTnAxb0ZhWGZkZnJsUUdSMTVzbGQwYVdlR2ZGUzNVV01kd3puQnE0NFA2RTdkTjctN3k4TFFic0p4aHVtQUFNbnVnXzN6TVlBNnBXS1U0RTlhd1ZJek5mQ1FtSTAzT2FuSkVEUVBUSUdOdmMwanRza290dHc?oc=5",
-      "fonte": "NSC Total",
-      "publicado_em": "2026-12-02T17:00:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
