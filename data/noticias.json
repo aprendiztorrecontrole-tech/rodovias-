@@ -1,12 +1,78 @@
 {
-  "atualizado_em": "2026-12-02T22:18:25.130114-03:00",
+  "atualizado_em": "2026-12-03T00:56:23.165302-03:00",
   "estatisticas": {
-    "critico": 44,
-    "alto": 8,
+    "critico": 50,
+    "alto": 9,
     "medio": 6,
-    "baixo": 18
+    "baixo": 17
   },
   "itens": [
+    {
+      "titulo": "BR 101 terá interdição total nesta quarta (2) e quinta-feira (3) em Fundão - A Gazeta",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
+      "fonte": "A Gazeta",
+      "publicado_em": "2026-12-03T00:25:19-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
+      "titulo": "Quem eram gaúchas que morreram após acidente com dois ônibus na BR-153 - G1",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNXFPRDNzdENNSGU3UlgyU09JUDFFemdNZzk2amhHQU81MDR2dEFmb1BpelA1bE5DYVlOYzd6MTU3R1BQZVdGZWFYSWlKbU9iRGNWdHY2aDI1NGJYcm9Rb2pXWjBIRUItNGNSVHhKMnRtUDFnYmNIaFVzbjNEMFR6WEpJUDZTZUJ4Ty1IVDg2Z18wRzU0SHNkanFNM1RwTzlrV3pheGRLSFpVb0hWY0NTcFYydzNYUWdWVzRV?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-03T00:00:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Duas pessoas perdem a vida em acidente entre caminhões na BR-116, em Engenheiro Caldas - Portal Diário do Aço",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObGJDeDZlZ2pmY2I0a2RMNFlPVTdPYmppNlUzbW5kMmRsaTVDWFcyX2tfdzM0REpuOEE4S0VKLUZvbDFxZ0VLMjNTeTBid0pnOEJQV3VldllSMW5CN1NEcDN3SkpqYjgzb0ZaZ1A1OVhNQ2lpRGpXOFByc0daMDBscjdGRGNjNUQ2T0J2bXQ2S3ZTMW1lWlRaSG9KNGs3b3NINGJkVWZFVlhsbnZVVjE3XzFxalo3c09YYi1tMGUzWHZzY3dodm95dDdRUQ?oc=5",
+      "fonte": "Portal Diário do Aço",
+      "publicado_em": "2026-12-02T23:13:23-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carretas provoca incêndio e deixa dois mortos na BR-116, em Minas Gerais - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZmI1OWhDeHprN3lOU2NsN0JUT0Y1bWJtdDk1aG05bDB3VDhwSG1fd0NBcEZMWWpMTVdZUi15alptbVJUVDY5Y08xQTYzYXQzUXNQSmZCeWs5WHlaM3VubGxFUldITTMzaWR4RW02bGRUb1ZSVXR5dGZvQldIUWFVRDJySlZ0R05MN2czdVRoUUdkcldvNF9wN2VaaHZnVFE0U1V6LVJRQVZhbGJRdktnRGNSdE9rT2IxQ2xGbWdlS3NzSnZrMHBFUnpHZjBudw?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-02T23:01:39-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente grave: batida frontal entre dois ônibus deixa três mortos na BR-153 em SC - Hora Hiper",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWnVLdm9Fd3BDQnpkZm5EZjU2M3pTTm1Yd1FpZzY2clQ5RF8zMmt3QmY0OUlXal9Cb0YzdzQ4UkxYSkFTOTRCOUFidkpyWUFaWjRibHpsRG1GdXkzeE51M0x4VG8xZExvMENxUDlqX1FTbWZIRnIyaFdTbFJVdi1jUWU3NHRyTVpYMkg1YzRycVdUMXRiQUpsTkhLLVhhaG1idWdteVdqVlMtY2hhbTBNaWxwZU9Wb1c2NjZMS0M4TGg?oc=5",
+      "fonte": "Hora Hiper",
+      "publicado_em": "2026-12-02T23:00:46-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Identificadas mulheres que morreram em acidente com ônibus de turismo do RS na BR-153, em SC - www.abcmais.com",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPalVyVWYzelM3YkJTY1pDTWZQNWFQNnZBRUR5bF9waTdQUkh2a2tNOWJxQVZKSl9EeDNVMUVpRFE1YTRNRFRveFpfMWdVWVNHNTRWU2RJVHgyR05OUWc0RFlJSlBUaVZmMWItMVFia0huS1VkWUxkdGwzTzBqRjhYREJXWER0LWd3TjgzeHR3MS1fNDVYUnV0Ti1YUU5QbzQxc0hrWXdEVkItU3lLQV9XWjV4ZThabFc3V1FrZ2tBeXZvZWFucVV3UnJaRXB2Wk1mcnZUV1N3Zmw?oc=5",
+      "fonte": "www.abcmais.com",
+      "publicado_em": "2026-12-02T22:29:28-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Mulher morre em colisão na BR-376, em Alto Paraná - CGN",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUx3VnZYWXNzak1iSzNiWFJja19JTkxqYlVoTXFqcTREODIteTZFLTdfWVgxYkNPTGpHcGl2TEU5WDI3ODRUdGUxRFNUV3NXcmR5bUM0TFc2OHhWV0ZwSm9HUGloODltdXhxUi1vQ3J1c0xLNVZiVzRHbE9kbmZSb1oyWFhWN3dxQ3A4?oc=5",
@@ -30,14 +96,14 @@
       ]
     },
     {
-      "titulo": "BR 101 terá interdição total nesta quarta (2) e quinta-feira (3) em Fundão - A Gazeta",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
-      "fonte": "A Gazeta",
-      "publicado_em": "2026-12-02T21:30:26-03:00",
+      "titulo": "Mulher de 42 anos morre após carro bater na traseira de caminhão na BR-376 - Portal 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbVdITDZjb0J4REdGem1LTDUweHpTT2xuRkNVSEFmRTVMclhrenk0SjF5ckFOVU1zUS1WbzNUVFpkR2dHRU9SeUoxZFhKUjlXRTJaR3JTQURuX1g5U3UyWEk2QUEwTkVVX2wyRmtkVFdWNGhqZVhZLW1lUEgzRWlkaUdlbm1iN0lDMlJoQ2ZfeFIwRVc1NDJSVXd3X1BfVUN5LWpPdnFySVRaNnZ1UFdkY2lUVkZNLUpmY0RaQVVvTXdPVkhEUUpLTDNCdks3VUZqa3F3M29n?oc=5",
+      "fonte": "Portal 24 Horas",
+      "publicado_em": "2026-12-02T21:42:00-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
-        "BR-101"
+        "BR-376"
       ]
     },
     {
@@ -74,10 +140,21 @@
       ]
     },
     {
+      "titulo": "Vítima do acidente na BR-376 trabalhou em grandes empresas de Paranavaí - RoyNews",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZUVIYUFVQ0NrZkFnZTM5Szh4UjhEWVlwQURTU2pZTkc1NjZld0xNaUxISU1lQlJ4X3BBTDJvZTFYX1JRT0pJQ2VSVG5YM2dWeHl5T1Awc2h6aHRyY2VpbUhEbVg3ZW1RZlhxRzVleWQwLXNWX2VQWGtVU2pOSXp5d25tS0J5dE5LV2lFdlRNYnVibGh1TEhQN3QtNVgwX0JDQlhNX1VibDFLUW5T?oc=5",
+      "fonte": "RoyNews",
+      "publicado_em": "2026-12-02T19:43:01-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Mulher de 42 anos morre após carro atingir a traseira de caminhão na BR-376, em Alto Paraná - Jornal Noroeste",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcnQ0VnNjYnd4eUpmSzAtSVZWZGVxOG83dWN6bVdoMFMxLVNSZndwM2NaWVc3ZHRNYVY2TFBJdF83MXM5SmlzSGNCYy0weTk4U2ZKZlpRRVlKRUVpVDdjVllpX1ltLTJLejdTRWZsTDMwcVl5UW9vRnV4b3AwWkJ1SDF6VXdZWVN1OGJXcjZVTTgwTDFwYUFMZ01jVk95YUlQV000aFdDVF9oNXJ0UHB5SFBTUjFUa2JLN2labEhGaUEwOEVJWVVuMw?oc=5",
       "fonte": "Jornal Noroeste",
-      "publicado_em": "2026-12-02T18:53:38-03:00",
+      "publicado_em": "2026-12-02T18:56:35-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -140,6 +217,17 @@
       ]
     },
     {
+      "titulo": "Mulher morre após acidente na BR-376 nesta quarta-feira (2), no Paraná - Ivan Maldonado Online",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oSWhzVHh5RWRTSExwS013eTBlX0JSd1NBcjBDR0V1cDR3N1dRcEJHTDdiS2dVdll0Rm5rZ3VwYzRtTm9xRkRsQnBiTjFtT3h3WGhjZDBmLW94QXVTdVVhd0Z1OEJEeFVlQ19GdGE0cnBsdXVjLTRjQVpn?oc=5",
+      "fonte": "Ivan Maldonado Online",
+      "publicado_em": "2026-12-02T17:49:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Moradora de Paranavaí morre em acidente na BR-376 - RoyNews",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWDNXLTFjelpWRjhVdnkyM241NmgzYVJBZ0lXOEVqbGN0N3ZfcGk0ZkJKU1RWY2ZuUm84MndHS1lRMjBzbHVqNjcwT2Jvd0o4aE1xX0lGb2ZwU2RGQ19sS2hzaklMaFpYS0ZRQXU3ZkpsM0VtOTFEQW82NjJIQmo3bGJvdzVlaXFaMkxEVmJObkV4SkhmTGV3S3VLYmdEMXFGbzNmNGlfdGxQbXlEODlZZzFmZDhUQQ?oc=5",
       "fonte": "RoyNews",
@@ -184,7 +272,7 @@
       ]
     },
     {
-      "titulo": "Vídeo: carretas batem, pegam fogo e BR-116 é interditada em MG - O Tempo",
+      "titulo": "Vídeo: carretas batem, pegam fogo e BR-116 precisa ser interditada em MG - O Tempo",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUXU2NW5Rb2dyTFh1bzNJWHU2ZnNubkk1bVdkMUNqelB6bjBaOF9CUElwVm9vU3J5ZnRvbGVLcXdZel9BUmsyWUlrc2xPeUNmQlJIMWVETGxsd29NdENIZHA1azlHSG1jZ2Y2d3cyekF2Z244VW83SEFnTmtHdkpDQUFabEtuSG43UFZjT1VuVHpQYlgxYkZQbFJ6UUlDVEI1dTJfa3VabnA?oc=5",
       "fonte": "O Tempo",
       "publicado_em": "2026-12-02T17:27:38-03:00",
@@ -225,28 +313,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carretas provoca explosão e interdita BR-116 em MG - G1",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdjdjMVEwYk1saGxEdkQ4dVpxMWVYZHRJMzVTdmsxeXhiMWJmR2ljYmgxMS1OQnFFU2JMbnlKb0NrdzBRa1Awb3ZkeWxZV1RITEJWMXZVRS04MmUyTFFsQ090dzU1bVQ4ZXBNN1BrQU1uTWZXZ0RiNmpweUs2NDhmN0ttQnJXVmZSS3RzRXZacnBnQ1ZKWnk4b2U4a2k0WEExeFpPdmRLZ0VkOU5iZTRBeXdmVUh2TWFaODVKeDVtOGFvVkpsZXppZUw2TmlTOUnSAc8BQVVfeXFMT3Y3YzFRMGJNbGhsRHZEOHVacTFlWGR0STM1U3ZrMXl4YjFiZkdpY2JoMTEtTkJxRVNiTG55Sm9Da3cwUWtQMG92ZHlsWVdUSExCVjF2VUUtODJlMkxRbENPdHc1NW1UOGVwTTdQa0FNbk1mV2dEYjZqcHlLNjQ4ZjdLbUJyV1ZmUkt0c0V2WnJwZ0NWSlp5OG9lOGtpNFhBMXhaT3ZkS2dFZDlOYmU0QXl3ZlVIdk1hWjg1Sng1bThhb1ZKbGV6aWVMNk5pUzlJ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-02T16:54:36-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente grave: batida frontal entre dois ônibus deixa três mortos na BR-153 em SC - Hora Hiper",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWnVLdm9Fd3BDQnpkZm5EZjU2M3pTTm1Yd1FpZzY2clQ5RF8zMmt3QmY0OUlXal9Cb0YzdzQ4UkxYSkFTOTRCOUFidkpyWUFaWjRibHpsRG1GdXkzeE51M0x4VG8xZExvMENxUDlqX1FTbWZIRnIyaFdTbFJVdi1jUWU3NHRyTVpYMkg1YzRycVdUMXRiQUpsTkhLLVhhaG1idWdteVdqVlMtY2hhbTBNaWxwZU9Wb1c2NjZMS0M4TGg?oc=5",
-      "fonte": "Hora Hiper",
-      "publicado_em": "2026-12-02T16:47:53-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -426,7 +492,7 @@
       ]
     },
     {
-      "titulo": "Caminhão invade casa e deixa três feridos na BR-116, em Caxias do Sul - GZH",
+      "titulo": "Caminhão invade casa e deixa três feridos na BR-116, em Caxias do Sul | Pioneiro - GZH",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOajdQRTBKTFFzS0dXUkxtQWhuS191al9Cb2Jwa0swQllmYXJhV2lPZ25KbEdieWQ1cUxjWlJnbW9ZbnllWkZWQ1RMRHJvWWJmTmVzYkUzVUxLelVtS0U3ZHlMSzhIYjVjcGlLeGZVajQxamVoSndnT1JaazE0LXVrZ1RWYWlYQ1FvVkI1bTF4cFByalo2Wmc2UUh1MHZhbUpKM09nRnoxNHZGOVJTWm55eXpVbjBESjMtZXQ5SWpibnNKdzlrU1VFcUQ0TGVzeU9OZDFLQ3RUR3FxSUd3ZmgzYWU5aDdDbTR4TUtLbmRiLUNhcHNa?oc=5",
       "fonte": "GZH",
       "publicado_em": "2026-12-02T13:50:46-03:00",
@@ -434,6 +500,28 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Colisão entre ônibus na BR-153 deixa três mortos e 18 feridos no Oeste de Santa Catarina - Jornal da Fronteira",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iVmVGNTU3YVFxSTBaUDhfYWdtZVdyZTA2b0hfaEFhcTVBVW5ldFk3NDVFLVJVN3RzSDliMENIWFd3WFNkekNfMDdwWGJ4U0xCeFpJdFZ3RFZNcVJEUkRTTFhzOGJDOEk4RUtMb3hNYlExQQ?oc=5",
+      "fonte": "Jornal da Fronteira",
+      "publicado_em": "2026-12-02T13:50:45-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Colisão entre dois ônibus na BR-153 deixa três mortos e cerca de 15 feridos em Santa Catarina - Notícias de São José do Rio Pardo",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOE5YM3g5eVBnSS1ES3pUd3V4U2RINTZoM2JRaFJCRXNNM21kbDRxaHU0MmdUeTc5WkhfZXE0RFV3OFJiUjNER0FFWWZCSXpqRHVIVU5iZUNlalppQm11TjM1blY1d0wzVmxMZC1Cem1xQWVNQlh5VXZRUVJsNC1KYXpTWXhzNU4yTFhlTmViai1CSjROaldrbGstRFRWVmJhN1pSWUVWNTQzOGRzdEM0NWtqbU85UHRuUDJDSld2OUQ4UQ?oc=5",
+      "fonte": "Notícias de São José do Rio Pardo",
+      "publicado_em": "2026-12-02T13:47:13-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -481,6 +569,17 @@
       ]
     },
     {
+      "titulo": "Caminhão tomba em acesso ao retorno de Santa Isabel e provoca congestionamento na Dutra - G1",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQkZVcjRtbUVESEpDa013WE43YXB4bUtwMlRHOWY2WmdiSVE2ZjJRdkVPU0I2REg1U3lySDkwWUViWExnR29HSTh3YzdiZmNpY1dZU1VJbFVNVUNLWHlDSmVDcEJHWWdrYlZCTDY0c1h0WnlxN0dpSEJaNXZDdjctdXNWbGxoXzI2Y0QxNmdZSnFNRHlxSHI3UVduelRraWlDUDZsSXRJb2tWYmRUZERhOXdSUFZFbkJIcDBhVTRNbWxyd0dnRW9jQlZnTU1iY3RkdWdPVkU1ZjN0Z0JuT0lGUmJ4eGZxZ1dWVU12S19tOE5ZUmhGMlcyeGI5OFhLeVnSAf8BQVVfeXFMUEJGVXI0bW1FREhKQ2tNd1hON2FweG1LcDJURzlmNlpnYklRNmYyUXZFT1NCNkRINVN5ckg5MFlFYlhMZ0dvR0k4d2M3YmZjaWNXWVNVSWxVTVVDS1h5Q0plQ3BCR1lna2JWQkw2NHNYdFp5cTdHaUhCWjV2Q3Y3LXVzVmxsaF8yNmNEMTZnWUpxTUR5cUhyN1FXbnpUa2lpQ1A2bEl0SW9rVmJkVGREYTl3UlBWRW5CSHAwYVU0TW1scndHZ0VvY0JWZ01NYmN0ZHVnT1ZFNWYzdGdCbk9JRlJieHhmcWdXVlVNdktfbThOWVJoRjJXMnhiOThYS3lZ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-02T12:08:26-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente entre ônibus deixa 3 mortos na BR-153, em SC - SBT News",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGZrLWZxUE9fZE1mYTBVOENzRkN5Q180a093bjZuQ0ZNeFg2bXdYdVJrdGMxY0xqT24tMVg1c0ZPbWF2ZzVKelpwOHhiSHpmYmFWenI0Mlh6UUh6QzJtOWVsQ2xLY1RJclcydm8wTTl0WW8zUlpLLVRrMGdmaWZEN0J0ZUhPZmZjdUE?oc=5",
       "fonte": "SBT News",
@@ -503,10 +602,10 @@
       ]
     },
     {
-      "titulo": "Caminhão carregado com tijolos atinge casas na BR-381, em BH - Por Dentro de Minas",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX1ROSVU1Z3FZZ3dhZXZyZ2ZMSmpZVU01QXhKNUs2bTlBVzRaNmZqQzljT1VvazZVM0tyTXRxd3lycE5xZzNZTEJDV1JRY2FzbjhMd0Fib01WeFZwWk9Qb1JHUnpSNnRBdGp3dlpHYzlNcUZpdjBvb2RkUFRlZ0lPQk1Fa1lRLU5SbWRqQV9aa01DenpnREhuVFBNYUhfUHlZMFgzQzk1ZWxYTjNENWstUkxRUDM2bmM?oc=5",
-      "fonte": "Por Dentro de Minas",
-      "publicado_em": "2026-12-02T11:28:56-03:00",
+      "titulo": "Motorista de caminhão explica como veículo atingiu casas na BR-381, na Vila da Luz, em BH - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQjZ3aGkzYjRTWjJqZm1wQ3NGRExVVk9SSEpmTGREOURFU2tTUUFzMU5ncHhHSHZoY0N0TVJQMVZOTEdWTVRDVzk0UUlEMFk1OXUyeUE4MHhFaC1mZ01ocE0xZnQzRkc1dU1kMWxNZlpmd1FIbkYzVnNVdXRrWTZXNEtiQ3hwSk9rRkxWdWFCZngzUjc1VlVxRlAxZU5lNVJGRWtSdjNDQ250RFpENUV4TXRCSFVPTWk2c3ltWkpQZi1LamlHZzE0T3dXMHJkRVE?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-02T11:41:12-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -522,6 +621,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Um caminhão carregado de tijolos tombou e atingiu três residências às margens da BR-381, na altura da Vila da Luz, na região Nordeste de Belo Horizonte, na manhã desta quarta-feira (2). O acidente ocorreu por volta das 9h30 e, apesar dos danos aos imó - Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pQzhBcE4wWXg4RHBZYVdLR2ZIdHFRWFlCWUFZNEtVMGtGTlBYb0RqNVFpUzJCLVlJWUM0cm83SHNPTXRucUdjN2hJUE83YXRkR2c?oc=5",
+      "fonte": "Instagram",
+      "publicado_em": "2026-12-02T11:15:04-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -544,17 +654,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Gaúchas em excursão para Cirque du Soleil morrem após acidente com dois ônibus na BR-153 em SC - G1",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcG5mYlI5V1pWTlEzcW9Wc2t1UWx3MjZVenY4MTdPeWVVTnFiVDFZVGF2QW54VTJzNDlySlE3NEE3S1R6ajAtbzRKTnI0OGRUM3lOMnhra1BJN1lxMHc5Z2Z1RnlVbC10c0JhSFdKTWJuNmljWUVUNFI4MXNiNGloVmx2SXJLNVM4STVmeUN6VlhHdExYeXlCOXE2Z1l2YkhrYVBXclZnX3drWnlNR29uTFhoY01VUdIBxAFBVV95cUxOajBTYkJDRnhnTUttNWU4eGJzdnlfVkFIV2FoNXZuRE1FTjBkYVY0QjlRdHZORGF2RWZjd3BTM1k4dGVUZ2lHN3BBeEN5T2lLdHQzLXBuZ24zdm93UmpQV0xnRmhucEE1amlCd1dsRjctRHkwUUNpdnZKaDQ2bzNRSEkyUmVaaGFqeWk3Ql91SS1aRi1tQVh5TDYwUkRDemFLQkNNejdvLTRXY1JyeF96Nzc3WEFBcDd1RTFlQmRsYndGUGJh?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-02T10:59:42-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -599,17 +698,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Colisão entre dois ônibus deixa três mortos na BR-153 em Santa Catarina; um dos veículos seria da empresa gaúcha Park Tur - Terra",
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNbGpVTlNkTW9ZbGxhTGJQQ3QtUjg2b3hxdTBrdXVnN1ROR0oxRWFtdE9BcXZfc1B3Z2JWTmlPMWNuRjhKZ09lWGp3cDRRMS1MRE9FR2UzVzM4WHRSeUZLWFZwMGN3dXNUR1F0VGlPRmVEZVpPT3dJNldOOVB4bThRZ196MFNfSGJJb19QZTlqMTZHTlB0ak9SaElkR24tRW9RRzRpX1V2VEZNODQ0Zm1RVnV0ZzdnVkdWYUJUQWQxdmdHbTlRcHRqeFVEc3FZUW43UklXVmg0UldCRDlUalZLSVV6ZUhSYXJ6czZwcmVyY3FuOHFMZDhSUHhlVVoxUzdJMXFGWjJ1QU5BWElLWHJrMGNCZndSZUFMZmN6MEZzdHRyVmktUk8tbzFWMTQ4Rm04?oc=5",
-      "fonte": "Terra",
-      "publicado_em": "2026-12-02T09:45:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -669,6 +757,17 @@
       ]
     },
     {
+      "titulo": "Segunda vítima de acidente na BR-376 morre após 15 dias internada em Maringá - Plantão Maringá",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOGw2SU9RMjYwMHFTYUwxNk53WUdRSUY5b09HVUNsekZHbm4wN0R6eDJfR3N6UTR6Yk9HdWtyTGxDS0RGS0ttWjMwSmQwZmdBSFZvLTZaOEM1V1NxMDluUEZjemRkbGZvOGFFZFlWMEk1ZmVJbzMxQjVuNU1HUW5VeU9wZ0VWQjJjMmh0S3UyZ1A0cDlma29DMWVhWFlwYnREeExPMl96OVBMQmd2QXdUXw?oc=5",
+      "fonte": "Plantão Maringá",
+      "publicado_em": "2026-12-02T08:55:09-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Colisão entre dois ônibus deixa três mortos e quatro feridos na BR-153, em Santa Catarina - Acústica FM",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50Zm14ZmV4Z0ctLU0wY3h5ZENHY3Z3RG9WVnpyM0psTnk4b0lXeE0tdzZ5UVV0VjQ5SENiY3V0T1lZUXpOMXQ2dkwzWnQzVnFtZElnMERKcWVfRmtmZ2VsZjN0dVJ3ejB0dWJxbHhfbEloci1QcmdWem1n?oc=5",
       "fonte": "Acústica FM",
@@ -688,6 +787,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre após acidente com ônibus na Anhanguera em Americana - O Liberal",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPblR4aE83Wmp0Xzk5MFlROUcxUG9ORDZDT2dSZTV5ZW9QN0I5MG1PR3pFbDIyQW9ISnh3Mm5KMGZtODZpRWdIOUFQYnlnTzA1Z1FZU0ZTWktRYWQwU2w1Q2xWdEZral9VZzVIdUU3bkQxeE9UVUhtT01zSmZONUJBX1ZmcFVBb01MTTdSMGpnLThMY2tURk5BR2RQbHQ3M05yc0Fwa0hYdVBNN2t5RTFSdg?oc=5",
+      "fonte": "O Liberal",
+      "publicado_em": "2026-12-02T08:15:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -779,17 +889,6 @@
       ]
     },
     {
-      "titulo": "PM aborda dupla suspeita de furtos em empresa às margens da BR-277 em Cascavel - CGN",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYTFsMlhsNFcxcUdVSTlrN19LNHdrZ0F4U0tNeERZeU1IRTBWNDh4YUpDLVNrNzhMbFdvbDdkMW5vbmgzbDFFVUV5c2VyX1NuU2JrVkhkc0JlTGxFa0tQM3dVTV9YcjNnX2NzUjRiSGJXMzVCMFl5R01MV3dyenJyZVhtQjkxMnlCbXF5Wm9EelNFaG1vVnhfMDVrUnZITG03bFNqY0JtV2VKXzdsUHI0Y19kSQ?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-02T05:47:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Motociclista morre em acidente com ônibus na Anhanguera em Americana - Novo Momento",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvT3R2eGJKVDBwUmJ3MEcxOEFMN0dtSUtwZnlraE1mWm9aZ2hsa3FYRUhvX0ZxQkUwczc0cjYwVkxTVXRYZzhYczFzQ2tOVnpSb0lfc0xqUzYxM1NiZDhIbWZDcnBDREhLaEZGbG5RXy00X0RRcTZEQjZhaVRpWk0?oc=5",
       "fonte": "Novo Momento",
@@ -801,28 +900,6 @@
       ]
     },
     {
-      "titulo": "Acidente envolvendo veículo e dois caminhões deixa uma mulher ferida na PR-151 - Portal RDX",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajVuM0ZjRWxvandjNklwN053bHZ4c0pkbTJhUlRKd0lPQUI4ZjlpVGJFT2dhWkdweWN4V2ZYdUFjMXU0OGRfWDRRUWJYeVJ4aXEyVnpuYXlzS1pHT0RBM203OEJheUpTU1dWUGJ3X01WM2VBSHVzYWl4UlZOTnA2WmtKY3A3V3Z2dEdYRlJTMDIzTzMtWVEtY1lyX29QemxkVFNCN0U3OGdNWVNpXzF4Zg?oc=5",
-      "fonte": "Portal RDX",
-      "publicado_em": "2026-12-02T05:35:56-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Adolescente de 16 anos é a vítima de um grave acidente na PR-151 em São Mateus do Sul - Portal RDX",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3QtWkZXYjlOUXY0MnJWak5nZEJjV0VlSjhOelV1am5pa3Z4RFlLYTJBdVUzU1BTWmIwUHoxclBTRUxlZWF3YWxtXzk2dFFDc2hPcmpmXzlTNjZMTFAxTzdCN0NETWZXaHZmWG8zeUhUSGRKNlUzX2lEM2JZYUNEVVR6Zk9uT2wxY21lalNITnBFSE80dEJCbFhaeWtnVnBUUFlMYjJsM0RybU9KYjJLc2YwUXd6UWZxRlE?oc=5",
-      "fonte": "Portal RDX",
-      "publicado_em": "2026-12-02T05:34:57-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Colisão entre carro e caminhão deixa motorista gravemente ferido na BR-277, em Virmond - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUjVVS09iaFd2RTI1cUlvSEZfWlB3Vzd4dEVqZDhCWVFzVDh6X3RTSUEyU3ZKdTFnMUhORGk4cWpVM3A4NGdMdE1lMnBFODRJZ01UbnBnamlET3JGYlVKbFNWUWhaNFFIelR6SE1zMTJqQVA2cjNLM29wX3ZMaTZrc2xjUVRCLUdCZzhycWFEV1J1Z0NaNTkzTkhwQlk4aHJCSnp2Q1RiSmUxWGhUMG8wR1hmWFFLakYzaEdjZF83UC1oTkhqN2RZ?oc=5",
       "fonte": "Marechal News",
@@ -831,17 +908,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Zé Teixeira cobra obras na BR-376 e confirma investimentos para interior - Inteligência Brasil Imprensa",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFhkLWs2SmJnYkNKZDEybnE4TUZ3Qkp0SW1JYzFhclhUQ0dwTnEyZVJWbUpjby1lY1NpYmkta0E1TTFId2VwRjhtQVU1eFlNcnBVUEhRMjBHUGd2M2FXa0Z4ODlCanRZNkVOTDhDRG4zcmpIT2tDbXdCX3FDZGg1YmhRenJMLU1WSllSdGdmS0ljSG91YnVfRlduNndfcnFUUDUzQkFJTGlJUQ?oc=5",
-      "fonte": "Inteligência Brasil Imprensa",
-      "publicado_em": "2026-12-01T22:39:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
