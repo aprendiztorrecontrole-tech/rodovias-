@@ -1,9 +1,17 @@
 name: Atualizar dados das rotas
 
+# RELÓGIO 1/6 — este robô está dividido em 6 "despertadores" (atualiza-dados.yml
+# até atualiza-dados-6.yml) porque o GitHub descarta horários de agendamentos
+# curtos. Cada arquivo toca num minuto diferente; juntos = dados de 10 em 10 min.
 on:
   schedule:
     - cron: "*/10 * * * *"
   workflow_dispatch:
+
+# Impede que dois relógios gravem os dados ao mesmo tempo.
+concurrency:
+  group: dados-via-dupla
+  cancel-in-progress: true
 
 permissions:
   contents: write
@@ -32,6 +40,12 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nenhuma alteração nos dados."
           else
-             git commit -m "Atualizacao automatica de dados - $(date -u '+%Y-%m-%d %H:%M UTC')"
-            git push
+            git commit -m "Atualizacao automatica de dados - $(date -u '+%Y-%m-%d %H:%M UTC')"
+            ok=""
+            for i in 1 2 3; do
+              if git pull --rebase -X theirs origin main && git push; then ok=1; break; fi
+              echo "Tentativa $i de push falhou, aguardando..."
+              sleep 5
+            done
+            test -n "$ok"
           fi
