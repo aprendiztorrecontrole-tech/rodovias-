@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-04T18:22:50.738581-03:00",
+  "atualizado_em": "2026-12-04T18:26:23.831521-03:00",
   "estatisticas": {
-    "critico": 34,
-    "alto": 20,
+    "critico": 35,
+    "alto": 22,
     "medio": 5,
-    "baixo": 12
+    "baixo": 11
   },
   "itens": [
+    {
+      "titulo": "Acidente interdita totalmente a BR-277, no Litoral do Paraná - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTdNVGxRb3lWbThhcXNxcGt4N2JYRzJ1TzBnXzNabEVIRU1jcmNNakUydGlkeURIWHU1U05GOEFkYnVTc0JpblpLVkJlc0VtUDJlenJIVl8ySVBjZkFsbzlnNG1wOXB0NnczNktXcXdoUEt0RldPYUVDNzlraTRIN1NkM0h4anhodGFxMzNZSkRGZUFxRXZhU0w1OVlhS19DMEF6VFlfTTHSAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado_em": "2026-12-04T18:18:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Iançamento de vigas que serão usadas no alargamento da BR-277 é concluído - Band News FM Curitiba",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGFEc3VFR0pSSTVkS0dNOGJtek90QkxlSUY3OEpEZE5rVEVfTDFfZzNySG9xNVFJdUVrWjNRaWd4SW55SW9qWDQ2UzE3bTh2R254S3VRMmx1Y013aURvLVNOLUlROGZ3cERDN0NzNmpYQVd1OHFjbGtZTm9xeUpQNkY1Mng5dC01UlpjN0dlM0JJZ2xZUWxqRVVmbjdfa2JKT1dpUC1HNA?oc=5",
@@ -71,6 +82,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Laudo confirma infarto em motorista que morreu após colisão entre dois ônibus na BR-153 - Rádio Capinzal",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVNid0tEd21xTjBZZXV4ZlNZR0k1Tm84cElzM3RKMGJYWnlZb1dpTlowUG9HZE5OdTdlZHZ6U3RaU1ZTdUpmZF9nbk1xSGs0V1lSdzFzMlRfdF85eDlMU243N1Q4U2VwcGFwanhVaWRYb3llNk1GRVJFb3Y2eDRIYmkyV3U4ekZPeEtqbFZLMGFtZ1p5QWNXY3E1NVo3d2Y0dURrcU5XWjQwMVc2Ny1td2k1ZzBIZUxhZ2J0M0dpeWpwaGN0OXc?oc=5",
+      "fonte": "Rádio Capinzal",
+      "publicado_em": "2026-12-04T16:04:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -192,17 +214,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Tentativa de assalto a caminhão na BR-277 termina com dois presos em Cascavel - Rádio Difusora do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON2ZrZTdUZWFraWQwRExqdTJaSTRsVW85dVhQa3l4c2hxbGJsSHVKckVWUURqZTVmaExES2RwdURRYl9mVTBnZG82SmV2NExxc1puZGU4V2xwdUg3SEo2VFphQzVrOEZBRGFVZUtZU3c4UUliSEl5VlhHWEMyUUpEU1p0dWpibVB5Y3FaVG81NUxkcXNaekxGMm5Tb250WW1Vc200cVlB?oc=5",
-      "fonte": "Rádio Difusora do Paraná",
-      "publicado_em": "2026-12-04T13:59:58-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -621,6 +632,17 @@
       "publicado_em": "2026-12-04T08:54:59-03:00",
       "resumo": "",
       "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carcaças de animais caem de caminhão e provocam acidentes na Fernão Dias, em Estiva - Portal da Cidade - Pouso Alegre / MG",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLWZmcEhGY2F0U2tuNEVhc2wwdHd3RkdKY2JnVUJVQTFhanUyYl9xV2tzZlpvaEdjdl9sQ3VPa0x4ZkpGb24yR3pDakxmZW42WnNDWHUzdThMMGY4ZEUtMTNqQ3BkemJRRzcyWEVLZGZYZjg1QUEtVFZCTjQ3b0tnTjlURWstdlFXeUw1LWpOUVN0TDJpLWJSZHVDTEppenJreHpqdk1GMTVFY0ZreG1Yai1FYzg4RVhwSGJ1SE1ZMHlzVVdBRFBLU0F5SmRuZk9oT05kSXZPNzRXX1Y3?oc=5",
+      "fonte": "Portal da Cidade - Pouso Alegre / MG",
+      "publicado_em": "2026-12-04T08:46:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-381"
       ]
