@@ -1,21 +1,43 @@
 {
-  "atualizado_em": "2026-12-04T13:30:22.972061-03:00",
+  "atualizado_em": "2026-12-04T14:31:34.270008-03:00",
   "estatisticas": {
-    "critico": 38,
-    "alto": 17,
-    "medio": 3,
+    "critico": 40,
+    "alto": 16,
+    "medio": 4,
     "baixo": 12
   },
   "itens": [
     {
-      "titulo": "Acidente entre dois carros deixa uma pessoa morta e cinco feridas na BR-116, na Bahia - Aratu On",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmtsR1A2RWN3Z0kzalYya3pONzNoNml5QkFISG1ZeVpmQ2hfSUo4SkZKVWdJcE5jZDBXRFRSQm1OOW1hR1ViaHRpTy1Nd2ZUUENFbWJzQ0F3Mk82MVZ3M01wQ0p1UHdRZmJORGhWWGlnMHlRazZCT21ocEpkRW5QSm1tM09qclVfWEV5U2xkbVZxZWI4QUtNdWdMU2R3cVF5LS1DbVl1dks1ODNXV1RHSDV4QVVQME9PbUVJUUtYYzJoWGgzN0o4?oc=5",
-      "fonte": "Aratu On",
-      "publicado_em": "2026-12-04T12:41:00-03:00",
+      "titulo": "EPR Régis assume operação da BR-116 neste sábado (5) entre o Paraná e São Paulo - União Metropolitana Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWtBZE1qWkt2QVYzSjJvWjY0bFpXTUoyVjBBU1VCeXBMdHFSdTg2MndHZl9XQ1puMzZIeGJ5cVlYdHFQTnFWSnV5TjVxYWVrVnlpYTRNWXIzNlM1RWhsV25LZFluMkx0MHdrS0ljWGF4ZmhCckFva25xcDBxb2lWcFhsYXk3d0IxNzlPcGU3djdhN2VBREplOTdZMlY2aHROTnljYjVIaG9hcldraDFrR0NR?oc=5",
+      "fonte": "União Metropolitana Curitiba",
+      "publicado_em": "2026-12-04T14:03:00-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal na BR-116, em Jequié, deixa uma pessoa morta e cinco feridas na Bahia - Portal Salvador FM",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbHVVcDUzcks1ckV3bEY5NzBleGhURXNOekoxTnRoWDF3VW1XN2RrdDRmYTRVSTBMSFk4WnIyVWkyZEVVZTZFMGthZ1FWMVlkVVgzUE1BNmMyQ3QxclJjZkpjRjdnT2VNWjlTUnJiSTEwQUxBRUJ4RnZRSVVvTlZjTExsZUdIclJxWWpUSnA3WGtzRm42aU5wM19QdW5DNzRrNF9yNE16X3NtamJfWGlYeWNyZFAyOHM?oc=5",
+      "fonte": "Portal Salvador FM",
+      "publicado_em": "2026-12-04T13:37:29-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Derramamentos de cargas na pista provocam batidas e congestionamentos na Fernão Dias em MG - G1",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ1VOOXNiVURfS1RVbHJrX1QyVjNWMmp6RFBNdURQMW1SV09EUG00OE8xR3JPRFlBSHhPLWhZRlE2dG02U0RmX2NfTWFEbWtQSUNZdEVXMnpmM0pidUVCLVFleHBfanpTN2hXSVh0cDR5S3d5VHVxaTFrQzVQaFl4bHJMRmhUbXp3cnRUMXdQY0hmbTl2TmxOSVJoU1VGN216WU5wOVU2TjZQRk4ydlNkcmNpZ2ZNRUhQenV1ZG5SNVpLaGRHTUljRE51VFNYalhKU0FhaC1STlRPdWlPM1A5dnpiZVdmSmfSAfYBQVVfeXFMTV8wNHFteVliYUpYU3c2RXpiSk5sV2ZFTTJ2enUzNllISnFKU0UyNURuSXVjXy1CcFNRV1VQQVpwOEdpcWo2X0RaRmQ2djZjYnl3TDFlYzNpZkN1WmpNUVl2djRhVlpsQ0lYdGJnaEpna1VsaWp5QjNVSjBnZVMyeWpILWhoanEzcExhMkJac2ZQMXV5QVQ4Z1lianVhWmJyeWlaaVE4UzhZOUZLM1dMQkhlNWdVRGt2MW9BeUlWSG9QOTVqcGZnY1NHd2NqaFVJT2VxbmloU3N6R0k2djBkcGZGYlhNS2FJQkhKb1FjcEJqRzdSaXhR?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-04T12:17:45-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -27,6 +49,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Laudo confirma infarto em motorista que morreu após colisão entre dois ônibus na BR-153 em SC - ND Mais",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdnpfN1JVVGxoc3NWZTF2cDlQZmFFdmJ5SU42R2NIZlJHaXE1eTJIdHV5UnlZTzZPZ2hhYUc4aGN4blFDdDFOUlR6RzVhZEVZNWUtNmRfMS1MTG5MeXJOQmZ0TjlLWmdWN1VNN0pTQWVIM0dkdEZVYXJ3cUprNElqdU5MdHVBcmZONnl4RGxhdE4zbUJPVGZ1STctWEFKODUtTU1Eczk0d19Ib29JQ0NvaEIwZEQ5Vl85SEFfVmVYMVZxUWs?oc=5",
+      "fonte": "ND Mais",
+      "publicado_em": "2026-12-04T11:47:11-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -125,6 +158,17 @@
       "publicado_em": "2026-12-04T10:45:25-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "São Leopoldo: engavetamento entre dois carros e uma van gera tranqueira quilométrica na BR-116 - DuduNews",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON05aZ3JYZFo1am8xVTVHZFNwUTNMRTJYb1hJc0tTUE1BWUJJWVh4M1NnNk9CRk0yVVVPZnN3TUFNbF9IeTNZZUhtR1lUcnNpM0FFZl93cDJtRGJHM2FMa0RjVFdLOXV0S1k0UjZ3VGF1aWp4MTkySkZzV2JJc040YzNBQ2F2Sjl4SnpuMVdHekgyN0pGNnB1UXNyQk5ud2ltZXRsRnc1SEdyRWJSc29JNC1ieWJaZnlZb0E?oc=5",
+      "fonte": "DuduNews",
+      "publicado_em": "2026-12-04T10:39:25-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-116"
       ]
@@ -339,6 +383,17 @@
       ]
     },
     {
+      "titulo": "OVALE: Acidentes entre caminhões travam Dutra e deixam feridos no Vale - sampi.net.br",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaTdtMl9EYTFRTXV1cTFrV0RsOHBGdmlEVFZWNS04ZnozTk9pZF82ODQ1eERiU0x3RzlLczZsSlJRRkk1c2o3cGotVkJnWnN4Q202NFlWSHBSVHc2R1F4Z1V6WHU4dTJWbjl1Ujk0TC1MdGVVMVdTQ29UMk9qZDBibjh1ZWdOR0pCQkxOWXRnSDZLcmhXaGtEcGZhSDRhMmZKODZTVzhjZUZ3WGlOUE1CQzhQMFlqT3dmSHMyQ0I1WDRGZml2UlFZNDd6Zw?oc=5",
+      "fonte": "sampi.net.br",
+      "publicado_em": "2026-12-04T08:52:24-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Pedestre de 32 anos morre após ser atropelado na BR-277, em Cantagalo - RRMAIS",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTk01NGhSY2NJTWltX2h4YW1OOGVpV1pGeS01LXhMVXNnaHptSEk5N3J4aVAyTGxoc2F0N2kyN01fTlRjSmVXYjQ1SDlSUnlGWFNfeDl4Tkg1WUxLdFBZM3VIMm54Q0dKMjMzVGRRVDBqWHVzOGRtYmo0R3NlTHJBdEZQWUxXRWR2NHZ4eXZXd3BnOXUzQ0xyNXhaSWFiMGtrRlNLeElzNTVidzYzaGNnbEI5V1hNM0k?oc=5",
       "fonte": "RRMAIS",
@@ -537,6 +592,17 @@
       ]
     },
     {
+      "titulo": "Motorista que morreu em acidente entre ônibus na BR-153 é identificado - Aliança News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWG5rYmlzQ0FoQkYtdnVvM2RTMmRMejRyb29NMUZ0ZGZORDZjLVE3X1dwd0lxT2hmSjg2Q0poZVlKSGtLWEF0eTFhNGtlVmY4UWRWdGZ1MVV3cHk4OXQ5NVR1czNWTTZPVzJGYVV2djZkdi1MckdlSDJHNVhPaGJBSjBmeFl3LUZMRkkxVXZ2eXdSR1NiYmtyWkh6NXJMRXNTYkxhVW9xXzRfeUHSAZsBQVVfeXFMUHNQc2ZQZlVrTUxxUC1TTnpHMXI5aHFUS3MtaE9oRXdWS3UtM2loS05acnkybXBfeXRSb3FNV050V21nT3JqLXpLbkZsTFRHMWowVUlIbkdKYVk1ZTUtcnhtZlNtRHh2eVZvUWZXSmdNVjlrRTAzX0R6d2Itejgxb04wbnUtRGtyalJub0xYRHR4bWMyUTVkWDlCWlE?oc=5",
+      "fonte": "Aliança News",
+      "publicado_em": "2026-12-03T18:15:01-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "PR-423 tem desvio provisório em Campo Largo até 26 de fevereiro de 2027 por causa da duplicação - União Metropolitana Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHhwNTFqWDBKUHZiNVVwa2g1a3dtUGNhblN6Y2tyYk5DTXF4WDF1SGpCVmFkZUhFQVhsZ2NuSlhWUjlLNjhmc3QwTVpObzJKbTJueHNYTmlzY0N2Mk5ZaUZCWkpueXlDRGlrUXQyamFVV0JiVTZfWWtSZFA1RjdPZUhQZ05WLUpGNFJNNFctOHkxQ1lsTEpkU1UtZ1FxOTQxUjZWMHhVT2RadUZIQklNdjNXVU5KM0ZCUGcwTk0tUkFfZnhWam1KOGtB?oc=5",
       "fonte": "União Metropolitana Curitiba",
@@ -731,50 +797,6 @@
       "publicado_em": "2026-12-03T14:53:56-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Dois caminhões pegam fogo após acidente fatal na BR-116 em Minas Gerais - DiviNews",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObzJBSnNNRnBwbi1HTDF2aDhFX0xFQjV5TG14WWNfM0w3V21NUUZKajU5V01yWVZtTG5RbUtUTDI1VkRfOUFDN0hTWE55LVdhUUZmMm9fRG15Ny1sckhwajJQZXBmYmlhVGZaU3k5Z3dDcS0zY3hsSE05bVdxbHB3MnlJWDhHVGIxd0xseUdzOTBWZFlLUXBJRGhlMmt1bmJLRHRoanRFQQ?oc=5",
-      "fonte": "DiviNews",
-      "publicado_em": "2026-12-03T14:23:12-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motorista fica preso às ferragens após caminhonete bater na traseira de carreta na BR-116 - G1",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMDYtUk5qUzJoU04zSTlCU04xb2tZOWxqTGZOX2QyOEhYOEZHbEF4QkFyb0Z3ZTFBdHdaOFltcXJzaHJfbDNyT2hkQ29pTmlKLVBGd2pESFA0QzFoSlRTVDhrLVI5VWZzbWN0MzR5dHRFVlZ5SXp0VmJBR2tEVUc2OUtWNjJXd0oydEg3N1hLeVZfbGJPdkxmeW9GaXp2R2RyZnhDWXdkeWZGOFp0NUJFV0FVaFlJZlZWa0tONU1GdjNFV0NKN3Z3YjdpblE4T2p0Q1pvSWZqdXUwY2FiRUtSNkdmRm5DZEJ6eFdrRGNNUdIB7wFBVV95cUxNMDYtUk5qUzJoU04zSTlCU04xb2tZOWxqTGZOX2QyOEhYOEZHbEF4QkFyb0Z3ZTFBdHdaOFltcXJzaHJfbDNyT2hkQ29pTmlKLVBGd2pESFA0QzFoSlRTVDhrLVI5VWZzbWN0MzR5dHRFVlZ5SXp0VmJBR2tEVUc2OUtWNjJXd0oydEg3N1hLeVZfbGJPdkxmeW9GaXp2R2RyZnhDWXdkeWZGOFp0NUJFV0FVaFlJZlZWa0tONU1GdjNFV0NKN3Z3YjdpblE4T2p0Q1pvSWZqdXUwY2FiRUtSNkdmRm5DZEJ6eFdrRGNNUQ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-03T14:16:27-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "SP: batida de caminhão com carros na Dutra deixa cinco mortos - Acessa.com",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWIyZkJ0cW9qWjdSUkliczl5VnZVal9Uc2ZIeHpUeWtiOERsMmlqQ05MNDNrbDRzWS1QeGRpM05fNlVhU3p1LVYtMmhNdzZVMldPUERFYjJLeTZqWjFZSThKZWw1TEFTbzBvYjB5dFZIcnloVk5vZXFRUHU3LUFpZk82SlZrcWQ0VTNqdVdmQk43SXlCY3BoSVE0TW9VTVhOZ1JZUG9LRHhsZV80TDZHZzQxQTVaYnPSAbcBQVVfeXFMT3FiMmZCdHFvalo3UlJJYnM5eVZ2VWpfVHNmSHh6VHlrYjhEbDJpakNOTDQza2w0c1ktUHhkaTNOXzZVYVN6dS1WLTJoTXc2VTJXT1BERWIyS3k2aloxWUk4SmVsNUxBU28wb2IweXRWSHJ5aFZOb2VxUVB1Ny1BaWZPNkpWa3FkNFUzanVXZkJON0l5QmNwaElRNE1vVU1YTmdSWVBvS0R4bGVfNEw2R2c0MUE1WmJz?oc=5",
-      "fonte": "Acessa.com",
-      "publicado_em": "2026-12-03T14:14:27-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Dnit rejeita impugnações e marca para janeiro licitação da pavimentação da BR-153 entre Passo Fundo e Erechim - Rádio Tapejara FM",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQXRtZ3RPZE5FZlA0Sjh2V1F6ZWgxM1ZzRXVkT2RDVWE0OXNSNk92T0RhbDhwWVl1TkhBdEtTRG8yTGQwY1B4R2pJRzZsTWhtMDhLQ1M5Nk9NLVpVd0oxMkVGYThJVzVvRndMdkt3NXFWUzkxMVpZd1Z1R3Yyakh5d2FZMmNuRkJPeHpDaDlXeU5XNEFEUlQ3b2tiR0hTWGZsaDZnVWROUWVBSmNQSmRtZ19FSDFrbWJkX21ZUFVWYkh6VExkaHZYUm9OQWVMLUdlTnFkTHlZejVzWkRGbW4wdnQ3TzB1ZDJuemhuTA?oc=5",
-      "fonte": "Rádio Tapejara FM",
-      "publicado_em": "2026-12-03T13:49:32-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-153"
       ]
