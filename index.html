@@ -7,7 +7,49 @@
   <meta name="description" content="Segurança na Rota — Via Dupla Transportes. Monitoramento automático de rodovias, acidentes, bloqueios, obras e clima nas rotas, atualizado a cada 10 minutos." />
   <title>Segurança na Rota | Via Dupla Transportes</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
- <link rel="stylesheet" href="css/styles.css?v=2" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+  <link rel="stylesheet" href="css/styles.css?v=3" />
+  <style>
+    /* ===== mapa das rotas (Leaflet) ===== */
+    #mapa-rotas {
+      height: 460px;
+      width: 100%;
+      border: 1px solid var(--borda);
+      border-radius: var(--raio);
+      overflow: hidden;
+      z-index: 0;
+    }
+    .leaflet-container { background: #101014; font-family: var(--fonte); }
+    .leaflet-popup-content-wrapper,
+    .leaflet-popup-tip {
+      background: var(--painel);
+      color: var(--texto);
+      border: 1px solid var(--amarelo-borda);
+      box-shadow: var(--sombra);
+    }
+    .leaflet-popup-content { margin: 12px 14px; }
+    .popup-nome { color: var(--amarelo); font-weight: 800; margin-bottom: 4px; }
+    .popup-trajeto { font-size: 0.86rem; margin-bottom: 8px; }
+    .leaflet-popup-close-button { color: var(--texto-suave) !important; }
+    .leaflet-tooltip {
+      background: var(--painel-2);
+      color: var(--amarelo);
+      border: 1px solid var(--amarelo-borda);
+      border-radius: 6px;
+      font-weight: 700;
+    }
+    .leaflet-control-zoom a {
+      background: var(--painel) !important;
+      color: var(--amarelo) !important;
+      border-color: var(--borda) !important;
+    }
+    .leaflet-control-attribution {
+      background: rgba(11, 11, 12, 0.7) !important;
+      color: var(--texto-suave) !important;
+    }
+    .leaflet-control-attribution a { color: var(--texto-suave) !important; }
+    @media (max-width: 720px) { #mapa-rotas { height: 340px; } }
+  </style>
 </head>
 <body>
 
@@ -118,6 +160,15 @@
       <div class="eixos-grade" id="eixos-grade"></div>
     </section>
 
+    <!-- ===================== MAPA DAS ROTAS ===================== -->
+    <section class="painel" id="mapa-rotas-secao">
+      <div class="painel-cabecalho">
+        <h2>🗺️ Mapa das Rotas</h2>
+        <span class="mini-legenda" id="mapa-rotas-contagem">rotas da frota no traçado das estradas</span>
+      </div>
+      <div id="mapa-rotas"></div>
+    </section>
+
     <!-- ===================== ROTAS DA FROTA ===================== -->
     <section class="painel">
       <div class="painel-cabecalho">
@@ -127,11 +178,11 @@
       <div class="rotas-lista" id="rotas-lista"></div>
     </section>
 
-    <!-- ===================== MY MAPS ===================== -->
+    <!-- ===================== MY MAPS (paradas) ===================== -->
     <section class="painel" id="mapas" hidden>
       <div class="painel-cabecalho">
-        <h2>🗺️ Mapas da Frota</h2>
-        <span class="mini-legenda">rotas prontas para o GPS · Google My Maps</span>
+        <h2>📍 Paradas e Apoio</h2>
+        <span class="mini-legenda">pontos de parada da frota · Google My Maps</span>
       </div>
       <div id="my-maps-area"></div>
     </section>
@@ -169,6 +220,7 @@
     <div class="rodape-base">© <span id="ano"></span> Via Dupla Transportes Rodoviários LTDA · Segurança em Primeiro Lugar · <a href="admin.html">⚙️ Gerenciar BRs e rotas</a></div>
   </footer>
 
-  <script src="js/app.js?v=3"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="js/app.js?v=4"></script>
 </body>
 </html>
