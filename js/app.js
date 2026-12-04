@@ -360,10 +360,9 @@ function renderizarMapaRotas() {
   if (mapaRotas) return; // já desenhado — o conteúdo das rotas é estático
 
   mapaRotas = L.map(area, { scrollWheelZoom: false });
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
-    subdomains: "abcd",
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 18,
-    attribution: "&copy; OpenStreetMap &copy; CARTO",
+    attribution: "&copy; OpenStreetMap contributors",
   }).addTo(mapaRotas);
 
   const camadas = [];
