@@ -13,6 +13,7 @@ const estado = {
   noticias: null,
   clima: null,
   rotas: null,
+  rotasGeo: null,
   meta: null,
   filtro: "todos",
   eixoFiltro: null,
@@ -79,12 +80,14 @@ async function carregarTudo() {
     buscarJson("data/clima.json"),
     buscarJson("data/rotas.json"),
     buscarJson("data/meta.json"),
+    estado.rotasGeo ? Promise.resolve(estado.rotasGeo) : buscarJson("data/rotas-geo.json"),
   ]);
-  const [noticias, clima, rotas, meta] = resultados;
+  const [noticias, clima, rotas, meta, rotasGeo] = resultados;
   if (noticias.status === "fulfilled") estado.noticias = noticias.value;
   if (clima.status === "fulfilled") estado.clima = clima.value;
   if (rotas.status === "fulfilled") estado.rotas = rotas.value;
   if (meta.status === "fulfilled") estado.meta = meta.value;
+  if (rotasGeo.status === "fulfilled") estado.rotasGeo = rotasGeo.value;
   estado.erro = resultados.every((r) => r.status === "rejected");
   estado.ultimaCarga = new Date();
   renderizar();
@@ -99,6 +102,7 @@ function renderizar() {
   renderizarFeed();
   renderizarClima();
   renderizarEixos();
+  renderizarMapaRotas();
   renderizarRotas();
   renderizarMapas();
   renderizarFontes();
@@ -333,6 +337,68 @@ function renderizarEixos() {
     .join("");
 }
 
+/* ------------------------- mapa das rotas (Leaflet) ------------------------- */
+
+let mapaRotas = null;
+
+function renderizarMapaRotas() {
+  const secao = $("mapa-rotas-secao");
+  const area = $("mapa-rotas");
+  if (!secao || !area) return;
+  const rotasGeo = estado.rotasGeo?.rotas ?? [];
+  if (typeof L === "undefined" || !rotasGeo.length) {
+    // sem biblioteca do mapa (sem internet) ou sem o data/rotas-geo.json ainda
+    secao.hidden = true;
+    return;
+  }
+  secao.hidden = false;
+  const contagem = $("mapa-rotas-contagem");
+  if (contagem) {
+    contagem.textContent =
+      `${rotasGeo.length} rotas no traçado das estradas · clique numa rota para ver detalhes`;
+  }
+  if (mapaRotas) return; // já desenhado — o conteúdo das rotas é estático
+
+  mapaRotas = L.map(area, { scrollWheelZoom: false });
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+    subdomains: "abcd",
+    maxZoom: 18,
+    attribution: "&copy; OpenStreetMap &copy; CARTO",
+  }).addTo(mapaRotas);
+
+  const camadas = [];
+  rotasGeo.forEach((r) => {
+    const linha = L.polyline(r.coords, {
+      color: "#F6CC00",
+      weight: 4,
+      opacity: 0.9,
+    }).addTo(mapaRotas);
+    linha.bindTooltip(r.nome, { sticky: true, direction: "top" });
+    const mapaUrl =
+      "https://www.google.com/maps/dir/?api=1&origin=" +
+      encodeURIComponent(r.origem) +
+      "&destination=" +
+      encodeURIComponent(r.destino);
+    const eixos = (r.eixos ?? [])
+      .map((e) => `<span class="chip-eixo">${escapar(e)}</span>`)
+      .join("");
+    linha.bindPopup(`
+      <div class="popup-rota">
+        <div class="popup-nome">${escapar(r.nome)}</div>
+        <div class="popup-trajeto"><b>${escapar(r.origem)}</b> → <b>${escapar(r.destino)}</b></div>
+        <div class="rota-chips">
+          ${r.corredor ? `<span class="chip-corredor">${escapar(r.corredor)}</span>` : ""}
+          ${eixos}
+        </div>
+        <a class="btn-mapa" href="${escapar(mapaUrl)}" target="_blank" rel="noopener">📍 Abrir rota</a>
+      </div>`);
+    linha.on("mouseover", () => linha.setStyle({ weight: 6, opacity: 1 }));
+    linha.on("mouseout", () => linha.setStyle({ weight: 4, opacity: 0.9 }));
+    camadas.push(linha);
+  });
+  mapaRotas.fitBounds(L.featureGroup(camadas).getBounds().pad(0.08));
+}
+
 function renderizarRotas() {
   const lista = $("rotas-lista");
   const rotas = estado.rotas?.rotas ?? [];
@@ -397,7 +463,7 @@ function renderizarMapas() {
     </div>
     <div class="my-maps-frame">
       <iframe src="${escapar(embed)}" loading="lazy" allowfullscreen
-        title="Mapas da frota — Google My Maps"></iframe>
+        title="Paradas e apoio da frota — Google My Maps"></iframe>
     </div>`;
 }
 
