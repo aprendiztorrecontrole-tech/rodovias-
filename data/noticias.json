@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-04T19:15:31.612589-03:00",
+  "atualizado_em": "2026-12-04T19:21:41.552434-03:00",
   "estatisticas": {
-    "critico": 34,
+    "critico": 36,
     "alto": 22,
     "medio": 5,
-    "baixo": 11
+    "baixo": 12
   },
   "itens": [
     {
@@ -140,6 +140,17 @@
       ]
     },
     {
+      "titulo": "Laudo confirma infarto em motorista que morreu após colisão entre dois ônibus na BR-153 - Rádio Capinzal",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVNid0tEd21xTjBZZXV4ZlNZR0k1Tm84cElzM3RKMGJYWnlZb1dpTlowUG9HZE5OdTdlZHZ6U3RaU1ZTdUpmZF9nbk1xSGs0V1lSdzFzMlRfdF85eDlMU243N1Q4U2VwcGFwanhVaWRYb3llNk1GRVJFb3Y2eDRIYmkyV3U4ekZPeEtqbFZLMGFtZ1p5QWNXY3E1NVo3d2Y0dURrcU5XWjQwMVc2Ny1td2k1ZzBIZUxhZ2J0M0dpeWpwaGN0OXc?oc=5",
+      "fonte": "Rádio Capinzal",
+      "publicado_em": "2026-12-04T16:04:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "DNIT confirma adiamento na entrega das obras de recuperação da BR 116 entre Caxias e a ponte do Rio Caí - Rádio Caxias",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3V3T1JnOTI2V0czOHRHNjNwdnZvS1BCVGVoZGhoSW1HeFIybXdXaVltMDUwN2ZjRmpneGV1VURWTER5THZLTVBnR2RtVVdhVkdDMEZmd0gtQ3lIN1J2RThaM2hwdkx2cTRPalo1SXNCRzFWWVNrWkozM20xbG5YLTZxQzZyT2hQbjl1MkxLOHhFZnRsTm9uZmlxaS1YaEh1Nlh4aWV1TWJTbElWU2pnR2g2ajFsTDhsekhkejAxcFVadElWZ28ySUViOFlIeHFk?oc=5",
       "fonte": "Rádio Caxias",
@@ -159,6 +170,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal na BR-116 deixa uma pessoa morta e cinco feridas na Bahia - Portal Abrantes",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUnRGcVA5OWJBdjZGMW5FWkZaa2Q4SlAtUmkxT1BPMk1BdVl2MWhKeGdDNXFxUTR2OFFRYnI3Z21JWUlXZS1iVDc1STRIeGhwY2gyS3ZOT0lVLUg4VjF1RDh3V0Y2eVNEcjJ2cHh3NWFRQ052eHNpc29HVDBLQWlSYVRuYmFNZENlVmVjc3ZaNDVkS3N4OTFNa1AtSjNhdnk0YkxSYjBmVERJaHA5bUI4TnNqOE5IMTZpaDdlOFhB?oc=5",
+      "fonte": "Portal Abrantes",
+      "publicado_em": "2026-12-04T15:42:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -272,17 +294,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre dois carros deixa uma pessoa morta e cinco feridas na BR-116, na Bahia - Aratu On",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmtsR1A2RWN3Z0kzalYya3pONzNoNml5QkFISG1ZeVpmQ2hfSUo4SkZKVWdJcE5jZDBXRFRSQm1OOW1hR1ViaHRpTy1Nd2ZUUENFbWJzQ0F3Mk82MVZ3M01wQ0p1UHdRZmJORGhWWGlnMHlRazZCT21ocEpkRW5QSm1tM09qclVfWEV5U2xkbVZxZWI4QUtNdWdMU2R3cVF5LS1DbVl1dks1ODNXV1RHSDV4QVVQME9PbUVJUUtYYzJoWGgzN0o4?oc=5",
-      "fonte": "Aratu On",
-      "publicado_em": "2026-12-04T12:41:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Familiares lamentam morte de motociclista em acidente na BR-101: \"Sentiremos muito a sua falta\" - CBN Total",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUjFFcEE2SVFJSEhmSUx2SldMNUZ3QTZOWExVWS10aHI3VUlMeHhCak1VNC1ZdnBMUjhDQlJGZ281cms3OGtCeEhOZEtSOTVkT0hDOFFNUjlKVTBnN2lXeTJjUVdsTzE0eDMtV0dZMGVwbDB2WnIyUURlR1RkZWZiX1JiQWo3dUtQWFF4OWhYMDBTRmRGM05YVnliOXdBM2l6U2pkX1ptcWZQdnRlU2s3eGg5TV9teGxjMVJJc2dkaDdNVVE?oc=5",
       "fonte": "CBN Total",
@@ -294,7 +305,7 @@
       ]
     },
     {
-      "titulo": "Derramamentos de cargas na pista provocam congestionamentos e batidas na Fernão Dias em MG - G1",
+      "titulo": "Derramamentos de cargas na pista provocam congestionamentos e batidas na Fernão Dias, MG - G1",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ1VOOXNiVURfS1RVbHJrX1QyVjNWMmp6RFBNdURQMW1SV09EUG00OE8xR3JPRFlBSHhPLWhZRlE2dG02U0RmX2NfTWFEbWtQSUNZdEVXMnpmM0pidUVCLVFleHBfanpTN2hXSVh0cDR5S3d5VHVxaTFrQzVQaFl4bHJMRmhUbXp3cnRUMXdQY0hmbTl2TmxOSVJoU1VGN216WU5wOVU2TjZQRk4ydlNkcmNpZ2ZNRUhQenV1ZG5SNVpLaGRHTUljRE51VFNYalhKU0FhaC1STlRPdWlPM1A5dnpiZVdmSmfSAfYBQVVfeXFMTV8wNHFteVliYUpYU3c2RXpiSk5sV2ZFTTJ2enUzNllISnFKU0UyNURuSXVjXy1CcFNRV1VQQVpwOEdpcWo2X0RaRmQ2djZjYnl3TDFlYzNpZkN1WmpNUVl2djRhVlpsQ0lYdGJnaEpna1VsaWp5QjNVSjBnZVMyeWpILWhoanEzcExhMkJac2ZQMXV5QVQ4Z1lianVhWmJyeWlaaVE4UzhZOUZLM1dMQkhlNWdVRGt2MW9BeUlWSG9QOTVqcGZnY1NHd2NqaFVJT2VxbmloU3N6R0k2djBkcGZGYlhNS2FJQkhKb1FjcEJqRzdSaXhR?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-04T12:17:45-03:00",
@@ -379,6 +390,28 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Carro bate em carreta no acostamento da Bandeirantes e deixa uma pessoa morta em Campinas - O Regional Net",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUXlLTVZKZkRCUk1mTDNjMGdkbXhzUDFpd0xpLXNXWlBabWhkU0NZaXFYSG05ZnlWTDRRandpVUwwUUtWczdWLVZLSlJUeW4wcWZZd0hEMHZnVkVzWDBqYXRWLVZZQ09aQjUtUllwZFVJYkJKWkVRSTVDY241enpGRE5OZXVZSlRMX29LdnYtYTlqMDNkNk4yeGRxdlRERm9TNWVaMk5pZjlwU2ViamxiWG1IcXN3c0pNTnc?oc=5",
+      "fonte": "O Regional Net",
+      "publicado_em": "2026-12-04T11:08:14-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
+      "titulo": "IDOSO DE 89 ANOS MORRE APÓS SER ATROPELADO POR CAMINHÃO NA BR-376, NO PARANÁ - oesteagora.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeWZvOTM3QXhWdnphcnFnZWM4cUYzUVVLWHJ3SzNpdlVNRzJ0aXBfbDRtUm1obk9pS0JYbDhjQk14WVFHczYzREZHTDNfVE5xYzYzdFliWkNVM3NFSHJyVGFMck9VQS01ZUdOT3hlSjkzd3Z2WHM1SlpHbHVvc3VFRElmTlNlMUROVzdVcjc1dGNjQWZLa1BTVjE1LVRuR3hQcnZMc3h2OWlfUHl0bmJTUFhCelFfN29Q?oc=5",
+      "fonte": "oesteagora.com.br",
+      "publicado_em": "2026-12-04T11:05:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -570,17 +603,6 @@
       ]
     },
     {
-      "titulo": "PRF apreende 324,5 kg de maconha após perseguição na BR-277, no Paraná - SOT",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd3NCLWQwVGJMN1BRZGxrbDRkM0tTbVcxUi15TkEya1FzX09jcWVzdWZoWFZRQnFELTRiam9QMkRuV053b1M3VnlmaHdoZEtHVUsyS2lGZk1SSVU0amw2VDNiWWxYUUJIWDRHQWliVkxfYlRqZWVMSURDVTNKQ2Q2RU9hNDdtYUZwcnRIdUV5S3hfZnhhVlRKcG5Ublh3NjhDdHhv?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-04T09:28:13-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente entre cinco veículos deixa um morto e seis feridos na BR-381, em Sabará - Hoje em Dia",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWmt3c3BKMmhMWFM1OUJ5MFlmUklHRjJuUXhLNldsdGU2dUdiRFBZcThDYW4xRkV0SkVzZlh5OXNXQmNFZXJVa05JcmU1Z1Rtb1I5NUdtSUppaGpPb1c2M2hQbXhSeFMwWHIybFYyRHhUR2UxVm5nWTMtaWg0azB4RE9ycDBEVFM5cFRENldSbGdzLW1OTGhGZnB4SWZMd0luSGRfbGZ1c2pGLWxOQ3VENXZqMkxnb01OaTBnYkVpa0JRdw?oc=5",
       "fonte": "Hoje em Dia",
@@ -589,6 +611,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "15 mulheres de Panambi seguem internadas após acidente entre ônibus na BR-153, em Santa Catarina - Sistema Província de Comunicação",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOajdKaUFyWHdZelQzYmFKQkJLWU1RTGxIM1ZSMnFWQ1d1TTA3MGVYWHZ4ZTZYTXFvX1dDSGF3aXNoNUNzcGRJSUNQSE0teWtQT1hldUllUVVNeVdHVFlXYVpwY3hhYmZCN2xGSGgyb2lCek1OblMtYy1vTkxvVTZ3RDN0SGIyM3piR0VvbDlxSjdsVGxIa3BxOXRvd19TTGJ4RzFwTWk5Ni1HakhqUlVtcjRpRWkwRi1RaEU3eElIeWlTRFo2T2VDN0NGcnJiRWFqZWVmSFhkT24?oc=5",
+      "fonte": "Sistema Província de Comunicação",
+      "publicado_em": "2026-12-04T09:24:01-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -655,6 +688,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Pedestre de 32 anos morre após ser atropelado na BR-277, em Cantagalo - RRMAIS",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTk01NGhSY2NJTWltX2h4YW1OOGVpV1pGeS01LXhMVXNnaHptSEk5N3J4aVAyTGxoc2F0N2kyN01fTlRjSmVXYjQ1SDlSUnlGWFNfeDl4Tkg1WUxLdFBZM3VIMm54Q0dKMjMzVGRRVDBqWHVzOGRtYmo0R3NlTHJBdEZQWUxXRWR2NHZ4eXZXd3BnOXUzQ0xyNXhaSWFiMGtrRlNLeElzNTVidzYzaGNnbEI5V1hNM0k?oc=5",
+      "fonte": "RRMAIS",
+      "publicado_em": "2026-12-04T08:30:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -746,6 +790,17 @@
       ]
     },
     {
+      "titulo": "Vídeo: Boi solto corre entre carros e caminhões na Fernão Dias e assusta motoristas. - www.pousoalegre24horas.com.br",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLTNEeDRreDJ5elNGbzhWVEc4OVE3aTJzcUVQV1hLNzBQVzBjWVh2MGZNU01jWWpDbVlQcmpSRkQ0SktMT21DbUxGamxELTc4YVZuNHh3cmNTTGVPMVo2M1FZVVctWGZnQVVzeUFaQlNHdWVfLTU4bWc4alVjRldoMWFnUzBEUlRYVElHZ1RjbVBPbi1OWFdwODJzbGJTU3BXalpuUVZNMExMX3BqMktpUklEYnJRbjNCTGxPQjRDQ2VpREp4NW13?oc=5",
+      "fonte": "www.pousoalegre24horas.com.br",
+      "publicado_em": "2026-12-03T21:38:12-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Vaquinha busca ajudar família de Ademir Rodrigues, motorista que morreu em acidente na BR-153 - Oeste Mais",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMnVreGJVZUFqTzdBRE9nRUNqSkRaMHRjdGc3TzZ2d2hRMFdHeF9hQ3NIWWRfWGdWZWJYQnpLUXR1a05VbmFyVnRfNEpuajV5YW1jLVlHOVRoa3kzSkdmRnFkajVUaU4tVzFGRTR0b1VJVlluY1pzU25KczU1T0RreWloS1d4NndkSUVMb2ZrWlBwOWFreF9BSjB5U1ZqQjloNnpFclEyUzl1blpxYXgwNHUtd1JwS0w0OUJrOWY2TmwwLTU5MkFhQmFXc1lIbVpLY044Z0ln?oc=5",
       "fonte": "Oeste Mais",
@@ -754,17 +809,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Homem de 32 anos morre atropelado por carro com placas de Cascavel na BR-277 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zcW9CYk5xdzRaOXVlaWhUZjBPQUZDeHhaQUVuTUxOd21RLUJHZkVCQ0xoS1plREhQWE1RcTBPWkpUWV9nUmxnSllpYw?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-03T20:21:12-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -783,17 +827,6 @@
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeC1scUJydHBfdmd3SDAwdWdaX0w0YTd6SlVmZFFsaV9FT1hEVEZZNVM3WmZsMGpJRTF6YnFEYzRjaFNWUGVGS3RzdWNfZ19DcEQzaUo1U2c0ejNTemFES0RKbm5ycVY1aHZEOGdtWENzSGZNdm1GamtzSnNNdlVKUzR6Y2VCQ1ZLUW5la0xIWDlFbDhzQnhTREdVUHA2ZDJXREpVNjU2ZXBwdFF5Rnh4YzhIMjNrdDFMdWpZaWRVWkV0RE83Q3NzV2NoM1R0N0pTNTAwU2EtT2txYlZGNldKbDBmNHdBS0Q1SDVV0gH6AUFVX3lxTE1pU2JWQmt0ZkF6VU5TUXBiYV9hNFg0Q29CS3Bodlo4bkZqa0V6SHl6M0puSjRKc0gxd2lpQTdqWG5iVGhCYmMzVlBKUDMyYkpNSE5fNVRPenRxc2pTbXlKMjVkNzF3OWEteGhLVDlyNW1xaG9fdHI2N2JpUUU5ckdqLTdDSzdVdS1YLU1JYURXMnMzakdjX0s3bjdQajdyYjZKWnk0cU5GaTRhUXdWTDFzUm9NekhHZzdGcHVSdXozSXBwNW1jcXN1WUNESFFpWmdPa2Y2YVRnOFExU1ZELUVvYU5Bdl8zeU5OUUZjMzNFa184cmNlV0tlaXc?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-03T19:26:23-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
-      "titulo": "Acidente com carro e carreta causa uma morte na Bandeirantes - ACidade ON",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaEROSXRKUjkzU2JUT2JaeWdCU2JmU010b0Zyd21aeVJWUUdGdFd6LXIwUkY4TXJHMV9GLUdzZzVCR2NhdzZHMHREVC1HUGZ5UmhHVFVSQ0ltcGZTY0lLYVJvTW1JVUpvUDd1bkFhVzczZnhSMjVlb0IxanhQZlE5SHl5dnlVX185Zk50RHVmbXA0dFNG0gGaAUFVX3lxTFAtaV9MZW5Sbk9wemVoNklIcjBYY01rYmRwcEo0OUVNWHBraExDZ0hrUVJzUGxOdG11c0M2dUVWaFhDVm9mN3hsZk0tOElqbTZzZU0xZWFjYzRVYThMWEFSR0gwM0kyenBDZTM4TEhqbVNhNGlhUDdZQjE4M1NmSjVSVkxvYlUxYnNOOXpEeW5aVXRlc0RZWGxhMGc?oc=5",
-      "fonte": "ACidade ON",
-      "publicado_em": "2026-12-03T19:19:41-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
