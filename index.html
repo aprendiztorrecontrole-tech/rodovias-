@@ -10,6 +10,9 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
   <link rel="stylesheet" href="css/styles.css?v=3" />
   <style>
+    /* fundo escuro: escurece os tiles do mapa sem afetar as rotas amarelas */
+    .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.9) saturate(0.5); }
+    .leaflet-container { background: #101014; font-family: var(--fonte); }
     /* ===== mapa das rotas (Leaflet) ===== */
     #mapa-rotas {
       height: 460px;
@@ -19,7 +22,6 @@
       overflow: hidden;
       z-index: 0;
     }
-    .leaflet-container { background: #101014; font-family: var(--fonte); }
     .leaflet-popup-content-wrapper,
     .leaflet-popup-tip {
       background: var(--painel);
@@ -221,6 +223,6 @@
   </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-  <script src="js/app.js?v=4"></script>
+  <script src="js/app.js?v=5"></script>
 </body>
 </html>
