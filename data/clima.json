@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T20:16:31.162052-03:00",
+  "atualizado_em": "2026-12-04T20:25:38.537366-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -14,7 +14,7 @@
       "icone": "☁️",
       "max": 19.5,
       "min": 14.6,
-      "prob_chuva": 92,
+      "prob_chuva": 98,
       "chuva_prevista_mm": 1.3,
       "vento_max": 18.4,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -50,7 +50,7 @@
       "icone": "🌦️",
       "max": 23.2,
       "min": 18.9,
-      "prob_chuva": 97,
+      "prob_chuva": 100,
       "chuva_prevista_mm": 12.5,
       "vento_max": 11.5,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -68,7 +68,7 @@
       "icone": "☁️",
       "max": 20.2,
       "min": 14.6,
-      "prob_chuva": 71,
+      "prob_chuva": 80,
       "chuva_prevista_mm": 1.3,
       "vento_max": 17.0,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
@@ -86,10 +86,10 @@
       "icone": "☁️",
       "max": 20.0,
       "min": 15.1,
-      "prob_chuva": 55,
+      "prob_chuva": 76,
       "chuva_prevista_mm": 1.1,
       "vento_max": 18.0,
-      "alerta": null
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Campo Largo",
@@ -104,7 +104,7 @@
       "icone": "☁️",
       "max": 20.1,
       "min": 14.6,
-      "prob_chuva": 92,
+      "prob_chuva": 98,
       "chuva_prevista_mm": 0.9,
       "vento_max": 15.4,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -122,10 +122,10 @@
       "icone": "☁️",
       "max": 20.2,
       "min": 14.8,
-      "prob_chuva": 69,
+      "prob_chuva": 90,
       "chuva_prevista_mm": 0.8,
       "vento_max": 15.9,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Quitandinha",
@@ -140,10 +140,10 @@
       "icone": "☁️",
       "max": 20.8,
       "min": 14.9,
-      "prob_chuva": 55,
+      "prob_chuva": 76,
       "chuva_prevista_mm": 1.0,
       "vento_max": 15.5,
-      "alerta": null
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Irati",
@@ -158,7 +158,7 @@
       "icone": "☁️",
       "max": 22.0,
       "min": 15.7,
-      "prob_chuva": 12,
+      "prob_chuva": 31,
       "chuva_prevista_mm": 0.5,
       "vento_max": 15.4,
       "alerta": null
@@ -176,7 +176,7 @@
       "icone": "☁️",
       "max": 23.3,
       "min": 16.5,
-      "prob_chuva": 17,
+      "prob_chuva": 13,
       "chuva_prevista_mm": 0.1,
       "vento_max": 18.1,
       "alerta": null
@@ -194,7 +194,7 @@
       "icone": "☁️",
       "max": 22.6,
       "min": 15.9,
-      "prob_chuva": 27,
+      "prob_chuva": 57,
       "chuva_prevista_mm": 0.5,
       "vento_max": 14.1,
       "alerta": null
@@ -212,7 +212,7 @@
       "icone": "☁️",
       "max": 28.3,
       "min": 20.3,
-      "prob_chuva": 14,
+      "prob_chuva": 27,
       "chuva_prevista_mm": 0.1,
       "vento_max": 22.7,
       "alerta": null
@@ -230,7 +230,7 @@
       "icone": "☁️",
       "max": 23.6,
       "min": 16.7,
-      "prob_chuva": 33,
+      "prob_chuva": 2,
       "chuva_prevista_mm": 0.0,
       "vento_max": 17.7,
       "alerta": null
@@ -248,7 +248,7 @@
       "icone": "☁️",
       "max": 26.5,
       "min": 17.1,
-      "prob_chuva": 8,
+      "prob_chuva": 5,
       "chuva_prevista_mm": 0.0,
       "vento_max": 17.7,
       "alerta": null
@@ -266,7 +266,7 @@
       "icone": "☁️",
       "max": 27.0,
       "min": 17.3,
-      "prob_chuva": 8,
+      "prob_chuva": 3,
       "chuva_prevista_mm": 0.0,
       "vento_max": 15.6,
       "alerta": null
@@ -284,10 +284,10 @@
       "icone": "☁️",
       "max": 27.0,
       "min": 17.0,
-      "prob_chuva": 67,
+      "prob_chuva": 27,
       "chuva_prevista_mm": 0.3,
       "vento_max": 18.9,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+      "alerta": null
     },
     {
       "cidade": "Cubatão",
@@ -302,7 +302,7 @@
       "icone": "☁️",
       "max": 25.1,
       "min": 19.8,
-      "prob_chuva": 99,
+      "prob_chuva": 98,
       "chuva_prevista_mm": 2.3,
       "vento_max": 13.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -320,7 +320,7 @@
       "icone": "☁️",
       "max": 23.0,
       "min": 16.7,
-      "prob_chuva": 33,
+      "prob_chuva": 2,
       "chuva_prevista_mm": 0.3,
       "vento_max": 18.1,
       "alerta": null
@@ -338,7 +338,7 @@
       "icone": "☁️",
       "max": 24.2,
       "min": 16.3,
-      "prob_chuva": 25,
+      "prob_chuva": 41,
       "chuva_prevista_mm": 0.5,
       "vento_max": 16.5,
       "alerta": null
@@ -410,7 +410,7 @@
       "icone": "☁️",
       "max": 27.7,
       "min": 18.2,
-      "prob_chuva": 98,
+      "prob_chuva": 100,
       "chuva_prevista_mm": 17.7,
       "vento_max": 15.4,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
