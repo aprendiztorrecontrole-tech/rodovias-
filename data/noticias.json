@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-04T18:29:00.193845-03:00",
+  "atualizado_em": "2026-12-04T18:29:54.819415-03:00",
   "estatisticas": {
-    "critico": 36,
-    "alto": 20,
+    "critico": 35,
+    "alto": 21,
     "medio": 5,
-    "baixo": 12
+    "baixo": 11
   },
   "itens": [
     {
@@ -104,17 +104,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal na BR-116 deixa uma pessoa morta e cinco feridas na Bahia - Portal Abrantes",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUnRGcVA5OWJBdjZGMW5FWkZaa2Q4SlAtUmkxT1BPMk1BdVl2MWhKeGdDNXFxUTR2OFFRYnI3Z21JWUlXZS1iVDc1STRIeGhwY2gyS3ZOT0lVLUg4VjF1RDh3V0Y2eVNEcjJ2cHh3NWFRQ052eHNpc29HVDBLQWlSYVRuYmFNZENlVmVjc3ZaNDVkS3N4OTFNa1AtSjNhdnk0YkxSYjBmVERJaHA5bUI4TnNqOE5IMTZpaDdlOFhB?oc=5",
-      "fonte": "Portal Abrantes",
-      "publicado_em": "2026-12-04T15:42:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -237,6 +226,17 @@
       "eixos": [
         "BR-280",
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Acidente entre dois carros deixa uma pessoa morta e cinco feridas na BR-116, na Bahia - Aratu On",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmtsR1A2RWN3Z0kzalYya3pONzNoNml5QkFISG1ZeVpmQ2hfSUo4SkZKVWdJcE5jZDBXRFRSQm1OOW1hR1ViaHRpTy1Nd2ZUUENFbWJzQ0F3Mk82MVZ3M01wQ0p1UHdRZmJORGhWWGlnMHlRazZCT21ocEpkRW5QSm1tM09qclVfWEV5U2xkbVZxZWI4QUtNdWdMU2R3cVF5LS1DbVl1dks1ODNXV1RHSDV4QVVQME9PbUVJUUtYYzJoWGgzN0o4?oc=5",
+      "fonte": "Aratu On",
+      "publicado_em": "2026-12-04T12:41:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -744,17 +744,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Vídeo: Boi solto corre entre carros e caminhões na Fernão Dias e assusta motoristas. - www.pousoalegre24horas.com.br",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLTNEeDRreDJ5elNGbzhWVEc4OVE3aTJzcUVQV1hLNzBQVzBjWVh2MGZNU01jWWpDbVlQcmpSRkQ0SktMT21DbUxGamxELTc4YVZuNHh3cmNTTGVPMVo2M1FZVVctWGZnQVVzeUFaQlNHdWVfLTU4bWc4alVjRldoMWFnUzBEUlRYVElHZ1RjbVBPbi1OWFdwODJzbGJTU3BXalpuUVZNMExMX3BqMktpUklEYnJRbjNCTGxPQjRDQ2VpREp4NW13?oc=5",
-      "fonte": "www.pousoalegre24horas.com.br",
-      "publicado_em": "2026-12-03T21:38:12-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
