@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-05T02:16:14.853944-03:00",
+  "atualizado_em": "2026-12-05T02:41:16.038737-03:00",
   "estatisticas": {
-    "critico": 32,
+    "critico": 34,
     "alto": 25,
     "medio": 7,
     "baixo": 11
@@ -217,17 +217,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre cinco veículos deixa um morto e seis feridos na BR-381 - Patos em Destaque",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tMHZUMlNDTm0xbENtQ3BSQkk1eWdDZkR2Nzd1cWNJdVd1QVROSU1IYWNZa2tFclZvTzEwVnlseW1ybWxqcFFEUFdzTF9IZ2tUbFZuNTlnMHpPMEFtS2M0VXJyaXNycXlG?oc=5",
-      "fonte": "Patos em Destaque",
-      "publicado_em": "2026-12-04T16:19:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "BR-376 terá dois bloqueios totais neste sábado na Grande Curitiba - Tribuna do Paraná",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV1RkMnJnNjRrSEJIanR0YW53dFB4WUJheHlaeXRnc2NKTExlU1JuMGVkVEZHaFh4UlRvdlM0QnNwcXlBWHpCYnlnV3ExZGJRS1hlaTFENkYybGZGdEJEc0o3R1Vvb0txV3BWVjBFVEtMd2tjemhaUDlNanJ4UUVKME5yd25LOHQ5YWVRTlJsdDlIYS1UVDNjX3dycUZaUl96cnZHdzRMUkFKMGp2SkpfQi130gG3AUFVX3lxTE5CUzZhakZzd3NjX2dZS0xlaG1JeUktcTdDTG5aWjNQendYVmJiYVZFRHg0UE5zTllMYmtiejZzT1AzX1E1dFB1aGREQ1BWbHp1cmhGaVNNMFhfQ0c4eTRLcjBpQjB2empBOXVaaVZqdjE5eUp0dFFCY3pVcVJ2aWl5dnNEMEtQakJNVVNKcTh3S05HQUFXZU5SNmFZMFczZG1hcXNRQzJpQkVkYzJUbkNsTGplWXJYUQ?oc=5",
       "fonte": "Tribuna do Paraná",
@@ -236,6 +225,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Laudo confirma infarto em motorista que morreu após colisão entre dois ônibus na BR-153 - Michel Teixeira Notícias",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTBUak53LWdWT1ZkRmxSOThUb0VETi1IcXJSUjBiVUttbEFJV1RTME91N0xhWkZFb283MS1tM3Nscjh0LXZ2ejFCTFNHWDgyWF9RS3ZiVWNyaVpKYnBGZlBaLTJDU1ZjZjdfQmtJZk9ZNm5ONlV0eC1Gb0NhWXZ5WUM5SjhuZHFWcDJRanBkQ0drUWZzYzdhVW1YMnpmOVRseDJ2M3JGdXdZaEp0ZHdZVDdMSVJpRzJXWHJpZ1d0UQ?oc=5",
+      "fonte": "Michel Teixeira Notícias",
+      "publicado_em": "2026-12-04T16:17:02-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -357,6 +357,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Laudo confirma infarto em motorista que morreu após colisão entre ônibus na BR-153 - PPNews",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbGtrSV9YRlRLZTQwXy14enJSOGZXV0ktYjZfZGJWeGpzOTc1NUxteXZkYzFJM2dobTZXNW9GVGdIQzYxS2RHQk5wTEYzZlZqckV6YnZ4VG5YeEI3ODlsUld5NDM1RDVXUTNWSHRBclZVTTdXbHVkcENzcnlteWlqVW16LXBWdnNmTzl4dWE0ZUZJNUh3cnoyT0dfYjlHQk5YUXhneXFUcXUxV00?oc=5",
+      "fonte": "PPNews",
+      "publicado_em": "2026-12-04T14:14:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -685,6 +696,17 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaW9oeENTOUZES0ZCb2tpTDY1ZWVzaGozWnhsUUdSclRaYzdWTklKRnUxRWxLV0RzZWR1bG5YZDRiUWNyMHZyV3drTHlSS2VlTDhFQ1VVb2V0UGkzSkNtZkhSQ3RrRWk3b1FyUjZIMFAtU2kwMGRONjhwWjZFS3AtTFFxODhHM0J6UWFMSWJUcGxTcDFZZHlleV9GRU5OR0JiYmJ1amUyaVlSOWZ2UUtJMUJxYURhc1JDQk9mOGFBako3aTA?oc=5",
       "fonte": "Rádio Itatiaia",
       "publicado_em": "2026-12-04T09:30:27-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente entre cinco veículos deixa um morto e seis feridos na BR-381, em Sabará - Hoje em Dia",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWmt3c3BKMmhMWFM1OUJ5MFlmUklHRjJuUXhLNldsdGU2dUdiRFBZcThDYW4xRkV0SkVzZlh5OXNXQmNFZXJVa05JcmU1Z1Rtb1I5NUdtSUppaGpPb1c2M2hQbXhSeFMwWHIybFYyRHhUR2UxVm5nWTMtaWg0azB4RE9ycDBEVFM5cFRENldSbGdzLW1OTGhGZnB4SWZMd0luSGRfbGZ1c2pGLWxOQ3VENXZqMkxnb01OaTBnYkVpa0JRdw?oc=5",
+      "fonte": "Hoje em Dia",
+      "publicado_em": "2026-12-04T09:25:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
