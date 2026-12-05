@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-04T20:31:29.797029-03:00",
+  "atualizado_em": "2026-12-04T21:13:27.478219-03:00",
   "estatisticas": {
-    "critico": 37,
-    "alto": 22,
+    "critico": 35,
+    "alto": 23,
     "medio": 6,
     "baixo": 12
   },
@@ -96,12 +96,23 @@
       ]
     },
     {
-      "titulo": "BR-277 interditada! Caminhão tomba, atinge três veículos e deixa sete pessoas feridas em Morretes - Banda B",
+      "titulo": "Caminhão tomba na BR-277, atinge veículos e deixa sete feridos em Morretes; rodovia chegou a ser interditada - Banda B",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX05vOFRLYjF0a0pRQ3JfRjRjQ2JEM2ZOdmJhZVNidFcxczlfMXByV1E5Qnpzci1SRUJQcmZ5a0djRTIyRk1GNElyNmctNjBHclJvRHVLWWtLRTJWZzFCaFNrQklidHE2M2FwZmxVamlFUWlUeVpTNHRwTElxYXlDUHlHNFVobXRCTERlWlhnU2k4ZkNvR0loZXB4MUViZ9IBowFBVV95cUxPLVZBcktmamVUYk1XVC0tQ2d1QlBWWm9fZGp3YXNsY1V0cHBOUEJDcExfbjlWbjVBclhGNzhPVjdmVUU4X1BkQVJHTTBSTWk2RE5XSjNLWHUzNzlrNlJSNFdJMFVXVzRfd19sdzJPZVg3V2tKUnlYWWFyQmtKeTIzN1l6SmJZbG42WVBaalJiX0N6eVBnR3Vld0JydFdiNWdvSVdr?oc=5",
       "fonte": "Banda B",
       "publicado_em": "2026-12-04T18:24:00-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente interdita totalmente a BR-277, no Litoral do Paraná - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVRmWnk1Q2MxMUM2WEhkOG43bXlTdUw3ZDF3REo1M3JCOVFQVTZiUmZWYXlVeEFmZm04dE1JSDRhUDZTLVBYVXNXdC10UmpfQ0pwWTZfVGhxZ19iNTQ4WEw5cVRGcDdpdFVKLXlTcktzc2EtRDBDd0RJRS1nSngxc3dmYy03c1JEUVFoQ21wcENHUXVONjczbjVxV1dGcE1CQWNoS1p4a1dRRGN1UXfSAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado_em": "2026-12-04T18:18:35-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
@@ -115,6 +126,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Laudo aponta infarto de motorista antes de colisão entre ônibus na BR-153 - Aliança News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRzI2Y2FtUFltdEZOZU9ISjdEaUZYMHphUkxPeFVhaGJlUmFGZWdma0QyZklLNkVDYXg4U2RSVnBYNm03Z1l6blVaMUxuUWZ0ZUZsMTZDX1VOdGRCcW5uZnhNcTdDX18tMjM0ZVcwTS10aGxvS0U4MnZ2UlRnZkhOcGJGNHJYQlhaaGlibXFxbzI2aFdmXzVBTllDbWFTd1F1X2lwUVpCQXAxbXFuVEM00gGfAUFVX3lxTE5xR0xvMExYUVpQdVRRVGNLTFJFQVQzWUVjSEdIeGZhUzFwcmpJNjlncVFNRnBhdDJScWMwLXJLVURaeGFhMU9adGkxLVp4U1NhWThQRnRtSXRUWUNLMWxvbU5aYmxVMXI2MkduM0VQdXYtd09OWmxWWVZPWEtFSElYR1UzSVJiYVZOR3NMODlnSUMzSFhxTjNqOG5sUGpnaw?oc=5",
+      "fonte": "Aliança News",
+      "publicado_em": "2026-12-04T18:01:33-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -333,17 +355,6 @@
       "publicado_em": "2026-12-04T14:00:34-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Laudo confirma que motorista sofreu infarto antes de colisão entre ônibus na BR-153, em SC - WH3",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVjRSdHE4SWV3SGlkSTVWX3NmSU53Qk5IYTlxS2VCSW1FOG9lWEFwNHltWXlYRnBxNll4YkZaZEtvcVhMZjZOeXluR1JUWUNHRnU4cnBDWUhVRWFSTEJLT0dUMU1ITG1XTVZTQVpqZ0FJV19xOEhOVVR5NlJrNGg5WFc0cFlGcU9uY0VTLV9RUGpoNWJNaVpzazhFM1BWRDNmNF9JNWJ6TGpPN0FsaXY4X2xVQ1puN2ZCd2JMUzY4ZjNPMDBwSURV?oc=5",
-      "fonte": "WH3",
-      "publicado_em": "2026-12-04T13:54:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-153"
       ]
@@ -746,17 +757,6 @@
       ]
     },
     {
-      "titulo": "Pedestre de 32 anos morre após ser atropelado na BR-277, em Cantagalo - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTk01NGhSY2NJTWltX2h4YW1OOGVpV1pGeS01LXhMVXNnaHptSEk5N3J4aVAyTGxoc2F0N2kyN01fTlRjSmVXYjQ1SDlSUnlGWFNfeDl4Tkg1WUxLdFBZM3VIMm54Q0dKMjMzVGRRVDBqWHVzOGRtYmo0R3NlTHJBdEZQWUxXRWR2NHZ4eXZXd3BnOXUzQ0xyNXhaSWFiMGtrRlNLeElzNTVidzYzaGNnbEI5V1hNM0k?oc=5",
-      "fonte": "RRMAIS",
-      "publicado_em": "2026-12-04T08:30:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente com ao menos cinco veículos interdita totalmente a BR-381 nos dois sentidos na Grande BH - O Tempo",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcXU2LTVLaUY1UUtQdm03bUlrSWk1QjZSeUUyNTNiazg4eE5ta3lhamdKUVd5ODh2Y3VYcUZzSDYtQ3NnMXdJNTVHb1J0Uy1vUmZMLXFIa08tZlRIQjlVY2I4bnh5ZjBWN1FJQXRlRkd6cHdpd3R3cExmUk5yRU82b2k1UkdNNzJDMno2ZWNlU1B2NmFZN1JQMGEtdFg0SXhaNmk1NkRiekNBTkJodVhTdmhpUnNKZllFTW12MFAzQWNZckotLXFxSzEwRVNQcENJXy1nTmxvLXY?oc=5",
       "fonte": "O Tempo",
@@ -842,17 +842,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Vaquinha busca ajudar família de Ademir Rodrigues, motorista que morreu em acidente na BR-153 - Oeste Mais",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMnVreGJVZUFqTzdBRE9nRUNqSkRaMHRjdGc3TzZ2d2hRMFdHeF9hQ3NIWWRfWGdWZWJYQnpLUXR1a05VbmFyVnRfNEpuajV5YW1jLVlHOVRoa3kzSkdmRnFkajVUaU4tVzFGRTR0b1VJVlluY1pzU25KczU1T0RreWloS1d4NndkSUVMb2ZrWlBwOWFreF9BSjB5U1ZqQjloNnpFclEyUzl1blpxYXgwNHUtd1JwS0w0OUJrOWY2TmwwLTU5MkFhQmFXc1lIbVpLY044Z0ln?oc=5",
-      "fonte": "Oeste Mais",
-      "publicado_em": "2026-12-03T20:51:55-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
