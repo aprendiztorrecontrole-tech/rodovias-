@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-05T06:15:52.781101-03:00",
+  "atualizado_em": "2026-12-05T06:24:22.710967-03:00",
   "estatisticas": {
-    "critico": 35,
+    "critico": 34,
     "alto": 25,
-    "medio": 5,
+    "medio": 6,
     "baixo": 11
   },
   "itens": [
@@ -60,6 +60,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Vai viajar no feriado prolongado? Fique atento às obras na BR-381 - BHAZ",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0NNNVJzb2EtMlJmY290TElnb3JIUzFvanNtNUxUMUlwUndkQXVuRHhibkVLbDBPNUpzUTlvTlViOHphcnNmV0g1UnJ5MG1ISmFndGpPRUROeFVsTm54TTk5NGw5ZVNNa3U0d1RhSnlZRnRvY0NPenpfUVNabzRHT0tDYTNoUTVqcXY2RDNwOWVHVHo0Z3dES3Vn?oc=5",
+      "fonte": "BHAZ",
+      "publicado_em": "2026-12-04T19:38:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -140,8 +151,19 @@
       ]
     },
     {
-      "titulo": "Acidente deixa sete feridos e interdita a BR-277, no Litoral do Paraná - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTdNVGxRb3lWbThhcXNxcGt4N2JYRzJ1TzBnXzNabEVIRU1jcmNNakUydGlkeURIWHU1U05GOEFkYnVTc0JpblpLVkJlc0VtUDJlenJIVl8ySVBjZkFsbzlnNG1wOXB0NnczNktXcXdoUEt0RldPYUVDNzlraTRIN1NkM0h4anhodGFxMzNZSkRGZUFxRXZhU0w1OVlhS19DMEF6VFlfTTHSAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
+      "titulo": "Caminhão tomba na BR-277, atinge veículos e deixa sete feridos em Morretes; rodovia chegou a ser interditada - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX05vOFRLYjF0a0pRQ3JfRjRjQ2JEM2ZOdmJhZVNidFcxczlfMXByV1E5Qnpzci1SRUJQcmZ5a0djRTIyRk1GNElyNmctNjBHclJvRHVLWWtLRTJWZzFCaFNrQklidHE2M2FwZmxVamlFUWlUeVpTNHRwTElxYXlDUHlHNFVobXRCTERlWlhnU2k4ZkNvR0loZXB4MUViZ9IBowFBVV95cUxPLVZBcktmamVUYk1XVC0tQ2d1QlBWWm9fZGp3YXNsY1V0cHBOUEJDcExfbjlWbjVBclhGNzhPVjdmVUU4X1BkQVJHTTBSTWk2RE5XSjNLWHUzNzlrNlJSNFdJMFVXVzRfd19sdzJPZVg3V2tKUnlYWWFyQmtKeTIzN1l6SmJZbG42WVBaalJiX0N6eVBnR3Vld0JydFdiNWdvSVdr?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-04T18:24:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente interdita totalmente a BR-277, no Litoral do Paraná - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEQwTnBEdFhBTFB5RmxTeG9CQjBMNW1zQnlUVTRhbGpGWWx6Y2RDbWF4X3paZlIzQVZUZ2tlS0k2cDYtdk12Xy0xY1JhMFJ6MmZ3Rk14NE5xMmJLNUotNFNKRUQtc3FRaWRrbURRVVh3dTNCTzlUYmF3cTduZ1JiVTdNLVplbUFqU3JBemNrVEY2Xy1ScmlSRVh6d1Y0dG_SAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
       "fonte": "Bem Paraná",
       "publicado_em": "2026-12-04T18:18:00-03:00",
       "resumo": "",
@@ -151,8 +173,8 @@
       ]
     },
     {
-      "titulo": "Acidente interdita totalmente a BR-277, no Litoral do Paraná - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEQwTnBEdFhBTFB5RmxTeG9CQjBMNW1zQnlUVTRhbGpGWWx6Y2RDbWF4X3paZlIzQVZUZ2tlS0k2cDYtdk12Xy0xY1JhMFJ6MmZ3Rk14NE5xMmJLNUotNFNKRUQtc3FRaWRrbURRVVh3dTNCTzlUYmF3cTduZ1JiVTdNLVplbUFqU3JBemNrVEY2Xy1ScmlSRVh6d1Y0dG_SAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
+      "titulo": "Acidente deixa sete feridos e interdita a BR-277, no Litoral do Paraná - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTdNVGxRb3lWbThhcXNxcGt4N2JYRzJ1TzBnXzNabEVIRU1jcmNNakUydGlkeURIWHU1U05GOEFkYnVTc0JpblpLVkJlc0VtUDJlenJIVl8ySVBjZkFsbzlnNG1wOXB0NnczNktXcXdoUEt0RldPYUVDNzlraTRIN1NkM0h4anhodGFxMzNZSkRGZUFxRXZhU0w1OVlhS19DMEF6VFlfTTHSAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
       "fonte": "Bem Paraná",
       "publicado_em": "2026-12-04T18:18:00-03:00",
       "resumo": "",
@@ -225,17 +247,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Laudo confirma infarto em motorista que morreu após colisão entre dois ônibus na BR-153 - Michel Teixeira Notícias",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTBUak53LWdWT1ZkRmxSOThUb0VETi1IcXJSUjBiVUttbEFJV1RTME91N0xhWkZFb283MS1tM3Nscjh0LXZ2ejFCTFNHWDgyWF9RS3ZiVWNyaVpKYnBGZlBaLTJDU1ZjZjdfQmtJZk9ZNm5ONlV0eC1Gb0NhWXZ5WUM5SjhuZHFWcDJRanBkQ0drUWZzYzdhVW1YMnpmOVRseDJ2M3JGdXdZaEp0ZHdZVDdMSVJpRzJXWHJpZ1d0UQ?oc=5",
-      "fonte": "Michel Teixeira Notícias",
-      "publicado_em": "2026-12-04T16:17:02-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -762,17 +773,6 @@
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN1FPYU44ZU1Lb1hsWkJLc2tKVXc2cjBlaTk2S0VhTU9waDE3cmczMTlTZ3gwXzdNOEFXM2ROOWJSa0h1NjdvMUo5R19fd0dIMTg4blJyejNnQWxMMzA2LUJ3Um41LVFjTUFRQnJNcndNYUZHV1Z3dF9GWmw3Z0M0bldLQWM4TFJDek1iZDFPdU9vcDdYblZtS3JqTEVBbGU2Y0xmeGlFa3JpMDBNRzFsdDEyOExnZmVMX1F1U2t2V3NyMWgwbVBGcDkxREFBVTBURmFNbTBEbFJLc2ViTzI3eF9sM3QzeFY4aWVWSdIB-wFBVV95cUxPbmMxS09LeTZxLUF4OUhEV0xyWGFsQUZNQnludnVHR2pzZGt6cGtFR1diRkduX1ZydTZqeDRoN3BqT3pfMjFLY25ZNkNvOWRTWVkxVnFmYWlpVFk5S3Y2Z3EwLXRKQUVUTGNNS2JZMXhQSHVnSjd5MjNxdnVIVnF0TXR0cHlOTW80bmk2cjhfTUx5RFVKODN5X3ZEQUstWGNSWV9KOVllUWVhM2J3TFdzWE5kd3ZNVHFrU1RCQkRST01BYl9BMGtaTFdhc3l2LXIzXzktNXo0NjM4VUhEWHV6YWhIUERiR21EektnVXo4T1ZFRDdqUV8ySUdybw?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-04T08:55:09-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "BR-381 é totalmente interditada após batida entre 5 veículos em Ravena, na Grande BH; uma vítima morreu no local - BHAZ",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wMFE4VDVlYUE5RGF5V2FPOVAyX0ZHMzZVYzJaZ2JIRXNqelhhdlpxd1FFZ2hJVjFwQ0hvd2Q5MFk2ak1iaU12cjMtaGpjTm5ZRnk2R0VvY3dPOENNeW9NaU5FX3R6VFBGZU1ER1pLSjc1SkFXUDQ4?oc=5",
-      "fonte": "BHAZ",
-      "publicado_em": "2026-12-04T08:55:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
