@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-05T20:08:03.886788-03:00",
+  "atualizado_em": "2026-12-05T20:09:47.415902-03:00",
   "estatisticas": {
-    "critico": 21,
+    "critico": 20,
     "alto": 22,
     "medio": 1,
-    "baixo": 15
+    "baixo": 13
   },
   "itens": [
     {
@@ -240,17 +240,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento envolvendo oito veículos deixa uma pessoa ferida na BR-376, em Tijucas do Sul - O JANELÃO",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUnNralNfR2VOX2VSTFc5dkZYOFNrMUM5SC1aUmZ6OFhBeFdCMS1EYkUtc2RHTHhzajlGWElnUWdxb19hcEptQ05DQ0VjQ3hMTE91SUFueXRiQ3M3Q1pMTWdKSkwyeDZkcHZiRnZPc2g3LW1tWjdKUGVMZERaMkhsaXNJNmFpeTh5UG5VbmRDZFJCdmRtWHJrcm5tOHBqb2ZUTFhwLTlCSllocG5MQW9fNGVNbEVPdXc4dVAw?oc=5",
-      "fonte": "O JANELÃO",
-      "publicado_em": "2026-12-05T12:05:37-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Acidente entre duas carretas e um caminhão interdita trecho da BR-116 - bahia.ba",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLUQ2VFlBMkZvZ0V0Vml4dU9NemhyX2xMdHdHcURoUTZPd29HVWozbFJQWWRfR1plRmVmZU84bGVVOGtlZW9QU1BGVWNWZGVUTGVRWEFKVk5UeEZ6YkNud3RqTnNJMm5TMldobWYxMl9sRTV2Z3ZEM0dQblJrUXlLUGR1Mm1DZDRiZmZ2TnVJSDN5LWR3RFdNUw?oc=5",
       "fonte": "bahia.ba",
@@ -345,6 +334,17 @@
       "publicado_em": "2026-12-05T11:41:25-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Grave acidente na PR-151 deixa duas pessoas mortas e duas feridas no Paraná - Portal 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjlRbjRZX1pYTUhjcnZoVHZXdWlFdWpZcXdJZ214bG1jTWhNRVBlSTRKalotdW9wTDJqWnFUc21vM0NJd1NvRW1nLXU4aG41MnlCMVZoZUVaeTFCXzZ0ZzhGa3NOdjRydjEtMlM5YWltQl8yWUdUdG4wUTgwQ2JzZDZUTFczMlI5UE5mQXhfM3BtWDRXUlRCZmJnYldtUHZrb1UzRnY3NDNEdEtEYjVOMldtR205SzZpWUhxWXU5ZWQtbFduUHRGaVpMTkhfbHljYXB6Y0s1bw?oc=5",
+      "fonte": "Portal 24 Horas",
+      "publicado_em": "2026-12-05T11:41:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "PR-151"
       ]
@@ -612,39 +612,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motorista fica ferido em capotamento na PR-151 em Jaguariaíva - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBELXFMV0tIM045RjZyTVpjZTBLWVJXMExKdTczT09ST0cyQVkwUTltTkFwcGNxTUhmVmJVVGc3Tkp3V0ZOVEN6ZnpYTQ?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-05T04:25:04-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Carro fica preso em guard-rail após acidente na BR-277 em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pVXIyTXFxQTNUczJoWmRRSmtfb3o3UFlNMzZtV1YzUzkxZW5UclJPeEN2SUFpdUg3OWlnWDZaTEJPNXFhUXZacGxsWQ?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-05T02:49:08-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Tentativa de assalto a caminhão na BR-277 termina com dois presos em Cascavel - Rádio Difusora do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON2ZrZTdUZWFraWQwRExqdTJaSTRsVW85dVhQa3l4c2hxbGJsSHVKckVWUURqZTVmaExES2RwdURRYl9mVTBnZG82SmV2NExxc1puZGU4V2xwdUg3SEo2VFphQzVrOEZBRGFVZUtZU3c4UUliSEl5VlhHWEMyUUpEU1p0dWpibVB5Y3FaVG81NUxkcXNaekxGMm5Tb250WW1Vc200cVlB?oc=5",
-      "fonte": "Rádio Difusora do Paraná",
-      "publicado_em": "2026-12-04T23:41:39-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
