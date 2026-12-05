@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-05T16:51:49.956130-03:00",
+  "atualizado_em": "2026-12-05T17:06:02.713833-03:00",
   "estatisticas": {
-    "critico": 24,
+    "critico": 25,
     "alto": 24,
     "medio": 3,
-    "baixo": 13
+    "baixo": 12
   },
   "itens": [
     {
@@ -60,6 +60,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente entre caminhões deixa feridos e provoca congestionamento na BR-153 – GS Notícias - Portal Gilberto Silva",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTENqbFRETm9yaWlwVG1vcUdBZy1JS253TGtsM2tWNlJFa2JDWW1iS2pnNzAtQ0hTMVNNNmhaU3gybHNFM2NEM0YwWGQzNFZmQWxNb25XWE84RVU2dWZlMk04N3NPR25CTERfQVR6QzNGaWxvVFQ3Ym4wVm5rdkpLMDdGNHpxVWFjX0FlSnVYdUpxLVp4RjJiYThGcDBhQk9VMmgxMXB0Wlh6bVlpMEdSSFJObUduZnR5eGNSU0N6Zw?oc=5",
+      "fonte": "Portal Gilberto Silva",
+      "publicado_em": "2026-12-05T15:26:02-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -206,14 +217,14 @@
       ]
     },
     {
-      "titulo": "Acidente entre micro-ônibus, carro e carreta deixa quatro feridos na Via Dutra - Fato Paulista",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JOS13ZF9CT2QteHBDdFB3azUzeFN3ZnhZYVFPS1VDa0pIckNzRkk5Vk40cWRpdlBuei1zWC1mN1hqWVJ4a2hUbExWY3RzR1ZjRnktVW9sa3F1US1wcHVyS1RpLUttVV91OHluNmRVdWw?oc=5",
-      "fonte": "Fato Paulista",
-      "publicado_em": "2026-12-05T11:55:14-03:00",
+      "titulo": "Carreta tomba na BR-381 em BH, atinge cinco veículos e provoca interdição total - Por Dentro de Tudo",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTW93dlV5R3EyZHdORDJkYTZVSFpHdG9IQWdaTVBfalptaDd0ZzBqSkJMVmxLUnR3ZGtKVVg5cFJVcTR0SXhpbi1qMm54YmdXWHlMWmlTY1ZpMUhHcDBBWm1BdGY2QkNod1hqUVF6Z2tVZTRyd0lLWHliSzlvZW1JRU5oRFVrckhrZDQ5YzZtNFAxblpnSG1wSGt3ZDlMN2l3SDF6Y3NBTUozMFRLbENV?oc=5",
+      "fonte": "Por Dentro de Tudo",
+      "publicado_em": "2026-12-05T11:54:00-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
-        "BR-116"
+        "BR-381"
       ]
     },
     {
@@ -267,17 +278,6 @@
       "publicado_em": "2026-12-05T11:41:25-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Grave acidente na PR-151 deixa duas pessoas mortas e duas feridas no Paraná - Portal 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjlRbjRZX1pYTUhjcnZoVHZXdWlFdWpZcXdJZ214bG1jTWhNRVBlSTRKalotdW9wTDJqWnFUc21vM0NJd1NvRW1nLXU4aG41MnlCMVZoZUVaeTFCXzZ0ZzhGa3NOdjRydjEtMlM5YWltQl8yWUdUdG4wUTgwQ2JzZDZUTFczMlI5UE5mQXhfM3BtWDRXUlRCZmJnYldtUHZrb1UzRnY3NDNEdEtEYjVOMldtR205SzZpWUhxWXU5ZWQtbFduUHRGaVpMTkhfbHljYXB6Y0s1bw?oc=5",
-      "fonte": "Portal 24 Horas",
-      "publicado_em": "2026-12-05T11:41:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "PR-151"
       ]
@@ -349,17 +349,6 @@
       ]
     },
     {
-      "titulo": "PRF apreende cerca de mil caixas de tirzepatida em fundo falso de caminhonete na BR-277 - Ponto da Notícia",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaDZrYk5YaXNxWHpsODE1YjZqNUtZR3F5R2FUQ0R6QmtwU0xVRGFqcU9BTjd2SElGZkpiRmduT0g2TnhFY0NVQUdmLXRFMERtNkxQdXp0MHZROXpwb0MyaXRhQm9yWjhIT1F2dzI1Z2hWdXItY0l1bWlXaDZ6STBib1pfSVJKa1hEMlpVUE9QRlJvOFFscGlLQWFyR1E3OWx3clFjQm9GcnhEX3BFYzUxbFVxeXpZX0hZRHpHRHI3WlMwVXJf?oc=5",
-      "fonte": "Ponto da Notícia",
-      "publicado_em": "2026-12-05T10:51:01-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Familiares ganham indenização e pensão mensal em função de morte de motociclista em trecho em obras da BR-116 - Bom Dia Advogado",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWZZalJaaE10emVmbWM0aFpVNUxXd0VzWjJ1MkFuYmFMSUFYdnpOYXlxVlpqMXRpU2hyNHhfbU1PakItSlZNWnlBSl9GdzlFQzFsT3daZFhMUHJjajc5TXNrNE9UaTZoYVZJc2RsTE9NZXVYU0pZZVBsZFBCVmRDM25yTnNZMEYzRmcybDRTMURVbTVmdTJnV21LSFo2SG9ycndJMEFR?oc=5",
       "fonte": "Bom Dia Advogado",
@@ -413,6 +402,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente na Via Dutra envolvendo micro-ônibus, carreta e carro deixa feridos, em Pindamonhangaba - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbzFsVjE4VEVFZF8tdzVWREo0TGNRRDFOZHhMUVJRdE10amlnU2VwU1JCVVppLUE0cXBmUHdra3BOeTVSeWk1YmFLT3RjdTdzcnF4RWNoVUlFdFVETlFwSHUzelZYdVp1cEdWNzVRTkZMX0I5QWdBQm9DWUVRd2YyNjhienlScU5uQmh2elF2RThGWjBHajFIekx2end0S3JFc0Z3R2RPNHBsY1Q2aXFJallUQnR3TjhlXzlv?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-05T10:05:35-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -523,6 +523,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motorista fica ferido em capotamento na PR-151 em Jaguariaíva - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBELXFMV0tIM045RjZyTVpjZTBLWVJXMExKdTczT09ST0cyQVkwUTltTkFwcGNxTUhmVmJVVGc3Tkp3V0ZOVEN6ZnpYTQ?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-05T04:25:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -642,17 +653,6 @@
       "publicado_em": "2026-12-04T18:24:00-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente interdita totalmente a BR-277, no Litoral do Paraná - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEQwTnBEdFhBTFB5RmxTeG9CQjBMNW1zQnlUVTRhbGpGWWx6Y2RDbWF4X3paZlIzQVZUZ2tlS0k2cDYtdk12Xy0xY1JhMFJ6MmZ3Rk14NE5xMmJLNUotNFNKRUQtc3FRaWRrbURRVVh3dTNCTzlUYmF3cTduZ1JiVTdNLVplbUFqU3JBemNrVEY2Xy1ScmlSRVh6d1Y0dG_SAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-04T18:18:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
