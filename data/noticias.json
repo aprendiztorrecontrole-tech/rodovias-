@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-05T06:24:22.710967-03:00",
+  "atualizado_em": "2026-12-05T06:37:07.226702-03:00",
   "estatisticas": {
-    "critico": 34,
+    "critico": 35,
     "alto": 25,
     "medio": 6,
-    "baixo": 11
+    "baixo": 10
   },
   "itens": [
+    {
+      "titulo": "Vazamento de gás provoca incêndio de alta intensidade na PR-423 - Agora Litoral",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbTliVnhRTGtiRzVnaG5XV29UT1NaWVVvaGFrczFneFFYUF9FVFoyMXljQ01UdHBzRXpqZUFtNlB4VFZ2NHpiS2FJS2k4RU9HZFJ0UXNTVXI0UmpvWk9qaUx1RjJONHlOZXhpZ3dWRXNOVGpkYzc2LXFLeDl0bWs3ZS10Q0pRb1dXUUt6TExScTJxZV81UkNiS2JxTXdnNGpZYnpfYXJVUlRESy1KUTBLLTNQQ2Y1VFZTX2xEaTFtaXZyN3IyN3hHaHlxcmNXcklHLV9SSlJB?oc=5",
+      "fonte": "Agora Litoral",
+      "publicado_em": "2026-12-05T06:27:20-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-423"
+      ]
+    },
     {
       "titulo": "Acidente grave na BR-277 deixa sete feridos em Morretes - Agora Litoral",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGpCaGx3Wms4blk3dy1rVWhYTDN4cnVYS3FYN3B2MWJEOGl2RGQ1b3VObEt0OEpISHB2OEdId0lJMy1YczRjd0NJMmVleWl1eW1nUklQRW16TlVob2FHZURFdVUtX0s4azdtbjV0Y3psX3Ftcm1hU1JhMk9ZNFZJakpnQ0Y1cXoxeFZjcVAwYkx1WGg0QUJhTmFpUXFFVDd6?oc=5",
@@ -366,17 +377,6 @@
       "publicado_em": "2026-12-04T14:30:06-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "EPR Régis assume operação da BR-116 neste sábado (5) entre o Paraná e São Paulo - União Metropolitana Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWtBZE1qWkt2QVYzSjJvWjY0bFpXTUoyVjBBU1VCeXBMdHFSdTg2MndHZl9XQ1puMzZIeGJ5cVlYdHFQTnFWSnV5TjVxYWVrVnlpYTRNWXIzNlM1RWhsV25LZFluMkx0MHdrS0ljWGF4ZmhCckFva25xcDBxb2lWcFhsYXk3d0IxNzlPcGU3djdhN2VBREplOTdZMlY2aHROTnljYjVIaG9hcldraDFrR0NR?oc=5",
-      "fonte": "União Metropolitana Curitiba",
-      "publicado_em": "2026-12-04T14:03:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-116"
       ]
