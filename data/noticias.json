@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-05T13:44:19.509759-03:00",
+  "atualizado_em": "2026-12-05T13:45:13.188460-03:00",
   "estatisticas": {
-    "critico": 30,
+    "critico": 29,
     "alto": 28,
     "medio": 3,
     "baixo": 13
@@ -16,17 +16,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Acidente envolvendo caminhões deixa feridos na BR-153 - G1",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc051WXBtdUlpLU5LbkkzOGtDOGF0VlhUdEN6UFI5VXpLNVQ1ZkJ3YXN4OXZCNVNVNWd2aHU2ZnJwZDhmNFprcTFCTjJQNUQtYXhkaG9JOE8zS3JDX2tLM3FfNkNiRmRLTGhLak9raUF0RkUza0w0em4yQTREUnZmMHF4MF90LTg3cU5PMVUwVUJpR2tucHZaTk9yaFBWb2tyMHJhRW9rcVJ2dEcz0gG7AUFVX3lxTE1SaTF2bWZ0eWRWbmRoUmJEQUk0Ukw3NzZGUzFsRUZUdHZGSWdLSzJncGRaYU91YVRsWUVRVGRVT2dETXhscjd5V0EtZDR3TldhX1R6eWxzNWxjWFQxMXktU25UaWE0VDVKQTlUWXprbjVKOGtZUDBIbk81SnY2Q29ZVXFQV3NoVWc0ekpUSXBKRTgzZWNiODJZVkl4VlpKT3VxZkpfQ1hCbjU4ZG92Mk5EcjFDVWZrb3ZBZlU?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-05T12:57:22-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -196,13 +185,24 @@
     },
     {
       "titulo": "Acidente com quatro vítimas bloqueia Via Dutra - iG Último Segundo",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXE0SS1fdXprakFMVEhsLXlZRkE0WkNKRVdjekRGdjVJdHRQT3JrZUZSODhxZ1B5NE1XX2ZuTjh0WGlKRHM2NEw1UHloNjJvZVYwV1BMTjZoZW5kajlKNF9qMENqS0tucUNER0RDOHlUOTlxN2hESzBUVEQwXzQyS2lJRTNYZkgyNk9TYzdwbmo1ZFpiWEN0ajBxY01iLVXSAZ8BQVVfeXFMT1VxNEktX3V6a2pBTFRIbC15WUZBNFpDSkVXY3pERnY1SXR0UE9ya2VGUjg4cWdQeTRNV19mbk44dFhpSkRzNjRMNVB5aDYyb2VWMFdQTE42aGVuZGo5SjRfajBDaktLbnFDREdEQzh5VDk5cTdoREswVFREMF80MktpSUUzWGZIMjZPU2M3cG5qNWRaYlhDdGowcWNNYi1V?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR21EbzBya3pWSW5kRjVXbFZiNHQ2VDhsdTF3eVZiLVFFYXd2Z3ZUb3hDWlc0Sl9qaEJVeWM4ZzFXQzl3UmlmSlR2M2E0SVdzWFhSYWs1SkNINm4tV05Tb3ZZQk5MZEVoNkRYZTQ0cGdfNm9ua2UyTUwxcUZoQ3dkbHZ5eTA3YWY3SUpVWHVickVSTWNoeGF0dGZB0gGfAUFVX3lxTE9VcTRJLV91emtqQUxUSGwteVlGQTRaQ0pFV2N6REZ2NUl0dFBPcmtlRlI4OHFnUHk0TVdfZm5OOHRYaUpEczY0TDVQeWg2Mm9lVjBXUExONmhlbmRqOUo0X2owQ2pLS25xQ0RHREM4eVQ5OXE3aERLMFRURDBfNDJLaUlFM1hmSDI2T1NjN3BuajVkWmJYQ3RqMHFjTWItVQ?oc=5",
       "fonte": "iG Último Segundo",
-      "publicado_em": "2026-12-05T11:34:00-03:00",
+      "publicado_em": "2026-12-05T11:38:00-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente entre dois caminhões na BR-153 provoca congestionamento quilométrico entre Pugmil e Paraíso do Tocantins - Surgiu",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN1hqVUFOMUNVcnd0aHVTelBnTDhpYmJxZ2sxM2h0TnBxLTJkT3VwMFFPQldNZVJfREJJTUQ1X3RBZDNrSDc0ZXY5aTJQOHhFand5cDBwYjFpNUdkWm5aRmJXbk5BbHRjdUFZLTRnb1Vjd09rMnlWOEhKZTdzTVRITzRzMGplVG9XMEhpbFotZ0d3VXJISUxzZTV4bV8zOUNvaVNDYlJnRnhkbGE4d1ZGd3dMUlNra2lJal9zVmtiNXJVeHYzSm16aFc0dU9NbWZ5SkRia3BOSjlDVnhCRHpCbQ?oc=5",
+      "fonte": "Surgiu",
+      "publicado_em": "2026-12-05T11:36:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -347,6 +347,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente entre ônibus na BR-153 deixa 17 pessoas ainda hospitalizadas, três delas na UTI - ClicRDC",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcEYxbWNoWk5fT1VjSXVvUWZkUDNsdWVuaEVmejhGMGR5aV9YUzVRRThLaVNtNHFrbXhxdWRVT0VHVGUzV3RCdWZhM1hnalV2Nms2Rk4tSkM1OWlvelBVWDRTWXpDOHh2NElBT1pnM2JHcmdWZEJKOWVFQnZSVUEyZGh6NDNMRFZsZER0V0RXTmpGMmtES1E3V3Q3Zy1kUVRPNzl3dFNzbExuRGx1cU1Bc2xDcDFQSktqMkVwOHRwaHRFdzcwcDdKOQ?oc=5",
+      "fonte": "ClicRDC",
+      "publicado_em": "2026-12-05T09:30:02-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -548,17 +559,6 @@
       ]
     },
     {
-      "titulo": "Acidente envolvendo três caminhões e um carro deixa sete feridos e causa interdição total na BR-277, no Paraná - G1",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQi1FTVNLc24tNG41RVVMUFl0NXdEX2UyV29EWndtSUJvb252cng5UWI4U3BRMnVIRWZlVjdDV3YzSzZET3dacXhUdHFqSU14VmY3OUY5UnVSV2Uxa0Y1aGVUSXFiSG9FWWFBeERiQ3BUWG5mRFlfX1VyQW5PUG44SW1FMkhHMzBHM2UyUTFUVExwTlhPRGlfWU92ejl4TGdLaGdWaGx1OHV2T1BaQkF1TGFGOFRlLVIwbnYtbtIBvAFBVV95cUxNQi1FTVNLc24tNG41RVVMUFl0NXdEX2UyV29EWndtSUJvb252cng5UWI4U3BRMnVIRWZlVjdDV3YzSzZET3dacXhUdHFqSU14VmY3OUY5UnVSV2Uxa0Y1aGVUSXFiSG9FWWFBeERiQ3BUWG5mRFlfX1VyQW5PUG44SW1FMkhHMzBHM2UyUTFUVExwTlhPRGlfWU92ejl4TGdLaGdWaGx1OHV2T1BaQkF1TGFGOFRlLVIwbnYtbg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-04T18:44:33-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente deixa sete feridos e interdita totalmente a BR-277 na Serra do Mar - Tribuna do Paraná",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNU9KZVlCbXRVVjVhWXRsQXJDUW8wN25UaXd5S0ZPQUhYUzZNczVyV05OcndHNXJPOTFjMXhyX1pKMHRHSmZJOWhuTjAyaXNHeEdBR3ZHMWhMZlRZbXVtenlvSmthYjdVNUxSZ2JDWGI0X0FDdldIbGNOMGMzYVdhMEhDWERTc1ZNaXZkNjBtVURFdmphMU15QkcwONIBoAFBVV95cUxQNjIxZFhBSWRoVEg3M1lLbXg3Y0NWelhMZjFleGN4ZEs1bzRpdmFWMDdHZ2Fka3NyVWl0VFdISjYxV094Y0VDS1JrcWphWTFtSGNRRl9uWHBkZFpXdkJNUVF1YlREUVE4UlhSZDRkd3FJSExDamtMRmlVRlJlcUlqQlNQbWVZejk2d0w0VjdGaEpiOUY5V0tMYUE5dGxOV1RO?oc=5",
       "fonte": "Tribuna do Paraná",
@@ -592,8 +592,8 @@
       ]
     },
     {
-      "titulo": "Acidente interdita totalmente a BR-277, no Litoral do Paraná - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEQwTnBEdFhBTFB5RmxTeG9CQjBMNW1zQnlUVTRhbGpGWWx6Y2RDbWF4X3paZlIzQVZUZ2tlS0k2cDYtdk12Xy0xY1JhMFJ6MmZ3Rk14NE5xMmJLNUotNFNKRUQtc3FRaWRrbURRVVh3dTNCTzlUYmF3cTduZ1JiVTdNLVplbUFqU3JBemNrVEY2Xy1ScmlSRVh6d1Y0dG_SAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
+      "titulo": "Acidente deixa sete feridos e interdita a BR-277, no Litoral do Paraná - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTdNVGxRb3lWbThhcXNxcGt4N2JYRzJ1TzBnXzNabEVIRU1jcmNNakUydGlkeURIWHU1U05GOEFkYnVTc0JpblpLVkJlc0VtUDJlenJIVl8ySVBjZkFsbzlnNG1wOXB0NnczNktXcXdoUEt0RldPYUVDNzlraTRIN1NkM0h4anhodGFxMzNZSkRGZUFxRXZhU0w1OVlhS19DMEF6VFlfTTHSAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
       "fonte": "Bem Paraná",
       "publicado_em": "2026-12-04T18:18:00-03:00",
       "resumo": "",
@@ -603,8 +603,8 @@
       ]
     },
     {
-      "titulo": "Acidente deixa sete feridos e interdita a BR-277, no Litoral do Paraná - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTdNVGxRb3lWbThhcXNxcGt4N2JYRzJ1TzBnXzNabEVIRU1jcmNNakUydGlkeURIWHU1U05GOEFkYnVTc0JpblpLVkJlc0VtUDJlenJIVl8ySVBjZkFsbzlnNG1wOXB0NnczNktXcXdoUEt0RldPYUVDNzlraTRIN1NkM0h4anhodGFxMzNZSkRGZUFxRXZhU0w1OVlhS19DMEF6VFlfTTHSAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
+      "titulo": "Acidente interdita totalmente a BR-277, no Litoral do Paraná - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEQwTnBEdFhBTFB5RmxTeG9CQjBMNW1zQnlUVTRhbGpGWWx6Y2RDbWF4X3paZlIzQVZUZ2tlS0k2cDYtdk12Xy0xY1JhMFJ6MmZ3Rk14NE5xMmJLNUotNFNKRUQtc3FRaWRrbURRVVh3dTNCTzlUYmF3cTduZ1JiVTdNLVplbUFqU3JBemNrVEY2Xy1ScmlSRVh6d1Y0dG_SAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
       "fonte": "Bem Paraná",
       "publicado_em": "2026-12-04T18:18:00-03:00",
       "resumo": "",
@@ -798,17 +798,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motorista que morreu em colisão entre ônibus na BR-153 teria sofrido infarto antes do acidente - chapeco.fm",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rNUltUzEyYUNNeGo4dEllUDRBRFpMY0NlLWp2bzRZZGVKd0FKUHUyVS10ajI5V1BuRUVVb3BQd1NTVVBxZTZ6NEg5RjcwemlVZm1FdVZFR2cxaHJvX3lvM3dXZTNkdW1PM3NWd2FObkV0VXdzekduTDBxdHpIUQ?oc=5",
-      "fonte": "chapeco.fm",
-      "publicado_em": "2026-12-04T14:45:39-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
