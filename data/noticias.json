@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-05T18:10:33.011978-03:00",
+  "atualizado_em": "2026-12-05T18:21:41.545480-03:00",
   "estatisticas": {
-    "critico": 25,
-    "alto": 25,
+    "critico": 23,
+    "alto": 24,
     "medio": 3,
-    "baixo": 11
+    "baixo": 13
   },
   "itens": [
     {
@@ -16,6 +16,18 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Carreta capota em trevo de acesso às rodovias BR-381 e BR-459 - onda poços",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYi1ONERTaFpTbXRzLVdJSnM3NGNyMFJUYUtGdjJBenp1ZUQxeHVrSkk2U0ZfTXlncnZEVE5ULTlYUlFYYWtUeGJXXzF6b2dvcjFsNktrMGJoa0hKRUQ5ZWFoSS03Y09jbEg3VTlucV9FWE0wdThla010NWUwZmMxRV9iQXVycFhubU9oemMxMzI?oc=5",
+      "fonte": "onda poços",
+      "publicado_em": "2026-12-05T17:10:02-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381",
+        "BR-459"
       ]
     },
     {
@@ -170,6 +182,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Engavetamento com oito veículos deixa caminhonete presa entre dois caminhões na BR-376, sentido SC - Jornal Razão",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1FmTFZ5eWdJOHNaNlF3QXlmV3ZCZ3NGUEJGLTJpcFRyYmhBZDBjYXl3OHI2MjgySjFXbk9laTFIOW1mbW5DbUwwLWhoZVVOamJJZUdKNXEydkhabHF6Q2ZaYmFrZC1ONDM1SFdtcU1nZnIwdjFBRzNIdWNYQzJ6OEc4SU5YNkF3MG5iWlpqQWhWaXhyWjk4eTZFbVdXS3dYbGc?oc=5",
+      "fonte": "Jornal Razão",
+      "publicado_em": "2026-12-05T12:41:20-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -371,17 +394,6 @@
       ]
     },
     {
-      "titulo": "Jornalista da Band que sofreu acidente tem morte encefálica confirmada - Coluna Olavo Dutra",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGx2eUpxNEEzNlJ2RTJyRWo3cjhRbmhQYklJSDN6ZzAxRXdGMkpfYV9OR3pHb2dRdXlRYlVVMElDWnR3UEcwQlFFLW83NGVTUXJNaXgwWFJYRnljZnJDVlV2ckk3ZDV4MXdPWEtPSzR3bUVjd21wYVo5Y0dsN3NZUTkxT1RXdGFFQlloREtDSGJTTTJ1UFhsa2VvWE9yR19YUXdCM29MYUFNWWxQV1NPNXBWMUg?oc=5",
-      "fonte": "Coluna Olavo Dutra",
-      "publicado_em": "2026-12-05T10:50:25-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Familiares ganham indenização e pensão mensal em função de morte de motociclista em trecho em obras da BR-116 - Bom Dia Advogado",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWZZalJaaE10emVmbWM0aFpVNUxXd0VzWjJ1MkFuYmFMSUFYdnpOYXlxVlpqMXRpU2hyNHhfbU1PakItSlZNWnlBSl9GdzlFQzFsT3daZFhMUHJjajc5TXNrNE9UaTZoYVZJc2RsTE9NZXVYU0pZZVBsZFBCVmRDM25yTnNZMEYzRmcybDRTMURVbTVmdTJnV21LSFo2SG9ycndJMEFR?oc=5",
       "fonte": "Bom Dia Advogado",
@@ -444,17 +456,6 @@
       "publicado_em": "2026-12-05T10:05:35-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "BR-116 é totalmente liberada após acidente com carreta e incêndio em Santa Cecília - JMais",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSFJWZFQtZkhHSlM5cDZBcEItVW93VHlNRGRodmkycE8wcHhWSGhmek1FTmJSYzZGN3VYZkV2cHZ5YXRlQl9QUmhxbmZ3QXM5NTczNlAyYXhoYXpoc1FFNVB4Y1k5X1dPSFZIaFhQVUJySHVFdHFMczFaalhSeUxpa2ZJbE5GeEVxVzU5dkZmYndFV2JXb1NqYVlpZHF1em11V2N0aXFkanQybmpt?oc=5",
-      "fonte": "JMais",
-      "publicado_em": "2026-12-05T09:22:01-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -697,17 +698,6 @@
       "publicado_em": "2026-12-04T18:24:00-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente deixa sete feridos e interdita a BR-277, no Litoral do Paraná - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTdNVGxRb3lWbThhcXNxcGt4N2JYRzJ1TzBnXzNabEVIRU1jcmNNakUydGlkeURIWHU1U05GOEFkYnVTc0JpblpLVkJlc0VtUDJlenJIVl8ySVBjZkFsbzlnNG1wOXB0NnczNktXcXdoUEt0RldPYUVDNzlraTRIN1NkM0h4anhodGFxMzNZSkRGZUFxRXZhU0w1OVlhS19DMEF6VFlfTTHSAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-04T18:18:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
