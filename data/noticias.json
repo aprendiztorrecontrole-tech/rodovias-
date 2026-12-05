@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-05T12:52:51.141932-03:00",
+  "atualizado_em": "2026-12-05T12:53:20.201214-03:00",
   "estatisticas": {
-    "critico": 28,
-    "alto": 30,
+    "critico": 29,
+    "alto": 28,
     "medio": 3,
     "baixo": 15
   },
@@ -12,6 +12,39 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1FmTFZ5eWdJOHNaNlF3QXlmV3ZCZ3NGUEJGLTJpcFRyYmhBZDBjYXl3OHI2MjgySjFXbk9laTFIOW1mbW5DbUwwLWhoZVVOamJJZUdKNXEydkhabHF6Q2ZaYmFrZC1ONDM1SFdtcU1nZnIwdjFBRzNIdWNYQzJ6OEc4SU5YNkF3MG5iWlpqQWhWaXhyWjk4eTZFbVdXS3dYbGc?oc=5",
       "fonte": "Jornal Razão",
       "publicado_em": "2026-12-05T12:41:20-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Engavetamento com cinco carros e três caminhões deixa ferido na BR-376 no PR - TNOnline - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTTlfQzdzdGdUVXpxV1NZNUtlTlA4N3NLQmhsUzh3UjNvNy01LTY4OHhVTTNVVTdZSV93bmhIQVhSVjByRmpmWmF1eTlqOUo1eHhNSmpMUlBBU1JKWG83QXE4UF8tSnJpb0dFVzFTWmxVNE5aS2h6bWU3bllXZTRhUkd6R0lkN3BsSURiNzhISGRVM0FzLUR0ampybTdraFkxaGptdHNWeHY5RGRLTVhSYkdPbHV3a1I4QUhiVVlRcVUzSW5namlB0gHSAUFVX3lxTE1TOVJfZ1hXdWRvZjFVRnR3b0t6aG96bkpnNkV5TDdJOENWTTExSjBZc1o0QkZ6bkVqblpEb2hyaTVHY21kTXpBRHF0MGdTZ1JTZE9IVmdYN1diQUo5OEUyeEVDcWtKNU1GMHpDSklWdngzM2pvd0tvRzdHb2hSX0FKWVA4OE5JR2EyX1dyaTEwaGlTeVNMX0NCdVR0RzRNNWhNYXI0LXdndTFNMEpDZUhLZ09maEdDWjQwZi1DakFpSm1tTTlhdXAySEktYXU0eWpvQQ?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-05T12:31:11-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Colisão na Anhanguera provoca congestionamento de 3 km em Sumaré - Portal da Cidade - Sumaré / SP",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUC10d0ZTM1BWS2VGOHVUaXZlSi1XTVFkczdhT1EyS0JBZkZWZDdGQVlvOTgwUzBKXzhZbWhyWVhEdlVvLXZTSUp2dWNSWEtMTnVsOERkeks0U3l6RjFtd2g1S0NQZTBKM2cyT1FoZk51U3VlYzVva1h3Y3NtZ21tbUM1c2dYTkZiY0VSX1E0b3JNcXVXckNOVUEwbHllUGtQMF83RmtBRU11M1hfNzctMzNFYUJYN3hNemVqNmlB?oc=5",
+      "fonte": "Portal da Cidade - Sumaré / SP",
+      "publicado_em": "2026-12-05T12:19:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
+      "titulo": "Engavetamento envolvendo oito veículos bloqueia BR-376 em Tijucas do Sul - tmc.com.br",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObUxNeGd4WGRvbk9ZejZEOVpuWXM1X0U1NGd0dlZqakZwc1haRUdfS1JzN3pwQW5oRS1SM0M4dmxGYkNfNW5lamV6TVdId1dWVlJGR3gzb2JwaTVlZGVUam5lTHhfYTRNUkV1YVA5cFY3VkpWU3dUeXhrQ04yelVqTUZSdVhPMEMtUXJNb0RwM1dHV0hhZWZqMGE3TEppeHJ3?oc=5",
+      "fonte": "tmc.com.br",
+      "publicado_em": "2026-12-05T12:15:28-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -129,17 +162,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento envolve oito veículos na BR-376 e deixa uma pessoa ferida - P1 News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdExlSUlLTmxVc2JITGU0RmFCdXVDRUZKUllSZkZSSGFzQV9saDNFbGY5NVBuRWtHN2lxYnZRSVhKai10ZTZfSmgtc0VkbjhvVHNraWRUUjVRalBJNGZXMXpJNDZtWW5mSUpORG9VdDJXU2syOW5qdEtUaHRTREl6NzdDaFpYOU5oY0dvYjJTRUFEdTF6WWtLVUdrczNISEtXNmhjVlRB?oc=5",
-      "fonte": "P1 News",
-      "publicado_em": "2026-12-05T11:42:57-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Carreta baú tomba, atinge cinco veículos e interdita trecho da BR-381, em BH - BHAZ",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZkVpeXp5aXU0bUtZNzlFZE44LVZHVExUMFRYVmZjeWthNUplOG10RC1DalZWeFViU1ZnM0FnZHNCb3lmN2tkMkVaZmQ0cDVzZUI0RlVhdVVrX2F3dm5tYW9ndElYMGdpUDBaR193dGx5SnAwb2hyMTU3MDFSQ2xtX21ENXRqdWtIVWpWTDJQV1ljdw?oc=5",
       "fonte": "BHAZ",
@@ -192,17 +214,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Capotamento na PR-151 mata duas pessoas e deixa outras duas feridas - Ivan Maldonado Online",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqLXZsMnNsN2JpTmJzTHBYQTA1QXFyTVo3M2Q3bWlrbmgzNE9LcEstNTloZTYwZ05KYjhRUGRkWWxQZGs5Q3B6TmZzVmZ3dEoweUFXYl9rcV9RVmhVNlZnY2VTWnhYUFJBZkNFMEVKaEJYbmJPZndXTA?oc=5",
-      "fonte": "Ivan Maldonado Online",
-      "publicado_em": "2026-12-05T11:30:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
@@ -471,6 +482,17 @@
       ]
     },
     {
+      "titulo": "Motorista fica ferido em capotamento na PR-151 em Jaguariaíva - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBELXFMV0tIM045RjZyTVpjZTBLWVJXMExKdTczT09ST0cyQVkwUTltTkFwcGNxTUhmVmJVVGc3Tkp3V0ZOVEN6ZnpYTQ?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-05T04:25:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Laudo aponta infarto em motorista de ônibus envolvido em acidente na BR-153 - Portal Vvale",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWl95cmw4ZEp4clA2anZFajJheW5GTHZRS2tCcVJINXlpemx2NUM0bEw4cUpYdXhQVFZOcHV1R3ZmRlMxNmdlaHJzZFBxVjZNMF8wY2hFU1g2dUhLVDNHV1BSSlJVZ2VoYTA2azYyMEVlU1ZjbFI1SzlZeDJXdDVLS1k3N25XeFFfNjdSS3l4bGg5Vi1iSENQTVk2NlFaT3oxLWkxTGJkaklIZw?oc=5",
       "fonte": "Portal Vvale",
@@ -537,6 +559,17 @@
       ]
     },
     {
+      "titulo": "Acidente com quatro veículos deixa sete feridos e interdita BR-277 em Morretes - Band",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFR5VTExMkxzOWtVb3NkT0kwQTAxLS1sZVdsczhVYmF1QTFSRnFQSFFvQTN2QV83Ql9ISjcwQUNtQ1pXRURIRzYzYTFNTFlyTHZMOUVkLTRreUJXLVF2Z25sV01jRzZtSm12alh4TlA3bVhvOWp2bUFZdmJCaHF5M3pCWDBDNVU5bkxZQjdTUUpHa3ZIYS04UmZ4QXd6bzE2MjY1aTl3MmNlekNZeGFtUmgxelo?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-04T19:17:32-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Acidente na BR-277, em Morretes, deixa sete feridos - G1",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObkJZNndOQmRSNUVQd0l0c2VtWk1sNmdyN0V2SU1BYTQ1Q00yWVhQeWNHQXR0S3ExTHpoRDlmT0VTWWZGRFQ0UUM2Z3RfSGNzVHg4RnhJeU9mN1ZsWi1WcnBYUnRBTURsS3dtcGdPbE84bVdXS092RER0aGtKQ0pEWVV3OEFFU3dKa1IxVUZIeF8yTVJYOVJhb3ZZZ2syTFk3S2VR0gGyAUFVX3lxTE1sMlpZYXFENnRnb0VsQ1lJeXhETkpfWlFXR0kxeEl4MTNTc0l4Z3c3dUlGT2xXYlNNTk1zSmkzdi1sTkpsalU3ZTQ5M21KZEdHR2hoVEFJVkdBWldYcVBaTVlxUVFWUWJ3UFpDT2N6Rmo1YkJTbzZlZjY1RmpCRzhrZ1hEVUF4bGxUWVowZlhFd0ZFbzlCdFNsNFlCM0czOHFzR09NUmVuZWxSU2F0bWMxeHc?oc=5",
       "fonte": "G1",
@@ -572,17 +605,6 @@
     {
       "titulo": "Acidente envolvendo três caminhões e um carro deixa sete feridos na BR-277, no Paraná - G1",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTTlJNy1CX2F6aE1zM3lEbThNQ2VEdlRfaFpueUJqUmZvZEt1TmgzMXlXc1pCX2dVTGYwdkQxd3ZiZVFxQ19saTZJQVd0V2ZIdUZuY212WlhxU0tQbFJYV2FHSGhxcXptOUVyY0RoYzU4ZU15UThwS2xYMUJBSEJqcGJ3NWtKOUlNMk1uaE5uc0MyTlNvRTU1b1JxNHNMQnR6TzdsTy1Dblo4ZG9hYnfSAbwBQVVfeXFMTUItRU1TS3NuLTRuNUVVTFBZdDV3RF9lMldvRFp3bUlCb29udnJ4OVFiOFNwUTJ1SEVmZVY3Q1d2M0s2RE93WnF4VHRxaklNeFZmNzlGOVJ1UldlMWtGNWhlVElxYkhvRVlhQXhEYkNwVFhuZkRZX19VckFuT1BuOEltRTJIRzMwRzNlMlExVFRMcE5YT0RpX1lPdno5eExnS2hnVmhsdTh1dk9QWkJBdUxhRjhUZS1SMG52LW4?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-04T18:44:33-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente envolvendo três caminhões e um carro deixa sete feridos e causa interdição total na BR-277, no Paraná - G1",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQi1FTVNLc24tNG41RVVMUFl0NXdEX2UyV29EWndtSUJvb252cng5UWI4U3BRMnVIRWZlVjdDV3YzSzZET3dacXhUdHFqSU14VmY3OUY5UnVSV2Uxa0Y1aGVUSXFiSG9FWWFBeERiQ3BUWG5mRFlfX1VyQW5PUG44SW1FMkhHMzBHM2UyUTFUVExwTlhPRGlfWU92ejl4TGdLaGdWaGx1OHV2T1BaQkF1TGFGOFRlLVIwbnYtbtIBvAFBVV95cUxNQi1FTVNLc24tNG41RVVMUFl0NXdEX2UyV29EWndtSUJvb252cng5UWI4U3BRMnVIRWZlVjdDV3YzSzZET3dacXhUdHFqSU14VmY3OUY5UnVSV2Uxa0Y1aGVUSXFiSG9FWWFBeERiQ3BUWG5mRFlfX1VyQW5PUG44SW1FMkhHMzBHM2UyUTFUVExwTlhPRGlfWU92ejl4TGdLaGdWaGx1OHV2T1BaQkF1TGFGOFRlLVIwbnYtbg?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-04T18:44:33-03:00",
       "resumo": "",
