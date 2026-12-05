@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-05T15:26:43.322125-03:00",
+  "atualizado_em": "2026-12-05T15:29:13.140861-03:00",
   "estatisticas": {
     "critico": 28,
-    "alto": 31,
+    "alto": 27,
     "medio": 3,
-    "baixo": 13
+    "baixo": 14
   },
   "itens": [
+    {
+      "titulo": "Acidente entre caminhões deixa feridos e provoca congestionamento na BR-153 – GS Notícias - Portal Gilberto Silva",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTENqbFRETm9yaWlwVG1vcUdBZy1JS253TGtsM2tWNlJFa2JDWW1iS2pnNzAtQ0hTMVNNNmhaU3gybHNFM2NEM0YwWGQzNFZmQWxNb25XWE84RVU2dWZlMk04N3NPR25CTERfQVR6QzNGaWxvVFQ3Ym4wVm5rdkpLMDdGNHpxVWFjX0FlSnVYdUpxLVp4RjJiYThGcDBhQk9VMmgxMXB0Wlh6bVlpMEdSSFJObUduZnR5eGNSU0N6Zw?oc=5",
+      "fonte": "Portal Gilberto Silva",
+      "publicado_em": "2026-12-05T15:26:02-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Acidente com Mitsubishi Pajero deixa duas mulheres mortas na Anhanguera - Grupo Rio Claro, São Paulo",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTdBNk5DSE5jS0hMNjJwQkl2SkhNQXpGWFhhQ1BLcmFCOGkwQ1RmU1c0ZS1hbnhBbFVSRmdDa0pWWGJudWxRVHBvZ3dDdmRFRzdtYjQtWlZGVTNIMkRRcTVnR2o1aWx2UVAwOTNNM2NOTXY5SkV3N3ZlY1ZaMUQ2SEU3SHk1ZjhfZ280NVctTjVuOE5jM29DZWhvOWNxMzBrdlBTNGhSS2lHTWMxNU1PWkpLMFJSYUxK?oc=5",
@@ -162,17 +173,6 @@
       ]
     },
     {
-      "titulo": "Carreta tomba na BR-381 em BH, atinge cinco veículos e provoca interdição total - Por Dentro de Tudo",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTW93dlV5R3EyZHdORDJkYTZVSFpHdG9IQWdaTVBfalptaDd0ZzBqSkJMVmxLUnR3ZGtKVVg5cFJVcTR0SXhpbi1qMm54YmdXWHlMWmlTY1ZpMUhHcDBBWm1BdGY2QkNod1hqUVF6Z2tVZTRyd0lLWHliSzlvZW1JRU5oRFVrckhrZDQ5YzZtNFAxblpnSG1wSGt3ZDlMN2l3SDF6Y3NBTUozMFRLbENV?oc=5",
-      "fonte": "Por Dentro de Tudo",
-      "publicado_em": "2026-12-05T11:54:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Acidente envolvendo três veículos de carga interdita trecho da BR-116 - Portal Salvador FM",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNUNmckhIbE1RX3NlZVlJVktnVTlkRlVaWmVhYXkzdzlvUnNxMnlUV1Z5cWVEWXFZR2RXeXZoUXQ3aXFJbVA5R1oxamx2Ti1NcUFvSDdjWjFiYTlNdFVhSVotdjROdWNBMUdkWWhQbWNHclB0ZjRqWWE2NXY4OTlkSFJDRUFwNF9ld3k5VjZMMG44aUxHdktnbjJ1NjBHUDNiVEdPRGZtZDlrOWxQU1d4cUtR?oc=5",
       "fonte": "Portal Salvador FM",
@@ -239,7 +239,7 @@
       ]
     },
     {
-      "titulo": "Acidente entre dois caminhões na BR-153 provoca congestionamento quilométrico entre Pugmil e Paraíso do Tocantins - Surgiu",
+      "titulo": "Acidente entre dois caminhões deixa três vítimas na BR-153 entre Pugmil e Paraíso do Tocantins - Surgiu",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN1hqVUFOMUNVcnd0aHVTelBnTDhpYmJxZ2sxM2h0TnBxLTJkT3VwMFFPQldNZVJfREJJTUQ1X3RBZDNrSDc0ZXY5aTJQOHhFand5cDBwYjFpNUdkWm5aRmJXbk5BbHRjdUFZLTRnb1Vjd09rMnlWOEhKZTdzTVRITzRzMGplVG9XMEhpbFotZ0d3VXJISUxzZTV4bV8zOUNvaVNDYlJnRnhkbGE4d1ZGd3dMUlNra2lJal9zVmtiNXJVeHYzSm16aFc0dU9NbWZ5SkRia3BOSjlDVnhCRHpCbQ?oc=5",
       "fonte": "Surgiu",
       "publicado_em": "2026-12-05T11:36:00-03:00",
@@ -394,17 +394,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre ônibus na BR-153 deixa 17 pessoas ainda hospitalizadas, três delas na UTI - ClicRDC",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcEYxbWNoWk5fT1VjSXVvUWZkUDNsdWVuaEVmejhGMGR5aV9YUzVRRThLaVNtNHFrbXhxdWRVT0VHVGUzV3RCdWZhM1hnalV2Nms2Rk4tSkM1OWlvelBVWDRTWXpDOHh2NElBT1pnM2JHcmdWZEJKOWVFQnZSVUEyZGh6NDNMRFZsZER0V0RXTmpGMmtES1E3V3Q3Zy1kUVRPNzl3dFNzbExuRGx1cU1Bc2xDcDFQSktqMkVwOHRwaHRFdzcwcDdKOQ?oc=5",
-      "fonte": "ClicRDC",
-      "publicado_em": "2026-12-05T09:30:02-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "BR-277 é liberada após tombamento de carreta que deixou sete feridos no Paraná - tmc.com.br",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXRCdlM0QlVBOXE1c283bF9YYi1Fa2YtSllMaWF4LWhicm4weWV6QTh3V2U3T0Z0M1pWU0I5ZTBTSDJOZHMwejJJNG9UWVhrUUZmQmtGUFRIVVptZkhab1RrR2dnT3BqOUpURlRqYmhBRnBZYlNEbXV5MUt5dVN5aElTSUNXRlZ2SHBMN1NmN2QtYzIyanlZMDJLYUZlNVMxamFiQ0YtSDc?oc=5",
       "fonte": "tmc.com.br",
@@ -424,6 +413,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Trem da Serra do Mar tem saídas diárias - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZdjdFTzJPd2NtWmVQWElBUkhSZ254eFdsWTZJMUY0QW94NWZwXy0xdDR5STF0T0JueDBoN19uNnJRYWNfb2U2WkduMnVMc2NPTE56aGlMckxhWjhYZGdxOV9SSThlX2x5LWVNTHVvSFU2M05wOExENGN6OA?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2026-12-05T08:36:25-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -526,28 +526,6 @@
       ]
     },
     {
-      "titulo": "Carro fica preso em guard-rail após acidente na BR-277 em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pVXIyTXFxQTNUczJoWmRRSmtfb3o3UFlNMzZtV1YzUzkxZW5UclJPeEN2SUFpdUg3OWlnWDZaTEJPNXFhUXZacGxsWQ?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-05T02:49:08-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente com quatro veículos deixa sete feridos na BR-277 - Tarobá",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXo4RGk2RDFCVld5LUFLaTlDdDducGJoQWlfcXd2akVZZXlRakNCZUlVNC1tVFVTU0kyWXZRb2NFS0djQnp1ejFqanRjeVVYR1hEd1V1VlBaX1ZMdVotYklBSHVtcksxcUlWdmwtaEFFZDVGNmRlWEJQbW1Xb2dOdGtmcEhoaWlpTVpIU0QwSG52SjIzaWcxU3FlWQ?oc=5",
-      "fonte": "Tarobá",
-      "publicado_em": "2026-12-04T21:26:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-381, em Ravena, deixa uma pessoa morta e sete feridas - Band",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaUZVN3Y2bEw5TmtMTWxpaWtTN1JBOHl1aGk0Q1VadE44aFV2ejhoMUVzQzVZQWx1THlNWm44a082M1ZOMFdyWTZZbjJDelpWdjMyYjRfOHNncGtUeEpZeFBldTBXUzR1QnpCdjBha2x4LUwxWkhkVWtfVWcwOG5la1BxeTJJdWloVTg0ZHBNRExOZlZ2UjVZWHA0c1VYVkdweHRsTA?oc=5",
       "fonte": "Band",
@@ -578,17 +556,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente com quatro veículos deixa sete feridos e interdita BR-277 em Morretes - Band",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFR5VTExMkxzOWtVb3NkT0kwQTAxLS1sZVdsczhVYmF1QTFSRnFQSFFvQTN2QV83Ql9ISjcwQUNtQ1pXRURIRzYzYTFNTFlyTHZMOUVkLTRreUJXLVF2Z25sV01jRzZtSm12alh4TlA3bVhvOWp2bUFZdmJCaHF5M3pCWDBDNVU5bkxZQjdTUUpHa3ZIYS04UmZ4QXd6bzE2MjY1aTl3MmNlekNZeGFtUmgxelo?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-04T19:17:32-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -768,6 +735,17 @@
       ]
     },
     {
+      "titulo": "BR-381 é liberada após acidente com cinco veículos e uma morte em Sabará - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2lJR01FaUdUTDNteEdvV0pRQklQazJpTjlaaGtoVkFYZkRuWlNJcFdqdnZJWHg4c0RiVU1BNmIwdFlteFFJS0Rnb1pVd3p5NEpPb3drYm85bzhZVk9ZaGhNSDRka2lURWM5bi05TXpxUkZRby01VHloaXhGbE5FdHUzcDhkUlRENmNpMjVsTTNhLWVwTHYyWDBEY1lpM0FCRndRbmtYZzN6a2J4Um9uSnRqc18xMVNZb2VfNUxNONIBxAFBVV95cUxPMHA0S05pZXEwSXVWbmxOS2ZlSDl5S3lrU1JKSEotOFVQMXFrd1NHbHNzSW5PMFJfTkRxc3E4cVUyVFo3NGtQVHJNbnRjRkVyd3dSWUpMUmNNZlZkdFdYY3E3Z1pDVHBfSlBBZ2dJRUF0N0hwN21CeW01R0tGSDBkeDNtbFFFZ3dHN1VMTU80anNHZFREQUhfY2k1RURvVlZzSUEyYkc4WFpqM1M2TVBGc3FrRFU5RGV2YXY5ZDdmLVdCVEJs?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-04T16:17:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "DNIT confirma adiamento na entrega das obras de recuperação da BR 116 entre Caxias e a ponte do Rio Caí - Rádio Caxias",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3V3T1JnOTI2V0czOHRHNjNwdnZvS1BCVGVoZGhoSW1HeFIybXdXaVltMDUwN2ZjRmpneGV1VURWTER5THZLTVBnR2RtVVdhVkdDMEZmd0gtQ3lIN1J2RThaM2hwdkx2cTRPalo1SXNCRzFWWVNrWkozM20xbG5YLTZxQzZyT2hQbjl1MkxLOHhFZnRsTm9uZmlxaS1YaEh1Nlh4aWV1TWJTbElWU2pnR2g2ajFsTDhsekhkejAxcFVadElWZ28ySUViOFlIeHFk?oc=5",
       "fonte": "Rádio Caxias",
@@ -820,17 +798,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Acidente deixa uma pessoa morta e cinco feridas na BR-116, em Jequié - Rádio Portal Sudoeste 104,3",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTHlGd1JNTUlfSWZSb01rS2xiM0RneVoxU3VVWm9hdmJsUUtTNFc4ekl0Y1FNcU03RUdaWWU3MXBCZFpGTFVBQnh1VlNoX0FpMDFwY25zOGtPZWtiQVpZYVI0YTZzaE90R1IxRjFGbk4tSkl6YWotZW1FWWU3UmRwM2JEa01ieXp2ZWF0UFFZYkxnY05VcmhnTm9US082U29WX3A5UlQ0YUVrenc?oc=5",
-      "fonte": "Rádio Portal Sudoeste 104,3",
-      "publicado_em": "2026-12-04T15:27:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
