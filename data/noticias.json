@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-05T19:10:16.584703-03:00",
+  "atualizado_em": "2026-12-05T19:16:28.368105-03:00",
   "estatisticas": {
     "critico": 20,
-    "alto": 23,
+    "alto": 24,
     "medio": 2,
-    "baixo": 15
+    "baixo": 13
   },
   "itens": [
     {
@@ -27,18 +27,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Carreta capota em trevo de acesso às rodovias BR-381 e BR-459 - onda poços",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYi1ONERTaFpTbXRzLVdJSnM3NGNyMFJUYUtGdjJBenp1ZUQxeHVrSkk2U0ZfTXlncnZEVE5ULTlYUlFYYWtUeGJXXzF6b2dvcjFsNktrMGJoa0hKRUQ5ZWFoSS03Y09jbEg3VTlucV9FWE0wdThla010NWUwZmMxRV9iQXVycFhubU9oemMxMzI?oc=5",
-      "fonte": "onda poços",
-      "publicado_em": "2026-12-05T17:10:02-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381",
-        "BR-459"
       ]
     },
     {
@@ -163,6 +151,17 @@
       ]
     },
     {
+      "titulo": "Grave acidente com carretas e caminhão na BR-116 - Notícias VCA",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHgwMnNreHpmZTNTRUhjTUU2c1YxU3BOWW1VVjJBNkZVNXFobnhkRGZDVkN4YW1YWVBwS2pVc3Jpb0djWVk0X3ZQMS1GSXJnajVZNDAyUWY2LXVlUVN6blpMa0VpM0drcFFFSWZqQTZCbUJtTmRZZS0zRmJReGhha0JmYnBiMkVhS2FjeHJyMUg?oc=5",
+      "fonte": "Notícias VCA",
+      "publicado_em": "2026-12-05T13:22:05-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente na PR-151 deixa dois mortos e dois feridos em Carambeí - Em PG é Assim",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcDVkZFR1RFpiZ0hXbk16NVFlbEFqWWpQemlsMFJkckxfMjRDM2w0MXdiOUZHZzMwSFczbFAtT1RrUlMtOEJxRnVzXzhJeGFwX3NDRXNCTXU2Z3ZETVFmdHd5TW1rMzNMRndjUTY2SmJlYVlBWnhhWjNLTHBRZG01YTNB?oc=5",
       "fonte": "Em PG é Assim",
@@ -171,17 +170,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Carreta tomba, provoca engavetamento e interdita BR-381, em BH - Por Dentro de Minas",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUM3Um1CellXOTl3RWg1N0xPdkZQYk1nR0M4cV93YUJZT3VWcTd0YllDVU95VUdqWGRJVTRnLVRwalMtZDlkeTlQUGJtNVRoTjZJZ211aW9KMVk1RGpleDBxbGRZMzluOTc1TmxWS1hMdXhLdDU4SndMekZpOXVONEZiU01qUFdQZ2hwcWFXTnRvdGFzUGhGU2NQZndPN210MWV5NFMyWW9EMmxNd0xGQ3JlSFZ2aDRs?oc=5",
-      "fonte": "Por Dentro de Minas",
-      "publicado_em": "2026-12-05T13:00:29-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -284,17 +272,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre micro-ônibus, carro e carreta deixa quatro feridos na Via Dutra - Fato Paulista",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JOS13ZF9CT2QteHBDdFB3azUzeFN3ZnhZYVFPS1VDa0pIckNzRkk5Vk40cWRpdlBuei1zWC1mN1hqWVJ4a2hUbExWY3RzR1ZjRnktVW9sa3F1US1wcHVyS1RpLUttVV91OHluNmRVdWw?oc=5",
-      "fonte": "Fato Paulista",
-      "publicado_em": "2026-12-05T11:55:14-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Carreta tomba na BR-381 em BH, atinge cinco veículos e provoca interdição total - Por Dentro de Tudo",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTW93dlV5R3EyZHdORDJkYTZVSFpHdG9IQWdaTVBfalptaDd0ZzBqSkJMVmxLUnR3ZGtKVVg5cFJVcTR0SXhpbi1qMm54YmdXWHlMWmlTY1ZpMUhHcDBBWm1BdGY2QkNod1hqUVF6Z2tVZTRyd0lLWHliSzlvZW1JRU5oRFVrckhrZDQ5YzZtNFAxblpnSG1wSGt3ZDlMN2l3SDF6Y3NBTUozMFRLbENV?oc=5",
       "fonte": "Por Dentro de Tudo",
@@ -384,9 +361,9 @@
     },
     {
       "titulo": "Acidente com quatro vítimas bloqueia Via Dutra - iG Último Segundo",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXE0SS1fdXprakFMVEhsLXlZRkE0WkNKRVdjekRGdjVJdHRQT3JrZUZSODhxZ1B5NE1XX2ZuTjh0WGlKRHM2NEw1UHloNjJvZVYwV1BMTjZoZW5kajlKNF9qMENqS0tucUNER0RDOHlUOTlxN2hESzBUVEQwXzQyS2lJRTNYZkgyNk9TYzdwbmo1ZFpiWEN0ajBxY01iLVXSAZ8BQVVfeXFMT1VxNEktX3V6a2pBTFRIbC15WUZBNFpDSkVXY3pERnY1SXR0UE9ya2VGUjg4cWdQeTRNV19mbk44dFhpSkRzNjRMNVB5aDYyb2VWMFdQTE42aGVuZGo5SjRfajBDaktLbnFDREdEQzh5VDk5cTdoREswVFREMF80MktpSUUzWGZIMjZPU2M3cG5qNWRaYlhDdGowcWNNYi1V?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR21EbzBya3pWSW5kRjVXbFZiNHQ2VDhsdTF3eVZiLVFFYXd2Z3ZUb3hDWlc0Sl9qaEJVeWM4ZzFXQzl3UmlmSlR2M2E0SVdzWFhSYWs1SkNINm4tV05Tb3ZZQk5MZEVoNkRYZTQ0cGdfNm9ua2UyTUwxcUZoQ3dkbHZ5eTA3YWY3SUpVWHVickVSTWNoeGF0dGZB0gGfAUFVX3lxTE9VcTRJLV91emtqQUxUSGwteVlGQTRaQ0pFV2N6REZ2NUl0dFBPcmtlRlI4OHFnUHk0TVdfZm5OOHRYaUpEczY0TDVQeWg2Mm9lVjBXUExONmhlbmRqOUo0X2owQ2pLS25xQ0RHREM4eVQ5OXE3aERLMFRURDBfNDJLaUlFM1hmSDI2T1NjN3BuajVkWmJYQ3RqMHFjTWItVQ?oc=5",
       "fonte": "iG Último Segundo",
-      "publicado_em": "2026-12-05T11:34:00-03:00",
+      "publicado_em": "2026-12-05T11:38:00-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -435,17 +412,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Familiares ganham indenização e pensão mensal em função de morte de motociclista em trecho em obras da BR-116 - Bom Dia Advogado",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWZZalJaaE10emVmbWM0aFpVNUxXd0VzWjJ1MkFuYmFMSUFYdnpOYXlxVlpqMXRpU2hyNHhfbU1PakItSlZNWnlBSl9GdzlFQzFsT3daZFhMUHJjajc5TXNrNE9UaTZoYVZJc2RsTE9NZXVYU0pZZVBsZFBCVmRDM25yTnNZMEYzRmcybDRTMURVbTVmdTJnV21LSFo2SG9ycndJMEFR?oc=5",
-      "fonte": "Bom Dia Advogado",
-      "publicado_em": "2026-12-05T10:47:50-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -500,6 +466,17 @@
       "publicado_em": "2026-12-05T10:05:35-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-116 é totalmente liberada após acidente com carreta e incêndio em Santa Cecília - JMais",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSFJWZFQtZkhHSlM5cDZBcEItVW93VHlNRGRodmkycE8wcHhWSGhmek1FTmJSYzZGN3VYZkV2cHZ5YXRlQl9QUmhxbmZ3QXM5NTczNlAyYXhoYXpoc1FFNVB4Y1k5X1dPSFZIaFhQVUJySHVFdHFMczFaalhSeUxpa2ZJbE5GeEVxVzU5dkZmYndFV2JXb1NqYVlpZHF1em11V2N0aXFkanQybmpt?oc=5",
+      "fonte": "JMais",
+      "publicado_em": "2026-12-05T09:22:01-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -634,6 +611,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-381, em Ravena, deixa uma pessoa morta e sete feridas - Band",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaUZVN3Y2bEw5TmtMTWxpaWtTN1JBOHl1aGk0Q1VadE44aFV2ejhoMUVzQzVZQWx1THlNWm44a082M1ZOMFdyWTZZbjJDelpWdjMyYjRfOHNncGtUeEpZeFBldTBXUzR1QnpCdjBha2x4LUwxWkhkVWtfVWcwOG5la1BxeTJJdWloVTg0ZHBNRExOZlZ2UjVZWHA0c1VYVkdweHRsTA?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-04T19:56:35-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
