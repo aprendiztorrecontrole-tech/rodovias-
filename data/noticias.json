@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-05T07:16:00.628183-03:00",
+  "atualizado_em": "2026-12-05T07:26:47.332827-03:00",
   "estatisticas": {
-    "critico": 34,
-    "alto": 25,
+    "critico": 36,
+    "alto": 24,
     "medio": 6,
-    "baixo": 10
+    "baixo": 9
   },
   "itens": [
+    {
+      "titulo": "Acidente na BR-277 deixa sete feridos após colisão entre caminhões e carro - Litorânea",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFQ1Uk5kanZVSndfemhxTzRrY1lEb2RTdDZWeU9sQko5VVljcktUYUE5aXhqTWd6c0lIbEk5S1BXdEhrVExSZHNMazg0T2dkZ1ozdm1Ra3dtcW1TZEZJNHlOdHVmbi03aTRFTzlhNVFPcWhKRXpVNlpnaE1MMHhVd0NpZjlLTU41QVFWSWh3bFJKc3g4czBtOHloY2Y?oc=5",
+      "fonte": "Litorânea",
+      "publicado_em": "2026-12-05T07:19:25-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Vazamento de gás provoca incêndio de alta intensidade na PR-423 - Agora Litoral",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbTliVnhRTGtiRzVnaG5XV29UT1NaWVVvaGFrczFneFFYUF9FVFoyMXljQ01UdHBzRXpqZUFtNlB4VFZ2NHpiS2FJS2k4RU9HZFJ0UXNTVXI0UmpvWk9qaUx1RjJONHlOZXhpZ3dWRXNOVGpkYzc2LXFLeDl0bWs3ZS10Q0pRb1dXUUt6TExScTJxZV81UkNiS2JxTXdnNGpZYnpfYXJVUlRESy1KUTBLLTNQQ2Y1VFZTX2xEaTFtaXZyN3IyN3hHaHlxcmNXcklHLV9SSlJB?oc=5",
@@ -27,17 +38,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Laudo aponta infarto em motorista de ônibus envolvido em acidente na BR-153 - Portal Vvale",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWl95cmw4ZEp4clA2anZFajJheW5GTHZRS2tCcVJINXlpemx2NUM0bEw4cUpYdXhQVFZOcHV1R3ZmRlMxNmdlaHJzZFBxVjZNMF8wY2hFU1g2dUhLVDNHV1BSSlJVZ2VoYTA2azYyMEVlU1ZjbFI1SzlZeDJXdDVLS1k3N25XeFFfNjdSS3l4bGg5Vi1iSENQTVk2NlFaT3oxLWkxTGJkaklIZw?oc=5",
-      "fonte": "Portal Vvale",
-      "publicado_em": "2026-12-04T23:09:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -162,8 +162,8 @@
       ]
     },
     {
-      "titulo": "Acidente interdita totalmente a BR-277, no Litoral do Paraná - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEQwTnBEdFhBTFB5RmxTeG9CQjBMNW1zQnlUVTRhbGpGWWx6Y2RDbWF4X3paZlIzQVZUZ2tlS0k2cDYtdk12Xy0xY1JhMFJ6MmZ3Rk14NE5xMmJLNUotNFNKRUQtc3FRaWRrbURRVVh3dTNCTzlUYmF3cTduZ1JiVTdNLVplbUFqU3JBemNrVEY2Xy1ScmlSRVh6d1Y0dG_SAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
+      "titulo": "Acidente deixa sete feridos e interdita a BR-277, no Litoral do Paraná - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTdNVGxRb3lWbThhcXNxcGt4N2JYRzJ1TzBnXzNabEVIRU1jcmNNakUydGlkeURIWHU1U05GOEFkYnVTc0JpblpLVkJlc0VtUDJlenJIVl8ySVBjZkFsbzlnNG1wOXB0NnczNktXcXdoUEt0RldPYUVDNzlraTRIN1NkM0h4anhodGFxMzNZSkRGZUFxRXZhU0w1OVlhS19DMEF6VFlfTTHSAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
       "fonte": "Bem Paraná",
       "publicado_em": "2026-12-04T18:18:00-03:00",
       "resumo": "",
@@ -173,8 +173,8 @@
       ]
     },
     {
-      "titulo": "Acidente deixa sete feridos e interdita a BR-277, no Litoral do Paraná - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTdNVGxRb3lWbThhcXNxcGt4N2JYRzJ1TzBnXzNabEVIRU1jcmNNakUydGlkeURIWHU1U05GOEFkYnVTc0JpblpLVkJlc0VtUDJlenJIVl8ySVBjZkFsbzlnNG1wOXB0NnczNktXcXdoUEt0RldPYUVDNzlraTRIN1NkM0h4anhodGFxMzNZSkRGZUFxRXZhU0w1OVlhS19DMEF6VFlfTTHSAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
+      "titulo": "Acidente interdita totalmente a BR-277, no Litoral do Paraná - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEQwTnBEdFhBTFB5RmxTeG9CQjBMNW1zQnlUVTRhbGpGWWx6Y2RDbWF4X3paZlIzQVZUZ2tlS0k2cDYtdk12Xy0xY1JhMFJ6MmZ3Rk14NE5xMmJLNUotNFNKRUQtc3FRaWRrbURRVVh3dTNCTzlUYmF3cTduZ1JiVTdNLVplbUFqU3JBemNrVEY2Xy1ScmlSRVh6d1Y0dG_SAa4BQVVfeXFMUFVUZlp5NUNjMTFDNlhIZDhuN215U3VMN2Qxd0RKNTNyQjlRUFU2YlJmVmF5VXhBZmZtOHRNSUg0YVA2Uy1QWFVzV3QtdFJqX0NKcFk2X1RocWdfYjU0OFhMOXFURnA3aXRVSi15U3JLc3NhLUQwQ3dESUUtZ0p4MXN3ZmMtN3NSRFFRaENtcHBDR1F1TjY3M241cVdXRnBNQkFjaEtaeGtXUURjdVF3?oc=5",
       "fonte": "Bem Paraná",
       "publicado_em": "2026-12-04T18:18:00-03:00",
       "resumo": "",
@@ -294,17 +294,6 @@
       ]
     },
     {
-      "titulo": "BR-277 tem mudanças no trânsito a partir desta sexta-feira em Curitiba - XV Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWTBLYUROeHdlZU1XTlZKc2x5Uy1jcTFCbUx1QTA4c0dkT3QyYnVZVkdTaG9UZDgxdzhEY1Vrd1VueVAxamVNbllGVXFhS1VpZHZMNlp3VUZIb1BZUmJ0ZWxoWkVJNWh6QVVBR09fUVh0WmZpMUVKRGdDUHNPQ2w1VEt5Mnhyb3VKaXdqelJLYXhVNXM4Y1JqN29fdmdyUQ?oc=5",
-      "fonte": "XV Curitiba",
-      "publicado_em": "2026-12-04T15:31:13-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Ciclista morre após acidente com motocicleta na BR-101 em Barra Velha - Ponto Norte",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzNwelFLYkkwcGZiZ1JlWHd3SjBPaHpwUElSOGZIUzQzaHNKSzZEX0Uybnkxc3RrMVhsckVUMHRKbC0wNlJhaXpvZ3dOM0syUjdMeWJBc2Y5eWl3TmJoNTJGWXBDTXlQUDQxZ2xwM2phRlJRdUFtUjNoZVI4YjBXN1dXR0V1RmlVcnE3QW94Z1AweEJrMkdvQTc5VDNONXp4amF1eVBEd3ZLckVWS0twc2QyWmlub2ZRMnZ4aXhkbw?oc=5",
       "fonte": "Ponto Norte",
@@ -405,8 +394,8 @@
       ]
     },
     {
-      "titulo": "Derramamentos de cargas na pista provocam congestionamentos e batidas na Fernão Dias, MG - G1",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ1VOOXNiVURfS1RVbHJrX1QyVjNWMmp6RFBNdURQMW1SV09EUG00OE8xR3JPRFlBSHhPLWhZRlE2dG02U0RmX2NfTWFEbWtQSUNZdEVXMnpmM0pidUVCLVFleHBfanpTN2hXSVh0cDR5S3d5VHVxaTFrQzVQaFl4bHJMRmhUbXp3cnRUMXdQY0hmbTl2TmxOSVJoU1VGN216WU5wOVU2TjZQRk4ydlNkcmNpZ2ZNRUhQenV1ZG5SNVpLaGRHTUljRE51VFNYalhKU0FhaC1STlRPdWlPM1A5dnpiZVdmSmfSAfYBQVVfeXFMTV8wNHFteVliYUpYU3c2RXpiSk5sV2ZFTTJ2enUzNllISnFKU0UyNURuSXVjXy1CcFNRV1VQQVpwOEdpcWo2X0RaRmQ2djZjYnl3TDFlYzNpZkN1WmpNUVl2djRhVlpsQ0lYdGJnaEpna1VsaWp5QjNVSjBnZVMyeWpILWhoanEzcExhMkJac2ZQMXV5QVQ4Z1lianVhWmJyeWlaaVE4UzhZOUZLM1dMQkhlNWdVRGt2MW9BeUlWSG9QOTVqcGZnY1NHd2NqaFVJT2VxbmloU3N6R0k2djBkcGZGYlhNS2FJQkhKb1FjcEJqRzdSaXhR?oc=5",
+      "titulo": "Derramamentos de cargas na pista provocam batidas e congestionamentos na Fernão Dias em MG - G1",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNXzA0cW15WWJhSlhTdzZFemJKTmxXZkVNMnZ6dTM2WUhKcUpTRTI1RG5JdWNfLUJwU1FXVVBBWnA4R2lxajZfRFpGZDZ2NmNieXdMMWVjM2lmQ3Vaak1RWXZ2NGFWWmxDSVh0YmdoSmdrVWxpanlCM1VKMGdlUzJ5akgtaGhqcTNwTGEyQlpzZlAxdXlBVDhnWWJqdWFaYnJ5aVppUThTOFk5RkszV0xCSGU1Z1VEa3Yxb0F5SVZIb1A5NWpwZmdjU0d3Y2poVUlPZXFuaWhTc3pHSTZ2MGRwZkZiWE1LYUlCSEpvUWNwQmpHN1JpeFHSAfYBQVVfeXFMTV8wNHFteVliYUpYU3c2RXpiSk5sV2ZFTTJ2enUzNllISnFKU0UyNURuSXVjXy1CcFNRV1VQQVpwOEdpcWo2X0RaRmQ2djZjYnl3TDFlYzNpZkN1WmpNUVl2djRhVlpsQ0lYdGJnaEpna1VsaWp5QjNVSjBnZVMyeWpILWhoanEzcExhMkJac2ZQMXV5QVQ4Z1lianVhWmJyeWlaaVE4UzhZOUZLM1dMQkhlNWdVRGt2MW9BeUlWSG9QOTVqcGZnY1NHd2NqaFVJT2VxbmloU3N6R0k2djBkcGZGYlhNS2FJQkhKb1FjcEJqRzdSaXhR?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-04T12:17:45-03:00",
       "resumo": "",
@@ -446,6 +435,17 @@
       "severidade": "alto",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Laudo confirma infarto em motorista que morreu após colisão entre dois ônibus na BR-153 em SC - ND Mais",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdnpfN1JVVGxoc3NWZTF2cDlQZmFFdmJ5SU42R2NIZlJHaXE1eTJIdHV5UnlZTzZPZ2hhYUc4aGN4blFDdDFOUlR6RzVhZEVZNWUtNmRfMS1MTG5MeXJOQmZ0TjlLWmdWN1VNN0pTQWVIM0dkdEZVYXJ3cUprNElqdU5MdHVBcmZONnl4RGxhdE4zbUJPVGZ1STctWEFKODUtTU1Eczk0d19Ib29JQ0NvaEIwZEQ5Vl85SEFfVmVYMVZxUWs?oc=5",
+      "fonte": "ND Mais",
+      "publicado_em": "2026-12-04T11:47:11-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
