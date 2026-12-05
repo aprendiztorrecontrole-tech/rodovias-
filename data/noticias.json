@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-05T17:27:35.737836-03:00",
+  "atualizado_em": "2026-12-05T17:28:11.149146-03:00",
   "estatisticas": {
-    "critico": 25,
+    "critico": 26,
     "alto": 26,
     "medio": 3,
-    "baixo": 13
+    "baixo": 11
   },
   "itens": [
     {
@@ -162,17 +162,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento com oito veículos deixa caminhonete presa entre dois caminhões na BR-376, sentido SC - Jornal Razão",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1FmTFZ5eWdJOHNaNlF3QXlmV3ZCZ3NGUEJGLTJpcFRyYmhBZDBjYXl3OHI2MjgySjFXbk9laTFIOW1mbW5DbUwwLWhoZVVOamJJZUdKNXEydkhabHF6Q2ZaYmFrZC1ONDM1SFdtcU1nZnIwdjFBRzNIdWNYQzJ6OEc4SU5YNkF3MG5iWlpqQWhWaXhyWjk4eTZFbVdXS3dYbGc?oc=5",
-      "fonte": "Jornal Razão",
-      "publicado_em": "2026-12-05T12:41:20-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Colisão na Anhanguera provoca congestionamento de 3 km em Sumaré - Portal da Cidade - Sumaré / SP",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUC10d0ZTM1BWS2VGOHVUaXZlSi1XTVFkczdhT1EyS0JBZkZWZDdGQVlvOTgwUzBKXzhZbWhyWVhEdlVvLXZTSUp2dWNSWEtMTnVsOERkeks0U3l6RjFtd2g1S0NQZTBKM2cyT1FoZk51U3VlYzVva1h3Y3NtZ21tbUM1c2dYTkZiY0VSX1E0b3JNcXVXckNOVUEwbHllUGtQMF83RmtBRU11M1hfNzctMzNFYUJYN3hNemVqNmlB?oc=5",
       "fonte": "Portal da Cidade - Sumaré / SP",
@@ -228,6 +217,17 @@
       ]
     },
     {
+      "titulo": "Carreta tomba na BR-381 em BH, atinge cinco veículos e provoca interdição total - Por Dentro de Tudo",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTW93dlV5R3EyZHdORDJkYTZVSFpHdG9IQWdaTVBfalptaDd0ZzBqSkJMVmxLUnR3ZGtKVVg5cFJVcTR0SXhpbi1qMm54YmdXWHlMWmlTY1ZpMUhHcDBBWm1BdGY2QkNod1hqUVF6Z2tVZTRyd0lLWHliSzlvZW1JRU5oRFVrckhrZDQ5YzZtNFAxblpnSG1wSGt3ZDlMN2l3SDF6Y3NBTUozMFRLbENV?oc=5",
+      "fonte": "Por Dentro de Tudo",
+      "publicado_em": "2026-12-05T11:54:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Acidente envolvendo três veículos de carga interdita trecho da BR-116 - Portal Salvador FM",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNUNmckhIbE1RX3NlZVlJVktnVTlkRlVaWmVhYXkzdzlvUnNxMnlUV1Z5cWVEWXFZR2RXeXZoUXQ3aXFJbVA5R1oxamx2Ti1NcUFvSDdjWjFiYTlNdFVhSVotdjROdWNBMUdkWWhQbWNHclB0ZjRqWWE2NXY4OTlkSFJDRUFwNF9ld3k5VjZMMG44aUxHdktnbjJ1NjBHUDNiVEdPRGZtZDlrOWxQU1d4cUtR?oc=5",
       "fonte": "Portal Salvador FM",
@@ -278,6 +278,17 @@
       "publicado_em": "2026-12-05T11:41:25-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Grave acidente na PR-151 deixa duas pessoas mortas e duas feridas no Paraná - Portal 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjlRbjRZX1pYTUhjcnZoVHZXdWlFdWpZcXdJZ214bG1jTWhNRVBlSTRKalotdW9wTDJqWnFUc21vM0NJd1NvRW1nLXU4aG41MnlCMVZoZUVaeTFCXzZ0ZzhGa3NOdjRydjEtMlM5YWltQl8yWUdUdG4wUTgwQ2JzZDZUTFczMlI5UE5mQXhfM3BtWDRXUlRCZmJnYldtUHZrb1UzRnY3NDNEdEtEYjVOMldtR205SzZpWUhxWXU5ZWQtbFduUHRGaVpMTkhfbHljYXB6Y0s1bw?oc=5",
+      "fonte": "Portal 24 Horas",
+      "publicado_em": "2026-12-05T11:41:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "PR-151"
       ]
@@ -449,17 +460,6 @@
       ]
     },
     {
-      "titulo": "Vídeo: carreta pega fogo na BR-381, na Região Central de Minas - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUEhfWnhfd0NBUjhCMWtsa3YwUTVfVGYtbkxyckYwRWgxRmpnc2RlZHVobUxxOW5WYlBoaFQxR1ZwblZNYjJPbG5TTkFRc0w2QmM2cVlKcUc4emxpYVNZSGktQ2kzbUJFWENfOTFUVHFrMFRLZldpZ1JzVUY5SVVqUDNGRUplM1l1Y21xSnpUWUNUWlotX28yc1VqcFB1MGRrOGU4WklmZ1pyWlU?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-05T08:34:58-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Acidente deixa mortos na PR-151 entre Ponta Grossa e Carambeí - Diário dos Campos",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUNQb1F6X0ZzRmVZYjFYa0JsUFExMzlOaFlvaGtvQl90cV93MDVjYlMwYndLTllJdTBzQUhwVXQtTGtISzR5aEtlQmFZTlVhWEo5dU9YazcxOFdYNGlzOVZiU0M0eU5rVGc4WGwtTlBWbXNaSnBxZVJqblJTYkh5WUMzTnJJNUhmRjdCZTFZYWNJZUUyaG1JN1NJaXFaZlnSAaQBQVVfeXFMUFp6c1VYTTJxTVJUNE90Wjl5dk90bFlEZWp0Z1R1QWV2QjU2VjFUWlNNQUhNUVVsSUJGbFJVYXllU1B1aDVTd1NOTDQwOWVNX1BCZDhDdHRxb3hscmpJdnd4Q2VNa2lZZmktTkxQSVZCS2YtSzQ0OXFJMjFSeHF0TU44SDZGbm1uQ0ZUbjZhaGJ4Y21FT0JyazNGUmRpRUUzQXllMTY?oc=5",
       "fonte": "Diário dos Campos",
@@ -548,17 +548,6 @@
       ]
     },
     {
-      "titulo": "Carro fica preso em guard-rail após acidente na BR-277 em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pVXIyTXFxQTNUczJoWmRRSmtfb3o3UFlNMzZtV1YzUzkxZW5UclJPeEN2SUFpdUg3OWlnWDZaTEJPNXFhUXZacGxsWQ?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-05T02:49:08-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente com quatro veículos deixa sete feridos na BR-277 - Tarobá",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXo4RGk2RDFCVld5LUFLaTlDdDducGJoQWlfcXd2akVZZXlRakNCZUlVNC1tVFVTU0kyWXZRb2NFS0djQnp1ejFqanRjeVVYR1hEd1V1VlBaX1ZMdVotYklBSHVtcksxcUlWdmwtaEFFZDVGNmRlWEJQbW1Xb2dOdGtmcEhoaWlpTVpIU0QwSG52SjIzaWcxU3FlWQ?oc=5",
       "fonte": "Tarobá",
@@ -567,17 +556,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-381, em Ravena, deixa uma pessoa morta e sete feridas - Band",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaUZVN3Y2bEw5TmtMTWxpaWtTN1JBOHl1aGk0Q1VadE44aFV2ejhoMUVzQzVZQWx1THlNWm44a082M1ZOMFdyWTZZbjJDelpWdjMyYjRfOHNncGtUeEpZeFBldTBXUzR1QnpCdjBha2x4LUwxWkhkVWtfVWcwOG5la1BxeTJJdWloVTg0ZHBNRExOZlZ2UjVZWHA0c1VYVkdweHRsTA?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-04T19:56:35-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -607,6 +585,17 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFR5VTExMkxzOWtVb3NkT0kwQTAxLS1sZVdsczhVYmF1QTFSRnFQSFFvQTN2QV83Ql9ISjcwQUNtQ1pXRURIRzYzYTFNTFlyTHZMOUVkLTRreUJXLVF2Z25sV01jRzZtSm12alh4TlA3bVhvOWp2bUFZdmJCaHF5M3pCWDBDNVU5bkxZQjdTUUpHa3ZIYS04UmZ4QXd6bzE2MjY1aTl3MmNlekNZeGFtUmgxelo?oc=5",
       "fonte": "Band",
       "publicado_em": "2026-12-04T19:17:32-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-277, em Morretes, deixa sete feridos - G1",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObkJZNndOQmRSNUVQd0l0c2VtWk1sNmdyN0V2SU1BYTQ1Q00yWVhQeWNHQXR0S3ExTHpoRDlmT0VTWWZGRFQ0UUM2Z3RfSGNzVHg4RnhJeU9mN1ZsWi1WcnBYUnRBTURsS3dtcGdPbE84bVdXS092RER0aGtKQ0pEWVV3OEFFU3dKa1IxVUZIeF8yTVJYOVJhb3ZZZ2syTFk3S2VR0gGyAUFVX3lxTE1sMlpZYXFENnRnb0VsQ1lJeXhETkpfWlFXR0kxeEl4MTNTc0l4Z3c3dUlGT2xXYlNNTk1zSmkzdi1sTkpsalU3ZTQ5M21KZEdHR2hoVEFJVkdBWldYcVBaTVlxUVFWUWJ3UFpDT2N6Rmo1YkJTbzZlZjY1RmpCRzhrZ1hEVUF4bGxUWVowZlhFd0ZFbzlCdFNsNFlCM0czOHFzR09NUmVuZWxSU2F0bWMxeHc?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-04T18:59:38-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
