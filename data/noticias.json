@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-05T11:12:58.843934-03:00",
+  "atualizado_em": "2026-12-05T11:14:00.539339-03:00",
   "estatisticas": {
-    "critico": 35,
+    "critico": 37,
     "alto": 22,
     "medio": 5,
-    "baixo": 7
+    "baixo": 8
   },
   "itens": [
     {
@@ -295,14 +295,25 @@
       ]
     },
     {
-      "titulo": "Acidente com caminhões deixa sete feridos e interdita BR-277 no PR - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZlNHeDZFSkFWbF9QeWVBVnVxM3JtNmJNS2VaenlKMW9peVpid3Z0Wk03a3F0UC1PdVNmWlg5eDhLLWczX2RzbGZYZURyWlp4NEk0VlVzMmx1ek03X18wSTFvTjAyYWt4a1poajFkOXVLMVE0d1dfeWllTnFtOW9Pek1sTEt3aUcwWGplUU05V1J5cUJjUkdCU21Qc2pvcm5WSWZfRdIBrAFBVV95cUxPeFFUUDlWOFFJVXFVVGdnTVVxNjJLRG93MVJsSTdQLTF0VWZ3YnJvY1lDZG9MY3pfNjFqbVE3aEIwWU5tV19aUDAtTV9Id1BpY0FuSW5URkVJLURvcmgyTjR3VGhIYi1CaUJIcThyNFpiaVRCdjVaTWd5RVdXeFhUUW9iWFFFWkFwUFgtdEQzaEZlanBJakN4Xzd5ME1jR2puUDQ0Tk9tSzFmUnJN?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-04T20:12:53-03:00",
+      "titulo": "Laudo aponta infarto em motorista de ônibus envolvido em acidente na BR-153 - Portal Vvale",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWl95cmw4ZEp4clA2anZFajJheW5GTHZRS2tCcVJINXlpemx2NUM0bEw4cUpYdXhQVFZOcHV1R3ZmRlMxNmdlaHJzZFBxVjZNMF8wY2hFU1g2dUhLVDNHV1BSSlJVZ2VoYTA2azYyMEVlU1ZjbFI1SzlZeDJXdDVLS1k3N25XeFFfNjdSS3l4bGg5Vi1iSENQTVk2NlFaT3oxLWkxTGJkaklIZw?oc=5",
+      "fonte": "Portal Vvale",
+      "publicado_em": "2026-12-04T23:09:00-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
-        "BR-277"
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Duas mulheres são presas com armamento pesado na Br-153 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQkxxZnJyZVNicEpVNE0zcVNyTEhkLUZKWk5GQXg5UVhJb1lkNjA2U0FVaHVUTW1KUWY5Uy1uNkU0MWJvSFVFMy1jVkVHUTl0TmRzMmtPbG1zVGhTbnJrSnFndG5Fd3F4dWNDVklPR3dGOHpiN0RtYlZVOGNQVkZwbWdiUDY1Q3Q5Y2JCd0k3cFYtVGRrcS1sUnprVy1FV3B0bTk1LVZVX1RBSGNCdzZjSm9CSnIwOVdjcUVtbkN3UXd0MDYxdFlac25fT0c5eDBXeFHSAdIBQVVfeXFMTUJMcWZycmVTYnBKVTRNM3FTckxIZC1GSlpORkF4OVFYSW9ZZDYwNlNBVWh1VE1tSlFmOVMtbjZFNDFib0hVRTMtY1ZFR1E5dE5kczJrT2xtc1RoU25ya0pxZ3RuRXdxeHVjQ1ZJT0d3Rjh6YjdEbWJWVThjUFZGcG1nYlA2NUN0OWNiQndJN3BWLVRka3EtbFJ6a1ctRVdwdG05NS1WVV9UQUhjQnc2Y0pvQkpyMDlXY3FFbW5Dd1F3dDA2MXRZWnNuX09HOXgwV3hR?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-04T20:18:38-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -413,17 +424,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "BR-277 interditada! Caminhão tomba, atinge três veículos e deixa sete pessoas feridas em Morretes - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVZBcktmamVUYk1XVC0tQ2d1QlBWWm9fZGp3YXNsY1V0cHBOUEJDcExfbjlWbjVBclhGNzhPVjdmVUU4X1BkQVJHTTBSTWk2RE5XSjNLWHUzNzlrNlJSNFdJMFVXVzRfd19sdzJPZVg3V2tKUnlYWWFyQmtKeTIzN1l6SmJZbG42WVBaalJiX0N6eVBnR3Vld0JydFdiNWdvSVdr0gGjAUFVX3lxTE8tVkFyS2ZqZVRiTVdULS1DZ3VCUFZab19kandhc2xjVXRwcE5QQkNwTF9uOVZuNUFyWEY3OE9WN2ZVRThfUGRBUkdNMFJNaTZETldKM0tYdTM3OWs2UlI0V0kwVVdXNF93X2x3Mk9lWDdXa0pSeVhZYXJCa0p5MjM3WXpKYllsbjZZUFpqUmJfQ3p5UGdHdWV3QnJ0V2I1Z29JV2s?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-04T18:24:17-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -548,6 +548,17 @@
       ]
     },
     {
+      "titulo": "BR-381 é liberada após acidente com cinco veículos e uma morte em Sabará - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2lJR01FaUdUTDNteEdvV0pRQklQazJpTjlaaGtoVkFYZkRuWlNJcFdqdnZJWHg4c0RiVU1BNmIwdFlteFFJS0Rnb1pVd3p5NEpPb3drYm85bzhZVk9ZaGhNSDRka2lURWM5bi05TXpxUkZRby01VHloaXhGbE5FdHUzcDhkUlRENmNpMjVsTTNhLWVwTHYyWDBEY1lpM0FCRndRbmtYZzN6a2J4Um9uSnRqc18xMVNZb2VfNUxNONIBxAFBVV95cUxPMHA0S05pZXEwSXVWbmxOS2ZlSDl5S3lrU1JKSEotOFVQMXFrd1NHbHNzSW5PMFJfTkRxc3E4cVUyVFo3NGtQVHJNbnRjRkVyd3dSWUpMUmNNZlZkdFdYY3E3Z1pDVHBfSlBBZ2dJRUF0N0hwN21CeW01R0tGSDBkeDNtbFFFZ3dHN1VMTU80anNHZFREQUhfY2k1RURvVlZzSUEyYkc4WFpqM1M2TVBGc3FrRFU5RGV2YXY5ZDdmLVdCVEJs?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-04T16:17:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "DNIT confirma adiamento na entrega das obras de recuperação da BR 116 entre Caxias e a ponte do Rio Caí - Rádio Caxias",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3V3T1JnOTI2V0czOHRHNjNwdnZvS1BCVGVoZGhoSW1HeFIybXdXaVltMDUwN2ZjRmpneGV1VURWTER5THZLTVBnR2RtVVdhVkdDMEZmd0gtQ3lIN1J2RThaM2hwdkx2cTRPalo1SXNCRzFWWVNrWkozM20xbG5YLTZxQzZyT2hQbjl1MkxLOHhFZnRsTm9uZmlxaS1YaEh1Nlh4aWV1TWJTbElWU2pnR2g2ajFsTDhsekhkejAxcFVadElWZ28ySUViOFlIeHFk?oc=5",
       "fonte": "Rádio Caxias",
@@ -556,6 +567,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Laudo confirma infarto em motorista que morreu após colisão entre dois ônibus na BR-153 - Rádio Capinzal",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVNid0tEd21xTjBZZXV4ZlNZR0k1Tm84cElzM3RKMGJYWnlZb1dpTlowUG9HZE5OdTdlZHZ6U3RaU1ZTdUpmZF9nbk1xSGs0V1lSdzFzMlRfdF85eDlMU243N1Q4U2VwcGFwanhVaWRYb3llNk1GRVJFb3Y2eDRIYmkyV3U4ekZPeEtqbFZLMGFtZ1p5QWNXY3E1NVo3d2Y0dURrcU5XWjQwMVc2Ny1td2k1ZzBIZUxhZ2J0M0dpeWpwaGN0OXc?oc=5",
+      "fonte": "Rádio Capinzal",
+      "publicado_em": "2026-12-04T16:04:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -658,6 +680,17 @@
       ]
     },
     {
+      "titulo": "BR-381 é liberada após acidente entre cinco veículos que deixou um morto em Sabará - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQWhWSkhXUk43MHRoNnJncHlFaXFuVi04NFhHTFVKdjd0WWI4bjMycU5HMzFUYjBfeWEyc2FLWHFBTzB4YnphVjRWUjB6VFBkQ2VFeFhzRTdVTEIxTVowd1lYQ0F2blpEZlRTejRMMGZZMUdPTThKblBZZllWWUw2SllNc3h5OS0wWUhhWUlrcTRIdkxENFZkaWh5Qnd3UFpVSTRUY2VfOHJfRjZtSE9JRW5PSlYtck5STUs1cWdSQS1ZX2dCaFdLVw?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-04T13:39:25-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Colisão frontal na BR-116, em Jequié, deixa uma pessoa morta e cinco feridas na Bahia - Portal Salvador FM",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbHVVcDUzcks1ckV3bEY5NzBleGhURXNOekoxTnRoWDF3VW1XN2RrdDRmYTRVSTBMSFk4WnIyVWkyZEVVZTZFMGthZ1FWMVlkVVgzUE1BNmMyQ3QxclJjZkpjRjdnT2VNWjlTUnJiSTEwQUxBRUJ4RnZRSVVvTlZjTExsZUdIclJxWWpUSnA3WGtzRm42aU5wM19QdW5DNzRrNF9yNE16X3NtamJfWGlYeWNyZFAyOHM?oc=5",
       "fonte": "Portal Salvador FM",
@@ -713,6 +746,17 @@
       ]
     },
     {
+      "titulo": "Acidente em Ravena envolve cinco veículos, deixa um morto e interdita totalmente a BR-381 - DeFato Online",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR1JDemhuYTB3cVJXSVRzakRRd3BDMVVVVENvdU1GNFZqOUpRblZoQmEtdVVMMmxNOWxSVWQtOTk3WG4zZHFFanFTYVk1TE9rNXFCVHlRTWNPcXZFSEd5UHhfSE5vdUl0Q1lIUnI3Vkg2ZGNRaHVYV2FpUi1iendITjBQZ0tSenV3aHE5VDZPbmZqcTRyTmJEWjdIQjBxMTRmVkMtT2pMN2F0emhhY1lVVHhRU1BYbDZT?oc=5",
+      "fonte": "DeFato Online",
+      "publicado_em": "2026-12-04T11:50:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Acidente entre carro e carreta deixa uma pessoa morta na Rodovia dos Bandeirantes, em Campinas - RCA1",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVTFYYlVJSnpNMlMzY2JxS3BSVTAzSFpnVUtVSWNmaHBBeVBtLWpZU0dKRnU3NDAyRXJ3U2xtendxQ3B6ZW1jb3VoT05GdW1LRlNjUnpDdkgwdS15UTdKWTFwOFlqcGVLdllKbVk5dFdycTNFZUwwN0JwbElDVDVFalYwRkVPTUpMMWhIa1lhTTItUlY1Ym1uZF9sdGstTjFIVTNQelN6U3pRQ0k0cUpFRzNsYTPSAbQBQVVfeXFMTlUxWGJVSUp6TTJTM2NicUtwUlUwM0haZ1VLVUljZmhwQXlQbS1qWVNHSkZ1NzQwMkVyd1NsbXp3cUNwemVtY291aE9ORnVtS0ZTY1J6Q3ZIMHUteVE3SlkxcDhZanBlS3ZZSm1ZOXRXcnEzRWVMMDdCcGxJQ1Q1RWpWMEZFT01KTDFoSGtZYU0yLVJWNWJtbmRfbHRrLU4xSFUzUHpTelN6UUNJNHFKRUczbGEz?oc=5",
       "fonte": "RCA1",
@@ -721,17 +765,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Laudo confirma infarto em motorista que morreu após colisão entre dois ônibus na BR-153 em SC - ND Mais",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdnpfN1JVVGxoc3NWZTF2cDlQZmFFdmJ5SU42R2NIZlJHaXE1eTJIdHV5UnlZTzZPZ2hhYUc4aGN4blFDdDFOUlR6RzVhZEVZNWUtNmRfMS1MTG5MeXJOQmZ0TjlLWmdWN1VNN0pTQWVIM0dkdEZVYXJ3cUprNElqdU5MdHVBcmZONnl4RGxhdE4zbUJPVGZ1STctWEFKODUtTU1Eczk0d19Ib29JQ0NvaEIwZEQ5Vl85SEFfVmVYMVZxUWs?oc=5",
-      "fonte": "ND Mais",
-      "publicado_em": "2026-12-04T11:47:11-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
