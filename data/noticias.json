@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-05T05:38:15.310513-03:00",
+  "atualizado_em": "2026-12-05T05:52:58.629007-03:00",
   "estatisticas": {
-    "critico": 31,
+    "critico": 32,
     "alto": 27,
     "medio": 6,
     "baixo": 12
@@ -93,6 +93,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal na BR-116 deixa uma pessoa morta e cinco feridas em Jequié - De Olho na Cidade",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3pQdlVMZXVSUWExbVFoY1BsLTJXaUJqMjBwb1prQl9QdTc4eHpyMzlheXloU251RlYtUlZEeUw5NHBFMkV4VTNVN1JLZjBtMmJXMFZsV0pnbmdLa1doWHJxaUtuUXpPRlFxaXkxMzlnYUVxZTBndTZSZlBRTkl3X2tvbTd2bklKTVhpN0JRbEIzcjNGN2NDY01UZ282aUhEREdNenRxTHY?oc=5",
+      "fonte": "De Olho na Cidade",
+      "publicado_em": "2026-12-04T18:52:30-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -228,17 +239,6 @@
       ]
     },
     {
-      "titulo": "Laudo confirma infarto em motorista que morreu após colisão entre dois ônibus na BR-153 - Michel Teixeira Notícias",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTBUak53LWdWT1ZkRmxSOThUb0VETi1IcXJSUjBiVUttbEFJV1RTME91N0xhWkZFb283MS1tM3Nscjh0LXZ2ejFCTFNHWDgyWF9RS3ZiVWNyaVpKYnBGZlBaLTJDU1ZjZjdfQmtJZk9ZNm5ONlV0eC1Gb0NhWXZ5WUM5SjhuZHFWcDJRanBkQ0drUWZzYzdhVW1YMnpmOVRseDJ2M3JGdXdZaEp0ZHdZVDdMSVJpRzJXWHJpZ1d0UQ?oc=5",
-      "fonte": "Michel Teixeira Notícias",
-      "publicado_em": "2026-12-04T16:17:02-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "DNIT confirma adiamento na entrega das obras de recuperação da BR 116 entre Caxias e a ponte do Rio Caí - Rádio Caxias",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3V3T1JnOTI2V0czOHRHNjNwdnZvS1BCVGVoZGhoSW1HeFIybXdXaVltMDUwN2ZjRmpneGV1VURWTER5THZLTVBnR2RtVVdhVkdDMEZmd0gtQ3lIN1J2RThaM2hwdkx2cTRPalo1SXNCRzFWWVNrWkozM20xbG5YLTZxQzZyT2hQbjl1MkxLOHhFZnRsTm9uZmlxaS1YaEh1Nlh4aWV1TWJTbElWU2pnR2g2ajFsTDhsekhkejAxcFVadElWZ28ySUViOFlIeHFk?oc=5",
       "fonte": "Rádio Caxias",
@@ -247,6 +247,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Laudo confirma infarto em motorista que morreu após colisão entre dois ônibus na BR-153 - Rádio Capinzal",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVNid0tEd21xTjBZZXV4ZlNZR0k1Tm84cElzM3RKMGJYWnlZb1dpTlowUG9HZE5OdTdlZHZ6U3RaU1ZTdUpmZF9nbk1xSGs0V1lSdzFzMlRfdF85eDlMU243N1Q4U2VwcGFwanhVaWRYb3llNk1GRVJFb3Y2eDRIYmkyV3U4ekZPeEtqbFZLMGFtZ1p5QWNXY3E1NVo3d2Y0dURrcU5XWjQwMVc2Ny1td2k1ZzBIZUxhZ2J0M0dpeWpwaGN0OXc?oc=5",
+      "fonte": "Rádio Capinzal",
+      "publicado_em": "2026-12-04T16:04:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -391,17 +402,6 @@
       "eixos": [
         "BR-280",
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Acidente entre dois carros deixa uma pessoa morta e cinco feridas na BR-116, na Bahia - Aratu On",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmtsR1A2RWN3Z0kzalYya3pONzNoNml5QkFISG1ZeVpmQ2hfSUo4SkZKVWdJcE5jZDBXRFRSQm1OOW1hR1ViaHRpTy1Nd2ZUUENFbWJzQ0F3Mk82MVZ3M01wQ0p1UHdRZmJORGhWWGlnMHlRazZCT21ocEpkRW5QSm1tM09qclVfWEV5U2xkbVZxZWI4QUtNdWdMU2R3cVF5LS1DbVl1dks1ODNXV1RHSDV4QVVQME9PbUVJUUtYYzJoWGgzN0o4?oc=5",
-      "fonte": "Aratu On",
-      "publicado_em": "2026-12-04T12:41:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -733,6 +733,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "15 mulheres de Panambi seguem internadas após acidente entre ônibus na BR-153, em Santa Catarina - Sistema Província de Comunicação",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOajdKaUFyWHdZelQzYmFKQkJLWU1RTGxIM1ZSMnFWQ1d1TTA3MGVYWHZ4ZTZYTXFvX1dDSGF3aXNoNUNzcGRJSUNQSE0teWtQT1hldUllUVVNeVdHVFlXYVpwY3hhYmZCN2xGSGgyb2lCek1OblMtYy1vTkxvVTZ3RDN0SGIyM3piR0VvbDlxSjdsVGxIa3BxOXRvd19TTGJ4RzFwTWk5Ni1HakhqUlVtcjRpRWkwRi1RaEU3eElIeWlTRFo2T2VDN0NGcnJiRWFqZWVmSFhkT24?oc=5",
+      "fonte": "Sistema Província de Comunicação",
+      "publicado_em": "2026-12-04T09:24:01-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
