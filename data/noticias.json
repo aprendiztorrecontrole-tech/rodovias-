@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-05T04:43:29.669786-03:00",
+  "atualizado_em": "2026-12-05T05:02:19.472024-03:00",
   "estatisticas": {
-    "critico": 33,
+    "critico": 31,
     "alto": 25,
-    "medio": 7,
+    "medio": 4,
     "baixo": 11
   },
   "itens": [
+    {
+      "titulo": "Laudo aponta infarto em motorista de ônibus envolvido em acidente na BR-153 - Portal Vvale",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1leHM2MWd5cS1wc0VwUGM1VjVfdTFlcXdHZlY0cTJHSnZ2TW1zX01DeDRXU1VJUmVDWHhsU0xOSVZ5aVRBeUk0Zmdn?oc=5",
+      "fonte": "Portal Vvale",
+      "publicado_em": "2026-12-04T23:09:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Acidente com quatro veículos deixa sete feridos na BR-277 - Tarobá",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXo4RGk2RDFCVld5LUFLaTlDdDducGJoQWlfcXd2akVZZXlRakNCZUlVNC1tVFVTU0kyWXZRb2NFS0djQnp1ejFqanRjeVVYR1hEd1V1VlBaX1ZMdVotYklBSHVtcksxcUlWdmwtaEFFZDVGNmRlWEJQbW1Xb2dOdGtmcEhoaWlpTVpIU0QwSG52SjIzaWcxU3FlWQ?oc=5",
@@ -20,13 +31,24 @@
     },
     {
       "titulo": "Duas mulheres são presas com armamento pesado na Br-153 - G1",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLWNLSW1la2hNYnpSWjVZaldkSlk0TTZyMjJpNlhUV2VFdnpKckpaQ3FTbGR5bzlBclpiM2dZMFdPZElxYUFGU2dTTWpKOElDZnZsUk1xNU1nbUZwMEkxZmZjTGwyUnpYRy0xN2VzWmZlWVVfTTJaQ2c1dGNmYzg0Y1c4SzQ3MWxNZlV0OU93UGs0emk3a1V0S2lfQm5Gb0s2cXdXdTNfbG9nOG0xUDRCblkwSE1FaXlyeTRVRTUyM0EtZU3SAdIBQVVfeXFMTUJMcWZycmVTYnBKVTRNM3FTckxIZC1GSlpORkF4OVFYSW9ZZDYwNlNBVWh1VE1tSlFmOVMtbjZFNDFib0hVRTMtY1ZFR1E5dE5kczJrT2xtc1RoU25ya0pxZ3RuRXdxeHVjQ1ZJT0d3Rjh6YjdEbWJWVThjUFZGcG1nYlA2NUN0OWNiQndJN3BWLVRka3EtbFJ6a1ctRVdwdG05NS1WVV9UQUhjQnc2Y0pvQkpyMDlXY3FFbW5Dd1F3dDA2MXRZWnNuX09HOXgwV3hR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQkxxZnJyZVNicEpVNE0zcVNyTEhkLUZKWk5GQXg5UVhJb1lkNjA2U0FVaHVUTW1KUWY5Uy1uNkU0MWJvSFVFMy1jVkVHUTl0TmRzMmtPbG1zVGhTbnJrSnFndG5Fd3F4dWNDVklPR3dGOHpiN0RtYlZVOGNQVkZwbWdiUDY1Q3Q5Y2JCd0k3cFYtVGRrcS1sUnprVy1FV3B0bTk1LVZVX1RBSGNCdzZjSm9CSnIwOVdjcUVtbkN3UXd0MDYxdFlac25fT0c5eDBXeFHSAdIBQVVfeXFMTUJMcWZycmVTYnBKVTRNM3FTckxIZC1GSlpORkF4OVFYSW9ZZDYwNlNBVWh1VE1tSlFmOVMtbjZFNDFib0hVRTMtY1ZFR1E5dE5kczJrT2xtc1RoU25ya0pxZ3RuRXdxeHVjQ1ZJT0d3Rjh6YjdEbWJWVThjUFZGcG1nYlA2NUN0OWNiQndJN3BWLVRka3EtbFJ6a1ctRVdwdG05NS1WVV9UQUhjQnc2Y0pvQkpyMDlXY3FFbW5Dd1F3dDA2MXRZWnNuX09HOXgwV3hR?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-04T20:18:38-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-381, em Ravena, deixa uma pessoa morta e sete feridas - Band",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaUZVN3Y2bEw5TmtMTWxpaWtTN1JBOHl1aGk0Q1VadE44aFV2ejhoMUVzQzVZQWx1THlNWm44a082M1ZOMFdyWTZZbjJDelpWdjMyYjRfOHNncGtUeEpZeFBldTBXUzR1QnpCdjBha2x4LUwxWkhkVWtfVWcwOG5la1BxeTJJdWloVTg0ZHBNRExOZlZ2UjVZWHA0c1VYVkdweHRsTA?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-04T19:56:35-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -96,17 +118,6 @@
       ]
     },
     {
-      "titulo": "Acidente envolvendo três caminhões e um carro deixa sete feridos e causa interdição total na BR-277, no Paraná - G1",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQi1FTVNLc24tNG41RVVMUFl0NXdEX2UyV29EWndtSUJvb252cng5UWI4U3BRMnVIRWZlVjdDV3YzSzZET3dacXhUdHFqSU14VmY3OUY5UnVSV2Uxa0Y1aGVUSXFiSG9FWWFBeERiQ3BUWG5mRFlfX1VyQW5PUG44SW1FMkhHMzBHM2UyUTFUVExwTlhPRGlfWU92ejl4TGdLaGdWaGx1OHV2T1BaQkF1TGFGOFRlLVIwbnYtbtIBvAFBVV95cUxNQi1FTVNLc24tNG41RVVMUFl0NXdEX2UyV29EWndtSUJvb252cng5UWI4U3BRMnVIRWZlVjdDV3YzSzZET3dacXhUdHFqSU14VmY3OUY5UnVSV2Uxa0Y1aGVUSXFiSG9FWWFBeERiQ3BUWG5mRFlfX1VyQW5PUG44SW1FMkhHMzBHM2UyUTFUVExwTlhPRGlfWU92ejl4TGdLaGdWaGx1OHV2T1BaQkF1TGFGOFRlLVIwbnYtbg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-04T18:44:33-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente deixa sete feridos e interdita totalmente a BR-277 na Serra do Mar - Tribuna do Paraná",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNU9KZVlCbXRVVjVhWXRsQXJDUW8wN25UaXd5S0ZPQUhYUzZNczVyV05OcndHNXJPOTFjMXhyX1pKMHRHSmZJOWhuTjAyaXNHeEdBR3ZHMWhMZlRZbXVtenlvSmthYjdVNUxSZ2JDWGI0X0FDdldIbGNOMGMzYVdhMEhDWERTc1ZNaXZkNjBtVURFdmphMU15QkcwONIBoAFBVV95cUxQNjIxZFhBSWRoVEg3M1lLbXg3Y0NWelhMZjFleGN4ZEs1bzRpdmFWMDdHZ2Fka3NyVWl0VFdISjYxV094Y0VDS1JrcWphWTFtSGNRRl9uWHBkZFpXdkJNUVF1YlREUVE4UlhSZDRkd3FJSExDamtMRmlVRlJlcUlqQlNQbWVZejk2d0w0VjdGaEpiOUY5V0tMYUE5dGxOV1RO?oc=5",
       "fonte": "Tribuna do Paraná",
@@ -115,17 +126,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Vídeo: Carroceria de carreta bitrem tomba e causa lentidão na Fernão Dias, próximo ao acesso a Toledo. - www.pousoalegre24horas.com.br",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQmlUUU1XakFTMWNtakE4cHBGNFJ0Q0ZkMEZqWnJzaXRoT256RnBqOWs0Q2xrTzIwVTVBcTc1WFFnUE1Sc2Z2MDdINm1HMW91a2dYXzdjd3d5TWZVRjhCcnU3SE0wcG0xaC1WeTJCN2Z1SXNpLTBNLWRmZ01fV1l5NjFXR0ZXV0ZMSHN5MXNrUmlXOW04N09xWG9GQ0hKTEdRUjkwaV83SnppMmozTTJ3b283eVpBeUhWSVVlYlV4cHZPbkt5SUZ1U0xRZDdZc1JneW9MZTJUUlJlZHpJc0E?oc=5",
-      "fonte": "www.pousoalegre24horas.com.br",
-      "publicado_em": "2026-12-04T18:34:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -159,6 +159,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Laudo aponta infarto de motorista antes de colisão entre ônibus na BR-153 - Aliança News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRzI2Y2FtUFltdEZOZU9ISjdEaUZYMHphUkxPeFVhaGJlUmFGZWdma0QyZklLNkVDYXg4U2RSVnBYNm03Z1l6blVaMUxuUWZ0ZUZsMTZDX1VOdGRCcW5uZnhNcTdDX18tMjM0ZVcwTS10aGxvS0U4MnZ2UlRnZkhOcGJGNHJYQlhaaGlibXFxbzI2aFdmXzVBTllDbWFTd1F1X2lwUVpCQXAxbXFuVEM00gGfAUFVX3lxTE5xR0xvMExYUVpQdVRRVGNLTFJFQVQzWUVjSEdIeGZhUzFwcmpJNjlncVFNRnBhdDJScWMwLXJLVURaeGFhMU9adGkxLVp4U1NhWThQRnRtSXRUWUNLMWxvbU5aYmxVMXI2MkduM0VQdXYtd09OWmxWWVZPWEtFSElYR1UzSVJiYVZOR3NMODlnSUMzSFhxTjNqOG5sUGpnaw?oc=5",
+      "fonte": "Aliança News",
+      "publicado_em": "2026-12-04T18:01:33-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -206,17 +217,6 @@
       ]
     },
     {
-      "titulo": "Acidente na BR-116 deixa um morto e cinco feridos no sudoeste da Bahia - Se Ligue Bahia",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYnVfanN3Z2FhQldMWXRSRWZvTGVBWXpGVTJrSklwS285VHBCeGdIZXkydHRTYlNXZ2hwNkVrNXVjTjJXSHdnbWRTTThxV1k4MXJ2WUdHTjg1aE5oMlc4cXdBRFNMV29pejFjaGo4aEdFRWpqSU1XYTQ2c1RIM2pjdWs4T3k3YjVQdlp1cG5HYkVHSC1Gal9TaXJtc2hHUVdfVVZZOHRGNFQ?oc=5",
-      "fonte": "Se Ligue Bahia",
-      "publicado_em": "2026-12-04T16:19:54-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "BR-376 terá dois bloqueios totais neste sábado na Grande Curitiba - Tribuna do Paraná",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV1RkMnJnNjRrSEJIanR0YW53dFB4WUJheHlaeXRnc2NKTExlU1JuMGVkVEZHaFh4UlRvdlM0QnNwcXlBWHpCYnlnV3ExZGJRS1hlaTFENkYybGZGdEJEc0o3R1Vvb0txV3BWVjBFVEtMd2tjemhaUDlNanJ4UUVKME5yd25LOHQ5YWVRTlJsdDlIYS1UVDNjX3dycUZaUl96cnZHdzRMUkFKMGp2SkpfQi130gG3AUFVX3lxTE5CUzZhakZzd3NjX2dZS0xlaG1JeUktcTdDTG5aWjNQendYVmJiYVZFRHg0UE5zTllMYmtiejZzT1AzX1E1dFB1aGREQ1BWbHp1cmhGaVNNMFhfQ0c4eTRLcjBpQjB2empBOXVaaVZqdjE5eUp0dFFCY3pVcVJ2aWl5dnNEMEtQakJNVVNKcTh3S05HQUFXZU5SNmFZMFczZG1hcXNRQzJpQkVkYzJUbkNsTGplWXJYUQ?oc=5",
       "fonte": "Tribuna do Paraná",
@@ -228,14 +228,14 @@
       ]
     },
     {
-      "titulo": "Laudo confirma infarto em motorista que morreu após colisão entre dois ônibus na BR-153 - Michel Teixeira Notícias",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTBUak53LWdWT1ZkRmxSOThUb0VETi1IcXJSUjBiVUttbEFJV1RTME91N0xhWkZFb283MS1tM3Nscjh0LXZ2ejFCTFNHWDgyWF9RS3ZiVWNyaVpKYnBGZlBaLTJDU1ZjZjdfQmtJZk9ZNm5ONlV0eC1Gb0NhWXZ5WUM5SjhuZHFWcDJRanBkQ0drUWZzYzdhVW1YMnpmOVRseDJ2M3JGdXdZaEp0ZHdZVDdMSVJpRzJXWHJpZ1d0UQ?oc=5",
-      "fonte": "Michel Teixeira Notícias",
-      "publicado_em": "2026-12-04T16:17:02-03:00",
+      "titulo": "BR-381 é liberada após acidente com cinco veículos e uma morte em Sabará - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2lJR01FaUdUTDNteEdvV0pRQklQazJpTjlaaGtoVkFYZkRuWlNJcFdqdnZJWHg4c0RiVU1BNmIwdFlteFFJS0Rnb1pVd3p5NEpPb3drYm85bzhZVk9ZaGhNSDRka2lURWM5bi05TXpxUkZRby01VHloaXhGbE5FdHUzcDhkUlRENmNpMjVsTTNhLWVwTHYyWDBEY1lpM0FCRndRbmtYZzN6a2J4Um9uSnRqc18xMVNZb2VfNUxNONIBxAFBVV95cUxPMHA0S05pZXEwSXVWbmxOS2ZlSDl5S3lrU1JKSEotOFVQMXFrd1NHbHNzSW5PMFJfTkRxc3E4cVUyVFo3NGtQVHJNbnRjRkVyd3dSWUpMUmNNZlZkdFdYY3E3Z1pDVHBfSlBBZ2dJRUF0N0hwN21CeW01R0tGSDBkeDNtbFFFZ3dHN1VMTU80anNHZFREQUhfY2k1RURvVlZzSUEyYkc4WFpqM1M2TVBGc3FrRFU5RGV2YXY5ZDdmLVdCVEJs?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-04T16:17:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
-        "BR-153"
+        "BR-381"
       ]
     },
     {
@@ -247,6 +247,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Laudo confirma infarto em motorista que morreu após colisão entre dois ônibus na BR-153 - Rádio Capinzal",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVNid0tEd21xTjBZZXV4ZlNZR0k1Tm84cElzM3RKMGJYWnlZb1dpTlowUG9HZE5OdTdlZHZ6U3RaU1ZTdUpmZF9nbk1xSGs0V1lSdzFzMlRfdF85eDlMU243N1Q4U2VwcGFwanhVaWRYb3llNk1GRVJFb3Y2eDRIYmkyV3U4ekZPeEtqbFZLMGFtZ1p5QWNXY3E1NVo3d2Y0dURrcU5XWjQwMVc2Ny1td2k1ZzBIZUxhZ2J0M0dpeWpwaGN0OXc?oc=5",
+      "fonte": "Rádio Capinzal",
+      "publicado_em": "2026-12-04T16:04:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -291,6 +302,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Acidente deixa uma pessoa morta e cinco feridas na BR-116, em Jequié - Rádio Portal Sudoeste 104,3",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTHlGd1JNTUlfSWZSb01rS2xiM0RneVoxU3VVWm9hdmJsUUtTNFc4ekl0Y1FNcU03RUdaWWU3MXBCZFpGTFVBQnh1VlNoX0FpMDFwY25zOGtPZWtiQVpZYVI0YTZzaE90R1IxRjFGbk4tSkl6YWotZW1FWWU3UmRwM2JEa01ieXp2ZWF0UFFZYkxnY05VcmhnTm9US082U29WX3A5UlQ0YUVrenc?oc=5",
+      "fonte": "Rádio Portal Sudoeste 104,3",
+      "publicado_em": "2026-12-04T15:27:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -360,6 +382,17 @@
       ]
     },
     {
+      "titulo": "“Era um cara forte”: laudo diz que motorista teve infarto antes de batida que matou três na BR-153 em SC - Jornal Razão",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekx3THliUW1JQkNqX1M3ZXhZenpqUVBiNmZmcDR1MGxWYXBnUG1CWWV2WGNnaUs2aDh3NGV3WldEenB1SDZZNTFzY1VQZ3VBY0pPWWNmbE1Yc1Z2RzdCemU5R0hSVUM5NHg5cmhfdzhmem42Q0lBaW9LMUtPbEFtcVpnYlFLRVJ0UHV1TWJhb1lfQXFiTHFFT3BTNXpOSmpKQjdwaXJ5VEZSUFE?oc=5",
+      "fonte": "Jornal Razão",
+      "publicado_em": "2026-12-04T14:00:34-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Colisão frontal na BR-116, em Jequié, deixa uma pessoa morta e cinco feridas na Bahia - Portal Salvador FM",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbHVVcDUzcks1ckV3bEY5NzBleGhURXNOekoxTnRoWDF3VW1XN2RrdDRmYTRVSTBMSFk4WnIyVWkyZEVVZTZFMGthZ1FWMVlkVVgzUE1BNmMyQ3QxclJjZkpjRjdnT2VNWjlTUnJiSTEwQUxBRUJ4RnZRSVVvTlZjTExsZUdIclJxWWpUSnA3WGtzRm42aU5wM19QdW5DNzRrNF9yNE16X3NtamJfWGlYeWNyZFAyOHM?oc=5",
       "fonte": "Portal Salvador FM",
@@ -394,17 +427,6 @@
       ]
     },
     {
-      "titulo": "Derramamentos de cargas na pista provocam congestionamentos e batidas na Fernão Dias, MG - G1",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ1VOOXNiVURfS1RVbHJrX1QyVjNWMmp6RFBNdURQMW1SV09EUG00OE8xR3JPRFlBSHhPLWhZRlE2dG02U0RmX2NfTWFEbWtQSUNZdEVXMnpmM0pidUVCLVFleHBfanpTN2hXSVh0cDR5S3d5VHVxaTFrQzVQaFl4bHJMRmhUbXp3cnRUMXdQY0hmbTl2TmxOSVJoU1VGN216WU5wOVU2TjZQRk4ydlNkcmNpZ2ZNRUhQenV1ZG5SNVpLaGRHTUljRE51VFNYalhKU0FhaC1STlRPdWlPM1A5dnpiZVdmSmfSAfYBQVVfeXFMTV8wNHFteVliYUpYU3c2RXpiSk5sV2ZFTTJ2enUzNllISnFKU0UyNURuSXVjXy1CcFNRV1VQQVpwOEdpcWo2X0RaRmQ2djZjYnl3TDFlYzNpZkN1WmpNUVl2djRhVlpsQ0lYdGJnaEpna1VsaWp5QjNVSjBnZVMyeWpILWhoanEzcExhMkJac2ZQMXV5QVQ4Z1lianVhWmJyeWlaaVE4UzhZOUZLM1dMQkhlNWdVRGt2MW9BeUlWSG9QOTVqcGZnY1NHd2NqaFVJT2VxbmloU3N6R0k2djBkcGZGYlhNS2FJQkhKb1FjcEJqRzdSaXhR?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-04T12:17:45-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "BR-381, em Ravena, segue interditada por causa de acidente - G1",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUc4LTZfci1yT0hsMDRna0hTR1FyTnNodkdyVThsRDVNdkZDcHFQamw0UHBXV0NValB0YnY2M1J6RmVhMklzY3NoVlNaNWlaN1N6UzZhc1ZXTlp0NkluSkt4R2hHc1YwRkhMc2lfdWJCb0thckxwWjRkOWt3NVlna3RUVkYwVjY4NS1jTWFqZWlvRXpZVWMwelZDT2NWT09rc09WLUpnOWNWd01lRkNkLUFReEfSAcMBQVVfeXFMT053NWpFZ01kWXlUYi11Qm5JNTN5OWdsZWg1dnY5djFpMFprSzBpdWszVFUzQTFvejZnMHZmMmhaRmZ4bkxjV3RQSWR4dWxCN1hKX1N5b09NR1lTUEdaSGRfY19aVTNFQkxDMGtmZDVxak1iX3JmcUM3bnlybDZ2OWJaZW1MZGZabkN5bnJJWjBDVkEzV0N0T0ZzTVV2R3JUajRmaTdIQy15VVg2WUNVaWNzLTRkbGFDdVNoTlI5M0hWbnFR?oc=5",
       "fonte": "G1",
@@ -424,6 +446,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente em Ravena envolve cinco veículos, deixa um morto e interdita totalmente a BR-381 - DeFato Online",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR1JDemhuYTB3cVJXSVRzakRRd3BDMVVVVENvdU1GNFZqOUpRblZoQmEtdVVMMmxNOWxSVWQtOTk3WG4zZHFFanFTYVk1TE9rNXFCVHlRTWNPcXZFSEd5UHhfSE5vdUl0Q1lIUnI3Vkg2ZGNRaHVYV2FpUi1iendITjBQZ0tSenV3aHE5VDZPbmZqcTRyTmJEWjdIQjBxMTRmVkMtT2pMN2F0emhhY1lVVHhRU1BYbDZT?oc=5",
+      "fonte": "DeFato Online",
+      "publicado_em": "2026-12-04T11:50:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -560,17 +593,6 @@
       ]
     },
     {
-      "titulo": "Motorista morre em acidente envolvendo cinco veículos na BR-381, em Sabará (MG) - R7",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSFZZV1J0ZzQ1Q1czamc2U0hEeHlJM3RJcHlaNWJKRGF4WjM5LVNZdFhYdjZCd0N6YVZuU2U4Z0lGaHZISVRNdy1IYW9VYnpWbXM2OFQyZndCMGxIYlRCMElCV1ByeWxwaXIyVnN6TXFVUVMxQy1TX09wLUZ3eWJRLWw4V05nYWxodWNsM01SOFFDN1BQdXNKQkhBdUhIUEJxTXJQeUtLbUF1WXhveDZkVWplY2pXYWl2QWh1UFJSVXE?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2026-12-04T10:49:48-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Motorista morre após carro bater contra carreta parada na rodovia dos Bandeirantes, em Campinas - TODODIA",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQnh2WXZ2RU5hSzlZYWdWcE81U2RGWk9oa2VYa2xPSk5lOE9NTnRPaXdFbFRRUm1oR0tQV1dKMGl1Q0tKWmdtbmZxRkozN3J6MEs0NVk5Q0FTdGlIck5RVnAzNEhCX3lndnZkTFBnY3k2Z3dYMDRGSkk5Zll6bGtnbHlxQ29VUFhtWHY5Uy1jdnNHWmY1TEdnblRqR2pnZlZmekpaVGZTTUEyYjdkVS13aUw3UDlZVzV3cEdEcDd5UFc3OEx4NWp2UW9Jb0RMYlFm?oc=5",
       "fonte": "TODODIA",
@@ -626,17 +648,6 @@
       ]
     },
     {
-      "titulo": "Motorista morre em grave acidente envolvendo 5 veículos na BR-381, em MG - Metrópoles",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmpaRXVZTDl0Y0VLRnluNUlQYU1jNThvbzhJMW5qb3pxaGw3SmtqaXpjaFRzbWFzR2UwVDhYUF82c1BST21KcGk3VzlaWWIydmFPcVlPR1J4RU9Hc2c5S2pscTR4NExRWmZubThJN01HanBkM3p0ZTZIZWo3dVJiTHk1eEd1cEhhMEtXSXBJb0hQTFZzQUt2S09pc0luOVJ0QVZDTzJoTmRBZUh6eWlxNQ?oc=5",
-      "fonte": "Metrópoles",
-      "publicado_em": "2026-12-04T09:59:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Família afirma que laudo apontou infarto de motorista antes de colisão entre ônibus na BR-153 - Oeste Mais",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRXh4N1Q4c2xCMDFQVmNLOFVFb2RwTWNkTnNSR1Bqc2JjbWRycGFWUGl3Q2d2UVVUcG1rN3VjZDc0NzBTQmhneU5rQmRmcWZEYnBUMDlPaGlWcmxLLWt1MjJScDEwcENvZGJFVkg0cnIxWi1fYVp6MnV5bEYzcGJyTi1kRktZUzZ0WVJpVlFpdjZqY0FzU2pWREpMT0ZQSXZJTlFHNkJTU1E5OHdmYi1IUlpWeTdHeklvS1dBWWRsNHh2UEZ1dTZ3aUc3c1l5Tll5WlM2c2ZkVQ?oc=5",
       "fonte": "Oeste Mais",
@@ -656,17 +667,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motorista morre em acidente envolvendo cinco veículos na BR-381, em Sabará - Impactto News",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1R6Zm9yU2g0Q0VueWxrYTB3S2FMZ3hfSDlSbm5XRGk0c1BtYnE4LVVQeGJxYWl2Qm1OMXp5SXA2Sk5rNy01aG9pOWZhMHJxa2laN3JKUFo3cC1mOFZwcm51UXVMUVNueDFPZTNlZy1JcFVTNW82dGNpbk1MSXQ0TF9rSGR0YWVzYTF1VnEwbHVFajZIOUdMcC1jX0l1QnRNd1l6Rmo2NWxkdDZhY1M5VnN3RzZmZHVF?oc=5",
-      "fonte": "Impactto News",
-      "publicado_em": "2026-12-04T09:52:32-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -703,17 +703,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre cinco veículos deixa um morto e seis feridos na BR-381, em Sabará - Hoje em Dia",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWmt3c3BKMmhMWFM1OUJ5MFlmUklHRjJuUXhLNldsdGU2dUdiRFBZcThDYW4xRkV0SkVzZlh5OXNXQmNFZXJVa05JcmU1Z1Rtb1I5NUdtSUppaGpPb1c2M2hQbXhSeFMwWHIybFYyRHhUR2UxVm5nWTMtaWg0azB4RE9ycDBEVFM5cFRENldSbGdzLW1OTGhGZnB4SWZMd0luSGRfbGZ1c2pGLWxOQ3VENXZqMkxnb01OaTBnYkVpa0JRdw?oc=5",
-      "fonte": "Hoje em Dia",
-      "publicado_em": "2026-12-04T09:25:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Acidente entre duas carretas deixa dois feridos e destrói frente de caminhão na Dutra, em Guaratinguetá - G1",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQkRDZEdFMTl1WHhfYUdSU0xjbmptQldrREkzdkJ6bFhMdjQyR3dJZGYxallGVUFxemNhaU1zVGxVSERPLXNLczQtV29CVWpVLTBIdzlFN0lCODhDM2Rpazl0LU1HLWZSMXczVnRWY2VvbEMxcVB6dDhubzljcWMzZHhhbldFMGd6VVQwUDVYVkowRks3TlYzZ1gtN1BVTTYwVzlRZkFXUl9GUmI5OGN5UExsN3pnM1pXcmFpOTlfQnNNQWdiZjgwWC1VdDdYa3ZQdVdFSUJaTWhILTdkV3Z0RVlUT2VJQ0RTeld3WS0yOENxODAtQ2JHNTFPdWRSNEpBeGRzRdIBkwJBVV95cUxNelVyVTlWZmZYWGh2SjlNR1FBMlU3UEN2UUJPVnE2akh5Qk5Oai0xcDNkWnU5cEdtZmg1QTJZQjVaRmU5RUtjVk9NaE1hdno0blQyeXNnQThUUmtLMi1YSk91ajBBTURwX2hiUWNCVkFGMlo3cnBMZjdLa0xqZWlBek8tZ2RJbVIyeld1bXpCTTZ2eDVXeTlkS1FiZWprNC0yblNHcTl3THppSVdBVzFhMTFHS1pzQVRadDlsVTNKRW5KMzVYOTNOdTljbXlOTVpCNVpKak5mQldSdVNWVmNjZThCM0FXTWdpWUp0ZUd0N2RUT3FaTHBqcWIyNFY2RHZSLThXbG45VFdvTlUwYnZqQXhxNA?oc=5",
       "fonte": "G1",
@@ -736,17 +725,6 @@
       ]
     },
     {
-      "titulo": "Acidente com cinco carros, moto e caminhão interdita a Fernão Dias, em Estiva, MG - G1",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQ1ZhbUxNZjdURlZmMnMzNU52YnpqZUU1UzVwTjlWMFBfcDRuUzlYc3dDYjFZVGFPWkgwVEIxT3Z6YW9yVERrRzJ6LXgtNHZHb3lrNjI2ZVUwUG5PaUlOdWprbElZS0kwY2ZzWDF3N3ZRZ1BqRkFvQjFfa0VyNEw1T1JEWlNPV05PSFowLU1pajVJUUM3TUZpQmpmc2t1MkFmREw4TEtLalRnOHMzX2hlc0dQa3QyeGhmd05KS3V5MlM0V3kxU0Ztel96cUNQY1Y3RkVaTVB2LXZLSEhxX2lJam9ZejJqcmY4UVRiRzJXTdIB_gFBVV95cUxPelEwaEtUNkNCTk1mVVkzaHM5Ri1KZkJzckpabkJQZkhuTUNRbEk5RDRyVTVfODFROHR5ZGEwQlJrZG5nNXdCU2N3Yk9lVTJrSWNObDNYbzJya0NJNGJ3UzVWSnVWR2MtR1J6RW9PRTFoc1FMWm1rRDA5TDRJQkFrUnZESVpCcUpSRTJIR1FCbjVPV3lyTk04NlUtQ1MzYVM3UTVWRkNObkZpc3ZBRXpya3RWekJiSzZLdG5tbkJ1dzNnUnp4YmZLeGFqa2U3aXNBLXNKRVEyNXZ2cTE4a3dqSE5KbGNtNnE3YVhIdFYzMk12dXdkdE81eUQtcFUzZw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-04T09:01:13-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Acidentes na Via Dutra entre caminhões e carreta interditam a via, em Guaratinguetá (SP) - Estradas",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZXpfcE1mdmRNQnh5aWc4eUFpVWFHUmFrNHN3SnMzUUw3UEktbHBXX2swQTlJU19XTVJKMHhRQkk2NXYwVlJnUGZ5MUxLcWE1SEdEMmN6UlNqUGhHcFhMTzZzTmNNTENibWF4ZHRmUFYtN01taENYWmFTUFpjV2YwSkd4OXVYOWJkNHhEZkxvbXhzWXJRLV9IS1hIRXc1OS03N2p5amZKWDZoQkhGRmI4?oc=5",
       "fonte": "Estradas",
@@ -764,17 +742,6 @@
       "publicado_em": "2026-12-04T08:55:09-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carreta tomba na Rodovia Fernão Dias, no Sul de Minas, e interdita os dois sentidos da via - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV0JrWHIxblJKQXpqa205NUotUFcwTmM0ZlhDZ1l6a0pDbnAtNlkxRlV2WDhORjduT3d1dnBTUmFld0xQaktSckJJMmcwd1JjR2x3SnBTbGNBdE8tbUs4RzQ5Y21jbkphMkRMM3NGb3NZVGVFZHJzNHVQYWU3cUNWMEZiTFBKUHVEQ2hieFRWYUZYMHdSS3c3YzdaUE56Vl8yWnl6clkyN0V2ejhsMUhGaHUyNGFOLXNrM1VUNEx4Rk5OczZoUHRpeUpsdlNJOG03?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-04T08:54:59-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-381"
       ]
@@ -821,28 +788,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "BR-381: acidente com caminhão interdita dois sentidos na Grande BH - Estado de Minas",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM3RTTUVyTEZXQVpzS2RlcldzU29haXZ1SHZlQWhxQmxWLTF5bG1IVzhjcUhQcTJoTTBpSVNpelBhU3NKdUQwb1h6ZVhUcldmMkhuYUNTek4wRV9UQ0h1S015RGtBMnBOS1lydm9Bal9yTWt1Ty1JbmIxeVV6TWpkbUV5enFnbnVnVWtZdWFOQXAxcVRMOGVqTnMtZTY0a2ZReFpPZUZIZlVUakdUd3d2NHNORFdSd9IBuwFBVV95cUxQNUNXcU90eXRlRU5OZmtxaTBjSjUxUDVST1RKZUNVSDZwT3VhR2J0cFBfcTUwMDVBY0wxVzZXbGM1NHFNX0Q2SGZ0ZDc2N0I2ZF9takg2NTQ2ZVZUZXhMZVVPX1Y4U3Y4Q3lSVGhtaDZUb01tQVRSZTllblpkcE1HbEhQX0VLWVBjTUdTS253X2R2WUc4QVBmSC1fNjhMUHJjenFEMVloV04xNGdmekh4TDJkTVFNbmZ6ZjhF?oc=5",
-      "fonte": "Estado de Minas",
-      "publicado_em": "2026-12-04T07:57:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Engavetamento na Rodovia Anhanguera deixa motorista ferido e provoca congestionamento em Jundiaí - TVS+ SBT",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSjZpTFVxT3ZVU2hibVVnalN4NV9QQXNhNFZVaTRtZHcyVXZxUGlLRVhRanpkeDJUamZKT0JVQ0JVUG0tSE1MMUptYzNXbFhkOEdwUmVRdklSdVU5NGpsUHVmYUlndVVvWVJqSXFwQkFfRk0zV1FORkZHQmV0MENONHY5SHpDYWgyRWtXamcwalJ4UDl6VkFzNnlUbGFWSEI3VUk1YmhKd1NyRVpZVXFIbVB1U0JMWUNBWXFfcmNKbURaZw?oc=5",
-      "fonte": "TVS+ SBT",
-      "publicado_em": "2026-12-04T04:50:54-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "SP-330"
       ]
     }
   ]
