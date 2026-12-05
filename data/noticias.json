@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-05T20:10:49.303936-03:00",
+  "atualizado_em": "2026-12-05T20:19:35.129848-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 22,
+    "critico": 22,
+    "alto": 23,
     "medio": 1,
-    "baixo": 14
+    "baixo": 15
   },
   "itens": [
     {
@@ -38,6 +38,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Carreta pega fogo e interdita totalmente a BR-381, em Bela Vista de Minas - BH 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb19JQUs5eUh1cTJSa3prOTg3Sk0wa0czRURjRHJ6ZExWNFlLWVJNVkZEdkhsNDl4bUJtRjhfczF4YTR0NWxiai12ZlNiYkVJNHBxOThIXzFRbDNta05jbWMxQ1kwOW5oNDlsaTVxVnhyYXAwUHMtbnUzcm04T1ZvN1lBMzc5WFRwQmV4czFqamI3aVFWSzJnRHh3VGVKc2xCZGtyem1KMUFWWU9jcU9YZ0JJU0hfbWs?oc=5",
+      "fonte": "BH 24 Horas",
+      "publicado_em": "2026-12-05T17:42:25-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -229,6 +240,17 @@
       ]
     },
     {
+      "titulo": "Engavetamento com oito veículos deixa caminhonete presa entre dois caminhões na BR-376, sentido SC - Jornal Razão",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1FmTFZ5eWdJOHNaNlF3QXlmV3ZCZ3NGUEJGLTJpcFRyYmhBZDBjYXl3OHI2MjgySjFXbk9laTFIOW1mbW5DbUwwLWhoZVVOamJJZUdKNXEydkhabHF6Q2ZaYmFrZC1ONDM1SFdtcU1nZnIwdjFBRzNIdWNYQzJ6OEc4SU5YNkF3MG5iWlpqQWhWaXhyWjk4eTZFbVdXS3dYbGc?oc=5",
+      "fonte": "Jornal Razão",
+      "publicado_em": "2026-12-05T12:41:20-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Colisão na Anhanguera provoca congestionamento de 3 km em Sumaré - Portal da Cidade - Sumaré / SP",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUC10d0ZTM1BWS2VGOHVUaXZlSi1XTVFkczdhT1EyS0JBZkZWZDdGQVlvOTgwUzBKXzhZbWhyWVhEdlVvLXZTSUp2dWNSWEtMTnVsOERkeks0U3l6RjFtd2g1S0NQZTBKM2cyT1FoZk51U3VlYzVva1h3Y3NtZ21tbUM1c2dYTkZiY0VSX1E0b3JNcXVXckNOVUEwbHllUGtQMF83RmtBRU11M1hfNzctMzNFYUJYN3hNemVqNmlB?oc=5",
       "fonte": "Portal da Cidade - Sumaré / SP",
@@ -270,6 +292,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente em Tijucas do Sul: engavetamento com cinco carros e três caminhões provoca lentidão na BR-376 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX0dHcmRTb2x0T1JqM3BFcTRNWENNbVU3OGJOa25EYjZUZWlkeDlib1Fod1FJbW44aUJNNlJQMFpnUmo3V3huYmpjSl92Y0llYmJJNmJrUlhDQkVQTEQ3YUc4am41UG84YzdIbklHN3ZBelRtamlHdDdDUXFJQ2hpU1JkcjRyODDSAYwBQVVfeXFMUEVvRHB5ZVM4UnVIV2U2eFhtcXR4YXpBZ3V2SXFQNEFKQWpUb3hiYWJ1LVhUNDdSa1NqZHN3QnBYcWp2MnhWYUQyREQ1VlNuaDV1SU52aEllYTk4eElWdHJxRzBMdmt6TGZPZ0d3enhPRXlLQlRfdE56dlVNZWRtTmpwNlR3SFZkUk5mV2s?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-05T12:01:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -361,17 +394,6 @@
       ]
     },
     {
-      "titulo": "Grave acidente na PR-151 deixa duas pessoas mortas e duas feridas no Paraná - Portal 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjlRbjRZX1pYTUhjcnZoVHZXdWlFdWpZcXdJZ214bG1jTWhNRVBlSTRKalotdW9wTDJqWnFUc21vM0NJd1NvRW1nLXU4aG41MnlCMVZoZUVaeTFCXzZ0ZzhGa3NOdjRydjEtMlM5YWltQl8yWUdUdG4wUTgwQ2JzZDZUTFczMlI5UE5mQXhfM3BtWDRXUlRCZmJnYldtUHZrb1UzRnY3NDNEdEtEYjVOMldtR205SzZpWUhxWXU5ZWQtbFduUHRGaVpMTkhfbHljYXB6Y0s1bw?oc=5",
-      "fonte": "Portal 24 Horas",
-      "publicado_em": "2026-12-05T11:41:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Dois mortos e dois feridos após carro sair da pista e atingir canaleta na PR-151 em Carambeí - Portal Nova Santa Rosa",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ2VNckpKQWlfRnlxdlhNcVU0UTlDSVphTzZ5YzhWWXl2TlFpOGFpd3RPb1gydVdwaHQ1aGpiNlE1WFNFeHRubS12S2VFTmlsMkdMZVpmY2dRX3hib1ZnWmw2aVlxUUFRaGxrQVJYWjF2OFlOWV9oSlpTYkctcTZIUzRXMWVXUm1WdUpVTTBpWVF4cWtjeUVUZ3RONlVlb0JRVGdqVXNJakpPOWh2NHVRLTNVQ3RCYmF5ZldLanZTTzdWSjQ3MTlpdVV6SVEtSmU5?oc=5",
       "fonte": "Portal Nova Santa Rosa",
@@ -438,17 +460,6 @@
       ]
     },
     {
-      "titulo": "Jornalista da Band que sofreu acidente tem morte encefálica confirmada - Coluna Olavo Dutra",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGx2eUpxNEEzNlJ2RTJyRWo3cjhRbmhQYklJSDN6ZzAxRXdGMkpfYV9OR3pHb2dRdXlRYlVVMElDWnR3UEcwQlFFLW83NGVTUXJNaXgwWFJYRnljZnJDVlV2ckk3ZDV4MXdPWEtPSzR3bUVjd21wYVo5Y0dsN3NZUTkxT1RXdGFFQlloREtDSGJTTTJ1UFhsa2VvWE9yR19YUXdCM29MYUFNWWxQV1NPNXBWMUg?oc=5",
-      "fonte": "Coluna Olavo Dutra",
-      "publicado_em": "2026-12-05T10:50:25-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Familiares ganham indenização e pensão mensal em função de morte de motociclista em trecho em obras da BR-116 - Bom Dia Advogado",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWZZalJaaE10emVmbWM0aFpVNUxXd0VzWjJ1MkFuYmFMSUFYdnpOYXlxVlpqMXRpU2hyNHhfbU1PakItSlZNWnlBSl9GdzlFQzFsT3daZFhMUHJjajc5TXNrNE9UaTZoYVZJc2RsTE9NZXVYU0pZZVBsZFBCVmRDM25yTnNZMEYzRmcybDRTMURVbTVmdTJnV21LSFo2SG9ycndJMEFR?oc=5",
       "fonte": "Bom Dia Advogado",
@@ -505,12 +516,12 @@
       ]
     },
     {
-      "titulo": "BR-116 é totalmente liberada após acidente com carreta e incêndio em Santa Cecília - JMais",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSFJWZFQtZkhHSlM5cDZBcEItVW93VHlNRGRodmkycE8wcHhWSGhmek1FTmJSYzZGN3VYZkV2cHZ5YXRlQl9QUmhxbmZ3QXM5NTczNlAyYXhoYXpoc1FFNVB4Y1k5X1dPSFZIaFhQVUJySHVFdHFMczFaalhSeUxpa2ZJbE5GeEVxVzU5dkZmYndFV2JXb1NqYVlpZHF1em11V2N0aXFkanQybmpt?oc=5",
-      "fonte": "JMais",
-      "publicado_em": "2026-12-05T09:22:01-03:00",
+      "titulo": "Acidente na Via Dutra envolvendo micro-ônibus, carreta e carro deixa feridos, em Pindamonhangaba - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbzFsVjE4VEVFZF8tdzVWREo0TGNRRDFOZHhMUVJRdE10amlnU2VwU1JCVVppLUE0cXBmUHdra3BOeTVSeWk1YmFLT3RjdTdzcnF4RWNoVUlFdFVETlFwSHUzelZYdVp1cEdWNzVRTkZMX0I5QWdBQm9DWUVRd2YyNjhienlScU5uQmh2elF2RThGWjBHajFIekx2end0S3JFc0Z3R2RPNHBsY1Q2aXFJallUQnR3TjhlXzlv?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-05T10:05:35-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -637,23 +648,23 @@
       ]
     },
     {
+      "titulo": "Motorista fica ferido em capotamento na PR-151 em Jaguariaíva - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBELXFMV0tIM045RjZyTVpjZTBLWVJXMExKdTczT09ST0cyQVkwUTltTkFwcGNxTUhmVmJVVGc3Tkp3V0ZOVEN6ZnpYTQ?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-05T04:25:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Carro fica preso em guard-rail após acidente na BR-277 em Cascavel - Catve",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pVXIyTXFxQTNUczJoWmRRSmtfb3o3UFlNMzZtV1YzUzkxZW5UclJPeEN2SUFpdUg3OWlnWDZaTEJPNXFhUXZacGxsWQ?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-05T02:49:08-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Tentativa de assalto a caminhão na BR-277 termina com dois presos em Cascavel - Rádio Difusora do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON2ZrZTdUZWFraWQwRExqdTJaSTRsVW85dVhQa3l4c2hxbGJsSHVKckVWUURqZTVmaExES2RwdURRYl9mVTBnZG82SmV2NExxc1puZGU4V2xwdUg3SEo2VFphQzVrOEZBRGFVZUtZU3c4UUliSEl5VlhHWEMyUUpEU1p0dWpibVB5Y3FaVG81NUxkcXNaekxGMm5Tb250WW1Vc200cVlB?oc=5",
-      "fonte": "Rádio Difusora do Paraná",
-      "publicado_em": "2026-12-04T23:41:39-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-277"
       ]
