@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-05T01:58:46.221685-03:00",
+  "atualizado_em": "2026-12-05T02:16:14.853944-03:00",
   "estatisticas": {
     "critico": 32,
-    "alto": 24,
+    "alto": 25,
     "medio": 7,
-    "baixo": 12
+    "baixo": 11
   },
   "itens": [
     {
@@ -217,6 +217,17 @@
       ]
     },
     {
+      "titulo": "Acidente entre cinco veículos deixa um morto e seis feridos na BR-381 - Patos em Destaque",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tMHZUMlNDTm0xbENtQ3BSQkk1eWdDZkR2Nzd1cWNJdVd1QVROSU1IYWNZa2tFclZvTzEwVnlseW1ybWxqcFFEUFdzTF9IZ2tUbFZuNTlnMHpPMEFtS2M0VXJyaXNycXlG?oc=5",
+      "fonte": "Patos em Destaque",
+      "publicado_em": "2026-12-04T16:19:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "BR-376 terá dois bloqueios totais neste sábado na Grande Curitiba - Tribuna do Paraná",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV1RkMnJnNjRrSEJIanR0YW53dFB4WUJheHlaeXRnc2NKTExlU1JuMGVkVEZHaFh4UlRvdlM0QnNwcXlBWHpCYnlnV3ExZGJRS1hlaTFENkYybGZGdEJEc0o3R1Vvb0txV3BWVjBFVEtMd2tjemhaUDlNanJ4UUVKME5yd25LOHQ5YWVRTlJsdDlIYS1UVDNjX3dycUZaUl96cnZHdzRMUkFKMGp2SkpfQi130gG3AUFVX3lxTE5CUzZhakZzd3NjX2dZS0xlaG1JeUktcTdDTG5aWjNQendYVmJiYVZFRHg0UE5zTllMYmtiejZzT1AzX1E1dFB1aGREQ1BWbHp1cmhGaVNNMFhfQ0c4eTRLcjBpQjB2empBOXVaaVZqdjE5eUp0dFFCY3pVcVJ2aWl5dnNEMEtQakJNVVNKcTh3S05HQUFXZU5SNmFZMFczZG1hcXNRQzJpQkVkYzJUbkNsTGplWXJYUQ?oc=5",
       "fonte": "Tribuna do Paraná",
@@ -424,17 +435,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Laudo confirma infarto em motorista que morreu após colisão entre dois ônibus na BR-153 em SC - ND Mais",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdnpfN1JVVGxoc3NWZTF2cDlQZmFFdmJ5SU42R2NIZlJHaXE1eTJIdHV5UnlZTzZPZ2hhYUc4aGN4blFDdDFOUlR6RzVhZEVZNWUtNmRfMS1MTG5MeXJOQmZ0TjlLWmdWN1VNN0pTQWVIM0dkdEZVYXJ3cUprNElqdU5MdHVBcmZONnl4RGxhdE4zbUJPVGZ1STctWEFKODUtTU1Eczk0d19Ib29JQ0NvaEIwZEQ5Vl85SEFfVmVYMVZxUWs?oc=5",
-      "fonte": "ND Mais",
-      "publicado_em": "2026-12-04T11:47:11-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -692,25 +692,14 @@
       ]
     },
     {
-      "titulo": "PRF apreende 324,5 kg de maconha após perseguição na BR-277, no Paraná - SOT",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd3NCLWQwVGJMN1BRZGxrbDRkM0tTbVcxUi15TkEya1FzX09jcWVzdWZoWFZRQnFELTRiam9QMkRuV053b1M3VnlmaHdoZEtHVUsyS2lGZk1SSVU0amw2VDNiWWxYUUJIWDRHQWliVkxfYlRqZWVMSURDVTNKQ2Q2RU9hNDdtYUZwcnRIdUV5S3hfZnhhVlRKcG5Ublh3NjhDdHhv?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-04T09:28:13-03:00",
+      "titulo": "15 mulheres de Panambi seguem internadas após acidente entre ônibus na BR-153, em Santa Catarina - Sistema Província de Comunicação",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOajdKaUFyWHdZelQzYmFKQkJLWU1RTGxIM1ZSMnFWQ1d1TTA3MGVYWHZ4ZTZYTXFvX1dDSGF3aXNoNUNzcGRJSUNQSE0teWtQT1hldUllUVVNeVdHVFlXYVpwY3hhYmZCN2xGSGgyb2lCek1OblMtYy1vTkxvVTZ3RDN0SGIyM3piR0VvbDlxSjdsVGxIa3BxOXRvd19TTGJ4RzFwTWk5Ni1HakhqUlVtcjRpRWkwRi1RaEU3eElIeWlTRFo2T2VDN0NGcnJiRWFqZWVmSFhkT24?oc=5",
+      "fonte": "Sistema Província de Comunicação",
+      "publicado_em": "2026-12-04T09:24:01-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "alto",
       "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente entre cinco veículos deixa um morto e seis feridos na BR-381, em Sabará - Hoje em Dia",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWmt3c3BKMmhMWFM1OUJ5MFlmUklHRjJuUXhLNldsdGU2dUdiRFBZcThDYW4xRkV0SkVzZlh5OXNXQmNFZXJVa05JcmU1Z1Rtb1I5NUdtSUppaGpPb1c2M2hQbXhSeFMwWHIybFYyRHhUR2UxVm5nWTMtaWg0azB4RE9ycDBEVFM5cFRENldSbGdzLW1OTGhGZnB4SWZMd0luSGRfbGZ1c2pGLWxOQ3VENXZqMkxnb01OaTBnYkVpa0JRdw?oc=5",
-      "fonte": "Hoje em Dia",
-      "publicado_em": "2026-12-04T09:25:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
+        "BR-153"
       ]
     },
     {
@@ -777,6 +766,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Pedestre de 32 anos morre após ser atropelado na BR-277, em Cantagalo - RRMAIS",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTk01NGhSY2NJTWltX2h4YW1OOGVpV1pGeS01LXhMVXNnaHptSEk5N3J4aVAyTGxoc2F0N2kyN01fTlRjSmVXYjQ1SDlSUnlGWFNfeDl4Tkg1WUxLdFBZM3VIMm54Q0dKMjMzVGRRVDBqWHVzOGRtYmo0R3NlTHJBdEZQWUxXRWR2NHZ4eXZXd3BnOXUzQ0xyNXhaSWFiMGtrRlNLeElzNTVidzYzaGNnbEI5V1hNM0k?oc=5",
+      "fonte": "RRMAIS",
+      "publicado_em": "2026-12-04T08:30:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
