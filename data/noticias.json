@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-05T15:44:52.917546-03:00",
+  "atualizado_em": "2026-12-05T15:57:05.290997-03:00",
   "estatisticas": {
-    "critico": 27,
-    "alto": 27,
+    "critico": 25,
+    "alto": 25,
     "medio": 3,
     "baixo": 13
   },
@@ -232,28 +232,6 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODJuTHBVVjVWdjVXUzhpa3BtSFFxYkxlaHR0ZXliLThBYUlPcUdTOTQ5R29VUldSd3lSazFkRllpR0dRNnRDUXdxOEJRUmZSQWZ4OVRXWDNVN0RFcDU3Sm1CelJtWDQwRFZZUVUzRkcxWUZIdTIwNWpId2o2aFZTUWROU3FjM29XNTAtYUJzX2I5cGt3QjJtcXZB?oc=5",
       "fonte": "Band News FM Curitiba",
       "publicado_em": "2026-12-05T11:41:25-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Grave acidente na PR-151 deixa duas pessoas mortas e duas feridas no Paraná - Portal 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjlRbjRZX1pYTUhjcnZoVHZXdWlFdWpZcXdJZ214bG1jTWhNRVBlSTRKalotdW9wTDJqWnFUc21vM0NJd1NvRW1nLXU4aG41MnlCMVZoZUVaeTFCXzZ0ZzhGa3NOdjRydjEtMlM5YWltQl8yWUdUdG4wUTgwQ2JzZDZUTFczMlI5UE5mQXhfM3BtWDRXUlRCZmJnYldtUHZrb1UzRnY3NDNEdEtEYjVOMldtR205SzZpWUhxWXU5ZWQtbFduUHRGaVpMTkhfbHljYXB6Y0s1bw?oc=5",
-      "fonte": "Portal 24 Horas",
-      "publicado_em": "2026-12-05T11:41:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Dois mortos e dois feridos após carro sair da pista e atingir canaleta na PR-151 em Carambeí - Portal Nova Santa Rosa",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ2VNckpKQWlfRnlxdlhNcVU0UTlDSVphTzZ5YzhWWXl2TlFpOGFpd3RPb1gydVdwaHQ1aGpiNlE1WFNFeHRubS12S2VFTmlsMkdMZVpmY2dRX3hib1ZnWmw2aVlxUUFRaGxrQVJYWjF2OFlOWV9oSlpTYkctcTZIUzRXMWVXUm1WdUpVTTBpWVF4cWtjeUVUZ3RONlVlb0JRVGdqVXNJakpPOWh2NHVRLTNVQ3RCYmF5ZldLanZTTzdWSjQ3MTlpdVV6SVEtSmU5?oc=5",
-      "fonte": "Portal Nova Santa Rosa",
-      "publicado_em": "2026-12-05T11:40:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -526,6 +504,17 @@
       ]
     },
     {
+      "titulo": "Motorista fica ferido em capotamento na PR-151 em Jaguariaíva - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBELXFMV0tIM045RjZyTVpjZTBLWVJXMExKdTczT09ST0cyQVkwUTltTkFwcGNxTUhmVmJVVGc3Tkp3V0ZOVEN6ZnpYTQ?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-05T04:25:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Acidente com quatro veículos deixa sete feridos na BR-277 - Tarobá",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXo4RGk2RDFCVld5LUFLaTlDdDducGJoQWlfcXd2akVZZXlRakNCZUlVNC1tVFVTU0kyWXZRb2NFS0djQnp1ejFqanRjeVVYR1hEd1V1VlBaX1ZMdVotYklBSHVtcksxcUlWdmwtaEFFZDVGNmRlWEJQbW1Xb2dOdGtmcEhoaWlpTVpIU0QwSG52SjIzaWcxU3FlWQ?oc=5",
       "fonte": "Tarobá",
@@ -735,28 +724,6 @@
       ]
     },
     {
-      "titulo": "BR-376 terá dois bloqueios totais neste sábado na Grande Curitiba - Tribuna do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV1RkMnJnNjRrSEJIanR0YW53dFB4WUJheHlaeXRnc2NKTExlU1JuMGVkVEZHaFh4UlRvdlM0QnNwcXlBWHpCYnlnV3ExZGJRS1hlaTFENkYybGZGdEJEc0o3R1Vvb0txV3BWVjBFVEtMd2tjemhaUDlNanJ4UUVKME5yd25LOHQ5YWVRTlJsdDlIYS1UVDNjX3dycUZaUl96cnZHdzRMUkFKMGp2SkpfQi130gG3AUFVX3lxTE5CUzZhakZzd3NjX2dZS0xlaG1JeUktcTdDTG5aWjNQendYVmJiYVZFRHg0UE5zTllMYmtiejZzT1AzX1E1dFB1aGREQ1BWbHp1cmhGaVNNMFhfQ0c4eTRLcjBpQjB2empBOXVaaVZqdjE5eUp0dFFCY3pVcVJ2aWl5dnNEMEtQakJNVVNKcTh3S05HQUFXZU5SNmFZMFczZG1hcXNRQzJpQkVkYzJUbkNsTGplWXJYUQ?oc=5",
-      "fonte": "Tribuna do Paraná",
-      "publicado_em": "2026-12-04T16:18:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Laudo confirma infarto em motorista que morreu após colisão entre dois ônibus na BR-153 - Michel Teixeira Notícias",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWTBUak53LWdWT1ZkRmxSOThUb0VETi1IcXJSUjBiVUttbEFJV1RTME91N0xhWkZFb283MS1tM3Nscjh0LXZ2ejFCTFNHWDgyWF9RS3ZiVWNyaVpKYnBGZlBaLTJDU1ZjZjdfQmtJZk9ZNm5ONlV0eC1Gb0NhWXZ5WUM5SjhuZHFWcDJRanBkQ0drUWZzYzdhVW1YMnpmOVRseDJ2M3JGdXdZaEp0ZHdZVDdMSVJpRzJXWHJpZ1d0UQ?oc=5",
-      "fonte": "Michel Teixeira Notícias",
-      "publicado_em": "2026-12-04T16:17:02-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "DNIT confirma adiamento na entrega das obras de recuperação da BR 116 entre Caxias e a ponte do Rio Caí - Rádio Caxias",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3V3T1JnOTI2V0czOHRHNjNwdnZvS1BCVGVoZGhoSW1HeFIybXdXaVltMDUwN2ZjRmpneGV1VURWTER5THZLTVBnR2RtVVdhVkdDMEZmd0gtQ3lIN1J2RThaM2hwdkx2cTRPalo1SXNCRzFWWVNrWkozM20xbG5YLTZxQzZyT2hQbjl1MkxLOHhFZnRsTm9uZmlxaS1YaEh1Nlh4aWV1TWJTbElWU2pnR2g2ajFsTDhsekhkejAxcFVadElWZ28ySUViOFlIeHFk?oc=5",
       "fonte": "Rádio Caxias",
@@ -765,17 +732,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "JJ: Pessoa morre atropelada na Rodovia Anhanguera, em Vinhedo - sampi.net.br",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSkpuWWlYa21KMzk4dlpSSDZ2aFV0WTJfS0FBckNRZzY0VTA1bEJPU2JzODJkMU5KOUFaZjZ5Z0d0cWNnRlZJVnpuYzBUQjVGVm9yT2luSkdXMzA0MFJLYTM5U181UkdNcVZ3ekZiRnp5NjRqdFBmNUlWcXVEOTlYcUw0elVGc1F1Tkg1N3ByWUNQNWVuUWVPWjMxMUMzdllzRmN3TXRISDVabEJJRGJPT3BqVmJ1cTFn?oc=5",
-      "fonte": "sampi.net.br",
-      "publicado_em": "2026-12-04T15:49:44-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
       ]
     }
   ]
