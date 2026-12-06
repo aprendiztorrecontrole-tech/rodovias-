@@ -1,21 +1,21 @@
 {
-  "atualizado_em": "2026-12-06T07:05:49.164621-03:00",
+  "atualizado_em": "2026-12-06T07:32:22.828024-03:00",
   "estatisticas": {
-    "critico": 21,
-    "alto": 25,
+    "critico": 23,
+    "alto": 23,
     "medio": 2,
-    "baixo": 19
+    "baixo": 20
   },
   "itens": [
     {
-      "titulo": "Acidente na BR-376: engavetamento com oito veículos bloqueia rodovia - Agora Litoral",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmQ5c21MY1pkYnBzOENzbW8tdE11d0pKc3QyVU0zbkdTN19aTGhwRVZtdnFJa25Tcm13eHQ0N3RSajhDSm81cUJpYUU4SllQY1lVc2ptVXg1T09MSUFuSFZpSWpOZllBc1RISHA3aklNeWpmeWxocVA4ajZHcUd1aFJvMmVmTGprZF9RZF9FczIxb2R3Y1dqOUE0VTRtR1FkYlRvWXZSWks4ZHZxNzhMOVUwZ3FURzFSMi1JR014aw?oc=5",
-      "fonte": "Agora Litoral",
-      "publicado_em": "2026-12-06T06:23:38-03:00",
+      "titulo": "Duas mulheres morrem em acidente na SP-330 - São Carlos Agora",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnhpX0czUWVPclR0U1hWaXpFWVZWWkpHVGhmbjBHRU1fTmZJckFISTZ4MDdMdExUTWtaNkQ3djBRYUdxZnFoWmdWdW4wNUZuY1BXTENQTFJwTkJZbktpcU0yNUZGQXROOTJuUDNSLVdBak5YWXdmbXRxX2gtRnhrSzFOVkx0cUNwanV3bVdTY0ZpZWxPX05mYW9CdTNjNFNU?oc=5",
+      "fonte": "São Carlos Agora",
+      "publicado_em": "2026-12-06T07:18:00-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
-        "BR-376"
+        "SP-330"
       ]
     },
     {
@@ -85,12 +85,12 @@
       ]
     },
     {
-      "titulo": "Região: Grave acidente com carreta na BR-116 - Notícias VCA",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkstVXY0SGFtdXFBWTdZNmRzNlNVSlBRRmNMRUlGbUtXcTVZSXpORElSMXFNc2liM2lRRzJZdnhJeWRXM3FMZlgtRGgyTVFjR0pieExvbkFhY21vekl0TFB3UW5SUFNkbnNVWUtUZ3ZtWk5hNHJSTlJUWDBWUXRTOFpJcDBDMHprRU5FQQ?oc=5",
-      "fonte": "Notícias VCA",
-      "publicado_em": "2026-12-05T20:37:21-03:00",
+      "titulo": "Pedestre morre após ser atropelado por carro na BR-116, no município de Barro - Agência Caririceara.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFN3VVU2b2ZYVUJHZFBKM183dnpqRWZwRzRCclNadWF2emlhUXVka0NEWW8xYjdHRHJxMXctLVJaa3dHMHVsNkdINzcwM2RPSnRPR215Q2FFX1loZGdBRXJLLU1JQnpkUlE1VDAzUW5LdzVLelhuT2h6NjdwRHBOdnFmZS03d3A5TW01TzJRR3prMmJ1R3dWTlNDNDNMSFZfNzFEMHdTd3pkUGYySEdoRlR3?oc=5",
+      "fonte": "Agência Caririceara.com",
+      "publicado_em": "2026-12-05T21:20:53-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -104,17 +104,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Colisão entre três veículos deixa duas pessoas feridas na BR-116, em Caxias do Sul - Leouve",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHlsZGU2YzVnMWtrUUd1Rkd5TFRGdDFaMG10NnZOeWhENjZnNWdEMk9Qd3p1bEJNS1VGbVVMNWR4OEFXTVg4OFN0OU1yTUxyaVlUZmt3am1vMTlTRDZ6dXF2TE0taUVtUGtUbDFTLTNPekJoZnRaeWFseE5jVUYyS3BNT0RQMHZ4WUkyOXhEcHZ5am9zSGVvUDR5TFpoMlVTTlN5U1FaWDdOWEo4U05Pa0QzTlNQNFRhVERGSk1mZw?oc=5",
-      "fonte": "Leouve",
-      "publicado_em": "2026-12-05T20:03:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -148,6 +137,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Carreta pega fogo e interdita totalmente a BR-381, em Bela Vista de Minas - BH 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb19JQUs5eUh1cTJSa3prOTg3Sk0wa0czRURjRHJ6ZExWNFlLWVJNVkZEdkhsNDl4bUJtRjhfczF4YTR0NWxiai12ZlNiYkVJNHBxOThIXzFRbDNta05jbWMxQ1kwOW5oNDlsaTVxVnhyYXAwUHMtbnUzcm04T1ZvN1lBMzc5WFRwQmV4czFqamI3aVFWSzJnRHh3VGVKc2xCZGtyem1KMUFWWU9jcU9YZ0JJU0hfbWs?oc=5",
+      "fonte": "BH 24 Horas",
+      "publicado_em": "2026-12-05T17:42:25-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -240,6 +240,17 @@
       ]
     },
     {
+      "titulo": "Carreta tomba e é destruída por incêndio na BR-116, em Santa Cecília | - O JANELÃO",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVXc1MXlhT2d1ZXZxNVlyTVRwUm5LOHpMR1M5ZkZCOHRzYTRNWGlraTd0bTctcFZYUTBDTFkxMDZ0Qk1jLTdBd09VbHk2QXh3LTBHNlA5V0NFYVE2eHptNkdmcU0tOFFWd3AzZU9TaW96cW1mV3dSRFFRcFBBa0h3M09yMGstZFF0VDM5NGJGS2JjVVBvOXVGV0hOMjM?oc=5",
+      "fonte": "O JANELÃO",
+      "publicado_em": "2026-12-05T15:22:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente com Mitsubishi Pajero deixa duas mulheres mortas na Anhanguera - Grupo Rio Claro, São Paulo",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTdBNk5DSE5jS0hMNjJwQkl2SkhNQXpGWFhhQ1BLcmFCOGkwQ1RmU1c0ZS1hbnhBbFVSRmdDa0pWWGJudWxRVHBvZ3dDdmRFRzdtYjQtWlZGVTNIMkRRcTVnR2o1aWx2UVAwOTNNM2NOTXY5SkV3N3ZlY1ZaMUQ2SEU3SHk1ZjhfZ280NVctTjVuOE5jM29DZWhvOWNxMzBrdlBTNGhSS2lHTWMxNU1PWkpLMFJSYUxK?oc=5",
       "fonte": "Grupo Rio Claro, São Paulo",
@@ -284,6 +295,17 @@
       ]
     },
     {
+      "titulo": "Carreta tomba sobre carro e provoca engavetamento na BR-381, na saída de Belo Horizonte - Plox",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYk1fOXR6bEVIcjU3NUlRdEc0OFRQRVV2dUZPQk5VcEFudEFQUmlvTHNraEs3a09GVU1VN0JTdEwxVE5yd1VGUmtja0Zyb0ZrVjRVaFVHalpOVHVxREUzYlNIaFdNcENaOFEwd2JOUWFyOUMzTG5FcXBVQV9EV1BpWThJSWpuaVY2b2VRbzZuVzFsVjNiSUFFSWhQV0p3QzQ?oc=5",
+      "fonte": "Plox",
+      "publicado_em": "2026-12-05T13:16:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Acidente na PR-151 deixa dois mortos e dois feridos em Carambeí - Em PG é Assim",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcDVkZFR1RFpiZ0hXbk16NVFlbEFqWWpQemlsMFJkckxfMjRDM2w0MXdiOUZHZzMwSFczbFAtT1RrUlMtOEJxRnVzXzhJeGFwX3NDRXNCTXU2Z3ZETVFmdHd5TW1rMzNMRndjUTY2SmJlYVlBWnhhWjNLTHBRZG01YTNB?oc=5",
       "fonte": "Em PG é Assim",
@@ -292,17 +314,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Carreta tomba, provoca engavetamento e interdita BR-381, em BH - Por Dentro de Minas",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUM3Um1CellXOTl3RWg1N0xPdkZQYk1nR0M4cV93YUJZT3VWcTd0YllDVU95VUdqWGRJVTRnLVRwalMtZDlkeTlQUGJtNVRoTjZJZ211aW9KMVk1RGpleDBxbGRZMzluOTc1TmxWS1hMdXhLdDU4SndMekZpOXVONEZiU01qUFdQZ2hwcWFXTnRvdGFzUGhGU2NQZndPN210MWV5NFMyWW9EMmxNd0xGQ3JlSFZ2aDRs?oc=5",
-      "fonte": "Por Dentro de Minas",
-      "publicado_em": "2026-12-05T13:00:29-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -369,17 +380,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente entre duas carretas e um caminhão interdita trecho da BR-116 - bahia.ba",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLUQ2VFlBMkZvZ0V0Vml4dU9NemhyX2xMdHdHcURoUTZPd29HVWozbFJQWWRfR1plRmVmZU84bGVVOGtlZW9QU1BGVWNWZGVUTGVRWEFKVk5UeEZ6YkNud3RqTnNJMm5TMldobWYxMl9sRTV2Z3ZEM0dQblJrUXlLUGR1Mm1DZDRiZmZ2TnVJSDN5LWR3RFdNUw?oc=5",
-      "fonte": "bahia.ba",
-      "publicado_em": "2026-12-05T12:01:41-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -637,6 +637,17 @@
       ]
     },
     {
+      "titulo": "Acidente na Via Dutra envolvendo micro-ônibus, carreta e carro deixa feridos, em Pindamonhangaba - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbzFsVjE4VEVFZF8tdzVWREo0TGNRRDFOZHhMUVJRdE10amlnU2VwU1JCVVppLUE0cXBmUHdra3BOeTVSeWk1YmFLT3RjdTdzcnF4RWNoVUlFdFVETlFwSHUzelZYdVp1cEdWNzVRTkZMX0I5QWdBQm9DWUVRd2YyNjhienlScU5uQmh2elF2RThGWjBHajFIekx2end0S3JFc0Z3R2RPNHBsY1Q2aXFJallUQnR3TjhlXzlv?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-05T10:05:35-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente entre ônibus na BR-153 deixa 17 pessoas ainda hospitalizadas, três delas na UTI - ClicRDC",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcEYxbWNoWk5fT1VjSXVvUWZkUDNsdWVuaEVmejhGMGR5aV9YUzVRRThLaVNtNHFrbXhxdWRVT0VHVGUzV3RCdWZhM1hnalV2Nms2Rk4tSkM1OWlvelBVWDRTWXpDOHh2NElBT1pnM2JHcmdWZEJKOWVFQnZSVUEyZGh6NDNMRFZsZER0V0RXTmpGMmtES1E3V3Q3Zy1kUVRPNzl3dFNzbExuRGx1cU1Bc2xDcDFQSktqMkVwOHRwaHRFdzcwcDdKOQ?oc=5",
       "fonte": "ClicRDC",
@@ -725,6 +736,17 @@
       ]
     },
     {
+      "titulo": "Capotamento na PR-151 deixa dois mortos e dois feridos graves em Carambeí - P1 News",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ1V3OEpqbzRUUXRBdzNrQlhDMDF6TVotTGJoR1R4QXE4bHQ3Qi1pbTNQMll5OVlPbHlsNDV3Q1ZmLVlhR0NyX0tDazE1N0ZBQl9jXzBTb2F4cUQ4RF9lSmwyUFZqcEg0TXNOS014RGVBa0VHYWpobEJBaWl4Rkt4LUtQNUpBNmRVLS1ndi1hYW1jR1V4ZEhiTmRjaTlxSjcteFN6MUdXWnU?oc=5",
+      "fonte": "P1 News",
+      "publicado_em": "2026-12-05T08:26:30-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Acidente deixa mortos na PR-151 entre Ponta Grossa e Carambeí - Diário dos Campos",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUNQb1F6X0ZzRmVZYjFYa0JsUFExMzlOaFlvaGtvQl90cV93MDVjYlMwYndLTllJdTBzQUhwVXQtTGtISzR5aEtlQmFZTlVhWEo5dU9YazcxOFdYNGlzOVZiU0M0eU5rVGc4WGwtTlBWbXNaSnBxZVJqblJTYkh5WUMzTnJJNUhmRjdCZTFZYWNJZUUyaG1JN1NJaXFaZlnSAaQBQVVfeXFMUFp6c1VYTTJxTVJUNE90Wjl5dk90bFlEZWp0Z1R1QWV2QjU2VjFUWlNNQUhNUVVsSUJGbFJVYXllU1B1aDVTd1NOTDQwOWVNX1BCZDhDdHRxb3hscmpJdnd4Q2VNa2lZZmktTkxQSVZCS2YtSzQ0OXFJMjFSeHF0TU44SDZGbm1uQ0ZUbjZhaGJ4Y21FT0JyazNGUmRpRUUzQXllMTY?oc=5",
       "fonte": "Diário dos Campos",
@@ -733,17 +755,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-277 deixa sete feridos após colisão entre caminhões e carro - Litorânea",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFQ1Uk5kanZVSndfemhxTzRrY1lEb2RTdDZWeU9sQko5VVljcktUYUE5aXhqTWd6c0lIbEk5S1BXdEhrVExSZHNMazg0T2dkZ1ozdm1Ra3dtcW1TZEZJNHlOdHVmbi03aTRFTzlhNVFPcWhKRXpVNlpnaE1MMHhVd0NpZjlLTU41QVFWSWh3bFJKc3g4czBtOHloY2Y?oc=5",
-      "fonte": "Litorânea",
-      "publicado_em": "2026-12-05T07:19:25-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
