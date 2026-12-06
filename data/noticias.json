@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-06T17:32:19.153265-03:00",
+  "atualizado_em": "2026-12-06T18:12:44.361506-03:00",
   "estatisticas": {
-    "critico": 27,
+    "critico": 26,
     "alto": 12,
     "medio": 2,
-    "baixo": 12
+    "baixo": 11
   },
   "itens": [
     {
@@ -14,6 +14,17 @@
       "publicado_em": "2026-12-06T17:18:00-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Colisão entre carro e carreta deixa motorista preso às ferragens na BR-116 - Portal Salvador FM",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRms5WWpfQWFDeXp3YkgxbExtYm0zV0hLSVZTQWo4Y051aUVIeXRhd1R1Nmg0eWJfejZVVXVPVlVhemt3Y28waFhlclA1ZUN6bUhtbnYzQ1ZDVmFfb19QcjdqSDhaUmxMa1YyLVV2YnZveFZCaDcxTlYyVkMyVGhFNlN1UkJFclVtbktCRmFKdWlaODIxdXhESVZyX013T1k3VmpqUDQxaVBrZWNSblpxeGpURkctMVBT?oc=5",
+      "fonte": "Portal Salvador FM",
+      "publicado_em": "2026-12-06T17:17:57-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -74,17 +85,6 @@
       ]
     },
     {
-      "titulo": "Caminhão tomba perto de ponte na BR-101 e motorista é socorrido em Alagoas - Alagoas 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTS1fc25tQmZmU3N5OFJiMjV6c2lrZGhzdTRQbmtvbFRWT0dGRHBKODQzbFJMTmh2MkxEQTR5R3R0NXg5Z1FWWFQ0QVZSNU13bkJQZnNZNGpBbnRnVGJrMmEtcFJudTFVWHc4TmhSY0FIT0ZOUHdQRG1Fck5XZGQ0VG8zSU9SdkZ4LWlTZjFzNXZUUDBUZUxRQnFxWmhXTlVkUi1Fam1tVTZuS0VEeWtRcUQwRXZwYmVE0gG-AUFVX3lxTE45UWZfZS1lbjZ6S3gtVkppUnF1b19mbmRaREFIQS1mN25USzBrMnJwYUNQdDNINzRJMXFRYVFoWV81Nm5vcUU1QmFYX3BVQ2lUX2hoNDJYS3h5bjJBako4UjhreXNBV1BlRGNReEVXTmF5ckRUMHllV2N0ZDZSZjZYdkpPVDNHaTNEREQ4dkU3S0xWSWdrZEhrVE5MRGF5VjhieERneHlRZlBMNGxnVUE4cGtYSjlfc2VjQTdwZUE?oc=5",
-      "fonte": "Alagoas 24 Horas",
-      "publicado_em": "2026-12-06T14:46:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
       "titulo": "Motorista fica ferida após carro sair da pista na PR-151 em Carambeí - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWDA5WHZ5VW1zaGtUR2ZQY3BCV1UzRDJSczg3VDM0YXFENl95S19RWEdLdnpiZm85bkxSZHpOVnNjczZhSkE1T0FfMmlMWW5VOXQ1eVFMdlVxNk0tcjQtRHBCbS1zSGxLbVpUVktXaGVzTlZxejBCYTNqX243ejlsQ3N6R2hMalNxUWY3VlY1c2xkWDE4VlFLQTJn?oc=5",
       "fonte": "BNT - Boca no Trombone",
@@ -104,17 +104,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motorista morre em colisão entre dois carros na BR-376 - PPNews",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRG1HeG42MTJMNWNTWTZGS2o1clNqMEZnWDN1NEJfQkpVdnlEbFRfWTdiaXA3SzUtcklxUkNoaGJfR3ROcF9xRjUyQ1F3dWhQQXZfYm5CRlFIcXAxWFNLbnFmN0dUMktyX0YwemlUMzg4WjZhVUNqVEp5djJ4cUJnOWJxbUUyUQ?oc=5",
-      "fonte": "PPNews",
-      "publicado_em": "2026-12-06T14:18:54-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -199,6 +188,17 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGREN1BNeTQzcFMzdU5QdVE3aU1yci1hSkprZGtmTV9aRExYcjM0Y1VULWFuRm5GT0hHcjVDejlDMDZPeE9tVVFWdDE1aXdwV1hOWVVlcVcwQ1hDN0s3ZHhkQW44S0lHYUpaWjZ5OWtQRzdqOUxGOVl0cm5rR3BqSDRxWC1iZ0ktN2MzZFc2WXFTQkNpQ3duaGlfX0prMkt4OF9j?oc=5",
       "fonte": "Jornal Repórter do Vale",
       "publicado_em": "2026-12-06T12:05:47-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Motorista morre em colisão entre dois carros na BR-376, em Ortigueira - Portal Cantagalo",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWTRUN1VaNllxU0lXS2JlNTQ1MUxIUElNcE51REgxM0tBa3Z3R3ZpNTVZNHJtZDhZVUhha2t3czE3bDF6cXJvdDJ0a3FlQ1RBdGV3ZzJ6eGFqWm1nVmtGWGxpSFJTbHpoV085OTRxZnhkSDVnRTZ4Ums0ODJsN1ZwMGFUV29YMnVQTWxyNVFwTjl6dU1HaDJPd2VYai0xemRwdGJnUWdtSVFQQ1k?oc=5",
+      "fonte": "Portal Cantagalo",
+      "publicado_em": "2026-12-06T11:45:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -316,17 +316,6 @@
       ]
     },
     {
-      "titulo": "Pedestre perde a vida após ser atingido por carro na BR-116 em Curitiba - XV Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUmtrMTVIT1Q3M0ZlTUI0UVNyVEZPamVPeEpCTzYteWtqOUhKWmlkYzFrZGtraHQxSFBYSWJ0VnJZdEMwd1F3ZThtNmVSUkNlVlQwZmlOZUtObFlfNkZ3VlpGS2JJdkRXODJVVWhabUQyRmZxQkE4RDV2cndBM0dhaVhWa09hNjdSOFlza0k4eUpZY1RYSDhLV0xsR1daZmc?oc=5",
-      "fonte": "XV Curitiba",
-      "publicado_em": "2026-12-06T09:35:40-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "VÍDEO: Pedestre morre após ser atropelado duas vezes na rodovia Anhanguera - THMais",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZGNrQ2gwazJicnp1SzVHZ0JlOFN6cm5aZHdqaWxDQkRIOWRLbDdwa0Q0NTRPcVVxRGZnNlQ5UU9fcW9vYTR5NEY2T3hjdDZZNjYzOHBZOWFfX3R2azRPc3MtNy1XSlJEbnAxNU5QLUhreFdZb1lYLTJSNmNuVW11d1lmYjItU2FMVG5jZ1BMTG5fOE5kWktaYi01aDlLc1AzTzQ0YjJUZjdVXzdJX3pfWjFBa3VXM21MeWpqYVBGN0VLWElUVUx1aTJMUVU?oc=5",
       "fonte": "THMais",
@@ -368,6 +357,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Duas mulheres ficam feridas em acidente na PR-151, em Sengés - BNT - Boca no Trombone",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVGo3MlVldmpyVTRzcFA2YVppbGQyTVppNWFOS2NjcURHTldoYldUcEswVF9QZEM2azN2MXJGMld4bF9Bel9qenF4UjdWM3ctRzYyNmp3UGtfT2lta3NZZ0hZTTFJdU5pYVJ2bjBtRng0X0s2ZXZHZkpfWW5YdHJlaDVZVkdiTjZDTlNmOEd3?oc=5",
+      "fonte": "BNT - Boca no Trombone",
+      "publicado_em": "2026-12-06T09:11:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -492,17 +492,6 @@
       ]
     },
     {
-      "titulo": "Carro sai da pista em trecho de reta da PR-151, capota no canteiro central e deixa dois mortos no Paraná - Canoinhas Online",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVkJVV3J2YnVuS1ZVZUwxT3h5MXFyMkRxRjhSZlF3ZVZfWS13OThMelU3Uk5jLWx4ZWYxZUtrRWJmR1lRam05Y0RVbnVvNWdnam5hdmlkeXhkeWFDUEhlLVBMOFRaaU1kQngycGRxUnBodkFFVjZhdjBLVVdsQURvUTJLMDV3bktmeUFWVENrbVQ0ZXpNOEhOMVFlOHY5MzYtb0MxbW1hN2lFOGdCN2VjUTBobDhYejNWb0xaSmMyZjdIR3ZUN2paUTBHcXFOQW50OXVhTW9hNFo4YmtQV0tkNw?oc=5",
-      "fonte": "Canoinhas Online",
-      "publicado_em": "2026-12-05T23:37:23-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Carreta tomba na BR-381 e provoca 6 quilômetros de congestionamento em Carmo da Cachoeira - Jornal de Lavras",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RbExqaklmclVXbUZjMXRxOVFLY0xPeDNRX3NINkNJUTlnSkt0SWxrVXFneGxSclE3MEp2ZzlQSlprNlhmcUZsQzZWdTh2aElTNDlXMXpURzVlZWtDZGVPR1V5bHRHbEtrN1VMMkswTWl0WjZya3o4?oc=5",
       "fonte": "Jornal de Lavras",
@@ -569,25 +558,14 @@
       ]
     },
     {
-      "titulo": "Carreta pega fogo e interdita totalmente a BR-381, em Bela Vista de Minas - BH 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb19JQUs5eUh1cTJSa3prOTg3Sk0wa0czRURjRHJ6ZExWNFlLWVJNVkZEdkhsNDl4bUJtRjhfczF4YTR0NWxiai12ZlNiYkVJNHBxOThIXzFRbDNta05jbWMxQ1kwOW5oNDlsaTVxVnhyYXAwUHMtbnUzcm04T1ZvN1lBMzc5WFRwQmV4czFqamI3aVFWSzJnRHh3VGVKc2xCZGtyem1KMUFWWU9jcU9YZ0JJU0hfbWs?oc=5",
-      "fonte": "BH 24 Horas",
-      "publicado_em": "2026-12-05T17:42:25-03:00",
+      "titulo": "PRF flagra caminhoneiro com Rebite na Dutra, em Porto Real - Tribuna Sul Fluminense",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXNGTk9UMXRocHdfUjdjbWRpa0IwSHNWZVUyNXpESWFUajVDVk5uYzN6UElPVmFZZmNFbFEyZW1NZlpIaVRKcUxFcFZqT042TjZQVS1kWjRYRmR0U2ZZY0NrbVJzSko0Yy1NbHpVaUNhaF9JdlM4TDVoeGIzRXBERjJtR0lsUll0SE9aNlJKbXQwSGd2MkhvdWktbzd2Ui1MeVpB?oc=5",
+      "fonte": "Tribuna Sul Fluminense",
+      "publicado_em": "2026-12-05T18:27:13-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente na Anhanguera deixa duas mulheres mortas após capotamento em Araras - RCA1",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONnNvdlBocmcyZ3pXLUZ1RDdpQ3F3cXJBcmNaelBld1JFam5tMjV2eEhZZ2dvdTFsUjJOMkNETHF5MHNTZUE0cUlEVksxY1hiTmgxN1lIdzNtSXg3cUkzREdseEthMlhJS01zQVcwR2wzUGt5WU1ZeU5vNHY2QWxqWGpLNWdNYmliSFpRcGpmemxvT0xWaTRHTWtXY3o0UdIBngFBVV95cUxONnNvdlBocmcyZ3pXLUZ1RDdpQ3F3cXJBcmNaelBld1JFam5tMjV2eEhZZ2dvdTFsUjJOMkNETHF5MHNTZUE0cUlEVksxY1hiTmgxN1lIdzNtSXg3cUkzREdseEthMlhJS01zQVcwR2wzUGt5WU1ZeU5vNHY2QWxqWGpLNWdNYmliSFpRcGpmemxvT0xWaTRHTWtXY3o0UQ?oc=5",
-      "fonte": "RCA1",
-      "publicado_em": "2026-12-05T17:38:29-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
+        "BR-116"
       ]
     }
   ]
