@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-06T19:54:13.422452-03:00",
+  "atualizado_em": "2026-12-06T20:05:01.489463-03:00",
   "estatisticas": {
-    "critico": 27,
-    "alto": 13,
+    "critico": 26,
+    "alto": 12,
     "medio": 3,
     "baixo": 9
   },
@@ -49,17 +49,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-116 em Santa Bárbara - Voz da Bahia",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTUFCMkJvSkJXYjNnZldnamJQdzNhSldvWFEwR3J5NzFsYXdnMUplQzFTS252ZlF3Ri1DMDN0RjE0eDJKYVM0WEVrYzd1VmVWRExPS2wtWldzSXVDOXFmU24wRVdNNms2SVozd1R4OFZzc0xfbmQyb21tZF9zbVpjOW9KWm1LcWpxbWVrbDlTS0xaX2NTV0dTQVM4RE1OMm4xZFlqbVpiNTZlcEl0ak5BY1ctcmstZw?oc=5",
-      "fonte": "Voz da Bahia",
-      "publicado_em": "2026-12-06T17:18:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -371,17 +360,6 @@
       ]
     },
     {
-      "titulo": "Duas mulheres morrem após Pajero capotar e atravessar a SP 330 - São Carlos em Rede - São Carlos em Rede",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd0s0cVk4a3haNTNKaVU4MFBoNUo0czMxVVFLNnpzeklPN21hNnlWZVhVRXZ1TUk5TWRaOXZETzF5RE9SUk9nQVM0aGsyWnFmUWhuZnlPMTBvZWRCOTB0ZWxUdjA0NFE5ZWpONU9Nbld0N2hjUkZqSGlyajZLRzF6bmlkT2l2ckxkVkRBMXVBb3IyLXUwa2dFVEJB0gGfAUFVX3lxTE9hbnk4VWZXYjB6aFdTZHdxVS15Rnp1eEk3U2RSZ2xxTnVYVmo5Z0p4ZnJZUjZGZDEtdzhHeE0ydVc0MkRKX2FRQ3RPLVlKM1FvbTVocldFd0JWaDZKcnlQZm1kMWdmeWdLRjUtemdpYl9VSkRrZThSeldWOHYtQW1NN1BfTmx1T0thVXhqQlE0aktkTnB6NkFyeDdWZTRlZw?oc=5",
-      "fonte": "São Carlos em Rede",
-      "publicado_em": "2026-12-06T09:31:44-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
       "titulo": "Colisão entre carro e caminhonete deixa mulher ferida na BR-476, em São Mateus do Sul - Portal RDX",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQzJCS3pJQmg5Yk03aVNCOXJVa1ppSkZQYkoxcjJwYzVHbGVZczlDNldmNUR1UFFKZEZBZzZMLUhQQnlKWHFBd3JpcjJ6bnFzaDJLbi1HV0V3Nlh0QWpfXzkwWlVvckVzN1htcXJvSHlPMjdLdlJub1hlc2dRR0U0R1doZVBBSXdpRnY3R0dhQVUtdXR3NzRFQVFPdDYxZHhBZVJyWVdmMDY4NUF6ZW9uamdQOGM2dm94?oc=5",
       "fonte": "Portal RDX",
@@ -558,6 +536,17 @@
       ]
     },
     {
+      "titulo": "Pedestre morre após ser atropelado por carro na BR-116, no município de Barro - Agência Caririceara.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFN3VVU2b2ZYVUJHZFBKM183dnpqRWZwRzRCclNadWF2emlhUXVka0NEWW8xYjdHRHJxMXctLVJaa3dHMHVsNkdINzcwM2RPSnRPR215Q2FFX1loZGdBRXJLLU1JQnpkUlE1VDAzUW5LdzVLelhuT2h6NjdwRHBOdnFmZS03d3A5TW01TzJRR3prMmJ1R3dWTlNDNDNMSFZfNzFEMHdTd3pkUGYySEdoRlR3?oc=5",
+      "fonte": "Agência Caririceara.com",
+      "publicado_em": "2026-12-05T21:20:53-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente entre oito veículos provoca bloqueio e fila na BR-376 em Tijucas do Sul - G1",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZmFkbDVpdUFhTEIweXBEcXIxYzB0ZGlxUVRydWt2bFFlNnVFSTNSVjhzRlRKX1YtQ2ZqNkxSekhxSjUwN3k0R2dETkFlbzh2R3k4WEZvX0ZUR01acncyUmVJenhycVhibzVrOG9jT3dwQ0xOSXMxbm02WVRyNVMtNUxVN0VqUUZvQXhIVGZGOUt3NGtEWFlpTXJSVzlvLUNGWkVzck0zRlg5TXZQcUZzRzlNNklGeUllTlFDX19LenRCTnZoQS04MnRiSFVIMExCTlNray0tbzl4cmN1TWNER19PVWt5TUVXTTVOONIB-wFBVV95cUxPanlwVzZlSlhGMmVoajJfNmRnTzVQZUJ2UTJVSnNzd3hYUnpNaFF3SDZPZjBaYjltRC1Zb2F2eHZnc0UzMFpRczNxbTluZU53TFQwOGg1d0gtT3ZmanFEVjQ4RHczaG9xQWI4Z0hsbHNlYmE3b2pTaHBjQXdFMDJFelZzNmo2MFYzdVRzUmV3VndGeVBvMGtfdW5yZ3JOWm5xbXJEd3NnSEpfRDhmV3RiemhaUHVsMWwtWWRQT2JuNTh3YnJiOXNwM3BnOUxjWUNydm05MVNCT3B6eENaQUhYTFY4TFdxOGttYUItQTBTcTM0dGtDZkZJX1dKNA?oc=5",
       "fonte": "G1",
@@ -566,17 +555,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Duas mulheres morrem após grave capotamento na Rodovia Anhanguera em Araras, SP - Repórter Beto Ribeiro",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQal83OWVaNFAxWFdPMWNydV9CT202Wk1MUmNDMFVUSE12MnhSekExNGFuOXlMdVAydFFRa0pmU3A5UDZ6OU9IZmR0UzVYME9qS2FmdU9BWTE3eVpqbjNRQ2Z2b2JUTGxPYy1ka2drYWlldHlBZk1MNlpvQjUwWS1UMlJlTWFCdndYQzVzSzZ3OWVHV1hBeFVQM0RXSmZFVEJuTk5HMUxKckdqVVBBTDFEaUtrMHY?oc=5",
-      "fonte": "Repórter Beto Ribeiro",
-      "publicado_em": "2026-12-05T19:55:22-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
       ]
     }
   ]
