@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-05T22:24:44.289863-03:00",
+  "atualizado_em": "2026-12-05T22:48:00.538080-03:00",
   "estatisticas": {
     "critico": 23,
     "alto": 24,
     "medio": 1,
-    "baixo": 14
+    "baixo": 16
   },
   "itens": [
+    {
+      "titulo": "Caminhão tomba e causa engavetamento na BR-381 em Belo Horizonte - Conexão 424",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa09RbDNUeVpORVdJV1VPWTdEX0JNWmdkQ0VpdG9vd2dtWDB5VmJTdDR6Ujc3OW5FN09EWWRxZ1l2SElJVTVUNDk2MWRCU2hmd3pfOTlYb2ttVkRsNVJFT2UtRDZlR1laZVNDMGstT0lMVm9rREhXb1JHWC03b2lQZ0tNTkg4NmxNNThOZWtFMWtPS0x2QlQxTzliLVBsbENPLTV2cWFhTW9rT1pyM2ZVQ25GZUc4NHctb1owMUNGR1IxdzBHYlRr?oc=5",
+      "fonte": "Conexão 424",
+      "publicado_em": "2026-12-05T22:38:57-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Colisão entre dois carros na BR-116, em São Pedro do Avaí - Portal Caparaó",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXFDZ1lYcXN3Z1Q3V2g2N2NkZUlMZmNEblFPa0hXbHFaZWlLSXhGQjloeHhKNXptTUNuNWlrZkJoWUtEWVJaS0VucFhRa3NGdnUybS1jc2FQdUFVOGdTQzQ1Z2xLNUFGeVc2SUxjaWlPaDJ6ZTV0ZzlLMEUtWHR6VGhLcVlla0VZRjFfZGI0d2xYcEJkMmdRQnN3?oc=5",
@@ -383,17 +394,6 @@
       ]
     },
     {
-      "titulo": "Grave acidente na PR-151 deixa duas pessoas mortas e duas feridas no Paraná - Portal 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjlRbjRZX1pYTUhjcnZoVHZXdWlFdWpZcXdJZ214bG1jTWhNRVBlSTRKalotdW9wTDJqWnFUc21vM0NJd1NvRW1nLXU4aG41MnlCMVZoZUVaeTFCXzZ0ZzhGa3NOdjRydjEtMlM5YWltQl8yWUdUdG4wUTgwQ2JzZDZUTFczMlI5UE5mQXhfM3BtWDRXUlRCZmJnYldtUHZrb1UzRnY3NDNEdEtEYjVOMldtR205SzZpWUhxWXU5ZWQtbFduUHRGaVpMTkhfbHljYXB6Y0s1bw?oc=5",
-      "fonte": "Portal 24 Horas",
-      "publicado_em": "2026-12-05T11:41:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Dois mortos e dois feridos após carro sair da pista e atingir canaleta na PR-151 em Carambeí - Portal Nova Santa Rosa",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ2VNckpKQWlfRnlxdlhNcVU0UTlDSVphTzZ5YzhWWXl2TlFpOGFpd3RPb1gydVdwaHQ1aGpiNlE1WFNFeHRubS12S2VFTmlsMkdMZVpmY2dRX3hib1ZnWmw2aVlxUUFRaGxrQVJYWjF2OFlOWV9oSlpTYkctcTZIUzRXMWVXUm1WdUpVTTBpWVF4cWtjeUVUZ3RONlVlb0JRVGdqVXNJakpPOWh2NHVRLTNVQ3RCYmF5ZldLanZTTzdWSjQ3MTlpdVV6SVEtSmU5?oc=5",
       "fonte": "Portal Nova Santa Rosa",
@@ -433,6 +433,17 @@
       "publicado_em": "2026-12-05T11:31:47-03:00",
       "resumo": "",
       "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente com vários veículos interdita BR-376 em trecho de acesso a Santa Catarina - Tudo Aqui SC",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcHNYU0g3VEpuVW1Ud3BmWjY1RE1JWmJ6OWltNTZLZGRNWmJ1X1AyUjR5ZVo3UEd1cmw4RTRlNUhvaVFlbGZyeFBCSWtWSDBISklsMHVYcVB3VEI0alVmbTM5YUdUc0lTVnMya01EalR3V3BxUUl0cnNWRmV1ZGdyc3JkNDhmdFBZSHFLMjk2TVA4aWNYLU9VMV91aF90Z0YzUlpINTJTNTk1cGxaWmdPUklrQ2dFVnM?oc=5",
+      "fonte": "Tudo Aqui SC",
+      "publicado_em": "2026-12-05T11:30:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-376"
       ]
@@ -490,6 +501,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "PRF apreende cerca de mil caixas de tirzepatida escondidas em fundo falso de caminhonete na BR-277 - Portal 24 horas",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOHhOM0dhcWR5Qm9xVnR2bHNtRXNkNGdmVDdjSG9tclBmZk1TcTlvc2JDTVBBNjdxZ3Y2V01BN3ZXemdDb291UTdnM29rbmstcmltRU1yQk0wQnVFRC0tbG04NGF0azR0NDhpU05LTC1rci05RkNWbEdQVmQtVHYyWkhvSWNSNV9LTTZETjhadUhzaDFyNkZJaWpQWnVTZkpmZjZ2cFpaUEI4Y1V2bGNyeWZmdlE1UE1sb0VjdHlEZGlOaHpyTkhQcmxSSWhieHBmWDFFazdqblFVR1Fvb1dJajV0MEhWUFp5LTdYMHBobDgzRDVNcWc?oc=5",
+      "fonte": "Portal 24 horas",
+      "publicado_em": "2026-12-05T10:27:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -604,17 +626,6 @@
       ]
     },
     {
-      "titulo": "BR-381 é liberada após acidente com cinco veículos que deixou um motorista morto em Ravena - Plox",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMDJYU3o1dlhuRk9ZdUFNX3UtOUk5NDBmRzVyN1dkY3hTZmxDbXNPemctbUpvbHpvMzkxVVMxS1dSSHhla0JCY3FuRW5Jckl3dHBCRlIwWVkzWTJ6bmRONEN1OGEwUUN6ZnRNTGFKSlJ4SDlhSVFGbGJXcDh4bG1lQVFtOUU2eFFsSVg5SmJCZVhHbVhpd21KSGw3eEI2UEhvRkViQjlwNlh4UQ?oc=5",
-      "fonte": "Plox",
-      "publicado_em": "2026-12-05T08:21:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Acidente deixa mortos na PR-151 entre Ponta Grossa e Carambeí - Diário dos Campos",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUNQb1F6X0ZzRmVZYjFYa0JsUFExMzlOaFlvaGtvQl90cV93MDVjYlMwYndLTllJdTBzQUhwVXQtTGtISzR5aEtlQmFZTlVhWEo5dU9YazcxOFdYNGlzOVZiU0M0eU5rVGc4WGwtTlBWbXNaSnBxZVJqblJTYkh5WUMzTnJJNUhmRjdCZTFZYWNJZUUyaG1JN1NJaXFaZlnSAaQBQVVfeXFMUFp6c1VYTTJxTVJUNE90Wjl5dk90bFlEZWp0Z1R1QWV2QjU2VjFUWlNNQUhNUVVsSUJGbFJVYXllU1B1aDVTd1NOTDQwOWVNX1BCZDhDdHRxb3hscmpJdnd4Q2VNa2lZZmktTkxQSVZCS2YtSzQ0OXFJMjFSeHF0TU44SDZGbm1uQ0ZUbjZhaGJ4Y21FT0JyazNGUmRpRUUzQXllMTY?oc=5",
       "fonte": "Diário dos Campos",
@@ -689,6 +700,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motorista fica ferido em capotamento na PR-151 em Jaguariaíva - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBELXFMV0tIM045RjZyTVpjZTBLWVJXMExKdTczT09ST0cyQVkwUTltTkFwcGNxTUhmVmJVVGc3Tkp3V0ZOVEN6ZnpYTQ?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-05T04:25:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     }
   ]
