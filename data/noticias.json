@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-06T08:29:16.363957-03:00",
+  "atualizado_em": "2026-12-06T08:33:48.789801-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 24,
+    "critico": 22,
+    "alto": 25,
     "medio": 2,
-    "baixo": 18
+    "baixo": 19
   },
   "itens": [
     {
@@ -38,17 +38,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-376: engavetamento com oito veículos bloqueia rodovia - Agora Litoral",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmQ5c21MY1pkYnBzOENzbW8tdE11d0pKc3QyVU0zbkdTN19aTGhwRVZtdnFJa25Tcm13eHQ0N3RSajhDSm81cUJpYUU4SllQY1lVc2ptVXg1T09MSUFuSFZpSWpOZllBc1RISHA3aklNeWpmeWxocVA4ajZHcUd1aFJvMmVmTGprZF9RZF9FczIxb2R3Y1dqOUE0VTRtR1FkYlRvWXZSWks4ZHZxNzhMOVUwZ3FURzFSMi1JR014aw?oc=5",
-      "fonte": "Agora Litoral",
-      "publicado_em": "2026-12-06T06:23:38-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -383,17 +372,6 @@
       ]
     },
     {
-      "titulo": "Siena com quatro pessoas capota na PR-151, duas morrem - D'Ponta News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXNDVDcwN09QdnhWY1BYUGs2VHhLTVNEUVZnTlpyaFUySmEydjZVTXBMQ0JmdlozVDhuOHJYYTdhOFZyS2x5SGtqd0NrVk1HVTIxQmVSYklfVnpySmYwdmwtYUFZZmE4SXRBVllMRGhCRy1YeFY5VVA2SzJXQlZHdUlINFpsSnZuLThUV1NQOTJ3TFVZMjhFa1B3?oc=5",
-      "fonte": "D'Ponta News",
-      "publicado_em": "2026-12-05T12:37:27-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Colisão na Anhanguera provoca congestionamento de 3 km em Sumaré - Portal da Cidade - Sumaré / SP",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUC10d0ZTM1BWS2VGOHVUaXZlSi1XTVFkczdhT1EyS0JBZkZWZDdGQVlvOTgwUzBKXzhZbWhyWVhEdlVvLXZTSUp2dWNSWEtMTnVsOERkeks0U3l6RjFtd2g1S0NQZTBKM2cyT1FoZk51U3VlYzVva1h3Y3NtZ21tbUM1c2dYTkZiY0VSX1E0b3JNcXVXckNOVUEwbHllUGtQMF83RmtBRU11M1hfNzctMzNFYUJYN3hNemVqNmlB?oc=5",
       "fonte": "Portal da Cidade - Sumaré / SP",
@@ -402,6 +380,17 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Engavetamento envolvendo oito veículos bloqueia BR-376 em Tijucas do Sul - tmc.com.br",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObUxNeGd4WGRvbk9ZejZEOVpuWXM1X0U1NGd0dlZqakZwc1haRUdfS1JzN3pwQW5oRS1SM0M4dmxGYkNfNW5lamV6TVdId1dWVlJGR3gzb2JwaTVlZGVUam5lTHhfYTRNUkV1YVA5cFY3VkpWU3dUeXhrQ04yelVqTUZSdVhPMEMtUXJNb0RwM1dHV0hhZWZqMGE3TEppeHJ3?oc=5",
+      "fonte": "tmc.com.br",
+      "publicado_em": "2026-12-05T12:15:28-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -424,6 +413,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente em Tijucas do Sul: engavetamento com cinco carros e três caminhões provoca lentidão na BR-376 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX0dHcmRTb2x0T1JqM3BFcTRNWENNbVU3OGJOa25EYjZUZWlkeDlib1Fod1FJbW44aUJNNlJQMFpnUmo3V3huYmpjSl92Y0llYmJJNmJrUlhDQkVQTEQ3YUc4am41UG84YzdIbklHN3ZBelRtamlHdDdDUXFJQ2hpU1JkcjRyODDSAYwBQVVfeXFMUEVvRHB5ZVM4UnVIV2U2eFhtcXR4YXpBZ3V2SXFQNEFKQWpUb3hiYWJ1LVhUNDdSa1NqZHN3QnBYcWp2MnhWYUQyREQ1VlNuaDV1SU52aEllYTk4eElWdHJxRzBMdmt6TGZPZ0d3enhPRXlLQlRfdE56dlVNZWRtTmpwNlR3SFZkUk5mV2s?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-05T12:01:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -656,6 +656,17 @@
       "eixos": [
         "BR-369",
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "PRE divulga detalhes de acidente que matou duas pessoas na PR-151, em Carambeí - P1 News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQlY2OHVVNFJRekdmSWxsakpQbGxUQVRQMTc2QUE4SFlSMWlyZkd1TTIwSHc1OE5vUG9hc3NOWTY4OHB2eDVLTkVsb1g0N3pITWliZW1ETVF5dUlBVXYtd0ZoRXJuOG5ULWJmNkcyOVpMRXhMWjRkYS10V3NIdjVMUVFCWndreG5LenIwLXdjUHlHRjMxaHVMYlBIekVENTNiLXB6NFMxVy10bk8xQXc?oc=5",
+      "fonte": "P1 News",
+      "publicado_em": "2026-12-05T10:21:16-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
