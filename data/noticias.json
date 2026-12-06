@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-06T00:16:04.038571-03:00",
+  "atualizado_em": "2026-12-06T00:25:13.837037-03:00",
   "estatisticas": {
     "critico": 23,
-    "alto": 25,
+    "alto": 24,
     "medio": 2,
-    "baixo": 18
+    "baixo": 17
   },
   "itens": [
     {
@@ -626,17 +626,6 @@
       ]
     },
     {
-      "titulo": "Trem da Serra do Mar tem saídas diárias - Band News FM Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZdjdFTzJPd2NtWmVQWElBUkhSZ254eFdsWTZJMUY0QW94NWZwXy0xdDR5STF0T0JueDBoN19uNnJRYWNfb2U2WkduMnVMc2NPTE56aGlMckxhWjhYZGdxOV9SSThlX2x5LWVNTHVvSFU2M05wOExENGN6OA?oc=5",
-      "fonte": "Band News FM Curitiba",
-      "publicado_em": "2026-12-05T08:36:25-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Vídeo: carreta pega fogo na BR-381, na Região Central de Minas - Rádio Itatiaia",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUEhfWnhfd0NBUjhCMWtsa3YwUTVfVGYtbkxyckYwRWgxRmpnc2RlZHVobUxxOW5WYlBoaFQxR1ZwblZNYjJPbG5TTkFRc0w2QmM2cVlKcUc4emxpYVNZSGktQ2kzbUJFWENfOTFUVHFrMFRLZldpZ1JzVUY5SVVqUDNGRUplM1l1Y21xSnpUWUNUWlotX28yc1VqcFB1MGRrOGU4WklmZ1pyWlU?oc=5",
       "fonte": "Rádio Itatiaia",
@@ -744,17 +733,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Carro fica preso em guard-rail após acidente na BR-277 em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pVXIyTXFxQTNUczJoWmRRSmtfb3o3UFlNMzZtV1YzUzkxZW5UclJPeEN2SUFpdUg3OWlnWDZaTEJPNXFhUXZacGxsWQ?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-05T02:49:08-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
