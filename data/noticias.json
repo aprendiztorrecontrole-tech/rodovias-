@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-06T00:38:50.108097-03:00",
+  "atualizado_em": "2026-12-06T01:22:45.357517-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 23,
+    "critico": 23,
+    "alto": 25,
     "medio": 1,
-    "baixo": 18
+    "baixo": 16
   },
   "itens": [
     {
@@ -104,17 +104,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Carreta pega fogo e interdita totalmente a BR-381, em Bela Vista de Minas - BH 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb19JQUs5eUh1cTJSa3prOTg3Sk0wa0czRURjRHJ6ZExWNFlLWVJNVkZEdkhsNDl4bUJtRjhfczF4YTR0NWxiai12ZlNiYkVJNHBxOThIXzFRbDNta05jbWMxQ1kwOW5oNDlsaTVxVnhyYXAwUHMtbnUzcm04T1ZvN1lBMzc5WFRwQmV4czFqamI3aVFWSzJnRHh3VGVKc2xCZGtyem1KMUFWWU9jcU9YZ0JJU0hfbWs?oc=5",
-      "fonte": "BH 24 Horas",
-      "publicado_em": "2026-12-05T17:42:25-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -295,17 +284,6 @@
       ]
     },
     {
-      "titulo": "Siena com quatro pessoas capota na PR-151, duas morrem - D'Ponta News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXNDVDcwN09QdnhWY1BYUGs2VHhLTVNEUVZnTlpyaFUySmEydjZVTXBMQ0JmdlozVDhuOHJYYTdhOFZyS2x5SGtqd0NrVk1HVTIxQmVSYklfVnpySmYwdmwtYUFZZmE4SXRBVllMRGhCRy1YeFY5VVA2SzJXQlZHdUlINFpsSnZuLThUV1NQOTJ3TFVZMjhFa1B3?oc=5",
-      "fonte": "D'Ponta News",
-      "publicado_em": "2026-12-05T12:37:27-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Colisão na Anhanguera provoca congestionamento de 3 km em Sumaré - Portal da Cidade - Sumaré / SP",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUC10d0ZTM1BWS2VGOHVUaXZlSi1XTVFkczdhT1EyS0JBZkZWZDdGQVlvOTgwUzBKXzhZbWhyWVhEdlVvLXZTSUp2dWNSWEtMTnVsOERkeks0U3l6RjFtd2g1S0NQZTBKM2cyT1FoZk51U3VlYzVva1h3Y3NtZ21tbUM1c2dYTkZiY0VSX1E0b3JNcXVXckNOVUEwbHllUGtQMF83RmtBRU11M1hfNzctMzNFYUJYN3hNemVqNmlB?oc=5",
       "fonte": "Portal da Cidade - Sumaré / SP",
@@ -449,6 +427,17 @@
       ]
     },
     {
+      "titulo": "Acidente entre dois caminhões deixa três vítimas na BR-153 entre Pugmil e Paraíso do Tocantins - Surgiu",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN1hqVUFOMUNVcnd0aHVTelBnTDhpYmJxZ2sxM2h0TnBxLTJkT3VwMFFPQldNZVJfREJJTUQ1X3RBZDNrSDc0ZXY5aTJQOHhFand5cDBwYjFpNUdkWm5aRmJXbk5BbHRjdUFZLTRnb1Vjd09rMnlWOEhKZTdzTVRITzRzMGplVG9XMEhpbFotZ0d3VXJISUxzZTV4bV8zOUNvaVNDYlJnRnhkbGE4d1ZGd3dMUlNra2lJal9zVmtiNXJVeHYzSm16aFc0dU9NbWZ5SkRia3BOSjlDVnhCRHpCbQ?oc=5",
+      "fonte": "Surgiu",
+      "publicado_em": "2026-12-05T11:36:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Acidente com quatro vítimas bloqueia Via Dutra - iG Último Segundo",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXE0SS1fdXprakFMVEhsLXlZRkE0WkNKRVdjekRGdjVJdHRQT3JrZUZSODhxZ1B5NE1XX2ZuTjh0WGlKRHM2NEw1UHloNjJvZVYwV1BMTjZoZW5kajlKNF9qMENqS0tucUNER0RDOHlUOTlxN2hESzBUVEQwXzQyS2lJRTNYZkgyNk9TYzdwbmo1ZFpiWEN0ajBxY01iLVXSAZ8BQVVfeXFMT1VxNEktX3V6a2pBTFRIbC15WUZBNFpDSkVXY3pERnY1SXR0UE9ya2VGUjg4cWdQeTRNV19mbk44dFhpSkRzNjRMNVB5aDYyb2VWMFdQTE42aGVuZGo5SjRfajBDaktLbnFDREdEQzh5VDk5cTdoREswVFREMF80MktpSUUzWGZIMjZPU2M3cG5qNWRaYlhDdGowcWNNYi1V?oc=5",
       "fonte": "iG Último Segundo",
@@ -549,6 +538,17 @@
       ]
     },
     {
+      "titulo": "PRE divulga detalhes de acidente que matou duas pessoas na PR-151, em Carambeí - P1 News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQlY2OHVVNFJRekdmSWxsakpQbGxUQVRQMTc2QUE4SFlSMWlyZkd1TTIwSHc1OE5vUG9hc3NOWTY4OHB2eDVLTkVsb1g0N3pITWliZW1ETVF5dUlBVXYtd0ZoRXJuOG5ULWJmNkcyOVpMRXhMWjRkYS10V3NIdjVMUVFCWndreG5LenIwLXdjUHlHRjMxaHVMYlBIekVENTNiLXB6NFMxVy10bk8xQXc?oc=5",
+      "fonte": "P1 News",
+      "publicado_em": "2026-12-05T10:21:16-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Acidente entre quatro veículos deixa sete pessoas feridas na BR-277, em Morretes - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLUs3QmQ2R2l5OUEycjRTdGlHZTRtY2ptTWFOcmppUXAwV05yaUNWU09lNERYYk1MRHUwUVJLclZpTmx6ZFEzbWxzT2Fxd2FMaGc5eUNDTlRTZ05qVmU0dDYtY1pmWWNWa3JwYTBUYUh2aTdwODR5WG1uYkkxRkRDMjdYLVRtWldPNmU0akRCSDZRSUhsWnZwQ2tuOUZmeEdESWVOOTZnenNvSHZVVnQ4T3F6dGxxdFE?oc=5",
       "fonte": "CBN Curitiba",
@@ -568,17 +568,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente entre ônibus na BR-153 deixa 17 pessoas ainda hospitalizadas, três delas na UTI - ClicRDC",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcEYxbWNoWk5fT1VjSXVvUWZkUDNsdWVuaEVmejhGMGR5aV9YUzVRRThLaVNtNHFrbXhxdWRVT0VHVGUzV3RCdWZhM1hnalV2Nms2Rk4tSkM1OWlvelBVWDRTWXpDOHh2NElBT1pnM2JHcmdWZEJKOWVFQnZSVUEyZGh6NDNMRFZsZER0V0RXTmpGMmtES1E3V3Q3Zy1kUVRPNzl3dFNzbExuRGx1cU1Bc2xDcDFQSktqMkVwOHRwaHRFdzcwcDdKOQ?oc=5",
-      "fonte": "ClicRDC",
-      "publicado_em": "2026-12-05T09:30:02-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -615,17 +604,6 @@
       ]
     },
     {
-      "titulo": "Trem da Serra do Mar tem saídas diárias - Band News FM Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZdjdFTzJPd2NtWmVQWElBUkhSZ254eFdsWTZJMUY0QW94NWZwXy0xdDR5STF0T0JueDBoN19uNnJRYWNfb2U2WkduMnVMc2NPTE56aGlMckxhWjhYZGdxOV9SSThlX2x5LWVNTHVvSFU2M05wOExENGN6OA?oc=5",
-      "fonte": "Band News FM Curitiba",
-      "publicado_em": "2026-12-05T08:36:25-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Vídeo: carreta pega fogo na BR-381, na Região Central de Minas - Rádio Itatiaia",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUEhfWnhfd0NBUjhCMWtsa3YwUTVfVGYtbkxyckYwRWgxRmpnc2RlZHVobUxxOW5WYlBoaFQxR1ZwblZNYjJPbG5TTkFRc0w2QmM2cVlKcUc4emxpYVNZSGktQ2kzbUJFWENfOTFUVHFrMFRLZldpZ1JzVUY5SVVqUDNGRUplM1l1Y21xSnpUWUNUWlotX28yc1VqcFB1MGRrOGU4WklmZ1pyWlU?oc=5",
       "fonte": "Rádio Itatiaia",
@@ -645,6 +623,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-381 é liberada após acidente com cinco veículos que deixou um motorista morto em Ravena - Plox",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMDJYU3o1dlhuRk9ZdUFNX3UtOUk5NDBmRzVyN1dkY3hTZmxDbXNPemctbUpvbHpvMzkxVVMxS1dSSHhla0JCY3FuRW5Jckl3dHBCRlIwWVkzWTJ6bmRONEN1OGEwUUN6ZnRNTGFKSlJ4SDlhSVFGbGJXcDh4bG1lQVFtOUU2eFFsSVg5SmJCZVhHbVhpd21KSGw3eEI2UEhvRkViQjlwNlh4UQ?oc=5",
+      "fonte": "Plox",
+      "publicado_em": "2026-12-05T08:21:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -725,14 +714,14 @@
       ]
     },
     {
-      "titulo": "Motorista fica ferido em capotamento na PR-151 em Jaguariaíva - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBELXFMV0tIM045RjZyTVpjZTBLWVJXMExKdTczT09ST0cyQVkwUTltTkFwcGNxTUhmVmJVVGc3Tkp3V0ZOVEN6ZnpYTQ?oc=5",
+      "titulo": "Carro fica preso em guard-rail após acidente na BR-277 em Cascavel - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pVXIyTXFxQTNUczJoWmRRSmtfb3o3UFlNMzZtV1YzUzkxZW5UclJPeEN2SUFpdUg3OWlnWDZaTEJPNXFhUXZacGxsWQ?oc=5",
       "fonte": "Catve",
-      "publicado_em": "2026-12-05T04:25:04-03:00",
+      "publicado_em": "2026-12-05T02:49:08-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
       "eixos": [
-        "PR-151"
+        "BR-277"
       ]
     }
   ]
