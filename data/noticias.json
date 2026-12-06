@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-06T16:41:38.716030-03:00",
+  "atualizado_em": "2026-12-06T17:20:43.474518-03:00",
   "estatisticas": {
-    "critico": 25,
-    "alto": 12,
+    "critico": 27,
+    "alto": 13,
     "medio": 2,
-    "baixo": 14
+    "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Dois policiais ficam feridos em acidente na Bandeirantes - JORNAL DA REGIÃO",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWtvWDlXa0E1YVZMYmxpU0pCSEFjd3plQWoyQmNLc2M5bEV2Z0tQSWNfMFFMMmEyWHM4MmppaEZpWDVNeThuSkNYeUdHaFZUcjR4enE0OGVSSFdTNnJmSDd4bXkySm5JWGZ6d2lndlpoS1VfencxVWlkY0tIcnlXRGhVOVRrYngtQTNJX0VRSQ?oc=5",
+      "fonte": "JORNAL DA REGIÃO",
+      "publicado_em": "2026-12-06T17:13:37-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal mata idoso de 73 anos e deixa três crianças feridas na BR-476 - MZ Notícia",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1ZvWUo2Z2JqTGVMQnJmTE9iRDlMUnJmbFl6N0hsanV1NU51OWhoQnIxT2V5MllLSThWdEc2Sl9QdEE5Mi0yOFh1WFlWR0MzS0JVWHlVUzJhbTZvTjlqWDdNdUdYQ1B5TEtSR3RGZDlfNmViTXlzNTY5NWRCV1VfNWUtTGlDeHZzMkhqeXBER2owSFBRYzJnQzBQX3RVWXJtbFJxb0Jn?oc=5",
+      "fonte": "MZ Notícia",
+      "publicado_em": "2026-12-06T16:58:10-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-476"
+      ]
+    },
     {
       "titulo": "Vanderlei Aparecido Vieira é identificado como vítima fatal de acidente na BR-376 em Ortigueira - MZ Notícia",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeElHUzdhMHMtQlA3QW5hV2hPOXVVRk5BTnVvbkF1OVQxR1VuV296QVRXOFpfSlB5UHRiWFFIZmFxdHBkVlp6NWFZNGZLcUdrUm5vSC1mUUtGNFhIbzE0VnlMb1oyZ2g3UjdMcjl3aVJZcmF1MFJUMTVSR1hTanZtMmJGeWp4ZW5EUWk4VXB4WHVlaW5IRU94MC13QkxIZjJKNXR1VGF3R0lRa0ZxeEZtQWRBbk5wcHVVUGozOE5n?oc=5",
@@ -63,14 +85,14 @@
       ]
     },
     {
-      "titulo": "Dom Edson Oriolo recebe alta hospitalar após acidente na BR-116 em Miradouro - Portal Miradouro",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVTNLQ0ZwMHpYOV9qYWJQT1hYM3RfYmFjTXZ0d3BwbUJyWW9tdEpER0MxYWttNy12X2JETDZTWHFPd2JzYW9xUFFSWXhVZl9aUldsanV0cjRDbTl0VHhSWWtRbDJhVlhrVjNsREZwYmNiSG9HTUI2WW9OZUpQR2lqTkhhamtwUEt1WF9tUndONXk4eHFYZ0hrWVBvYU8zN3ZUVldZYWt3R05JM3cxWVFzcjVTajNMN2QyS3M2WDVzMHdlVW9Mcy0wSjJ5cmlBelliTF9v?oc=5",
-      "fonte": "Portal Miradouro",
-      "publicado_em": "2026-12-06T14:29:32-03:00",
+      "titulo": "Motorista perde a vida em grave acidente entre dois automóveis na BR-376 no Paraná - Portal Nova Santa Rosa",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLV95OEFJODhwNk9NTEJPdGFpRDlwOG1RazN2VEl3WVdEd2M0Y29SVWJTMXF0WWJqajN4bXZMMjF4ZUNQUmk0LVVrdF96TjhIanNSZGhGdnFhZkJPeFRoc3lvNk9aRGV6d0dGajV1enZ5dC1lekdIQmlydzg2LU9ZQ09sTmlwdHROSU9CV1pBalVXRE1yQnctLTN6eWU0MTNTVUhweFAwUWpJRVM2UU9oZXdRWVpsb3ZlUzJoR1RKVTQ0MzQ?oc=5",
+      "fonte": "Portal Nova Santa Rosa",
+      "publicado_em": "2026-12-06T14:17:00-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
-        "BR-116"
+        "BR-376"
       ]
     },
     {
@@ -93,6 +115,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Mulher é agredida pelo companheiro após tentativa de entrar em motel às margens da BR-381, em Ipatinga - vox97.com.br",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU2E3QTNJVDcyYzdhTEZ1TldadjVmbjZfMldTODBpSkJDa2RkSVNIXzVoajRENlU1LTIxejhUTk5naUM5bHB2RkVBX3lSXzM1S3BlTlJGc0FCZFZveFJIWWVNTVlNOU9xbV9COFdMNlZ1SlBBQXVlMWp0ZDdFQTZUUk1YMjZSREtaTHhZdUVzT3Jpb2VSNklQcU5XbzlsZGQ0b0FuZ0tDN0FxRjFLVmFsemRnRThLbHNGcVByVDJ4ZmVzTE1LMm00VS1aSTdkdHl6VXc?oc=5",
+      "fonte": "vox97.com.br",
+      "publicado_em": "2026-12-06T13:25:03-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -126,6 +159,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Tragédia na PR-151 tira a vida de dois atletas do futebol amador no interior do estado - Portal Nova Santa Rosa",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWRBWGx5RC1wOFczYU1ZbzdiWkZfTGpSMDRvMzA5RWxjNEt3MlFNWkltd3VNTW96emRtblVlTDdobjZOQmp0VENMRGJRdXQ3Ty1kR1dkaUgzMVl0MWFrMmM5ZjdYNFVWZFh1elJiamp2TmdHNmF5dmtTTzF5VkxNT0JScnRjaVZpNTVfUmhGWVBFNWNJY1NCZXpUcnl2MkFibkNPdEF4Y1ZqRC02dHpvSTJWOHNxRE5pbkM2V3JFZkZMSEtLOHBjUQ?oc=5",
+      "fonte": "Portal Nova Santa Rosa",
+      "publicado_em": "2026-12-06T12:09:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -272,6 +316,17 @@
       ]
     },
     {
+      "titulo": "Duas mulheres morrem após Pajero capotar e atravessar a SP 330 - São Carlos em Rede - São Carlos em Rede",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd0s0cVk4a3haNTNKaVU4MFBoNUo0czMxVVFLNnpzeklPN21hNnlWZVhVRXZ1TUk5TWRaOXZETzF5RE9SUk9nQVM0aGsyWnFmUWhuZnlPMTBvZWRCOTB0ZWxUdjA0NFE5ZWpONU9Nbld0N2hjUkZqSGlyajZLRzF6bmlkT2l2ckxkVkRBMXVBb3IyLXUwa2dFVEJB0gGfAUFVX3lxTE9hbnk4VWZXYjB6aFdTZHdxVS15Rnp1eEk3U2RSZ2xxTnVYVmo5Z0p4ZnJZUjZGZDEtdzhHeE0ydVc0MkRKX2FRQ3RPLVlKM1FvbTVocldFd0JWaDZKcnlQZm1kMWdmeWdLRjUtemdpYl9VSkRrZThSeldWOHYtQW1NN1BfTmx1T0thVXhqQlE0aktkTnB6NkFyeDdWZTRlZw?oc=5",
+      "fonte": "São Carlos em Rede",
+      "publicado_em": "2026-12-06T09:31:44-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
       "titulo": "Colisão entre carro e caminhonete deixa mulher ferida na BR-476, em São Mateus do Sul - Portal RDX",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQzJCS3pJQmg5Yk03aVNCOXJVa1ppSkZQYkoxcjJwYzVHbGVZczlDNldmNUR1UFFKZEZBZzZMLUhQQnlKWHFBd3JpcjJ6bnFzaDJLbi1HV0V3Nlh0QWpfXzkwWlVvckVzN1htcXJvSHlPMjdLdlJub1hlc2dRR0U0R1doZVBBSXdpRnY3R0dhQVUtdXR3NzRFQVFPdDYxZHhBZVJyWVdmMDY4NUF6ZW9uamdQOGM2dm94?oc=5",
       "fonte": "Portal RDX",
@@ -360,34 +415,12 @@
       ]
     },
     {
-      "titulo": "Mulher fica presa às ferragens após batida entre carro e caminhonete na BR-376, na região de Maringá; seis são socorridos - GMC Online",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObWZJTzFLY2ExcHkxXzdMOEZCN0QzSDJLdTFrWFkxNm1adjItSmEwNnFtUTV2V0VMQkMtdVlGcnJHZGhuS2N5eFBpNGdkVnBKdEJyZ09WWU5UXzE5bVg4VWhQTUhqSHhpVDI1RWNZeGhoNmJnaUttMGFDcENUaUF6QnVZYlJQaFZHNkdOdFVUVUtZcjZ2SUw3bzVoOFNOSUx0SjE0OUxHbUJIQ0lZMVYzSmxwV2xQTFdDcnozWk9TamlqRGw2Q2tGLXpKTlJkemhVRDBLME5DUkpfZzM0cjFaX3R4NnVtZWNMU3JqODVpc2RGVDTSAfgBQVVfeXFMTUpXYllPWUZVMFlWWl9Kc1NMY0dqY0FkWUJRZFdXTE5Ud29KNUpYN0RUdlhSVmRsWjVZWWQxRWFzRHp1VFlfUmVsWUlQNEtjNWM5b0syZ2xwWk5oclRIc2F3b01LM3pTYVlaR0hfUFJZOWNsVl9KcDNzdXI0N1c5R1pac0VQRUhKNjBoQmNnS1dxWVJiZU5sUUNpT19pUzE4SEpJZnJqYV9yOUItMjA3aHRoRjVtOXQtSThmc2FGRGYxZ1NqV0tFaUVXclpjTFVGcGlOc0pmbHIzaEYxb1d1Z0VUYkl2aGhQa0wxZDl4UE9UU3NLcHlxSmo?oc=5",
-      "fonte": "GMC Online",
-      "publicado_em": "2026-12-06T08:18:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "ACIDENTE COM TRÊS VEÍCULOS NA BR-116 - Silvan Alves",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzOFU2Y1V0VXQ1bGVyZDdDVnhBcEhvaHVQa3pfSWJsRlRNdnNGdFc4Vi1vM1gwd3djajlSeUhKSkRHWnVwSUR4MGRpbDZheUZObm5mcEZJRDNNTTFvOG5ONjc4amlYbl9lNWZNd3IyN1A0MUhWV1A4ag?oc=5",
       "fonte": "Silvan Alves",
       "publicado_em": "2026-12-06T08:07:32-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Pedestre morre atropelado próximo a passarela na BR-116, em Curitiba - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmNBbE5PR1I1VFVhNmdOeFlpYmtkR2twVWtTNFBVbXRfal81T3VRR0l0clFvYVBZdllzQTBQb3Zlai1lc215WW5TcWJVV3FPaFBiYXZjQW0wUHdGY1E3UzZCSE56UmtUX3lpQjJoZGVnMEYwUXJHQlRXdFcwZkJMS2tsemNlLWQ5eDVOTUpKY0NCaHpvRkNj?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-06T08:02:03-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -459,17 +492,6 @@
       ]
     },
     {
-      "titulo": "Carro sai da pista em trecho de reta da PR-151, capota no canteiro central e deixa dois mortos no Paraná - Canoinhas Online",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVkJVV3J2YnVuS1ZVZUwxT3h5MXFyMkRxRjhSZlF3ZVZfWS13OThMelU3Uk5jLWx4ZWYxZUtrRWJmR1lRam05Y0RVbnVvNWdnam5hdmlkeXhkeWFDUEhlLVBMOFRaaU1kQngycGRxUnBodkFFVjZhdjBLVVdsQURvUTJLMDV3bktmeUFWVENrbVQ0ZXpNOEhOMVFlOHY5MzYtb0MxbW1hN2lFOGdCN2VjUTBobDhYejNWb0xaSmMyZjdIR3ZUN2paUTBHcXFOQW50OXVhTW9hNFo4YmtQV0tkNw?oc=5",
-      "fonte": "Canoinhas Online",
-      "publicado_em": "2026-12-05T23:37:23-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Carreta tomba na BR-381 e provoca 6 quilômetros de congestionamento em Carmo da Cachoeira - Jornal de Lavras",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RbExqaklmclVXbUZjMXRxOVFLY0xPeDNRX3NINkNJUTlnSkt0SWxrVXFneGxSclE3MEp2ZzlQSlprNlhmcUZsQzZWdTh2aElTNDlXMXpURzVlZWtDZGVPR1V5bHRHbEtrN1VMMkswTWl0WjZya3o4?oc=5",
       "fonte": "Jornal de Lavras",
@@ -489,6 +511,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Pedestre morre após ser atropelado por carro na BR-116, no município de Barro - Agência Caririceara.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFN3VVU2b2ZYVUJHZFBKM183dnpqRWZwRzRCclNadWF2emlhUXVka0NEWW8xYjdHRHJxMXctLVJaa3dHMHVsNkdINzcwM2RPSnRPR215Q2FFX1loZGdBRXJLLU1JQnpkUlE1VDAzUW5LdzVLelhuT2h6NjdwRHBOdnFmZS03d3A5TW01TzJRR3prMmJ1R3dWTlNDNDNMSFZfNzFEMHdTd3pkUGYySEdoRlR3?oc=5",
+      "fonte": "Agência Caririceara.com",
+      "publicado_em": "2026-12-05T21:20:53-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -566,29 +599,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Carreta capota em trevo de acesso às rodovias BR-381 e BR-459 - onda poços",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYi1ONERTaFpTbXRzLVdJSnM3NGNyMFJUYUtGdjJBenp1ZUQxeHVrSkk2U0ZfTXlncnZEVE5ULTlYUlFYYWtUeGJXXzF6b2dvcjFsNktrMGJoa0hKRUQ5ZWFoSS03Y09jbEg3VTlucV9FWE0wdThla010NWUwZmMxRV9iQXVycFhubU9oemMxMzI?oc=5",
-      "fonte": "onda poços",
-      "publicado_em": "2026-12-05T17:10:28-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381",
-        "BR-459"
-      ]
-    },
-    {
-      "titulo": "Batida entre caminhões deixa três feridos na BR-153 - G1",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcll6TDdQVGV6TFdmNGFwTWlwbFl6UTNMSFlyTmtRUkZpQkJIRTk2anZMejlQb1dpcldSWHFoek41QnVxVFU1ZjNJSjlfVmdGRDFpQTNwaW9iQ2djZ25ZTU5ibGNjX1FvVlBVLWFreVJIYTU3NjdIeHV0THVXUWpIRzZvQnZaZDU2V1d0bDlrZDhnc0dveDBmS3pHOHlHSTFhaVNuZ3NUMWRsNU9uNUh5eG5talgzckRTZXl4TTVyQkhtazBsSG400gHWAUFVX3lxTFBHbm13alN2eXpQT05ybU9xWUtUVy16RUVPWXUwcDV0OUl0MFo1MEE0TURrelNQMHJzUi1VYlZfdkxCa2FZQjBHcFZNNk5FOHkxWlJOZGRSUWUwUnB6OGNTNE4zejBWZTNiRF9NbXFfVTN5RzQweVk3QmN2cjlKcm9tdW40eHFmek9JQ0VmT044aTdfRlJ2ZVdjWGdrX1ZPZFowR3dKWUdCZlNCdmN4bGJ0T2lpQjRFVERkZ1JveFNEak84RzF5aUVHekFGWTJtWGZzRHN5TWc?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-05T16:44:23-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
