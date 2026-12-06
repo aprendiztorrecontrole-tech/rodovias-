@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-06T12:38:50.223402-03:00",
+  "atualizado_em": "2026-12-06T12:49:53.894149-03:00",
   "estatisticas": {
     "critico": 24,
-    "alto": 17,
+    "alto": 16,
     "medio": 1,
-    "baixo": 17
+    "baixo": 15
   },
   "itens": [
     {
@@ -16,6 +16,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Tragédia na PR-151 tira a vida de dois atletas do futebol amador no interior do estado - Portal Nova Santa Rosa",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWRBWGx5RC1wOFczYU1ZbzdiWkZfTGpSMDRvMzA5RWxjNEt3MlFNWkltd3VNTW96emRtblVlTDdobjZOQmp0VENMRGJRdXQ3Ty1kR1dkaUgzMVl0MWFrMmM5ZjdYNFVWZFh1elJiamp2TmdHNmF5dmtTTzF5VkxNT0JScnRjaVZpNTVfUmhGWVBFNWNJY1NCZXpUcnl2MkFibkNPdEF4Y1ZqRC02dHpvSTJWOHNxRE5pbkM2V3JFZkZMSEtLOHBjUQ?oc=5",
+      "fonte": "Portal Nova Santa Rosa",
+      "publicado_em": "2026-12-06T12:09:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -129,17 +140,6 @@
       ]
     },
     {
-      "titulo": "Pedestre perde a vida após ser atingido por carro na BR-116 em Curitiba - XV Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUmtrMTVIT1Q3M0ZlTUI0UVNyVEZPamVPeEpCTzYteWtqOUhKWmlkYzFrZGtraHQxSFBYSWJ0VnJZdEMwd1F3ZThtNmVSUkNlVlQwZmlOZUtObFlfNkZ3VlpGS2JJdkRXODJVVWhabUQyRmZxQkE4RDV2cndBM0dhaVhWa09hNjdSOFlza0k4eUpZY1RYSDhLV0xsR1daZmc?oc=5",
-      "fonte": "XV Curitiba",
-      "publicado_em": "2026-12-06T09:35:40-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "VÍDEO: Pedestre morre após ser atropelado duas vezes na rodovia Anhanguera - THMais",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZGNrQ2gwazJicnp1SzVHZ0JlOFN6cm5aZHdqaWxDQkRIOWRLbDdwa0Q0NTRPcVVxRGZnNlQ5UU9fcW9vYTR5NEY2T3hjdDZZNjYzOHBZOWFfX3R2azRPc3MtNy1XSlJEbnAxNU5QLUhreFdZb1lYLTJSNmNuVW11d1lmYjItU2FMVG5jZ1BMTG5fOE5kWktaYi01aDlLc1AzTzQ0YjJUZjdVXzdJX3pfWjFBa3VXM21MeWpqYVBGN0VLWElUVUx1aTJMUVU?oc=5",
       "fonte": "THMais",
@@ -217,17 +217,6 @@
       ]
     },
     {
-      "titulo": "Familiares ganham indenização e pensão mensal em função de morte de motociclista em trecho em obras da BR-116 - Difusora",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYzBveC1JbWN6ZE95UURvdXp0UHhCSmhER3d4ZUpISnFpbmRhTHI1bnZ6bjc2UFloTnJpRFQ1YmFJcmZQR3NTU2xWZXhvWHlsSC0yWk5hU1dCb0FYQk82ZXJRbk0xSVNsMUVBSlVtWjVYXzV6VnFESEJiMW83ck91Z3NpY2ZzR1RqNmxHVUVmdHZsVHZUMVJXWlVXVkgxS3Y5YkZmOTROLW9hLU9oRzVxRVdVTmJEcmpweHp2QTlSUGEtRjk4Wkd3eGFCOGExYlZpbFhfSHJn?oc=5",
-      "fonte": "Difusora",
-      "publicado_em": "2026-12-06T08:42:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Idoso de 73 anos morre e quatro pessoas ficam feridas em acidente na BR-476; duas crianças estão em estado grave - Banda B",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdl9ONU5JVHlUOWN6bmkyU1hjN1BFV1laOGtmT1QwWTdNalBVdEV6RHE5UXNRX3dlSHVNbTlOdmwtOVhuWEFrZWZtdnFXRnhOazUzQ0VKSmpwT0V0TnczcDNiZUloNjhfaEczT3gxX1dTekpvMUtOdzNYemFidU12S2tsUDRqYWp4N2dLR2tKckdab1oyRDBzVkE1Ui1DODVsSWfSAacBQVVfeXFMUC1NTWd5d1BLQXdJQWR4TzZNaHR5c0h3d1FUX0EtTmtybnA5blZRZzhyQlptbzdjZk1pcWYzRzg4LUN1YnRDR2txQnNHTGNQWUJyaEdwNWFPbHN5VElEVExPVVYwUE85bFZNRXFCUlJfN0xZMWxCWk4zdFhlN2VIR0RGdHpOV3JKdG9Bb2VCYUZUZlp0QlRNRjFiMVdqcW0xU203bmhITWc?oc=5",
       "fonte": "Banda B",
@@ -236,17 +225,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Dois jogadores de futsal morrem após carro capotar na PR-151, em Carambeí - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnhEUU1RUzY5WHVvZ1Z2QjNvUlRrY3REWS0zSlA2QndwWXNDV2N4aDJscmt5UmxrUHp1cXpCM0V3RDhKTEcyOWJ5cEk5RkQ3TlZKZEZhM0Z3WUxLcHpYSmxkTnBxWTNHaDRSMmk1RlFfX015aTJEakhjT0ZocTFPUEtUYlRickRIOWNNcWY5WmljWkFpME9RVFRMQlNZQQ?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-06T08:17:54-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
@@ -349,6 +327,17 @@
       ]
     },
     {
+      "titulo": "Pedestre morre após ser atropelado por carro na BR-116, no município de Barro - Agência Caririceara.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFN3VVU2b2ZYVUJHZFBKM183dnpqRWZwRzRCclNadWF2emlhUXVka0NEWW8xYjdHRHJxMXctLVJaa3dHMHVsNkdINzcwM2RPSnRPR215Q2FFX1loZGdBRXJLLU1JQnpkUlE1VDAzUW5LdzVLelhuT2h6NjdwRHBOdnFmZS03d3A5TW01TzJRR3prMmJ1R3dWTlNDNDNMSFZfNzFEMHdTd3pkUGYySEdoRlR3?oc=5",
+      "fonte": "Agência Caririceara.com",
+      "publicado_em": "2026-12-05T21:20:53-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente entre oito veículos provoca bloqueio e fila na BR-376 em Tijucas do Sul - G1",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZmFkbDVpdUFhTEIweXBEcXIxYzB0ZGlxUVRydWt2bFFlNnVFSTNSVjhzRlRKX1YtQ2ZqNkxSekhxSjUwN3k0R2dETkFlbzh2R3k4WEZvX0ZUR01acncyUmVJenhycVhibzVrOG9jT3dwQ0xOSXMxbm02WVRyNVMtNUxVN0VqUUZvQXhIVGZGOUt3NGtEWFlpTXJSVzlvLUNGWkVzck0zRlg5TXZQcUZzRzlNNklGeUllTlFDX19LenRCTnZoQS04MnRiSFVIMExCTlNray0tbzl4cmN1TWNER19PVWt5TUVXTTVOONIB-wFBVV95cUxPanlwVzZlSlhGMmVoajJfNmRnTzVQZUJ2UTJVSnNzd3hYUnpNaFF3SDZPZjBaYjltRC1Zb2F2eHZnc0UzMFpRczNxbTluZU53TFQwOGg1d0gtT3ZmanFEVjQ4RHczaG9xQWI4Z0hsbHNlYmE3b2pTaHBjQXdFMDJFelZzNmo2MFYzdVRzUmV3VndGeVBvMGtfdW5yZ3JOWm5xbXJEd3NnSEpfRDhmV3RiemhaUHVsMWwtWWRQT2JuNTh3YnJiOXNwM3BnOUxjWUNydm05MVNCT3B6eENaQUhYTFY4TFdxOGttYUItQTBTcTM0dGtDZkZJX1dKNA?oc=5",
       "fonte": "G1",
@@ -360,17 +349,6 @@
       ]
     },
     {
-      "titulo": "Colisão entre três veículos deixa duas pessoas feridas na BR-116, em Caxias do Sul - Leouve",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHlsZGU2YzVnMWtrUUd1Rkd5TFRGdDFaMG10NnZOeWhENjZnNWdEMk9Qd3p1bEJNS1VGbVVMNWR4OEFXTVg4OFN0OU1yTUxyaVlUZmt3am1vMTlTRDZ6dXF2TE0taUVtUGtUbDFTLTNPekJoZnRaeWFseE5jVUYyS3BNT0RQMHZ4WUkyOXhEcHZ5am9zSGVvUDR5TFpoMlVTTlN5U1FaWDdOWEo4U05Pa0QzTlNQNFRhVERGSk1mZw?oc=5",
-      "fonte": "Leouve",
-      "publicado_em": "2026-12-05T20:03:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Duas mulheres morrem após grave capotamento na Rodovia Anhanguera em Araras, SP - Repórter Beto Ribeiro",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQal83OWVaNFAxWFdPMWNydV9CT202Wk1MUmNDMFVUSE12MnhSekExNGFuOXlMdVAydFFRa0pmU3A5UDZ6OU9IZmR0UzVYME9qS2FmdU9BWTE3eVpqbjNRQ2Z2b2JUTGxPYy1ka2drYWlldHlBZk1MNlpvQjUwWS1UMlJlTWFCdndYQzVzSzZ3OWVHV1hBeFVQM0RXSmZFVEJuTk5HMUxKckdqVVBBTDFEaUtrMHY?oc=5",
       "fonte": "Repórter Beto Ribeiro",
@@ -379,17 +357,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Maconha e arma são apreendidas após fuga na BR-376; dois foram presos - Band News FM Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2M2WXpaY3hJUWZTWW12TS15eXpfTlZCeFlaODc3Tlp0aEJscV9Ja1EwdVh6RXY1MGZ0bV9OVjlhZmM2R2VpSnhoZVB0ZnpJWEY1c3pkRFFkYkxkU0RtdXltNm9rN1VmeXdDcnZyeU80bk9sc1h0bVN5aFVycHktejZVU2RwVGs1ZTJ5SVptMmpMNWJuenNCMGZHYzBTbWpkS1E?oc=5",
-      "fonte": "Band News FM Curitiba",
-      "publicado_em": "2026-12-05T19:17:03-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -537,6 +504,17 @@
       ]
     },
     {
+      "titulo": "Carreta tomba e é destruída por incêndio na BR-116, em Santa Cecília | - O JANELÃO",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVXc1MXlhT2d1ZXZxNVlyTVRwUm5LOHpMR1M5ZkZCOHRzYTRNWGlraTd0bTctcFZYUTBDTFkxMDZ0Qk1jLTdBd09VbHk2QXh3LTBHNlA5V0NFYVE2eHptNkdmcU0tOFFWd3AzZU9TaW96cW1mV3dSRFFRcFBBa0h3M09yMGstZFF0VDM5NGJGS2JjVVBvOXVGV0hOMjM?oc=5",
+      "fonte": "O JANELÃO",
+      "publicado_em": "2026-12-05T15:22:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente com Mitsubishi Pajero deixa duas mulheres mortas na Anhanguera - Grupo Rio Claro, São Paulo",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTdBNk5DSE5jS0hMNjJwQkl2SkhNQXpGWFhhQ1BLcmFCOGkwQ1RmU1c0ZS1hbnhBbFVSRmdDa0pWWGJudWxRVHBvZ3dDdmRFRzdtYjQtWlZGVTNIMkRRcTVnR2o1aWx2UVAwOTNNM2NOTXY5SkV3N3ZlY1ZaMUQ2SEU3SHk1ZjhfZ280NVctTjVuOE5jM29DZWhvOWNxMzBrdlBTNGhSS2lHTWMxNU1PWkpLMFJSYUxK?oc=5",
       "fonte": "Grupo Rio Claro, São Paulo",
@@ -603,6 +581,17 @@
       ]
     },
     {
+      "titulo": "Engavetamento com oito veículos deixa caminhonete presa entre caminhões e trava a BR-376 no sentido SC - CLICSC",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaUo2OWNXbGxaZXgtZFd0eWVodXN4VU1adzdrQUd6LVVKUEU2RDdjR0VsSGtRMEw5TFVFMnhNdVhHb0ZvblQyWV9yOFFLdk55bEdVcDNNZDJOQW5Ob09mdEM5Qkxtd2x6c3dHcTFQajgzcG1qVG1Yc2ZCOFNkeW85NFlOWWNUa2ZTTkhaR2xOajNJdWVad1UtZm9n?oc=5",
+      "fonte": "CLICSC",
+      "publicado_em": "2026-12-05T13:11:22-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Acidente na PR-151 deixa dois mortos e dois feridos em Carambeí - Em PG é Assim",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcDVkZFR1RFpiZ0hXbk16NVFlbEFqWWpQemlsMFJkckxfMjRDM2w0MXdiOUZHZzMwSFczbFAtT1RrUlMtOEJxRnVzXzhJeGFwX3NDRXNCTXU2Z3ZETVFmdHd5TW1rMzNMRndjUTY2SmJlYVlBWnhhWjNLTHBRZG01YTNB?oc=5",
       "fonte": "Em PG é Assim",
@@ -633,28 +622,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Acidente envolvendo caminhões deixa feridos na BR-153 - G1",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc051WXBtdUlpLU5LbkkzOGtDOGF0VlhUdEN6UFI5VXpLNVQ1ZkJ3YXN4OXZCNVNVNWd2aHU2ZnJwZDhmNFprcTFCTjJQNUQtYXhkaG9JOE8zS3JDX2tLM3FfNkNiRmRLTGhLak9raUF0RkUza0w0em4yQTREUnZmMHF4MF90LTg3cU5PMVUwVUJpR2tucHZaTk9yaFBWb2tyMHJhRW9rcVJ2dEcz0gG7AUFVX3lxTE1SaTF2bWZ0eWRWbmRoUmJEQUk0Ukw3NzZGUzFsRUZUdHZGSWdLSzJncGRaYU91YVRsWUVRVGRVT2dETXhscjd5V0EtZDR3TldhX1R6eWxzNWxjWFQxMXktU25UaWE0VDVKQTlUWXprbjVKOGtZUDBIbk81SnY2Q29ZVXFQV3NoVWc0ekpUSXBKRTgzZWNiODJZVkl4VlpKT3VxZkpfQ1hCbjU4ZG92Mk5EcjFDVWZrb3ZBZlU?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-05T12:42:32-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Engavetamento com oito veículos deixa caminhonete presa entre dois caminhões na BR-376, sentido SC - Jornal Razão",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1FmTFZ5eWdJOHNaNlF3QXlmV3ZCZ3NGUEJGLTJpcFRyYmhBZDBjYXl3OHI2MjgySjFXbk9laTFIOW1mbW5DbUwwLWhoZVVOamJJZUdKNXEydkhabHF6Q2ZaYmFrZC1ONDM1SFdtcU1nZnIwdjFBRzNIdWNYQzJ6OEc4SU5YNkF3MG5iWlpqQWhWaXhyWjk4eTZFbVdXS3dYbGc?oc=5",
-      "fonte": "Jornal Razão",
-      "publicado_em": "2026-12-05T12:41:20-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
