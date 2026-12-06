@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-05T23:18:34.556213-03:00",
+  "atualizado_em": "2026-12-05T23:23:56.215142-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 25,
+    "critico": 24,
+    "alto": 26,
     "medio": 1,
     "baixo": 16
   },
@@ -515,17 +515,6 @@
       ]
     },
     {
-      "titulo": "PRF apreende cerca de mil caixas de tirzepatida escondidas em fundo falso de caminhonete na BR-277 - Portal 24 horas",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOHhOM0dhcWR5Qm9xVnR2bHNtRXNkNGdmVDdjSG9tclBmZk1TcTlvc2JDTVBBNjdxZ3Y2V01BN3ZXemdDb291UTdnM29rbmstcmltRU1yQk0wQnVFRC0tbG04NGF0azR0NDhpU05LTC1rci05RkNWbEdQVmQtVHYyWkhvSWNSNV9LTTZETjhadUhzaDFyNkZJaWpQWnVTZkpmZjZ2cFpaUEI4Y1V2bGNyeWZmdlE1UE1sb0VjdHlEZGlOaHpyTkhQcmxSSWhieHBmWDFFazdqblFVR1Fvb1dJajV0MEhWUFp5LTdYMHBobDgzRDVNcWc?oc=5",
-      "fonte": "Portal 24 horas",
-      "publicado_em": "2026-12-05T10:27:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Colisão entre dois carros deixa jovem gravemente ferido na BR-369, em Bandeirantes - Rádio Cabiuna FM",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNXRyY2R3WkpRczVIdjdvbDdha1lMaTY2N01TRXZWaEJXUjJvNE5TVGxQc0p3ckxfUmVBUlh0cE5DV1FwWnBLWHowYjBBNnFKZjhRZ3R4U0JPc3ZIYWRRbVBkZnVXLTlIa0hoYW8tUV9PNTRPbmxzRGNwamFUa2xYRlNNUXo4VmNiODd5WVZ2QldJUjlZTVNxMTlINUpBMzNxVmxNRzhkak9jNlJMc1RWMTB6RUNXWGFfSEVNRw?oc=5",
       "fonte": "Rádio Cabiuna FM",
@@ -566,6 +555,28 @@
       "publicado_em": "2026-12-05T10:05:35-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente entre ônibus na BR-153 deixa 17 pessoas ainda hospitalizadas, três delas na UTI - ClicRDC",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcEYxbWNoWk5fT1VjSXVvUWZkUDNsdWVuaEVmejhGMGR5aV9YUzVRRThLaVNtNHFrbXhxdWRVT0VHVGUzV3RCdWZhM1hnalV2Nms2Rk4tSkM1OWlvelBVWDRTWXpDOHh2NElBT1pnM2JHcmdWZEJKOWVFQnZSVUEyZGh6NDNMRFZsZER0V0RXTmpGMmtES1E3V3Q3Zy1kUVRPNzl3dFNzbExuRGx1cU1Bc2xDcDFQSktqMkVwOHRwaHRFdzcwcDdKOQ?oc=5",
+      "fonte": "ClicRDC",
+      "publicado_em": "2026-12-05T09:30:02-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "PRF flagra caminhoneiro com comprimidos de rebite na Via Dutra, em Porto Real - G1",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZmV2Z09mT3hFNWFKY2JsZEVVVXZQWWhSY0JKOF9VaTIxcTJvWUlSTnQtUEJDcWNlby1LY3gwME4wWWpMblJMZGxWVnVwTTE1Z29SbTQ5Y2pZbGxsWXh0RDNUUjRaTWh6OHVKTTVFM3ZFOTkzTDNCbkd3N2Z1Y3l0cTNsQXN0SlFSbFVsLU4xX1hRN2pvYUY1YXFfb1dDNGVvXzktdU9DNHFZX0JJSkpRNUVRVGZQaDBXY3hLcTcxX3pyUHJvTndoc2JRbjVnRTFxVkZScU5TTGV0N2JKbVpLclZR0gHwAUFVX3lxTFBDS2NaaGtHenlRVV8xMTVRanJEVGdZUldBVjZSOHlMc3BVSWRkbUwwcU9leWVFcEFnRkltVVgzcElDWXJqQlRKaTdiOWZVb1RPVXVUZm9NQWg4S1JoUDdrbHhUWnlLalB6aXBicHdPRVZ2c2FELVNDVjJCQUo1YzR0Q2dKc056QXlZWFZPZElWSzBJdTZNQlV4amFIN21jRFhWYl9kTGtTMUhUN2llVVh2eER5d2w0azYwMkRmNmNKZmM3VzFQTktKOUxKQ19yVENGczVZYm5rLTVjUS00VzVVcFZvM1MwV1doZnBZSEthOQ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-05T09:25:30-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-116"
       ]
@@ -711,6 +722,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motorista fica ferido em capotamento na PR-151 em Jaguariaíva - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBELXFMV0tIM045RjZyTVpjZTBLWVJXMExKdTczT09ST0cyQVkwUTltTkFwcGNxTUhmVmJVVGc3Tkp3V0ZOVEN6ZnpYTQ?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-05T04:25:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
