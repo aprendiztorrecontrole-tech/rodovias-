@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-06T05:38:04.936343-03:00",
+  "atualizado_em": "2026-12-06T05:40:08.372477-03:00",
   "estatisticas": {
-    "critico": 22,
-    "alto": 25,
+    "critico": 23,
+    "alto": 24,
     "medio": 2,
-    "baixo": 16
+    "baixo": 18
   },
   "itens": [
     {
@@ -74,12 +74,12 @@
       ]
     },
     {
-      "titulo": "Região: Grave acidente com carreta na BR-116 - Notícias VCA",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkstVXY0SGFtdXFBWTdZNmRzNlNVSlBRRmNMRUlGbUtXcTVZSXpORElSMXFNc2liM2lRRzJZdnhJeWRXM3FMZlgtRGgyTVFjR0pieExvbkFhY21vekl0TFB3UW5SUFNkbnNVWUtUZ3ZtWk5hNHJSTlJUWDBWUXRTOFpJcDBDMHprRU5FQQ?oc=5",
-      "fonte": "Notícias VCA",
-      "publicado_em": "2026-12-05T20:37:21-03:00",
+      "titulo": "Pedestre morre após ser atropelado por carro na BR-116, no município de Barro - Agência Caririceara.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFN3VVU2b2ZYVUJHZFBKM183dnpqRWZwRzRCclNadWF2emlhUXVka0NEWW8xYjdHRHJxMXctLVJaa3dHMHVsNkdINzcwM2RPSnRPR215Q2FFX1loZGdBRXJLLU1JQnpkUlE1VDAzUW5LdzVLelhuT2h6NjdwRHBOdnFmZS03d3A5TW01TzJRR3prMmJ1R3dWTlNDNDNMSFZfNzFEMHdTd3pkUGYySEdoRlR3?oc=5",
+      "fonte": "Agência Caririceara.com",
+      "publicado_em": "2026-12-05T21:20:53-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -96,17 +96,6 @@
       ]
     },
     {
-      "titulo": "Colisão entre três veículos deixa duas pessoas feridas na BR-116, em Caxias do Sul - Leouve",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHlsZGU2YzVnMWtrUUd1Rkd5TFRGdDFaMG10NnZOeWhENjZnNWdEMk9Qd3p1bEJNS1VGbVVMNWR4OEFXTVg4OFN0OU1yTUxyaVlUZmt3am1vMTlTRDZ6dXF2TE0taUVtUGtUbDFTLTNPekJoZnRaeWFseE5jVUYyS3BNT0RQMHZ4WUkyOXhEcHZ5am9zSGVvUDR5TFpoMlVTTlN5U1FaWDdOWEo4U05Pa0QzTlNQNFRhVERGSk1mZw?oc=5",
-      "fonte": "Leouve",
-      "publicado_em": "2026-12-05T20:03:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Duas mulheres morrem após grave capotamento na Rodovia Anhanguera em Araras, SP - Repórter Beto Ribeiro",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQal83OWVaNFAxWFdPMWNydV9CT202Wk1MUmNDMFVUSE12MnhSekExNGFuOXlMdVAydFFRa0pmU3A5UDZ6OU9IZmR0UzVYME9qS2FmdU9BWTE3eVpqbjNRQ2Z2b2JUTGxPYy1ka2drYWlldHlBZk1MNlpvQjUwWS1UMlJlTWFCdndYQzVzSzZ3OWVHV1hBeFVQM0RXSmZFVEJuTk5HMUxKckdqVVBBTDFEaUtrMHY?oc=5",
       "fonte": "Repórter Beto Ribeiro",
@@ -115,6 +104,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Maconha e arma são apreendidas após fuga na BR-376; dois foram presos - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2M2WXpaY3hJUWZTWW12TS15eXpfTlZCeFlaODc3Tlp0aEJscV9Ja1EwdVh6RXY1MGZ0bV9OVjlhZmM2R2VpSnhoZVB0ZnpJWEY1c3pkRFFkYkxkU0RtdXltNm9rN1VmeXdDcnZyeU80bk9sc1h0bVN5aFVycHktejZVU2RwVGs1ZTJ5SVptMmpMNWJuenNCMGZHYzBTbWpkS1E?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2026-12-05T19:17:03-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -218,6 +218,17 @@
       ]
     },
     {
+      "titulo": "Carreta tomba e é destruída por incêndio na BR-116, em Santa Cecília | - O JANELÃO",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVXc1MXlhT2d1ZXZxNVlyTVRwUm5LOHpMR1M5ZkZCOHRzYTRNWGlraTd0bTctcFZYUTBDTFkxMDZ0Qk1jLTdBd09VbHk2QXh3LTBHNlA5V0NFYVE2eHptNkdmcU0tOFFWd3AzZU9TaW96cW1mV3dSRFFRcFBBa0h3M09yMGstZFF0VDM5NGJGS2JjVVBvOXVGV0hOMjM?oc=5",
+      "fonte": "O JANELÃO",
+      "publicado_em": "2026-12-05T15:22:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente com Mitsubishi Pajero deixa duas mulheres mortas na Anhanguera - Grupo Rio Claro, São Paulo",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTdBNk5DSE5jS0hMNjJwQkl2SkhNQXpGWFhhQ1BLcmFCOGkwQ1RmU1c0ZS1hbnhBbFVSRmdDa0pWWGJudWxRVHBvZ3dDdmRFRzdtYjQtWlZGVTNIMkRRcTVnR2o1aWx2UVAwOTNNM2NOTXY5SkV3N3ZlY1ZaMUQ2SEU3SHk1ZjhfZ280NVctTjVuOE5jM29DZWhvOWNxMzBrdlBTNGhSS2lHTWMxNU1PWkpLMFJSYUxK?oc=5",
       "fonte": "Grupo Rio Claro, São Paulo",
@@ -270,6 +281,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Carreta tomba, provoca engavetamento e interdita BR-381, em BH - Por Dentro de Minas",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUM3Um1CellXOTl3RWg1N0xPdkZQYk1nR0M4cV93YUJZT3VWcTd0YllDVU95VUdqWGRJVTRnLVRwalMtZDlkeTlQUGJtNVRoTjZJZ211aW9KMVk1RGpleDBxbGRZMzluOTc1TmxWS1hMdXhLdDU4SndMekZpOXVONEZiU01qUFdQZ2hwcWFXTnRvdGFzUGhGU2NQZndPN210MWV5NFMyWW9EMmxNd0xGQ3JlSFZ2aDRs?oc=5",
+      "fonte": "Por Dentro de Minas",
+      "publicado_em": "2026-12-05T13:00:29-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -526,17 +548,6 @@
       ]
     },
     {
-      "titulo": "Jornalista da Band que sofreu acidente tem morte encefálica confirmada - Coluna Olavo Dutra",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGx2eUpxNEEzNlJ2RTJyRWo3cjhRbmhQYklJSDN6ZzAxRXdGMkpfYV9OR3pHb2dRdXlRYlVVMElDWnR3UEcwQlFFLW83NGVTUXJNaXgwWFJYRnljZnJDVlV2ckk3ZDV4MXdPWEtPSzR3bUVjd21wYVo5Y0dsN3NZUTkxT1RXdGFFQlloREtDSGJTTTJ1UFhsa2VvWE9yR19YUXdCM29MYUFNWWxQV1NPNXBWMUg?oc=5",
-      "fonte": "Coluna Olavo Dutra",
-      "publicado_em": "2026-12-05T10:50:25-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Familiares ganham indenização e pensão mensal em função de morte de motociclista em trecho em obras da BR-116 - Bom Dia Advogado",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWZZalJaaE10emVmbWM0aFpVNUxXd0VzWjJ1MkFuYmFMSUFYdnpOYXlxVlpqMXRpU2hyNHhfbU1PakItSlZNWnlBSl9GdzlFQzFsT3daZFhMUHJjajc5TXNrNE9UaTZoYVZJc2RsTE9NZXVYU0pZZVBsZFBCVmRDM25yTnNZMEYzRmcybDRTMURVbTVmdTJnV21LSFo2SG9ycndJMEFR?oc=5",
       "fonte": "Bom Dia Advogado",
@@ -667,6 +678,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-381 é liberada após acidente com cinco veículos que deixou um motorista morto em Ravena - Plox",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMDJYU3o1dlhuRk9ZdUFNX3UtOUk5NDBmRzVyN1dkY3hTZmxDbXNPemctbUpvbHpvMzkxVVMxS1dSSHhla0JCY3FuRW5Jckl3dHBCRlIwWVkzWTJ6bmRONEN1OGEwUUN6ZnRNTGFKSlJ4SDlhSVFGbGJXcDh4bG1lQVFtOUU2eFFsSVg5SmJCZVhHbVhpd21KSGw3eEI2UEhvRkViQjlwNlh4UQ?oc=5",
+      "fonte": "Plox",
+      "publicado_em": "2026-12-05T08:21:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
