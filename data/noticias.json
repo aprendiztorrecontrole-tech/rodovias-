@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-06T15:26:17.974185-03:00",
+  "atualizado_em": "2026-12-06T15:51:39.564956-03:00",
   "estatisticas": {
-    "critico": 24,
+    "critico": 25,
     "alto": 15,
-    "medio": 1,
-    "baixo": 16
+    "medio": 2,
+    "baixo": 14
   },
   "itens": [
     {
@@ -63,12 +63,34 @@
       ]
     },
     {
+      "titulo": "Com metade das passarelas prevista só para 2027, obras na BR-101/SE avançam a passos lentos - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSVBDd1kzVDRidGpiNnRXc2xDN2szdzE5ZVJJWG9ZTmR4M1EzaWswaHJqUGZxUVJsdXhOaHdHRG56eWZCUTdDMDlheEV6enQ4YXdqSTN0d3ZrMjRzZGRSQ0NQeEpaY1FwM2gtOXp2d1B4QXpVSlBsTmJCMy00Uk5VWFF6dG52dUhneUlNUXJOM0pYVE1HTUxjY1dETlNkWkd3Zm5LU0NLbkxwLWFyb1lMNjZXU1AxSVZsZ2xBMGdTSmQwRUppaUJoaQ?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-06T12:45:09-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "Motorista morre após colisão entre dois carros na BR-376, em Ortigueira - Rádio Paiquerê FM 98.9",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0RlSzlaZlBteGhQcmprZ01rVnNJX0Y1Y0pQdE5sM2pRSmtFbVVtaUtqUlJwWkNlU2Q5Z1d0UC13OU50bjNUVVJuQ3RhQTZXam5hR0hpWUVBazg4OU5hRk5vVjFrX0VLVXlFWlZrS2NteDMzd0sxVW95d3poQ256V0tXRmRNMEV2d0hBOFZHdUVnaXFnQmJoTkZWdjFBUQ?oc=5",
       "fonte": "Rádio Paiquerê FM 98.9",
       "publicado_em": "2026-12-06T12:29:00-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Mulher fica ferida em acidente entre carro e caminhonete na BR-376, entre Jandaia do Sul e Mandaguari - CGN",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNmV2M1NlMkRHVHlzQTMwX3FOQ3ZGTlo5dTVtdHQya2ZtWjFVMDFZUFFkV1Q0SzFVTHg3NDRheWtrbjBtellUX2ZGU0hzX2VsdG9FLXM5T3AzN18xSlVqTC1KTW9hbGdPLXYyZWQtNzhVTVp5S0xaZ2xaQ3c5T1FpMXlJY3VHMnJjdF94R2FzWGRLdVJibHItSEFmblhvT2RycFdEWkkwY3pyMk5DUXd3T21qdlVmQTVnekJBYk9meU1lZ2toU1pWMU1sZ2VJdUFU?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-06T12:20:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-376"
       ]
@@ -228,6 +250,17 @@
       ]
     },
     {
+      "titulo": "Pedestre perde a vida após ser atingido por carro na BR-116 em Curitiba - XV Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUmtrMTVIT1Q3M0ZlTUI0UVNyVEZPamVPeEpCTzYteWtqOUhKWmlkYzFrZGtraHQxSFBYSWJ0VnJZdEMwd1F3ZThtNmVSUkNlVlQwZmlOZUtObFlfNkZ3VlpGS2JJdkRXODJVVWhabUQyRmZxQkE4RDV2cndBM0dhaVhWa09hNjdSOFlza0k4eUpZY1RYSDhLV0xsR1daZmc?oc=5",
+      "fonte": "XV Curitiba",
+      "publicado_em": "2026-12-06T09:35:40-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "VÍDEO: Pedestre morre após ser atropelado duas vezes na rodovia Anhanguera - THMais",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZGNrQ2gwazJicnp1SzVHZ0JlOFN6cm5aZHdqaWxDQkRIOWRLbDdwa0Q0NTRPcVVxRGZnNlQ5UU9fcW9vYTR5NEY2T3hjdDZZNjYzOHBZOWFfX3R2azRPc3MtNy1XSlJEbnAxNU5QLUhreFdZb1lYLTJSNmNuVW11d1lmYjItU2FMVG5jZ1BMTG5fOE5kWktaYi01aDlLc1AzTzQ0YjJUZjdVXzdJX3pfWjFBa3VXM21MeWpqYVBGN0VLWElUVUx1aTJMUVU?oc=5",
       "fonte": "THMais",
@@ -357,6 +390,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Motorista de Fiat Elba morre em colisão entre dois carros na BR-376, no Paraná - Catve",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRGdUYmlBbFdWN2x6UjlIUkFaWVhGQlJNZzA0aTB1WTdOSndjWEtrTjQyWHZPQ2ZWSGVid0dIOVRzaXFFcmYxQjU5X2R3WjNnV20ydmlBME1XOFNQNlRjemxWcGZYT3hRRVZtazBaZ0hFRHJMcm5xSGFVMGZiZ3Z5U0xaNDdFTnNEbzg3RW1fSDJYREpkdWVKQXlSb0YxRVRfQllaUFJpZXFySFVqeU1DOHJB?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-06T07:37:09-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -503,17 +547,6 @@
       ]
     },
     {
-      "titulo": "PRF flagra caminhoneiro com Rebite na Dutra, em Porto Real - Tribuna Sul Fluminense",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXNGTk9UMXRocHdfUjdjbWRpa0IwSHNWZVUyNXpESWFUajVDVk5uYzN6UElPVmFZZmNFbFEyZW1NZlpIaVRKcUxFcFZqT042TjZQVS1kWjRYRmR0U2ZZY0NrbVJzSko0Yy1NbHpVaUNhaF9JdlM4TDVoeGIzRXBERjJtR0lsUll0SE9aNlJKbXQwSGd2MkhvdWktbzd2Ui1MeVpB?oc=5",
-      "fonte": "Tribuna Sul Fluminense",
-      "publicado_em": "2026-12-05T17:26:29-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Carreta capota em trevo de acesso às rodovias BR-381 e BR-459 - onda poços",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYi1ONERTaFpTbXRzLVdJSnM3NGNyMFJUYUtGdjJBenp1ZUQxeHVrSkk2U0ZfTXlncnZEVE5ULTlYUlFYYWtUeGJXXzF6b2dvcjFsNktrMGJoa0hKRUQ5ZWFoSS03Y09jbEg3VTlucV9FWE0wdThla010NWUwZmMxRV9iQXVycFhubU9oemMxMzI?oc=5",
       "fonte": "onda poços",
@@ -585,39 +618,6 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWDRnNV82azV5TkRmZGpYQUhUckhXaWNUQmdjTmQ4d2tqNVpMVWEzTzd2UGN5TGFyLTVvTjJmOTI3cXJET28tcUktQXVzOVhFb2x2aW5ZbHgydnd2NE8wLTcyQnZmUWxmSkNhOGlQenU4Y2JEanBuSWFsUWZ6dDZiaktHa1FSTzQzTlNTNm9UMVFCcURhY2FsUTd5d3FZQQ?oc=5",
       "fonte": "Guararema News",
       "publicado_em": "2026-12-05T16:00:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "PRF apreende mais de 320 kg de maconha e revólver após fuga na BR-376, em Palmeira - Rádio Ipiranga",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNendvWkpJTVRheEdyMDNNeGRyam94TGpJLTE1TXJEN3NXMnlvdXFyeV95eEFrdGhBVmV6X1lJeENUYWVqMThVM1B0b0ZIVnN5NlNkak9JeTZ2UHd6LWpRZFVsT1VnTWxXTEdYdThHVVA1bzZ6c2xFOUhWVGNYZ3IzZXViN1N6bmtqangtdy1GejE0WkhhNHVnVkVIbUJ4T1hEUXBDNEp2UFBGWnZhcHEzSWJaVkUwTC1LSndHWnd0OA?oc=5",
-      "fonte": "Rádio Ipiranga",
-      "publicado_em": "2026-12-05T15:47:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente envolvendo oito veículos é registrado na BR-376, em Tijucas do Sul - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORDZrLUhwTkpsQXIxUFRNSTRkTFdwLTFTSXliYS1XUnhHUFA2TzBoYW1vbU9kdGd3ZkRranRPRUY2TXp2SEdVY1lIQXNVU25MNTVqUGQxM0NkeTdGQVBYTWFxUHoyVGZPNnRXTlh5WG5PTkw2eUFOZnlXUUdsSXgwemxIMzVuNmFLR21uUGZoZXdvaHFlR2JQYnR5b240RTFzYUZsTGpBSV8zNXNhNVRyVVp4LV9BS284?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-05T15:30:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "BR-376 é liberada após engavetamento com oito veículos - Band News FM Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaVh6WFVUWkEybEJPZGdwZVRkUU1LM2FpYXNTMURaZkxnVG5TSU1sRGswT1I2Rm1zMDIxSlVBaHlVWktfLV9tNWktc1J2blk2SnVmVndLaU9wZkZ0aWU3MVlmUC10S0tlanl5b3lxR3hNUVlMWklsQkR1VGJzakVGM3pYZGYxdDJhdmJfdDh6cw?oc=5",
-      "fonte": "Band News FM Curitiba",
-      "publicado_em": "2026-12-05T15:26:34-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
