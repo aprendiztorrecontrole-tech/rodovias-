@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-06T15:15:09.405931-03:00",
+  "atualizado_em": "2026-12-06T15:20:41.086617-03:00",
   "estatisticas": {
     "critico": 24,
     "alto": 16,
     "medio": 2,
-    "baixo": 16
+    "baixo": 17
   },
   "itens": [
     {
@@ -286,7 +286,7 @@
       "titulo": "Colisão entre três veículos deixa duas pessoas feridas na BR-116, em Caxias do Sul - Rádio Caxias",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMldLdEhzanYxOGFGdi1MUzRKUGg3MWlxSVc1dGJVUGNkVlJIZ1Nfbm5DZVBaMGRENHdaZ2Q2R09LM1Y3SVpFcC0ya0l3Zm56SVFpeFZrRjVFd3N0MUhHcXdRX1ZkZEJGTE5QcG9xMzhIcXA4M3pMR0YxM3RiemNYQUtHVWhlZ2dhYVZNNG1qSzMzTjNzYlJaVTBWYllZMUgzSk92ZENWSE93TUJ3Nm1qdlI1aw?oc=5",
       "fonte": "Rádio Caxias",
-      "publicado_em": "2026-12-06T09:16:27-03:00",
+      "publicado_em": "2026-12-06T09:16:45-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -545,6 +545,17 @@
       "eixos": [
         "BR-381",
         "BR-459"
+      ]
+    },
+    {
+      "titulo": "Batida entre caminhões deixa três feridos na BR-153 - G1",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcll6TDdQVGV6TFdmNGFwTWlwbFl6UTNMSFlyTmtRUkZpQkJIRTk2anZMejlQb1dpcldSWHFoek41QnVxVFU1ZjNJSjlfVmdGRDFpQTNwaW9iQ2djZ25ZTU5ibGNjX1FvVlBVLWFreVJIYTU3NjdIeHV0THVXUWpIRzZvQnZaZDU2V1d0bDlrZDhnc0dveDBmS3pHOHlHSTFhaVNuZ3NUMWRsNU9uNUh5eG5talgzckRTZXl4TTVyQkhtazBsSG400gHWAUFVX3lxTFBHbm13alN2eXpQT05ybU9xWUtUVy16RUVPWXUwcDV0OUl0MFo1MEE0TURrelNQMHJzUi1VYlZfdkxCa2FZQjBHcFZNNk5FOHkxWlJOZGRSUWUwUnB6OGNTNE4zejBWZTNiRF9NbXFfVTN5RzQweVk3QmN2cjlKcm9tdW40eHFmek9JQ0VmT044aTdfRlJ2ZVdjWGdrX1ZPZFowR3dKWUdCZlNCdmN4bGJ0T2lpQjRFVERkZ1JveFNEak84RzF5aUVHekFGWTJtWGZzRHN5TWc?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-05T16:44:23-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
