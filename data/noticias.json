@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-06T17:25:51.202870-03:00",
+  "atualizado_em": "2026-12-06T17:32:19.153265-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 14,
+    "critico": 27,
+    "alto": 12,
     "medio": 2,
-    "baixo": 13
+    "baixo": 12
   },
   "itens": [
     {
@@ -107,12 +107,12 @@
       ]
     },
     {
-      "titulo": "Motorista perde a vida em grave acidente entre dois automóveis na BR-376 no Paraná - Portal Nova Santa Rosa",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLV95OEFJODhwNk9NTEJPdGFpRDlwOG1RazN2VEl3WVdEd2M0Y29SVWJTMXF0WWJqajN4bXZMMjF4ZUNQUmk0LVVrdF96TjhIanNSZGhGdnFhZkJPeFRoc3lvNk9aRGV6d0dGajV1enZ5dC1lekdIQmlydzg2LU9ZQ09sTmlwdHROSU9CV1pBalVXRE1yQnctLTN6eWU0MTNTVUhweFAwUWpJRVM2UU9oZXdRWVpsb3ZlUzJoR1RKVTQ0MzQ?oc=5",
-      "fonte": "Portal Nova Santa Rosa",
-      "publicado_em": "2026-12-06T14:17:00-03:00",
+      "titulo": "Motorista morre em colisão entre dois carros na BR-376 - PPNews",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRG1HeG42MTJMNWNTWTZGS2o1clNqMEZnWDN1NEJfQkpVdnlEbFRfWTdiaXA3SzUtcklxUkNoaGJfR3ROcF9xRjUyQ1F3dWhQQXZfYm5CRlFIcXAxWFNLbnFmN0dUMktyX0YwemlUMzg4WjZhVUNqVEp5djJ4cUJnOWJxbUUyUQ?oc=5",
+      "fonte": "PPNews",
+      "publicado_em": "2026-12-06T14:18:54-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
         "BR-376"
       ]
@@ -371,17 +371,6 @@
       ]
     },
     {
-      "titulo": "Duas mulheres ficam feridas em acidente na PR-151, em Sengés - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVGo3MlVldmpyVTRzcFA2YVppbGQyTVppNWFOS2NjcURHTldoYldUcEswVF9QZEM2azN2MXJGMld4bF9Bel9qenF4UjdWM3ctRzYyNmp3UGtfT2lta3NZZ0hZTTFJdU5pYVJ2bjBtRng0X0s2ZXZHZkpfWW5YdHJlaDVZVkdiTjZDTlNmOEd3?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-06T09:11:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "BR-277: Túnel de 4 km na Serra do Mar está em estudo - Diário do Sudoeste",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSWdQM3lHSEc0am5DV0NrT0lhV19PNENxS2YzQW4xZE1HMkQ5TUJQVG1JOVZGMG9lNFFraTRnbWJlSk9JWWdkQ2tybTNodHZCbEZHM1JubmVkd2lzOUpzYm9aY0xQc0dkVms4b2lxN3lQaDFFX0ZZT21JRFB5aUNnc2Y0RGdFZjF1Y3B4Sg?oc=5",
       "fonte": "Diário do Sudoeste",
@@ -448,6 +437,17 @@
       ]
     },
     {
+      "titulo": "Motorista de Fiat Elba morre em colisão entre dois carros na BR-376, no Paraná - Catve",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRGdUYmlBbFdWN2x6UjlIUkFaWVhGQlJNZzA0aTB1WTdOSndjWEtrTjQyWHZPQ2ZWSGVid0dIOVRzaXFFcmYxQjU5X2R3WjNnV20ydmlBME1XOFNQNlRjemxWcGZYT3hRRVZtazBaZ0hFRHJMcm5xSGFVMGZiZ3Z5U0xaNDdFTnNEbzg3RW1fSDJYREpkdWVKQXlSb0YxRVRfQllaUFJpZXFySFVqeU1DOHJB?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-06T07:37:09-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Duas mulheres morrem em acidente na SP-330 - São Carlos Agora",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnhpX0czUWVPclR0U1hWaXpFWVZWWkpHVGhmbjBHRU1fTmZJckFISTZ4MDdMdExUTWtaNkQ3djBRYUdxZnFoWmdWdW4wNUZuY1BXTENQTFJwTkJZbktpcU0yNUZGQXROOTJuUDNSLVdBak5YWXdmbXRxX2gtRnhrSzFOVkx0cUNwanV3bVdTY0ZpZWxPX05mYW9CdTNjNFNU?oc=5",
       "fonte": "São Carlos Agora",
@@ -486,6 +486,17 @@
       "fonte": "Marechal News",
       "publicado_em": "2026-12-06T05:08:50-03:00",
       "resumo": "Dois homens morrem após carro sair da pista e parar no canteiro",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Carro sai da pista em trecho de reta da PR-151, capota no canteiro central e deixa dois mortos no Paraná - Canoinhas Online",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVkJVV3J2YnVuS1ZVZUwxT3h5MXFyMkRxRjhSZlF3ZVZfWS13OThMelU3Uk5jLWx4ZWYxZUtrRWJmR1lRam05Y0RVbnVvNWdnam5hdmlkeXhkeWFDUEhlLVBMOFRaaU1kQngycGRxUnBodkFFVjZhdjBLVVdsQURvUTJLMDV3bktmeUFWVENrbVQ0ZXpNOEhOMVFlOHY5MzYtb0MxbW1hN2lFOGdCN2VjUTBobDhYejNWb0xaSmMyZjdIR3ZUN2paUTBHcXFOQW50OXVhTW9hNFo4YmtQV0tkNw?oc=5",
+      "fonte": "Canoinhas Online",
+      "publicado_em": "2026-12-05T23:37:23-03:00",
+      "resumo": "",
       "severidade": "critico",
       "eixos": [
         "PR-151"
@@ -555,17 +566,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "PRF flagra caminhoneiro com Rebite na Dutra, em Porto Real - Tribuna Sul Fluminense",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXNGTk9UMXRocHdfUjdjbWRpa0IwSHNWZVUyNXpESWFUajVDVk5uYzN6UElPVmFZZmNFbFEyZW1NZlpIaVRKcUxFcFZqT042TjZQVS1kWjRYRmR0U2ZZY0NrbVJzSko0Yy1NbHpVaUNhaF9JdlM4TDVoeGIzRXBERjJtR0lsUll0SE9aNlJKbXQwSGd2MkhvdWktbzd2Ui1MeVpB?oc=5",
-      "fonte": "Tribuna Sul Fluminense",
-      "publicado_em": "2026-12-05T18:27:13-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
