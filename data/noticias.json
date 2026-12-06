@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-05T22:48:00.538080-03:00",
+  "atualizado_em": "2026-12-05T23:18:34.556213-03:00",
   "estatisticas": {
     "critico": 23,
-    "alto": 24,
+    "alto": 25,
     "medio": 1,
     "baixo": 16
   },
   "itens": [
+    {
+      "titulo": "Grave acidente envolvendo três veículos é registrado na BR-116, próximo ao Parque de Exposições de Miradouro - Portal Miradouro",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeTk3Z2hHT2F2Umd0QnZWMGYyYXhJUEMyNVprb0Z2aC11eTd3dHZZaXVRemMtZkwwSzlVWHZTcVJvT2hXOHRBUVZ4Wkx3Wk5Obm0zd2xFVlJhNGJSdFhRRVhkaFU0ZXRPUG0yM0FrYmZzN2NVYnJjcmdBeEhaOGlJWDkyWGViN1RGVkY4X0pBaXpwQjAyMXh3RUhNVUF5Q09mOHBjZkt4X3VLRVBBS1g5WEtkRW9BV1ZCVE52dkV5aEhiWHpUSXJLVmZDTVFON3F5X05IaDRVenF2aktpU0I0RzhOemRKSWowLUtMTG5sVWY?oc=5",
+      "fonte": "Portal Miradouro",
+      "publicado_em": "2026-12-05T23:06:23-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Caminhão tomba e causa engavetamento na BR-381 em Belo Horizonte - Conexão 424",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa09RbDNUeVpORVdJV1VPWTdEX0JNWmdkQ0VpdG9vd2dtWDB5VmJTdDR6Ujc3OW5FN09EWWRxZ1l2SElJVTVUNDk2MWRCU2hmd3pfOTlYb2ttVkRsNVJFT2UtRDZlR1laZVNDMGstT0lMVm9rREhXb1JHWC03b2lQZ0tNTkg4NmxNNThOZWtFMWtPS0x2QlQxTzliLVBsbENPLTV2cWFhTW9rT1pyM2ZVQ25GZUc4NHctb1owMUNGR1IxdzBHYlRr?oc=5",
@@ -560,17 +571,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre ônibus na BR-153 deixa 17 pessoas ainda hospitalizadas, três delas na UTI - ClicRDC",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcEYxbWNoWk5fT1VjSXVvUWZkUDNsdWVuaEVmejhGMGR5aV9YUzVRRThLaVNtNHFrbXhxdWRVT0VHVGUzV3RCdWZhM1hnalV2Nms2Rk4tSkM1OWlvelBVWDRTWXpDOHh2NElBT1pnM2JHcmdWZEJKOWVFQnZSVUEyZGh6NDNMRFZsZER0V0RXTmpGMmtES1E3V3Q3Zy1kUVRPNzl3dFNzbExuRGx1cU1Bc2xDcDFQSktqMkVwOHRwaHRFdzcwcDdKOQ?oc=5",
-      "fonte": "ClicRDC",
-      "publicado_em": "2026-12-05T09:30:02-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "BR-277 é liberada após tombamento de carreta que deixou sete feridos no Paraná - tmc.com.br",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXRCdlM0QlVBOXE1c283bF9YYi1Fa2YtSllMaWF4LWhicm4weWV6QTh3V2U3T0Z0M1pWU0I5ZTBTSDJOZHMwejJJNG9UWVhrUUZmQmtGUFRIVVptZkhab1RrR2dnT3BqOUpURlRqYmhBRnBZYlNEbXV5MUt5dVN5aElTSUNXRlZ2SHBMN1NmN2QtYzIyanlZMDJLYUZlNVMxamFiQ0YtSDc?oc=5",
       "fonte": "tmc.com.br",
@@ -623,6 +623,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-381 é liberada após acidente com cinco veículos que deixou um motorista morto em Ravena - Plox",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMDJYU3o1dlhuRk9ZdUFNX3UtOUk5NDBmRzVyN1dkY3hTZmxDbXNPemctbUpvbHpvMzkxVVMxS1dSSHhla0JCY3FuRW5Jckl3dHBCRlIwWVkzWTJ6bmRONEN1OGEwUUN6ZnRNTGFKSlJ4SDlhSVFGbGJXcDh4bG1lQVFtOUU2eFFsSVg5SmJCZVhHbVhpd21KSGw3eEI2UEhvRkViQjlwNlh4UQ?oc=5",
+      "fonte": "Plox",
+      "publicado_em": "2026-12-05T08:21:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -703,14 +714,14 @@
       ]
     },
     {
-      "titulo": "Motorista fica ferido em capotamento na PR-151 em Jaguariaíva - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBELXFMV0tIM045RjZyTVpjZTBLWVJXMExKdTczT09ST0cyQVkwUTltTkFwcGNxTUhmVmJVVGc3Tkp3V0ZOVEN6ZnpYTQ?oc=5",
+      "titulo": "Carro fica preso em guard-rail após acidente na BR-277 em Cascavel - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pVXIyTXFxQTNUczJoWmRRSmtfb3o3UFlNMzZtV1YzUzkxZW5UclJPeEN2SUFpdUg3OWlnWDZaTEJPNXFhUXZacGxsWQ?oc=5",
       "fonte": "Catve",
-      "publicado_em": "2026-12-05T04:25:04-03:00",
+      "publicado_em": "2026-12-05T02:49:08-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
       "eixos": [
-        "PR-151"
+        "BR-277"
       ]
     }
   ]
