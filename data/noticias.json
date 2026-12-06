@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-06T05:00:43.724901-03:00",
+  "atualizado_em": "2026-12-06T05:05:55.207757-03:00",
   "estatisticas": {
     "critico": 24,
-    "alto": 24,
+    "alto": 25,
     "medio": 2,
     "baixo": 17
   },
@@ -63,12 +63,12 @@
       ]
     },
     {
-      "titulo": "Pedestre morre após ser atropelado por carro na BR-116, no município de Barro - Agência Caririceara.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFN3VVU2b2ZYVUJHZFBKM183dnpqRWZwRzRCclNadWF2emlhUXVka0NEWW8xYjdHRHJxMXctLVJaa3dHMHVsNkdINzcwM2RPSnRPR215Q2FFX1loZGdBRXJLLU1JQnpkUlE1VDAzUW5LdzVLelhuT2h6NjdwRHBOdnFmZS03d3A5TW01TzJRR3prMmJ1R3dWTlNDNDNMSFZfNzFEMHdTd3pkUGYySEdoRlR3?oc=5",
-      "fonte": "Agência Caririceara.com",
-      "publicado_em": "2026-12-05T21:20:53-03:00",
+      "titulo": "Região: Grave acidente com carreta na BR-116 - Notícias VCA",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkstVXY0SGFtdXFBWTdZNmRzNlNVSlBRRmNMRUlGbUtXcTVZSXpORElSMXFNc2liM2lRRzJZdnhJeWRXM3FMZlgtRGgyTVFjR0pieExvbkFhY21vekl0TFB3UW5SUFNkbnNVWUtUZ3ZtWk5hNHJSTlJUWDBWUXRTOFpJcDBDMHprRU5FQQ?oc=5",
+      "fonte": "Notícias VCA",
+      "publicado_em": "2026-12-05T20:37:21-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -82,6 +82,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Colisão entre três veículos deixa duas pessoas feridas na BR-116, em Caxias do Sul - Leouve",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHlsZGU2YzVnMWtrUUd1Rkd5TFRGdDFaMG10NnZOeWhENjZnNWdEMk9Qd3p1bEJNS1VGbVVMNWR4OEFXTVg4OFN0OU1yTUxyaVlUZmt3am1vMTlTRDZ6dXF2TE0taUVtUGtUbDFTLTNPekJoZnRaeWFseE5jVUYyS3BNT0RQMHZ4WUkyOXhEcHZ5am9zSGVvUDR5TFpoMlVTTlN5U1FaWDdOWEo4U05Pa0QzTlNQNFRhVERGSk1mZw?oc=5",
+      "fonte": "Leouve",
+      "publicado_em": "2026-12-05T20:03:59-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -207,17 +218,6 @@
       ]
     },
     {
-      "titulo": "Carreta tomba e é destruída por incêndio na BR-116, em Santa Cecília | - O JANELÃO",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVXc1MXlhT2d1ZXZxNVlyTVRwUm5LOHpMR1M5ZkZCOHRzYTRNWGlraTd0bTctcFZYUTBDTFkxMDZ0Qk1jLTdBd09VbHk2QXh3LTBHNlA5V0NFYVE2eHptNkdmcU0tOFFWd3AzZU9TaW96cW1mV3dSRFFRcFBBa0h3M09yMGstZFF0VDM5NGJGS2JjVVBvOXVGV0hOMjM?oc=5",
-      "fonte": "O JANELÃO",
-      "publicado_em": "2026-12-05T15:22:41-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente com Mitsubishi Pajero deixa duas mulheres mortas na Anhanguera - Grupo Rio Claro, São Paulo",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTdBNk5DSE5jS0hMNjJwQkl2SkhNQXpGWFhhQ1BLcmFCOGkwQ1RmU1c0ZS1hbnhBbFVSRmdDa0pWWGJudWxRVHBvZ3dDdmRFRzdtYjQtWlZGVTNIMkRRcTVnR2o1aWx2UVAwOTNNM2NOTXY5SkV3N3ZlY1ZaMUQ2SEU3SHk1ZjhfZ280NVctTjVuOE5jM29DZWhvOWNxMzBrdlBTNGhSS2lHTWMxNU1PWkpLMFJSYUxK?oc=5",
       "fonte": "Grupo Rio Claro, São Paulo",
@@ -273,17 +273,6 @@
       ]
     },
     {
-      "titulo": "Carreta tomba, provoca engavetamento e interdita BR-381, em BH - Por Dentro de Minas",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUM3Um1CellXOTl3RWg1N0xPdkZQYk1nR0M4cV93YUJZT3VWcTd0YllDVU95VUdqWGRJVTRnLVRwalMtZDlkeTlQUGJtNVRoTjZJZ211aW9KMVk1RGpleDBxbGRZMzluOTc1TmxWS1hMdXhLdDU4SndMekZpOXVONEZiU01qUFdQZ2hwcWFXTnRvdGFzUGhGU2NQZndPN210MWV5NFMyWW9EMmxNd0xGQ3JlSFZ2aDRs?oc=5",
-      "fonte": "Por Dentro de Minas",
-      "publicado_em": "2026-12-05T13:00:29-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Acidente entre caminhões deixa feridos e provoca congestionamento na BR-153 - G1",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTUNvVklHTjIzLWMxdXlRMDhIaWw2dl9SRGNDQVJqYlVQdDhVSkF6NUdLTG02Y1dGN3hIZTRaVHhFbmNjdnE2bERZYWg5cVZRdDBwMkZsQWxJTWo4S0sydXNYbG9sV3dDX2lGSHZmQzcxU1JYM01TYndOWWpVeklGTnNnUjIxWVFIODFVWk5fWUJxVHdVb1pzOHVwYkZ1bUhlRFZsRlFiaUtTV2NEMVg5S3RUbjFoVzZGVUpVRV8ySFA3UWNYa05uZDBUNXdzenfSAd4BQVVfeXFMUDhrc1RJZEl6LXp4S2VMMXRuOTNScFVsNW9qdlNfelotRTdHeXFoeGRqYXVCWkZrTmd0ek1xQ09ZUnFYVGpKSHZsMnQ4TnhXQ0RHbGpUS1BwVGxuc3pDZGpyeDBDZmdBU3ZycHRTM3lud3NLenVxYUpCTllfcm1aRzV1TzBaZWRiQ0k0REdiN2c2eGxiU0V3VFdkc1dTbjl1TkIyVl9GNy1pWEc3WWhlVEdpM0NWaDRkc1ZVNkN2dVBXYzVGU05CRkNBaDFMNHVzUHA0X2o1b1hXUjRyY2h3?oc=5",
       "fonte": "G1",
@@ -314,6 +303,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Siena com quatro pessoas capota na PR-151, duas morrem - D'Ponta News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXNDVDcwN09QdnhWY1BYUGs2VHhLTVNEUVZnTlpyaFUySmEydjZVTXBMQ0JmdlozVDhuOHJYYTdhOFZyS2x5SGtqd0NrVk1HVTIxQmVSYklfVnpySmYwdmwtYUFZZmE4SXRBVllMRGhCRy1YeFY5VVA2SzJXQlZHdUlINFpsSnZuLThUV1NQOTJ3TFVZMjhFa1B3?oc=5",
+      "fonte": "D'Ponta News",
+      "publicado_em": "2026-12-05T12:37:27-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
