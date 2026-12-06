@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-06T14:40:11.305333-03:00",
+  "atualizado_em": "2026-12-06T14:40:46.691148-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -126,24 +126,6 @@
       "chuva_prevista_mm": 0.8,
       "vento_max": 17.3,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
-    },
-    {
-      "cidade": "Quitandinha",
-      "uf": "PR",
-      "temp": 21.2,
-      "sensacao": 20.8,
-      "umidade": 71,
-      "chuva_mm": 0.0,
-      "vento_kmh": 15.5,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 21.9,
-      "min": 13.7,
-      "prob_chuva": 63,
-      "chuva_prevista_mm": 0.8,
-      "vento_max": 17.4,
-      "alerta": null
     },
     {
       "cidade": "Irati",
