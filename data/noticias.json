@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-06T14:56:06.550955-03:00",
+  "atualizado_em": "2026-12-06T15:15:09.405931-03:00",
   "estatisticas": {
-    "critico": 25,
-    "alto": 15,
+    "critico": 24,
+    "alto": 16,
     "medio": 2,
-    "baixo": 15
+    "baixo": 16
   },
   "itens": [
+    {
+      "titulo": "Caminhão tomba perto de ponte na BR-101 e motorista é socorrido em Alagoas - Alagoas 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTS1fc25tQmZmU3N5OFJiMjV6c2lrZGhzdTRQbmtvbFRWT0dGRHBKODQzbFJMTmh2MkxEQTR5R3R0NXg5Z1FWWFQ0QVZSNU13bkJQZnNZNGpBbnRnVGJrMmEtcFJudTFVWHc4TmhSY0FIT0ZOUHdQRG1Fck5XZGQ0VG8zSU9SdkZ4LWlTZjFzNXZUUDBUZUxRQnFxWmhXTlVkUi1Fam1tVTZuS0VEeWtRcUQwRXZwYmVE0gG-AUFVX3lxTE45UWZfZS1lbjZ6S3gtVkppUnF1b19mbmRaREFIQS1mN25USzBrMnJwYUNQdDNINzRJMXFRYVFoWV81Nm5vcUU1QmFYX3BVQ2lUX2hoNDJYS3h5bjJBako4UjhreXNBV1BlRGNReEVXTmF5ckRUMHllV2N0ZDZSZjZYdkpPVDNHaTNEREQ4dkU3S0xWSWdrZEhrVE5MRGF5VjhieERneHlRZlBMNGxnVUE4cGtYSjlfc2VjQTdwZUE?oc=5",
+      "fonte": "Alagoas 24 Horas",
+      "publicado_em": "2026-12-06T14:46:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-101"
+      ]
+    },
     {
       "titulo": "Motorista fica ferida após carro sair da pista na PR-151 em Carambeí - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWDA5WHZ5VW1zaGtUR2ZQY3BCV1UzRDJSczg3VDM0YXFENl95S19RWEdLdnpiZm85bkxSZHpOVnNjczZhSkE1T0FfMmlMWW5VOXQ1eVFMdlVxNk0tcjQtRHBCbS1zSGxLbVpUVktXaGVzTlZxejBCYTNqX243ejlsQ3N6R2hMalNxUWY3VlY1c2xkWDE4VlFLQTJn?oc=5",
@@ -93,6 +104,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "PRF registra acidente de trânsito com óbito na BR-376, em Ortigueira - Jornal Repórter do Vale",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGREN1BNeTQzcFMzdU5QdVE3aU1yci1hSkprZGtmTV9aRExYcjM0Y1VULWFuRm5GT0hHcjVDejlDMDZPeE9tVVFWdDE1aXdwV1hOWVVlcVcwQ1hDN0s3ZHhkQW44S0lHYUpaWjZ5OWtQRzdqOUxGOVl0cm5rR3BqSDRxWC1iZ0ktN2MzZFc2WXFTQkNpQ3duaGlfX0prMkt4OF9j?oc=5",
+      "fonte": "Jornal Repórter do Vale",
+      "publicado_em": "2026-12-06T12:05:47-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -217,21 +239,21 @@
       ]
     },
     {
+      "titulo": "Pedestre perde a vida após ser atingido por carro na BR-116 em Curitiba - XV Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUmtrMTVIT1Q3M0ZlTUI0UVNyVEZPamVPeEpCTzYteWtqOUhKWmlkYzFrZGtraHQxSFBYSWJ0VnJZdEMwd1F3ZThtNmVSUkNlVlQwZmlOZUtObFlfNkZ3VlpGS2JJdkRXODJVVWhabUQyRmZxQkE4RDV2cndBM0dhaVhWa09hNjdSOFlza0k4eUpZY1RYSDhLV0xsR1daZmc?oc=5",
+      "fonte": "XV Curitiba",
+      "publicado_em": "2026-12-06T09:35:40-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "VÍDEO: Pedestre morre após ser atropelado duas vezes na rodovia Anhanguera - THMais",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZGNrQ2gwazJicnp1SzVHZ0JlOFN6cm5aZHdqaWxDQkRIOWRLbDdwa0Q0NTRPcVVxRGZnNlQ5UU9fcW9vYTR5NEY2T3hjdDZZNjYzOHBZOWFfX3R2azRPc3MtNy1XSlJEbnAxNU5QLUhreFdZb1lYLTJSNmNuVW11d1lmYjItU2FMVG5jZ1BMTG5fOE5kWktaYi01aDlLc1AzTzQ0YjJUZjdVXzdJX3pfWjFBa3VXM21MeWpqYVBGN0VLWElUVUx1aTJMUVU?oc=5",
       "fonte": "THMais",
       "publicado_em": "2026-12-06T09:32:42-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Duas mulheres morrem após Pajero capotar e atravessar a SP 330 - São Carlos em Rede - São Carlos em Rede",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd0s0cVk4a3haNTNKaVU4MFBoNUo0czMxVVFLNnpzeklPN21hNnlWZVhVRXZ1TUk5TWRaOXZETzF5RE9SUk9nQVM0aGsyWnFmUWhuZnlPMTBvZWRCOTB0ZWxUdjA0NFE5ZWpONU9Nbld0N2hjUkZqSGlyajZLRzF6bmlkT2l2ckxkVkRBMXVBb3IyLXUwa2dFVEJB0gGfAUFVX3lxTE9hbnk4VWZXYjB6aFdTZHdxVS15Rnp1eEk3U2RSZ2xxTnVYVmo5Z0p4ZnJZUjZGZDEtdzhHeE0ydVc0MkRKX2FRQ3RPLVlKM1FvbTVocldFd0JWaDZKcnlQZm1kMWdmeWdLRjUtemdpYl9VSkRrZThSeldWOHYtQW1NN1BfTmx1T0thVXhqQlE0aktkTnB6NkFyeDdWZTRlZw?oc=5",
-      "fonte": "São Carlos em Rede",
-      "publicado_em": "2026-12-06T09:31:44-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -357,17 +379,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motorista de Fiat Elba morre em colisão entre dois carros na BR-376, no Paraná - Catve",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRGdUYmlBbFdWN2x6UjlIUkFaWVhGQlJNZzA0aTB1WTdOSndjWEtrTjQyWHZPQ2ZWSGVid0dIOVRzaXFFcmYxQjU5X2R3WjNnV20ydmlBME1XOFNQNlRjemxWcGZYT3hRRVZtazBaZ0hFRHJMcm5xSGFVMGZiZ3Z5U0xaNDdFTnNEbzg3RW1fSDJYREpkdWVKQXlSb0YxRVRfQllaUFJpZXFySFVqeU1DOHJB?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-06T07:37:09-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
