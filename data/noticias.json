@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-06T01:43:13.294805-03:00",
+  "atualizado_em": "2026-12-06T02:29:11.698571-03:00",
   "estatisticas": {
     "critico": 24,
     "alto": 24,
-    "medio": 1,
-    "baixo": 16
+    "medio": 2,
+    "baixo": 17
   },
   "itens": [
     {
@@ -16,6 +16,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Carreta tomba na BR-381 e provoca 6 quilômetros de congestionamento em Carmo da Cachoeira - Jornal de Lavras",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RbExqaklmclVXbUZjMXRxOVFLY0xPeDNRX3NINkNJUTlnSkt0SWxrVXFneGxSclE3MEp2ZzlQSlprNlhmcUZsQzZWdTh2aElTNDlXMXpURzVlZWtDZGVPR1V5bHRHbEtrN1VMMkswTWl0WjZya3o4?oc=5",
+      "fonte": "Jornal de Lavras",
+      "publicado_em": "2026-12-05T23:30:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -93,6 +104,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Maconha e arma são apreendidas após fuga na BR-376; dois foram presos - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2M2WXpaY3hJUWZTWW12TS15eXpfTlZCeFlaODc3Tlp0aEJscV9Ja1EwdVh6RXY1MGZ0bV9OVjlhZmM2R2VpSnhoZVB0ZnpJWEY1c3pkRFFkYkxkU0RtdXltNm9rN1VmeXdDcnZyeU80bk9sc1h0bVN5aFVycHktejZVU2RwVGs1ZTJ5SVptMmpMNWJuenNCMGZHYzBTbWpkS1E?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2026-12-05T19:17:03-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
