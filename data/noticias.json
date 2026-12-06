@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-06T20:38:05.532807-03:00",
+  "atualizado_em": "2026-12-06T20:38:47.915346-03:00",
   "estatisticas": {
     "critico": 28,
-    "alto": 13,
+    "alto": 12,
     "medio": 3,
     "baixo": 9
   },
   "itens": [
+    {
+      "titulo": "Quem eram os dois homens que morreram em acidente na PR-151 - PPNews",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUzlqWEhJYjFpNGZTc0VmbDJnTXNMc3VlMTlhNE1wcVNObEtDRXUyQnZwYmpNX0pPV0dmNENQTDhIYmxoMjg3Z0tyOWpmd2h4N3lLV2dFSDdHYjFfT3hoTU82NjRuaTJHTWZXYmt1LUpwVUpqY1VtemVBUTNZOVNPUlN6ZldsSkNKVkp1dg?oc=5",
+      "fonte": "PPNews",
+      "publicado_em": "2026-12-06T19:56:02-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
     {
       "titulo": "Acidente na BR-376 deixa nove vítimas no Paraná - Plantão Maringá",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOenVMSUJaZDFzbm50VUtjUHdlcjdQdFN6LTVRMDNTMUY5UWRTQWY1Q3VUcFFtQWtHSWxLQkdQQlJIdTFRQndFVzFkVUVPSUZpM3k4Vld1QTRZOE1yQlkxem5zU3FSbm0xVHJXeUx1RXNzV1lxRWtDSHh3N0t0MDlKSG82WENXSTNiNmdLZlB4WEF2cEFqZ2E2MUVlU244TTk1SFdnRkNNaHVzc3MxQ0ZNMzIxSGFYUzNoSUUwWUhiOTdTSU9fcXVaUkFSM1RRMHhOTkE?oc=5",
@@ -49,17 +60,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-116 em Santa Bárbara - Voz da Bahia",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTUFCMkJvSkJXYjNnZldnamJQdzNhSldvWFEwR3J5NzFsYXdnMUplQzFTS252ZlF3Ri1DMDN0RjE0eDJKYVM0WEVrYzd1VmVWRExPS2wtWldzSXVDOXFmU24wRVdNNms2SVozd1R4OFZzc0xfbmQyb21tZF9zbVpjOW9KWm1LcWpxbWVrbDlTS0xaX2NTV0dTQVM4RE1OMm4xZFlqbVpiNTZlcEl0ak5BY1ctcmstZw?oc=5",
-      "fonte": "Voz da Bahia",
-      "publicado_em": "2026-12-06T17:18:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -393,17 +393,6 @@
       ]
     },
     {
-      "titulo": "Duas mulheres morrem após Pajero capotar e atravessar a SP 330 - São Carlos em Rede - São Carlos em Rede",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd0s0cVk4a3haNTNKaVU4MFBoNUo0czMxVVFLNnpzeklPN21hNnlWZVhVRXZ1TUk5TWRaOXZETzF5RE9SUk9nQVM0aGsyWnFmUWhuZnlPMTBvZWRCOTB0ZWxUdjA0NFE5ZWpONU9Nbld0N2hjUkZqSGlyajZLRzF6bmlkT2l2ckxkVkRBMXVBb3IyLXUwa2dFVEJB0gGfAUFVX3lxTE9hbnk4VWZXYjB6aFdTZHdxVS15Rnp1eEk3U2RSZ2xxTnVYVmo5Z0p4ZnJZUjZGZDEtdzhHeE0ydVc0MkRKX2FRQ3RPLVlKM1FvbTVocldFd0JWaDZKcnlQZm1kMWdmeWdLRjUtemdpYl9VSkRrZThSeldWOHYtQW1NN1BfTmx1T0thVXhqQlE0aktkTnB6NkFyeDdWZTRlZw?oc=5",
-      "fonte": "São Carlos em Rede",
-      "publicado_em": "2026-12-06T09:31:44-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
       "titulo": "Colisão entre carro e caminhonete deixa mulher ferida na BR-476, em São Mateus do Sul - Portal RDX",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQzJCS3pJQmg5Yk03aVNCOXJVa1ppSkZQYkoxcjJwYzVHbGVZczlDNldmNUR1UFFKZEZBZzZMLUhQQnlKWHFBd3JpcjJ6bnFzaDJLbi1HV0V3Nlh0QWpfXzkwWlVvckVzN1htcXJvSHlPMjdLdlJub1hlc2dRR0U0R1doZVBBSXdpRnY3R0dhQVUtdXR3NzRFQVFPdDYxZHhBZVJyWVdmMDY4NUF6ZW9uamdQOGM2dm94?oc=5",
       "fonte": "Portal RDX",
@@ -558,17 +547,6 @@
       ]
     },
     {
-      "titulo": "Carro sai da pista em trecho de reta da PR-151, capota no canteiro central e deixa dois mortos no Paraná - Canoinhas Online",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVkJVV3J2YnVuS1ZVZUwxT3h5MXFyMkRxRjhSZlF3ZVZfWS13OThMelU3Uk5jLWx4ZWYxZUtrRWJmR1lRam05Y0RVbnVvNWdnam5hdmlkeXhkeWFDUEhlLVBMOFRaaU1kQngycGRxUnBodkFFVjZhdjBLVVdsQURvUTJLMDV3bktmeUFWVENrbVQ0ZXpNOEhOMVFlOHY5MzYtb0MxbW1hN2lFOGdCN2VjUTBobDhYejNWb0xaSmMyZjdIR3ZUN2paUTBHcXFOQW50OXVhTW9hNFo4YmtQV0tkNw?oc=5",
-      "fonte": "Canoinhas Online",
-      "publicado_em": "2026-12-05T23:37:23-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Carreta tomba na BR-381 e provoca 6 quilômetros de congestionamento em Carmo da Cachoeira - Jornal de Lavras",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RbExqaklmclVXbUZjMXRxOVFLY0xPeDNRX3NINkNJUTlnSkt0SWxrVXFneGxSclE3MEp2ZzlQSlprNlhmcUZsQzZWdTh2aElTNDlXMXpURzVlZWtDZGVPR1V5bHRHbEtrN1VMMkswTWl0WjZya3o4?oc=5",
       "fonte": "Jornal de Lavras",
@@ -588,6 +566,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Pedestre morre após ser atropelado por carro na BR-116, no município de Barro - Agência Caririceara.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFN3VVU2b2ZYVUJHZFBKM183dnpqRWZwRzRCclNadWF2emlhUXVka0NEWW8xYjdHRHJxMXctLVJaa3dHMHVsNkdINzcwM2RPSnRPR215Q2FFX1loZGdBRXJLLU1JQnpkUlE1VDAzUW5LdzVLelhuT2h6NjdwRHBOdnFmZS03d3A5TW01TzJRR3prMmJ1R3dWTlNDNDNMSFZfNzFEMHdTd3pkUGYySEdoRlR3?oc=5",
+      "fonte": "Agência Caririceara.com",
+      "publicado_em": "2026-12-05T21:20:53-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     }
   ]
