@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-06T13:37:13.567161-03:00",
+  "atualizado_em": "2026-12-06T13:55:39.085265-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 16,
+    "critico": 25,
+    "alto": 15,
     "medio": 2,
-    "baixo": 16
+    "baixo": 17
   },
   "itens": [
     {
@@ -16,6 +16,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Motorista morre após colisão entre dois carros na BR-376, em Ortigueira - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0RlSzlaZlBteGhQcmprZ01rVnNJX0Y1Y0pQdE5sM2pRSmtFbVVtaUtqUlJwWkNlU2Q5Z1d0UC13OU50bjNUVVJuQ3RhQTZXam5hR0hpWUVBazg4OU5hRk5vVjFrX0VLVXlFWlZrS2NteDMzd0sxVW95d3poQ256V0tXRmRNMEV2d0hBOFZHdUVnaXFnQmJoTkZWdjFBUQ?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-06T12:29:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -316,6 +327,17 @@
       ]
     },
     {
+      "titulo": "Motorista de Fiat Elba morre em colisão entre dois carros na BR-376, no Paraná - Catve",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRGdUYmlBbFdWN2x6UjlIUkFaWVhGQlJNZzA0aTB1WTdOSndjWEtrTjQyWHZPQ2ZWSGVid0dIOVRzaXFFcmYxQjU5X2R3WjNnV20ydmlBME1XOFNQNlRjemxWcGZYT3hRRVZtazBaZ0hFRHJMcm5xSGFVMGZiZ3Z5U0xaNDdFTnNEbzg3RW1fSDJYREpkdWVKQXlSb0YxRVRfQllaUFJpZXFySFVqeU1DOHJB?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-06T07:37:09-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Duas mulheres morrem em acidente na SP-330 - São Carlos Agora",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnhpX0czUWVPclR0U1hWaXpFWVZWWkpHVGhmbjBHRU1fTmZJckFISTZ4MDdMdExUTWtaNkQ3djBRYUdxZnFoWmdWdW4wNUZuY1BXTENQTFJwTkJZbktpcU0yNUZGQXROOTJuUDNSLVdBak5YWXdmbXRxX2gtRnhrSzFOVkx0cUNwanV3bVdTY0ZpZWxPX05mYW9CdTNjNFNU?oc=5",
       "fonte": "São Carlos Agora",
@@ -324,6 +346,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "PRF multa 400 caminhões por uso irregular da faixa da esquerda na BR-277; veja o valor da infração - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ3pVdnJ1cThReDZzdVI0V1FEZVJEazlzV0RPNlA3SENfd1RKTU9LSGNMcjBxdFhIUFh0QTB5Rm9NZ0d2WHVuOF9rT1AxSUcxNnRPWGwyNnhHUkJHd2dQM2M1QWJCdVFBM3lkRjFtRDdPbGQxM19LSDkxWjVCTHc2WHdCLVFrMmluQ1h0VlM3UEs3RFZJ0gGaAUFVX3lxTE1vbHFkbzF1Z3ZwcFFPbERKOVFSNVA5Q3lqdExvdnhBeE8yQmU5OHJ2RmNPS0NxRzl5TUNzd0RhQk1vNzc5VGhHVzRHSG0zSG5PbUtjcEpkMkR3SkFjTVAxYTFscGNBUE1lYkYtaXF0VlZSSENxV2JDdldkOGlIcUhGZ2EtZEdxdl80OTNaX0NuYlByRkRYLUV3clE?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-06T06:46:52-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -354,6 +387,17 @@
       "fonte": "Marechal News",
       "publicado_em": "2026-12-06T05:08:50-03:00",
       "resumo": "Dois homens morrem após carro sair da pista e parar no canteiro",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Carro sai da pista em trecho de reta da PR-151, capota no canteiro central e deixa dois mortos no Paraná - Canoinhas Online",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVkJVV3J2YnVuS1ZVZUwxT3h5MXFyMkRxRjhSZlF3ZVZfWS13OThMelU3Uk5jLWx4ZWYxZUtrRWJmR1lRam05Y0RVbnVvNWdnam5hdmlkeXhkeWFDUEhlLVBMOFRaaU1kQngycGRxUnBodkFFVjZhdjBLVVdsQURvUTJLMDV3bktmeUFWVENrbVQ0ZXpNOEhOMVFlOHY5MzYtb0MxbW1hN2lFOGdCN2VjUTBobDhYejNWb0xaSmMyZjdIR3ZUN2paUTBHcXFOQW50OXVhTW9hNFo4YmtQV0tkNw?oc=5",
+      "fonte": "Canoinhas Online",
+      "publicado_em": "2026-12-05T23:37:23-03:00",
+      "resumo": "",
       "severidade": "critico",
       "eixos": [
         "PR-151"
@@ -611,28 +655,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Acidente com oito veículos bloqueou a BR-376 em Tijucas do Sul - G1",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUnExWk1vU2xaUTU2c2dQZy01QnYwS0ZQLU93Nng1SDZKQ2tqZHFOWC14UVJsaGI0dFZkQ3d2S3hyc283dUVaZVJyM1BwYkxQNWJIb0hUNjlkQUc5NlhZU1ZqQkYyY3hRUUNUeTBSMjczQjQ2bW85QVpVdm9JZ0ZKV1ZjaXgyYkdVdHo2VkR1NDIxTENaUmE3b2tqU254bnV3RGwybVB6Um1PY1JCemVLUVAwVmhYT1pjYjhVMmZMclpReEpUSFgxejdXQXNPN3ZXNndZ0gHiAUFVX3lxTE9jWVFCQ0V3VUNrdUZ4aDFmSnhoNXl2aEczZzdQbFk2a3pXeGszSG03Rmh2UVRsaGYzb1A5SkNGa1F6SjVqeEp1RHpJZjI3a1ZQMERnMTdaNF9UcUNFVkY1ZlViZUlRU2xVZGlENjVIWEFwam5nblI0WjZTdktxTFJYb0ZJdmJGTWh4NHVIUUVtdWM2WTA3d1VaN1lOdXhYenpNT1hoN1hacHI4MDdUUURyRXBoREg1WkJnbDh5WmFCaDJ5M1FINTNUZ0oyNURPa3Y2dktBdTJXZF9Rei1NbEpxZFE?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-05T13:46:25-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente na PR-151 deixa dois mortos e dois feridos em Carambeí - Tribuna do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1VEQ1ljYkVjYldSRVYxNVpBaVg5VHR4ekw5M3BQcWxHZVQ0T2lkVnlQZzJ6WElOUXVPSUFOVkpNRFFub3BBbEFzTWQtM2ktcnZxNl9OOS1wTVBCbVNwWlBpZ0c4X1ZBOXU0WnNoMzRZaWcxSHBFb25yWDFMc1NZV0JZaGpzajVieE5ReWVWbjJuZkNlaTh1X0s3QdIBoAFBVV95cUxNZmwzTnJYZHAzMENodDZkVm50TFkwVDVfbkZjVTRHM3pqcVRwb09CczhuaUgxM0hWdVFJSm9pdURNYWNCOUp6NnF6RHloVDl5WmRtMTB6NjRBMkVnanY5MzMzZXJHRFJlZ0ZoWEwta3U3OXdOdkhDWmRlYUZaZWRkQ2JzZTVVRUhCaWJ3WmZJc002dXY2a2lFWkZURWxPbmVL?oc=5",
-      "fonte": "Tribuna do Paraná",
-      "publicado_em": "2026-12-05T13:43:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
