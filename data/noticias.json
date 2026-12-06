@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-06T17:20:43.474518-03:00",
+  "atualizado_em": "2026-12-06T17:22:11.374468-03:00",
   "estatisticas": {
-    "critico": 27,
-    "alto": 13,
+    "critico": 24,
+    "alto": 14,
     "medio": 2,
     "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Acidente na BR-116 em Santa Bárbara - Voz da Bahia",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTUFCMkJvSkJXYjNnZldnamJQdzNhSldvWFEwR3J5NzFsYXdnMUplQzFTS252ZlF3Ri1DMDN0RjE0eDJKYVM0WEVrYzd1VmVWRExPS2wtWldzSXVDOXFmU24wRVdNNms2SVozd1R4OFZzc0xfbmQyb21tZF9zbVpjOW9KWm1LcWpxbWVrbDlTS0xaX2NTV0dTQVM4RE1OMm4xZFlqbVpiNTZlcEl0ak5BY1ctcmstZw?oc=5",
+      "fonte": "Voz da Bahia",
+      "publicado_em": "2026-12-06T17:18:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Dois policiais ficam feridos em acidente na Bandeirantes - JORNAL DA REGIÃO",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWtvWDlXa0E1YVZMYmxpU0pCSEFjd3plQWoyQmNLc2M5bEV2Z0tQSWNfMFFMMmEyWHM4MmppaEZpWDVNeThuSkNYeUdHaFZUcjR4enE0OGVSSFdTNnJmSDd4bXkySm5JWGZ6d2lndlpoS1VfencxVWlkY0tIcnlXRGhVOVRrYngtQTNJX0VRSQ?oc=5",
@@ -16,6 +27,17 @@
       "severidade": "alto",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "VÍDEO: motorista fica preso às ferragens após carro em carreta na BR-116, na Bahia - Aratu On",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdU5nT245ZEJzTHFXNG9VT2FZa1ViQTRrQUd6SDVua2FqUlpIOURfN01uWnB0aEZZZnBwOGhqV0c3YmtudWl6cVVtVG16N1NuaGN2UjQyV0JHdkEwc3dWblZZTkpFUmJNNkNmZXN4a2dOSmtLWFFjSE5mQlp0T3R4NUxGNndBMG1jZTFDaE9PTURFX3Y5SG9lOFQ2Z3A0VC16SlFidEJ6TkV3RTlPbDdSVExVa2w5RHFBUUtFcDlzRkdRdw?oc=5",
+      "fonte": "Aratu On",
+      "publicado_em": "2026-12-06T17:00:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -316,17 +338,6 @@
       ]
     },
     {
-      "titulo": "Duas mulheres morrem após Pajero capotar e atravessar a SP 330 - São Carlos em Rede - São Carlos em Rede",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd0s0cVk4a3haNTNKaVU4MFBoNUo0czMxVVFLNnpzeklPN21hNnlWZVhVRXZ1TUk5TWRaOXZETzF5RE9SUk9nQVM0aGsyWnFmUWhuZnlPMTBvZWRCOTB0ZWxUdjA0NFE5ZWpONU9Nbld0N2hjUkZqSGlyajZLRzF6bmlkT2l2ckxkVkRBMXVBb3IyLXUwa2dFVEJB0gGfAUFVX3lxTE9hbnk4VWZXYjB6aFdTZHdxVS15Rnp1eEk3U2RSZ2xxTnVYVmo5Z0p4ZnJZUjZGZDEtdzhHeE0ydVc0MkRKX2FRQ3RPLVlKM1FvbTVocldFd0JWaDZKcnlQZm1kMWdmeWdLRjUtemdpYl9VSkRrZThSeldWOHYtQW1NN1BfTmx1T0thVXhqQlE0aktkTnB6NkFyeDdWZTRlZw?oc=5",
-      "fonte": "São Carlos em Rede",
-      "publicado_em": "2026-12-06T09:31:44-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
       "titulo": "Colisão entre carro e caminhonete deixa mulher ferida na BR-476, em São Mateus do Sul - Portal RDX",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQzJCS3pJQmg5Yk03aVNCOXJVa1ppSkZQYkoxcjJwYzVHbGVZczlDNldmNUR1UFFKZEZBZzZMLUhQQnlKWHFBd3JpcjJ6bnFzaDJLbi1HV0V3Nlh0QWpfXzkwWlVvckVzN1htcXJvSHlPMjdLdlJub1hlc2dRR0U0R1doZVBBSXdpRnY3R0dhQVUtdXR3NzRFQVFPdDYxZHhBZVJyWVdmMDY4NUF6ZW9uamdQOGM2dm94?oc=5",
       "fonte": "Portal RDX",
@@ -437,17 +448,6 @@
       ]
     },
     {
-      "titulo": "Motorista de Fiat Elba morre em colisão entre dois carros na BR-376, no Paraná - Catve",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRGdUYmlBbFdWN2x6UjlIUkFaWVhGQlJNZzA0aTB1WTdOSndjWEtrTjQyWHZPQ2ZWSGVid0dIOVRzaXFFcmYxQjU5X2R3WjNnV20ydmlBME1XOFNQNlRjemxWcGZYT3hRRVZtazBaZ0hFRHJMcm5xSGFVMGZiZ3Z5U0xaNDdFTnNEbzg3RW1fSDJYREpkdWVKQXlSb0YxRVRfQllaUFJpZXFySFVqeU1DOHJB?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-06T07:37:09-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Duas mulheres morrem em acidente na SP-330 - São Carlos Agora",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnhpX0czUWVPclR0U1hWaXpFWVZWWkpHVGhmbjBHRU1fTmZJckFISTZ4MDdMdExUTWtaNkQ3djBRYUdxZnFoWmdWdW4wNUZuY1BXTENQTFJwTkJZbktpcU0yNUZGQXROOTJuUDNSLVdBak5YWXdmbXRxX2gtRnhrSzFOVkx0cUNwanV3bVdTY0ZpZWxPX05mYW9CdTNjNFNU?oc=5",
       "fonte": "São Carlos Agora",
@@ -514,17 +514,6 @@
       ]
     },
     {
-      "titulo": "Pedestre morre após ser atropelado por carro na BR-116, no município de Barro - Agência Caririceara.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFN3VVU2b2ZYVUJHZFBKM183dnpqRWZwRzRCclNadWF2emlhUXVka0NEWW8xYjdHRHJxMXctLVJaa3dHMHVsNkdINzcwM2RPSnRPR215Q2FFX1loZGdBRXJLLU1JQnpkUlE1VDAzUW5LdzVLelhuT2h6NjdwRHBOdnFmZS03d3A5TW01TzJRR3prMmJ1R3dWTlNDNDNMSFZfNzFEMHdTd3pkUGYySEdoRlR3?oc=5",
-      "fonte": "Agência Caririceara.com",
-      "publicado_em": "2026-12-05T21:20:53-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente entre oito veículos provoca bloqueio e fila na BR-376 em Tijucas do Sul - G1",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZmFkbDVpdUFhTEIweXBEcXIxYzB0ZGlxUVRydWt2bFFlNnVFSTNSVjhzRlRKX1YtQ2ZqNkxSekhxSjUwN3k0R2dETkFlbzh2R3k4WEZvX0ZUR01acncyUmVJenhycVhibzVrOG9jT3dwQ0xOSXMxbm02WVRyNVMtNUxVN0VqUUZvQXhIVGZGOUt3NGtEWFlpTXJSVzlvLUNGWkVzck0zRlg5TXZQcUZzRzlNNklGeUllTlFDX19LenRCTnZoQS04MnRiSFVIMExCTlNray0tbzl4cmN1TWNER19PVWt5TUVXTTVOONIB-wFBVV95cUxPanlwVzZlSlhGMmVoajJfNmRnTzVQZUJ2UTJVSnNzd3hYUnpNaFF3SDZPZjBaYjltRC1Zb2F2eHZnc0UzMFpRczNxbTluZU53TFQwOGg1d0gtT3ZmanFEVjQ4RHczaG9xQWI4Z0hsbHNlYmE3b2pTaHBjQXdFMDJFelZzNmo2MFYzdVRzUmV3VndGeVBvMGtfdW5yZ3JOWm5xbXJEd3NnSEpfRDhmV3RiemhaUHVsMWwtWWRQT2JuNTh3YnJiOXNwM3BnOUxjWUNydm05MVNCT3B6eENaQUhYTFY4TFdxOGttYUItQTBTcTM0dGtDZkZJX1dKNA?oc=5",
       "fonte": "G1",
@@ -588,17 +577,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "PRF flagra caminhoneiro com Rebite na Dutra, em Porto Real - Tribuna Sul Fluminense",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXNGTk9UMXRocHdfUjdjbWRpa0IwSHNWZVUyNXpESWFUajVDVk5uYzN6UElPVmFZZmNFbFEyZW1NZlpIaVRKcUxFcFZqT042TjZQVS1kWjRYRmR0U2ZZY0NrbVJzSko0Yy1NbHpVaUNhaF9JdlM4TDVoeGIzRXBERjJtR0lsUll0SE9aNlJKbXQwSGd2MkhvdWktbzd2Ui1MeVpB?oc=5",
-      "fonte": "Tribuna Sul Fluminense",
-      "publicado_em": "2026-12-05T17:26:29-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
