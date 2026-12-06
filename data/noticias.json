@@ -1,16 +1,49 @@
 {
-  "atualizado_em": "2026-12-06T11:04:25.833737-03:00",
+  "atualizado_em": "2026-12-06T11:25:52.292496-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 25,
+    "critico": 25,
+    "alto": 22,
     "medio": 1,
-    "baixo": 17
+    "baixo": 19
   },
   "itens": [
     {
-      "titulo": "Motorista morre após colisão entre dois carros na BR-376, em Ortigueira - www.band.com.br",
+      "titulo": "Miradouro: acidente envolvendo três veículos deixa feridos na BR-116 - Rádio Muriaé",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT0RBbVE4eHNXQm1LVDluZjg4akoybnRMN1Y5VEJvWjdVc3BDRWVLc1NTRWdINktMLTNMT05GRDdrMGxKbklZQXJJQlB0U1Y2djhGelZ2SmUxVUN5T0ltSkpqY05fbk92LV96MmxnOHVHd1UwVktvM0FzOF8zSXVtV3dqU25aWG02ZW5PQ2JobzdUX0w0dlZiVTBxRFNKelQtNWFjag?oc=5",
+      "fonte": "Rádio Muriaé",
+      "publicado_em": "2026-12-06T11:17:46-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Jogadores de futsal morrem após carro capotar na PR-151; outras duas pessoas ficam feridas - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdE9sTGo2V01SNURrdXI4dmZCZmg0WC1aY3N4azBNQ29qcWI4aEVTWlVKN1ZZZi05LXgzeWVtdjhmelRIS0JCaTc1TDRJczRacDlaOWZsQ0h6TDFUTWt4MVlkSzdHdWNFamtCaGRaZjdBSzdldXc1YWtXUWh3QlpFYlVBUl80N2RBZnZYbDc5OGlweXB3MEHSAZsBQVVfeXFMT2M3a1lBcTVPajlqWDdwTlpsSHI3Z3RiR0N0RjdfV0Y1WkV3aDF3ckliek8wbXEtUGkwMTRDRVBzTkJ6NUduRTZFVkVyRnRUZk10YWFyN3BzS2hWZWJ5eWhWTmk1MHlUaVVlRUd5dXF6ZFg2cEFucWhzU1pfR0tDNGdWWTNzQlF1RG9NTXg0ejRpOVpjeHFuaGRFYmc?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-06T11:04:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Sampi Campinas: Pedestre morre após ser atropelado por van e carro na Anhanguera - sampi.net.br",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdjNtY0lHbm1MUzlYQWNrZ2NVb0JxSXhCSm9ielhxOUMzdmVvTGM5aFpIVW5JV3N2ME1JV3NBUUxMSXRReUFUQ2tta3FZTmNKWXhpR200X2RBdUt4d2hzTXJvcUM4UGx6dEFoaE43cHF3WW5aUlpvNklQTzJlbGhoZjJYSU5zbWlLRUNMb3Fnb0dwUWxIcmp6UzVTeGFXU3NxOUsyT2JlQzB5ZnUtMmwtdC1pOTRRQll0QTBzNExNNkMwdlRjMHdR?oc=5",
+      "fonte": "sampi.net.br",
+      "publicado_em": "2026-12-06T10:50:53-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
+      "titulo": "Motorista morre após colisão entre dois carros na BR-376, em Ortigueira - Band",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUlg5Wk9waXNNX05RTnBvZVFHSndQX09VR0Vralg3QldVXzBtSGF3TFNRdDVhMm9fQ2pHN3l2XzY0ejNIOEdnRWxsUnRiSXhxSjk3eTZfcFJxWGU4dmF0NFloS0dZanI3NnU2VnM2cXdMQW10WHBhNjNWc2ZhTUhWdXAtTmtsYkJFejRYR3RsWmw4c182VzdaeWZVOWZTZXBNU0E5dmpPX0ZQZw?oc=5",
-      "fonte": "www.band.com.br",
+      "fonte": "Band",
       "publicado_em": "2026-12-06T10:49:06-03:00",
       "resumo": "",
       "severidade": "critico",
@@ -107,17 +140,6 @@
       ]
     },
     {
-      "titulo": "Familiares ganham indenização e pensão mensal em função de morte de motociclista em trecho em obras da BR-116 - Difusora",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYzBveC1JbWN6ZE95UURvdXp0UHhCSmhER3d4ZUpISnFpbmRhTHI1bnZ6bjc2UFloTnJpRFQ1YmFJcmZQR3NTU2xWZXhvWHlsSC0yWk5hU1dCb0FYQk82ZXJRbk0xSVNsMUVBSlVtWjVYXzV6VnFESEJiMW83ck91Z3NpY2ZzR1RqNmxHVUVmdHZsVHZUMVJXWlVXVkgxS3Y5YkZmOTROLW9hLU9oRzVxRVdVTmJEcmpweHp2QTlSUGEtRjk4Wkd3eGFCOGExYlZpbFhfSHJn?oc=5",
-      "fonte": "Difusora",
-      "publicado_em": "2026-12-06T08:42:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Idoso de 73 anos morre e quatro pessoas ficam feridas em acidente na BR-476; duas crianças estão em estado grave - Banda B",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdl9ONU5JVHlUOWN6bmkyU1hjN1BFV1laOGtmT1QwWTdNalBVdEV6RHE5UXNRX3dlSHVNbTlOdmwtOVhuWEFrZWZtdnFXRnhOazUzQ0VKSmpwT0V0TnczcDNiZUloNjhfaEczT3gxX1dTekpvMUtOdzNYemFidU12S2tsUDRqYWp4N2dLR2tKckdab1oyRDBzVkE1Ui1DODVsSWfSAacBQVVfeXFMUC1NTWd5d1BLQXdJQWR4TzZNaHR5c0h3d1FUX0EtTmtybnA5blZRZzhyQlptbzdjZk1pcWYzRzg4LUN1YnRDR2txQnNHTGNQWUJyaEdwNWFPbHN5VElEVExPVVYwUE85bFZNRXFCUlJfN0xZMWxCWk4zdFhlN2VIR0RGdHpOV3JKdG9Bb2VCYUZUZlp0QlRNRjFiMVdqcW0xU203bmhITWc?oc=5",
       "fonte": "Banda B",
@@ -126,17 +148,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Dois jogadores de futsal morrem após carro capotar na PR-151, em Carambeí - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnhEUU1RUzY5WHVvZ1Z2QjNvUlRrY3REWS0zSlA2QndwWXNDV2N4aDJscmt5UmxrUHp1cXpCM0V3RDhKTEcyOWJ5cEk5RkQ3TlZKZEZhM0Z3WUxLcHpYSmxkTnBxWTNHaDRSMmk1RlFfX015aTJEakhjT0ZocTFPUEtUYlRickRIOWNNcWY5WmljWkFpME9RVFRMQlNZQQ?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-06T08:17:54-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
@@ -206,25 +217,25 @@
       ]
     },
     {
+      "titulo": "Carro sai da pista em trecho de reta da PR-151, capota no canteiro central e deixa dois mortos no Paraná - Canoinhas Online",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVkJVV3J2YnVuS1ZVZUwxT3h5MXFyMkRxRjhSZlF3ZVZfWS13OThMelU3Uk5jLWx4ZWYxZUtrRWJmR1lRam05Y0RVbnVvNWdnam5hdmlkeXhkeWFDUEhlLVBMOFRaaU1kQngycGRxUnBodkFFVjZhdjBLVVdsQURvUTJLMDV3bktmeUFWVENrbVQ0ZXpNOEhOMVFlOHY5MzYtb0MxbW1hN2lFOGdCN2VjUTBobDhYejNWb0xaSmMyZjdIR3ZUN2paUTBHcXFOQW50OXVhTW9hNFo4YmtQV0tkNw?oc=5",
+      "fonte": "Canoinhas Online",
+      "publicado_em": "2026-12-05T23:37:23-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Carreta tomba na BR-381 e provoca 6 quilômetros de congestionamento em Carmo da Cachoeira - Jornal de Lavras",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53anlPc3EzbUdjSkZUb3JoTmtibi16YXlxZk1GRG53WVpBWExDOUtfczhHNU5qcVdBRTdHLU0xNmRfUVkzbXRMUG80Mks4bjhJemZ3TEM1X2M1RHJkQllKVTgwTkFSXzhmdThLX0xR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RbExqaklmclVXbUZjMXRxOVFLY0xPeDNRX3NINkNJUTlnSkt0SWxrVXFneGxSclE3MEp2ZzlQSlprNlhmcUZsQzZWdTh2aElTNDlXMXpURzVlZWtDZGVPR1V5bHRHbEtrN1VMMkswTWl0WjZya3o4?oc=5",
       "fonte": "Jornal de Lavras",
       "publicado_em": "2026-12-05T23:30:00-03:00",
       "resumo": "",
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Grave acidente envolvendo três veículos é registrado na BR-116, próximo ao Parque de Exposições de Miradouro - Portal Miradouro",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeTk3Z2hHT2F2Umd0QnZWMGYyYXhJUEMyNVprb0Z2aC11eTd3dHZZaXVRemMtZkwwSzlVWHZTcVJvT2hXOHRBUVZ4Wkx3Wk5Obm0zd2xFVlJhNGJSdFhRRVhkaFU0ZXRPUG0yM0FrYmZzN2NVYnJjcmdBeEhaOGlJWDkyWGViN1RGVkY4X0pBaXpwQjAyMXh3RUhNVUF5Q09mOHBjZkt4X3VLRVBBS1g5WEtkRW9BV1ZCVE52dkV5aEhiWHpUSXJLVmZDTVFON3F5X05IaDRVenF2aktpU0I0RzhOemRKSWowLUtMTG5sVWY?oc=5",
-      "fonte": "Portal Miradouro",
-      "publicado_em": "2026-12-05T23:06:23-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -250,6 +261,17 @@
       ]
     },
     {
+      "titulo": "Pedestre morre após ser atropelado por carro na BR-116, no município de Barro - Agência Caririceara.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFN3VVU2b2ZYVUJHZFBKM183dnpqRWZwRzRCclNadWF2emlhUXVka0NEWW8xYjdHRHJxMXctLVJaa3dHMHVsNkdINzcwM2RPSnRPR215Q2FFX1loZGdBRXJLLU1JQnpkUlE1VDAzUW5LdzVLelhuT2h6NjdwRHBOdnFmZS03d3A5TW01TzJRR3prMmJ1R3dWTlNDNDNMSFZfNzFEMHdTd3pkUGYySEdoRlR3?oc=5",
+      "fonte": "Agência Caririceara.com",
+      "publicado_em": "2026-12-05T21:20:53-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente entre oito veículos provoca bloqueio e fila na BR-376 em Tijucas do Sul - G1",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZmFkbDVpdUFhTEIweXBEcXIxYzB0ZGlxUVRydWt2bFFlNnVFSTNSVjhzRlRKX1YtQ2ZqNkxSekhxSjUwN3k0R2dETkFlbzh2R3k4WEZvX0ZUR01acncyUmVJenhycVhibzVrOG9jT3dwQ0xOSXMxbm02WVRyNVMtNUxVN0VqUUZvQXhIVGZGOUt3NGtEWFlpTXJSVzlvLUNGWkVzck0zRlg5TXZQcUZzRzlNNklGeUllTlFDX19LenRCTnZoQS04MnRiSFVIMExCTlNray0tbzl4cmN1TWNER19PVWt5TUVXTTVOONIB-wFBVV95cUxPanlwVzZlSlhGMmVoajJfNmRnTzVQZUJ2UTJVSnNzd3hYUnpNaFF3SDZPZjBaYjltRC1Zb2F2eHZnc0UzMFpRczNxbTluZU53TFQwOGg1d0gtT3ZmanFEVjQ4RHczaG9xQWI4Z0hsbHNlYmE3b2pTaHBjQXdFMDJFelZzNmo2MFYzdVRzUmV3VndGeVBvMGtfdW5yZ3JOWm5xbXJEd3NnSEpfRDhmV3RiemhaUHVsMWwtWWRQT2JuNTh3YnJiOXNwM3BnOUxjWUNydm05MVNCT3B6eENaQUhYTFY4TFdxOGttYUItQTBTcTM0dGtDZkZJX1dKNA?oc=5",
       "fonte": "G1",
@@ -261,14 +283,14 @@
       ]
     },
     {
-      "titulo": "Duas mulheres morrem após grave capotamento na Rodovia Anhanguera em Araras, SP - Repórter Beto Ribeiro",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQal83OWVaNFAxWFdPMWNydV9CT202Wk1MUmNDMFVUSE12MnhSekExNGFuOXlMdVAydFFRa0pmU3A5UDZ6OU9IZmR0UzVYME9qS2FmdU9BWTE3eVpqbjNRQ2Z2b2JUTGxPYy1ka2drYWlldHlBZk1MNlpvQjUwWS1UMlJlTWFCdndYQzVzSzZ3OWVHV1hBeFVQM0RXSmZFVEJuTk5HMUxKckdqVVBBTDFEaUtrMHY?oc=5",
-      "fonte": "Repórter Beto Ribeiro",
-      "publicado_em": "2026-12-05T19:55:22-03:00",
+      "titulo": "Maconha e arma são apreendidas após fuga na BR-376; dois foram presos - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2M2WXpaY3hJUWZTWW12TS15eXpfTlZCeFlaODc3Tlp0aEJscV9Ja1EwdVh6RXY1MGZ0bV9OVjlhZmM2R2VpSnhoZVB0ZnpJWEY1c3pkRFFkYkxkU0RtdXltNm9rN1VmeXdDcnZyeU80bk9sc1h0bVN5aFVycHktejZVU2RwVGs1ZTJ5SVptMmpMNWJuenNCMGZHYzBTbWpkS1E?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2026-12-05T19:17:03-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "SP-330"
+        "BR-376"
       ]
     },
     {
@@ -405,6 +427,17 @@
       ]
     },
     {
+      "titulo": "Carreta tomba e é destruída por incêndio na BR-116, em Santa Cecília | - O JANELÃO",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVXc1MXlhT2d1ZXZxNVlyTVRwUm5LOHpMR1M5ZkZCOHRzYTRNWGlraTd0bTctcFZYUTBDTFkxMDZ0Qk1jLTdBd09VbHk2QXh3LTBHNlA5V0NFYVE2eHptNkdmcU0tOFFWd3AzZU9TaW96cW1mV3dSRFFRcFBBa0h3M09yMGstZFF0VDM5NGJGS2JjVVBvOXVGV0hOMjM?oc=5",
+      "fonte": "O JANELÃO",
+      "publicado_em": "2026-12-05T15:22:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente com Mitsubishi Pajero deixa duas mulheres mortas na Anhanguera - Grupo Rio Claro, São Paulo",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTdBNk5DSE5jS0hMNjJwQkl2SkhNQXpGWFhhQ1BLcmFCOGkwQ1RmU1c0ZS1hbnhBbFVSRmdDa0pWWGJudWxRVHBvZ3dDdmRFRzdtYjQtWlZGVTNIMkRRcTVnR2o1aWx2UVAwOTNNM2NOTXY5SkV3N3ZlY1ZaMUQ2SEU3SHk1ZjhfZ280NVctTjVuOE5jM29DZWhvOWNxMzBrdlBTNGhSS2lHTWMxNU1PWkpLMFJSYUxK?oc=5",
       "fonte": "Grupo Rio Claro, São Paulo",
@@ -413,17 +446,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Acidente na PR-151 deixa dois mortos e dois feridos no Paraná - TNOnline - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLVBGN2NlcTNtUFlkQTdoNVhBd01VRWRodEFORjRoR1RfcTI2bzl2S25nU0hqNUQyMjMtVEJPTU43a0Z1eHp1M0s2RnFrTHdHQkt3eHJZOUxDQnpqbTlhSEdKU29jaFM3OHM5aFc4ekJGMVJ3TEFfUHhCRmRYNTJPYi1wRmJmekItcVl0QXZKdkRCSFRBajhMdTREU3BZcnNwaTZKVjg5dnE1aFV0T1pkNmdub9IBvgFBVV95cUxOZjl3WlFUWS1hcE1mdG5CQUhOQWp0SEJ3S0NEWVREV0pDWmlBdUVLdk9YTkRMQkFOc0tkTHdjbU1HbkdLTHJfa2FyT1lnZUlDdy15ZFRDdlVjUUJBX1BfS3hnVEpBcC1HSGRkVWhiZTJaejQtbTIweEhXbmMzaXd2d3E4Uk1HZktsc0xXZC13dlc4czRmamNydzRvYlZOM3dXclRtUldlU2dqdGZhS0h3UXV0MUVsTEh6S2IyVnBB?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-05T14:15:30-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
@@ -515,6 +537,17 @@
       ]
     },
     {
+      "titulo": "Siena com quatro pessoas capota na PR-151, duas morrem - D'Ponta News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXNDVDcwN09QdnhWY1BYUGs2VHhLTVNEUVZnTlpyaFUySmEydjZVTXBMQ0JmdlozVDhuOHJYYTdhOFZyS2x5SGtqd0NrVk1HVTIxQmVSYklfVnpySmYwdmwtYUFZZmE4SXRBVllMRGhCRy1YeFY5VVA2SzJXQlZHdUlINFpsSnZuLThUV1NQOTJ3TFVZMjhFa1B3?oc=5",
+      "fonte": "D'Ponta News",
+      "publicado_em": "2026-12-05T12:37:27-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Colisão na Anhanguera provoca congestionamento de 3 km em Sumaré - Portal da Cidade - Sumaré / SP",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUC10d0ZTM1BWS2VGOHVUaXZlSi1XTVFkczdhT1EyS0JBZkZWZDdGQVlvOTgwUzBKXzhZbWhyWVhEdlVvLXZTSUp2dWNSWEtMTnVsOERkeks0U3l6RjFtd2g1S0NQZTBKM2cyT1FoZk51U3VlYzVva1h3Y3NtZ21tbUM1c2dYTkZiY0VSX1E0b3JNcXVXckNOVUEwbHllUGtQMF83RmtBRU11M1hfNzctMzNFYUJYN3hNemVqNmlB?oc=5",
       "fonte": "Portal da Cidade - Sumaré / SP",
@@ -537,14 +570,14 @@
       ]
     },
     {
-      "titulo": "Acidente entre duas carretas e um caminhão interdita trecho da BR-116 - bahia.ba",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLUQ2VFlBMkZvZ0V0Vml4dU9NemhyX2xMdHdHcURoUTZPd29HVWozbFJQWWRfR1plRmVmZU84bGVVOGtlZW9QU1BGVWNWZGVUTGVRWEFKVk5UeEZ6YkNud3RqTnNJMm5TMldobWYxMl9sRTV2Z3ZEM0dQblJrUXlLUGR1Mm1DZDRiZmZ2TnVJSDN5LWR3RFdNUw?oc=5",
-      "fonte": "bahia.ba",
-      "publicado_em": "2026-12-05T12:01:41-03:00",
+      "titulo": "Engavetamento envolvendo oito veículos deixa uma pessoa ferida na BR-376, em Tijucas do Sul - O JANELÃO",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUnNralNfR2VOX2VSTFc5dkZYOFNrMUM5SC1aUmZ6OFhBeFdCMS1EYkUtc2RHTHhzajlGWElnUWdxb19hcEptQ05DQ0VjQ3hMTE91SUFueXRiQ3M3Q1pMTWdKSkwyeDZkcHZiRnZPc2g3LW1tWjdKUGVMZERaMkhsaXNJNmFpeTh5UG5VbmRDZFJCdmRtWHJrcm5tOHBqb2ZUTFhwLTlCSllocG5MQW9fNGVNbEVPdXc4dVAw?oc=5",
+      "fonte": "O JANELÃO",
+      "publicado_em": "2026-12-05T12:05:37-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "baixo",
       "eixos": [
-        "BR-116"
+        "BR-376"
       ]
     },
     {
@@ -710,39 +743,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Um acidente envolvendo três veículos de carga provoca interdição parcial na BR-116, no trecho de Santo Estêvão, no centro-norte da Bahia. A ocorrência foi registrada na madrugada deste sábado (5), no quilômetro 478 da rodovia, no sentido decrescente. - Instagram",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rbjZISmYxVFBGRTlTQk16VDNHYkd5S1RqLXhsSHZrN1RBX19sdExDdGx6SHBmUUUyYng1ZDFzWTJBWFlfV2JCVmNUVE8yOXlPTlE?oc=5",
-      "fonte": "Instagram",
-      "publicado_em": "2026-12-05T11:24:13-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "VÍDEO: engavetamento provoca bloqueio na BR-376, em Tijucas do Sul, no sentido Guaratuba - OCP News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjRnRUdtTWRmcVpHVFRSZl9LS19RY3gzM2VmODNESUpCTTNTNTgwTDlJR1BYUWtEREhSLXJXd1hwUDlTaXAyS3FNRjFiUHpKNzJKUDJiZFlwM3Y0V2pOdUhOeV9haHpZcGk0NVNPRXVwSkl6eXBCbGhqejJPOWVobmZkN0tnZjFyb0Q5TlJoVVZwV3FsdlJIV1FEWjFZZ0xlVnUtZ3Ewd0pPLTJlWEo3Z245cw?oc=5",
-      "fonte": "OCP News",
-      "publicado_em": "2026-12-05T11:18:17-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente na PR-151 deixa dois mortos e dois feridos - O Presente",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcmNQQ3lkU2VBWU40cVkyZURzOU5zbTYyZUtTNkQwbk5idlJ0Wnh2TkRTS01XZTVMZWZvdjJoaW9aakpDcGo2NkRhdURsZHU0MlNydllwWERYZTVnYUFjNmcwRXdXeHlKbUE5eEJ6TlZtaHB3RDY2Y0hCNUZuZ2U0LTRmN2UyWDQzOTRtTFBXbEVFNkg1VndR?oc=5",
-      "fonte": "O Presente",
-      "publicado_em": "2026-12-05T11:09:02-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
