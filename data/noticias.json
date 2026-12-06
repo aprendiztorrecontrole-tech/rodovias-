@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-06T00:31:51.777320-03:00",
+  "atualizado_em": "2026-12-06T00:38:50.108097-03:00",
   "estatisticas": {
     "critico": 24,
     "alto": 23,
-    "medio": 2,
+    "medio": 1,
     "baixo": 18
   },
   "itens": [
@@ -16,17 +16,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Carreta tomba na BR-381 e provoca 6 quilômetros de congestionamento em Carmo da Cachoeira - Jornal de Lavras",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RbExqaklmclVXbUZjMXRxOVFLY0xPeDNRX3NINkNJUTlnSkt0SWxrVXFneGxSclE3MEp2ZzlQSlprNlhmcUZsQzZWdTh2aElTNDlXMXpURzVlZWtDZGVPR1V5bHRHbEtrN1VMMkswTWl0WjZya3o4?oc=5",
-      "fonte": "Jornal de Lavras",
-      "publicado_em": "2026-12-05T23:30:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -306,6 +295,17 @@
       ]
     },
     {
+      "titulo": "Siena com quatro pessoas capota na PR-151, duas morrem - D'Ponta News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXNDVDcwN09QdnhWY1BYUGs2VHhLTVNEUVZnTlpyaFUySmEydjZVTXBMQ0JmdlozVDhuOHJYYTdhOFZyS2x5SGtqd0NrVk1HVTIxQmVSYklfVnpySmYwdmwtYUFZZmE4SXRBVllMRGhCRy1YeFY5VVA2SzJXQlZHdUlINFpsSnZuLThUV1NQOTJ3TFVZMjhFa1B3?oc=5",
+      "fonte": "D'Ponta News",
+      "publicado_em": "2026-12-05T12:37:27-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Colisão na Anhanguera provoca congestionamento de 3 km em Sumaré - Portal da Cidade - Sumaré / SP",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUC10d0ZTM1BWS2VGOHVUaXZlSi1XTVFkczdhT1EyS0JBZkZWZDdGQVlvOTgwUzBKXzhZbWhyWVhEdlVvLXZTSUp2dWNSWEtMTnVsOERkeks0U3l6RjFtd2g1S0NQZTBKM2cyT1FoZk51U3VlYzVva1h3Y3NtZ21tbUM1c2dYTkZiY0VSX1E0b3JNcXVXckNOVUEwbHllUGtQMF83RmtBRU11M1hfNzctMzNFYUJYN3hNemVqNmlB?oc=5",
       "fonte": "Portal da Cidade - Sumaré / SP",
@@ -449,17 +449,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre dois caminhões deixa três vítimas na BR-153 entre Pugmil e Paraíso do Tocantins - Surgiu",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN1hqVUFOMUNVcnd0aHVTelBnTDhpYmJxZ2sxM2h0TnBxLTJkT3VwMFFPQldNZVJfREJJTUQ1X3RBZDNrSDc0ZXY5aTJQOHhFand5cDBwYjFpNUdkWm5aRmJXbk5BbHRjdUFZLTRnb1Vjd09rMnlWOEhKZTdzTVRITzRzMGplVG9XMEhpbFotZ0d3VXJISUxzZTV4bV8zOUNvaVNDYlJnRnhkbGE4d1ZGd3dMUlNra2lJal9zVmtiNXJVeHYzSm16aFc0dU9NbWZ5SkRia3BOSjlDVnhCRHpCbQ?oc=5",
-      "fonte": "Surgiu",
-      "publicado_em": "2026-12-05T11:36:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Acidente com quatro vítimas bloqueia Via Dutra - iG Último Segundo",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXE0SS1fdXprakFMVEhsLXlZRkE0WkNKRVdjekRGdjVJdHRQT3JrZUZSODhxZ1B5NE1XX2ZuTjh0WGlKRHM2NEw1UHloNjJvZVYwV1BMTjZoZW5kajlKNF9qMENqS0tucUNER0RDOHlUOTlxN2hESzBUVEQwXzQyS2lJRTNYZkgyNk9TYzdwbmo1ZFpiWEN0ajBxY01iLVXSAZ8BQVVfeXFMT1VxNEktX3V6a2pBTFRIbC15WUZBNFpDSkVXY3pERnY1SXR0UE9ya2VGUjg4cWdQeTRNV19mbk44dFhpSkRzNjRMNVB5aDYyb2VWMFdQTE42aGVuZGo5SjRfajBDaktLbnFDREdEQzh5VDk5cTdoREswVFREMF80MktpSUUzWGZIMjZPU2M3cG5qNWRaYlhDdGowcWNNYi1V?oc=5",
       "fonte": "iG Último Segundo",
@@ -582,6 +571,17 @@
       ]
     },
     {
+      "titulo": "Acidente entre ônibus na BR-153 deixa 17 pessoas ainda hospitalizadas, três delas na UTI - ClicRDC",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcEYxbWNoWk5fT1VjSXVvUWZkUDNsdWVuaEVmejhGMGR5aV9YUzVRRThLaVNtNHFrbXhxdWRVT0VHVGUzV3RCdWZhM1hnalV2Nms2Rk4tSkM1OWlvelBVWDRTWXpDOHh2NElBT1pnM2JHcmdWZEJKOWVFQnZSVUEyZGh6NDNMRFZsZER0V0RXTmpGMmtES1E3V3Q3Zy1kUVRPNzl3dFNzbExuRGx1cU1Bc2xDcDFQSktqMkVwOHRwaHRFdzcwcDdKOQ?oc=5",
+      "fonte": "ClicRDC",
+      "publicado_em": "2026-12-05T09:30:02-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "PRF flagra caminhoneiro com comprimidos de rebite na Via Dutra, em Porto Real - G1",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZmV2Z09mT3hFNWFKY2JsZEVVVXZQWWhSY0JKOF9VaTIxcTJvWUlSTnQtUEJDcWNlby1LY3gwME4wWWpMblJMZGxWVnVwTTE1Z29SbTQ5Y2pZbGxsWXh0RDNUUjRaTWh6OHVKTTVFM3ZFOTkzTDNCbkd3N2Z1Y3l0cTNsQXN0SlFSbFVsLU4xX1hRN2pvYUY1YXFfb1dDNGVvXzktdU9DNHFZX0JJSkpRNUVRVGZQaDBXY3hLcTcxX3pyUHJvTndoc2JRbjVnRTFxVkZScU5TTGV0N2JKbVpLclZR0gHwAUFVX3lxTFBDS2NaaGtHenlRVV8xMTVRanJEVGdZUldBVjZSOHlMc3BVSWRkbUwwcU9leWVFcEFnRkltVVgzcElDWXJqQlRKaTdiOWZVb1RPVXVUZm9NQWg4S1JoUDdrbHhUWnlLalB6aXBicHdPRVZ2c2FELVNDVjJCQUo1YzR0Q2dKc056QXlZWFZPZElWSzBJdTZNQlV4amFIN21jRFhWYl9kTGtTMUhUN2llVVh2eER5d2w0azYwMkRmNmNKZmM3VzFQTktKOUxKQ19yVENGczVZYm5rLTVjUS00VzVVcFZvM1MwV1doZnBZSEthOQ?oc=5",
       "fonte": "G1",
@@ -645,17 +645,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "BR-381 é liberada após acidente com cinco veículos que deixou um motorista morto em Ravena - Plox",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMDJYU3o1dlhuRk9ZdUFNX3UtOUk5NDBmRzVyN1dkY3hTZmxDbXNPemctbUpvbHpvMzkxVVMxS1dSSHhla0JCY3FuRW5Jckl3dHBCRlIwWVkzWTJ6bmRONEN1OGEwUUN6ZnRNTGFKSlJ4SDlhSVFGbGJXcDh4bG1lQVFtOUU2eFFsSVg5SmJCZVhHbVhpd21KSGw3eEI2UEhvRkViQjlwNlh4UQ?oc=5",
-      "fonte": "Plox",
-      "publicado_em": "2026-12-05T08:21:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
