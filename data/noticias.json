@@ -1,19 +1,19 @@
 {
-  "atualizado_em": "2026-12-05T21:25:29.045521-03:00",
+  "atualizado_em": "2026-12-05T22:06:05.762813-03:00",
   "estatisticas": {
-    "critico": 24,
+    "critico": 23,
     "alto": 25,
     "medio": 1,
-    "baixo": 13
+    "baixo": 14
   },
   "itens": [
     {
-      "titulo": "Pedestre morre após ser atropelado por carro na BR-116, no município de Barro - Agência Caririceara.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFN3VVU2b2ZYVUJHZFBKM183dnpqRWZwRzRCclNadWF2emlhUXVka0NEWW8xYjdHRHJxMXctLVJaa3dHMHVsNkdINzcwM2RPSnRPR215Q2FFX1loZGdBRXJLLU1JQnpkUlE1VDAzUW5LdzVLelhuT2h6NjdwRHBOdnFmZS03d3A5TW01TzJRR3prMmJ1R3dWTlNDNDNMSFZfNzFEMHdTd3pkUGYySEdoRlR3?oc=5",
-      "fonte": "Agência Caririceara.com",
-      "publicado_em": "2026-12-05T21:20:53-03:00",
+      "titulo": "Região: Grave acidente com carreta na BR-116 - Notícias VCA",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkstVXY0SGFtdXFBWTdZNmRzNlNVSlBRRmNMRUlGbUtXcTVZSXpORElSMXFNc2liM2lRRzJZdnhJeWRXM3FMZlgtRGgyTVFjR0pieExvbkFhY21vekl0TFB3UW5SUFNkbnNVWUtUZ3ZtWk5hNHJSTlJUWDBWUXRTOFpJcDBDMHprRU5FQQ?oc=5",
+      "fonte": "Notícias VCA",
+      "publicado_em": "2026-12-05T20:37:21-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -160,17 +160,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Carreta tomba e é destruída por incêndio na BR-116, em Santa Cecília | - O JANELÃO",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVXc1MXlhT2d1ZXZxNVlyTVRwUm5LOHpMR1M5ZkZCOHRzYTRNWGlraTd0bTctcFZYUTBDTFkxMDZ0Qk1jLTdBd09VbHk2QXh3LTBHNlA5V0NFYVE2eHptNkdmcU0tOFFWd3AzZU9TaW96cW1mV3dSRFFRcFBBa0h3M09yMGstZFF0VDM5NGJGS2JjVVBvOXVGV0hOMjM?oc=5",
-      "fonte": "O JANELÃO",
-      "publicado_em": "2026-12-05T15:22:41-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -549,6 +538,28 @@
       ]
     },
     {
+      "titulo": "Acidente entre ônibus na BR-153 deixa 17 pessoas ainda hospitalizadas, três delas na UTI - ClicRDC",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcEYxbWNoWk5fT1VjSXVvUWZkUDNsdWVuaEVmejhGMGR5aV9YUzVRRThLaVNtNHFrbXhxdWRVT0VHVGUzV3RCdWZhM1hnalV2Nms2Rk4tSkM1OWlvelBVWDRTWXpDOHh2NElBT1pnM2JHcmdWZEJKOWVFQnZSVUEyZGh6NDNMRFZsZER0V0RXTmpGMmtES1E3V3Q3Zy1kUVRPNzl3dFNzbExuRGx1cU1Bc2xDcDFQSktqMkVwOHRwaHRFdzcwcDdKOQ?oc=5",
+      "fonte": "ClicRDC",
+      "publicado_em": "2026-12-05T09:30:02-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "BR-116 é totalmente liberada após acidente com carreta e incêndio em Santa Cecília - JMais",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSFJWZFQtZkhHSlM5cDZBcEItVW93VHlNRGRodmkycE8wcHhWSGhmek1FTmJSYzZGN3VYZkV2cHZ5YXRlQl9QUmhxbmZ3QXM5NTczNlAyYXhoYXpoc1FFNVB4Y1k5X1dPSFZIaFhQVUJySHVFdHFMczFaalhSeUxpa2ZJbE5GeEVxVzU5dkZmYndFV2JXb1NqYVlpZHF1em11V2N0aXFkanQybmpt?oc=5",
+      "fonte": "JMais",
+      "publicado_em": "2026-12-05T09:22:01-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "BR-277 é liberada após tombamento de carreta que deixou sete feridos no Paraná - tmc.com.br",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXRCdlM0QlVBOXE1c283bF9YYi1Fa2YtSllMaWF4LWhicm4weWV6QTh3V2U3T0Z0M1pWU0I5ZTBTSDJOZHMwejJJNG9UWVhrUUZmQmtGUFRIVVptZkhab1RrR2dnT3BqOUpURlRqYmhBRnBZYlNEbXV5MUt5dVN5aElTSUNXRlZ2SHBMN1NmN2QtYzIyanlZMDJLYUZlNVMxamFiQ0YtSDc?oc=5",
       "fonte": "tmc.com.br",
@@ -568,6 +579,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Trem da Serra do Mar tem saídas diárias - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZdjdFTzJPd2NtWmVQWElBUkhSZ254eFdsWTZJMUY0QW94NWZwXy0xdDR5STF0T0JueDBoN19uNnJRYWNfb2U2WkduMnVMc2NPTE56aGlMckxhWjhYZGdxOV9SSThlX2x5LWVNTHVvSFU2M05wOExENGN6OA?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2026-12-05T08:36:25-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -678,28 +700,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Carro fica preso em guard-rail após acidente na BR-277 em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pVXIyTXFxQTNUczJoWmRRSmtfb3o3UFlNMzZtV1YzUzkxZW5UclJPeEN2SUFpdUg3OWlnWDZaTEJPNXFhUXZacGxsWQ?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-05T02:49:08-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente com quatro veículos deixa sete feridos na BR-277 - Tarobá",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXo4RGk2RDFCVld5LUFLaTlDdDducGJoQWlfcXd2akVZZXlRakNCZUlVNC1tVFVTU0kyWXZRb2NFS0djQnp1ejFqanRjeVVYR1hEd1V1VlBaX1ZMdVotYklBSHVtcksxcUlWdmwtaEFFZDVGNmRlWEJQbW1Xb2dOdGtmcEhoaWlpTVpIU0QwSG52SjIzaWcxU3FlWQ?oc=5",
-      "fonte": "Tarobá",
-      "publicado_em": "2026-12-04T21:26:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
