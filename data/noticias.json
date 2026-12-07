@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-07T16:57:07.251574-03:00",
+  "atualizado_em": "2026-12-07T17:06:33.125846-03:00",
   "estatisticas": {
     "critico": 28,
-    "alto": 23,
+    "alto": 27,
     "medio": 6,
     "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Bispo de Leopoldina se recupera após acidente com feridos na BR-116 na Zona da Mata - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2MtWlpqM2R5QVF5RE1XSVBxSElRMXlnWm55T204MWJWQzdnbVcwNkJnUmJsZXBmSDV6dEVZUkMteGx1MU1NOWY5aHlFci1OT09UMXpoejFCVXoxU0p4WnN2THFxZjk2VGlWTEs4dEEwWDFoNW43RmtyTlFORWN0bHhMQjFpN2I4SS14NXpWY2RxRnhuZ1g3Mngta0VxM2FQRGd0aEFyMEZvWXRINURoSHlDNWRkUkhaY200aG5od1Y?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-07T17:00:38-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Adolescente de 13 anos morre e três pessoas ficam feridas em batida frontal entre carro e caminhonete na Fernão Dias, em Cambuí. - www.pousoalegre24horas.com.br",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWElnRnhpTlpPX2c2Uk9WLUI1ekhzV2xzbG9FajlOZnRIcTdFTmlPVnZLcjdEckZtY1Jha2E1SXg2SXo2RF96TEZNTkwxZjNDbUlxRG1JVUsxZUdWTjBUSlg5UGJfR0FGWnJmR0xpWFRsbXFlYzJYNVRtSjZPZWZNYTVsblNkM3cyWndUN3EzUFpwdzN5Qk1xVHlCcGN0cDYtamlvS1djSHdJX0ROTGZDR1hxNFk5S3RyNnFYVlJjejY0eXA4OEx2QkItODFPYVNHZ0NyOGJNQjAtMGt0UTFBQjNHQlh3Z2Z2SUZTdUxYdUhJZVBXQUJZRmJFYmZST0FrbFE?oc=5",
@@ -38,17 +49,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Um motorista ficou gravemente ferido depois que o carro que dirigia foi atingido por uma carreta e prensado entre dois veículos de carga, na BR-116, perto de Santa Bárbara, no centro-norte da Bahia. Segundo o Corpo de Bombeiros, o carro passava entre d - Instagram",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5heC12d3RVd3pCTE5kSmRYMmh2bWN0cXVHT3phUWJoZzdhblYwa05GNEdpalRibHJKb3YzQzNtdEgzNEhaS1pGS3RPc2lLQTk5WlNsRDVR?oc=5",
-      "fonte": "Instagram",
-      "publicado_em": "2026-12-07T16:21:07-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -162,6 +162,17 @@
       ]
     },
     {
+      "titulo": "ORTIGUEIRA – Mais um acidente na BR-376, proximidades do Posto Jotão - blog do berimbau",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9OaGRaS3N6cEZMM1FVNGdyODFwZTVPS29UeVF1REZZeDR0cFpsWUlXWG5JSWlNcEZlRnVuaThCdEUzeW9XY0NTYTRkczlsMzMwdDdrUDdJb1otZU5tMDVXX3VNb2x2NGFzUTVjTUtmNURsTTJFWi1mQ3M2c1FXcU11VkQzSThoc2JVQkVGNURFMDh5ZnNvcA?oc=5",
+      "fonte": "blog do berimbau",
+      "publicado_em": "2026-12-07T13:42:40-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Ratinho Junior anuncia projeto de túnel na Serra do Mar, entre Curitiba e o Litoral - aRede - aRede",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRjhCZ2QydlN5cXVjak55Y2wxYWZVRmxLWHBkTkdWQmkyVUNWNWpFZk8xRHVaVGRfeWREUnBxNUtDVllrbFFCUUtZcVVQUUFxM1lJWjZ6dHZsbU9BcVF3TFZhaEJ3X1ZfRnRaWF9JSjZjcU94Ni1vX2pxTDk0RjRzLVZjS1NDcmg2dEVEOHJfSHNPcEUwMjVjV3AtTTF1OEpHLVFYYkV3SzVmLWY4Z3BGUVMwenFuMXYwZVHSAcIBQVVfeXFMT09aZDV0VGRiZFZ6ZTRBb0h2VnR3bTRwS3U2ajJ5c01DRWFBVzVPVlE0S0hLUWEtTEtJTWxDdmlPR1JaSUF0V0c4TUJpQ0FNdG4yQTJLLUdWMVZ5S0JRSkZtckI3NE1IQ3U3RFhHdlcweVMwc1htLXBWeEJ4V2NGZGNQU2hsdlFfcXYwUTVWc3lpaTF0czlKV1JJU2lueG1Qc19LQVV0U3ptLWFFT21lbll4MlpDeS1Mc3c5MXp4RUNaUkE?oc=5",
       "fonte": "aRede",
@@ -192,6 +203,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Tragédia na PR-151 tira a vida de dois atletas do futebol amador no interior do estado - correio do ar",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNkZtOEpxQkRHRC1xTHZjR3pleWkyQ2NBWDJQU3Q0a2xmSF94S2RzNXNjaDlzdWdNSWFUZzQ3bDgwRU9hTXktMFB6TWlvYkJhSm03QWhiWWk5ZHYwQXdIcDkxWnVHUmZqY1ZNR241UTNjbFNEZGY3YW00bkhrczRHc19wby1hUDh5Zkd0LXhfMi1mM1NCRklpR1lFTDNleDZFNTNMXzFVVWVOYjB2azRLQXNpb1FBN185RnI0bFRXd2R1WmJ0TnZHXw?oc=5",
+      "fonte": "correio do ar",
+      "publicado_em": "2026-12-07T12:58:26-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -330,6 +352,17 @@
       ]
     },
     {
+      "titulo": "Colisão lateral na BR 116 deixa feridos em Capão Alto - SCC10",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGRsaG9pcFJueHBoTkh5SGpZVERDQ0o2STRVTUNUQkpWSTRPSTUzWWVHX29LdFVZVDZYaFAzQTJZd0RYdEN3Z0x6d0tGaXMycjd0dzdqRVdLTlc4VnFZc3pnckFOTnFnXzJoeHVVVmN1aDlocHVaYTdLODNfeUwxb2RjcXQzbXg5eEhEbkptTQ?oc=5",
+      "fonte": "SCC10",
+      "publicado_em": "2026-12-07T10:30:49-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Adolescente morre e mãe fica em estado grave em acidente na Fernão Dias - Terra do Mandu",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQi1iZXM0aTNtMzYtVWlsNWxnNGx4b3VSUDBNWXAwV2ZVdWZscC1iWGxnVEJwX0lGWXFNcnlESFlSYzgyWnFqTUtnUkVuWk5UR1l4RHNyMXNMQTlja3hWOGcxVDRTZW1JSWc1VkJuc2RpeHdKYmoyMDNvZWs3QXotLVVfWTFDbl91YllYa3lZajdrTU03bHltcGJzVVI1akF5YmJpS0NiWGxDY1ZoYnZIUVV1bzZPdDl5LXN2al9B?oc=5",
       "fonte": "Terra do Mandu",
@@ -360,6 +393,17 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Caminhão de Peritiba se envolve em acidente na BR-153 em Erechim/RS - Atual FM",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcVdsNDdLTktsbFBORm5oY1Joa1BuNUhaalZPeko0YzU3QXVfSzR6Z3VnV19MV21yNHcyZUJ5MkdaeHZQNGhacHIyMzFFNkZaYWFmUmNrVXpZODlwdWUzMks2cEMtVEcxQU1sOTQtQXJiemprbFhtMnpQUDVKLVA0aXpYOHk5VVQ4OXVIc1o1TTdYby1Yc3c?oc=5",
+      "fonte": "Atual FM",
+      "publicado_em": "2026-12-07T10:19:21-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -441,6 +485,28 @@
       ]
     },
     {
+      "titulo": "Ortigueira – Motorista morre em grave acidente na BR-376 - Cambira Notícias",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdm53bUxUbl9xSmRYUXAxVE1Ybnh3QjNMU3l0N3RRRmR6bmc3STBhMGtIQUJPZHlnRWZNN2wyUkVNRlB2NUlXbk50NWE1SHpUY2lTa2xkUGZMQm4xUUpKNEpKY1huZ2xESEt4UENDNjRxNzBEVTVVM2xsOFdoeW4tVERkOVpYcDIzM3lVZk1maw?oc=5",
+      "fonte": "Cambira Notícias",
+      "publicado_em": "2026-12-07T09:14:46-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "MULHER FICA FERIDA APÓS SAÍDA DE PISTA NA PR-151 - Blog do Chaguinhas",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc2lhV2xuV3VabnlHcHVPS29MQ0ZUaVU1eG9PQ3l1UVZLaW5aWHg5eWR1ZWc2ZnU1dUtUelRCN19BSVliY0VmSWRhOHNVUm1POFowcTJpdjRuMzA3WUs2YWZPRWMzUzZkY3B1M2lmbHBvOTVrWHM3UU83Q1NHVW1mQUJqeGZSbWVtcmp4MlFvQQ?oc=5",
+      "fonte": "Blog do Chaguinhas",
+      "publicado_em": "2026-12-07T09:09:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Acidente com caminhão interdita trecho da BR-277 em Morretes - G1",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVDVxRmZkOU1DTVl1anlsY1I4Vi1QY0U3ODdHa09xZ29OQWp6YzRhU25EUDBmTWxGVVJ6bjJZbkstSVlzSi1CMEpXWUlLc2lLWEt6NU1NeWg3NWJJb3h6djVOS3A3WlRTLXhXUVBIbHA1V0t5SDJKVng0YUlVYkVMRnRYbUdTeE40b3BNMWEtZ0EzZTBQSm5HbDlqV2FqbThselBzeXA4eDByOS1QeDJUXzYwOGJmWXVKYWFXcEd5dWh2R2h3VmRjS185M0N5TUnSAd4BQVVfeXFMT1VhdUdpbngyaFRZUEZmUlVNWE5tc1N6eUdLcFEzelB3c00tbmRxMnVGME02Yi1EcGRpeUdoWU9KUnNuWFExM2tDWW43LVhTS0Z3MjNQWGZFTkp6RmFpNGhRMUxEaUxvWWhQUFlRYWVDUTV5ZTQtUWJpY2MzaVM4NXE3aTBmWGJuTUxLLWFjS1drNXkydU5WSjRrUG9rM09LSUF6LUNyTS1LR1NaR19LbXpwV3Q1aG1SQk1ZUzU0UC1tLXFqX3gtRmVJaUZ2Z0xOV21taTZMdWdGY3hCd21n?oc=5",
       "fonte": "G1",
@@ -471,17 +537,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Colisão entre dois veículos deixa um morto na BR-376, em Ortigueira - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaXJBMXpvOUxYbGlFeG9PM1FYa2JPOTZRSjhwQjY3OU8xcWpoUjc3aVc3X19hOFpXeGU4alVrN3ZMUFJXbF9GUDluYzV6d0gwNEViOFlTczFVQTliR1ZIMEJKbTdYOXpUWW5pNDNuRHFoQ3BTbDhEZjFIeHNsNmlzWnFDWGJwek1nalpuMng1c0p4b09NMVZNQTBLWXB6V00xd2xkYnR3T1BUQdIBsgFBVV95cUxOXzVpUGdkZXprb1otLVQzal9SdEtuREV1a0wtRGNKZnFrRGQ2R2JWWnVZRGRjQ1J0ZGVLNDRhdmM5bzExTlREOEpSYXpsN1NlN0d0RG1vX1RXR0E2RUZlMENEWmdpNnd3WWIwRHRSQ3Jqd1g2N004aEx5b0g0c196WGFxamN4QjZ5MF9tR2xkd1VrSklGWVZUN3k2MmtxNjNLdEQtM0o4bFl5N2gzcG0tVHhB?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-07T08:47:32-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -757,17 +812,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal mata idoso de 73 anos e deixa três crianças feridas na BR-476 - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1ZvWUo2Z2JqTGVMQnJmTE9iRDlMUnJmbFl6N0hsanV1NU51OWhoQnIxT2V5MllLSThWdEc2Sl9QdEE5Mi0yOFh1WFlWR0MzS0JVWHlVUzJhbTZvTjlqWDdNdUdYQ1B5TEtSR3RGZDlfNmViTXlzNTY5NWRCV1VfNWUtTGlDeHZzMkhqeXBER2owSFBRYzJnQzBQX3RVWXJtbFJxb0Jn?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-06T16:58:10-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-476"
       ]
     }
   ]
