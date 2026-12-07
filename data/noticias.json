@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-07T06:12:36.302304-03:00",
+  "atualizado_em": "2026-12-07T06:52:29.839408-03:00",
   "estatisticas": {
-    "critico": 29,
+    "critico": 27,
     "alto": 15,
     "medio": 2,
-    "baixo": 9
+    "baixo": 8
   },
   "itens": [
+    {
+      "titulo": "Motorista fica preso entre duas carretas após grave acidente na BR-116 - Se Ligue Bahia",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWd6eGJLWmxYX2gwVFlOZ3RqekZwamR1ejN4WUNqVXdncFozQXgxY21sMEtfbnA2TEFETlJ6MlFVWkQ1bUxBemx6ajJOekdtbDR5TlZhQ2VDTXdtNlBnbTVjQmRzQnQ5aGZYbHB2ODN1TUNRWlpsUmlQNWp0V3ItTUE3WkI4VHN6dUt4ay1DbkEzVlk1UHE4SWJjQ0p4UXNCbkx6ZFNaR3g?oc=5",
+      "fonte": "Se Ligue Bahia",
+      "publicado_em": "2026-12-07T06:45:21-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Carreta carregada com soja bate em carro e provoca interdição da BR-277 - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNazBRRDhkQVo1Wk5hNTBraF92YVlKa1Jwcy13bERpcnc2VHFRTHJaLXhtb2ZsZk1tQmt0M0ttT0lqSFBDX0oxYzB4blV6OThmS2I3ZHFsZVRheXlMSDVtWUdxZU1uOS1GS2Jpa1pRdmxfVE9QVXFoN2NpWHBEajVIdnRxNGdYY0gtbU80YTRWcHF3TWtQbzRFTGtqX0VqZjl2bzJ1bU5vUjNRT0RrMWI3RmFSdkI?oc=5",
@@ -104,17 +115,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Carreta prensa carro e deixa veículo destruído na BR-116 - Itamaraju Notícias",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVm9IR2p3WHFSdkRCNHA1RHVPMzJ4V0RXVDlMMlV5R3MwdWdmbGNVSFpOUm9rdHl5dGt0dm40UjlTbWVSZGpSTUV3Z1FWMC16N2M4RlNfb3V1WVYyTEctVFRFUzhESjZHZjFsZUNIOVJVNHN2TkxJNlEzbzF2VFRaYkktaC1Bb3RjNkVDZHloc25PME96elllZlkxVC1jTG1wRTF4WUR5NVkxbVZPb29TeGczbkVydw?oc=5",
-      "fonte": "Itamaraju Notícias",
-      "publicado_em": "2026-12-06T21:44:06-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -448,28 +448,6 @@
       ]
     },
     {
-      "titulo": "Motorista morre após colisão entre dois carros na BR-376, em Ortigueira - Band",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUlg5Wk9waXNNX05RTnBvZVFHSndQX09VR0Vralg3QldVXzBtSGF3TFNRdDVhMm9fQ2pHN3l2XzY0ejNIOEdnRWxsUnRiSXhxSjk3eTZfcFJxWGU4dmF0NFloS0dZanI3NnU2VnM2cXdMQW10WHBhNjNWc2ZhTUhWdXAtTmtsYkJFejRYR3RsWmw4c182VzdaeWZVOWZTZXBNU0E5dmpPX0ZQZw?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-06T10:49:06-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Condutor morre após colisão entre Fiat Elba e Jaecoo na BR-376 em Ortigueira - CGN",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT0gtaHR1VWtWOEVEd3NZbFBTekJmak1Ea3RrMXMyX2ptZjlOV0NsOEFvS3NVQzV5a2FKS3MzalV3Y1RZUXVEV3FoVkE3aFhvelNjSVVUclBqbDVubUtaOFFCRFh6ZVZHMC1EdU1DSTk0dWJqRWY0dWJydmZ2RkpSZUlNbXgxSmw3RWpYUGlIOFRMQmpvaWJ4V1ljZGgwWnFkWGFqcXJLVWx3dE9PRXprSQ?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-06T10:37:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-116 deixa duas pessoas feridas após colisão entre três veículos, em Caxias do Sul - Portal de Camaquã",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZFMzdHpCWm1SM3A5MWZWbUZLc2p0eGJfNmxOQldCVlpGbmtBckRPNTRKclRkSlA3Y0lCTFdvbk9Uc2lUUGpnQUJFV0p6c3JXX2VkLVVmNDlSMHRXc0Q2R0ZUanU0bC1xSWhoQzVUbkhJSnNBVU15ZXljVGZaRWs2Z0dkS2EteGpBdklsNkpfbDNUWDE4d1ZJcnVITXF6WkhGVjRlR0xYNVNTR1Z3NjRaMDk1X1pSYVBjbzdxRnYwSWZlSW1vZllpZFhURzQ0dEdsVS1yS2NxQk1hM1JGY0VqUXBhYloyQQ?oc=5",
       "fonte": "Portal de Camaquã",
@@ -599,17 +577,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-376: engavetamento com oito veículos bloqueia rodovia - Agora Litoral",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmQ5c21MY1pkYnBzOENzbW8tdE11d0pKc3QyVU0zbkdTN19aTGhwRVZtdnFJa25Tcm13eHQ0N3RSajhDSm81cUJpYUU4SllQY1lVc2ptVXg1T09MSUFuSFZpSWpOZllBc1RISHA3aklNeWpmeWxocVA4ajZHcUd1aFJvMmVmTGprZF9RZF9FczIxb2R3Y1dqOUE0VTRtR1FkYlRvWXZSWks4ZHZxNzhMOVUwZ3FURzFSMi1JR014aw?oc=5",
-      "fonte": "Agora Litoral",
-      "publicado_em": "2026-12-06T06:23:38-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
