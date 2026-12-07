@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-06T20:59:13.500524-03:00",
+  "atualizado_em": "2026-12-06T21:10:52.749367-03:00",
   "estatisticas": {
-    "critico": 29,
+    "critico": 30,
     "alto": 13,
     "medio": 3,
-    "baixo": 9
+    "baixo": 8
   },
   "itens": [
     {
@@ -16,17 +16,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Quem eram os dois homens que morreram em acidente na PR-151 - PPNews",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUzlqWEhJYjFpNGZTc0VmbDJnTXNMc3VlMTlhNE1wcVNObEtDRXUyQnZwYmpNX0pPV0dmNENQTDhIYmxoMjg3Z0tyOWpmd2h4N3lLV2dFSDdHYjFfT3hoTU82NjRuaTJHTWZXYmt1LUpwVUpqY1VtemVBUTNZOVNPUlN6ZldsSkNKVkp1dg?oc=5",
-      "fonte": "PPNews",
-      "publicado_em": "2026-12-06T19:56:02-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
@@ -52,12 +41,12 @@
       ]
     },
     {
-      "titulo": "Caminhão carregado com pneus tomba e bloqueia BR-277 em Balsa Nova - Band",
+      "titulo": "Colisão frontal entre caminhão e carro deixa dois feridos na BR-277 - Band",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaE9sVGwyTVY1Rmo1alhfcEZldkhnSmxZU2tmVjhjbUVKc1lvb2c2eEFLRkUtLXpaZ2VXVWVzZFhPTlhsSDQtQUtJelFSVHo1b3o0OFlFb0ZpdllUbS1fWC1PZ21YTjF2Mnk5ckl0bk5XLWJSUVpFRUtnUk1Hd0JJY044SFZVRExMcFlRZG9JTkU4Z2h2RHh0Q3RjVUhHcC1aVUdLag?oc=5",
       "fonte": "Band",
       "publicado_em": "2026-12-06T19:21:42-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "critico",
       "eixos": [
         "BR-277"
       ]
@@ -574,6 +563,17 @@
       "fonte": "Marechal News",
       "publicado_em": "2026-12-06T05:08:50-03:00",
       "resumo": "Dois homens morrem após carro sair da pista e parar no canteiro",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Carro sai da pista em trecho de reta da PR-151, capota no canteiro central e deixa dois mortos no Paraná - Canoinhas Online",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVkJVV3J2YnVuS1ZVZUwxT3h5MXFyMkRxRjhSZlF3ZVZfWS13OThMelU3Uk5jLWx4ZWYxZUtrRWJmR1lRam05Y0RVbnVvNWdnam5hdmlkeXhkeWFDUEhlLVBMOFRaaU1kQngycGRxUnBodkFFVjZhdjBLVVdsQURvUTJLMDV3bktmeUFWVENrbVQ0ZXpNOEhOMVFlOHY5MzYtb0MxbW1hN2lFOGdCN2VjUTBobDhYejNWb0xaSmMyZjdIR3ZUN2paUTBHcXFOQW50OXVhTW9hNFo4YmtQV0tkNw?oc=5",
+      "fonte": "Canoinhas Online",
+      "publicado_em": "2026-12-05T23:37:23-03:00",
+      "resumo": "",
       "severidade": "critico",
       "eixos": [
         "PR-151"
