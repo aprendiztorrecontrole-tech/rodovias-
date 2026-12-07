@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-07T08:53:07.969491-03:00",
+  "atualizado_em": "2026-12-07T09:06:10.401078-03:00",
   "estatisticas": {
     "critico": 30,
-    "alto": 17,
+    "alto": 16,
     "medio": 2,
-    "baixo": 11
+    "baixo": 10
   },
   "itens": [
+    {
+      "titulo": "Acidente com caminhão interdita trecho da BR-277 em Morretes - G1",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVDVxRmZkOU1DTVl1anlsY1I4Vi1QY0U3ODdHa09xZ29OQWp6YzRhU25EUDBmTWxGVVJ6bjJZbkstSVlzSi1CMEpXWUlLc2lLWEt6NU1NeWg3NWJJb3h6djVOS3A3WlRTLXhXUVBIbHA1V0t5SDJKVng0YUlVYkVMRnRYbUdTeE40b3BNMWEtZ0EzZTBQSm5HbDlqV2FqbThselBzeXA4eDByOS1QeDJUXzYwOGJmWXVKYWFXcEd5dWh2R2h3VmRjS185M0N5TUnSAd4BQVVfeXFMT1VhdUdpbngyaFRZUEZmUlVNWE5tc1N6eUdLcFEzelB3c00tbmRxMnVGME02Yi1EcGRpeUdoWU9KUnNuWFExM2tDWW43LVhTS0Z3MjNQWGZFTkp6RmFpNGhRMUxEaUxvWWhQUFlRYWVDUTV5ZTQtUWJpY2MzaVM4NXE3aTBmWGJuTUxLLWFjS1drNXkydU5WSjRrUG9rM09LSUF6LUNyTS1LR1NaR19LbXpwV3Q1aG1SQk1ZUzU0UC1tLXFqX3gtRmVJaUZ2Z0xOV21taTZMdWdGY3hCd21n?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-07T08:52:20-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Adolescente de 13 anos morre em colisão frontal na Fernão Dias, em Cambuí - Jornal + Bragança",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd0YycHBMeWNHeFZ0eXBrejA3SFRMeURoT2RTSE1SUTNvU0ZRMkVMOXdyaEZTeVJrRUF5Zk9nUC1TWDE5NjhXak1fc29JQS1RbkFMdmVFMkhDcVNEVlpQSFFsT0l3WHdUV0tMaXNXME1jV21OV3FfbDVhdi05bktjeHRGTzdvME1MQ2VRVVh3SXdsWVFJUXdUNnhLckJPVExBVElLYmlHM1F6dUFPZlJlekxPY1BVYXZYSHc?oc=5",
+      "fonte": "Jornal + Bragança",
+      "publicado_em": "2026-12-07T08:50:52-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Motociclista morre após colisão frontal com caminhão na BR-153, em Ibaiti - CGN",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX1JhcVFSeTJZV2ZTZ0draU5CSW4tNmRoRnZ5QXp3aUhpQWp5QWtkcUpFLXVuTnFvTFV4ano2YWE4RGtUeUkzYVdNRUEzTk14c3hMWUtEb3Y4N0JNd3VKUmI4RUJFcmF5aUNqZl9TZHZmTktjVkoxXy16MzdyTFp6XzQxSllJZU90Z0dVTjU2ZDVNdGNFU2xjY2NVNWQtXzBxRVFlY2F3NzJHcmc?oc=5",
@@ -16,6 +38,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Acidente envolve 03 veículos na BR-116 - Rádio Acústica FM",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HZ3J4c1V1REZWLTZEeXduTEtyMDRWWVFNLXQtWHE0OVNxa0MwLWlmcElSU2Jnc1hmQk9tcHRvTDlwbGprd3VKMFVvN0NldkdoQlVrNWdiVnJJeTBKNlVPQ2ZxVE9mQllGY0xRc2t4TGlWb2M?oc=5",
+      "fonte": "Rádio Acústica FM",
+      "publicado_em": "2026-12-07T08:43:21-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -85,17 +118,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre caminhões interdita parcialmente a BR-376, na RMC - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMlBpWUU1a1ZZZDZLVF95SnJYeWFtTG0tLWxjY183S0RnaEF0SzhwNnNPcXhGTGw2ZTM2VEo5VFd1dVlKN2JZbl9jNUdQakgzLUJJQ3FRclRSOXJNTWNFNWhneVVhbEkxTFNFSHdLcWlKcW1CNGdqNHFQVjZuNWJhT01BVEs5OHJvRmJueFcwdGFOdw?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-07T07:41:30-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Acidente entre caminhões interdita a BR-376, em Tijucas do Sul - Band News FM Curitiba",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjJvSHlCVHNXbmFCUjRfM0UtQ2Zhb3dYNHZhX2RieXhrMjktYlQ3VTl4ZzZmZ3dJa2d2TGlJR3QzSHBrVFZDU1ZHYXBBRGZfeUZsVEtlLWVDTjNiN3Z2S1JrZXdqMk1mc3MxT19uNTJ5NjZqZVFNZUhKSEotRnlJdUxRVzJjZmp2OGdDWll1bEtLcFVRRVFIUw?oc=5",
       "fonte": "Band News FM Curitiba",
@@ -162,17 +184,6 @@
       ]
     },
     {
-      "titulo": "Colisão entre dois caminhões interdita parcialmente a BR-376 em Tijucas do Sul - Portal Nova Santa Rosa",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeEFBQ3d1UFN4QWhzSnhRV0ZMLWItU1haODBZOG9uZjBSRGRTc0lPM3hEZWI5NWg4SllGYnJpR2FwZVdqR203enF5UUNubVNYTklVcXVnRFg3OTluMzB3Z2NEeUF0RmpRRkdJc21keVlzV1hXWjhhNUcyU00tOHRXdWVoTkdIUTRIeTQtcEhVc0JWWm03OEV1WURaTHhyZl9ER3Y5SkUtLWdpa0FrUktQZlNXTE1fUTR0SlRWYnV3?oc=5",
-      "fonte": "Portal Nova Santa Rosa",
-      "publicado_em": "2026-12-07T05:50:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Mulher fica ferida em acidente entre carro e caminhonete na BR-376, entre Jandaia do Sul e Mandaguari - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb1BtUGF1Z2VlWVNsMk1aTWdLSVdualdLVjM2ZmQwT3hjclNIN1BBdjRXZHZ0TlJ6R0F3RHFERHM2MFFsZGdMcXhvMDFxaTJ6WTdCVEFBTWVZUkZSTjZIRHQ4a00wYk84OHJiOS15RmpmWDlGYnpMcWFVcjBnZ1VBdHRuTXJsWTBOSzFRcTRsYm9IMVFzN3llSWlpOEllaFJ5RWFHMEdFbHdVblZybkhEUzM1cGNXT2VId0dEVWNkcmV0bGxkaE9GbjRacmlWdkFSRGpJVzhFWnlhbzQ?oc=5",
       "fonte": "Marechal News",
@@ -236,17 +247,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Colisão entre carro de aplicativo e Fiat Siena deixa trânsito lento na BR-116 em Caxias do Sul - Leouve",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWnU2eVVBTlVyVTB5TlNmN0dEd253ejBuYy1kV0RXQmZPUkZHLWsydGdrZFg1WXBlYkYyczdub1pqeXQ5ZDNlaTk3T1NxZ3ZfXzNlTGlCamtaemNidnFWSHd2ZjdtM2NJeE91SzRsdVViMmtCRFJONEllWmYyRFNpNzR2RjJYWFFPVzNVQlRILWFoYTRLd2p2R1BxdThZVWRVSVZHelduNHMwN1pQZnUyb1llaDZ5eXNTX3JVRlp5LVVEMVNQSHpQb2pqNFZNRzl5eVE?oc=5",
-      "fonte": "Leouve",
-      "publicado_em": "2026-12-06T22:00:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -327,17 +327,6 @@
       ]
     },
     {
-      "titulo": "Colisão frontal entre caminhão e carro deixa dois feridos na BR-277 - Band",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaE9sVGwyTVY1Rmo1alhfcEZldkhnSmxZU2tmVjhjbUVKc1lvb2c2eEFLRkUtLXpaZ2VXVWVzZFhPTlhsSDQtQUtJelFSVHo1b3o0OFlFb0ZpdllUbS1fWC1PZ21YTjF2Mnk5ckl0bk5XLWJSUVpFRUtnUk1Hd0JJY044SFZVRExMcFlRZG9JTkU4Z2h2RHh0Q3RjVUhHcC1aVUdLag?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-06T19:21:42-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Dois atletas de futsal morrem e duas pessoas ficam feridas em grave acidente na PR-151 - CGN",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQci1rRlRtQkpnN3VPblh1dlpCSEM0QWF1Yko4bG5vN194Ymg0QlpubUo2VXZRN2p3ZU02NUlvOFpRLTk0NzBFMG1IeFNFODNSSG56ZTBHZGkteWJaTDMwUG1hZDdWMEtyRnVVSGw0cHBEbVI3bllxaFFqNGpia2RseFRxeDhNWUFZZmRPMl96UTRxWWYzQVE3aXRleTdMdTFpT2JMenAzdkRPNDdEendpZnl2Tmd4ZHZac2J6OUhn?oc=5",
       "fonte": "CGN",
@@ -360,17 +349,6 @@
       ]
     },
     {
-      "titulo": "Motorista fica preso às ferragens após carro bater em carreta na BR-116, em Santa Bárbara - Voz da Bahia",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTUFCMkJvSkJXYjNnZldnamJQdzNhSldvWFEwR3J5NzFsYXdnMUplQzFTS252ZlF3Ri1DMDN0RjE0eDJKYVM0WEVrYzd1VmVWRExPS2wtWldzSXVDOXFmU24wRVdNNms2SVozd1R4OFZzc0xfbmQyb21tZF9zbVpjOW9KWm1LcWpxbWVrbDlTS0xaX2NTV0dTQVM4RE1OMm4xZFlqbVpiNTZlcEl0ak5BY1ctcmstZw?oc=5",
-      "fonte": "Voz da Bahia",
-      "publicado_em": "2026-12-06T17:18:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Colisão entre carro e carreta deixa motorista preso às ferragens na BR-116 - Portal Salvador FM",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRms5WWpfQWFDeXp3YkgxbExtYm0zV0hLSVZTQWo4Y051aUVIeXRhd1R1Nmg0eWJfejZVVXVPVlVhemt3Y28waFhlclA1ZUN6bUhtbnYzQ1ZDVmFfb19QcjdqSDhaUmxMa1YyLVV2YnZveFZCaDcxTlYyVkMyVGhFNlN1UkJFclVtbktCRmFKdWlaODIxdXhESVZyX013T1k3VmpqUDQxaVBrZWNSblpxeGpURkctMVBT?oc=5",
       "fonte": "Portal Salvador FM",
@@ -390,6 +368,17 @@
       "severidade": "alto",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "VÍDEO: motorista fica preso às ferragens após carro bater em carreta na BR-116, na Bahia - Aratu On",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdU5nT245ZEJzTHFXNG9VT2FZa1ViQTRrQUd6SDVua2FqUlpIOURfN01uWnB0aEZZZnBwOGhqV0c3YmtudWl6cVVtVG16N1NuaGN2UjQyV0JHdkEwc3dWblZZTkpFUmJNNkNmZXN4a2dOSmtLWFFjSE5mQlp0T3R4NUxGNndBMG1jZTFDaE9PTURFX3Y5SG9lOFQ2Z3A0VC16SlFidEJ6TkV3RTlPbDdSVExVa2w5RHFBUUtFcDlzRkdRdw?oc=5",
+      "fonte": "Aratu On",
+      "publicado_em": "2026-12-06T17:00:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -423,17 +412,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Caminhão tomba perto de ponte na BR-101 e motorista é socorrido em Alagoas - Alagoas 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTS1fc25tQmZmU3N5OFJiMjV6c2lrZGhzdTRQbmtvbFRWT0dGRHBKODQzbFJMTmh2MkxEQTR5R3R0NXg5Z1FWWFQ0QVZSNU13bkJQZnNZNGpBbnRnVGJrMmEtcFJudTFVWHc4TmhSY0FIT0ZOUHdQRG1Fck5XZGQ0VG8zSU9SdkZ4LWlTZjFzNXZUUDBUZUxRQnFxWmhXTlVkUi1Fam1tVTZuS0VEeWtRcUQwRXZwYmVE0gG-AUFVX3lxTE45UWZfZS1lbjZ6S3gtVkppUnF1b19mbmRaREFIQS1mN25USzBrMnJwYUNQdDNINzRJMXFRYVFoWV81Nm5vcUU1QmFYX3BVQ2lUX2hoNDJYS3h5bjJBako4UjhreXNBV1BlRGNReEVXTmF5ckRUMHllV2N0ZDZSZjZYdkpPVDNHaTNEREQ4dkU3S0xWSWdrZEhrVE5MRGF5VjhieERneHlRZlBMNGxnVUE4cGtYSjlfc2VjQTdwZUE?oc=5",
-      "fonte": "Alagoas 24 Horas",
-      "publicado_em": "2026-12-06T14:46:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -503,6 +481,17 @@
       ]
     },
     {
+      "titulo": "Motorista morre após colisão entre dois carros na BR-376, em Ortigueira - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0RlSzlaZlBteGhQcmprZ01rVnNJX0Y1Y0pQdE5sM2pRSmtFbVVtaUtqUlJwWkNlU2Q5Z1d0UC13OU50bjNUVVJuQ3RhQTZXam5hR0hpWUVBazg4OU5hRk5vVjFrX0VLVXlFWlZrS2NteDMzd0sxVW95d3poQ256V0tXRmRNMEV2d0hBOFZHdUVnaXFnQmJoTkZWdjFBUQ?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-06T12:29:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Pórticos free flow serão construídos na BR-153/PR para substituir pedágios convencionais - Estradas",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNkRfSzBfU3dscHFLdG4yeWJwMWYtVFlDQzFrUEQ1X3dlallYWUhqUHlaZ1JqdkJRZV9URWJuWm1jblU5Z2V0YkcyeGxGWklmMHhUSTQ0WjNud2tKc1FLU0NmRXJfMWN4QkdEaGNHeDY1SnRqSTRqSU0tODJjNmI2Y3B5MUtVekUwZGs5LUJmMEVKV1dTMDBBaU1JUEpTYUtFaUliN2s4YjVGcllyOU1HbXZlVQ?oc=5",
       "fonte": "Estradas",
@@ -511,17 +500,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "PRF registra acidente de trânsito com óbito na BR-376, em Ortigueira - Jornal Repórter do Vale",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGREN1BNeTQzcFMzdU5QdVE3aU1yci1hSkprZGtmTV9aRExYcjM0Y1VULWFuRm5GT0hHcjVDejlDMDZPeE9tVVFWdDE1aXdwV1hOWVVlcVcwQ1hDN0s3ZHhkQW44S0lHYUpaWjZ5OWtQRzdqOUxGOVl0cm5rR3BqSDRxWC1iZ0ktN2MzZFc2WXFTQkNpQ3duaGlfX0prMkt4OF9j?oc=5",
-      "fonte": "Jornal Repórter do Vale",
-      "publicado_em": "2026-12-06T12:05:47-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -577,6 +555,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Motorista morre após colisão entre dois carros na BR-376, em Ortigueira - Band",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUlg5Wk9waXNNX05RTnBvZVFHSndQX09VR0Vralg3QldVXzBtSGF3TFNRdDVhMm9fQ2pHN3l2XzY0ejNIOEdnRWxsUnRiSXhxSjk3eTZfcFJxWGU4dmF0NFloS0dZanI3NnU2VnM2cXdMQW10WHBhNjNWc2ZhTUhWdXAtTmtsYkJFejRYR3RsWmw4c182VzdaeWZVOWZTZXBNU0E5dmpPX0ZQZw?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-06T10:49:06-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -654,17 +643,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "BR-277: Túnel de 4 km na Serra do Mar está em estudo - Diário do Sudoeste",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSWdQM3lHSEc0am5DV0NrT0lhV19PNENxS2YzQW4xZE1HMkQ5TUJQVG1JOVZGMG9lNFFraTRnbWJlSk9JWWdkQ2tybTNodHZCbEZHM1JubmVkd2lzOUpzYm9aY0xQc0dkVms4b2lxN3lQaDFFX0ZZT21JRFB5aUNnc2Y0RGdFZjF1Y3B4Sg?oc=5",
-      "fonte": "Diário do Sudoeste",
-      "publicado_em": "2026-12-06T08:56:30-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
