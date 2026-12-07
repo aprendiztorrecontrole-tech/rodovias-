@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-07T13:45:16.482025-03:00",
+  "atualizado_em": "2026-12-07T13:47:06.166649-03:00",
   "estatisticas": {
-    "critico": 26,
-    "alto": 22,
+    "critico": 25,
+    "alto": 23,
     "medio": 3,
-    "baixo": 15
+    "baixo": 14
   },
   "itens": [
     {
@@ -38,17 +38,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal na BR-153, em Ibaiti, mata condutor de moto - TNOnline - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObE1rTkY4Z3IyY19PSURScDd0ZUFpZmVzTC1COHVQeEFpbFNpaWRrQkRqS0lpdUdsUkZyNlJGYlJrbjRfYWoyUWdwdktRbHJuTmx2aU54dlRlc3ozYlFvdlhHTWFCTVBQaHAtWTB1Z1RBblBTYnFDYVR5MzV0SWhXci1VdmJHOGV2SXoxeUdoV240cnhkeEx3TUNPSzlIVmdZdkJlWlpLYmN6UUpadnfSAbgBQVVfeXFMTXFLVHFHSjMxbXFXam1lU1hMX1dnajc1UWs4b2RjMzcwTzRaU2dVcDAxMVo2dlVNTGo0OUFkYzF4WVBBS3NwTXJNMDNpUW5zelAtdTdOWHNsbTdTc1pheU95Q0l6Y0RoSkhWcUJ2XzZxRXVhVVFUMFBvVldodEtaRXlOZGNsYmZpemM3UlRmVllfZnJ6TVc5NEx0UE5PcUsycThSVnJ3alRnSXlBYlliZ2VwWDJZRXNpMg?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-07T12:31:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -152,14 +141,15 @@
       ]
     },
     {
-      "titulo": "Colisão lateral na BR 116 deixa feridos em Capão Alto - SCC10",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGRsaG9pcFJueHBoTkh5SGpZVERDQ0o2STRVTUNUQkpWSTRPSTUzWWVHX29LdFVZVDZYaFAzQTJZd0RYdEN3Z0x6d0tGaXMycjd0dzdqRVdLTlc4VnFZc3pnckFOTnFnXzJoeHVVVmN1aDlocHVaYTdLODNfeUwxb2RjcXQzbXg5eEhEbkptTQ?oc=5",
-      "fonte": "SCC10",
-      "publicado_em": "2026-12-07T10:30:49-03:00",
+      "titulo": "Acidente no Rodoanel congestiona Anhanguera e Bandeirantes em Cajamar - Destaque Regional",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTHZlMW1YdDRKQTAyX3loeVlvRlZ3WjdMajd6RFBEakxkVU1DRjlpUnEtMjJFUTZ5U1ZyTlVIckNnRGg5d01RT1lHMlFhRTNLMF9CNVRaRUVQekJGMjA0RWRMdWRmRUdnVUlpQXR4YVk0NTEwc200c01IamdMYmIxQlNwal9QOF9hcEU2dUdabGlsdkp6T2F1WXhNRkZJeGZrU3hUWQ?oc=5",
+      "fonte": "Destaque Regional",
+      "publicado_em": "2026-12-07T10:35:23-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
-        "BR-116"
+        "SP-348",
+        "SP-330"
       ]
     },
     {
@@ -207,6 +197,17 @@
       ]
     },
     {
+      "titulo": "Motociclista morre em colisão frontal com caminhão na BR-153, em Ibaiti - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkRpTGFsS0EzRXpwbDY3NjdoT25uSmk2YzZHVkw1M2JtU3NJZ0lXQklmZFdqRTJpYlRpQWpYdjN0djRqVjlrNFhLaVNnSVhSUHdsVDg5TTVYYnA0Mzk5NFR5V2k2empHZi1rWXlIZWZ3WHZKV3p5R2pzVVNXMDFzSEZxUkdjb3VfMVRvVGtWOUNIY0RqcTR4Y3JLTmpVUQ?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-07T10:07:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Adolescente morre e cinco pessoas ficam feridas em dois acidentes na Fernão Dias em Cambuí - G1",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcHMyN1lNaUhhTW5Wa1V0bWhDVU9meExKbzh6Vi1HRFNHdkQ1Um5fd1dqZGhWclk4RG9fWWp0WXhocjFqVnl6NU5IWFZ0OFJEblA5Q3hmdFRNNC1LUFZTaTMyckU5Qk5WOEQ3M3ZWQkktZlZUVmdaLTlTSVJuSkc0aEhVeEtkbkVYMFlOc0YwOTdlRkNJM3pmVEluenBhakpnUW1jckVEMUxRcXNfSDd4S0s5SW9ESUFaUy1QLW1SQUxjU09DYVFJbE83MUk5Mm1Dd0xNSExibGZ6TXRTZ2Z2dy1ybFUxaml4dUxnLW55eWpZU3pNNXfSAfYBQVVfeXFMTnBzMjdZTWlIYU1uVmtVdG1oQ1VPZnhMSm84elYtR0RTR3ZENVJuX3dXamRoVnJZOERvX1lqdFl4aHIxalZ5ejVOSFhWdDhSRG5QOUN4ZnRUTTQtS1BWU2kzMnJFOUJOVjhENzN2VkJJLWZWVFZnWi05U0lSbkpHNGhIVXhLZG5FWDBZTnNGMDk3ZUZDSTN6ZlRJbnpwYWpKZ1FtY3JFRDFMUXFzX0g3eEtLOUlvRElBWlMtUC1tUkFMY1NPQ2FRSWxPNzFJOTJtQ3dMTUhMYmxmek10U2dmdnctcmxVMWppeHVMZy1ueXlqWVN6TTV3?oc=5",
       "fonte": "G1",
@@ -244,17 +245,6 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUpFZ1VfWHhESC1raG9hUVZnalgzYUxjcGxiUlFVX0JzYVR4dUc5dUYyLV9ac1paZzBDVlluUTVFQnY5cHZVWmczUzZ3bkRHZC0yWU9jLTNSaHFFZzR1Njd0RExpMTJUUnlHR1FsOGNKM05ITVJJVEJLRTFQWXVKRkEtdkRGQ05tTm8wWHJGMnNWWjdObGVkdWotVzlLNVQ3UHE5SW92cld4Ym4za3F2ZQ?oc=5",
       "fonte": "Tá No Site",
       "publicado_em": "2026-12-07T09:31:11-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre em colisão frontal com caminhão na BR-153 - Mídia Sudoeste",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc2lHSTc3azlPMG9JbzlsT1VCdXM1My1rTDJsUjdJcEJiT0VYcjNUVFNnX0NLTzRpLXpiOE1NLUx1Y3o2V2IwNllGS1Z5RmIxdHVzdWxnU2FZMnB3dU5uRHRycGZkN2pLX0YyNHRDdktZZXQwRWdYWHYwR2dSLVRibENQSV9ESVYzc2dEN2Q2MTEzX1p3NTlyTFFfdVhpZl9l?oc=5",
-      "fonte": "Mídia Sudoeste",
-      "publicado_em": "2026-12-07T09:29:47-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -361,6 +351,17 @@
       ]
     },
     {
+      "titulo": "Bispo de Leopoldina estava em carro envolvido em acidente na BR-116 - Portal Caparaó",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQblFkQXdFb1hvT29jYkdlZzF1MTVveFV6bzVhcHluMVliTEJ6bnFRUzVZMVZlMDZ1MnpmWlRidzkzSThqZFVOSWVaNjdsaEpwMmEzMktyUWs2OWQ0cWNqdldXQ1pTR1BoSWV3VG9BM29hR3MwRmZGaDJwZ1Nhanc4akRuMzJ4STc0ajNlcnp4Z1Z1Uk5fSlpIb0VMTGpnZjJYaFl3T0JlWDk?oc=5",
+      "fonte": "Portal Caparaó",
+      "publicado_em": "2026-12-07T08:10:15-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Motoristas ficam feridos após batida frontal entre carro e caminhão na BR-277 - Portal Nosso Dia",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOenpUc01mZGVleHd4R0tLVUlDYU5wOXFFZTRMXzRQNy1IZmZLZVF5UU1GcW53VkZXQ2tOUUN3aVZpTFEzdWd2Wk1sZ0FsTWFqMFhZUkhzSjVULTdwbGUyaHpwdWxiQ25pZnBEcjZMX2ItdmhockcxZmtHSXRnYm4yUlVZRzFTUXJnSlAxeDM4d1ZZT1pVQkgwUFJxYWRfY0FqZXZBWg?oc=5",
       "fonte": "Portal Nosso Dia",
@@ -413,6 +414,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Motorista fica preso entre duas carretas após grave acidente na BR-116 - Se Ligue Bahia",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWd6eGJLWmxYX2gwVFlOZ3RqekZwamR1ejN4WUNqVXdncFozQXgxY21sMEtfbnA2TEFETlJ6MlFVWkQ1bUxBemx6ajJOekdtbDR5TlZhQ2VDTXdtNlBnbTVjQmRzQnQ5aGZYbHB2ODN1TUNRWlpsUmlQNWp0V3ItTUE3WkI4VHN6dUt4ay1DbkEzVlk1UHE4SWJjQ0p4UXNCbkx6ZFNaR3g?oc=5",
+      "fonte": "Se Ligue Bahia",
+      "publicado_em": "2026-12-07T06:45:21-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -625,17 +637,6 @@
       ]
     },
     {
-      "titulo": "VÍDEO: motorista fica preso às ferragens após carro bater em carreta na BR-116, na Bahia - Aratu On",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdU5nT245ZEJzTHFXNG9VT2FZa1ViQTRrQUd6SDVua2FqUlpIOURfN01uWnB0aEZZZnBwOGhqV0c3YmtudWl6cVVtVG16N1NuaGN2UjQyV0JHdkEwc3dWblZZTkpFUmJNNkNmZXN4a2dOSmtLWFFjSE5mQlp0T3R4NUxGNndBMG1jZTFDaE9PTURFX3Y5SG9lOFQ2Z3A0VC16SlFidEJ6TkV3RTlPbDdSVExVa2w5RHFBUUtFcDlzRkdRdw?oc=5",
-      "fonte": "Aratu On",
-      "publicado_em": "2026-12-06T17:00:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Colisão frontal mata idoso de 73 anos e deixa três crianças feridas na BR-476 - MZ Notícia",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1ZvWUo2Z2JqTGVMQnJmTE9iRDlMUnJmbFl6N0hsanV1NU51OWhoQnIxT2V5MllLSThWdEc2Sl9QdEE5Mi0yOFh1WFlWR0MzS0JVWHlVUzJhbTZvTjlqWDdNdUdYQ1B5TEtSR3RGZDlfNmViTXlzNTY5NWRCV1VfNWUtTGlDeHZzMkhqeXBER2owSFBRYzJnQzBQX3RVWXJtbFJxb0Jn?oc=5",
       "fonte": "MZ Notícia",
@@ -644,17 +645,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Bispo da Diocese de Leopoldina fica ferido após acidente na BR-116 próximo a Miradouro - o vigilante online",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSU1ZZ1d4aUhjZHpJdG5ncWJmRS1odzFic1RzaVR3aUpZdnhsbUhHeWh0MUl4V0h3alhMTV81NTl6aG9TdFZmbkZpR1FBRTJ2dnA2ZGdtY2JCWFgxaFM5UFd5UnhfVnNJenZ6TEsySUdPZlVrOUVNX1dVdVlMQXFyMVNwRnVweGlSeUd2OGNrcDJRY1BDMEhsV2VkZ0hxamN4QS14cHNCN0FDb19raTdPZmlKQVNXUDdKRGlVcFRlNS00VHdBd0FjWlBvcVdYYU5UM2phLWl3?oc=5",
-      "fonte": "o vigilante online",
-      "publicado_em": "2026-12-06T16:43:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
