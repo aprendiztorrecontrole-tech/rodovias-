@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-07T07:37:36.548736-03:00",
+  "atualizado_em": "2026-12-07T07:57:29.998338-03:00",
   "estatisticas": {
-    "critico": 27,
+    "critico": 29,
     "alto": 17,
     "medio": 2,
     "baixo": 9
   },
   "itens": [
+    {
+      "titulo": "Acidente entre caminhões interdita parcialmente a BR-376, na RMC - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMlBpWUU1a1ZZZDZLVF95SnJYeWFtTG0tLWxjY183S0RnaEF0SzhwNnNPcXhGTGw2ZTM2VEo5VFd1dVlKN2JZbl9jNUdQakgzLUJJQ3FRclRSOXJNTWNFNWhneVVhbEkxTFNFSHdLcWlKcW1CNGdqNHFQVjZuNWJhT01BVEs5OHJvRmJueFcwdGFOdw?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-07T07:41:30-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Acidente entre caminhões interdita a BR-376, em Tijucas do Sul - Band News FM Curitiba",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjJvSHlCVHNXbmFCUjRfM0UtQ2Zhb3dYNHZhX2RieXhrMjktYlQ3VTl4ZzZmZ3dJa2d2TGlJR3QzSHBrVFZDU1ZHYXBBRGZfeUZsVEtlLWVDTjNiN3Z2S1JrZXdqMk1mc3MxT19uNTJ5NjZqZVFNZUhKSEotRnlJdUxRVzJjZmp2OGdDWll1bEtLcFVRRVFIUw?oc=5",
@@ -60,6 +71,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Colisão entre dois caminhões interdita parcialmente a BR-376 em Tijucas do Sul - Portal Nova Santa Rosa",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeEFBQ3d1UFN4QWhzSnhRV0ZMLWItU1haODBZOG9uZjBSRGRTc0lPM3hEZWI5NWg4SllGYnJpR2FwZVdqR203enF5UUNubVNYTklVcXVnRFg3OTluMzB3Z2NEeUF0RmpRRkdJc21keVlzV1hXWjhhNUcyU00tOHRXdWVoTkdIUTRIeTQtcEhVc0JWWm03OEV1WURaTHhyZl9ER3Y5SkUtLWdpa0FrUktQZlNXTE1fUTR0SlRWYnV3?oc=5",
+      "fonte": "Portal Nova Santa Rosa",
+      "publicado_em": "2026-12-07T05:50:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -360,17 +382,6 @@
       ]
     },
     {
-      "titulo": "Motorista perde a vida em grave acidente entre dois automóveis na BR-376 no Paraná - Portal Nova Santa Rosa",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLV95OEFJODhwNk9NTEJPdGFpRDlwOG1RazN2VEl3WVdEd2M0Y29SVWJTMXF0WWJqajN4bXZMMjF4ZUNQUmk0LVVrdF96TjhIanNSZGhGdnFhZkJPeFRoc3lvNk9aRGV6d0dGajV1enZ5dC1lekdIQmlydzg2LU9ZQ09sTmlwdHROSU9CV1pBalVXRE1yQnctLTN6eWU0MTNTVUhweFAwUWpJRVM2UU9oZXdRWVpsb3ZlUzJoR1RKVTQ0MzQ?oc=5",
-      "fonte": "Portal Nova Santa Rosa",
-      "publicado_em": "2026-12-06T14:17:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Homem morre e duas crianças ficam em estado grave em acidente na BR-476 - PPNews",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRlZ4ZHJaUHp6QWE2WFFMekM5YS1fR2ZpWGdpNWVfOThZR2drRzdmWFkwb29yTUlpRXVCVGNLZDBfeVE5NlRrYXB5MVVrYnFyb0pHWExPXzNYQlNJMEZwOXFmR0d6ZlFIR240N0lIWUpiT0NwZmJzVHhMOTRlYUFMbEEtRlhCMFBxTDJQU1FZYUNRV3pBMHFDOUpaOE8?oc=5",
       "fonte": "PPNews",
@@ -412,6 +423,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Motorista morre após colisão entre dois carros na BR-376, em Ortigueira - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0RlSzlaZlBteGhQcmprZ01rVnNJX0Y1Y0pQdE5sM2pRSmtFbVVtaUtqUlJwWkNlU2Q5Z1d0UC13OU50bjNUVVJuQ3RhQTZXam5hR0hpWUVBazg4OU5hRk5vVjFrX0VLVXlFWlZrS2NteDMzd0sxVW95d3poQ256V0tXRmRNMEV2d0hBOFZHdUVnaXFnQmJoTkZWdjFBUQ?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-06T12:29:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -481,14 +503,25 @@
       ]
     },
     {
-      "titulo": "Sampi Campinas: Pedestre morre após ser atropelado por van e carro na Anhanguera - sampi.net.br",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdjNtY0lHbm1MUzlYQWNrZ2NVb0JxSXhCSm9ielhxOUMzdmVvTGM5aFpIVW5JV3N2ME1JV3NBUUxMSXRReUFUQ2tta3FZTmNKWXhpR200X2RBdUt4d2hzTXJvcUM4UGx6dEFoaE43cHF3WW5aUlpvNklQTzJlbGhoZjJYSU5zbWlLRUNMb3Fnb0dwUWxIcmp6UzVTeGFXU3NxOUsyT2JlQzB5ZnUtMmwtdC1pOTRRQll0QTBzNExNNkMwdlRjMHdR?oc=5",
+      "titulo": "Pedestre morre após ser atropelado por van e carro na Anhanguera - sampi.net.br",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZHYzT2ItdTdsNG5XX1VZX2FYb1M2d2RsV0wtcUY3ODR4NXFpZE5MbXNoREpJaXEwT3h6bE1xTENmbFU1bHlHdTJEY0RTWnBBXzJ6VElrdk0tdWFyUkh1Q3luVlhWcmRDSUJTQmpaeEJFQTFNQ1QtT1JnOTdxYXhzaGdOSnVmLThpVFprWDRDX0JuUjd4UUV0RndpS1FuaG8zNVFvZG5YbEQybkM0OXVFYnk2M3VmX1lWRmJISVE1N3BrM18tdVFnN2pKRlI?oc=5",
       "fonte": "sampi.net.br",
       "publicado_em": "2026-12-06T10:50:53-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Motorista morre após colisão entre dois carros na BR-376, em Ortigueira - Band",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUlg5Wk9waXNNX05RTnBvZVFHSndQX09VR0Vralg3QldVXzBtSGF3TFNRdDVhMm9fQ2pHN3l2XzY0ejNIOEdnRWxsUnRiSXhxSjk3eTZfcFJxWGU4dmF0NFloS0dZanI3NnU2VnM2cXdMQW10WHBhNjNWc2ZhTUhWdXAtTmtsYkJFejRYR3RsWmw4c182VzdaeWZVOWZTZXBNU0E5dmpPX0ZQZw?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-06T10:49:06-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -518,17 +551,6 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZGNrQ2gwazJicnp1SzVHZ0JlOFN6cm5aZHdqaWxDQkRIOWRLbDdwa0Q0NTRPcVVxRGZnNlQ5UU9fcW9vYTR5NEY2T3hjdDZZNjYzOHBZOWFfX3R2azRPc3MtNy1XSlJEbnAxNU5QLUhreFdZb1lYLTJSNmNuVW11d1lmYjItU2FMVG5jZ1BMTG5fOE5kWktaYi01aDlLc1AzTzQ0YjJUZjdVXzdJX3pfWjFBa3VXM21MeWpqYVBGN0VLWElUVUx1aTJMUVU?oc=5",
       "fonte": "THMais",
       "publicado_em": "2026-12-06T09:32:42-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Duas mulheres morrem após Pajero capotar e atravessar a SP 330 - São Carlos em Rede - São Carlos em Rede",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd0s0cVk4a3haNTNKaVU4MFBoNUo0czMxVVFLNnpzeklPN21hNnlWZVhVRXZ1TUk5TWRaOXZETzF5RE9SUk9nQVM0aGsyWnFmUWhuZnlPMTBvZWRCOTB0ZWxUdjA0NFE5ZWpONU9Nbld0N2hjUkZqSGlyajZLRzF6bmlkT2l2ckxkVkRBMXVBb3IyLXUwa2dFVEJB0gGfAUFVX3lxTE9hbnk4VWZXYjB6aFdTZHdxVS15Rnp1eEk3U2RSZ2xxTnVYVmo5Z0p4ZnJZUjZGZDEtdzhHeE0ydVc0MkRKX2FRQ3RPLVlKM1FvbTVocldFd0JWaDZKcnlQZm1kMWdmeWdLRjUtemdpYl9VSkRrZThSeldWOHYtQW1NN1BfTmx1T0thVXhqQlE0aktkTnB6NkFyeDdWZTRlZw?oc=5",
-      "fonte": "São Carlos em Rede",
-      "publicado_em": "2026-12-06T09:31:44-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
