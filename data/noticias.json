@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-07T10:04:01.510255-03:00",
+  "atualizado_em": "2026-12-07T10:25:38.272481-03:00",
   "estatisticas": {
-    "critico": 29,
-    "alto": 19,
+    "critico": 31,
+    "alto": 18,
     "medio": 2,
-    "baixo": 11
+    "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Motociclista morre em colisão frontal com caminhão na BR-153, em Ibaiti - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkRpTGFsS0EzRXpwbDY3NjdoT25uSmk2YzZHVkw1M2JtU3NJZ0lXQklmZFdqRTJpYlRpQWpYdjN0djRqVjlrNFhLaVNnSVhSUHdsVDg5TTVYYnA0Mzk5NFR5V2k2empHZi1rWXlIZWZ3WHZKV3p5R2pzVVNXMDFzSEZxUkdjb3VfMVRvVGtWOUNIY0RqcTR4Y3JLTmpVUQ?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-07T10:07:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Adolescente morre e cinco pessoas ficam feridas em dois acidentes na Fernão Dias em Cambuí - G1",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTF96RW5aSGlsZjFGYVo4RnphUksxNEVOZzQ4SHJ6R0lSX3dJeHVBeEpLRmF2eWstcUF5U0VoWW5wOHNMSzJyMDlWeVFUVEpycmFfYmNqZHg4c29JTzhVa1NQZG5lbTJHUXg0cFpjYmZRTGttenFCcFRHbHhBMzktOEdUeEZXQXIyM1FPTUd2aGtFU19yclY1Y3N6QkJWa3JScmh4RnQtbDZUS3F6ejNDcVBDdVlIWTI0WWVPcmN2cTlfOVNobDctVjNZOVhOOFk2Q2hFSzJ2TlJCdmIwVk9Ec2dnLU5kUnfSAfYBQVVfeXFMTnBzMjdZTWlIYU1uVmtVdG1oQ1VPZnhMSm84elYtR0RTR3ZENVJuX3dXamRoVnJZOERvX1lqdFl4aHIxalZ5ejVOSFhWdDhSRG5QOUN4ZnRUTTQtS1BWU2kzMnJFOUJOVjhENzN2VkJJLWZWVFZnWi05U0lSbkpHNGhIVXhLZG5FWDBZTnNGMDk3ZUZDSTN6ZlRJbnpwYWpKZ1FtY3JFRDFMUXFzX0g3eEtLOUlvRElBWlMtUC1tUkFMY1NPQ2FRSWxPNzFJOTJtQ3dMTUhMYmxmek10U2dmdnctcmxVMWppeHVMZy1ueXlqWVN6TTV3?oc=5",
@@ -107,6 +118,17 @@
       ]
     },
     {
+      "titulo": "Ortigueira – Motorista morre em grave acidente na BR-376 - Cambira Notícias",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdm53bUxUbl9xSmRYUXAxVE1Ybnh3QjNMU3l0N3RRRmR6bmc3STBhMGtIQUJPZHlnRWZNN2wyUkVNRlB2NUlXbk50NWE1SHpUY2lTa2xkUGZMQm4xUUpKNEpKY1huZ2xESEt4UENDNjRxNzBEVTVVM2xsOFdoeW4tVERkOVpYcDIzM3lVZk1maw?oc=5",
+      "fonte": "Cambira Notícias",
+      "publicado_em": "2026-12-07T09:14:46-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "MULHER FICA FERIDA APÓS SAÍDA DE PISTA NA PR-151 - Blog do Chaguinhas",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc2lhV2xuV3VabnlHcHVPS29MQ0ZUaVU1eG9PQ3l1UVZLaW5aWHg5eWR1ZWc2ZnU1dUtUelRCN19BSVliY0VmSWRhOHNVUm1POFowcTJpdjRuMzA3WUs2YWZPRWMzUzZkY3B1M2lmbHBvOTVrWHM3UU83Q1NHVW1mQUJqeGZSbWVtcmp4MlFvQQ?oc=5",
       "fonte": "Blog do Chaguinhas",
@@ -173,17 +195,6 @@
       ]
     },
     {
-      "titulo": "Motociclista morre em colisão frontal com carreta na BR-153 - TNOnline - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZUZVeXNzeS0wTDdKR3laVldRMEZtak42NWhCTzVYS3dIRHM3YkRUTERLU1g1Ym1wR2RzcWs0Q0ZEZUhRUnhvMktrd3FYU3BLMjVDR29fZ3BEbFJkQWkyeE8teDRxWlF4SWdVcDlxRGFFMkJKYW9OMFAzSi11ZlZ4Wm9YaUkwNWFzck5NRHdfeXdYbUNMX2p1RG1QTEYzeXFjZU5aQlRHV2xtVFUxa25vc9IBuwFBVV95cUxQcTNtRmhfaXhsTS1YZy1hZnEycU4zVjd5OFBFU2NpOTB0cUZRWUtsbWJjTkpqaFI1OHhBMWpBN2VyX09SRDkzdFVUTW56R0s4RExFWkFPcFBmSVJhX0doQUJWMXYwNllsaHpQWkR2dnRId1RJa0JPV3J6VjlmQkZfRWYzam82LWlSRW41LVN4eXM4VXhLWW8zU3VKNFBMSi1HczI3RjRCa3BwVHNBRllGcWMzSkt6blk4SlVZ?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-07T08:17:14-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Mulher fica ferida após ser atropelada por motocicleta em distrito de Nova Bandeirantes; condutor apresentava sinais de embriaguez - Notícia Exata",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQb0ZxbXJ2WTRhaUxUMXJBZ2xWS3ZIcGtmYUk2VVd4RGdNSExoWEdJenlreEZ4d2NYSDJVazVQVUR5YzdiS3dSd0lHcEh1eDFGaHVFOTNET2VwNWlvRjlSc0s4eXFMNEdteWpKbXRmWUF5R1drNGdFcmpDMUdNVlhTTHRSMkdQblNsVWhsWWhyZ1hRVFJQc0lheUFiQ1l1VC11UnJING1vYXkzWVgyM3hSVzhSQlh1VmJKVnphVHFnZF9tSFBuT1FaRTBMNUVpUXUtSGFXdGpxMERfek44Z2tUTkRyMEFzQmtZWlA3bUNwQUpsZ3VMM0JrM01n?oc=5",
       "fonte": "Notícia Exata",
@@ -203,17 +214,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre após bater de frente com carreta na BR-153, no Paraná - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnhhTi1oRWtWclRZNmY0UlNKeVVHblVsOVpnLTJRN2sxcm9zVTFQUmNQZHVpYXpqY2xoYllDci1ZSENhSEtaOEN0LXU3Y0Z5cUlobWpWV2tDbHduMTlNeGlyLTRQamR2Ujh5c1IwYVhVU1dVMnRVZnFOZjd1QmVOWHNrZmpyZmJ6dF8zZHNwUFY3bmNMWTNnRE5Ed2U?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-07T08:01:20-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -261,6 +261,17 @@
       ]
     },
     {
+      "titulo": "Aurelino Leal: mulher é morta a tiros após saque de carga de caminhão na BR-101 - SulBahia1",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjR2dTFLd3oxVWxJNDYtb0hjbTlxbHlmWDRNdWxFT1FidnR4bHhnN3RiNTR5TDBPMmhqRUMtSDNsMmRJbVJQaG5Fc3NmclloWkpyS1ByMjJEVmNPbjNPeURycFlpb1gySVJqeWlZY0dYTDBEdjZUYWltZDNTMGJmeFVhZ0dzcE56SjY0NHVmYTRKb3FoLTJlY3B3SkZxLUEzT0dMRFF4SVd5NllpbXhucUtYVnB4ODg?oc=5",
+      "fonte": "SulBahia1",
+      "publicado_em": "2026-12-07T06:48:15-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "Motorista fica preso entre duas carretas após grave acidente na BR-116 - Se Ligue Bahia",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWd6eGJLWmxYX2gwVFlOZ3RqekZwamR1ejN4WUNqVXdncFozQXgxY21sMEtfbnA2TEFETlJ6MlFVWkQ1bUxBemx6ajJOekdtbDR5TlZhQ2VDTXdtNlBnbTVjQmRzQnQ5aGZYbHB2ODN1TUNRWlpsUmlQNWp0V3ItTUE3WkI4VHN6dUt4ay1DbkEzVlk1UHE4SWJjQ0p4UXNCbkx6ZFNaR3g?oc=5",
       "fonte": "Se Ligue Bahia",
@@ -291,6 +302,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Colisão entre dois caminhões interdita parcialmente a BR-376 em Tijucas do Sul - Portal Nova Santa Rosa",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeEFBQ3d1UFN4QWhzSnhRV0ZMLWItU1haODBZOG9uZjBSRGRTc0lPM3hEZWI5NWg4SllGYnJpR2FwZVdqR203enF5UUNubVNYTklVcXVnRFg3OTluMzB3Z2NEeUF0RmpRRkdJc21keVlzV1hXWjhhNUcyU00tOHRXdWVoTkdIUTRIeTQtcEhVc0JWWm03OEV1WURaTHhyZl9ER3Y5SkUtLWdpa0FrUktQZlNXTE1fUTR0SlRWYnV3?oc=5",
+      "fonte": "Portal Nova Santa Rosa",
+      "publicado_em": "2026-12-07T05:50:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -412,6 +434,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Quem eram os dois homens que morreram em acidente na PR-151 - PPNews",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUzlqWEhJYjFpNGZTc0VmbDJnTXNMc3VlMTlhNE1wcVNObEtDRXUyQnZwYmpNX0pPV0dmNENQTDhIYmxoMjg3Z0tyOWpmd2h4N3lLV2dFSDdHYjFfT3hoTU82NjRuaTJHTWZXYmt1LUpwVUpqY1VtemVBUTNZOVNPUlN6ZldsSkNKVkp1dg?oc=5",
+      "fonte": "PPNews",
+      "publicado_em": "2026-12-06T19:56:02-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -665,17 +698,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-376 deixa seis pessoas feridas entre Jandaia do Sul e Mandaguari - Maringá Post",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUVBtcTgxR0RFZ1FOcUlWaXRPQmlFYTNDbGs3RW42ZjZwM0ZwQTFULU5UZVQtVlh1bVBxX2psQ3ZHaVBhU1JvZTBJTUVibkpRbTlmU3g3bFVYOWF5eHVpUDRJQkl6TVZhSzZpVjM3QmJxTnphMU1uS2tBQlFGS2o1YzN2cFRSQkI1ZTVlaU9LZUlTaURDM1dXd2NsVmc1ZWpWTjVTM2NUaFBXSVY3Z2hkcXdwNEVzZW5KM2c?oc=5",
-      "fonte": "Maringá Post",
-      "publicado_em": "2026-12-06T10:15:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
