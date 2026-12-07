@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-07T04:37:45.346588-03:00",
+  "atualizado_em": "2026-12-07T05:27:04.404441-03:00",
   "estatisticas": {
     "critico": 29,
     "alto": 14,
     "medio": 2,
-    "baixo": 11
+    "baixo": 10
   },
   "itens": [
+    {
+      "titulo": "PR 151 - Dois homens morrem após carro sair da pista e parar no canteiro - Portal Guaíra",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcnRWNEgyRWJXOHV0TnhqV3VnYVNBQnhjS3B1MjhhRThacm9uZG1WU3lNVTNaQ1hlamZQdDEza1czc0xhcDdkVGJxbkppZ3U1a0JXZTZSRG1MTzl2Vk5FU2hER0FkMW1VSWVFa0pBQUcwbHVURmtCQjVlT1JzWFFqVHd3OWdnR3ZpLU1LbnFtVnMxYUhvWWhOS2U1QQ?oc=5",
+      "fonte": "Portal Guaíra",
+      "publicado_em": "2026-12-07T03:31:29-03:00",
+      "resumo": "Dois homens morrem após carro sair da pista e parar no canteiro",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
     {
       "titulo": "Motorista morre em colisão entre dois carros na BR-376, em Ortigueira - Portal Cantagalo",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWTRUN1VaNllxU0lXS2JlNTQ1MUxIUElNcE51REgxM0tBa3Z3R3ZpNTVZNHJtZDhZVUhha2t3czE3bDF6cXJvdDJ0a3FlQ1RBdGV3ZzJ6eGFqWm1nVmtGWGxpSFJTbHpoV085OTRxZnhkSDVnRTZ4Ums0ODJsN1ZwMGFUV29YMnVQTWxyNVFwTjl6dU1HaDJPd2VYai0xemRwdGJnUWdtSVFQQ1k?oc=5",
@@ -173,6 +184,17 @@
       ]
     },
     {
+      "titulo": "Dois jogadores de futsal morrem após carro atingir canaleta na PR-151 - CRN1.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZi1jUVlTdWpvbjBVcWI0V201a2VpYnQzTUhzMUJuMUs1enBBUmVRVHgyRWNuLUZtcEpBYkZ1SE1hbHJmMngxZUtJaV9YaUlsbmdxRGRqV2R2bDJCRGg5Zl9HWlh2YnhISC1xaGt5dnBkc1RvMVgtcjdMY19BTzZDVzJGZ3dBRnFueFh6UGZaam8zOTQ1VDY5WERZc2xxQQ?oc=5",
+      "fonte": "CRN1.com",
+      "publicado_em": "2026-12-06T17:44:11-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Motorista fica preso às ferragens após carro bater em carreta na BR-116, em Santa Bárbara - Voz da Bahia",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTUFCMkJvSkJXYjNnZldnamJQdzNhSldvWFEwR3J5NzFsYXdnMUplQzFTS252ZlF3Ri1DMDN0RjE0eDJKYVM0WEVrYzd1VmVWRExPS2wtWldzSXVDOXFmU24wRVdNNms2SVozd1R4OFZzc0xfbmQyb21tZF9zbVpjOW9KWm1LcWpxbWVrbDlTS0xaX2NTV0dTQVM4RE1OMm4xZFlqbVpiNTZlcEl0ak5BY1ctcmstZw?oc=5",
       "fonte": "Voz da Bahia",
@@ -236,17 +258,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Carro sai da pista na PR-151 entre Ponta Grossa e Carambeí e deixa motorista ferida - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVFzMXJLZFpSVXp3S1ZaRzlMbHFHcmMxSXJDMmVOY0ZmU2drV3JsREpuaHFYUWU4aC1jZS02UDdnTTg0VjFpS3JVbmpTV3doVVhybllJRGZWdEZhWV9IaG44NE9BTUlNQ3NielgyNDBYLTludS1iVElqUVh5YkJTR19QOWI2N1Z6NG1wbzhldTJqLURSQnZhSHpKbTc4T1RHX0d3bG9aQ1lxS0YzRkE?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-06T16:05:26-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
@@ -324,17 +335,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Motorista morre em colisão entre carros na BR-376, em Ortigueira - Ivan Maldonado Online",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aa0hUQlEtb0h0ZVhzYjJoYmQ4TUNmalVYbzNqdWJsSHpjVWlOX0NaYWh1ZjNUZTlTMTJ4ZkhxWS1TRGs0bWQ5VWhWNWNfaWZrV2ZNdFJUbWt4VXYzNWdVTVU5MlZuWWZockJvczhRWU5jekVTWjFnekRUY0Q?oc=5",
-      "fonte": "Ivan Maldonado Online",
-      "publicado_em": "2026-12-06T13:15:06-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -610,17 +610,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente na PR-151 deixa dois mortos em Carambeí - Correio do Povo Penedo",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVkxMV1NZbF9BNTBGdHpUNXN2NXQwWDNOMzhXZjFuRnl2VWRzd0E0SmxlSkZRNkFtd2hKV3RYTnVxNDBaeUJJOE5SYnJNSU9sSDNQdkhJejduSG5vWjA0eTg2cTFTY21Ua190RjhzUEdwQVpYZ3IwRGp5VTNKTkJJcG4xSVpGVjd3Q0JjYlFOdnFBaFNsM29vbkF2aENsdl8x?oc=5",
-      "fonte": "Correio do Povo Penedo",
-      "publicado_em": "2026-12-06T05:20:03-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
