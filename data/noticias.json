@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-06T22:10:29.220696-03:00",
+  "atualizado_em": "2026-12-06T22:38:36.840277-03:00",
   "estatisticas": {
     "critico": 30,
     "alto": 14,
     "medio": 3,
-    "baixo": 9
+    "baixo": 10
   },
   "itens": [
     {
@@ -27,6 +27,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Caminhão bate na traseira de carro, derrama carga de soja e provoca interdição total na BR-277; veja vídeo - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZmdkWTNzWG5JLU41SkhQcjRyRERwWmVpN1Ffdmd2N3cyU3QyZVd1bDl6WjdIRHhHR1BHY0NWS051clZMZUxxZzVhay1VNWtwR2RVZ3pOTW9hbHphMFdPNTEzWEVfU3pxQW1LUzVZeEliUDNjaVdaSzV0bFA1TjhaRUtfNGNVbS1KV3lXSWRFUDhuQ004YXpEV0ExWW9IY0hwcHhMRy02YlBHR2RFOVVOUlNZQ0pMSGk5N0HSAb8BQVVfeXFMUExCSjRoWVdKS3ZsYWVLS3ZjV1R1bFJlaDFHWnB6RklDbnN5eGkxTzE5b25qaVFRcE1uSkNGWFVlR1hmSno0R2k5QVhOeHMtdEZwaTNnZE44WkNrb0ptcWpYbzU0ZXV3MlhWSlFfOHlDT25ydW52TGU1ODFjTGtTd295SmJTSVlIYmtMY3JDRmE4bjEtTXduWi1ZTG1PaWlCR0pabmgyZzdSYzV5UGkzaE94Q2NZQS0td0FoX1pad00?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-06T21:57:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -140,12 +151,12 @@
       ]
     },
     {
-      "titulo": "Acidente na BR-116 em Santa Bárbara - Voz da Bahia",
+      "titulo": "Motorista fica preso às ferragens após carro bater em carreta na BR-116, em Santa Bárbara - Voz da Bahia",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTUFCMkJvSkJXYjNnZldnamJQdzNhSldvWFEwR3J5NzFsYXdnMUplQzFTS252ZlF3Ri1DMDN0RjE0eDJKYVM0WEVrYzd1VmVWRExPS2wtWldzSXVDOXFmU24wRVdNNms2SVozd1R4OFZzc0xfbmQyb21tZF9zbVpjOW9KWm1LcWpxbWVrbDlTS0xaX2NTV0dTQVM4RE1OMm4xZFlqbVpiNTZlcEl0ak5BY1ctcmstZw?oc=5",
       "fonte": "Voz da Bahia",
       "publicado_em": "2026-12-06T17:18:00-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "baixo",
       "eixos": [
         "BR-116"
       ]
