@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-07T21:26:59.610282-03:00",
+  "atualizado_em": "2026-12-07T21:30:48.485619-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 24,
+    "critico": 26,
+    "alto": 26,
     "medio": 7,
-    "baixo": 20
+    "baixo": 21
   },
   "itens": [
     {
@@ -38,17 +38,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Engavetamento de caminhões bloqueia pista da BR-376 em PG - Diário dos Campos",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTjJBMTJ6SWFIUXgyTUxISmhJQ0MyM2lEalVqdC03RXh6NWhXSFdnNUlTc28wNEdEcmdMaHNXRzlhZGg4ZUNZejRMWkdaeFhRaGpLZXRubHdZOURDV2k0Y0dNaEJXMERJZVlfQlM5NGlLa2hsYU1ydUN0R3FRZ3RUTy1XcWtyd0RueXdGdndzay1LR2pfTVdSS1M2WUZGUdIBngFBVV95cUxPTjJBMTJ6SWFIUXgyTUxISmhJQ0MyM2lEalVqdC03RXh6NWhXSFdnNUlTc28wNEdEcmdMaHNXRzlhZGg4ZUNZejRMWkdaeFhRaGpLZXRubHdZOURDV2k0Y0dNaEJXMERJZVlfQlM5NGlLa2hsYU1ydUN0R3FRZ3RUTy1XcWtyd0RueXdGdndzay1LR2pfTVdSS1M2WUZGUQ?oc=5",
-      "fonte": "Diário dos Campos",
-      "publicado_em": "2026-12-07T19:50:14-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -352,6 +341,17 @@
       ]
     },
     {
+      "titulo": "ORTIGUEIRA – Mais um acidente na BR-376, proximidades do Posto Jotão - blog do berimbau",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9OaGRaS3N6cEZMM1FVNGdyODFwZTVPS29UeVF1REZZeDR0cFpsWUlXWG5JSWlNcEZlRnVuaThCdEUzeW9XY0NTYTRkczlsMzMwdDdrUDdJb1otZU5tMDVXX3VNb2x2NGFzUTVjTUtmNURsTTJFWi1mQ3M2c1FXcU11VkQzSThoc2JVQkVGNURFMDh5ZnNvcA?oc=5",
+      "fonte": "blog do berimbau",
+      "publicado_em": "2026-12-07T13:42:40-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Ratinho Junior anuncia projeto de túnel na Serra do Mar, entre Curitiba e o Litoral - aRede - aRede",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRjhCZ2QydlN5cXVjak55Y2wxYWZVRmxLWHBkTkdWQmkyVUNWNWpFZk8xRHVaVGRfeWREUnBxNUtDVllrbFFCUUtZcVVQUUFxM1lJWjZ6dHZsbU9BcVF3TFZhaEJ3X1ZfRnRaWF9JSjZjcU94Ni1vX2pxTDk0RjRzLVZjS1NDcmg2dEVEOHJfSHNPcEUwMjVjV3AtTTF1OEpHLVFYYkV3SzVmLWY4Z3BGUVMwenFuMXYwZVHSAcIBQVVfeXFMT09aZDV0VGRiZFZ6ZTRBb0h2VnR3bTRwS3U2ajJ5c01DRWFBVzVPVlE0S0hLUWEtTEtJTWxDdmlPR1JaSUF0V0c4TUJpQ0FNdG4yQTJLLUdWMVZ5S0JRSkZtckI3NE1IQ3U3RFhHdlcweVMwc1htLXBWeEJ4V2NGZGNQU2hsdlFfcXYwUTVWc3lpaTF0czlKV1JJU2lueG1Qc19LQVV0U3ptLWFFT21lbll4MlpDeS1Mc3c5MXp4RUNaUkE?oc=5",
       "fonte": "aRede",
@@ -402,6 +402,28 @@
       "publicado_em": "2026-12-07T12:46:00-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Batida entre dois carros mata condutor na BR-376, em Ortigueira - TNOnline - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNci1YQV9yYVFoN1RmWkNyLTJoMUNpUmlXQ0s0WmIySThWcnhBWE9XSmV5S3FMSU9TOXlXYkF4X1k3S3ZDSTZucE1YRU51VnVfTVJUbzNDb0VMVmU4SVBoWHdnNTAxVHpoSUl4aGszeGdPRW5VT09RU2NkTFRPQU5VUkhiOEl1aUhHRWxfaDFqcWlDaVY2V0pMaW5NQ24zamMybEhYSjBJU0JKZHRubGFfdjllRUrSAb8BQVVfeXFMTWZjRGRGckFCb2hPd2htcDJQRHJTdjNEUTB1aTBENzhXSUtUdWFQYlRyb3dnaUJLaWZyTHFlQk1VeGZkMzdVLWRNZEdUNERLRG1aeU1sMndhY244bXEzbGhmRDVaVDFCd1Y2bFVvdkNtWFlxNURzdkt5bkJTVEtuV0VUVjdhWWt4Z0FYMXZJVjFuNWt4XzFCeldITnl0ekhFQ2RWcmdJbHFQY3ktNTRNb3liTVVFUk1iSERoem1ZRzg?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-07T12:38:08-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal na BR-153, em Ibaiti, mata condutor de moto - TNOnline - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObE1rTkY4Z3IyY19PSURScDd0ZUFpZmVzTC1COHVQeEFpbFNpaWRrQkRqS0lpdUdsUkZyNlJGYlJrbjRfYWoyUWdwdktRbHJuTmx2aU54dlRlc3ozYlFvdlhHTWFCTVBQaHAtWTB1Z1RBblBTYnFDYVR5MzV0SWhXci1VdmJHOGV2SXoxeUdoV240cnhkeEx3TUNPSzlIVmdZdkJlWlpLYmN6UUpadnfSAbgBQVVfeXFMTXFLVHFHSjMxbXFXam1lU1hMX1dnajc1UWs4b2RjMzcwTzRaU2dVcDAxMVo2dlVNTGo0OUFkYzF4WVBBS3NwTXJNMDNpUW5zelAtdTdOWHNsbTdTc1pheU95Q0l6Y0RoSkhWcUJ2XzZxRXVhVVFUMFBvVldodEtaRXlOZGNsYmZpemM3UlRmVllfZnJ6TVc5NEx0UE5PcUsycThSVnJ3alRnSXlBYlliZ2VwWDJZRXNpMg?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-07T12:31:59-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-153"
       ]
@@ -494,6 +516,18 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente no Rodoanel congestiona Anhanguera e Bandeirantes em Cajamar - Destaque Regional",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTHZlMW1YdDRKQTAyX3loeVlvRlZ3WjdMajd6RFBEakxkVU1DRjlpUnEtMjJFUTZ5U1ZyTlVIckNnRGg5d01RT1lHMlFhRTNLMF9CNVRaRUVQekJGMjA0RWRMdWRmRUdnVUlpQXR4YVk0NTEwc200c01IamdMYmIxQlNwal9QOF9hcEU2dUdabGlsdkp6T2F1WXhNRkZJeGZrU3hUWQ?oc=5",
+      "fonte": "Destaque Regional",
+      "publicado_em": "2026-12-07T10:35:23-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-348",
+        "SP-330"
       ]
     },
     {
@@ -663,6 +697,17 @@
       ]
     },
     {
+      "titulo": "Colisão entre dois veículos deixa um morto na BR-376, em Ortigueira - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaXJBMXpvOUxYbGlFeG9PM1FYa2JPOTZRSjhwQjY3OU8xcWpoUjc3aVc3X19hOFpXeGU4alVrN3ZMUFJXbF9GUDluYzV6d0gwNEViOFlTczFVQTliR1ZIMEJKbTdYOXpUWW5pNDNuRHFoQ3BTbDhEZjFIeHNsNmlzWnFDWGJwek1nalpuMng1c0p4b09NMVZNQTBLWXB6V00xd2xkYnR3T1BUQdIBsgFBVV95cUxOXzVpUGdkZXprb1otLVQzal9SdEtuREV1a0wtRGNKZnFrRGQ2R2JWWnVZRGRjQ1J0ZGVLNDRhdmM5bzExTlREOEpSYXpsN1NlN0d0RG1vX1RXR0E2RUZlMENEWmdpNnd3WWIwRHRSQ3Jqd1g2N004aEx5b0g0c196WGFxamN4QjZ5MF9tR2xkd1VrSklGWVZUN3k2MmtxNjNLdEQtM0o4bFl5N2gzcG0tVHhB?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-07T08:47:32-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Acidente envolve 03 veículos na BR-116 - Rádio Acústica FM",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HZ3J4c1V1REZWLTZEeXduTEtyMDRWWVFNLXQtWHE0OVNxa0MwLWlmcElSU2Jnc1hmQk9tcHRvTDlwbGprd3VKMFVvN0NldkdoQlVrNWdiVnJJeTBKNlVPQ2ZxVE9mQllGY0xRc2t4TGlWb2M?oc=5",
       "fonte": "Rádio Acústica FM",
@@ -726,6 +771,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Aurelino Leal: mulher é morta a tiros após saque de carga de caminhão na BR-101 - SulBahia1",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjR2dTFLd3oxVWxJNDYtb0hjbTlxbHlmWDRNdWxFT1FidnR4bHhnN3RiNTR5TDBPMmhqRUMtSDNsMmRJbVJQaG5Fc3NmclloWkpyS1ByMjJEVmNPbjNPeURycFlpb1gySVJqeWlZY0dYTDBEdjZUYWltZDNTMGJmeFVhZ0dzcE56SjY0NHVmYTRKb3FoLTJlY3B3SkZxLUEzT0dMRFF4SVd5NllpbXhucUtYVnB4ODg?oc=5",
+      "fonte": "SulBahia1",
+      "publicado_em": "2026-12-07T06:48:15-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
