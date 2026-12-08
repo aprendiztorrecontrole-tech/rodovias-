@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-08T12:32:31.955119-03:00",
+  "atualizado_em": "2026-12-08T13:18:38.507778-03:00",
   "estatisticas": {
-    "critico": 18,
-    "alto": 18,
-    "medio": 13,
-    "baixo": 21
+    "critico": 15,
+    "alto": 17,
+    "medio": 14,
+    "baixo": 20
   },
   "itens": [
+    {
+      "titulo": "Mulher fica ferida após queda de motocicleta na PR-151 em Castro - BNT - Boca no Trombone",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWW9IalFXVGUzRHdzQVVHTVE0amZ6a29aRWlHeW1CVHltZF85QTdjX0txRlMzVWNtYWxaSElkUjRTSE1wdm9Dc2JwbXlIVkFMOXJQbVpTTHhMUzdJckhUY3pUVGp2R0xSeWlISnQ2bFhyUFQzcnplTnJ4NVpTMDBYWUJWTUtIamVuNktRT29sV0EwLWF2?oc=5",
+      "fonte": "BNT - Boca no Trombone",
+      "publicado_em": "2026-12-08T12:43:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Colisão contra carreta deixa homem caído no acostamento da BR-376, em PG - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEx6Qi1zOWxZZThoYU40Q081YjlTUzFJZnVuaXRYZXdpUjlCajg1aXRLNHZROENGR0ZQYnljTXRmeWRiekZraGdtSk56VHdYdVVTUTlrSkhBRVAxRFBKQ21jUTNKU1VGcGNsTkROTTZfYXk2Um9xUUtISkY0UDRWSURnamNOYUdxbW5tanl2dUpqck4yc05FZ3NLR2RmZzZBWFdyWHdTRkpwNjJONHp30gG3AUFVX3lxTE1Wa085a3FteUFtakpKdVlkeDJWZkRJYWpsenBjWjJHczBZbVdocEcya1RLUmhPZ21hNXA1bkFQQTlWdlhNdndycGREUXFpVDZlLW9rSnplakNnbEhwQ3RDUVRhSGxRYTMxSGkzeVpoWUNjYzBHWkVlckJ2X3U5TzBSazJzMVpuV3NCdjh1VVZMMFBKRlR4Um5mSEtVX0lpdm93aXk1VnNtbGxJV1drZnFJa283T3B0SQ?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-08T12:36:12-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Caminhão tomba na BR-101 e provoca lentidão no Cabo de Santo Agostinho - Portal Fala News",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWmhoQVV6TGE1dmR2N3l3UU55Mml0SlFsZ3hGMFE5emhtVGVtcmpWQm40RGJJcmhfeGoyLVlsWjVmUWNwU0MyOE5VRmFSYUtBTVl6bkY3NmlkWS1HUVJwTGFBZUdOZG02aHVoTFBoZUlIOENJOC1UNDI0MEE0ZXhaeGoxWE11bG5xdmcw?oc=5",
@@ -71,17 +93,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Caminhão tomba e bloqueia trecho da BR-101 no Cabo de Santo Agostinho - Diario de Pernambuco",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSVBYZDRHZXU3TGJLSXFOd19nMHowaUVfSFlFR3VNbzJwakM5b3QxUDFWVHZRYzRiR1poaU1Va3BuU29aamVuQUZMWDl6SmU2aFlkN3k5LUNQQjlfcmpORzdNbWFYNGQwY3FFZFBYcmlXQzUxRnU5UzZERG9CSXlRSndNMVdLSnMxOGhRenQzWDhjWFJXaWV4WkZRX1dhZVVTVTdyZm5rNVQtbmg2TG9wRWowM2U0dkw2SzRRUW9FQ3RONzU0QmhHNFdDRE1IZ1pPaWl4U1hiWFBRa0U1VHc?oc=5",
-      "fonte": "Diario de Pernambuco",
-      "publicado_em": "2026-12-08T10:41:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -152,6 +163,19 @@
       ]
     },
     {
+      "titulo": "Obras na BR-153, BR-369 e PR-092 movimentam rodovias da região nesta terça-feira - PortalJNN",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWGJvVWo3M1N1VFI2dnZpWUc1bmZ3VE1sRW1pUGFCRGRvVHRrcENUa2FSWWo5eFBGbUhIWXBoYXdWTFhkU2VHcHNCNjFMV1h5c0VhZ1VSOGJCb2tyZHo2U0xwNG1oUmt5am9qN0kzOXVZcVF3blFpSTJGSTdVV0NpME1xRkRKN2NTZ0FNdHlDS1FBQVJ1b2dQbkJQTU02eWNaLXd3OTFhYjF1bWQ3OHBJMg?oc=5",
+      "fonte": "PortalJNN",
+      "publicado_em": "2026-12-08T09:36:03-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-153",
+        "BR-369",
+        "PR-092"
+      ]
+    },
+    {
       "titulo": "Caminhoneiro morre em acidente na Rodovia Anhanguera - Correio do Povo Penedo",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUEtJUDdrT2lXZ3ZoZE1BQTNFdWttLUhnMm5sVXNkRks5dXh3QXJvUUlFRjNUYVI5WGlGVFJHS3lIeC1NaHYxbkZodVFZTlNiaGMxZXJGc2U3YUNCYmg1R19jSHFqRVRKUXJGLVBFOEVvLWZKRkdfbU9yRWlkdmN0VXdXemt2TE55ZjctdmNTRjZ0aC05cHgtTEhfaWRZRjFEQ2taTUhn?oc=5",
       "fonte": "Correio do Povo Penedo",
@@ -216,6 +240,18 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Concessões da BR-116 e BR-282 têm leilões previstos para 2027 - SCC10",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXNqWWFaYXNlUGR4WTZsbjNfYllvQzduMFA5TjQ4eWpubVRQb1VJWUQwTzBBRTZ3R0h4SjBzTXJleVRDWnRlSkxTZ2xoM0w0UDd4NFIwdTFVYy1xM1BFakRSMm40UDZfT2c3RmVXNEVFUnBtTUFWRUNTSl9CZWg0akZnWGZsbV9kRVFYTVFRdkdpbFBzQ2x1MWdR?oc=5",
+      "fonte": "SCC10",
+      "publicado_em": "2026-12-08T08:59:38-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116",
+        "BR-282"
       ]
     },
     {
@@ -288,7 +324,7 @@
       "titulo": "Engavetamento na BR-376 envolveu quatro caminhões - blog do berimbau",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaUJwQWsxXzBNeTVkbGVPTkJRcldwcE1KQ1E3N0Q2RkZTQmpnd1QyZVlfVFFtb2p0SC05MlhsVFlFUW9tWTl4bV8xSUsyYXBENE9ydmV4Q3pGajFHT1lkYlNKUkpWODY4akhfblpCOUUwcDB6bnYtVTE0OFQtUnFFY2VEQQ?oc=5",
       "fonte": "blog do berimbau",
-      "publicado_em": "2026-12-08T06:43:00-03:00",
+      "publicado_em": "2026-12-08T06:58:05-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -315,17 +351,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Vídeo! Prisão e apreensão de drogas: homens são flagrados com 320 kg de maconha após perseguição na BR-376 - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2dRdWtGLW5vMXRfOUg2S09KLTBWYTMyaTUtdXd5akdQc1pLaERXU3RRa2M5LVNGNklfLUowYXB2TV9sM0Q2RjJUSFRPeEllNzdpRHhNdldUSEsyVzhVbElBd3p3SkFUQnp1VVVfTFNBMW9QVnZBVGRRSzZ6RnVNX2NwbzBJTURMQnfSAY8BQVVfeXFMTVcxbjk2bVNfYjF4YWJlbnhic1lBX25HMDlqX3Bwc0lVVW92U0s1UW44by1rYWRUQUZKUFA0V0VIRk9NMU1qNGVrWmRjaHZKdHhMVHExeU53R3h1N1FUaUI5NFVPa2tERDgzdzdDVXRHRlBJSUNMU0ktM3kzTDFQVHhTSTFEYW1DT2JRZDF6YTA?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-08T00:45:47-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -439,17 +464,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento envolvendo quatro caminhões interdita parcialmente a BR-376 em Ponta Grossa - P1 News",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX243amlpU01rQjAtVUJCUXBFQ0Z3TnZoekUycVVhMUNRWDc1TVMySGU2U0F4RDdSRW92UGJmQ2MtcGVRYl90c1g2VEhPMENvOExqeklTRVFodlNiVnZybjFVTXBnb2tqS044bmVXWTFDNkZmbWltVVNkbWpIRElRMHhTUFdMN1RKZWFMcU82eWhmNTBXVFBVZjFUV1pRUHMtLXpUZURWZElBSDlfNEVTS1B1bzJ4TGRBeTMtVFVn?oc=5",
-      "fonte": "P1 News",
-      "publicado_em": "2026-12-07T19:13:26-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "BR-381 terá obras de pavimentação, drenagem e conservação em 11 municípios até 12 de dezembro - DeFato Online",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUJwekVGQ1kyUlhfQktSM2Z6ZXlmcDE5cy05WE0xeXNkdTkwcjEtcFVuS0VsbUI3ZFY3Z1l3emZLMmxXYklkOVpvR0dscUtPZUtHdjdaNk41SkZDdHZfaW9rTGlmWDZiQWVkR24xWTBNRjNNVHBxS0lKRk45RUZObHE5b0pJMkpUeGFpSENyaE5fRElqa1liaHFPdWFQM2NXTmwzNnFBdlREcFRod3k1RGdlM1pTYWszck03T0tn?oc=5",
       "fonte": "DeFato Online",
@@ -480,17 +494,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Grave acidente com quatro caminhões causa fila de mais de 6 km na BR-376, em Ponta Grossa - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcGJJdWtvUzlqdE9TZC1BRklGM09ZUktFS1oyd09YaVZRbllLZlRjTks2R1Zpa29SbHJ5OHBRR1plOFZHQl9ZWENyeXBYUTQtOGRaSFBydkdGNFlWeHVydlhnMjg3a0tyQ3phU3p4VHV2R2pJZWhlVmJZVGJQWnJndlM4ZzdoQTZGNXlfMTN6RW1QeUJCM0tfZm9ERHZVOWNwRTJUcmtwY1dpNlA4S3U0WnNPdGJlVkxTTExYTE1kcVllcGQyc0HSAc4BQVVfeXFMT3Y3ZDk0WklrR3UyeXh3MkRFRmQzUWhUUmF3b2J5MjJPTGoyQTAwaXJmUEt6NXpVODlXbGJ3eVEyY1JTTzhNbXhSZEF0TzJ5TFpzUHF1MlpUWUVsV2N3RzRwaUNtdE5kdHNiZ1NKQ1FEcVB2NTNBSjdtTFVIR1ZzLXZIQjhWRXBxeFkyUGgyYkNscXZhZUNmS3lGUFJ6YUVJY0xPZzE2Y2QxX2dRLVlNR3Ryd2tnSW9JMFkzbG5sVkc3VnBKd0dHQ0ppMVhvbnc?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-07T18:23:59-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -639,17 +642,6 @@
       ]
     },
     {
-      "titulo": "Motociclista morre em colisão frontal com carreta na BR-153 em Ibaiti - Portal Nova Santa Rosa",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS1J1LVFxVzZ1VWhmMVU3dEtLOFdTYzZJM2hSRi1MQjFpNG4xOUlxRFkwajF5UDFNRXQyM1paUXBHYkdnem1qd1RUOFZGcjhOaUN0bC1HY1ktS0pRX2JGSEhKY2NfMWI3clFMRk8wQ3JQMHB5ajBwWjN5aTNBdkJiQnZNNDh0d01Lb0Y3WnJDcThrVTVibFU4aEpIZ0tlYkRZeDdWT3BEYlAtU3BIc0tLRlBB?oc=5",
-      "fonte": "Portal Nova Santa Rosa",
-      "publicado_em": "2026-12-07T15:00:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Nova 381 divulga cronograma de obras na BR-381 entre Caeté e Governador Valadares até sábado (12) - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDlVS0N3WjdaTWxKTTRjdVNNZjExdEdvZzkwTk5iZ0VhSFpaYnU5c3JrQ3lsZzBHV3RvYWlwc0lDczd3X3Z1dU95NkJoREdLS2pxX2NnOWVHY0dVVFZ2a2xMTm9iX3pSU1lNQm15QTJzS0l4d3pPX2NqNktscVR5dm0xbHBaSVNDdm9QQldfSG5HQjNqS2MtU0x6WWUwcDdzdnlRemxkcU1DZ1JuR0lXZnBUU2ZqYUxPeVp1QzI0d1hiN3VTYVNn?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -746,39 +738,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Adolescente de 13 anos morre e mãe fica gravemente ferida em colisão na Fernão Dias, em Cambuí - Varginha Online",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWmxmb01UdzdKcVdNV054MFNZbjl1Ti10Z3FPRl9GOG03c25sS0ZHNWxIemFfQk1BT3l4a3ZjcnFLZ3d1RUhZR19Wd0Q4MlV2WVBRMHFmZHFKSDF6Z2MtektTRFNpQ0RHU2JuN3UzM21majF6bU1DUjBReEZKNng4eWRYNFE4QXBqZk9SSUdRZkRnMDBOMHptWklzS3lzdGdyLWRFVUp4QUtUNm9ZaUQzRVM4WnEwa1RESi1ITllodVBOTllVczNqRGczZDYtTV80NDdJ?oc=5",
-      "fonte": "Varginha Online",
-      "publicado_em": "2026-12-07T13:14:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "BR-101 terá bloqueio noturno no sentido Curitiba na ponte sobre o Rio Itajaí-Açu - Página 3",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaVlwNnpxOGFESDUxTkhpNUJXcS02SHIwYzZVQlVfQVFTWmsySW01OEE5WWVoaklaNlhUNFBxckpQbEVoMGV0a2VGaHFSRERsbDF5VEFWdXRscDdoTVBkR2JJUGlwdS1aYzUwSEc3dkxka0RuWjk1UkV1VWw2THNfUGFUQm8wSjBIN2Q2MThLNzl6azZsRERZaHVPU1ctZzlTa1FlaW9PLTJ2WmJsRmFvUQ?oc=5",
-      "fonte": "Página 3",
-      "publicado_em": "2026-12-07T13:00:49-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
-      "titulo": "Tragédia na PR-151 tira a vida de dois atletas do futebol amador no interior do estado - correio do ar",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNkZtOEpxQkRHRC1xTHZjR3pleWkyQ2NBWDJQU3Q0a2xmSF94S2RzNXNjaDlzdWdNSWFUZzQ3bDgwRU9hTXktMFB6TWlvYkJhSm03QWhiWWk5ZHYwQXdIcDkxWnVHUmZqY1ZNR241UTNjbFNEZGY3YW00bkhrczRHc19wby1hUDh5Zkd0LXhfMi1mM1NCRklpR1lFTDNleDZFNTNMXzFVVWVOYjB2azRLQXNpb1FBN185RnI0bFRXd2R1WmJ0TnZHXw?oc=5",
-      "fonte": "correio do ar",
-      "publicado_em": "2026-12-07T12:58:26-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
