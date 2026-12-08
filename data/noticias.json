@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-08T07:53:09.823494-03:00",
+  "atualizado_em": "2026-12-08T08:29:18.065320-03:00",
   "estatisticas": {
-    "critico": 20,
-    "alto": 19,
-    "medio": 10,
-    "baixo": 22
+    "critico": 19,
+    "alto": 16,
+    "medio": 11,
+    "baixo": 21
   },
   "itens": [
+    {
+      "titulo": "JJ: Obras na Bandeirantes exigem atenção dos motoristas em Jundiaí - sampi.net.br",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSS0xSG9YMldwd0k1ekZfNmJLbndPRXNDTXRnUkRmSm5ZTjdLV3lTZE5CSGd5TTdnel9hYnVnQkN3ZVdjUjMyY0hiV3FaOGk0MTI4S2VyU29nbTkzZkQzMWNBc2JHTmxYaHpJWUtVUlJmWFBmRnZOWElLTVNpc000TTE2R3NfM1VmTUw3cklBZDhOZjExWWkzYkpQNC1MbUFZVVVNS2phRjJQOWNrTFpZT2RwQWhMWXFIVktEdG5yamlZQQ?oc=5",
+      "fonte": "sampi.net.br",
+      "publicado_em": "2026-12-08T08:14:10-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "SP-348"
+      ]
+    },
     {
       "titulo": "Motorista escapa ileso de engavetamento que destruiu cabine de caminhão na BR-376, no Paraná - Portal Nosso Dia",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSHlsZVNyckx1NW1Sdkk4ODVCUkU1TFJ2TjdqTHlHa2hIUS04MVB0RGswSzMyc1VZdTdsVkNXZDZ6Q1kyYWRQMDVCaDNxcDlVVGw3V1V3emxheXZSNGotUHBKQlZwanc4LWlBWlAzWjJaNHFyQkJ2V3VSdmhtcnQwNklaSmhGa3REWjdIc1cxQ1F5OXBwTDdwSEFhZTNTMlhtQTNFb1F5OE9RSS1mOG03WXZaWEdBRG8?oc=5",
@@ -16,6 +27,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Moradores aprovam nova passarela, mas cobram sinalização mais clara na BR-277 - Tribuna do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONGxWZ2VDcjN3NXN6QTk0c2ZDSDNFU2V1bDFKZE9hUkJOaVhtWGVwemQtS1p6aE04dkpINkZzNHQwalJpenRUVGZ0SWxGbFh6cWZPTmR2VVcwTGFIdWVPeVdwSXlFdDJLX0gxS3hVOEFmRHJEWXpaYVBXdDBMeXZ1RXQ0RHItSXhyTWQ5TmZROFV5bzZmWFhQSTA4Z2JnOE1DUVJsblVSbE5vcUFZTm1YU082NlpCWmJzNFRzV0hSa3ZaOGU1bkhDR05zONIB0AFBVV95cUxPUVVXVEJRU09RUXFVZ2xFMUliTzgwVkhsRzRVU01XSE1UZEM5X3NKQTY0RTRLUzlJLXV5ME5ubVBCQkMwRkFLVnB6WjhvcHl6bzctcWpNUENxODZQLUxCenp4UFJ5Nm9SYW5rbXAwbndyZ1Jvc1VOdHhiSlNMN2pIN3FEanhhR2xCbkhldkNzbVZTNURzTUMtbTRETVJqSVBVaF9FZ1pFcnF6cjJxQm1DMmVYRUFYbjJHbTgyTHVwb3NmZUx1RTRkRFlhRmI5Ymdh?oc=5",
+      "fonte": "Tribuna do Paraná",
+      "publicado_em": "2026-12-08T07:14:03-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -303,17 +325,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Vídeo: dois acidentes deixam BR-101 bloqueada em SC - Guararema News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVkFqTTJFWm1TOHFZS0xISmRKQWpfUmJvaHZmMkZCNkNCYU5tUEwwMGZkd0YzalN3QlNBYXpUV1RhMjFvR29TOF9UaFhBUTYwci13TFNwMC1qa25Eblh3N2dCeXN1M0taTU9aeW83VENOaVBiaXVkN0VqZXZpeG1vVUVNZ1J0RVZtbTM0ak9wTjFzREk?oc=5",
-      "fonte": "Guararema News",
-      "publicado_em": "2026-12-07T16:42:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -616,39 +627,6 @@
       ]
     },
     {
-      "titulo": "Caminhão de Peritiba se envolve em acidente na BR-153 em Erechim/RS - Atual FM",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcVdsNDdLTktsbFBORm5oY1Joa1BuNUhaalZPeko0YzU3QXVfSzR6Z3VnV19MV21yNHcyZUJ5MkdaeHZQNGhacHIyMzFFNkZaYWFmUmNrVXpZODlwdWUzMks2cEMtVEcxQU1sOTQtQXJiemprbFhtMnpQUDVKLVA0aXpYOHk5VVQ4OXVIc1o1TTdYby1Yc3c?oc=5",
-      "fonte": "Atual FM",
-      "publicado_em": "2026-12-07T10:19:21-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre em colisão frontal com caminhão na BR-153, em Ibaiti - Rádio Paiquerê FM 98.9",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkRpTGFsS0EzRXpwbDY3NjdoT25uSmk2YzZHVkw1M2JtU3NJZ0lXQklmZFdqRTJpYlRpQWpYdjN0djRqVjlrNFhLaVNnSVhSUHdsVDg5TTVYYnA0Mzk5NFR5V2k2empHZi1rWXlIZWZ3WHZKV3p5R2pzVVNXMDFzSEZxUkdjb3VfMVRvVGtWOUNIY0RqcTR4Y3JLTmpVUQ?oc=5",
-      "fonte": "Rádio Paiquerê FM 98.9",
-      "publicado_em": "2026-12-07T10:07:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Desacompanhada: criança de 8 anos que viajava sem documentação é resgatada na BR-116 - SulBahia1",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNEM2QkJZenBnSnNrZFJLS2ZpUkpjVEdmSkszMTlJS2FUOU9zNTdSZ2NFWG9aemRLaXpGNDZQdDJPajFZSTVYcjZHTHJ2aldaOWNEQ19WZTV4VW1KV2FDSC1OOGlCSDdMdVUwa1cySGpmMlJaU2c5b0V0VEhMM3p2bW16TE4xc215WWFtbWkyaTlBeS14UjRCbF9RVWFSdktBUWRJRjM1VEQ5MGtKSjVGZFltRXVYQ2FDZktTSllR?oc=5",
-      "fonte": "SulBahia1",
-      "publicado_em": "2026-12-07T09:50:41-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Adolescente morre e cinco pessoas ficam feridas em dois acidentes na Fernão Dias, em Cambuí - G1",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTF96RW5aSGlsZjFGYVo4RnphUksxNEVOZzQ4SHJ6R0lSX3dJeHVBeEpLRmF2eWstcUF5U0VoWW5wOHNMSzJyMDlWeVFUVEpycmFfYmNqZHg4c29JTzhVa1NQZG5lbTJHUXg0cFpjYmZRTGttenFCcFRHbHhBMzktOEdUeEZXQXIyM1FPTUd2aGtFU19yclY1Y3N6QkJWa3JScmh4RnQtbDZUS3F6ejNDcVBDdVlIWTI0WWVPcmN2cTlfOVNobDctVjNZOVhOOFk2Q2hFSzJ2TlJCdmIwVk9Ec2dnLU5kUnfSAfYBQVVfeXFMTnBzMjdZTWlIYU1uVmtVdG1oQ1VPZnhMSm84elYtR0RTR3ZENVJuX3dXamRoVnJZOERvX1lqdFl4aHIxalZ5ejVOSFhWdDhSRG5QOUN4ZnRUTTQtS1BWU2kzMnJFOUJOVjhENzN2VkJJLWZWVFZnWi05U0lSbkpHNGhIVXhLZG5FWDBZTnNGMDk3ZUZDSTN6ZlRJbnpwYWpKZ1FtY3JFRDFMUXFzX0g3eEtLOUlvRElBWlMtUC1tUkFMY1NPQ2FRSWxPNzFJOTJtQ3dMTUhMYmxmek10U2dmdnctcmxVMWppeHVMZy1ueXlqWVN6TTV3?oc=5",
       "fonte": "G1",
@@ -768,28 +746,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Mulher fica ferida após ser atropelada por motocicleta em distrito de Nova Bandeirantes; condutor apresentava sinais de embriaguez - Notícia Exata",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQb0ZxbXJ2WTRhaUxUMXJBZ2xWS3ZIcGtmYUk2VVd4RGdNSExoWEdJenlreEZ4d2NYSDJVazVQVUR5YzdiS3dSd0lHcEh1eDFGaHVFOTNET2VwNWlvRjlSc0s4eXFMNEdteWpKbXRmWUF5R1drNGdFcmpDMUdNVlhTTHRSMkdQblNsVWhsWWhyZ1hRVFJQc0lheUFiQ1l1VC11UnJING1vYXkzWVgyM3hSVzhSQlh1VmJKVnphVHFnZF9tSFBuT1FaRTBMNUVpUXUtSGFXdGpxMERfek44Z2tUTkRyMEFzQmtZWlA3bUNwQUpsZ3VMM0JrM01n?oc=5",
-      "fonte": "Notícia Exata",
-      "publicado_em": "2026-12-07T08:17:05-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
-      "titulo": "Engavetamento provoca bloqueio no trânsito da BR-376 em Tijucas do Sul - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaXZ0YVY4LWdmN1V4UGEzVGN0dmZpX0FSUEo3THZPcExHZ0RNbkVLTUhMTFpPU2pZUzlwNWVjR3YtUFRCaFJReWdFMWN5V0tTZ2F6SVRrR3pFaTFHb1lvM3NQaVdYUDlGMEJERHY2RkUwdU0wcG9ISGJvWnJvQWZLSXFMcmkyaVZ5eHNBS0xGZzZhMTdxS0FlWWN4Zw?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-12-07T07:54:26-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
