@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-08T09:47:59.785004-03:00",
+  "atualizado_em": "2026-12-08T09:52:33.110133-03:00",
   "estatisticas": {
     "critico": 20,
-    "alto": 17,
-    "medio": 13,
-    "baixo": 19
+    "alto": 16,
+    "medio": 14,
+    "baixo": 18
   },
   "itens": [
     {
@@ -117,6 +117,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Obras na Bandeirantes exigem atenção dos motoristas em Jundiaí - sampi.net.br",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWV9JbDdLQ2JDOTdqMVFFdy1aTWdhRFVVdlJyWWNRNlJQWEdMZWw2UkQ0d1BkT0NES1YtUGFwMlo4bWszMjhhX0lqU0x6TWtuTjhfbjJRNjROX2x4NGppTVBIZ1VKalRXQUhPX3AtYXBNcE8xQks5Qms5Y250YmVwaG9tdFdvTlNoMk9EeTNHUUg1Z0didUVHWUM4SmV4N1Q2eVNUdTVKT2tUcXdObDF5ejhoNFotVFAwazFUNmU2ZGtnUExxNG9B?oc=5",
+      "fonte": "sampi.net.br",
+      "publicado_em": "2026-12-08T08:14:10-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
@@ -304,6 +315,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Pedestre morre atropelado por van e carro na Rodovia Anhanguera, em Sumaré - Tribuna Liberal",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMFZJSGVfaDFPbEFxTHJPTzZ6LUMyclhYdDY0blhTNVZiX2kxN0FsU21WcTVUaVJFc1ppZ281aE9IRnJBN0NueE1QaUppTVpvdWxsWXlmVThrUHpZVGp0dWVIMUlNLWt3ekxrM1pkSXFYODRVTG5MVWlzR1JnTWRjdl9iTzZBR3NqTDNpVUNQaFdKVkRWQmdqSTgtZkJCQXJtMUV3dmZzTjMxR1pSeUUxX25VYkxNUQ?oc=5",
+      "fonte": "Tribuna Liberal",
+      "publicado_em": "2026-12-07T18:28:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -737,39 +759,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Caminhão de Peritiba se envolve em acidente na BR-153 em Erechim/RS - Atual FM",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcVdsNDdLTktsbFBORm5oY1Joa1BuNUhaalZPeko0YzU3QXVfSzR6Z3VnV19MV21yNHcyZUJ5MkdaeHZQNGhacHIyMzFFNkZaYWFmUmNrVXpZODlwdWUzMks2cEMtVEcxQU1sOTQtQXJiemprbFhtMnpQUDVKLVA0aXpYOHk5VVQ4OXVIc1o1TTdYby1Yc3c?oc=5",
-      "fonte": "Atual FM",
-      "publicado_em": "2026-12-07T10:19:21-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre em colisão frontal com caminhão na BR-153, em Ibaiti - Rádio Paiquerê FM 98.9",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkRpTGFsS0EzRXpwbDY3NjdoT25uSmk2YzZHVkw1M2JtU3NJZ0lXQklmZFdqRTJpYlRpQWpYdjN0djRqVjlrNFhLaVNnSVhSUHdsVDg5TTVYYnA0Mzk5NFR5V2k2empHZi1rWXlIZWZ3WHZKV3p5R2pzVVNXMDFzSEZxUkdjb3VfMVRvVGtWOUNIY0RqcTR4Y3JLTmpVUQ?oc=5",
-      "fonte": "Rádio Paiquerê FM 98.9",
-      "publicado_em": "2026-12-07T10:07:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Desacompanhada: criança de 8 anos que viajava sem documentação é resgatada na BR-116 - SulBahia1",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNEM2QkJZenBnSnNrZFJLS2ZpUkpjVEdmSkszMTlJS2FUOU9zNTdSZ2NFWG9aemRLaXpGNDZQdDJPajFZSTVYcjZHTHJ2aldaOWNEQ19WZTV4VW1KV2FDSC1OOGlCSDdMdVUwa1cySGpmMlJaU2c5b0V0VEhMM3p2bW16TE4xc215WWFtbWkyaTlBeS14UjRCbF9RVWFSdktBUWRJRjM1VEQ5MGtKSjVGZFltRXVYQ2FDZktTSllR?oc=5",
-      "fonte": "SulBahia1",
-      "publicado_em": "2026-12-07T09:50:41-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
