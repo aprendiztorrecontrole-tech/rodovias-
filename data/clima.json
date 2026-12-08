@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T13:19:15.086805-03:00",
+  "atualizado_em": "2026-12-08T13:22:26.819278-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -377,6 +377,24 @@
       "prob_chuva": 98,
       "chuva_prevista_mm": 0.3,
       "vento_max": 21.5,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Itajaí",
+      "uf": "SC",
+      "temp": 26.4,
+      "sensacao": 29.3,
+      "umidade": 67,
+      "chuva_mm": 0.0,
+      "vento_kmh": 17.8,
+      "codigo": 1,
+      "condicao": "Predominantemente limpo",
+      "icone": "🌤️",
+      "max": 27.2,
+      "min": 19.4,
+      "prob_chuva": 90,
+      "chuva_prevista_mm": 0.2,
+      "vento_max": 18.8,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
