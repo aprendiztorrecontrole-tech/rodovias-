@@ -1,23 +1,12 @@
 {
-  "atualizado_em": "2026-12-08T01:40:39.372449-03:00",
+  "atualizado_em": "2026-12-08T01:52:36.995439-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 24,
-    "medio": 8,
-    "baixo": 18
+    "critico": 24,
+    "alto": 23,
+    "medio": 9,
+    "baixo": 17
   },
   "itens": [
-    {
-      "titulo": "Acidente em Tijucas do Sul: engavetamento com cinco carros e três caminhões provoca lentidão na BR-376 - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX0dHcmRTb2x0T1JqM3BFcTRNWENNbVU3OGJOa25EYjZUZWlkeDlib1Fod1FJbW44aUJNNlJQMFpnUmo3V3huYmpjSl92Y0llYmJJNmJrUlhDQkVQTEQ3YUc4am41UG84YzdIbklHN3ZBelRtamlHdDdDUXFJQ2hpU1JkcjRyODDSAYwBQVVfeXFMUEVvRHB5ZVM4UnVIV2U2eFhtcXR4YXpBZ3V2SXFQNEFKQWpUb3hiYWJ1LVhUNDdSa1NqZHN3QnBYcWp2MnhWYUQyREQ1VlNuaDV1SU52aEllYTk4eElWdHJxRzBMdmt6TGZPZ0d3enhPRXlLQlRfdE56dlVNZWRtTmpwNlR3SFZkUk5mV2s?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-07T23:56:52-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
     {
       "titulo": "Caminhão com pane mecânica causa lentidão na BR-116, em Fortaleza - O POVO",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN09EclNKR24xQkR5Z3poV0hxTFZCWHRpRGVIaUg0YXJISnBPQ0psTE1DeDViRTVHWXhSR2k3a2huMldnc1VxZEFTU210ZFByckduUC1YODFWaWZmbFZWM09OLWQ1WjFMbnVVZ1k3SG44UlRXcW84QjBNV2ctdHNDcEdncmZTX3JpTXRQbjFwdEFybGhLSXBvRWwwMnk1RmYyVmJXUGNPaXUzRDFiaklLR09CNllOOC1qTTRnakpB?oc=5",
@@ -126,6 +115,18 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Motoristas enfrentam 41 km de filas na BR-376 e BR-116 após vazamento de diesel; veja os pontos de lentidão - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRG82UE5kSGVPcWtya2JtNnN6WjRoOUFITV9KOV9BMFo4WWpvYUltNjJTYWY0V0dWWXR1ek9aQXAtRmNuUUVmcW1TMk9zQ0NMcW5weDBjeUZLcUtNblFUTUlxZ1hmM09INkktUGdJd2F5VzNyS2RoQ2x0cHNTanRTR3o1dGhfSDBsaGRKcGR3bnQ5dk1C0gGaAUFVX3lxTE1fMnh0enB3cWtMdk9Va3pUVXE1THdrbTdfajdobU92STJmM3cweTljUS0tZzg3U295M01BY3RlQ2Y1ZkJVME5feHZ2UzhXQnI3THlEV3dWRGtrOEZlcDRkaEdCdEpmRW1DQ2FGRXdfRFVqeXBGcE1kM1RTemc0VW0zQ0pCeXNrbVJFMy1ONkdOc2QxQjV6T3JSNVE?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-07T18:31:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376",
+        "BR-116"
       ]
     },
     {
@@ -259,6 +260,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Obras do ponto de descanso em Bom Jesus do Amparo avançam na BR-381 - Brasil do Trecho",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVIxTE5wRkNkd3dPMXpMbXpSYktjRzl1ZVlMNjk4bUloWXB3bU1vMXNBYU1OZG1Kakg4SUx6VE14M3lYX3NMU0I0VDAzT3YzUVNWQ0R4Z1Uzc2xaQUxJZUxQdGY4VTAweUFyV2pEQ0t5ODFGX3RBWHZ0eW9OZGozclM2emxrYnp5MERxazBmNFQ?oc=5",
+      "fonte": "Brasil do Trecho",
+      "publicado_em": "2026-12-07T15:23:26-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -724,17 +736,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Aurelino Leal: mulher é morta a tiros após saque de carga de caminhão na BR-101 - SulBahia1",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjR2dTFLd3oxVWxJNDYtb0hjbTlxbHlmWDRNdWxFT1FidnR4bHhnN3RiNTR5TDBPMmhqRUMtSDNsMmRJbVJQaG5Fc3NmclloWkpyS1ByMjJEVmNPbjNPeURycFlpb1gySVJqeWlZY0dYTDBEdjZUYWltZDNTMGJmeFVhZ0dzcE56SjY0NHVmYTRKb3FoLTJlY3B3SkZxLUEzT0dMRFF4SVd5NllpbXhucUtYVnB4ODg?oc=5",
-      "fonte": "SulBahia1",
-      "publicado_em": "2026-12-07T06:48:15-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
