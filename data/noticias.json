@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-07T21:25:10.547056-03:00",
+  "atualizado_em": "2026-12-07T21:25:44.825809-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 28,
+    "critico": 25,
+    "alto": 25,
     "medio": 7,
-    "baixo": 20
+    "baixo": 21
   },
   "itens": [
+    {
+      "titulo": "Dois mecânicos ficam feridos após serem prensados por caminhão na BR-116, em MG - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdmE5NGo1OXpRa1RjalFEamRGSUV2a05DeXBHcVFaNk1EQjJDVHdmTGdMOEY0amhCa2ExY2xEQzJfNTdHd3B3R1ZjVWxNZmZ5Q2NFZDJnMGNzOGYwcnlweXVkYVNNRFhrRUc0aElfT0I4QUx0M1NnQ3Z3Z1E2RjRqVDJjajhxcFpmUWtsNFgweFBNdkh6eW1kTXpONE41RzlScW9QVzM2a0lfVXI2MUVFNWpxWnhkMk9uY2tfTlFMWQ?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-07T20:51:32-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Bispo sofre acidente na BR-116 após celebrar Crisma em Minas Gerais - O Tempo",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX3p2RXVoV1NsQUh3UWZ6dk1rZzBYMHl0Ynh6RG1zYzJRS3ZyTHBQMWV1XzV4a2JjRXRUNnJaeGJ2WFBxMHV3dVZSZUY4Q3lzQjNqQ19USm9UeTV3TFZGemY5ekd5b0stYUFYclpIaUg4a1F0bko4dnJySVpLMXdhandYZktpbU1LaVlaMmk0S3ZxTTRnVHRkRnhCUHllVFdQVUtEQWY4WUhSbjVMVlRkWg?oc=5",
@@ -172,17 +183,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Bispo de Leopoldina se recupera após acidente com feridos na BR-116 na Zona da Mata - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2MtWlpqM2R5QVF5RE1XSVBxSElRMXlnWm55T204MWJWQzdnbVcwNkJnUmJsZXBmSDV6dEVZUkMteGx1MU1NOWY5aHlFci1OT09UMXpoejFCVXoxU0p4WnN2THFxZjk2VGlWTEs4dEEwWDFoNW43RmtyTlFORWN0bHhMQjFpN2I4SS14NXpWY2RxRnhuZ1g3Mngta0VxM2FQRGd0aEFyMEZvWXRINURoSHlDNWRkUkhaY200aG5od1Y?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-07T17:00:38-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -418,6 +418,17 @@
       ]
     },
     {
+      "titulo": "Colisão frontal na BR-153, em Ibaiti, mata condutor de moto - TNOnline - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObE1rTkY4Z3IyY19PSURScDd0ZUFpZmVzTC1COHVQeEFpbFNpaWRrQkRqS0lpdUdsUkZyNlJGYlJrbjRfYWoyUWdwdktRbHJuTmx2aU54dlRlc3ozYlFvdlhHTWFCTVBQaHAtWTB1Z1RBblBTYnFDYVR5MzV0SWhXci1VdmJHOGV2SXoxeUdoV240cnhkeEx3TUNPSzlIVmdZdkJlWlpLYmN6UUpadnfSAbgBQVVfeXFMTXFLVHFHSjMxbXFXam1lU1hMX1dnajc1UWs4b2RjMzcwTzRaU2dVcDAxMVo2dlVNTGo0OUFkYzF4WVBBS3NwTXJNMDNpUW5zelAtdTdOWHNsbTdTc1pheU95Q0l6Y0RoSkhWcUJ2XzZxRXVhVVFUMFBvVldodEtaRXlOZGNsYmZpemM3UlRmVllfZnJ6TVc5NEx0UE5PcUsycThSVnJ3alRnSXlBYlliZ2VwWDJZRXNpMg?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-07T12:31:59-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Adolescente morre e mãe fica gravemente ferida em acidente na Fernão Dias - Rede Moinho 24",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaVNGRTdZQk54eFQxakN6UDQtbDVDX0MxaUF3ZzAyZjdYalpwQUxDNEpncmp0cm9ZRDRDX3ZDRVRkQV80QXNFdWdfS1JBTWVGYTgwTDNUYjJnZHBYUmM3dDVPeUg1eEJWZHhReWNnaW0zTXZEVE1JTHhTbmVhUlFzTE9RMXdjejc3dmstb0dPTlU0bkYwemVRRzQzQmJRd0psN0tFVkRoSThmS2vSAbABQVVfeXFMTzJXWHVjRDhYWExVQm5EV1IwVHVkVVA3VU9aLUhNSTRTbkN5NURBMTMydHBDRHM3QzJnMGEwbzNUek5RY1N6TGEzZWZqQ0RKRlZCeE9JYTBPTUhQNHhMN0dBZWRYQmxNN29Kak10b1ZlXzlxZHFMdklSZm16NnZWU2VCS1pxVlBGNzRnOEV5bm9ndmtPa3B1dVpRdGs2SHRMQU5QbWtkVXoxMy12ZElFeUQ?oc=5",
       "fonte": "Rede Moinho 24",
@@ -505,29 +516,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente no Rodoanel congestiona Anhanguera e Bandeirantes em Cajamar - Destaque Regional",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTHZlMW1YdDRKQTAyX3loeVlvRlZ3WjdMajd6RFBEakxkVU1DRjlpUnEtMjJFUTZ5U1ZyTlVIckNnRGg5d01RT1lHMlFhRTNLMF9CNVRaRUVQekJGMjA0RWRMdWRmRUdnVUlpQXR4YVk0NTEwc200c01IamdMYmIxQlNwal9QOF9hcEU2dUdabGlsdkp6T2F1WXhNRkZJeGZrU3hUWQ?oc=5",
-      "fonte": "Destaque Regional",
-      "publicado_em": "2026-12-07T10:35:23-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-348",
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Colisão lateral na BR 116 deixa feridos em Capão Alto - SCC10",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGRsaG9pcFJueHBoTkh5SGpZVERDQ0o2STRVTUNUQkpWSTRPSTUzWWVHX29LdFVZVDZYaFAzQTJZd0RYdEN3Z0x6d0tGaXMycjd0dzdqRVdLTlc4VnFZc3pnckFOTnFnXzJoeHVVVmN1aDlocHVaYTdLODNfeUwxb2RjcXQzbXg5eEhEbkptTQ?oc=5",
-      "fonte": "SCC10",
-      "publicado_em": "2026-12-07T10:30:49-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
