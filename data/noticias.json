@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-07T23:59:45.069062-03:00",
+  "atualizado_em": "2026-12-08T00:32:11.641333-03:00",
   "estatisticas": {
-    "critico": 25,
-    "alto": 24,
+    "critico": 23,
+    "alto": 23,
     "medio": 8,
-    "baixo": 18
+    "baixo": 16
   },
   "itens": [
     {
@@ -263,29 +263,6 @@
       ]
     },
     {
-      "titulo": "Carreta que transportava mais de 43 mil litros de metanol tomba na BR-163 em Bandeirantes - Midiamax",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbG5TM2I5cnpGQmhuUlZsOTU5TkxQQ1hON0ZMV3dkZlFCeEpfelFWU0QzLTJQem5OTUlEdDQwVFcxVHlkbXRmcUZtMng5WVJCRmtNQVpKdEFmR0M1UzZsOVJMUURyWTN6S1MxV2x4Y0RwZ1Z4OVBOQWRGLVY1cU93WkNhdDhFRi1Xd1M3SkxUdTdQOGNUUHdHMmRlTDBraW1mQVp0WGlpYWFyemZ4eThVeVlZczZIRnhuN25TZA?oc=5",
-      "fonte": "Midiamax",
-      "publicado_em": "2026-12-07T16:40:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-163",
-        "SP-348"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre em colisão frontal com carreta na BR-153 em Ibaiti - Portal Nova Santa Rosa",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS1J1LVFxVzZ1VWhmMVU3dEtLOFdTYzZJM2hSRi1MQjFpNG4xOUlxRFkwajF5UDFNRXQyM1paUXBHYkdnem1qd1RUOFZGcjhOaUN0bC1HY1ktS0pRX2JGSEhKY2NfMWI3clFMRk8wQ3JQMHB5ajBwWjN5aTNBdkJiQnZNNDh0d01Lb0Y3WnJDcThrVTVibFU4aEpIZ0tlYkRZeDdWT3BEYlAtU3BIc0tLRlBB?oc=5",
-      "fonte": "Portal Nova Santa Rosa",
-      "publicado_em": "2026-12-07T15:00:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Nova 381 divulga cronograma de obras na BR-381 entre Caeté e Governador Valadares até sábado (12) - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDlVS0N3WjdaTWxKTTRjdVNNZjExdEdvZzkwTk5iZ0VhSFpaYnU5c3JrQ3lsZzBHV3RvYWlwc0lDczd3X3Z1dU95NkJoREdLS2pxX2NnOWVHY0dVVFZ2a2xMTm9iX3pSU1lNQm15QTJzS0l4d3pPX2NqNktscVR5dm0xbHBaSVNDdm9QQldfSG5HQjNqS2MtU0x6WWUwcDdzdnlRemxkcU1DZ1JuR0lXZnBUU2ZqYUxPeVp1QzI0d1hiN3VTYVNn?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -415,17 +392,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Tragédia na PR-151 tira a vida de dois atletas do futebol amador no interior do estado - correio do ar",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNkZtOEpxQkRHRC1xTHZjR3pleWkyQ2NBWDJQU3Q0a2xmSF94S2RzNXNjaDlzdWdNSWFUZzQ3bDgwRU9hTXktMFB6TWlvYkJhSm03QWhiWWk5ZHYwQXdIcDkxWnVHUmZqY1ZNR241UTNjbFNEZGY3YW00bkhrczRHc19wby1hUDh5Zkd0LXhfMi1mM1NCRklpR1lFTDNleDZFNTNMXzFVVWVOYjB2azRLQXNpb1FBN185RnI0bFRXd2R1WmJ0TnZHXw?oc=5",
-      "fonte": "correio do ar",
-      "publicado_em": "2026-12-07T12:58:26-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
@@ -560,17 +526,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Caminhão de Peritiba se envolve em acidente na BR-153 em Erechim/RS - Atual FM",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcVdsNDdLTktsbFBORm5oY1Joa1BuNUhaalZPeko0YzU3QXVfSzR6Z3VnV19MV21yNHcyZUJ5MkdaeHZQNGhacHIyMzFFNkZaYWFmUmNrVXpZODlwdWUzMks2cEMtVEcxQU1sOTQtQXJiemprbFhtMnpQUDVKLVA0aXpYOHk5VVQ4OXVIc1o1TTdYby1Yc3c?oc=5",
-      "fonte": "Atual FM",
-      "publicado_em": "2026-12-07T10:19:21-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -748,17 +703,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Aurelino Leal: mulher é morta a tiros após saque de carga de caminhão na BR-101 - SulBahia1",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjR2dTFLd3oxVWxJNDYtb0hjbTlxbHlmWDRNdWxFT1FidnR4bHhnN3RiNTR5TDBPMmhqRUMtSDNsMmRJbVJQaG5Fc3NmclloWkpyS1ByMjJEVmNPbjNPeURycFlpb1gySVJqeWlZY0dYTDBEdjZUYWltZDNTMGJmeFVhZ0dzcE56SjY0NHVmYTRKb3FoLTJlY3B3SkZxLUEzT0dMRFF4SVd5NllpbXhucUtYVnB4ODg?oc=5",
-      "fonte": "SulBahia1",
-      "publicado_em": "2026-12-07T06:48:15-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
