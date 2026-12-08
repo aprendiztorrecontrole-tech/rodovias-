@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T17:36:35.713991-03:00",
+  "atualizado_em": "2026-12-08T17:38:00.055020-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -360,6 +360,24 @@
       "chuva_prevista_mm": 0.0,
       "vento_max": 23.7,
       "alerta": null
+    },
+    {
+      "cidade": "Esteio",
+      "uf": "RS",
+      "temp": 23.8,
+      "sensacao": 23.7,
+      "umidade": 68,
+      "chuva_mm": 0.0,
+      "vento_kmh": 19.6,
+      "codigo": 2,
+      "condicao": "Parcialmente nublado",
+      "icone": "⛅",
+      "max": 27.5,
+      "min": 19.8,
+      "prob_chuva": 98,
+      "chuva_prevista_mm": 0.3,
+      "vento_max": 20.4,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Itajaí",
