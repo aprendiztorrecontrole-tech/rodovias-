@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-08T01:07:41.353753-03:00",
+  "atualizado_em": "2026-12-08T01:40:39.372449-03:00",
   "estatisticas": {
     "critico": 23,
-    "alto": 23,
+    "alto": 24,
     "medio": 8,
-    "baixo": 17
+    "baixo": 18
   },
   "itens": [
+    {
+      "titulo": "Acidente em Tijucas do Sul: engavetamento com cinco carros e três caminhões provoca lentidão na BR-376 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX0dHcmRTb2x0T1JqM3BFcTRNWENNbVU3OGJOa25EYjZUZWlkeDlib1Fod1FJbW44aUJNNlJQMFpnUmo3V3huYmpjSl92Y0llYmJJNmJrUlhDQkVQTEQ3YUc4am41UG84YzdIbklHN3ZBelRtamlHdDdDUXFJQ2hpU1JkcjRyODDSAYwBQVVfeXFMUEVvRHB5ZVM4UnVIV2U2eFhtcXR4YXpBZ3V2SXFQNEFKQWpUb3hiYWJ1LVhUNDdSa1NqZHN3QnBYcWp2MnhWYUQyREQ1VlNuaDV1SU52aEllYTk4eElWdHJxRzBMdmt6TGZPZ0d3enhPRXlLQlRfdE56dlVNZWRtTmpwNlR3SFZkUk5mV2s?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-07T23:56:52-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Caminhão com pane mecânica causa lentidão na BR-116, em Fortaleza - O POVO",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN09EclNKR24xQkR5Z3poV0hxTFZCWHRpRGVIaUg0YXJISnBPQ0psTE1DeDViRTVHWXhSR2k3a2huMldnc1VxZEFTU210ZFByckduUC1YODFWaWZmbFZWM09OLWQ1WjFMbnVVZ1k3SG44UlRXcW84QjBNV2ctdHNDcEdncmZTX3JpTXRQbjFwdEFybGhLSXBvRWwwMnk1RmYyVmJXUGNPaXUzRDFiaklLR09CNllOOC1qTTRnakpB?oc=5",
@@ -38,6 +49,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Dois mecânicos ficam feridos após serem prensados por caminhão na BR-116, em MG - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMVpDbVdvN25KX0N4UkFYdDJiblRDWHVwOUJVLXV0bzNXQlVfR3NUR3NqMV83TlAzZkx2c29WUzNPRmk1UERQN0hoQmduUl94WTZpVldFck9PZERXMjJueW0ySlA2WkdiZEZGZ2RKS1V5bWZyUFNKVjBSdmJ6VTRXMmo3OW93UThKM1MxYnN3RDNHbFAwbGdIbzlaNTFWV21jWEwtcDdEMmZxa2RKVkt0NUNtaHNOeHhiM29HYVJsNnY4dWMx?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-07T20:51:32-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -85,17 +107,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento envolvendo quatro caminhões interdita parcialmente a BR-376 em Ponta Grossa - P1 News",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX243amlpU01rQjAtVUJCUXBFQ0Z3TnZoekUycVVhMUNRWDc1TVMySGU2U0F4RDdSRW92UGJmQ2MtcGVRYl90c1g2VEhPMENvOExqeklTRVFodlNiVnZybjFVTXBnb2tqS044bmVXWTFDNkZmbWltVVNkbWpIRElRMHhTUFdMN1RKZWFMcU82eWhmNTBXVFBVZjFUV1pRUHMtLXpUZURWZElBSDlfNEVTS1B1bzJ4TGRBeTMtVFVn?oc=5",
-      "fonte": "P1 News",
-      "publicado_em": "2026-12-07T19:13:26-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "BR-381 terá obras de pavimentação, drenagem e conservação em 11 municípios até 12 de dezembro - DeFato Online",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUJwekVGQ1kyUlhfQktSM2Z6ZXlmcDE5cy05WE0xeXNkdTkwcjEtcFVuS0VsbUI3ZFY3Z1l3emZLMmxXYklkOVpvR0dscUtPZUtHdjdaNk41SkZDdHZfaW9rTGlmWDZiQWVkR24xWTBNRjNNVHBxS0lKRk45RUZObHE5b0pJMkpUeGFpSENyaE5fRElqa1liaHFPdWFQM2NXTmwzNnFBdlREcFRod3k1RGdlM1pTYWszck03T0tn?oc=5",
       "fonte": "DeFato Online",
@@ -115,18 +126,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Motoristas enfrentam 41 km de filas na BR-376 e BR-116 após vazamento de diesel; veja os pontos de lentidão - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRG82UE5kSGVPcWtya2JtNnN6WjRoOUFITV9KOV9BMFo4WWpvYUltNjJTYWY0V0dWWXR1ek9aQXAtRmNuUUVmcW1TMk9zQ0NMcW5weDBjeUZLcUtNblFUTUlxZ1hmM09INkktUGdJd2F5VzNyS2RoQ2x0cHNTanRTR3o1dGhfSDBsaGRKcGR3bnQ5dk1C0gGaAUFVX3lxTE1fMnh0enB3cWtMdk9Va3pUVXE1THdrbTdfajdobU92STJmM3cweTljUS0tZzg3U295M01BY3RlQ2Y1ZkJVME5feHZ2UzhXQnI3THlEV3dWRGtrOEZlcDRkaEdCdEpmRW1DQ2FGRXdfRFVqeXBGcE1kM1RTemc0VW0zQ0pCeXNrbVJFMy1ONkdOc2QxQjV6T3JSNVE?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-07T18:31:07-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376",
-        "BR-116"
       ]
     },
     {
@@ -219,17 +218,6 @@
       ]
     },
     {
-      "titulo": "Bispo de Leopoldina se recupera após acidente com feridos na BR-116 na Zona da Mata - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2MtWlpqM2R5QVF5RE1XSVBxSElRMXlnWm55T204MWJWQzdnbVcwNkJnUmJsZXBmSDV6dEVZUkMteGx1MU1NOWY5aHlFci1OT09UMXpoejFCVXoxU0p4WnN2THFxZjk2VGlWTEs4dEEwWDFoNW43RmtyTlFORWN0bHhMQjFpN2I4SS14NXpWY2RxRnhuZ1g3Mngta0VxM2FQRGd0aEFyMEZvWXRINURoSHlDNWRkUkhaY200aG5od1Y?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-07T17:00:38-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "BR-277 deve receber primeiro corredor logístico sustentável do Brasil - RRMAIS",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZXRoOVI0V0VwSjJDX3luV0laZk9CRm8tSEFxVHRKU3JTVk9kdUtmOHhWeTd0SHNtMGI4VE8ydkowTHYxUHp2eXJXaE13MWlBbUhWekx5aXZQdmxoWHJ6RVQzYjk3aTZ3eFBjNFNXaWdoWmpEdi0tWUNDVG9HRW40bEFoRldNdHlEX21ualBuNGJsQU9JTFZibTkzaXIxUTNpcWpZSVd1MGRZdTI0M2dXREoyYjFTUQ?oc=5",
       "fonte": "RRMAIS",
@@ -260,6 +248,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Um motorista ficou gravemente ferido depois que o carro que dirigia foi atingido por uma carreta e prensado entre dois veículos de carga, na BR-116, perto de Santa Bárbara, no centro-norte da Bahia. Segundo o Corpo de Bombeiros, o carro passava entre d - Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5heC12d3RVd3pCTE5kSmRYMmh2bWN0cXVHT3phUWJoZzdhblYwa05GNEdpalRibHJKb3YzQzNtdEgzNEhaS1pGS3RPc2lLQTk5WlNsRDVR?oc=5",
+      "fonte": "Instagram",
+      "publicado_em": "2026-12-07T16:21:07-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -362,6 +361,17 @@
       ]
     },
     {
+      "titulo": "ORTIGUEIRA – Mais um acidente na BR-376, proximidades do Posto Jotão - blog do berimbau",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9OaGRaS3N6cEZMM1FVNGdyODFwZTVPS29UeVF1REZZeDR0cFpsWUlXWG5JSWlNcEZlRnVuaThCdEUzeW9XY0NTYTRkczlsMzMwdDdrUDdJb1otZU5tMDVXX3VNb2x2NGFzUTVjTUtmNURsTTJFWi1mQ3M2c1FXcU11VkQzSThoc2JVQkVGNURFMDh5ZnNvcA?oc=5",
+      "fonte": "blog do berimbau",
+      "publicado_em": "2026-12-07T13:42:40-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Ratinho Junior anuncia projeto de túnel na Serra do Mar, entre Curitiba e o Litoral - aRede - aRede",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRjhCZ2QydlN5cXVjak55Y2wxYWZVRmxLWHBkTkdWQmkyVUNWNWpFZk8xRHVaVGRfeWREUnBxNUtDVllrbFFCUUtZcVVQUUFxM1lJWjZ6dHZsbU9BcVF3TFZhaEJ3X1ZfRnRaWF9JSjZjcU94Ni1vX2pxTDk0RjRzLVZjS1NDcmg2dEVEOHJfSHNPcEUwMjVjV3AtTTF1OEpHLVFYYkV3SzVmLWY4Z3BGUVMwenFuMXYwZVHSAcIBQVVfeXFMT09aZDV0VGRiZFZ6ZTRBb0h2VnR3bTRwS3U2ajJ5c01DRWFBVzVPVlE0S0hLUWEtTEtJTWxDdmlPR1JaSUF0V0c4TUJpQ0FNdG4yQTJLLUdWMVZ5S0JRSkZtckI3NE1IQ3U3RFhHdlcweVMwc1htLXBWeEJ4V2NGZGNQU2hsdlFfcXYwUTVWc3lpaTF0czlKV1JJU2lueG1Qc19LQVV0U3ptLWFFT21lbll4MlpDeS1Mc3c5MXp4RUNaUkE?oc=5",
       "fonte": "aRede",
@@ -392,6 +402,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Tragédia na PR-151 tira a vida de dois atletas do futebol amador no interior do estado - correio do ar",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNkZtOEpxQkRHRC1xTHZjR3pleWkyQ2NBWDJQU3Q0a2xmSF94S2RzNXNjaDlzdWdNSWFUZzQ3bDgwRU9hTXktMFB6TWlvYkJhSm03QWhiWWk5ZHYwQXdIcDkxWnVHUmZqY1ZNR241UTNjbFNEZGY3YW00bkhrczRHc19wby1hUDh5Zkd0LXhfMi1mM1NCRklpR1lFTDNleDZFNTNMXzFVVWVOYjB2azRLQXNpb1FBN185RnI0bFRXd2R1WmJ0TnZHXw?oc=5",
+      "fonte": "correio do ar",
+      "publicado_em": "2026-12-07T12:58:26-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -482,17 +503,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Colisão lateral na BR 116 deixa feridos em Capão Alto - SCC10",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGRsaG9pcFJueHBoTkh5SGpZVERDQ0o2STRVTUNUQkpWSTRPSTUzWWVHX29LdFVZVDZYaFAzQTJZd0RYdEN3Z0x6d0tGaXMycjd0dzdqRVdLTlc4VnFZc3pnckFOTnFnXzJoeHVVVmN1aDlocHVaYTdLODNfeUwxb2RjcXQzbXg5eEhEbkptTQ?oc=5",
-      "fonte": "SCC10",
-      "publicado_em": "2026-12-07T10:30:49-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -681,6 +691,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Engavetamento provoca bloqueio no trânsito da BR-376 em Tijucas do Sul - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaXZ0YVY4LWdmN1V4UGEzVGN0dmZpX0FSUEo3THZPcExHZ0RNbkVLTUhMTFpPU2pZUzlwNWVjR3YtUFRCaFJReWdFMWN5V0tTZ2F6SVRrR3pFaTFHb1lvM3NQaVdYUDlGMEJERHY2RkUwdU0wcG9ISGJvWnJvQWZLSXFMcmkyaVZ5eHNBS0xGZzZhMTdxS0FlWWN4Zw?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-07T07:54:26-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
