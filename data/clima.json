@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T14:31:47.789499-03:00",
+  "atualizado_em": "2026-12-08T14:33:21.542347-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -287,6 +287,24 @@
       "prob_chuva": 74,
       "chuva_prevista_mm": 2.3,
       "vento_max": 12.6,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
+      "cidade": "Cubatão",
+      "uf": "SP",
+      "temp": 26.8,
+      "sensacao": 30.6,
+      "umidade": 73,
+      "chuva_mm": 0.05,
+      "vento_kmh": 8.4,
+      "codigo": 51,
+      "condicao": "Chuvisco fraco",
+      "icone": "🌦️",
+      "max": 28.6,
+      "min": 21.9,
+      "prob_chuva": 73,
+      "chuva_prevista_mm": 4.4,
+      "vento_max": 8.7,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
