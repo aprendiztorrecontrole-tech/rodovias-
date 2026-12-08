@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T17:31:17.758431-03:00",
+  "atualizado_em": "2026-12-08T17:34:31.692469-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -362,6 +362,24 @@
       "alerta": null
     },
     {
+      "cidade": "Esteio",
+      "uf": "RS",
+      "temp": 23.8,
+      "sensacao": 23.7,
+      "umidade": 68,
+      "chuva_mm": 0.0,
+      "vento_kmh": 19.6,
+      "codigo": 2,
+      "condicao": "Parcialmente nublado",
+      "icone": "⛅",
+      "max": 27.5,
+      "min": 19.8,
+      "prob_chuva": 98,
+      "chuva_prevista_mm": 0.3,
+      "vento_max": 20.4,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Itajaí",
       "uf": "SC",
       "temp": 24.3,
@@ -377,24 +395,6 @@
       "prob_chuva": 90,
       "chuva_prevista_mm": 0.5,
       "vento_max": 18.9,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Betim",
-      "uf": "MG",
-      "temp": 22.7,
-      "sensacao": 26.1,
-      "umidade": 88,
-      "chuva_mm": 0.0,
-      "vento_kmh": 5.3,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 27.7,
-      "min": 19.6,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 3.5,
-      "vento_max": 17.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     }
   ]
