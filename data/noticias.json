@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-08T07:25:08.229769-03:00",
+  "atualizado_em": "2026-12-08T07:39:06.910605-03:00",
   "estatisticas": {
-    "critico": 20,
-    "alto": 20,
+    "critico": 21,
+    "alto": 19,
     "medio": 9,
-    "baixo": 21
+    "baixo": 23
   },
   "itens": [
     {
@@ -328,17 +328,6 @@
       ]
     },
     {
-      "titulo": "Obras do ponto de descanso em Bom Jesus do Amparo avançam na BR-381 - Brasil do Trecho",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVIxTE5wRkNkd3dPMXpMbXpSYktjRzl1ZVlMNjk4bUloWXB3bU1vMXNBYU1OZG1Kakg4SUx6VE14M3lYX3NMU0I0VDAzT3YzUVNWQ0R4Z1Uzc2xaQUxJZUxQdGY4VTAweUFyV2pEQ0t5ODFGX3RBWHZ0eW9OZGozclM2emxrYnp5MERxazBmNFQ?oc=5",
-      "fonte": "Brasil do Trecho",
-      "publicado_em": "2026-12-07T15:23:26-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Motociclista morre em colisão frontal com carreta na BR-153 em Ibaiti - Portal Nova Santa Rosa",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS1J1LVFxVzZ1VWhmMVU3dEtLOFdTYzZJM2hSRi1MQjFpNG4xOUlxRFkwajF5UDFNRXQyM1paUXBHYkdnem1qd1RUOFZGcjhOaUN0bC1HY1ktS0pRX2JGSEhKY2NfMWI3clFMRk8wQ3JQMHB5ajBwWjN5aTNBdkJiQnZNNDh0d01Lb0Y3WnJDcThrVTVibFU4aEpIZ0tlYkRZeDdWT3BEYlAtU3BIc0tLRlBB?oc=5",
       "fonte": "Portal Nova Santa Rosa",
@@ -413,6 +402,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Adolescente morre e mãe fica gravemente ferida em acidente na Fernão Dias - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaVNGRTdZQk54eFQxakN6UDQtbDVDX0MxaUF3ZzAyZjdYalpwQUxDNEpncmp0cm9ZRDRDX3ZDRVRkQV80QXNFdWdfS1JBTWVGYTgwTDNUYjJnZHBYUmM3dDVPeUg1eEJWZHhReWNnaW0zTXZEVE1JTHhTbmVhUlFzTE9RMXdjejc3dmstb0dPTlU0bkYwemVRRzQzQmJRd0psN0tFVkRoSThmS2vSAbABQVVfeXFMTzJXWHVjRDhYWExVQm5EV1IwVHVkVVA3VU9aLUhNSTRTbkN5NURBMTMydHBDRHM3QzJnMGEwbzNUek5RY1N6TGEzZWZqQ0RKRlZCeE9JYTBPTUhQNHhMN0dBZWRYQmxNN29Kak10b1ZlXzlxZHFMdklSZm16NnZWU2VCS1pxVlBGNzRnOEV5bm9ndmtPa3B1dVpRdGs2SHRMQU5QbWtkVXoxMy12ZElFeUQ?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-07T14:15:57-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -493,14 +493,25 @@
       ]
     },
     {
-      "titulo": "Adolescente morre e mãe fica gravemente ferida em acidente na Fernão Dias - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaVNGRTdZQk54eFQxakN6UDQtbDVDX0MxaUF3ZzAyZjdYalpwQUxDNEpncmp0cm9ZRDRDX3ZDRVRkQV80QXNFdWdfS1JBTWVGYTgwTDNUYjJnZHBYUmM3dDVPeUg1eEJWZHhReWNnaW0zTXZEVE1JTHhTbmVhUlFzTE9RMXdjejc3dmstb0dPTlU0bkYwemVRRzQzQmJRd0psN0tFVkRoSThmS2vSAbABQVVfeXFMTzJXWHVjRDhYWExVQm5EV1IwVHVkVVA3VU9aLUhNSTRTbkN5NURBMTMydHBDRHM3QzJnMGEwbzNUek5RY1N6TGEzZWZqQ0RKRlZCeE9JYTBPTUhQNHhMN0dBZWRYQmxNN29Kak10b1ZlXzlxZHFMdklSZm16NnZWU2VCS1pxVlBGNzRnOEV5bm9ndmtPa3B1dVpRdGs2SHRMQU5QbWtkVXoxMy12ZElFeUQ?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-07T12:25:12-03:00",
+      "titulo": "Batida entre dois carros mata condutor na BR-376, em Ortigueira - TNOnline - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNci1YQV9yYVFoN1RmWkNyLTJoMUNpUmlXQ0s0WmIySThWcnhBWE9XSmV5S3FMSU9TOXlXYkF4X1k3S3ZDSTZucE1YRU51VnVfTVJUbzNDb0VMVmU4SVBoWHdnNTAxVHpoSUl4aGszeGdPRW5VT09RU2NkTFRPQU5VUkhiOEl1aUhHRWxfaDFqcWlDaVY2V0pMaW5NQ24zamMybEhYSjBJU0JKZHRubGFfdjllRUrSAb8BQVVfeXFMTWZjRGRGckFCb2hPd2htcDJQRHJTdjNEUTB1aTBENzhXSUtUdWFQYlRyb3dnaUJLaWZyTHFlQk1VeGZkMzdVLWRNZEdUNERLRG1aeU1sMndhY244bXEzbGhmRDVaVDFCd1Y2bFVvdkNtWFlxNURzdkt5bkJTVEtuV0VUVjdhWWt4Z0FYMXZJVjFuNWt4XzFCeldITnl0ekhFQ2RWcmdJbHFQY3ktNTRNb3liTVVFUk1iSERoem1ZRzg?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-07T12:38:08-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "BR-381"
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Caminhões batem e geram congestionamento no sentido Santa Catarina da BR-376 - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV192dm1rRlhDdnRDTGZmLXpNZDgzSUlfM1B2TnM3dzNyQUFfR2xMVlZBNFhKS2xibTE3R2c2U0NlVkZfRURjV2xXMnNFUEJHbEZfTDZYNTNITkIwckJiMGFTZG54Tm9XT09JZ0tYWkRETC1JRXVxWjR1dVp0N3ZCelh6ZTRWN2F4X0ljZUlIT3BhWjdlQnNSSkIwRkU1UXducXRHejIwX1lLZjAxUGNaall6aw?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-07T11:23:25-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -616,6 +627,17 @@
       ]
     },
     {
+      "titulo": "Desacompanhada: criança de 8 anos que viajava sem documentação é resgatada na BR-116 - SulBahia1",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNEM2QkJZenBnSnNrZFJLS2ZpUkpjVEdmSkszMTlJS2FUOU9zNTdSZ2NFWG9aemRLaXpGNDZQdDJPajFZSTVYcjZHTHJ2aldaOWNEQ19WZTV4VW1KV2FDSC1OOGlCSDdMdVUwa1cySGpmMlJaU2c5b0V0VEhMM3p2bW16TE4xc215WWFtbWkyaTlBeS14UjRCbF9RVWFSdktBUWRJRjM1VEQ5MGtKSjVGZFltRXVYQ2FDZktTSllR?oc=5",
+      "fonte": "SulBahia1",
+      "publicado_em": "2026-12-07T09:50:41-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Adolescente morre e cinco pessoas ficam feridas em dois acidentes na Fernão Dias, em Cambuí - G1",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTF96RW5aSGlsZjFGYVo4RnphUksxNEVOZzQ4SHJ6R0lSX3dJeHVBeEpLRmF2eWstcUF5U0VoWW5wOHNMSzJyMDlWeVFUVEpycmFfYmNqZHg4c29JTzhVa1NQZG5lbTJHUXg0cFpjYmZRTGttenFCcFRHbHhBMzktOEdUeEZXQXIyM1FPTUd2aGtFU19yclY1Y3N6QkJWa3JScmh4RnQtbDZUS3F6ejNDcVBDdVlIWTI0WWVPcmN2cTlfOVNobDctVjNZOVhOOFk2Q2hFSzJ2TlJCdmIwVk9Ec2dnLU5kUnfSAfYBQVVfeXFMTnBzMjdZTWlIYU1uVmtVdG1oQ1VPZnhMSm84elYtR0RTR3ZENVJuX3dXamRoVnJZOERvX1lqdFl4aHIxalZ5ejVOSFhWdDhSRG5QOUN4ZnRUTTQtS1BWU2kzMnJFOUJOVjhENzN2VkJJLWZWVFZnWi05U0lSbkpHNGhIVXhLZG5FWDBZTnNGMDk3ZUZDSTN6ZlRJbnpwYWpKZ1FtY3JFRDFMUXFzX0g3eEtLOUlvRElBWlMtUC1tUkFMY1NPQ2FRSWxPNzFJOTJtQ3dMTUhMYmxmek10U2dmdnctcmxVMWppeHVMZy1ueXlqWVN6TTV3?oc=5",
       "fonte": "G1",
@@ -654,6 +676,17 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUpFZ1VfWHhESC1raG9hUVZnalgzYUxjcGxiUlFVX0JzYVR4dUc5dUYyLV9ac1paZzBDVlluUTVFQnY5cHZVWmczUzZ3bkRHZC0yWU9jLTNSaHFFZzR1Njd0RExpMTJUUnlHR1FsOGNKM05ITVJJVEJLRTFQWXVKRkEtdkRGQ05tTm8wWHJGMnNWWjdObGVkdWotVzlLNVQ3UHE5SW92cld4Ym4za3F2ZQ?oc=5",
       "fonte": "Tá No Site",
       "publicado_em": "2026-12-07T09:31:11-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre em colisão frontal com carreta na BR-153, em Ibaiti - Band",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzVYZ0lzVks5cng3TWEtWFEteHU4NDMyMC1UeG5teXpvMHBhTzJPdDVOYVV2aW5KYURCM2tIelk3RHpsVzB6Tm9IZ3diZkhLQ2JJc0pzR0ktZk5QWk1KYVFyZVJWM0ozamwxVlpEN2hLTHZLRnhNR2NiMDFCQkVvblc5R3dDVlNRRG81ZktJN2ZnNDQyWnR3UFNmNWNRXzQ0dFJja3M3STQ?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-07T09:29:33-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -768,17 +801,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente entre caminhões interdita a BR-376, em Tijucas do Sul - Band News FM Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjJvSHlCVHNXbmFCUjRfM0UtQ2Zhb3dYNHZhX2RieXhrMjktYlQ3VTl4ZzZmZ3dJa2d2TGlJR3QzSHBrVFZDU1ZHYXBBRGZfeUZsVEtlLWVDTjNiN3Z2S1JrZXdqMk1mc3MxT19uNTJ5NjZqZVFNZUhKSEotRnlJdUxRVzJjZmp2OGdDWll1bEtLcFVRRVFIUw?oc=5",
-      "fonte": "Band News FM Curitiba",
-      "publicado_em": "2026-12-07T07:26:30-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
