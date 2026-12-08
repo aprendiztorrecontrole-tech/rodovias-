@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-08T06:46:36.652995-03:00",
+  "atualizado_em": "2026-12-08T06:51:21.927113-03:00",
   "estatisticas": {
-    "critico": 19,
-    "alto": 20,
-    "medio": 9,
+    "critico": 20,
+    "alto": 21,
+    "medio": 8,
     "baixo": 20
   },
   "itens": [
@@ -273,6 +273,17 @@
       ]
     },
     {
+      "titulo": "Vídeo: dois acidentes deixam BR-101 bloqueada em SC - Guararema News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVkFqTTJFWm1TOHFZS0xISmRKQWpfUmJvaHZmMkZCNkNCYU5tUEwwMGZkd0YzalN3QlNBYXpUV1RhMjFvR29TOF9UaFhBUTYwci13TFNwMC1qa25Eblh3N2dCeXN1M0taTU9aeW83VENOaVBiaXVkN0VqZXZpeG1vVUVNZ1J0RVZtbTM0ak9wTjFzREk?oc=5",
+      "fonte": "Guararema News",
+      "publicado_em": "2026-12-07T16:42:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "Acidente entre dois carros deixa três pessoas feridas na BR-116 - GZH",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUkxCWlVLeWtuMExYM2FaaUVEbmtZdENtU0E2M2pYd2k4ckpJUkFRajBpSVlmZTZlUFlCZ0hBcnl4X0N4UEREWm81eDZTb0NFWGo4S051eVY0MEJTTlowRnNNbm1UTDhHdVY4TjM3TkFhM2RzUUwxN2h2a2J5bWRrMDQwMFltZXRLZW82U1IyT3lfY2JRQzhVUGJPZzV4VHpSUm5CbkFpWC1yOEJ0T3hQaUZZYTFGU1B6WXVPVDg1UHNxYktKc2o5Y1BWZFo?oc=5",
       "fonte": "GZH",
@@ -292,17 +303,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Obras do ponto de descanso em Bom Jesus do Amparo avançam na BR-381 - Brasil do Trecho",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVIxTE5wRkNkd3dPMXpMbXpSYktjRzl1ZVlMNjk4bUloWXB3bU1vMXNBYU1OZG1Kakg4SUx6VE14M3lYX3NMU0I0VDAzT3YzUVNWQ0R4Z1Uzc2xaQUxJZUxQdGY4VTAweUFyV2pEQ0t5ODFGX3RBWHZ0eW9OZGozclM2emxrYnp5MERxazBmNFQ?oc=5",
-      "fonte": "Brasil do Trecho",
-      "publicado_em": "2026-12-07T15:23:26-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -589,6 +589,17 @@
       "publicado_em": "2026-12-07T10:19:21-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre em colisão frontal com caminhão na BR-153, em Ibaiti - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkRpTGFsS0EzRXpwbDY3NjdoT25uSmk2YzZHVkw1M2JtU3NJZ0lXQklmZFdqRTJpYlRpQWpYdjN0djRqVjlrNFhLaVNnSVhSUHdsVDg5TTVYYnA0Mzk5NFR5V2k2empHZi1rWXlIZWZ3WHZKV3p5R2pzVVNXMDFzSEZxUkdjb3VfMVRvVGtWOUNIY0RqcTR4Y3JLTmpVUQ?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-07T10:07:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-153"
       ]
