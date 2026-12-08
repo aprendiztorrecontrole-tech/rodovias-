@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-08T05:41:36.044570-03:00",
+  "atualizado_em": "2026-12-08T06:10:08.309999-03:00",
   "estatisticas": {
-    "critico": 21,
+    "critico": 20,
     "alto": 22,
     "medio": 8,
-    "baixo": 18
+    "baixo": 20
   },
   "itens": [
     {
@@ -16,6 +16,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "PRF multa 400 caminhões por rodar na faixa da esquerda na Serra de São Luiz do Purunã, na BR-277 - CPG Click Petróleo e Gás",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQejhMM24zeFBjeXJ3blkxTERoVjZia1FJNHNRNHdaeVFLRC1aenlWS0RLOXQtRm5ZallrbXV4Rjh4Z2lIYUNNbFFMZ0l0aklpRVZmakNhZFZ4bFc4bnIxX2dWMGpMNTR4bGVDc2hNQ21LTnYwZUpkQWU1cmV3bnNJaXBZRXVTYU03V2MyYTBBcHU4OEVoVGhtMVp6dUlTYWV2X0NSeHdMWnpUdw?oc=5",
+      "fonte": "CPG Click Petróleo e Gás",
+      "publicado_em": "2026-12-07T23:15:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -218,6 +229,17 @@
       ]
     },
     {
+      "titulo": "Bispo de Leopoldina se recupera após acidente com feridos na BR-116 na Zona da Mata - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2MtWlpqM2R5QVF5RE1XSVBxSElRMXlnWm55T204MWJWQzdnbVcwNkJnUmJsZXBmSDV6dEVZUkMteGx1MU1NOWY5aHlFci1OT09UMXpoejFCVXoxU0p4WnN2THFxZjk2VGlWTEs4dEEwWDFoNW43RmtyTlFORWN0bHhMQjFpN2I4SS14NXpWY2RxRnhuZ1g3Mngta0VxM2FQRGd0aEFyMEZvWXRINURoSHlDNWRkUkhaY200aG5od1Y?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-07T17:00:38-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "BR-277 deve receber primeiro corredor logístico sustentável do Brasil - RRMAIS",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZXRoOVI0V0VwSjJDX3luV0laZk9CRm8tSEFxVHRKU3JTVk9kdUtmOHhWeTd0SHNtMGI4VE8ydkowTHYxUHp2eXJXaE13MWlBbUhWekx5aXZQdmxoWHJ6RVQzYjk3aTZ3eFBjNFNXaWdoWmpEdi0tWUNDVG9HRW40bEFoRldNdHlEX21ualBuNGJsQU9JTFZibTkzaXIxUTNpcWpZSVd1MGRZdTI0M2dXREoyYjFTUQ?oc=5",
       "fonte": "RRMAIS",
@@ -259,28 +281,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Um motorista ficou gravemente ferido depois que o carro que dirigia foi atingido por uma carreta e prensado entre dois veículos de carga, na BR-116, perto de Santa Bárbara, no centro-norte da Bahia. Segundo o Corpo de Bombeiros, o carro passava entre d - Instagram",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5heC12d3RVd3pCTE5kSmRYMmh2bWN0cXVHT3phUWJoZzdhblYwa05GNEdpalRibHJKb3YzQzNtdEgzNEhaS1pGS3RPc2lLQTk5WlNsRDVR?oc=5",
-      "fonte": "Instagram",
-      "publicado_em": "2026-12-07T16:21:07-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre em colisão frontal com carreta na BR-153 em Ibaiti - Portal Nova Santa Rosa",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS1J1LVFxVzZ1VWhmMVU3dEtLOFdTYzZJM2hSRi1MQjFpNG4xOUlxRFkwajF5UDFNRXQyM1paUXBHYkdnem1qd1RUOFZGcjhOaUN0bC1HY1ktS0pRX2JGSEhKY2NfMWI3clFMRk8wQ3JQMHB5ajBwWjN5aTNBdkJiQnZNNDh0d01Lb0Y3WnJDcThrVTVibFU4aEpIZ0tlYkRZeDdWT3BEYlAtU3BIc0tLRlBB?oc=5",
-      "fonte": "Portal Nova Santa Rosa",
-      "publicado_em": "2026-12-07T15:00:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -438,6 +438,17 @@
       ]
     },
     {
+      "titulo": "Batida entre dois carros mata condutor na BR-376, em Ortigueira - TNOnline - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNci1YQV9yYVFoN1RmWkNyLTJoMUNpUmlXQ0s0WmIySThWcnhBWE9XSmV5S3FMSU9TOXlXYkF4X1k3S3ZDSTZucE1YRU51VnVfTVJUbzNDb0VMVmU4SVBoWHdnNTAxVHpoSUl4aGszeGdPRW5VT09RU2NkTFRPQU5VUkhiOEl1aUhHRWxfaDFqcWlDaVY2V0pMaW5NQ24zamMybEhYSjBJU0JKZHRubGFfdjllRUrSAb8BQVVfeXFMTWZjRGRGckFCb2hPd2htcDJQRHJTdjNEUTB1aTBENzhXSUtUdWFQYlRyb3dnaUJLaWZyTHFlQk1VeGZkMzdVLWRNZEdUNERLRG1aeU1sMndhY244bXEzbGhmRDVaVDFCd1Y2bFVvdkNtWFlxNURzdkt5bkJTVEtuV0VUVjdhWWt4Z0FYMXZJVjFuNWt4XzFCeldITnl0ekhFQ2RWcmdJbHFQY3ktNTRNb3liTVVFUk1iSERoem1ZRzg?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-07T12:38:08-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Adolescente morre e mãe fica gravemente ferida em acidente na Fernão Dias - Rede Moinho 24",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaVNGRTdZQk54eFQxakN6UDQtbDVDX0MxaUF3ZzAyZjdYalpwQUxDNEpncmp0cm9ZRDRDX3ZDRVRkQV80QXNFdWdfS1JBTWVGYTgwTDNUYjJnZHBYUmM3dDVPeUg1eEJWZHhReWNnaW0zTXZEVE1JTHhTbmVhUlFzTE9RMXdjejc3dmstb0dPTlU0bkYwemVRRzQzQmJRd0psN0tFVkRoSThmS2vSAbABQVVfeXFMTzJXWHVjRDhYWExVQm5EV1IwVHVkVVA3VU9aLUhNSTRTbkN5NURBMTMydHBDRHM3QzJnMGEwbzNUek5RY1N6TGEzZWZqQ0RKRlZCeE9JYTBPTUhQNHhMN0dBZWRYQmxNN29Kak10b1ZlXzlxZHFMdklSZm16NnZWU2VCS1pxVlBGNzRnOEV5bm9ndmtPa3B1dVpRdGs2SHRMQU5QbWtkVXoxMy12ZElFeUQ?oc=5",
       "fonte": "Rede Moinho 24",
@@ -517,6 +528,17 @@
       ]
     },
     {
+      "titulo": "Colisão lateral na BR 116 deixa feridos em Capão Alto - SCC10",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGRsaG9pcFJueHBoTkh5SGpZVERDQ0o2STRVTUNUQkpWSTRPSTUzWWVHX29LdFVZVDZYaFAzQTJZd0RYdEN3Z0x6d0tGaXMycjd0dzdqRVdLTlc4VnFZc3pnckFOTnFnXzJoeHVVVmN1aDlocHVaYTdLODNfeUwxb2RjcXQzbXg5eEhEbkptTQ?oc=5",
+      "fonte": "SCC10",
+      "publicado_em": "2026-12-07T10:30:49-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Adolescente morre e mãe fica em estado grave em acidente na Fernão Dias - Terra do Mandu",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQi1iZXM0aTNtMzYtVWlsNWxnNGx4b3VSUDBNWXAwV2ZVdWZscC1iWGxnVEJwX0lGWXFNcnlESFlSYzgyWnFqTUtnUkVuWk5UR1l4RHNyMXNMQTlja3hWOGcxVDRTZW1JSWc1VkJuc2RpeHdKYmoyMDNvZWs3QXotLVVfWTFDbl91YllYa3lZajdrTU03bHltcGJzVVI1akF5YmJpS0NiWGxDY1ZoYnZIUVV1bzZPdDl5LXN2al9B?oc=5",
       "fonte": "Terra do Mandu",
@@ -550,17 +572,6 @@
       ]
     },
     {
-      "titulo": "Caminhão de Peritiba se envolve em acidente na BR-153 em Erechim/RS - Atual FM",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcVdsNDdLTktsbFBORm5oY1Joa1BuNUhaalZPeko0YzU3QXVfSzR6Z3VnV19MV21yNHcyZUJ5MkdaeHZQNGhacHIyMzFFNkZaYWFmUmNrVXpZODlwdWUzMks2cEMtVEcxQU1sOTQtQXJiemprbFhtMnpQUDVKLVA0aXpYOHk5VVQ4OXVIc1o1TTdYby1Yc3c?oc=5",
-      "fonte": "Atual FM",
-      "publicado_em": "2026-12-07T10:19:21-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Motociclista morre em colisão frontal com caminhão na BR-153, em Ibaiti - Rádio Paiquerê FM 98.9",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkRpTGFsS0EzRXpwbDY3NjdoT25uSmk2YzZHVkw1M2JtU3NJZ0lXQklmZFdqRTJpYlRpQWpYdjN0djRqVjlrNFhLaVNnSVhSUHdsVDg5TTVYYnA0Mzk5NFR5V2k2empHZi1rWXlIZWZ3WHZKV3p5R2pzVVNXMDFzSEZxUkdjb3VfMVRvVGtWOUNIY0RqcTR4Y3JLTmpVUQ?oc=5",
       "fonte": "Rádio Paiquerê FM 98.9",
@@ -569,6 +580,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Desacompanhada: criança de 8 anos que viajava sem documentação é resgatada na BR-116 - SulBahia1",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNEM2QkJZenBnSnNrZFJLS2ZpUkpjVEdmSkszMTlJS2FUOU9zNTdSZ2NFWG9aemRLaXpGNDZQdDJPajFZSTVYcjZHTHJ2aldaOWNEQ19WZTV4VW1KV2FDSC1OOGlCSDdMdVUwa1cySGpmMlJaU2c5b0V0VEhMM3p2bW16TE4xc215WWFtbWkyaTlBeS14UjRCbF9RVWFSdktBUWRJRjM1VEQ5MGtKSjVGZFltRXVYQ2FDZktTSllR?oc=5",
+      "fonte": "SulBahia1",
+      "publicado_em": "2026-12-07T09:50:41-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -621,6 +643,17 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUpFZ1VfWHhESC1raG9hUVZnalgzYUxjcGxiUlFVX0JzYVR4dUc5dUYyLV9ac1paZzBDVlluUTVFQnY5cHZVWmczUzZ3bkRHZC0yWU9jLTNSaHFFZzR1Njd0RExpMTJUUnlHR1FsOGNKM05ITVJJVEJLRTFQWXVKRkEtdkRGQ05tTm8wWHJGMnNWWjdObGVkdWotVzlLNVQ3UHE5SW92cld4Ym4za3F2ZQ?oc=5",
       "fonte": "Tá No Site",
       "publicado_em": "2026-12-07T09:31:11-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre em colisão frontal com carreta na BR-153, em Ibaiti - Band",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzVYZ0lzVks5cng3TWEtWFEteHU4NDMyMC1UeG5teXpvMHBhTzJPdDVOYVV2aW5KYURCM2tIelk3RHpsVzB6Tm9IZ3diZkhLQ2JJc0pzR0ktZk5QWk1KYVFyZVJWM0ozamwxVlpEN2hLTHZLRnhNR2NiMDFCQkVvblc5R3dDVlNRRG81ZktJN2ZnNDQyWnR3UFNmNWNRXzQ0dFJja3M3STQ?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-07T09:29:33-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -746,28 +779,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Caminhão tomba na BR-277, atinge veículos e deixa sete feridos em Morretes; rodovia chegou a ser interditada - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX05vOFRLYjF0a0pRQ3JfRjRjQ2JEM2ZOdmJhZVNidFcxczlfMXByV1E5Qnpzci1SRUJQcmZ5a0djRTIyRk1GNElyNmctNjBHclJvRHVLWWtLRTJWZzFCaFNrQklidHE2M2FwZmxVamlFUWlUeVpTNHRwTElxYXlDUHlHNFVobXRCTERlWlhnU2k4ZkNvR0loZXB4MUViZ9IBowFBVV95cUxPLVZBcktmamVUYk1XVC0tQ2d1QlBWWm9fZGp3YXNsY1V0cHBOUEJDcExfbjlWbjVBclhGNzhPVjdmVUU4X1BkQVJHTTBSTWk2RE5XSjNLWHUzNzlrNlJSNFdJMFVXVzRfd19sdzJPZVg3V2tKUnlYWWFyQmtKeTIzN1l6SmJZbG42WVBaalJiX0N6eVBnR3Vld0JydFdiNWdvSVdr?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-07T05:57:13-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Carreta carregada com soja bate em carro e provoca interdição da BR-277 - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNazBRRDhkQVo1Wk5hNTBraF92YVlKa1Jwcy13bERpcnc2VHFRTHJaLXhtb2ZsZk1tQmt0M0ttT0lqSFBDX0oxYzB4blV6OThmS2I3ZHFsZVRheXlMSDVtWUdxZU1uOS1GS2Jpa1pRdmxfVE9QVXFoN2NpWHBEajVIdnRxNGdYY0gtbU80YTRWcHF3TWtQbzRFTGtqX0VqZjl2bzJ1bU5vUjNRT0RrMWI3RmFSdkI?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-07T05:50:55-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
