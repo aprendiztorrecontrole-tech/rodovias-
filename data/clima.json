@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T23:52:57.030772-03:00",
+  "atualizado_em": "2026-12-07T23:55:00.760340-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -92,24 +92,6 @@
       "alerta": null
     },
     {
-      "cidade": "Campo Largo",
-      "uf": "PR",
-      "temp": 17.5,
-      "sensacao": 19.0,
-      "umidade": 94,
-      "chuva_mm": 0.05,
-      "vento_kmh": 5.5,
-      "codigo": 51,
-      "condicao": "Chuvisco fraco",
-      "icone": "🌦️",
-      "max": 26.0,
-      "min": 15.8,
-      "prob_chuva": 59,
-      "chuva_prevista_mm": 0.9,
-      "vento_max": 19.9,
-      "alerta": null
-    },
-    {
       "cidade": "Lapa",
       "uf": "PR",
       "temp": 17.6,
@@ -143,24 +125,6 @@
       "prob_chuva": 45,
       "chuva_prevista_mm": 0.1,
       "vento_max": 23.7,
-      "alerta": null
-    },
-    {
-      "cidade": "Irati",
-      "uf": "PR",
-      "temp": 19.3,
-      "sensacao": 21.0,
-      "umidade": 79,
-      "chuva_mm": 0.0,
-      "vento_kmh": 1.0,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 28.1,
-      "min": 16.5,
-      "prob_chuva": 22,
-      "chuva_prevista_mm": 0.2,
-      "vento_max": 15.1,
       "alerta": null
     },
     {
