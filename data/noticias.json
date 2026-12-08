@@ -1,12 +1,45 @@
 {
-  "atualizado_em": "2026-12-08T03:00:31.122656-03:00",
+  "atualizado_em": "2026-12-08T03:25:05.173771-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 21,
-    "medio": 5,
-    "baixo": 17
+    "critico": 24,
+    "alto": 23,
+    "medio": 9,
+    "baixo": 18
   },
   "itens": [
+    {
+      "titulo": "Acidente em Tijucas do Sul: engavetamento com cinco carros e três caminhões provoca lentidão na BR-376 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX0dHcmRTb2x0T1JqM3BFcTRNWENNbVU3OGJOa25EYjZUZWlkeDlib1Fod1FJbW44aUJNNlJQMFpnUmo3V3huYmpjSl92Y0llYmJJNmJrUlhDQkVQTEQ3YUc4am41UG84YzdIbklHN3ZBelRtamlHdDdDUXFJQ2hpU1JkcjRyODDSAYwBQVVfeXFMUEVvRHB5ZVM4UnVIV2U2eFhtcXR4YXpBZ3V2SXFQNEFKQWpUb3hiYWJ1LVhUNDdSa1NqZHN3QnBYcWp2MnhWYUQyREQ1VlNuaDV1SU52aEllYTk4eElWdHJxRzBMdmt6TGZPZ0d3enhPRXlLQlRfdE56dlVNZWRtTmpwNlR3SFZkUk5mV2s?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-07T23:56:52-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Caminhão com pane mecânica causa lentidão na BR-116, em Fortaleza - O POVO",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN09EclNKR24xQkR5Z3poV0hxTFZCWHRpRGVIaUg0YXJISnBPQ0psTE1DeDViRTVHWXhSR2k3a2huMldnc1VxZEFTU210ZFByckduUC1YODFWaWZmbFZWM09OLWQ1WjFMbnVVZ1k3SG44UlRXcW84QjBNV2ctdHNDcEdncmZTX3JpTXRQbjFwdEFybGhLSXBvRWwwMnk1RmYyVmJXUGNPaXUzRDFiaklLR09CNllOOC1qTTRnakpB?oc=5",
+      "fonte": "O POVO",
+      "publicado_em": "2026-12-07T21:49:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Two women are injured in accident on PR-151 in Sengés - bntonline.com.br",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOUtkN1FJVk9UZE92VHIxLUlIU1JHNFlFRFRRTGppVkRDc054dXQxWmczbkU5RjdDb2xMOWk2cFdaRV93bXk0azVHWlB5c211TzlBdHBEbFpTbDlYelEwSi1PZ2RGTXgtOU5uV09oeXhfZHc3SHR0Z1pKOF82Ti0wMEVwNlNZbW9EaWlmODlpM0xrZVU?oc=5",
+      "fonte": "bntonline.com.br",
+      "publicado_em": "2026-12-07T21:33:15-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
     {
       "titulo": "Caminhoneiro fica ferido após colisão com carro na BR-277, na Serra do Mar - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HN2NWUlRYUkJDTkVCdUZob2pJZVN6Vm9Ba1hiRFBUOFRPeVBPTnQzamdHbjdkZ25uUEZNSFkyY01Od3RIUXRtaXRmaFRPOGpOZGZBV0t3dm8?oc=5",
@@ -118,6 +151,17 @@
       ]
     },
     {
+      "titulo": "Grave acidente com quatro caminhões causa fila de mais de 6 km na BR-376, em Ponta Grossa - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcGJJdWtvUzlqdE9TZC1BRklGM09ZUktFS1oyd09YaVZRbllLZlRjTks2R1Zpa29SbHJ5OHBRR1plOFZHQl9ZWENyeXBYUTQtOGRaSFBydkdGNFlWeHVydlhnMjg3a0tyQ3phU3p4VHV2R2pJZWhlVmJZVGJQWnJndlM4ZzdoQTZGNXlfMTN6RW1QeUJCM0tfZm9ERHZVOWNwRTJUcmtwY1dpNlA4S3U0WnNPdGJlVkxTTExYTE1kcVllcGQyc0HSAc4BQVVfeXFMT3Y3ZDk0WklrR3UyeXh3MkRFRmQzUWhUUmF3b2J5MjJPTGoyQTAwaXJmUEt6NXpVODlXbGJ3eVEyY1JTTzhNbXhSZEF0TzJ5TFpzUHF1MlpUWUVsV2N3RzRwaUNtdE5kdHNiZ1NKQ1FEcVB2NTNBSjdtTFVIR1ZzLXZIQjhWRXBxeFkyUGgyYkNscXZhZUNmS3lGUFJ6YUVJY0xPZzE2Y2QxX2dRLVlNR3Ryd2tnSW9JMFkzbG5sVkc3VnBKd0dHQ0ppMVhvbnc?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-07T18:23:59-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "BR-277 terá novas pistas e tecnologia para evitar interdições; projeto prevê 110 mil empregos no Paraná - Bem Paraná",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWlhGUDdXczYtMklQT0tacmNVbUZDaFRCTUdRS3A5OER1U25XV3BpNmRTRTg5Y1g4WENjSEpfaFlyYXpVTEJYUVhmZU5TQkI1LTNYR29wYTI4SWxDMzZvWnR6N0VBMmRPMENvSDRYVTZHcmF5YTJtZzJ0S3JWUk9JTS1NaVhpRzAtMDM2OEo1b9IBlAFBVV95cUxNVXZreU9zZFpMaU9DUkpJOHpCaFdySTJkWlBwNVZxMnE1WnRNV3J6QVltNXhTTXZHVXdzcThhTEt1VGtZN0VyWW5qS2NTWTltSmNJX1U0d2xYbHNSQUF2QmNDb21wcWt3ekpJYVBFTkZLLWFpa1JLRW1COXVHWkpZVllWVW5HQ2h4bHozVE01RWpqU0du?oc=5",
       "fonte": "Bem Paraná",
@@ -137,6 +181,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Fernão Dias terá obras de recuperação do pavimento entre os dias 7 e 11 de dezembro; veja os cuidados - Jornal Estância de Atibaia",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRnRJTnVBLVRadi1uTVZ1WHdadnVNSEdDUFJrTW5BdE04X2x0cnZlUEFIYnd5NTdUNHNoWG5GWUNQNktEUVFrV3A3RC1odGdtT0E0X1Z0UTVXeXpxbmluc0doRVJRT2dMN0RPeUExQUlNTnR0bkIzd2oxQVlncGFoa3Jxa0hmQVY4ckFVMVRmUzVXTlpBOFhMMWppN21SQ0dydm1ONWx4dDB5Qm9IaG82eUxURjh6UVc0eDZJanNFLWxCQ1dyeEg5c202Q2RyUkQ5Tmlpdm5QNA?oc=5",
+      "fonte": "Jornal Estância de Atibaia",
+      "publicado_em": "2026-12-07T17:26:01-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -160,17 +215,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Bispo de Leopoldina se recupera após acidente com feridos na BR-116 na Zona da Mata - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2MtWlpqM2R5QVF5RE1XSVBxSElRMXlnWm55T204MWJWQzdnbVcwNkJnUmJsZXBmSDV6dEVZUkMteGx1MU1NOWY5aHlFci1OT09UMXpoejFCVXoxU0p4WnN2THFxZjk2VGlWTEs4dEEwWDFoNW43RmtyTlFORWN0bHhMQjFpN2I4SS14NXpWY2RxRnhuZ1g3Mngta0VxM2FQRGd0aEFyMEZvWXRINURoSHlDNWRkUkhaY200aG5od1Y?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-07T17:00:38-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -215,6 +259,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Obras do ponto de descanso em Bom Jesus do Amparo avançam na BR-381 - Brasil do Trecho",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVIxTE5wRkNkd3dPMXpMbXpSYktjRzl1ZVlMNjk4bUloWXB3bU1vMXNBYU1OZG1Kakg4SUx6VE14M3lYX3NMU0I0VDAzT3YzUVNWQ0R4Z1Uzc2xaQUxJZUxQdGY4VTAweUFyV2pEQ0t5ODFGX3RBWHZ0eW9OZGozclM2emxrYnp5MERxazBmNFQ?oc=5",
+      "fonte": "Brasil do Trecho",
+      "publicado_em": "2026-12-07T15:23:26-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -317,6 +372,17 @@
       ]
     },
     {
+      "titulo": "ORTIGUEIRA – Mais um acidente na BR-376, proximidades do Posto Jotão - blog do berimbau",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9OaGRaS3N6cEZMM1FVNGdyODFwZTVPS29UeVF1REZZeDR0cFpsWUlXWG5JSWlNcEZlRnVuaThCdEUzeW9XY0NTYTRkczlsMzMwdDdrUDdJb1otZU5tMDVXX3VNb2x2NGFzUTVjTUtmNURsTTJFWi1mQ3M2c1FXcU11VkQzSThoc2JVQkVGNURFMDh5ZnNvcA?oc=5",
+      "fonte": "blog do berimbau",
+      "publicado_em": "2026-12-07T13:42:40-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Ratinho Junior anuncia projeto de túnel na Serra do Mar, entre Curitiba e o Litoral - aRede - aRede",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRjhCZ2QydlN5cXVjak55Y2wxYWZVRmxLWHBkTkdWQmkyVUNWNWpFZk8xRHVaVGRfeWREUnBxNUtDVllrbFFCUUtZcVVQUUFxM1lJWjZ6dHZsbU9BcVF3TFZhaEJ3X1ZfRnRaWF9JSjZjcU94Ni1vX2pxTDk0RjRzLVZjS1NDcmg2dEVEOHJfSHNPcEUwMjVjV3AtTTF1OEpHLVFYYkV3SzVmLWY4Z3BGUVMwenFuMXYwZVHSAcIBQVVfeXFMT09aZDV0VGRiZFZ6ZTRBb0h2VnR3bTRwS3U2ajJ5c01DRWFBVzVPVlE0S0hLUWEtTEtJTWxDdmlPR1JaSUF0V0c4TUJpQ0FNdG4yQTJLLUdWMVZ5S0JRSkZtckI3NE1IQ3U3RFhHdlcweVMwc1htLXBWeEJ4V2NGZGNQU2hsdlFfcXYwUTVWc3lpaTF0czlKV1JJU2lueG1Qc19LQVV0U3ptLWFFT21lbll4MlpDeS1Mc3c5MXp4RUNaUkE?oc=5",
       "fonte": "aRede",
@@ -391,6 +457,18 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Vai pegar a estrada até sábado? Veja trechos com obras e risco de lentidão na BR-116 e BR-290 e outras rodovias do RS - abc+",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcXhVQnI0cUlBcHdMODdIcUcxRnNYaHMxU2o2eVV0WGhsYjV4X1ZrN05SejB5amw4TnIxM3FCLVhxcFNya2h4OFE3X1l1WjQxM0UySFRwUjRPVGQycnRxSHcwLUdUR3Ata3NxWGIxWE1nalVucUExMnZmLUpWQWJuZ3lZWjVnZW81dmowNEZvVlYzSnQ3eEJPMC1QUWtsc3c3eDJFY1M2NjdzVkg1Mk1TeTlVVVUwTnV0VFZndU8zdHUwT2xsVDNEUnYydWZrQkVmSTJ5TkVVWXJUVU9WZnFEb0NENVowOTI5ZDMyS0tn?oc=5",
+      "fonte": "abc+",
+      "publicado_em": "2026-12-07T11:21:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116",
+        "BR-290"
       ]
     },
     {
@@ -472,17 +550,6 @@
       ]
     },
     {
-      "titulo": "Caminhão de Peritiba se envolve em acidente na BR-153 em Erechim/RS - Atual FM",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcVdsNDdLTktsbFBORm5oY1Joa1BuNUhaalZPeko0YzU3QXVfSzR6Z3VnV19MV21yNHcyZUJ5MkdaeHZQNGhacHIyMzFFNkZaYWFmUmNrVXpZODlwdWUzMks2cEMtVEcxQU1sOTQtQXJiemprbFhtMnpQUDVKLVA0aXpYOHk5VVQ4OXVIc1o1TTdYby1Yc3c?oc=5",
-      "fonte": "Atual FM",
-      "publicado_em": "2026-12-07T10:19:21-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Motociclista morre em colisão frontal com caminhão na BR-153, em Ibaiti - Rádio Paiquerê FM 98.9",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkRpTGFsS0EzRXpwbDY3NjdoT25uSmk2YzZHVkw1M2JtU3NJZ0lXQklmZFdqRTJpYlRpQWpYdjN0djRqVjlrNFhLaVNnSVhSUHdsVDg5TTVYYnA0Mzk5NFR5V2k2empHZi1rWXlIZWZ3WHZKV3p5R2pzVVNXMDFzSEZxUkdjb3VfMVRvVGtWOUNIY0RqcTR4Y3JLTmpVUQ?oc=5",
       "fonte": "Rádio Paiquerê FM 98.9",
@@ -543,6 +610,17 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUpFZ1VfWHhESC1raG9hUVZnalgzYUxjcGxiUlFVX0JzYVR4dUc5dUYyLV9ac1paZzBDVlluUTVFQnY5cHZVWmczUzZ3bkRHZC0yWU9jLTNSaHFFZzR1Njd0RExpMTJUUnlHR1FsOGNKM05ITVJJVEJLRTFQWXVKRkEtdkRGQ05tTm8wWHJGMnNWWjdObGVkdWotVzlLNVQ3UHE5SW92cld4Ym4za3F2ZQ?oc=5",
       "fonte": "Tá No Site",
       "publicado_em": "2026-12-07T09:31:11-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre em colisão frontal com carreta na BR-153, em Ibaiti - Band",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzVYZ0lzVks5cng3TWEtWFEteHU4NDMyMC1UeG5teXpvMHBhTzJPdDVOYVV2aW5KYURCM2tIelk3RHpsVzB6Tm9IZ3diZkhLQ2JJc0pzR0ktZk5QWk1KYVFyZVJWM0ozamwxVlpEN2hLTHZLRnhNR2NiMDFCQkVvblc5R3dDVlNRRG81ZktJN2ZnNDQyWnR3UFNmNWNRXzQ0dFJja3M3STQ?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-07T09:29:33-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -635,6 +713,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Engavetamento provoca bloqueio no trânsito da BR-376 em Tijucas do Sul - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaXZ0YVY4LWdmN1V4UGEzVGN0dmZpX0FSUEo3THZPcExHZ0RNbkVLTUhMTFpPU2pZUzlwNWVjR3YtUFRCaFJReWdFMWN5V0tTZ2F6SVRrR3pFaTFHb1lvM3NQaVdYUDlGMEJERHY2RkUwdU0wcG9ISGJvWnJvQWZLSXFMcmkyaVZ5eHNBS0xGZzZhMTdxS0FlWWN4Zw?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-07T07:54:26-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
