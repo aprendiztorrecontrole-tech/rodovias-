@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T11:04:50.613188-03:00",
+  "atualizado_em": "2026-12-08T11:05:58.715849-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -290,6 +290,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Cubatão",
+      "uf": "SP",
+      "temp": 26.2,
+      "sensacao": 32.0,
+      "umidade": 83,
+      "chuva_mm": 0.4,
+      "vento_kmh": 2.7,
+      "codigo": 80,
+      "condicao": "Pancadas de chuva",
+      "icone": "🌦️",
+      "max": 28.6,
+      "min": 21.9,
+      "prob_chuva": 94,
+      "chuva_prevista_mm": 4.4,
+      "vento_max": 8.7,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Jacareí",
       "uf": "SP",
       "temp": 26.8,
@@ -378,24 +396,6 @@
       "chuva_prevista_mm": 0.2,
       "vento_max": 18.8,
       "alerta": null
-    },
-    {
-      "cidade": "Betim",
-      "uf": "MG",
-      "temp": 26.6,
-      "sensacao": 31.5,
-      "umidade": 62,
-      "chuva_mm": 0.0,
-      "vento_kmh": 2.9,
-      "codigo": 1,
-      "condicao": "Predominantemente limpo",
-      "icone": "🌤️",
-      "max": 28.2,
-      "min": 19.7,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 3.4,
-      "vento_max": 7.6,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-08T11:04:13.230274-03:00",
+  "atualizado_em": "2026-12-08T11:05:22.679321-03:00",
   "estatisticas": {
-    "critico": 15,
+    "critico": 17,
     "alto": 18,
-    "medio": 13,
-    "baixo": 22
+    "medio": 12,
+    "baixo": 24
   },
   "itens": [
     {
@@ -38,6 +38,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-369 terá cinco novos radares a partir desta quarta-feira (9) - Massa.com.br",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LYWFUWTB3dDFsM1pLRjUzQ0pCSU5ZTi0tLXA2THMyajFZbnNIZTdEcTh3bXhPd0NRb1hTc1o0MUc2c1ZXVDhNaDgwZDl6d3NJcXZUZ3AteVdZQlY1SmZENG9RYUhNLWhEbDZ4ZHJGLUJfRHJCYks0NQ?oc=5",
+      "fonte": "Massa.com.br",
+      "publicado_em": "2026-12-08T10:26:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -175,18 +186,6 @@
       ]
     },
     {
-      "titulo": "Concessões da BR-116 e BR-282 têm leilões previstos para 2027 - SCC10",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXNqWWFaYXNlUGR4WTZsbjNfYllvQzduMFA5TjQ4eWpubVRQb1VJWUQwTzBBRTZ3R0h4SjBzTXJleVRDWnRlSkxTZ2xoM0w0UDd4NFIwdTFVYy1xM1BFakRSMm40UDZfT2c3RmVXNEVFUnBtTUFWRUNTSl9CZWg0akZnWGZsbV9kRVFYTVFRdkdpbFBzQ2x1MWdR?oc=5",
-      "fonte": "SCC10",
-      "publicado_em": "2026-12-08T08:59:38-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116",
-        "BR-282"
-      ]
-    },
-    {
       "titulo": "Caminhoneiro morre em acidente na SP-330 em Santa Rita do Passa Quatro - G1",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORlNxa3c0MkFUR0RydFhhNTlqNktiLXVsUjhlYllkeVk2ZktNb0puQnFCU1Z3aDRITWdEejFCRmltbEFVeEZDSWhGa2laNUYxSXJQR2xGbmpZeFFaZ2ptYUF0X3llNk9IVWlQb3pCQmowNjdEaFo0cEJVT1Q0NXN4TmVmM0V6Umg1WW1HV2RwSml2QTNLWG93VEdmRHI5c0hXSUI3LWhOdjBFVTZ3UDFnSWF4TUFYVi1CbTIyb1RkU25UNDBmRzBRZUNlSThfUDBXQnJSejE0TWVySmpkTDhTdWswMVd5NmJodEIw0gH6AUFVX3lxTE1oVEt5WDBVN3BwTUhCdmJWTnA0WmFjeThtTVpJTFozdlhXZ2daYkI1eFo2RlJSeGJxT3B4bGFYZkItWm40TkI3aXNDLWFmTGhqM09TcTIwUWdGS01sdzhGbU94SkJEeWwyMUVITFhWN05vVWFualFITTdPVFI4OEFUYXIzVmxZaE9ORC1ObW54MXFtX0lNcV9hZkZpeWRpWXpja2pSTzZFXzRra0tOODNhdVpnb09KbWZpMTkzOXVFZ1g0MERGbGstdlFNNmxXaEtxdUdLbnhjbmZTT09NM0RBUXpmSElINWs2cklEcWJ2N29GTFo5LUpuTGc?oc=5",
       "fonte": "G1",
@@ -264,10 +263,10 @@
       ]
     },
     {
-      "titulo": "Bispo de Leopoldina se fere na BR-116, em Miradouro (MG) - folhadepatrocinio.com",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxa3I0UXFIUDVjNkZqTXdLZ2RxaWNrUmNSZ09SU3c4Zkg2akd0dThyY25Za3E2dk9tTm5jQzczZ0FCM2J4WnRuNUxpcEJmbExmWEl6NG1ZMTZBRXNoV3dyc29WaV9iV1dmYnJ3RnBQNFF2VXRY?oc=5",
-      "fonte": "folhadepatrocinio.com",
-      "publicado_em": "2026-12-08T06:20:20-03:00",
+      "titulo": "Motorista fica gravemente ferido após carro cair em ribanceira na BR-116 - Agora Litoral",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUU45WUI1QnhzMmlpUDJ3eEtGTElDN1RZTHk3NGpNUVotNDJUTU9JMzZkMXZLU1d2NlBwTTJQbU5FRFdJbF9TZUZQLVN3YVJBOUg1cVNwNDQ1Z3hSS2MxWGRSS3VNalVxNXY1VG9UVXVuMjh4XzZQTVg4bVNxS3g2VkZ6c0NRblRfWkc5UzNUTldveEowUzA3ZTQ2cGJuUE5TSzczTU55M29zN0ZCV2lOOEc5cnQtVTFpQVVEVE0tNXIxcmE5cHNtNE9ncExQZ0t4MEtqS1haeEE?oc=5",
+      "fonte": "Agora Litoral",
+      "publicado_em": "2026-12-08T06:12:23-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -330,17 +329,6 @@
       ]
     },
     {
-      "titulo": "Caminhão com pane mecânica causa lentidão na BR-116, em Fortaleza - O POVO",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN09EclNKR24xQkR5Z3poV0hxTFZCWHRpRGVIaUg0YXJISnBPQ0psTE1DeDViRTVHWXhSR2k3a2huMldnc1VxZEFTU210ZFByckduUC1YODFWaWZmbFZWM09OLWQ1WjFMbnVVZ1k3SG44UlRXcW84QjBNV2ctdHNDcEdncmZTX3JpTXRQbjFwdEFybGhLSXBvRWwwMnk1RmYyVmJXUGNPaXUzRDFiaklLR09CNllOOC1qTTRnakpB?oc=5",
-      "fonte": "O POVO",
-      "publicado_em": "2026-12-07T21:49:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Two women are injured in accident on PR-151 in Sengés - bntonline.com.br",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOUtkN1FJVk9UZE92VHIxLUlIU1JHNFlFRFRRTGppVkRDc054dXQxWmczbkU5RjdDb2xMOWk2cFdaRV93bXk0azVHWlB5c211TzlBdHBEbFpTbDlYelEwSi1PZ2RGTXgtOU5uV09oeXhfZHc3SHR0Z1pKOF82Ti0wMEVwNlNZbW9EaWlmODlpM0xrZVU?oc=5",
       "fonte": "bntonline.com.br",
@@ -363,6 +351,17 @@
       ]
     },
     {
+      "titulo": "Dois mecânicos ficam feridos após serem prensados por caminhão na BR-116, em MG - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMVpDbVdvN25KX0N4UkFYdDJiblRDWHVwOUJVLXV0bzNXQlVfR3NUR3NqMV83TlAzZkx2c29WUzNPRmk1UERQN0hoQmduUl94WTZpVldFck9PZERXMjJueW0ySlA2WkdiZEZGZ2RKS1V5bWZyUFNKVjBSdmJ6VTRXMmo3OW93UThKM1MxYnN3RDNHbFAwbGdIbzlaNTFWV21jWEwtcDdEMmZxa2RKVkt0NUNtaHNOeHhiM29HYVJsNnY4dWMx?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-07T20:51:32-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Bispo sofre acidente na BR-116 após celebrar Crisma em Minas Gerais - O Tempo",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX3p2RXVoV1NsQUh3UWZ6dk1rZzBYMHl0Ynh6RG1zYzJRS3ZyTHBQMWV1XzV4a2JjRXRUNnJaeGJ2WFBxMHV3dVZSZUY4Q3lzQjNqQ19USm9UeTV3TFZGemY5ekd5b0stYUFYclpIaUg4a1F0bko4dnJySVpLMXdhandYZktpbU1LaVlaMmk0S3ZxTTRnVHRkRnhCUHllVFdQVUtEQWY4WUhSbjVMVlRkWg?oc=5",
       "fonte": "O Tempo",
@@ -382,6 +381,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Dois mecânicos ficam prensados por caminhão durante manutenção na BR-116 - DeFato Online",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNG5Fbk5PVHBwQ3Q4RDd6V3pjVGx4cUJzcWRqbEQwMkdCbXBHY2YyLTNNaUlKYnlZQlV0WkFOdFA3ZmxDc0pING43bTdYQkl2MkY4NFNqbTFWTzBXemNjUmNoeWJDVHZWbzVQR1pQYngyN2J2ZTl2TlVGR3lkbFFjSGZtOXVFTXBZT3ZKbEF2aVFkRGNkcXB1Xzc0YUZHSHhFbXQ4?oc=5",
+      "fonte": "DeFato Online",
+      "publicado_em": "2026-12-07T19:47:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -596,6 +606,17 @@
       ]
     },
     {
+      "titulo": "Motociclista morre em colisão frontal com carreta na BR-153 em Ibaiti - Portal Nova Santa Rosa",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS1J1LVFxVzZ1VWhmMVU3dEtLOFdTYzZJM2hSRi1MQjFpNG4xOUlxRFkwajF5UDFNRXQyM1paUXBHYkdnem1qd1RUOFZGcjhOaUN0bC1HY1ktS0pRX2JGSEhKY2NfMWI3clFMRk8wQ3JQMHB5ajBwWjN5aTNBdkJiQnZNNDh0d01Lb0Y3WnJDcThrVTVibFU4aEpIZ0tlYkRZeDdWT3BEYlAtU3BIc0tLRlBB?oc=5",
+      "fonte": "Portal Nova Santa Rosa",
+      "publicado_em": "2026-12-07T15:00:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Nova 381 divulga cronograma de obras na BR-381 entre Caeté e Governador Valadares até sábado (12) - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDlVS0N3WjdaTWxKTTRjdVNNZjExdEdvZzkwTk5iZ0VhSFpaYnU5c3JrQ3lsZzBHV3RvYWlwc0lDczd3X3Z1dU95NkJoREdLS2pxX2NnOWVHY0dVVFZ2a2xMTm9iX3pSU1lNQm15QTJzS0l4d3pPX2NqNktscVR5dm0xbHBaSVNDdm9QQldfSG5HQjNqS2MtU0x6WWUwcDdzdnlRemxkcU1DZ1JuR0lXZnBUU2ZqYUxPeVp1QzI0d1hiN3VTYVNn?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -657,6 +678,17 @@
       "publicado_em": "2026-12-07T14:31:26-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre em colisão frontal com caminhão na br-153, em Ibaiti - Jornal Repórter do Vale",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXNpUGx1SGtleWl0WnZpVm50cGoyTGdoSGxrdC1YQk16b0k3Y3Q1T0FOdUp6MnEzMXpjX0FKQzd2V0tpV3lVc2g4TWNDSU1Rbl96M1J0UnlqeVVPVnNvUFJWRjhDOXh3eTdpbWljS3FVeDdZQTlkUi1QQW11MlA2VldIN2pqZE1RMTlrWTJEa2p6YVVjeXJVWTQwczVMRlc5ODV0LWh3cw?oc=5",
+      "fonte": "Jornal Repórter do Vale",
+      "publicado_em": "2026-12-07T14:01:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-153"
       ]
