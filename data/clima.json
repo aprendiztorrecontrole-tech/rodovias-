@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T19:31:25.086944-03:00",
+  "atualizado_em": "2026-12-08T19:41:58.212699-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -254,6 +254,24 @@
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
+      "cidade": "Paulínia",
+      "uf": "SP",
+      "temp": 23.1,
+      "sensacao": 27.3,
+      "umidade": 92,
+      "chuva_mm": 0.0,
+      "vento_kmh": 3.4,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 28.8,
+      "min": 19.2,
+      "prob_chuva": 76,
+      "chuva_prevista_mm": 2.4,
+      "vento_max": 9.4,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
       "cidade": "Conchal",
       "uf": "SP",
       "temp": 22.2,
@@ -269,24 +287,6 @@
       "prob_chuva": 74,
       "chuva_prevista_mm": 1.2,
       "vento_max": 12.9,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
-    },
-    {
-      "cidade": "Cubatão",
-      "uf": "SP",
-      "temp": 23.7,
-      "sensacao": 27.9,
-      "umidade": 86,
-      "chuva_mm": 0.0,
-      "vento_kmh": 2.2,
-      "codigo": 2,
-      "condicao": "Parcialmente nublado",
-      "icone": "⛅",
-      "max": 28.6,
-      "min": 21.9,
-      "prob_chuva": 73,
-      "chuva_prevista_mm": 3.5,
-      "vento_max": 7.7,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
