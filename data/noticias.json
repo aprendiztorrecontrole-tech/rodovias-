@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-08T06:53:17.888281-03:00",
+  "atualizado_em": "2026-12-08T07:25:08.229769-03:00",
   "estatisticas": {
-    "critico": 19,
+    "critico": 20,
     "alto": 20,
     "medio": 9,
-    "baixo": 20
+    "baixo": 21
   },
   "itens": [
+    {
+      "titulo": "Motorista escapa ileso de engavetamento que destruiu cabine de caminhão na BR-376, no Paraná - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSHlsZVNyckx1NW1Sdkk4ODVCUkU1TFJ2TjdqTHlHa2hIUS04MVB0RGswSzMyc1VZdTdsVkNXZDZ6Q1kyYWRQMDVCaDNxcDlVVGw3V1V3emxheXZSNGotUHBKQlZwanc4LWlBWlAzWjJaNHFyQkJ2V3VSdmhtcnQwNklaSmhGa3REWjdIc1cxQ1F5OXBwTDdwSEFhZTNTMlhtQTNFb1F5OE9RSS1mOG03WXZaWEdBRG8?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-08T07:15:46-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Engavetamento na BR-376 envolveu quatro caminhões - blog do berimbau",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaUJwQWsxXzBNeTVkbGVPTkJRcldwcE1KQ1E3N0Q2RkZTQmpnd1QyZVlfVFFtb2p0SC05MlhsVFlFUW9tWTl4bV8xSUsyYXBENE9ydmV4Q3pGajFHT1lkYlNKUkpWODY4akhfblpCOUUwcDB6bnYtVTE0OFQtUnFFY2VEQQ?oc=5",
+      "fonte": "blog do berimbau",
+      "publicado_em": "2026-12-08T06:43:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Colisão traseira mata uma pessoa na SP 330 - Araraquara Agora",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMUJXOGZyMll0NmVLdGM1V1B0MUY3UGxlaUpQSGxUQmJEOG8wQlpzYndiTUtoSmN1TUFienEzUW1kRl9ydHY1MEFuR20yU3BXX1VEV3lVdHlka0lnM1BCS01hRU5SMUkwejV4Z0FDc0s0aWNfekJ3RENsbEFGVUNINnJpRkZkT1d3TzlFbkt5NmlaU1lUN2loYVd5TWJrTnRVblhNekxFSDY3OW83WndDbW5PakxxTnMy?oc=5",
@@ -273,6 +295,17 @@
       ]
     },
     {
+      "titulo": "Vídeo: dois acidentes deixam BR-101 bloqueada em SC - Guararema News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVkFqTTJFWm1TOHFZS0xISmRKQWpfUmJvaHZmMkZCNkNCYU5tUEwwMGZkd0YzalN3QlNBYXpUV1RhMjFvR29TOF9UaFhBUTYwci13TFNwMC1qa25Eblh3N2dCeXN1M0taTU9aeW83VENOaVBiaXVkN0VqZXZpeG1vVUVNZ1J0RVZtbTM0ak9wTjFzREk?oc=5",
+      "fonte": "Guararema News",
+      "publicado_em": "2026-12-07T16:42:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "Acidente entre dois carros deixa três pessoas feridas na BR-116 - GZH",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUkxCWlVLeWtuMExYM2FaaUVEbmtZdENtU0E2M2pYd2k4ckpJUkFRajBpSVlmZTZlUFlCZ0hBcnl4X0N4UEREWm81eDZTb0NFWGo4S051eVY0MEJTTlowRnNNbm1UTDhHdVY4TjM3TkFhM2RzUUwxN2h2a2J5bWRrMDQwMFltZXRLZW82U1IyT3lfY2JRQzhVUGJPZzV4VHpSUm5CbkFpWC1yOEJ0T3hQaUZZYTFGU1B6WXVPVDg1UHNxYktKc2o5Y1BWZFo?oc=5",
       "fonte": "GZH",
@@ -405,17 +438,6 @@
       ]
     },
     {
-      "titulo": "ORTIGUEIRA – Mais um acidente na BR-376, proximidades do Posto Jotão - blog do berimbau",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9OaGRaS3N6cEZMM1FVNGdyODFwZTVPS29UeVF1REZZeDR0cFpsWUlXWG5JSWlNcEZlRnVuaThCdEUzeW9XY0NTYTRkczlsMzMwdDdrUDdJb1otZU5tMDVXX3VNb2x2NGFzUTVjTUtmNURsTTJFWi1mQ3M2c1FXcU11VkQzSThoc2JVQkVGNURFMDh5ZnNvcA?oc=5",
-      "fonte": "blog do berimbau",
-      "publicado_em": "2026-12-07T13:42:40-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Ratinho Junior anuncia projeto de túnel na Serra do Mar, entre Curitiba e o Litoral - aRede - aRede",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRjhCZ2QydlN5cXVjak55Y2wxYWZVRmxLWHBkTkdWQmkyVUNWNWpFZk8xRHVaVGRfeWREUnBxNUtDVllrbFFCUUtZcVVQUUFxM1lJWjZ6dHZsbU9BcVF3TFZhaEJ3X1ZfRnRaWF9JSjZjcU94Ni1vX2pxTDk0RjRzLVZjS1NDcmg2dEVEOHJfSHNPcEUwMjVjV3AtTTF1OEpHLVFYYkV3SzVmLWY4Z3BGUVMwenFuMXYwZVHSAcIBQVVfeXFMT09aZDV0VGRiZFZ6ZTRBb0h2VnR3bTRwS3U2ajJ5c01DRWFBVzVPVlE0S0hLUWEtTEtJTWxDdmlPR1JaSUF0V0c4TUJpQ0FNdG4yQTJLLUdWMVZ5S0JRSkZtckI3NE1IQ3U3RFhHdlcweVMwc1htLXBWeEJ4V2NGZGNQU2hsdlFfcXYwUTVWc3lpaTF0czlKV1JJU2lueG1Qc19LQVV0U3ptLWFFT21lbll4MlpDeS1Mc3c5MXp4RUNaUkE?oc=5",
       "fonte": "aRede",
@@ -468,17 +490,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Batida entre dois carros mata condutor na BR-376, em Ortigueira - TNOnline - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNci1YQV9yYVFoN1RmWkNyLTJoMUNpUmlXQ0s0WmIySThWcnhBWE9XSmV5S3FMSU9TOXlXYkF4X1k3S3ZDSTZucE1YRU51VnVfTVJUbzNDb0VMVmU4SVBoWHdnNTAxVHpoSUl4aGszeGdPRW5VT09RU2NkTFRPQU5VUkhiOEl1aUhHRWxfaDFqcWlDaVY2V0pMaW5NQ24zamMybEhYSjBJU0JKZHRubGFfdjllRUrSAb8BQVVfeXFMTWZjRGRGckFCb2hPd2htcDJQRHJTdjNEUTB1aTBENzhXSUtUdWFQYlRyb3dnaUJLaWZyTHFlQk1VeGZkMzdVLWRNZEdUNERLRG1aeU1sMndhY244bXEzbGhmRDVaVDFCd1Y2bFVvdkNtWFlxNURzdkt5bkJTVEtuV0VUVjdhWWt4Z0FYMXZJVjFuNWt4XzFCeldITnl0ekhFQ2RWcmdJbHFQY3ktNTRNb3liTVVFUk1iSERoem1ZRzg?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-07T12:38:08-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -589,6 +600,17 @@
       "publicado_em": "2026-12-07T10:19:21-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre em colisão frontal com caminhão na BR-153, em Ibaiti - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkRpTGFsS0EzRXpwbDY3NjdoT25uSmk2YzZHVkw1M2JtU3NJZ0lXQklmZFdqRTJpYlRpQWpYdjN0djRqVjlrNFhLaVNnSVhSUHdsVDg5TTVYYnA0Mzk5NFR5V2k2empHZi1rWXlIZWZ3WHZKV3p5R2pzVVNXMDFzSEZxUkdjb3VfMVRvVGtWOUNIY0RqcTR4Y3JLTmpVUQ?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-07T10:07:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-153"
       ]
