@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-08T07:45:46.041570-03:00",
+  "atualizado_em": "2026-12-08T07:53:09.823494-03:00",
   "estatisticas": {
-    "critico": 21,
-    "alto": 20,
-    "medio": 9,
+    "critico": 20,
+    "alto": 19,
+    "medio": 10,
     "baixo": 22
   },
   "itens": [
@@ -41,14 +41,14 @@
       ]
     },
     {
-      "titulo": "Bispo de Leopoldina se fere na BR-116, em Miradouro (MG) - folhadepatrocinio.com",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxa3I0UXFIUDVjNkZqTXdLZ2RxaWNrUmNSZ09SU3c4Zkg2akd0dThyY25Za3E2dk9tTm5jQzczZ0FCM2J4WnRuNUxpcEJmbExmWEl6NG1ZMTZBRXNoV3dyc29WaV9iV1dmYnJ3RnBQNFF2VXRY?oc=5",
-      "fonte": "folhadepatrocinio.com",
-      "publicado_em": "2026-12-08T06:20:20-03:00",
+      "titulo": "Adolescente morre e mãe fica gravemente ferida em acidente na Fernão Dias - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaVNGRTdZQk54eFQxakN6UDQtbDVDX0MxaUF3ZzAyZjdYalpwQUxDNEpncmp0cm9ZRDRDX3ZDRVRkQV80QXNFdWdfS1JBTWVGYTgwTDNUYjJnZHBYUmM3dDVPeUg1eEJWZHhReWNnaW0zTXZEVE1JTHhTbmVhUlFzTE9RMXdjejc3dmstb0dPTlU0bkYwemVRRzQzQmJRd0psN0tFVkRoSThmS2vSAbABQVVfeXFMTzJXWHVjRDhYWExVQm5EV1IwVHVkVVA3VU9aLUhNSTRTbkN5NURBMTMydHBDRHM3QzJnMGEwbzNUek5RY1N6TGEzZWZqQ0RKRlZCeE9JYTBPTUhQNHhMN0dBZWRYQmxNN29Kak10b1ZlXzlxZHFMdklSZm16NnZWU2VCS1pxVlBGNzRnOEV5bm9ndmtPa3B1dVpRdGs2SHRMQU5QbWtkVXoxMy12ZElFeUQ?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-08T06:29:30-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "critico",
       "eixos": [
-        "BR-116"
+        "BR-381"
       ]
     },
     {
@@ -115,6 +115,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Dois mecânicos ficam feridos após serem prensados por caminhão na BR-116, em MG - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMVpDbVdvN25KX0N4UkFYdDJiblRDWHVwOUJVLXV0bzNXQlVfR3NUR3NqMV83TlAzZkx2c29WUzNPRmk1UERQN0hoQmduUl94WTZpVldFck9PZERXMjJueW0ySlA2WkdiZEZGZ2RKS1V5bWZyUFNKVjBSdmJ6VTRXMmo3OW93UThKM1MxYnN3RDNHbFAwbGdIbzlaNTFWV21jWEwtcDdEMmZxa2RKVkt0NUNtaHNOeHhiM29HYVJsNnY4dWMx?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-07T20:51:32-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -273,17 +284,6 @@
       ]
     },
     {
-      "titulo": "Bispo de Leopoldina se recupera após acidente com feridos na BR-116 na Zona da Mata - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2MtWlpqM2R5QVF5RE1XSVBxSElRMXlnWm55T204MWJWQzdnbVcwNkJnUmJsZXBmSDV6dEVZUkMteGx1MU1NOWY5aHlFci1OT09UMXpoejFCVXoxU0p4WnN2THFxZjk2VGlWTEs4dEEwWDFoNW43RmtyTlFORWN0bHhMQjFpN2I4SS14NXpWY2RxRnhuZ1g3Mngta0VxM2FQRGd0aEFyMEZvWXRINURoSHlDNWRkUkhaY200aG5od1Y?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-07T17:00:38-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "BR-277 deve receber primeiro corredor logístico sustentável do Brasil - RRMAIS",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZXRoOVI0V0VwSjJDX3luV0laZk9CRm8tSEFxVHRKU3JTVk9kdUtmOHhWeTd0SHNtMGI4VE8ydkowTHYxUHp2eXJXaE13MWlBbUhWekx5aXZQdmxoWHJ6RVQzYjk3aTZ3eFBjNFNXaWdoWmpEdi0tWUNDVG9HRW40bEFoRldNdHlEX21ualBuNGJsQU9JTFZibTkzaXIxUTNpcWpZSVd1MGRZdTI0M2dXREoyYjFTUQ?oc=5",
       "fonte": "RRMAIS",
@@ -306,6 +306,17 @@
       ]
     },
     {
+      "titulo": "Vídeo: dois acidentes deixam BR-101 bloqueada em SC - Guararema News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVkFqTTJFWm1TOHFZS0xISmRKQWpfUmJvaHZmMkZCNkNCYU5tUEwwMGZkd0YzalN3QlNBYXpUV1RhMjFvR29TOF9UaFhBUTYwci13TFNwMC1qa25Eblh3N2dCeXN1M0taTU9aeW83VENOaVBiaXVkN0VqZXZpeG1vVUVNZ1J0RVZtbTM0ak9wTjFzREk?oc=5",
+      "fonte": "Guararema News",
+      "publicado_em": "2026-12-07T16:42:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "Acidente entre dois carros deixa três pessoas feridas na BR-116 - GZH",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUkxCWlVLeWtuMExYM2FaaUVEbmtZdENtU0E2M2pYd2k4ckpJUkFRajBpSVlmZTZlUFlCZ0hBcnl4X0N4UEREWm81eDZTb0NFWGo4S051eVY0MEJTTlowRnNNbm1UTDhHdVY4TjM3TkFhM2RzUUwxN2h2a2J5bWRrMDQwMFltZXRLZW82U1IyT3lfY2JRQzhVUGJPZzV4VHpSUm5CbkFpWC1yOEJ0T3hQaUZZYTFGU1B6WXVPVDg1UHNxYktKc2o5Y1BWZFo?oc=5",
       "fonte": "GZH",
@@ -314,6 +325,28 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Um motorista ficou gravemente ferido depois que o carro que dirigia foi atingido por uma carreta e prensado entre dois veículos de carga, na BR-116, perto de Santa Bárbara, no centro-norte da Bahia. Segundo o Corpo de Bombeiros, o carro passava entre d - Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5heC12d3RVd3pCTE5kSmRYMmh2bWN0cXVHT3phUWJoZzdhblYwa05GNEdpalRibHJKb3YzQzNtdEgzNEhaS1pGS3RPc2lLQTk5WlNsRDVR?oc=5",
+      "fonte": "Instagram",
+      "publicado_em": "2026-12-07T16:21:07-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Obras do ponto de descanso em Bom Jesus do Amparo avançam na BR-381 - Brasil do Trecho",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVIxTE5wRkNkd3dPMXpMbXpSYktjRzl1ZVlMNjk4bUloWXB3bU1vMXNBYU1OZG1Kakg4SUx6VE14M3lYX3NMU0I0VDAzT3YzUVNWQ0R4Z1Uzc2xaQUxJZUxQdGY4VTAweUFyV2pEQ0t5ODFGX3RBWHZ0eW9OZGozclM2emxrYnp5MERxazBmNFQ?oc=5",
+      "fonte": "Brasil do Trecho",
+      "publicado_em": "2026-12-07T15:23:26-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -391,17 +424,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Adolescente morre e mãe fica gravemente ferida em acidente na Fernão Dias - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaVNGRTdZQk54eFQxakN6UDQtbDVDX0MxaUF3ZzAyZjdYalpwQUxDNEpncmp0cm9ZRDRDX3ZDRVRkQV80QXNFdWdfS1JBTWVGYTgwTDNUYjJnZHBYUmM3dDVPeUg1eEJWZHhReWNnaW0zTXZEVE1JTHhTbmVhUlFzTE9RMXdjejc3dmstb0dPTlU0bkYwemVRRzQzQmJRd0psN0tFVkRoSThmS2vSAbABQVVfeXFMTzJXWHVjRDhYWExVQm5EV1IwVHVkVVA3VU9aLUhNSTRTbkN5NURBMTMydHBDRHM3QzJnMGEwbzNUek5RY1N6TGEzZWZqQ0RKRlZCeE9JYTBPTUhQNHhMN0dBZWRYQmxNN29Kak10b1ZlXzlxZHFMdklSZm16NnZWU2VCS1pxVlBGNzRnOEV5bm9ndmtPa3B1dVpRdGs2SHRMQU5QbWtkVXoxMy12ZElFeUQ?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-07T14:15:57-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -561,17 +583,6 @@
       ]
     },
     {
-      "titulo": "Colisão lateral na BR 116 deixa feridos em Capão Alto - SCC10",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGRsaG9pcFJueHBoTkh5SGpZVERDQ0o2STRVTUNUQkpWSTRPSTUzWWVHX29LdFVZVDZYaFAzQTJZd0RYdEN3Z0x6d0tGaXMycjd0dzdqRVdLTlc4VnFZc3pnckFOTnFnXzJoeHVVVmN1aDlocHVaYTdLODNfeUwxb2RjcXQzbXg5eEhEbkptTQ?oc=5",
-      "fonte": "SCC10",
-      "publicado_em": "2026-12-07T10:30:49-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Adolescente morre e mãe fica em estado grave em acidente na Fernão Dias - Terra do Mandu",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQi1iZXM0aTNtMzYtVWlsNWxnNGx4b3VSUDBNWXAwV2ZVdWZscC1iWGxnVEJwX0lGWXFNcnlESFlSYzgyWnFqTUtnUkVuWk5UR1l4RHNyMXNMQTlja3hWOGcxVDRTZW1JSWc1VkJuc2RpeHdKYmoyMDNvZWs3QXotLVVfWTFDbl91YllYa3lZajdrTU03bHltcGJzVVI1akF5YmJpS0NiWGxDY1ZoYnZIUVV1bzZPdDl5LXN2al9B?oc=5",
       "fonte": "Terra do Mandu",
@@ -683,17 +694,6 @@
       ]
     },
     {
-      "titulo": "Motociclista morre em colisão frontal com carreta na BR-153, em Ibaiti - Band",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzVYZ0lzVks5cng3TWEtWFEteHU4NDMyMC1UeG5teXpvMHBhTzJPdDVOYVV2aW5KYURCM2tIelk3RHpsVzB6Tm9IZ3diZkhLQ2JJc0pzR0ktZk5QWk1KYVFyZVJWM0ozamwxVlpEN2hLTHZLRnhNR2NiMDFCQkVvblc5R3dDVlNRRG81ZktJN2ZnNDQyWnR3UFNmNWNRXzQ0dFJja3M3STQ?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-07T09:29:33-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Bispo Dom Edson fica ferido em acidente envolvendo três carros na BR-116, em MG - G1",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd3MxbkJjVmpiTjRXR1k3TmFVVEhrUkttQWZkZDZqeXg3RThrLVpvMVNLc0tPNVFYREJEa01JNGt1amJYaUNEbWR5VG5XNlNMZXpodF82WUtieW1xazFlOXFTdTN4SW94MU1lM29fY282MUNBN3BaUWNEVTQxOEN3RFlRWkV2bi1VMS1RZDY0VFRzSE5kUFJONXUxeUpJX2NleUMtT0E0QTZjbmhET3N5NFBaTTd0N3pZdjBPOXlVZHZSRFU3b1NnUER5ajFjTVNtc0YzWFc3NNIB5gFBVV95cUxOdWtDV0plRldQX1d2SkttOFNWaFl4SHREWUFpemF1d2dPR0JXMmE4eWpPRGhyQW9vRU9uUGRrR0h2MDBkNFdDOXdpcU52eTV4ZzR6dlhiVTJlRGRUX290YzJOVjhDVjd1WWZVQ1l6ZHd0UXM3N3VyV3M1T1FjTHZEX3BDWjIzVmx6WWx1WGNOeG9rX2FLU1FGbVZNcHotRmt1RHBqbHdUbjlDYXptQVlpZUJlYnVHQ29VdlpwSjAteThYX2JKM3RSdXJDRUlTRk1tbEhQb3JxRTlFVzZNSTBESUtaMElpZw?oc=5",
       "fonte": "G1",
@@ -790,17 +790,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Motoristas ficam feridos após batida frontal entre carro e caminhão na BR-277 - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOenpUc01mZGVleHd4R0tLVUlDYU5wOXFFZTRMXzRQNy1IZmZLZVF5UU1GcW53VkZXQ2tOUUN3aVZpTFEzdWd2Wk1sZ0FsTWFqMFhZUkhzSjVULTdwbGUyaHpwdWxiQ25pZnBEcjZMX2ItdmhockcxZmtHSXRnYm4yUlVZRzFTUXJnSlAxeDM4d1ZZT1pVQkgwUFJxYWRfY0FqZXZBWg?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-07T07:49:38-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
