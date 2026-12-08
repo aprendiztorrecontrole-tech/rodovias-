@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-08T20:33:40.851364-03:00",
+  "atualizado_em": "2026-12-08T20:44:26.382244-03:00",
   "estatisticas": {
     "critico": 12,
-    "alto": 18,
+    "alto": 17,
     "medio": 12,
     "baixo": 17
   },
@@ -12,6 +12,17 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXJLQm1xSU9SZlVnT0lSajRON2I4M3E0cmJnYTd1eGJVd3VseXhQOG1ZRHp1OHNfUjFmM2JEdzBPQmFVQ3UzT2hzb21vTjJvUU5nWXNoY2NvRjhIekRnVDZMRkk2dTQzSXpmeDdQQnQwdUJBaTFzallHLXJpUjJUdXhQVjRaaHFvR0hwUjZhcWtKTmRqbVRlc3UtQUU0V1hCc3FuYnBOVXYybWd00gGyAUFVX3lxTE1YdWxXTWlvaTNxSkV4SlI2cGFCTE5oME5KNEJ0TU5aeTJtUFFxWkk0N3RROFRBRndObGs5cmdDWUIyUEtFcDBERW53LU1abDFVU3V6ZVRpdHgxbGt1VWFTQV85OWhXX3lEZjBuNTRvSDBiR1BRR3FhWTdTVWZRU0lkM1FnMTdlSFZBTlBFYlpuSW45Vk5XNTJiNWRYSGZETXhDeURLU2NrSXk5RkM2Q09zYlE?oc=5",
       "fonte": "Tribuna do Paraná",
       "publicado_em": "2026-12-08T19:39:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-376 deixa mulher ferida - REDE JOTA FM",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmNuclYwVXExRy1WYy11MVJnVjY3RzNjRHVNTGNPcGtWVDFxX2liaWNiaVVZUjQyT3FrdnFvbzlWUTE5Z2w0a3dadnlUckJUX3VOUjNpTXVXcWVrSjI1YWVuV193WXNVQ1lzbGl4S3lEaG1IOVJPUU81enpXSi1IUUZlSldDVTN6OHhDZ3BmakhEdVRXU1Bwc3F3?oc=5",
+      "fonte": "REDE JOTA FM",
+      "publicado_em": "2026-12-08T19:12:55-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -96,17 +107,6 @@
       ]
     },
     {
-      "titulo": "Mulher fica ferida em colisão traseira na BR-376 em Ivinhema - Jornal da Nova",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjczcDVuOHhDdjVqTDFYbjg4RTF5anh3Z2R5b2FhYjlkWTVlN0hLX0htVEtNRm5qUXh4aVp3Ml9fdUE5cXpLQW1nMlZPNUJzTE9wSTI1bHpiY0tSbFNjMHhtUjZKdUc0b1MyeVFVT2t1N1RTZXRtWERlb3VTb3N0SzNRNUg1UGM1RmpoTW8wNTh0V1ZSUFA0aFJzMkl0VVlCTUtXdQ?oc=5",
-      "fonte": "Jornal da Nova",
-      "publicado_em": "2026-12-08T16:00:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Fizemos a conta: quanto tempo a duplicação da BR-153 pode economizar? - Mais Goiás",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTkwtaEpyaDFQajFWTm5YWTJlQU10RWRKTi1zcHZlYnZNX2NqQ0Y1NktSRnlQbFNnYkVoLV9pdldyUFVBNHJIem8tWUQ3WllEX29ibHp0SzV6dzNGOG56UDZvQ01vQjlxeFRVZ3Jma3Mwb3Z4dDlPV0pSdVFzalRmSkUwVXJRN08wb2xUY0tIM1FXRFJNM2tIMUw3elZpeDZxNE1NaWd4ZEM0TkE?oc=5",
       "fonte": "Mais Goiás",
@@ -115,17 +115,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Passageira fica ferida após queda de moto na PR-151, em Castro - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN05GRnFYaTBocWVPWUN0U1VSRjRnTFlneFpXajIxdXJKNUVGbzhzUGdVT1NkVnZxU1lJYzUtcnR6NDNvVXo1R3laZlNja0JrNU1aTGpZcjh6dktxNDNkUnhvSVU2NW9JODh6aW1UTmxxbHM4MGpXeXpycUo3NzJERTBBdnliMHJrbnhocTVXMVFCV2NBVU9jOHRGb3pra0JBblEw0gGrAUFVX3lxTE9nX2w4YTJOSDNOdk9Fb0J1M0pkUDd2UHVzYm9ZS1Y5WGU4MFZNeXZ4RmJfV1V4ZFdaU1pHeTI5bDVYRWFvdHl3TFZlVzVaaVl5RmxsNzBHNkVhajJ6bnBkWnIxaEFaRm1YM1o2c256dUJvd3pWdE5vTnRMNm1oTkg0c2NfWWNOTllNS1RzUEF2dDlfaTVYcGpxUWNPZTE0MnByRTJmQk50ejROSQ?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-08T15:10:25-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
@@ -361,6 +350,17 @@
       ]
     },
     {
+      "titulo": "Jovem fica ferido após queda de moto na BR-376 - Portal da Cidade - Loanda / PR",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc1h5UlNiM3F1TlM2QlJWLWxSOUVud2hEZUIxUG0yX0h6SHRTOFpRYUVMNmwzaTFYazh6OWk2Ri1nem5rVlJ3X1c2ZjNwZUN0Y0p1bWVwdHlVT2F3MVZuOVRSbFl1TVZiVVU2c0pqMHVOWGJFNXNqZW5PTV9vc3ZpVUp1cnBzQnBvUW9IeGdOcVpySTZTQ2VMLXVuMV9rTUJaR0tCeGZ2WW1BOUlIVWdXQnE1a3VFZw?oc=5",
+      "fonte": "Portal da Cidade - Loanda / PR",
+      "publicado_em": "2026-12-08T10:00:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Motoristas enfrentam bloqueios e obras nas rodovias Anhanguera e Bandeirantes - Fato Paulista",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT3BRc1Rkc2JSWXAwTlk3Ml8zUm0wNHlWTHJMUHpNb3BBRWphejdDTTVUWUxzWjYtUTcxWW5sc1JpRXc2aEVlbVV3OU1leWk5SHVKb0NxVXdRbzVHSEFtbURXLVJYTXpGcElZWVhVdDV1WWlyc3Z4WUowNVYwRlR1cUVUQ1dZOGNfbEZaTjFSZjNxdWpmMTFTVkl3?oc=5",
       "fonte": "Fato Paulista",
@@ -439,17 +439,6 @@
       "eixos": [
         "SP-348",
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Engavetamento entre quatro caminhões fere motoristas na BR-376 - TNOnline - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbDVKZkt1MVF3OXZmTTV1SHJaZkM1eTVSZE1ocmROcWc1MEZsM09MREJ2UWJYaXdtNmdiaUxRNXJMWnNfZWllaXRHdlY1Y2hCb09sandCVlZYREtfdDgySjVqVlVBWElEX1dvMGUyN1hEaWZVTGYxOGZMX2FWSnFvS3JseTFvbFdVekk1amR5TmoxZFJEQ0ZpQlZqd1VRYWQwbjdIRFg2Njg5allyVXhGNjFaUEHSAb8BQVVfeXFMT2pvU09wUnRfMU9uSkhiYUYtUTJQaEtTWlhwVU5mYTlMU2NtV2toeF9fdnc3U3FJdXlxaWVXUVloMGRodUFoMUhqRG1vQ24zX1h2OHpCQ0RreVNsZGh2aWRheEx5UTRaeHkzdWsyQmNxcVdvcDlLb1VmUFVRWUZkbVdrSmd1SV9UcEZlLVZfbjJKdF94Y0NsSTJ2WTBJeEl0T2kxa0NydTM3eHBaSmU2NHVtVVFDeFd1eGlQdXdQeXM?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-08T09:11:07-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -607,17 +596,6 @@
       ]
     },
     {
-      "titulo": "Acidente em Tijucas do Sul: engavetamento com cinco carros e três caminhões provoca lentidão na BR-376 - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX0dHcmRTb2x0T1JqM3BFcTRNWENNbVU3OGJOa25EYjZUZWlkeDlib1Fod1FJbW44aUJNNlJQMFpnUmo3V3huYmpjSl92Y0llYmJJNmJrUlhDQkVQTEQ3YUc4am41UG84YzdIbklHN3ZBelRtamlHdDdDUXFJQ2hpU1JkcjRyODDSAYwBQVVfeXFMUEVvRHB5ZVM4UnVIV2U2eFhtcXR4YXpBZ3V2SXFQNEFKQWpUb3hiYWJ1LVhUNDdSa1NqZHN3QnBYcWp2MnhWYUQyREQ1VlNuaDV1SU52aEllYTk4eElWdHJxRzBMdmt6TGZPZ0d3enhPRXlLQlRfdE56dlVNZWRtTmpwNlR3SFZkUk5mV2s?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-07T23:56:52-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Caminhão com pane mecânica causa lentidão na BR-116, em Fortaleza - O POVO",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN09EclNKR24xQkR5Z3poV0hxTFZCWHRpRGVIaUg0YXJISnBPQ0psTE1DeDViRTVHWXhSR2k3a2huMldnc1VxZEFTU210ZFByckduUC1YODFWaWZmbFZWM09OLWQ1WjFMbnVVZ1k3SG44UlRXcW84QjBNV2ctdHNDcEdncmZTX3JpTXRQbjFwdEFybGhLSXBvRWwwMnk1RmYyVmJXUGNPaXUzRDFiaklLR09CNllOOC1qTTRnakpB?oc=5",
       "fonte": "O POVO",
@@ -626,6 +604,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Driver injured after car leaves the road on PR-151 in Carambeí - bntonline.com.br",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVltdzdtM2c4Z2wwbFhmN0ZsaHVPbEZ3TTNDRGk0enNid3FEQjdsYnh3LWZsOTBPNmZIVnVMNHpyT2NsaThTMTQ4NG1xak8xRDZpeWMzdGh2U0xvM3luMFh4M05BOWl1VUs5Tll6QnNqdnZteDFtUkhKdFdMU245OFFHTFlOUWhwNWNSR2dDYjZUekdyOXFEaWhhNGNMWG8?oc=5",
+      "fonte": "bntonline.com.br",
+      "publicado_em": "2026-12-07T21:33:17-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
