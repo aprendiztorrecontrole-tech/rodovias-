@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-08T20:32:34.342299-03:00",
+  "atualizado_em": "2026-12-08T20:33:40.851364-03:00",
   "estatisticas": {
     "critico": 12,
-    "alto": 19,
+    "alto": 18,
     "medio": 12,
-    "baixo": 18
+    "baixo": 17
   },
   "itens": [
     {
@@ -12,17 +12,6 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXJLQm1xSU9SZlVnT0lSajRON2I4M3E0cmJnYTd1eGJVd3VseXhQOG1ZRHp1OHNfUjFmM2JEdzBPQmFVQ3UzT2hzb21vTjJvUU5nWXNoY2NvRjhIekRnVDZMRkk2dTQzSXpmeDdQQnQwdUJBaTFzallHLXJpUjJUdXhQVjRaaHFvR0hwUjZhcWtKTmRqbVRlc3UtQUU0V1hCc3FuYnBOVXYybWd00gGyAUFVX3lxTE1YdWxXTWlvaTNxSkV4SlI2cGFCTE5oME5KNEJ0TU5aeTJtUFFxWkk0N3RROFRBRndObGs5cmdDWUIyUEtFcDBERW53LU1abDFVU3V6ZVRpdHgxbGt1VWFTQV85OWhXX3lEZjBuNTRvSDBiR1BRR3FhWTdTVWZRU0lkM1FnMTdlSFZBTlBFYlpuSW45Vk5XNTJiNWRYSGZETXhDeURLU2NrSXk5RkM2Q09zYlE?oc=5",
       "fonte": "Tribuna do Paraná",
       "publicado_em": "2026-12-08T19:39:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-376 deixa mulher ferida - REDE JOTA FM",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmNuclYwVXExRy1WYy11MVJnVjY3RzNjRHVNTGNPcGtWVDFxX2liaWNiaVVZUjQyT3FrdnFvbzlWUTE5Z2w0a3dadnlUckJUX3VOUjNpTXVXcWVrSjI1YWVuV193WXNVQ1lzbGl4S3lEaG1IOVJPUU81enpXSi1IUUZlSldDVTN6OHhDZ3BmakhEdVRXU1Bwc3F3?oc=5",
-      "fonte": "REDE JOTA FM",
-      "publicado_em": "2026-12-08T19:12:55-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -49,17 +38,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "PRF resgata cachorro ferido às margens da Dutra após pedido de ajuda de motorista - Jornal Folha do Aço",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ0xtaER3VkhyVzJxUWZ2cXVIV1o2bG1OVG90U1pWN1ZxYWtFeDh1dTN2bkczME9VMDBiSW9pejFkcll1aDB4LTE2M3BuZmFTSzNTbmZPeGk5b1NXUXV5ZGFRUFRBalF3d0FySXc2LW45NmZkN3lqZEw3TmdGOGE1YXdrNnZrSy1RYzJianZ4S2FOOXBBTksxVE1ZVFJxX1R0aDdKV3hPbV9YclVIQzQ3TEpQOEY1OXlENkxZ?oc=5",
-      "fonte": "Jornal Folha do Aço",
-      "publicado_em": "2026-12-08T18:36:38-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -126,6 +104,28 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Fizemos a conta: quanto tempo a duplicação da BR-153 pode economizar? - Mais Goiás",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTkwtaEpyaDFQajFWTm5YWTJlQU10RWRKTi1zcHZlYnZNX2NqQ0Y1NktSRnlQbFNnYkVoLV9pdldyUFVBNHJIem8tWUQ3WllEX29ibHp0SzV6dzNGOG56UDZvQ01vQjlxeFRVZ3Jma3Mwb3Z4dDlPV0pSdVFzalRmSkUwVXJRN08wb2xUY0tIM1FXRFJNM2tIMUw3elZpeDZxNE1NaWd4ZEM0TkE?oc=5",
+      "fonte": "Mais Goiás",
+      "publicado_em": "2026-12-08T15:41:18-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Passageira fica ferida após queda de moto na PR-151, em Castro - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN05GRnFYaTBocWVPWUN0U1VSRjRnTFlneFpXajIxdXJKNUVGbzhzUGdVT1NkVnZxU1lJYzUtcnR6NDNvVXo1R3laZlNja0JrNU1aTGpZcjh6dktxNDNkUnhvSVU2NW9JODh6aW1UTmxxbHM4MGpXeXpycUo3NzJERTBBdnliMHJrbnhocTVXMVFCV2NBVU9jOHRGb3pra0JBblEw0gGrAUFVX3lxTE9nX2w4YTJOSDNOdk9Fb0J1M0pkUDd2UHVzYm9ZS1Y5WGU4MFZNeXZ4RmJfV1V4ZFdaU1pHeTI5bDVYRWFvdHl3TFZlVzVaaVl5RmxsNzBHNkVhajJ6bnBkWnIxaEFaRm1YM1o2c256dUJvd3pWdE5vTnRMNm1oTkg0c2NfWWNOTllNS1RzUEF2dDlfaTVYcGpxUWNPZTE0MnByRTJmQk50ejROSQ?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-08T15:10:25-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -486,18 +486,6 @@
       ]
     },
     {
-      "titulo": "Concessões da BR-116 e BR-282 têm leilões previstos para 2027 - SCC10",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXNqWWFaYXNlUGR4WTZsbjNfYllvQzduMFA5TjQ4eWpubVRQb1VJWUQwTzBBRTZ3R0h4SjBzTXJleVRDWnRlSkxTZ2xoM0w0UDd4NFIwdTFVYy1xM1BFakRSMm40UDZfT2c3RmVXNEVFUnBtTUFWRUNTSl9CZWg0akZnWGZsbV9kRVFYTVFRdkdpbFBzQ2x1MWdR?oc=5",
-      "fonte": "SCC10",
-      "publicado_em": "2026-12-08T08:59:38-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116",
-        "BR-282"
-      ]
-    },
-    {
       "titulo": "Morre jovem que se envolveu em acindente de moto na BR-116, em Caratinga - Diário de Caratinga",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdU9JYkx3a0RhSVQ2TlNfM0VUT1VOYVkxdHoxaldMQkFKdDI0b3cxOU1FSUd4VVVxNlN1M25CX2wwbjJ0c1dnQnBTVl8tRW4xblUzRlVhTTZXNjVoYXFRdGZaVFlEWlRmRS1TYWhZR0RYRVdpYXBvWWM2RWtaZ3ZPQkNaWkE0dEVNMy1JYVI3RGNuN1QzbmlWc2RsY3ppd2lQNF93Y0Q0RjRYTUdxOXdtdmcyZw?oc=5",
       "fonte": "Diário de Caratinga",
@@ -638,17 +626,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Driver injured after car leaves the road on PR-151 in Carambeí - bntonline.com.br",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVltdzdtM2c4Z2wwbFhmN0ZsaHVPbEZ3TTNDRGk0enNid3FEQjdsYnh3LWZsOTBPNmZIVnVMNHpyT2NsaThTMTQ4NG1xak8xRDZpeWMzdGh2U0xvM3luMFh4M05BOWl1VUs5Tll6QnNqdnZteDFtUkhKdFdMU245OFFHTFlOUWhwNWNSR2dDYjZUekdyOXFEaWhhNGNMWG8?oc=5",
-      "fonte": "bntonline.com.br",
-      "publicado_em": "2026-12-07T21:33:17-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
