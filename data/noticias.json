@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-08T18:21:37.159730-03:00",
+  "atualizado_em": "2026-12-08T18:29:38.824715-03:00",
   "estatisticas": {
-    "critico": 13,
-    "alto": 19,
+    "critico": 12,
+    "alto": 18,
     "medio": 12,
-    "baixo": 17
+    "baixo": 18
   },
   "itens": [
+    {
+      "titulo": "Motorista de ônibus que tombou e matou 7 corinthianos na BR-381, na Grande BH, é condenado - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUFppd2hkbVRtQ3p0UXFCMjVMNnh4SkowY0VieGV6bGV5eVlKWmxjZ2JJWTF5R2FidmtGYWZRc01pSktIUldrVGI0dUVpX2o4M3FNakRBdFViSUlIT1Uwd2RiSnA1dGpleDQ1TlpvejhCWjQ5VVdqLUJRV0Y3QXlrc3N0TkhXN2FMcS1ucU5sVE1TX0R3S09UQTQ4MWVDUjlja21mZWZYZlE3Ti00aGt4cjFNT05RTTN5bjM0M3gwaEZqV3dfNngtaDg3c3ZXLXZV?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-08T18:16:07-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Caminhão tomba na BR-116 e deixa faixa interditada no Ceará - GCMais",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOREtCTk5tWjlYOTBESnZNYndYeU1pUHduMHhLY0RZb0JEc3AzWUgzcUJvZ191ejZSZnhBNTdjazVWU3dsNTVhOVJJZzhUcHdZcXFWLWt3YlY2d3pwZDR4QzZmb3pZX1laMHVKVVJZRGpYc1BaSTY2SDFOTFBVSUJtYV9FQ2RxRHNFRzFUZXYwRWZfZUNzaWVBS3paRlM1U1RLdmJV?oc=5",
@@ -38,28 +49,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Mulher fica ferida em colisão traseira na BR-376 em Ivinhema - Jornal da Nova",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjczcDVuOHhDdjVqTDFYbjg4RTF5anh3Z2R5b2FhYjlkWTVlN0hLX0htVEtNRm5qUXh4aVp3Ml9fdUE5cXpLQW1nMlZPNUJzTE9wSTI1bHpiY0tSbFNjMHhtUjZKdUc0b1MyeVFVT2t1N1RTZXRtWERlb3VTb3N0SzNRNUg1UGM1RmpoTW8wNTh0V1ZSUFA0aFJzMkl0VVlCTUtXdQ?oc=5",
-      "fonte": "Jornal da Nova",
-      "publicado_em": "2026-12-08T16:00:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Fizemos a conta: quanto tempo a duplicação da BR-153 pode economizar? - Mais Goiás",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTkwtaEpyaDFQajFWTm5YWTJlQU10RWRKTi1zcHZlYnZNX2NqQ0Y1NktSRnlQbFNnYkVoLV9pdldyUFVBNHJIem8tWUQ3WllEX29ibHp0SzV6dzNGOG56UDZvQ01vQjlxeFRVZ3Jma3Mwb3Z4dDlPV0pSdVFzalRmSkUwVXJRN08wb2xUY0tIM1FXRFJNM2tIMUw3elZpeDZxNE1NaWd4ZEM0TkE?oc=5",
-      "fonte": "Mais Goiás",
-      "publicado_em": "2026-12-08T15:41:18-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -149,17 +138,6 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Colisão contra carreta deixa homem caído no acostamento da BR-376, em PG - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEx6Qi1zOWxZZThoYU40Q081YjlTUzFJZnVuaXRYZXdpUjlCajg1aXRLNHZROENGR0ZQYnljTXRmeWRiekZraGdtSk56VHdYdVVTUTlrSkhBRVAxRFBKQ21jUTNKU1VGcGNsTkROTTZfYXk2Um9xUUtISkY0UDRWSURnamNOYUdxbW5tanl2dUpqck4yc05FZ3NLR2RmZzZBWFdyWHdTRkpwNjJONHp30gG3AUFVX3lxTE1Wa085a3FteUFtakpKdVlkeDJWZkRJYWpsenBjWjJHczBZbVdocEcya1RLUmhPZ21hNXA1bkFQQTlWdlhNdndycGREUXFpVDZlLW9rSnplakNnbEhwQ3RDUVRhSGxRYTMxSGkzeVpoWUNjYzBHWkVlckJ2X3U5TzBSazJzMVpuV3NCdjh1VVZMMFBKRlR4Um5mSEtVX0lpdm93aXk1VnNtbGxJV1drZnFJa283T3B0SQ?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-08T12:36:12-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -409,6 +387,17 @@
       ]
     },
     {
+      "titulo": "Engavetamento entre quatro caminhões deixa feridos na BR-376 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbTdiYkppVDV1MWZta3RkVEo2cjJDb1pfVEZhVWt3cmlwNGIyWHY5TGM5UVRjbWlTSDhxekpBNHVIYi1FcnByX1pPLXdXenhmc2Z5YXc4S0JFcXNTMGM5Yjk2LVNvYWR4N0ZvempFYTV2NmtxNlViZDM2MUNsUDY2Zkw3cVVuOExRZXN0MXNKc2FSSkRIUTMtX1ZESkF5YWFXOG9HVGhzTGswUVY5YUlhTFVHV0lNRkJrZF8yQTVEUU9rTVJ1NHdrcXdIMWU0TWdxRWZsZzlwbkltbzkwVkHSAd4BQVVfeXFMT203YmJKaVQ1dTFmbWt0ZFRKNnIyQ29aX1RGYVVrd3JpcDRiMlh2OUxjOVFUY21pU0g4cXpKQTR1SGItRXJwcl9aTy13V3p4ZnNmeWF3OEtCRXFzUzBjOWI5Ni1Tb2FkeDdGb3pqRWE1djZrcTZVYmQzNjFDbFA2NmZMN3FVbjhMUWVzdDFzSnNhUkpESFEzLV9WREpBeWFhVzhvR1Roc0xrMFFWOWFJYUxVR1dJTUZCa2RfMkE1RFFPa01SdTR3a3F3SDFlNE1ncUVmbGc5cG5JbW85MFZB?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-08T09:06:46-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Mecânicos são prensados por caminhão durante manutenção em oficina às margens da BR-116, em MG - G1",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRjVRZ21LZHY0NGYzYlNQell5M2ViLWNsME1WZm1oQUR3UF9GOHViZDZsSUdOdmtnWU5tV2xxX3hFTG44d1ROX1hTZ1ZRUFlHbXlqQV9ydEJBLUNaUm5sLVFSeDRtd1YyOTBNTHdIZ1pFbnBMc0lRanliWGROdFpYMllzLS1BRXdtNm1lYjMwYkMwbVRnZkM2T2o3V2hhaVBIemw1bk52T2w0UGQtd2N5T29jWjZmMzM4Y3Z4d2dISHRMbFUtN0RySHBOOHNpWjFGXzRFZlFSbEF6cXBGZ3V3Q2ZYaXZQZkZpMHJr0gH6AUFVX3lxTE4xMTdwcU0wN0I0ZnN5cXlkUEhBUElNRWUwN0N3RGF3UHpyaXk2czE2ekNTbWZzSXZ5MGdqcWc4OF9EWlZmTnd0WUxRNjlHQWhWdE9PQmRUeDFLbHlHZ2k0ODdDQnhkN3pUZ190UndDRk5HY2VqYkFVRnRhbEw4VzFnUnh4T1F1S1FUYW1HdmVBMk5CU3p5UDM1bnppRVhkR0VsVUN3ckE0WHYyX2gtODF0d3NjQ3NpN0ZpUnphMWViUDRBT1JFYmY3Tk4yV1BXVl9sSEtsSWxGQ3YtRmd1OGpQeVhUYktFczU5WVJXUmJSSG1jZnROT1pwZHc?oc=5",
       "fonte": "G1",
@@ -428,6 +417,18 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Concessões da BR-116 e BR-282 têm leilões previstos para 2027 - SCC10",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXNqWWFaYXNlUGR4WTZsbjNfYllvQzduMFA5TjQ4eWpubVRQb1VJWUQwTzBBRTZ3R0h4SjBzTXJleVRDWnRlSkxTZ2xoM0w0UDd4NFIwdTFVYy1xM1BFakRSMm40UDZfT2c3RmVXNEVFUnBtTUFWRUNTSl9CZWg0akZnWGZsbV9kRVFYTVFRdkdpbFBzQ2x1MWdR?oc=5",
+      "fonte": "SCC10",
+      "publicado_em": "2026-12-08T08:59:38-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116",
+        "BR-282"
       ]
     },
     {
@@ -670,17 +671,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Servidor da Secretaria da Justiça morre após acidente entre carro e moto na BR-101, em Fundão - G1",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVEFsR3JFOUJFbjE1aW9ueEJFUUV3b3I3WXlMMjRTX1VxVG5wRldyRHlVVVh3MWxhdFVoZC1PdTByeWtJeHU0MkNncEtKeXEzV0RVRnFqSWhHdkUxdk1qNC1kWE13N0dtbEdhM1d1VzgxVkdtSzRzd25fMjZoMGhNUjYzdDZZRjB4Nmk2bGEzQThxeHNYLWR5akZqR2oxZ21jU3kzZkMxZXBjTHUzVS13cElZM2pCNTAxclZpRWV5RmJ1YzlZNTdlcFoyTEZsWmgwUEtfOGNXWHBDSkJlclNXSFBXSk1MaTUzM2NoQ9IB-wFBVV95cUxPc0ZaeVJyWm1CRGV5UVk2UENjRE9OeEF2S21UanhWeHpPWkIyTDRjYWNRYW1WbHRqLTdZQkwxSlRIM2RWaG11YWhrcC15ZGtnNHNFbUVlN0gtWHAyX05KV1lEaHF5M1JNdkhGbHZsNlIzMV91R2hXSzEzN2RGVFRqOHJrMldKNHM3cFVTUllQQjZjM2x4SS1uSkMzSC1FM21BYm9XRVROcnhHdkpvQ2dVUi1JdVdoZ0x6eWJKLUhVekJnQ0xYU2FXc3hlU2F2TjZxNEtFX0FRRWpTa2lhWUlmSmdMMzF4UnhXcHNOZTgzSFZGNno4UWZWUndJVQ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-07T18:25:51-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
       ]
     }
   ]
