@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T13:22:26.819278-03:00",
+  "atualizado_em": "2026-12-08T13:29:11.413505-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -162,24 +162,6 @@
       "chuva_prevista_mm": 9.9,
       "vento_max": 12.8,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Paulo Frontin",
-      "uf": "PR",
-      "temp": 26.4,
-      "sensacao": 29.6,
-      "umidade": 66,
-      "chuva_mm": 0.15,
-      "vento_kmh": 9.2,
-      "codigo": 95,
-      "condicao": "Tempestade",
-      "icone": "⛈️",
-      "max": 26.8,
-      "min": 16.9,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 5.1,
-      "vento_max": 13.0,
-      "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
     },
     {
       "cidade": "São Mateus do Sul",
