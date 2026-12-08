@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-08T15:37:05.774299-03:00",
+  "atualizado_em": "2026-12-08T15:39:53.972160-03:00",
   "estatisticas": {
     "critico": 13,
-    "alto": 19,
-    "medio": 10,
+    "alto": 20,
+    "medio": 11,
     "baixo": 21
   },
   "itens": [
@@ -63,6 +63,18 @@
       ]
     },
     {
+      "titulo": "Obras na Bandeirantes e na Anhanguera fecham faixas até sexta (11) - Diário de São Paulo",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45MFZrTW9qTWNEaWFIWEJRaXhab3o1djFpZXpFbVVfV0JscjBCV1BDSGp1WE9YVVdiMWRiTnNPYzdldXE0Y1l2Y3NhWWF3Y3BaVjNMejluYWRnNG5jNG5FYjRXTFRqZDZEMXRqcTFhaUk5dEc0ZUFnQ3RvRFBzbVXSAYQBQVVfeXFMT2NpYWhyZkVVb3FQTFZGUXJhYU04bF9aaVpHZENNbTc4LTh2X1pSbkw3YmlMN28wTlFQU1pwOE4wRllNVlJ1bjBMaVJuSGhYYUZmTDhIeldWM0JEazRnTDEtczVNcFluZHRONHA2cE1Ub0NsREVZUFc4TmpvaTZRYmJ4c210?oc=5",
+      "fonte": "Diário de São Paulo",
+      "publicado_em": "2026-12-08T13:26:41-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "SP-348",
+        "SP-330"
+      ]
+    },
+    {
       "titulo": "Mulher fica ferida após queda de motocicleta na PR-151 em Castro - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWW9IalFXVGUzRHdzQVVHTVE0amZ6a29aRWlHeW1CVHltZF85QTdjX0txRlMzVWNtYWxaSElkUjRTSE1wdm9Dc2JwbXlIVkFMOXJQbVpTTHhMUzdJckhUY3pUVGp2R0xSeWlISnQ2bFhyUFQzcnplTnJ4NVpTMDBYWUJWTUtIamVuNktRT29sV0EwLWF2?oc=5",
       "fonte": "BNT - Boca no Trombone",
@@ -93,6 +105,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Engavetamento entre três caminhões deixa pessoa ferida na Via Dutra, em Piraí - G1",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQR3dJSHU4bHluUms2QVp1RXFzWXVST3RGMHR4RWVtR2YtNUcxai05emlfUE1iZ21YWVNTZkliTm8yU3g4WXl4VXR2RFdkUmplMGVFcVVnOGlLcWxIT3VDWG5BcC1TYm5IU29JUHpMNnRMTWhLVHA2S3BSU0xwWDRzTFduNUo4U085dFQ0Tm9IV3RZMGVXSFFsd3QzLVlTM3hKY3h0Um4tTDM2MHpkRmxCSkRZRi1FSWdYVU5CX1ZiTVhIaTdhS2oxUmdCQ3BkVExaVUx3TG9wVHZCcUhIQzZIR3FXWUJ4cjJBclJPUjhxX3U2X2w4YWVURWtCZUlDZ9IBjAJBVV95cUxOLS1MR2szcDAzMkZQWFo4WWZZUXB4clV3ZlFwU3VGZ0V1dnh0QlczTGNhbTc2elgtSDlaWTl5MFZBbmpTcldOVHZfNHNZeEFDQS1QbHlqTC1tRDM0ZUxoM3BQS0lfTUNCeHlXU1R2dUgxdXl4SFZfODN2MEl4dzAtaUNpNFEwQ3ZQWW0tWkdoeTR3RENxdTZFOVVxTnYxQWtRVXlrUTBVUUhiOEk1RW1MUVNqSE9VRHQ0TmxwVkFiQ0dxdkMydzg5ZWFWeDFtZm9IN2x6cTlBeXRGUkpxNl9faGJ0cXZjbFNmUlNTQ0FVd3h1N2l1a2RleWtVbS16VGhOVml0RUJTRXhSZnVl?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-08T11:49:01-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -192,6 +215,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Jovem fica ferido após queda de moto na BR-376 - Portal da Cidade - Loanda / PR",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc1h5UlNiM3F1TlM2QlJWLWxSOUVud2hEZUIxUG0yX0h6SHRTOFpRYUVMNmwzaTFYazh6OWk2Ri1nem5rVlJ3X1c2ZjNwZUN0Y0p1bWVwdHlVT2F3MVZuOVRSbFl1TVZiVVU2c0pqMHVOWGJFNXNqZW5PTV9vc3ZpVUp1cnBzQnBvUW9IeGdOcVpySTZTQ2VMLXVuMV9rTUJaR0tCeGZ2WW1BOUlIVWdXQnE1a3VFZw?oc=5",
+      "fonte": "Portal da Cidade - Loanda / PR",
+      "publicado_em": "2026-12-08T10:00:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -398,17 +432,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento na BR-376 envolveu quatro caminhões - blog do berimbau",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaUJwQWsxXzBNeTVkbGVPTkJRcldwcE1KQ1E3N0Q2RkZTQmpnd1QyZVlfVFFtb2p0SC05MlhsVFlFUW9tWTl4bV8xSUsyYXBENE9ydmV4Q3pGajFHT1lkYlNKUkpWODY4akhfblpCOUUwcDB6bnYtVTE0OFQtUnFFY2VEQQ?oc=5",
-      "fonte": "blog do berimbau",
-      "publicado_em": "2026-12-08T06:58:05-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Adolescente morre e mãe fica gravemente ferida em acidente na Fernão Dias - Rede Moinho 24",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaVNGRTdZQk54eFQxakN6UDQtbDVDX0MxaUF3ZzAyZjdYalpwQUxDNEpncmp0cm9ZRDRDX3ZDRVRkQV80QXNFdWdfS1JBTWVGYTgwTDNUYjJnZHBYUmM3dDVPeUg1eEJWZHhReWNnaW0zTXZEVE1JTHhTbmVhUlFzTE9RMXdjejc3dmstb0dPTlU0bkYwemVRRzQzQmJRd0psN0tFVkRoSThmS2vSAbABQVVfeXFMTzJXWHVjRDhYWExVQm5EV1IwVHVkVVA3VU9aLUhNSTRTbkN5NURBMTMydHBDRHM3QzJnMGEwbzNUek5RY1N6TGEzZWZqQ0RKRlZCeE9JYTBPTUhQNHhMN0dBZWRYQmxNN29Kak10b1ZlXzlxZHFMdklSZm16NnZWU2VCS1pxVlBGNzRnOEV5bm9ndmtPa3B1dVpRdGs2SHRMQU5QbWtkVXoxMy12ZElFeUQ?oc=5",
       "fonte": "Rede Moinho 24",
@@ -417,6 +440,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Bispo de Leopoldina se fere na BR-116, em Miradouro (MG) - folhadepatrocinio.com",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxa3I0UXFIUDVjNkZqTXdLZ2RxaWNrUmNSZ09SU3c4Zkg2akd0dThyY25Za3E2dk9tTm5jQzczZ0FCM2J4WnRuNUxpcEJmbExmWEl6NG1ZMTZBRXNoV3dyc29WaV9iV1dmYnJ3RnBQNFF2VXRY?oc=5",
+      "fonte": "folhadepatrocinio.com",
+      "publicado_em": "2026-12-08T06:20:20-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -486,17 +520,6 @@
       ]
     },
     {
-      "titulo": "Caminhão com pane mecânica causa lentidão na BR-116, em Fortaleza - O POVO",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN09EclNKR24xQkR5Z3poV0hxTFZCWHRpRGVIaUg0YXJISnBPQ0psTE1DeDViRTVHWXhSR2k3a2huMldnc1VxZEFTU210ZFByckduUC1YODFWaWZmbFZWM09OLWQ1WjFMbnVVZ1k3SG44UlRXcW84QjBNV2ctdHNDcEdncmZTX3JpTXRQbjFwdEFybGhLSXBvRWwwMnk1RmYyVmJXUGNPaXUzRDFiaklLR09CNllOOC1qTTRnakpB?oc=5",
-      "fonte": "O POVO",
-      "publicado_em": "2026-12-07T21:49:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Two women are injured in accident on PR-151 in Sengés - bntonline.com.br",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOUtkN1FJVk9UZE92VHIxLUlIU1JHNFlFRFRRTGppVkRDc054dXQxWmczbkU5RjdDb2xMOWk2cFdaRV93bXk0azVHWlB5c211TzlBdHBEbFpTbDlYelEwSi1PZ2RGTXgtOU5uV09oeXhfZHc3SHR0Z1pKOF82Ti0wMEVwNlNZbW9EaWlmODlpM0xrZVU?oc=5",
       "fonte": "bntonline.com.br",
@@ -516,17 +539,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Dois mecânicos ficam feridos após serem prensados por caminhão na BR-116, em MG - O Tempo",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMVpDbVdvN25KX0N4UkFYdDJiblRDWHVwOUJVLXV0bzNXQlVfR3NUR3NqMV83TlAzZkx2c29WUzNPRmk1UERQN0hoQmduUl94WTZpVldFck9PZERXMjJueW0ySlA2WkdiZEZGZ2RKS1V5bWZyUFNKVjBSdmJ6VTRXMmo3OW93UThKM1MxYnN3RDNHbFAwbGdIbzlaNTFWV21jWEwtcDdEMmZxa2RKVkt0NUNtaHNOeHhiM29HYVJsNnY4dWMx?oc=5",
-      "fonte": "O Tempo",
-      "publicado_em": "2026-12-07T20:51:32-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -618,6 +630,17 @@
       ]
     },
     {
+      "titulo": "Fernão Dias terá obras de recuperação do pavimento entre os dias 7 e 11 de dezembro; veja os cuidados - Jornal Estância de Atibaia",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRnRJTnVBLVRadi1uTVZ1WHdadnVNSEdDUFJrTW5BdE04X2x0cnZlUEFIYnd5NTdUNHNoWG5GWUNQNktEUVFrV3A3RC1odGdtT0E0X1Z0UTVXeXpxbmluc0doRVJRT2dMN0RPeUExQUlNTnR0bkIzd2oxQVlncGFoa3Jxa0hmQVY4ckFVMVRmUzVXTlpBOFhMMWppN21SQ0dydm1ONWx4dDB5Qm9IaG82eUxURjh6UVc0eDZJanNFLWxCQ1dyeEg5c202Q2RyUkQ5Tmlpdm5QNA?oc=5",
+      "fonte": "Jornal Estância de Atibaia",
+      "publicado_em": "2026-12-07T17:26:01-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Anhanguera-Bandeirantes terá obras e interdições entre os dias 7 e 13 de dezembro - Estradas",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd1JPbTFpX0tsY09pY0xMUFd5b3NfUklpbUJaREItcXdaMk8xRG5vTDVTZ0o0Vks3aEN6T3lFUENWLTlTZ25tbW9QRmxKM1lPeE53ZklqUG9oT1JHUjJYc1ZHRmpxZG52RnhCRlZkXzBmdVdSTjBua05HdzBtX3k1UmFOQW9yZ2U2VFhYSkp3NU1HaGctcmUzQXBTWlU4M1JGbWtBRWpQV2thQQ?oc=5",
       "fonte": "Estradas",
@@ -638,6 +661,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Bispo de Leopoldina se recupera após acidente com feridos na BR-116 na Zona da Mata - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2MtWlpqM2R5QVF5RE1XSVBxSElRMXlnWm55T204MWJWQzdnbVcwNkJnUmJsZXBmSDV6dEVZUkMteGx1MU1NOWY5aHlFci1OT09UMXpoejFCVXoxU0p4WnN2THFxZjk2VGlWTEs4dEEwWDFoNW43RmtyTlFORWN0bHhMQjFpN2I4SS14NXpWY2RxRnhuZ1g3Mngta0VxM2FQRGd0aEFyMEZvWXRINURoSHlDNWRkUkhaY200aG5od1Y?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-07T17:00:38-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -683,17 +717,6 @@
       "eixos": [
         "BR-163",
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Um motorista ficou gravemente ferido depois que o carro que dirigia foi atingido por uma carreta e prensado entre dois veículos de carga, na BR-116, perto de Santa Bárbara, no centro-norte da Bahia. Segundo o Corpo de Bombeiros, o carro passava entre d - Instagram",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5heC12d3RVd3pCTE5kSmRYMmh2bWN0cXVHT3phUWJoZzdhblYwa05GNEdpalRibHJKb3YzQzNtdEgzNEhaS1pGS3RPc2lLQTk5WlNsRDVR?oc=5",
-      "fonte": "Instagram",
-      "publicado_em": "2026-12-07T16:21:07-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
