@@ -1,23 +1,12 @@
 {
-  "atualizado_em": "2026-12-09T08:58:46.449784-03:00",
+  "atualizado_em": "2026-12-09T09:04:42.475233-03:00",
   "estatisticas": {
-    "critico": 14,
-    "alto": 18,
-    "medio": 10,
-    "baixo": 17
+    "critico": 12,
+    "alto": 20,
+    "medio": 9,
+    "baixo": 18
   },
   "itens": [
-    {
-      "titulo": "Motorista morre após carreta carregada com frango tombar na BR-376, em Ortigueira - Canal 38",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnhBMWgwUlFaRnRpcXFXN2tjZlFveE9jUHZmVHh6NHZ5WWl3MGVXSktTQTlzX19vdE5XYnJjYmVmQVNPU0ZwcDg3YTUxZklNU3RQNXhZcEVheTRvZ1l1UmYwRnlvU1dMUnNZYTBCX1NMWDMzMG5BX0NKbWRmVHI4Q19pRjc4TFF6NGlUSnRSRVY2ZXdWRmNkSWlaay0zWFJqVWVVSk5hZw?oc=5",
-      "fonte": "Canal 38",
-      "publicado_em": "2026-12-09T08:51:56-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
     {
       "titulo": "Caminhão tomba para fora da rodovia e carreta fica destruída em acidente que interdita a BR-376 - ND Mais",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU1p5VzRSTWhFUlJuRzJ5X1hKNDBMdGhpUGZoYUJFamNldTVsS1Nrb2Y2RktBUk5HNkVNRDFjQklPYlo0SjF5LXQ3VDM1dGJfMXhmMDlhTlFpM0VSYkRIWEdxYVctTi1CVDVWN2l6UElieTdOcnktekl2Nk9md2U5bElaelJQRVpSdUJ3TnZocWRmZmFtM0YzME9ULWI?oc=5",
@@ -27,6 +16,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-277 deixa três pessoas feridas em São José dos Pinhais nesta terça-feira (08) - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa1hJRnQ5Q0xKSVBIbTN4NTV3cHRjOVlxYkc2eEh3dGJaOFFJQm9ETVdwRmliaDBnYzJ4Xy1qbWRWRnlmdnNLZ0thWXBZaHp2ekFTdGtYYlVtUU93aTJVUEtkRmpMTmpTTWF5RTRSVUxzZWxlaVNGVmtRZ1JFcEFqQmpnTTlUMWUtTmRPSnlpV2pCWURYZlE3eDhGVy1sSkwxTndrNDRiTzV5T0RmR2pQMWV4QmdBNHNxZlBfcEo1OHo1WGYzWmc?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-09T08:38:55-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -97,17 +97,6 @@
       ]
     },
     {
-      "titulo": "Mulher é atropelada enquanto prestava socorro em acidente na BR-116, em São Leopoldo - DuduNews",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRTltdjN3cTY0aTFhLWFOVUpTRWpPWVJFdXdpMFdDWnd3TmdFVG5tY0w4dGstam90OG5yaVdsSEk3eUZLaE9BeHh2MXllSTEtWWFSMkJrOGs5TFowM0FYMTRIMXBMZ1ZCSXBBSy1IWXJRRUtnX25QS0hxTUNodHA3N29EQkx5R1liMnpidktuWGFRM0tZVjBaTk91eTJ5ZEZVQl9kWmJLbDVSSzRj?oc=5",
-      "fonte": "DuduNews",
-      "publicado_em": "2026-12-09T07:11:44-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Obras na BR-376 no Paraná: 56 pontos de rodovias têm recuperação de pavimento nesta semana, com interdições temporárias - Folha de Curitiba",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KaU01dVZfVk13TnpKZ1JydkhaVk0wdEg5YzBWd0hfdnI2MlFKd05CeHBHLWdYU2J5U2ptbjJvbU1ITnFsd1RZWDRod3hjMEtVS0hlWmxpcFNCTkVUY3JOd3lFOTYzeHNsUWtvWlVWdmRwV2k4SHpyYWZITXp1QQ?oc=5",
       "fonte": "Folha de Curitiba",
@@ -163,25 +152,14 @@
       ]
     },
     {
-      "titulo": "Caminhão com placas de Cascavel tomba na BR-376 e motorista morre - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaTFNY2ZLa0dxUTNOdmJMSGJQdEQ3Qm43cDFZVHRrYzhoUGF4V2xFeUd4RXNZVTlDSmdNd3lOQkdOeHNrcVNMSXNibGktSjRxX0lCS01OTW84VTlDLXNWbUlTN1JpeUlqWUVhYVBlMjNtdElxX2szaTZLY2hydWxKcERZN3NDNHp1Mnd1U2ZfQWJQRVpZWTBDS2JMSWhqb3pPRHc?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-09T04:34:35-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Fizemos a conta: quanto tempo a duplicação da BR-153 pode economizar? - Mais Goiás",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTkwtaEpyaDFQajFWTm5YWTJlQU10RWRKTi1zcHZlYnZNX2NqQ0Y1NktSRnlQbFNnYkVoLV9pdldyUFVBNHJIem8tWUQ3WllEX29ibHp0SzV6dzNGOG56UDZvQ01vQjlxeFRVZ3Jma3Mwb3Z4dDlPV0pSdVFzalRmSkUwVXJRN08wb2xUY0tIM1FXRFJNM2tIMUw3elZpeDZxNE1NaWd4ZEM0TkE?oc=5",
-      "fonte": "Mais Goiás",
-      "publicado_em": "2026-12-09T04:03:06-03:00",
+      "titulo": "Ônibus de viagem tomba na BR-376 e deixa 10 pessoas feridas em Ponta Grossa; oito pessoas saem ilesas - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5COE1mVFpYYkI4Zko3cE5zTTYzQmtSM0tzQTJXWGlIb1ZKV2hHVEVjWXp4emRXbTE3eFhCanZwZDREZDd5RWJWQUJpOXNVa3QyZldEcGNGM0lLM1VPNFV2OTA3c2drUjhDOGtxOWJiRFJXenoxZDhR0gF8QVVfeXFMT1hEOFFON3U0Wm0yQnpETW53Mll0aFR2MnhteUhNQUtCLU5vTlNLZndIbVJEc0xBTExUeUJFYjNaZmVqMDFjcUtDR3RJdkNCU2Rka3c4WmpFMVF5TnlvX2NCT2VOYVlHX0dCaTJFWDNFbkFmYTFRZUlwaEM5Yw?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-09T03:29:27-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
-        "BR-153"
+        "BR-376"
       ]
     },
     {
@@ -204,6 +182,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Engenheiros se reúnem sob túnel da BR-116, em Novo Hamburgo, e explicam por que pilares e estacas já estão com ferros aparentes - DuduNews",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdGY5c2JzdEE4bXEyUjlNY082SjhTaDVjREFjRFRkM3V4VlBwUkVSWE9IbE9zWmdRMXY5ZFNraTdjLWtJNUlWRXpkbUlEUUk2LU9sbmNhZjJZUXlHZTZQcWtHa1lneGhwT2ZPNzNSVzFQd3RlbWNsT2lad2NURmZPaVAwY2hHOEhnZ3lieTFWS1hPV0RLcGNjVjVvWi1VNUYtLTRzYVZlZ2NLWEFveWptNFhzenJ6UFE1d2VJVHZYMVl2UGxBM3JsTVNOOGhPVGhUcWZTalpSVXM4YlBnc1JvNTB3X0M?oc=5",
+      "fonte": "DuduNews",
+      "publicado_em": "2026-12-08T22:17:32-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -248,6 +237,17 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-376 deixa mulher ferida - REDE JOTA FM",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmNuclYwVXExRy1WYy11MVJnVjY3RzNjRHVNTGNPcGtWVDFxX2liaWNiaVVZUjQyT3FrdnFvbzlWUTE5Z2w0a3dadnlUckJUX3VOUjNpTXVXcWVrSjI1YWVuV193WXNVQ1lzbGl4S3lEaG1IOVJPUU81enpXSi1IUUZlSldDVTN6OHhDZ3BmakhEdVRXU1Bwc3F3?oc=5",
+      "fonte": "REDE JOTA FM",
+      "publicado_em": "2026-12-08T19:12:55-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -505,6 +505,17 @@
       ]
     },
     {
+      "titulo": "Engavetamento entre quatro caminhões deixa trânsito parcialmente bloqueado na BR-376 - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeTAyRllkZGROTENyM2w1b0tRUXlJVlFPN0d0YTdScThaVTlvQ3ozUHZtT3FEYlZTLVdYTXJDRWJUbEhwNWF0cXRMdFowYl95dV8yaTdMVkZYSkdhRTdieGhKbWZ5Rm43d1NfOFM2bW85S1ZjbjhxME45WUVxWFF0N1RHRWNzMGtRZ2kxUGVDSW9sZFRxN0twb2JpYkdPeTB0MWNwc1dPM21WQ3piOW4tQw?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-08T10:51:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Ex-cura da Catedral de Pouso Alegre, Bispo Edson Oriolo fica ferido em acidente na BR-116 - Terra do Mandu",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa05iZzBmUXV0U2NaZEpralZHSmlpMWFuUmpKOXNWTHBOY0k0VWNYOVpWNGctU05PX0VJdHU4cnlwUkZUYnZnQ3psSnk0c1E5a0RzTi1sMlQtQy1LZHdRUl9JNlZmenIzODJrZklfT3RSSVI5ZVBwczFLN0FISlBTSnZVYURBczVRTHF2YUUxUjNGUjRjM2ZYYTBuOHdRZnBYdG1jV29rODliRjdha18tTHd0WGhDaDl4bjM4TVpyd1ljdkFwZVl3?oc=5",
       "fonte": "Terra do Mandu",
@@ -535,6 +546,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Jovem fica ferido após queda de moto na BR-376 - Portal da Cidade - Loanda / PR",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc1h5UlNiM3F1TlM2QlJWLWxSOUVud2hEZUIxUG0yX0h6SHRTOFpRYUVMNmwzaTFYazh6OWk2Ri1nem5rVlJ3X1c2ZjNwZUN0Y0p1bWVwdHlVT2F3MVZuOVRSbFl1TVZiVVU2c0pqMHVOWGJFNXNqZW5PTV9vc3ZpVUp1cnBzQnBvUW9IeGdOcVpySTZTQ2VMLXVuMV9rTUJaR0tCeGZ2WW1BOUlIVWdXQnE1a3VFZw?oc=5",
+      "fonte": "Portal da Cidade - Loanda / PR",
+      "publicado_em": "2026-12-08T10:00:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -638,29 +660,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Obras de recuperação do pavimento provocam alterações no trânsito da BR-381 na região - Portal da Cidade - Brumadinho / MG",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa3czMjNNdXlWYTlwcG5zOHpodVk2MGVlQnY4R0J0azctVWF0SHRYVFlpWHoyc1NMaE9yQmhtVnhEVTNjbFFreXN0bjZ5UDhXNFBEemFCVnBkRmZ6OHhPT0pTSm1Ld2ZjeWNpa1RtXzVVZjdWdFlXM3VZX19nbWZveVg3aDNZSVF3NmFDTTlwQ3UzVm9OTm4wMG1kTElLYXNnMy1oQWFsMkVzb2lrcklMa2Q1WjJrTUhWNjROMGY1ZEcxSlExQUdiVzFpcWgwUzZrdmxnRXlrM2lscU5Q?oc=5",
-      "fonte": "Portal da Cidade - Brumadinho / MG",
-      "publicado_em": "2026-12-08T09:00:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Concessões da BR-116 e BR-282 têm leilões previstos para 2027 - SCC10",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXNqWWFaYXNlUGR4WTZsbjNfYllvQzduMFA5TjQ4eWpubVRQb1VJWUQwTzBBRTZ3R0h4SjBzTXJleVRDWnRlSkxTZ2xoM0w0UDd4NFIwdTFVYy1xM1BFakRSMm40UDZfT2c3RmVXNEVFUnBtTUFWRUNTSl9CZWg0akZnWGZsbV9kRVFYTVFRdkdpbFBzQ2x1MWdR?oc=5",
-      "fonte": "SCC10",
-      "publicado_em": "2026-12-08T08:59:38-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116",
-        "BR-282"
       ]
     }
   ]
