@@ -1,12 +1,56 @@
 {
-  "atualizado_em": "2026-12-09T10:42:33.940793-03:00",
+  "atualizado_em": "2026-12-09T10:54:01.465918-03:00",
   "estatisticas": {
-    "critico": 18,
-    "alto": 21,
-    "medio": 8,
+    "critico": 21,
+    "alto": 22,
+    "medio": 9,
     "baixo": 17
   },
   "itens": [
+    {
+      "titulo": "Motorista morre após caminhão carregado de frango tombar na BR-376, em Ortigueira - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQekthNXBKb0pQOFBpUEtGYUJCWlZwM0xVaUhpVE5aV3JRaGFPaG1USWZDQkwzQk9kRGYwQXA0aWVQczdDSGhodG83bk1LSjZmbU5lU2pVYXZvVm5ESVloMDZqSDlkemVZQWpDV004ckR3bl9mdHVfMkdpWTMxUmxSdVExc01RTUpBZXlTTkM0VXYxRnJKYzBId2w0YlRqVzBMLXpNcGxVRUlGX0E?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-09T10:50:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Caminhoneiro morre em tombamento na BR-376 em Ortigueira: carreta frigorífica carregada de frango saiu da pista no km 323 - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONktXMUc3VEJaUHBoZm9jdzkxck1KdjZKMHFxY0xFdVdxNGJXTV92Y3lzRmUxck11cTBheWFJR25qanFXeFNJWjJza1JyaUZiU2ZCTXJFMHhmVEJCb296dE5Yb05Kb3RNWnRjRXNHa1NYbDNFUVlrN1lkRW9WUlFJS0RrMVhZdw?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-09T10:43:51-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidentes na Dutra complicam trânsito no Vale do Paraíba - Life Informa",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVFVCWkN2b0RWa0tuQkVtclJlVVdUSnBsaEdmUVFpbTduM3pWT3Zvb1pOMlRfYTVvOVNlU211NWo4U1N3US1USEF1c3pVbVVvRFpkcEk5YkMyelB4NTJQTzlzNnlxeGhmZkxzUWNfWTBiWHR1UVlCdGphcnpSNXB3djU0bDlGVWMxbE1HX1hpQXNUQkh2?oc=5",
+      "fonte": "Life Informa",
+      "publicado_em": "2026-12-09T10:39:06-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Obras na Fernão Dias (BR-381) em São Paulo interditam faixas até sexta (11) - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQVhlUElGSTlyWm5HLUVKeTNTNzh4azZKaFVDbVI0RXdLOS0wT3oyN1R0TmpvN2VDb2pzRXA0YkR0T1VVaktjRk5LRTEyT2g3ZlgzeXJyQ2Y0RUo1dlF1cURObXhoWVVRU0pyLU5jVTEyTDVzeGlPNDlSUldNS2ZDQjUzbER6dTlhU1JWWjlpc1REUjZXbEpBeU1PZXM?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-09T10:37:44-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "TJMG mantém condenação de motorista por morte de casal na BR-116, mas reduz pena para 24 anos e 6 meses - Diário de Caratinga",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTnVSVzYtazZPd0JxTUZadVJTcnBLLVpicExxcjBma0E1aVZpMWh1RGpxYW9QdC1KNmk2RFhvaU1nZjE4b05LdWRoeHRrUzZZRFpKUGcxYXB3WEpqUnlBa0RieVotb3R0TmV6eWJLWWxkbTlHeUlFTERFYVMxMnAybElueVo1TU5WNDdKRjJFSElTUlRNM2k5YS1PR0poVXloNDc2WWwzTmVwTHFSTUpxdTBxYVVoQS1GNnd6dHlVNndxZ0lZdGpoTFI0NUhscC1MTTFVclV3SFo1cUxOaWc?oc=5",
@@ -52,14 +96,25 @@
       ]
     },
     {
-      "titulo": "URGENTE: engavetamento bloqueia totalmente a BR-376 na divisa entre Paraná e Santa Catarina - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb3BDUnFWckdRZE9UZDZua3NVYl9SMkd6UEhpZEl4MGpxd1ozWUVuTGJBNF81cW01S1gyN0lKa3Zxcm13cHVFQzdsQlNqMG9rYXJhVUMyUzVMY0RfbmpMTzdRMmJvV0wyVjlkaFE2WjZsTlp0bjA1WGtPb0tfcDE0UWVzYVBXQkxndDk4X1I4VnhFdDRwSFQyMXIxZmg3SFRsUFNYRTVENTFIOFFkV1dxbFlmVUM0RjQ?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-09T10:06:34-03:00",
+      "titulo": "Homem morre em acidente na BR-277 em Candói - Tarobá",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUWExTThqNkhxdG40OXFDWWNaMkRGNzNaV09VaGRCMzhGbVlqWFdiVjBOMkNsMHpZN3pjT3hmckVzemRtZDJzZzg0LTloeTN3dkFDWFpCR3ZiTTRyU3RyRWVnWEZGbFBlRThwM004R21FTGozY1puLW1RbnhJam5JaVNfaUNGajhq?oc=5",
+      "fonte": "Tarobá",
+      "publicado_em": "2026-12-09T10:03:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motociclista fica ferido após batida na PR-151 em Palmeira; outro motorista não parou - Gazeta de Palmeira",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON1FncVNaa25qc3ZlNE1fejdYZzlmQnozZkpXMi1oZUlYUGRHRVozVGhxV09EbTF2MzQwSE4wbW9VYjhqY1hWVEJzWG5DRExIYWV4R2hzZm8xZDNWa2tnUHl4cnNnM1VhTUJrMEszT01ncUpZLW9wODlKR0JQcFk5ZnRnTmlXVTlNOUZHdGY5T0ZIazl5dTJTU1c5ZlNDcFJUa19ocklYZmlsNzNSVjZCSDMxdDFWdGMzOHNrSGo3d0g5R2gtbjV0VTZn?oc=5",
+      "fonte": "Gazeta de Palmeira",
+      "publicado_em": "2026-12-09T10:02:56-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
-        "BR-376"
+        "PR-151"
       ]
     },
     {
@@ -236,6 +291,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-277 deixa três pessoas feridas em São José dos Pinhais nesta terça-feira (08) - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa1hJRnQ5Q0xKSVBIbTN4NTV3cHRjOVlxYkc2eEh3dGJaOFFJQm9ETVdwRmliaDBnYzJ4Xy1qbWRWRnlmdnNLZ0thWXBZaHp2ekFTdGtYYlVtUU93aTJVUEtkRmpMTmpTTWF5RTRSVUxzZWxlaVNGVmtRZ1JFcEFqQmpnTTlUMWUtTmRPSnlpV2pCWURYZlE3eDhGVy1sSkwxTndrNDRiTzV5T0RmR2pQMWV4QmdBNHNxZlBfcEo1OHo1WGYzWmc?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-09T08:38:55-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -700,17 +766,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Ex-cura da Catedral de Pouso Alegre, Bispo Edson Oriolo fica ferido em acidente na BR-116 - Terra do Mandu",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa05iZzBmUXV0U2NaZEpralZHSmlpMWFuUmpKOXNWTHBOY0k0VWNYOVpWNGctU05PX0VJdHU4cnlwUkZUYnZnQ3psSnk0c1E5a0RzTi1sMlQtQy1LZHdRUl9JNlZmenIzODJrZklfT3RSSVI5ZVBwczFLN0FISlBTSnZVYURBczVRTHF2YUUxUjNGUjRjM2ZYYTBuOHdRZnBYdG1jV29rODliRjdha18tTHd0WGhDaDl4bjM4TVpyd1ljdkFwZVl3?oc=5",
-      "fonte": "Terra do Mandu",
-      "publicado_em": "2026-12-08T10:46:21-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
