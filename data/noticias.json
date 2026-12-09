@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-09T19:56:44.790269-03:00",
+  "atualizado_em": "2026-12-09T20:03:44.929820-03:00",
   "estatisticas": {
     "critico": 22,
-    "alto": 23,
-    "medio": 5,
-    "baixo": 21
+    "alto": 24,
+    "medio": 4,
+    "baixo": 22
   },
   "itens": [
     {
@@ -96,17 +96,6 @@
       ]
     },
     {
-      "titulo": "Colisão na BR-116 deixa um morto e três feridos em Santa Bárbara do Leste - Diário de Caratinga",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjBKbTgwWVRaX3ptSWVYeE9oa05HTXVTYThteFdmYkUtQ0VBWEN4cWxsM3hwdXd6QmllWWFORDhfZlVEdGZqZFR4bnh6QUJYWDlOTlVUUUNtTnJnTU1keXROVWdFR25iMlcwNE5YYnJFRnVGdzdHTmtCNWtZTWRkczF2M0tmc1RucjlUeGRacjVxSFliTEhHa29hMFpuZzQ?oc=5",
-      "fonte": "Diário de Caratinga",
-      "publicado_em": "2026-12-09T15:49:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente entre caminhão e dois carros deixa três pessoas feridas na BR-376, entre PR e SC - Litorânea",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcVhyeWZMTDhpb2lrYmZTQzdlNG9tSUhCV0pCZEp1el82X1MyWGhvajQ3MjdncVR3Z09WdUpHN2gyWHdCRUpBcGlJbHpFc0lUdmdCS2Vxa05GcnViWnp2M19sMjIzQ0c2dllzcUo3OUlOSG8wM2Z2a3FZSm5rUjBxZUswcE1IX0Y0eVZjaHo1bVo3LUJHRlhUbWVnSlBJTC1kbXZrcVNXWmdlVUR0bml3?oc=5",
       "fonte": "Litorânea",
@@ -115,6 +104,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carreta e caminhão provoca morte e interdição na BR-116 na Bahia - Aratu On",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSHc4OWNVVEJCM19fdmRMUVRlV0VMbWhwcHlKVmpQS1dRdjljQ2tVWExrZGhTRzdBemhBRHNPdWxUWmpPdmtVSi1TanQwTk1BN3JRWjBpYmVTem1BM3Zic3ZEVllQX0lUTGlUTGljQ21lUTZudklIY1RmSXJCTEcxVUxyNVNmNk84bi1VN1ZGemppeXFkN3B1YnAyOHVLVVVEUGFRZzMwSUc2WDhsOHBQNTZnMTlYLWR2WVBueDlmY2tBSFU?oc=5",
+      "fonte": "Aratu On",
+      "publicado_em": "2026-12-09T15:32:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -256,6 +256,17 @@
       "publicado_em": "2026-12-09T13:12:42-03:00",
       "resumo": "",
       "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Trecho da BR-277, no Litoral do Paraná, teve lentidão de quilômetros por causa de acidente - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTTdScUZabXRMNmJSOGtRRVd2MEJoRUgyVThRNVhROHNfbURvYmZuanJjWWlka3R2RG9vWjF0MEJiQzNocU9WN0c3aWtqUGxCNUpLdmllYXcyN3NTTWxxN3RIQXVEN0NianhpXzZDQmVIQ2hNYml2UWJaN2p0Sy1nZ2FwRG5HTF9uRUtPYVRmTkJYRkZpMFpCbVZVNXlONTlvTHRLMkUwdWgtZU9qZEtZc2VobG13NF9nSFdndjhhR0pKUUlSTGtvUDZsYnd3d9IB0wFBVV95cUxQSF9sdC1lZXo5MlhIVVZaUGZaWnMyTWlrQUxKVnVYNDZuVU5XX3pBU1NUWUVwZ0xjQmhfQXlWYW1DbFl3TVR4b29sTjl4WmdlZW1mNW4tNjVWa25vLTMzblVKcFB2VEJlb1oxejBOczF5Tjh2dEx4Vjk1c3pMMnN6ZnlJa1RPT3ZTcEVKSGV4dG04MDZFU1k5X2VtYjZuR2lPUWxyTUN0cGU3aVhEdkJsTGxPazZoclRHWXl5aFV2TEE0b1ktRGRlYk9QcnJZNkFUbWNV?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado_em": "2026-12-09T13:12:08-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
@@ -478,17 +489,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Trânsito de trecho da BR-277 entra em pare e siga no Paraná - Litorânea",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMnFpQm1Nblp5Z2p2QWE0aGptdWJjQS1ndnFvNEo1VFZkRzdfTHpYNzFFZU1YdHJLQ0VOOWZaYW83a183SlBtNWVnUERnM3BxUUozQjQ1V0g4Ql9zODhwbng1RGROR0x5eVBzUi16RUIxdUtGb2hvY3ZIcTJZeUdBMHM4ZHduTVQ1?oc=5",
-      "fonte": "Litorânea",
-      "publicado_em": "2026-12-09T10:07:04-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -743,6 +743,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Ônibus de viagem tomba na BR-376 e deixa 10 pessoas feridas em Ponta Grossa; oito pessoas saem ilesas - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5COE1mVFpYYkI4Zko3cE5zTTYzQmtSM0tzQTJXWGlIb1ZKV2hHVEVjWXp4emRXbTE3eFhCanZwZDREZDd5RWJWQUJpOXNVa3QyZldEcGNGM0lLM1VPNFV2OTA3c2drUjhDOGtxOWJiRFJXenoxZDhR0gF8QVVfeXFMT1hEOFFON3U0Wm0yQnpETW53Mll0aFR2MnhteUhNQUtCLU5vTlNLZndIbVJEc0xBTExUeUJFYjNaZmVqMDFjcUtDR3RJdkNCU2Rka3c4WmpFMVF5TnlvX2NCT2VOYVlHX0dCaTJFWDNFbkFmYTFRZUlwaEM5Yw?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-09T03:29:27-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
