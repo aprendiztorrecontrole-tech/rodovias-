@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-09T00:12:16.492461-03:00",
+  "atualizado_em": "2026-12-09T00:48:53.140784-03:00",
   "estatisticas": {
-    "critico": 13,
+    "critico": 14,
     "alto": 18,
-    "medio": 12,
-    "baixo": 19
+    "medio": 9,
+    "baixo": 21
   },
   "itens": [
     {
@@ -25,6 +25,29 @@
       "publicado_em": "2026-12-08T23:07:58-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Motoristas enfrentam 41 km de filas na BR-376 e BR-116 após vazamento de diesel; veja os pontos de lentidão - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRG82UE5kSGVPcWtya2JtNnN6WjRoOUFITV9KOV9BMFo4WWpvYUltNjJTYWY0V0dWWXR1ek9aQXAtRmNuUUVmcW1TMk9zQ0NMcW5weDBjeUZLcUtNblFUTUlxZ1hmM09INkktUGdJd2F5VzNyS2RoQ2x0cHNTanRTR3o1dGhfSDBsaGRKcGR3bnQ5dk1C0gGaAUFVX3lxTE1fMnh0enB3cWtMdk9Va3pUVXE1THdrbTdfajdobU92STJmM3cweTljUS0tZzg3U295M01BY3RlQ2Y1ZkJVME5feHZ2UzhXQnI3THlEV3dWRGtrOEZlcDRkaEdCdEpmRW1DQ2FGRXdfRFVqeXBGcE1kM1RTemc0VW0zQ0pCeXNrbVJFMy1ONkdOc2QxQjV6T3JSNVE?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-08T22:38:24-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376",
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Motociclista de 56 anos fica ferido em batida na PR-151 em Palmeira - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1pNb0pBZXJiZ0Rid29abG1lTmJmLUN3aV9Gc3RnT1J0UmxnaWxmQXBUQjVTWWt5NGhMOXduZ3cwWDdTbXM5YXpuUzUtN1NMTU44d2dzQ2dUTGRiX3NVLUdIMHRYWmptaGZ3ZE9zNHdEQlV5RXUwV2llUU56clplbEo1LTVSbEU4aFBsdGRIcHJfZy1xbDV4VnA0QkJOenRKRGNfR3h1R0JSMUHSAbMBQVVfeXFMT1hSYjdwNGFGeTRCekVVWXJwSGNDV2phX1hRc2RZY1o3d0kxMlRkN1dHYjJtcW1ZdHN6NDUtLUE5M1drX3hxX0NoNEtRVWVnOF90clFvOFFZc2JEelZockVVcDA0VXFTQk5DTkJNc0d1czlmSjBTdUlSRVVDUktyNDJsT29wWlJLTWFCWW5iRGtBOUN2M1ZCVF9yMDhjUzdTdmU0MHdfVHBCejU0OEIzZTJfWE0?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-08T21:58:27-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "PR-151"
       ]
@@ -140,6 +163,17 @@
       ]
     },
     {
+      "titulo": "Carro invade pista contrária e bate em caminhão parado na BR-277 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ1VoQ1NiSWFDYjdyWjNTVFZUVnpRRjRyMkhnQTFsaVJMTkRlWkpSNEhEeVFNQkVweXdmaElzeVhZd3M2Tk9BS2dOVDF1RHk2VTRwZTZjNGVLbHBJQVh6dnBZOUtxZWZoMkpDWHJNOWM0NW1qT1VER29jeEIzejlEU0M3LXNfTUI0RFFkWmtkbnVvQ1hfbFd0bUU5RkpweTh1?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-08T17:51:38-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motorista fica gravemente ferido após tombamento de bitrem na BR-277 em Morretes; outras seis pessoas ficaram feridas - Folha do Litoral News",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbnVSV1p6WHlhS2ZzcUxTeUxsQllDY3lYQlNmWExaV1c4Q1J6Ykxxd2ZaQVBJYmxmR2ZzZG9TSkdGNzAwdkZGZ1U1UHM1YWFKTzFfVTdIMjhBOTU3clRsXzFYOGpHcVJlM3ZpVlkzMXBWYjlCSzQ1RDZKREFCZDAycUtvZHlHU0RaVldveDdpWnVUMUJEdHhESTZITzBmNVhIblJXNE5MM0otUXVTMlRwYnNHNlR0MUtFbHJHSXNIRHNXbW94LUwyaXZobEdVV0hYUFlVRW1EaGh1VjZ3N0FhNk4wSnpIelI1bjZuejhGYlpKUWNZZGtoag?oc=5",
       "fonte": "Folha do Litoral News",
@@ -170,17 +204,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Fizemos a conta: quanto tempo a duplicação da BR-153 pode economizar? - Mais Goiás",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTkwtaEpyaDFQajFWTm5YWTJlQU10RWRKTi1zcHZlYnZNX2NqQ0Y1NktSRnlQbFNnYkVoLV9pdldyUFVBNHJIem8tWUQ3WllEX29ibHp0SzV6dzNGOG56UDZvQ01vQjlxeFRVZ3Jma3Mwb3Z4dDlPV0pSdVFzalRmSkUwVXJRN08wb2xUY0tIM1FXRFJNM2tIMUw3elZpeDZxNE1NaWd4ZEM0TkE?oc=5",
-      "fonte": "Mais Goiás",
-      "publicado_em": "2026-12-08T15:41:18-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -284,17 +307,6 @@
       ]
     },
     {
-      "titulo": "Via Dutra terá alterações no tráfego para obras de pavimentação até sábado; confira trechos e horários - Click Guarulhos",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOUtLVG1HRklETHB1SnBLUG54VU1mS2RLVFBCQWtQb0ZTc0pESHRZVmt5NFBkelBmY3JnX2RneTkwTW5FV1BOb1dzMXVaSUUyV2Y5THUtSTI0ZXhKQkVkcXYzSlVWMG9pSnRPQUJ4bmpjbjdWbEFGQ1BYRmxIR0plSnRBZkpWcUNubmJXemZ5T1NoenVkb19GTng1SndPWEltU1VpYnNwVHYxTTZiM3QySGRmSWpXbjFKT0pSMlF4ZzlDMmlNNUdlbm05bW5fTVJTbUZpSHRUckpsek1YVGtSSg?oc=5",
-      "fonte": "Click Guarulhos",
-      "publicado_em": "2026-12-08T12:50:05-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Mulher fica ferida após queda de motocicleta na PR-151 em Castro - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWW9IalFXVGUzRHdzQVVHTVE0amZ6a29aRWlHeW1CVHltZF85QTdjX0txRlMzVWNtYWxaSElkUjRTSE1wdm9Dc2JwbXlIVkFMOXJQbVpTTHhMUzdJckhUY3pUVGp2R0xSeWlISnQ2bFhyUFQzcnplTnJ4NVpTMDBYWUJWTUtIamVuNktRT29sV0EwLWF2?oc=5",
       "fonte": "BNT - Boca no Trombone",
@@ -336,17 +348,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Caminhão tomba na BR-101 e provoca lentidão no Cabo de Santo Agostinho - Portal Fala News",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWmhoQVV6TGE1dmR2N3l3UU55Mml0SlFsZ3hGMFE5emhtVGVtcmpWQm40RGJJcmhfeGoyLVlsWjVmUWNwU0MyOE5VRmFSYUtBTVl6bkY3NmlkWS1HUVJwTGFBZUdOZG02aHVoTFBoZUlIOENJOC1UNDI0MEE0ZXhaeGoxWE11bG5xdmcw?oc=5",
-      "fonte": "Portal Fala News",
-      "publicado_em": "2026-12-08T12:12:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -563,23 +564,24 @@
       ]
     },
     {
+      "titulo": "Concessões da BR-116 e BR-282 têm leilões previstos para 2027 - SCC10",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXNqWWFaYXNlUGR4WTZsbjNfYllvQzduMFA5TjQ4eWpubVRQb1VJWUQwTzBBRTZ3R0h4SjBzTXJleVRDWnRlSkxTZ2xoM0w0UDd4NFIwdTFVYy1xM1BFakRSMm40UDZfT2c3RmVXNEVFUnBtTUFWRUNTSl9CZWg0akZnWGZsbV9kRVFYTVFRdkdpbFBzQ2x1MWdR?oc=5",
+      "fonte": "SCC10",
+      "publicado_em": "2026-12-08T08:59:38-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116",
+        "BR-282"
+      ]
+    },
+    {
       "titulo": "Morre jovem que se envolveu em acindente de moto na BR-116, em Caratinga - Diário de Caratinga",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdU9JYkx3a0RhSVQ2TlNfM0VUT1VOYVkxdHoxaldMQkFKdDI0b3cxOU1FSUd4VVVxNlN1M25CX2wwbjJ0c1dnQnBTVl8tRW4xblUzRlVhTTZXNjVoYXFRdGZaVFlEWlRmRS1TYWhZR0RYRVdpYXBvWWM2RWtaZ3ZPQkNaWkE0dEVNMy1JYVI3RGNuN1QzbmlWc2RsY3ppd2lQNF93Y0Q0RjRYTUdxOXdtdmcyZw?oc=5",
       "fonte": "Diário de Caratinga",
       "publicado_em": "2026-12-08T08:54:00-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Obras na Via Dutra seguem até sábado (12) e podem provocar alterações no trânsito - AgoraVale",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONm1ZOXh3UG1Gb2xTRXpVcDg0OUIxTE5TVmNCYkl1eFQ4RGZLTUpyMmdnVVg2NUgySVRRR2dvNlpVUEs4LWxLeklGbHp4R1YzSnRoRlVHck9IWjlEbnp5Q0dxR05NRDBRNkxGalBSQmpZZGhjcG4tU1U5OWoyM3RSckZ6M1NGTTJxdnRXWFRUYTNKSkEzeVhwQVhyTkhlcGVSOWsyX0ltY2dzZzdjMXpoRzJ1UTBOV2VFamRrYXpmSQ?oc=5",
-      "fonte": "AgoraVale",
-      "publicado_em": "2026-12-08T08:49:12-03:00",
-      "resumo": "",
-      "severidade": "medio",
       "eixos": [
         "BR-116"
       ]
@@ -673,6 +675,17 @@
       ]
     },
     {
+      "titulo": "Bispo de Leopoldina se fere na BR-116, em Miradouro (MG) - folhadepatrocinio.com",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxa3I0UXFIUDVjNkZqTXdLZ2RxaWNrUmNSZ09SU3c4Zkg2akd0dThyY25Za3E2dk9tTm5jQzczZ0FCM2J4WnRuNUxpcEJmbExmWEl6NG1ZMTZBRXNoV3dyc29WaV9iV1dmYnJ3RnBQNFF2VXRY?oc=5",
+      "fonte": "folhadepatrocinio.com",
+      "publicado_em": "2026-12-08T06:20:20-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Motorista morre após colisão entre caminhão e carreta na SP-330 - São Carlos Agora",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZFlGQllTSGw1OWVpcU4tcFNSa21abHdBVWZZcFZGSmRRaEI3T2h0VWhtVVVhYk9aSWpaZU01TVMyQndCLVgwZDFTVnhqeU1qazVkRk5JZ1BnN2tEdTN3VHlCajhpaUNuVEpodHM0c2hab2FwOUU4enpGdEExTW9LUjhHejNuWnFtVGxHN09SVy1NeHhabHl2eFRjMnM4OXBKdnI4Qm8zM1RCX1NNMEp4YWxGVTQ4dzFNMDJkcQ?oc=5",
       "fonte": "São Carlos Agora",
@@ -681,17 +694,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Vídeo! Prisão e apreensão de drogas: homens são flagrados com 320 kg de maconha após perseguição na BR-376 - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2dRdWtGLW5vMXRfOUg2S09KLTBWYTMyaTUtdXd5akdQc1pLaERXU3RRa2M5LVNGNklfLUowYXB2TV9sM0Q2RjJUSFRPeEllNzdpRHhNdldUSEsyVzhVbElBd3p3SkFUQnp1VVVfTFNBMW9QVnZBVGRRSzZ6RnVNX2NwbzBJTURMQnfSAY8BQVVfeXFMTVcxbjk2bVNfYjF4YWJlbnhic1lBX25HMDlqX3Bwc0lVVW92U0s1UW44by1rYWRUQUZKUFA0V0VIRk9NMU1qNGVrWmRjaHZKdHhMVHExeU53R3h1N1FUaUI5NFVPa2tERDgzdzdDVXRHRlBJSUNMU0ktM3kzTDFQVHhTSTFEYW1DT2JRZDF6YTA?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-08T00:45:47-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
