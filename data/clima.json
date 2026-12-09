@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T15:19:19.333459-03:00",
+  "atualizado_em": "2026-12-09T15:27:09.782711-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -233,24 +233,6 @@
       "prob_chuva": 98,
       "chuva_prevista_mm": 6.1,
       "vento_max": 10.8,
-      "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
-    },
-    {
-      "cidade": "Piracicaba",
-      "uf": "SP",
-      "temp": 22.8,
-      "sensacao": 26.4,
-      "umidade": 99,
-      "chuva_mm": 0.35,
-      "vento_kmh": 10.7,
-      "codigo": 95,
-      "condicao": "Tempestade",
-      "icone": "⛈️",
-      "max": 29.9,
-      "min": 19.9,
-      "prob_chuva": 94,
-      "chuva_prevista_mm": 9.7,
-      "vento_max": 14.9,
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
     },
     {
