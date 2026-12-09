@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-09T13:46:19.725207-03:00",
+  "atualizado_em": "2026-12-09T13:59:28.894435-03:00",
   "estatisticas": {
     "critico": 25,
-    "alto": 25,
+    "alto": 23,
     "medio": 5,
-    "baixo": 22
+    "baixo": 23
   },
   "itens": [
+    {
+      "titulo": "Engavetamento entre quatro carretas deixa uma pessoa morta na Fernão Dias, em Extrema, MG - G1",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOamJlSDQ1TXBSMmRpd1FZU05YdXZiblNzQnNBTHpMaUpHajRRSS0zYU5uOWR5NmtTV2wzaHdyRVBZWWJHYzV6WUFrLUVHWEJNeC11QlJEbGVzME1yOXpNbmFsZ01vMEVNTDlZRk5PczZDSjlFRGlERWJyMUdsX3lMN1dSVVUtR1NuRE5HbHM3M1NHQ2lQS3pKVFd1WEFKOVdBbTM4Q0hURklPVUt2S09pTHl5djBtRS1SbHBRWDdjcDZIRG83YjBmMTRycEg1Zk9HWWF2ZmVsdS1la1FUalpxRTZ1NNIB8gFBVV95cUxNd3hMYmZ5ZHdGQ0ZXb243bEM4eTNRUjJmZGdxQVp2V0NxaVdTVWNDS1ZjNUdmd2hSeDY2ZjFsdGpGb3VvODRjbllPbWpVSjlEcmZPYXBoVmtwVGRNRHV1SDYwT2M4YUxiNEJLYUdxay1BUmFpZzhrNlR2QU94eXZrRTdVZzdjUm00ckpkb0xjdTBDdTQzLWhFTUpYc05ISUNqWTNFZWUtUFFZUW1wdWl2OC1UNkRkMFV2QnNWVF9MSEgtYVU2Y0p0a2tyR3E1akxRR213V2NEVE1oaXRRbUtaa1FLb3dyRURaRkp2czlZSHJodw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-09T13:43:33-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "BR-277 terá novos trechos de terceira faixa liberados entre Curitiba e São José dos Pinhais - Portal Nosso Dia",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVDluQWRlcEVScXh5SEVDb1NmbUI3MGxaOEtmMFZQQi1pWG43Y3dOV3lwdW0zNHlieFMtR1BOSEswYlkzcEJyOUlsd2dvcTN0Zi11MERZOFR2SlNETzh2Ung4b3d5LW1qUjNtUktBQ0NOR05YVno0SjlOWElEQzhtN05KbVhSSG1lRTZZdnRhUms4UjRid19vVG5Jc0ZPaE92c0NQRktpWl9SazV1ajBWQXJmR3VxWlE?oc=5",
@@ -129,17 +140,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento deixa feridos e causa bloqueio da BR-376, sentido Santa Catarina - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSTR4cmY2a1pWTU5pSUZuYU9UV1I3ZlZQZEd3aHJHVHllc3RZMzk2eTJwTEkwSXo2dXE2NERpc0dERFRrNWNKUU1nMzJSRnoyT2xWUkpfQ2xCOTd1RmN6bWdyazhLVDBaVTNKbEJydTRaWENSX1JteEtkejM2MW5kUnVxaVhzNWRDS1ZzZG9OY2Q4SldvNmFuWWxyYndieEwtUDYyWk9yb0QtLUFlTlh0bnpIX2w?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-12-09T12:07:40-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Acidente com caminhão e van na BR-376 deixa feridos em Guaratuba - Band",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUzA3RzJMRlk1TFVPQ01SSkwzOTY4Q3RPTjFjWE9LczRYYzZ4cl9KSDY4UnVKaVZhZDQ0a3F6c0xEU1dwWi16RWM2M2NaNzRsYk5mQm1jc0x1eTdiOGZnLVVoczY3UDNwVXQ4cHZLZ1FobTZzMFRaUG1JUm80bmdlVkNiSEpjbzFSRHRNNzRtZnVRa2sxMDVDMk9EZ19ldkh3alE?oc=5",
       "fonte": "Band",
@@ -159,6 +159,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "PRF atende acidente com morte na BR-376, em Ortigueira - Portal Cantagalo",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNam9VbndoM1I5bnhIYkZQYURiejlrNmowd2dXZk5qVWVpemNLRzFNUWg1RjN3Z09xV3BuMkM1UkE5TmhHelZTb3VEV2lkbHFqaVk2Z0cwY3lqLXZMc0pjWWtxRGFuYWdEZl9nWThYeGdFNjB5RUVCbWlhV0REUE1ISnlKbmctV0k0ZXZ5cEFsbHVnY05XNXhz?oc=5",
+      "fonte": "Portal Cantagalo",
+      "publicado_em": "2026-12-09T11:47:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -225,17 +236,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Caminhoneiro que morreu na BR-376, em Ortigueira, é identificado - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaTdQUWR3U1ZFeklmN0pXSG5MWkRzeVNZb0djZGl5RjZmWkdGNWlxRW1IYkZFaVVLdHNpVENlQTJsMWdKcGxQaEctUnlVclNES2J0ZGJ1aWt2LXRldmFWOFU1Rk16NXV5VnMySWtnWHpfMkxoYlExYmhNdHZnYXRtM3JDWTVPa3JaenpTRTNtcHB2Q19rWnpWamhTNlBubUY5TTBRLdIBrAFBVV95cUxPTVZVVlpyQ3VPZ2kyUmtMTzhPcXNyblQyOFE0c0FNX2tGb0Y4N3c3THNlUGZBSmVsYzhVTjZUSmZ5MWdZbnhOWV8tYmZEQkx5YTNKNEpTZU1IV1E2cHpBb0laMWJ4cmtZRzBWUFQxSFJZX0h0QlcwYm5PNEhILVNfOW5DRFVtQlB6YkpvbDJJd3Q3RWhtdjBabGgta1R6M2lIVG9YcFdpd292MXFD?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-09T10:57:55-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -842,17 +842,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "BR-376 terá bloqueios temporários em Guaratuba e Tijucas do Sul nos dias 9 e 10 - Litorânea",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZHdIbGRnbWtfQUZDdGJNX1djOGhXdUlOUlYzeFV1NUp1Vk5pUE5iYW5FVnFCQ0dZWEZWZVAwUUFqdWRKbENIdjR0VnA5ZXZBQUNJRkdzSms1enhfRFVJdEFxRkpTN3A5WEFBWDBIby03d19GWTJpSWJKbDZNRWNYcnBlWEY2VHhfeDQ2MnVuTkdnUW5JY3pwVzAzUFJQWmRnUmgw?oc=5",
-      "fonte": "Litorânea",
-      "publicado_em": "2026-12-08T13:50:09-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
