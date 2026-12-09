@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T14:07:48.820526-03:00",
+  "atualizado_em": "2026-12-09T14:10:34.593433-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -53,6 +53,24 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 24.1,
       "vento_max": 14.4,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Balsa Nova",
+      "uf": "PR",
+      "temp": 20.7,
+      "sensacao": 21.7,
+      "umidade": 90,
+      "chuva_mm": 0.18,
+      "vento_kmh": 15.9,
+      "codigo": 53,
+      "condicao": "Chuvisco",
+      "icone": "🌦️",
+      "max": 22.6,
+      "min": 16.7,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 16.2,
+      "vento_max": 20.9,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
@@ -269,24 +287,6 @@
       "prob_chuva": 88,
       "chuva_prevista_mm": 4.1,
       "vento_max": 25.3,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Cubatão",
-      "uf": "SP",
-      "temp": 26.4,
-      "sensacao": 30.8,
-      "umidade": 77,
-      "chuva_mm": 0.03,
-      "vento_kmh": 2.8,
-      "codigo": 51,
-      "condicao": "Chuvisco fraco",
-      "icone": "🌦️",
-      "max": 27.0,
-      "min": 21.1,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 3.5,
-      "vento_max": 7.5,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
