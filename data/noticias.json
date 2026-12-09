@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-09T01:42:04.373654-03:00",
+  "atualizado_em": "2026-12-09T01:48:51.191078-03:00",
   "estatisticas": {
     "critico": 14,
-    "alto": 18,
+    "alto": 17,
     "medio": 9,
-    "baixo": 20
+    "baixo": 21
   },
   "itens": [
     {
@@ -193,17 +193,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Mulher fica ferida em colisão traseira na BR-376 em Ivinhema - Jornal da Nova",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjczcDVuOHhDdjVqTDFYbjg4RTF5anh3Z2R5b2FhYjlkWTVlN0hLX0htVEtNRm5qUXh4aVp3Ml9fdUE5cXpLQW1nMlZPNUJzTE9wSTI1bHpiY0tSbFNjMHhtUjZKdUc0b1MyeVFVT2t1N1RTZXRtWERlb3VTb3N0SzNRNUg1UGM1RmpoTW8wNTh0V1ZSUFA0aFJzMkl0VVlCTUtXdQ?oc=5",
-      "fonte": "Jornal da Nova",
-      "publicado_em": "2026-12-08T16:00:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -447,6 +436,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Jovem fica ferido após queda de moto na BR-376 - Portal da Cidade - Loanda / PR",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc1h5UlNiM3F1TlM2QlJWLWxSOUVud2hEZUIxUG0yX0h6SHRTOFpRYUVMNmwzaTFYazh6OWk2Ri1nem5rVlJ3X1c2ZjNwZUN0Y0p1bWVwdHlVT2F3MVZuOVRSbFl1TVZiVVU2c0pqMHVOWGJFNXNqZW5PTV9vc3ZpVUp1cnBzQnBvUW9IeGdOcVpySTZTQ2VMLXVuMV9rTUJaR0tCeGZ2WW1BOUlIVWdXQnE1a3VFZw?oc=5",
+      "fonte": "Portal da Cidade - Loanda / PR",
+      "publicado_em": "2026-12-08T10:00:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
