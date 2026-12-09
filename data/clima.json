@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T05:31:27.916421-03:00",
+  "atualizado_em": "2026-12-09T05:38:59.903295-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -89,6 +89,24 @@
       "prob_chuva": 92,
       "chuva_prevista_mm": 17.7,
       "vento_max": 17.9,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Campo Largo",
+      "uf": "PR",
+      "temp": 17.7,
+      "sensacao": 18.3,
+      "umidade": 94,
+      "chuva_mm": 0.03,
+      "vento_kmh": 11.3,
+      "codigo": 51,
+      "condicao": "Chuvisco fraco",
+      "icone": "🌦️",
+      "max": 22.3,
+      "min": 17.2,
+      "prob_chuva": 95,
+      "chuva_prevista_mm": 17.7,
+      "vento_max": 14.8,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
@@ -359,24 +377,6 @@
       "prob_chuva": 93,
       "chuva_prevista_mm": 31.9,
       "vento_max": 16.6,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Itajaí",
-      "uf": "SC",
-      "temp": 22.1,
-      "sensacao": 25.1,
-      "umidade": 92,
-      "chuva_mm": 0.1,
-      "vento_kmh": 8.6,
-      "codigo": 51,
-      "condicao": "Chuvisco fraco",
-      "icone": "🌦️",
-      "max": 23.8,
-      "min": 21.8,
-      "prob_chuva": 97,
-      "chuva_prevista_mm": 18.0,
-      "vento_max": 18.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
