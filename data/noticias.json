@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-09T18:59:14.489581-03:00",
+  "atualizado_em": "2026-12-09T19:47:17.093613-03:00",
   "estatisticas": {
     "critico": 22,
-    "alto": 26,
-    "medio": 4,
+    "alto": 25,
+    "medio": 5,
     "baixo": 22
   },
   "itens": [
@@ -107,17 +107,6 @@
       ]
     },
     {
-      "titulo": "Colisão na BR-116 deixa um morto e três feridos em Santa Bárbara do Leste - Diário de Caratinga",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjBKbTgwWVRaX3ptSWVYeE9oa05HTXVTYThteFdmYkUtQ0VBWEN4cWxsM3hwdXd6QmllWWFORDhfZlVEdGZqZFR4bnh6QUJYWDlOTlVUUUNtTnJnTU1keXROVWdFR25iMlcwNE5YYnJFRnVGdzdHTmtCNWtZTWRkczF2M0tmc1RucjlUeGRacjVxSFliTEhHa29hMFpuZzQ?oc=5",
-      "fonte": "Diário de Caratinga",
-      "publicado_em": "2026-12-09T15:49:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente entre caminhão e dois carros deixa três pessoas feridas na BR-376, entre PR e SC - Litorânea",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcVhyeWZMTDhpb2lrYmZTQzdlNG9tSUhCV0pCZEp1el82X1MyWGhvajQ3MjdncVR3Z09WdUpHN2gyWHdCRUpBcGlJbHpFc0lUdmdCS2Vxa05GcnViWnp2M19sMjIzQ0c2dllzcUo3OUlOSG8wM2Z2a3FZSm5rUjBxZUswcE1IX0Y0eVZjaHo1bVo3LUJHRlhUbWVnSlBJTC1kbXZrcVNXWmdlVUR0bml3?oc=5",
       "fonte": "Litorânea",
@@ -126,6 +115,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carreta e caminhão provoca morte e interdição na BR-116 na Bahia - Aratu On",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSHc4OWNVVEJCM19fdmRMUVRlV0VMbWhwcHlKVmpQS1dRdjljQ2tVWExrZGhTRzdBemhBRHNPdWxUWmpPdmtVSi1TanQwTk1BN3JRWjBpYmVTem1BM3Zic3ZEVllQX0lUTGlUTGljQ21lUTZudklIY1RmSXJCTEcxVUxyNVNmNk84bi1VN1ZGemppeXFkN3B1YnAyOHVLVVVEUGFRZzMwSUc2WDhsOHBQNTZnMTlYLWR2WVBueDlmY2tBSFU?oc=5",
+      "fonte": "Aratu On",
+      "publicado_em": "2026-12-09T15:32:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -514,6 +514,17 @@
       ]
     },
     {
+      "titulo": "Trânsito de trecho da BR-277 entra em pare e siga no Paraná - Litorânea",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMnFpQm1Nblp5Z2p2QWE0aGptdWJjQS1ndnFvNEo1VFZkRzdfTHpYNzFFZU1YdHJLQ0VOOWZaYW83a183SlBtNWVnUERnM3BxUUozQjQ1V0g4Ql9zODhwbng1RGROR0x5eVBzUi16RUIxdUtGb2hvY3ZIcTJZeUdBMHM4ZHduTVQ1?oc=5",
+      "fonte": "Litorânea",
+      "publicado_em": "2026-12-09T10:07:04-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motociclista fica ferido após batida na PR-151 em Palmeira; outro motorista não parou - Gazeta de Palmeira",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON1FncVNaa25qc3ZlNE1fejdYZzlmQnozZkpXMi1oZUlYUGRHRVozVGhxV09EbTF2MzQwSE4wbW9VYjhqY1hWVEJzWG5DRExIYWV4R2hzZm8xZDNWa2tnUHl4cnNnM1VhTUJrMEszT01ncUpZLW9wODlKR0JQcFk5ZnRnTmlXVTlNOUZHdGY5T0ZIazl5dTJTU1c5ZlNDcFJUa19ocklYZmlsNzNSVjZCSDMxdDFWdGMzOHNrSGo3d0g5R2gtbjV0VTZn?oc=5",
       "fonte": "Gazeta de Palmeira",
@@ -807,17 +818,6 @@
       "publicado_em": "2026-12-08T21:42:10-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Motociclista fica ferido em acidente na PR-151 em Palmeira; motorista não para - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcGZEbnI1TE0wblozWXpkejFGcFhKaWczdE9xeHRGa2VEeTh2TWlQRlNqMndMZWdiOUltdHQ1R0l5N0Z1SEhReUxwUVVfcFVKWlQtTzRVancycWxlYUtwTE1jU1VXLUpfRDNvOURBSmdqQVRzUzNrbWNjcjZhS3RRTGFHbEJpTmlTV3BFUF9sSm0wMDdDRWVnM3laWTlqUDZqVF9fRWd3?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-08T19:38:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "PR-151"
       ]
