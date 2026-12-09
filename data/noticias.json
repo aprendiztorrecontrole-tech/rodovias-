@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-09T09:50:42.183453-03:00",
+  "atualizado_em": "2026-12-09T10:04:30.952093-03:00",
   "estatisticas": {
     "critico": 17,
-    "alto": 19,
-    "medio": 8,
+    "alto": 18,
+    "medio": 7,
     "baixo": 16
   },
   "itens": [
+    {
+      "titulo": "Acidente entre dois carros deixa uma pessoa morta na BR-277, em Candói - RRMAIS",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM1FPbVhYWDdRdXE4QjNVSm1wUUhHS2hqZnBaNDlEdjVYLXlvX3NrUmpfRHZVLVBhNEhndnJaMHMtMVAza1JkdlhJMmtwWHRBdXhpN0wybU9YVkpDNG5wUUJDWmdaSmYzNWI2Q2JVeDI5VEpmWXlySVlMRUJxTE9nLXJoTUJNU2pxem8xRGFxSV8ydFVfZ2FxQVVRc0xjeF91eWhzRG9pYnFtZ2dfS2hfZTVVYi1rZHhZVGJYMlBB?oc=5",
+      "fonte": "RRMAIS",
+      "publicado_em": "2026-12-09T09:59:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente entre caminhões causa congestionamento na Via Dutra em São José dos Campos - MEON",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONVhOWlBvbnNDWFdQVDlud2FCaDExdjJSWnpyNEVXLW1abERUV0FIMThJRWc3T1NsUTRWX0xzVTlPZFBTYVB2c2I2YUR5TFRfTVpqcmRGVlg3RnJMbWxJX3RZN1FwSE94c2JfczdJdktRc0pqaXl0QVlXUWo1andMc1dFVGJHaXNWMndNNy1fd1VyckZNbVlvMmhsazVnSzhvSEtyalBhTlZ0cW1Ua281QlpNNzVRdGxGNkk0NTF5Z2toamhCdXQwcTg4RXI3WkF2NzJoMk9DYjFiUXcyS3ZnME0zbDJ0ZGVMSHNTekNtajI?oc=5",
+      "fonte": "MEON",
+      "publicado_em": "2026-12-09T09:52:11-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Motorista de uma das carretas morre em acidente na BR-381, em Extrema - Jornal + Bragança",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaFNqNE0yallFdkJLMmlvbTIwUGZ0U3loS2dGSjhmcVlGdWF4N3k1WG5kOTdvdEh3a05HQXQySjE4V2NRSlhjX3FrVVB3S3pLazdIWTlPUzMzNTZvbThNZTFrY0lLSGFaaTFyV3IyMmlWUHNJRE9PSGo1WUpGUHJDZFhCb19ldGVMclBfQm1Lcks4TWZHSHpvRDZjbUxrYm1hQjVLRVJQdEpJQUYyU3JWU0ZtS3M?oc=5",
@@ -30,34 +52,12 @@
       ]
     },
     {
-      "titulo": "Batida entre BMW e Ford Ka mata motorista na BR-277 no Paraná - TNOnline - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZEhPMEo4OWpzdUNobERNeXMweUktclBlQmFSdWJqVjVsQUhGVDVWcXNoMkMyLUtjdUZJbHRjT2N4R2ROSlJtSlR0Y204WVU2dW5MSXU0anFlbHpTT2ViY0lTZ2I3SWVrSFlyM3pQekN4aUZnRWRTdlJFWjl5c21OVHFjMU1HRzFORkZ5amFSMGg3MXJvWl82RS1vdG1Pa1BybFFMeHNsUDZGWlVLTFpyWGJ2QdIBvgFBVV95cUxOUVVVN19xblZnZjhKMmxJeVRzYkhZbEV0d0hWa3RyaHJqeTZZNjVZR0NGRl9kZ0RyZ0JLSGR1UzNfX3Fqa2tESUROTWVuMFl5WFJTMVlZOGJKQ2R4b19qTWZNUmozb0tfTlhXdmZLMzlxOGRmS2ljTlZQRGdGemZvTnZEUHdKSkptNUF5NEdhM3AzUDMtT2xZTEIzalZlenU3ejI2Q3BNSDQ4ckt3aFNfOHpMWkJKb0NUdnFOaFFB?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-09T09:32:18-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente entre BMW e Ford Ka deixa um morto na BR-277, em Candói - Grupo RBJ de Comunicação",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWlV1bnNYaTQ3WXVzOEdzcGplUC1lSW5vVkpSbUhTTU55WEdhTU1ENm5XU3FNMDNRNzRnVHVvcDRhRjVjR3EzQ2tjV21OSkgwNWJFcmExMWN2bzR6d3NFMmxBUjR3Z2dzOTdoakI5ZWpPZUhwdklSb1FjdHo0ZDExUF9oT2p5R2ZrU1VR?oc=5",
       "fonte": "Grupo RBJ de Comunicação",
       "publicado_em": "2026-12-09T09:30:02-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Colisão na BR-277 em Candói mata motorista e deixa passageira ferida - Preto no Branco",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONGVOT1hnRDhEYUNWdUF5SE5abFlRTUZpWG9vNW1pZlpjUW5pVjRvX0o1ZlU5ejdxV3YybTZpcjhQTGNweENodEJjcEdoblQteU5UTnpwYzF2SURmX0xqM0x3ZnhueG5qUk9FWV9vNE5jQUtsSy1rSTl4cFJodFlUa0ozSXdTZ2FDOEFGWnR6OFlrcFdoZzFtM09oZmszbTdTcjJLSmpHVEhrOHJKVGpoWQ?oc=5",
-      "fonte": "Preto no Branco",
-      "publicado_em": "2026-12-09T09:24:42-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
@@ -140,6 +140,17 @@
       ]
     },
     {
+      "titulo": "Acidente na BR-277 deixa três pessoas feridas em São José dos Pinhais nesta terça-feira (08) - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa1hJRnQ5Q0xKSVBIbTN4NTV3cHRjOVlxYkc2eEh3dGJaOFFJQm9ETVdwRmliaDBnYzJ4Xy1qbWRWRnlmdnNLZ0thWXBZaHp2ekFTdGtYYlVtUU93aTJVUEtkRmpMTmpTTWF5RTRSVUxzZWxlaVNGVmtRZ1JFcEFqQmpnTTlUMWUtTmRPSnlpV2pCWURYZlE3eDhGVy1sSkwxTndrNDRiTzV5T0RmR2pQMWV4QmdBNHNxZlBfcEo1OHo1WGYzWmc?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-09T08:38:55-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Grave acidente na BR-376 em Ortigueira resulta na morte de motorista de caminhão - Paraná Urgente",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnJDNnY1WWxpamdtZ0pWWDRfYlFMMm1KUjVvX0tscUpGbDN2YUd0VnhfSkJlRG8xeWo4aGZmV2pZa1ZydWpXM1JrSGtKNlBVdk0xR0lGU25KbEliRG41bXcxTURQS3VWenJYdnpoLUJFZXR5Ny0xWnRGTTE1R2p4d1RjSDRaRTJvVWNVOFVWNlo2X2kyaFFuTlpEbUpKNmVhMjBKbVFwSWNoSHYtZ05ibG9QRmlkS29qZk1LVkJn?oc=5",
       "fonte": "Paraná Urgente",
@@ -159,28 +170,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376",
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Grave acidente com caminhão mobiliza equipes de resgate na BR-376 - Diário dos Campos",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaGROQm1yMlBXdzdnVTM4bDZBRG5Jamh0RmwxcVhQaVNDYUNaTUh5ajk2VlFNNkdHU2l4bjByZWs4eFE2eHBlNzNzTkJFZWFiZzdSTHhUTzF0S25WLWd4NW44M2h0YkpVdWsyTjJ3WHkxY1JpdmtOT2hORlA2a2xVUWNXWDZKV0VpN0FFT1pLVFJNOEFybUhpZkYyMTNSX2lFekMw0gGjAUFVX3lxTE5oZE5CbXIyUFd3N2dVMzhsNkFEbklqaHRGbDFxWFBpU0NhQ1pNSHlqOTZWUU02R0dTaXhuMHJlazh4UTZ4cGU3M3NOQkVlYWJnN1JMeFRPMXRLblYtZ3g1bjgzaHRiSlV1azJOMndYeTFjUml2a05PaE5GUDZrbFVRY1dYNkpXRWk3QUVPWktUUk04QXJtSGlmRjIxM1JfaUV6QzA?oc=5",
-      "fonte": "Diário dos Campos",
-      "publicado_em": "2026-12-09T08:23:46-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Trânsito de trecho da BR-277 entra em pare e siga no Paraná; veja local e programação - G1",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcEd6UV9WRzRXdy05Z0JYWVlBVzdoRjlmUWc0aTBZT3pQVVM1ajMzcHFRLTBIRGhqODUwMXhGRG82bnBQQktwZVJSZEJDb0d5NUt3LVhZNUFiYkNVOVM4WEl4MUZzYUdNWElQYUV4UzlOQkRrQnlwN29RR0N3U0dIeFI1U3UzUTF3UTUyUkZnM3FyZnRhdXkxMFpXV0FsenpwcU9fWE9CM3llSVBEaGNVcGJOOEFLb3M5dFJTS1hVVG9kdHN1ZWdndkZmZ2ZONEFmN3doR2NsM3V5d2ZJbnpmdWZJanU2d2fSAfYBQVVfeXFMUGRHY21DYW1zT3NTN0dWaVdaOXM0a1JfaFltcDBpM21OWC1RWm1fd2sxMkpFbi1ydUhFT2FETEVqclRzNWFyT1hrVVFocjFIRHU4YmZQTG51Uk80UV9OR0NYWEpGemIyM3hrR21qakhxdkM5NmNQQS1OS29EbU1qR0tRelJfOW1TOXBjbkNuejFaRldOQnA5VVY3azdSd2poNnVpaVBMcnJZNjBTOFQ2bnNSXzZ4Z21SSlZMeUpjbG4temJSTXNvMUJrQWx4OTZMRkJYcExfTmdfNWEtMVd3cF9hV2RuM1FCemFORThyVm55YVFVbnlR?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-09T08:21:02-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
         "BR-277"
       ]
     },
@@ -218,17 +207,6 @@
       ]
     },
     {
-      "titulo": "OVALE: Colisão entre dois caminhões bloqueia trecho na Via Dutra em SJC - sampi.net.br",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUk5zR3lhTk9xLWlmNHhVaGtvT1prSXBtdElRVS03SXdMdENFbW9Iak1rUktvMmlZU3BiUU16MGRHaldLcjlQZGNiWXhmTDJMTkxpU2xyVEdiWktSZDc3bXFIUkRiZnFfdDdsUks1UUxkaUdMYTdEMXBMSHJ4QnpuX2NTRmNFMXVucjBVS0RaS1Q0clF4WmJMeWI2bURMNGJHaFJCZTdFWmxDaTIyLTVzVUI2ZlR6WXh4NUJYVlZsZUg1TjJnaDdZTWhmbGU?oc=5",
-      "fonte": "sampi.net.br",
-      "publicado_em": "2026-12-09T07:01:55-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Obras na BR-376 no Paraná: 56 pontos de rodovias têm recuperação de pavimento nesta semana, com interdições temporárias - Folha de Curitiba",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KaU01dVZfVk13TnpKZ1JydkhaVk0wdEg5YzBWd0hfdnI2MlFKd05CeHBHLWdYU2J5U2ptbjJvbU1ITnFsd1RZWDRod3hjMEtVS0hlWmxpcFNCTkVUY3JOd3lFOTYzeHNsUWtvWlVWdmRwV2k4SHpyYWZITXp1QQ?oc=5",
       "fonte": "Folha de Curitiba",
@@ -259,6 +237,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Motorista morre após Ford Ka invadir contramão e bater contra BMW na BR-277 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONzljY0pLTEhXMEI2cjNjaS1UM19IY01sMXhBUmQwbnpLVW83TXNzNW1sSHRwMEhnTV9VaUtkRTVzT21ad0RfNnRKVWdIUkR1NmhZdTFQdG1CekZOT042dVdDYUtocXpKNGJiUWZVdGMtTFdnMVRpNlhHV3RaLXZGbUtsOEJJaDk2T250UHlkMFRVRXRPY285am5rSC0zUUpqTVhMYzJYU3JxeHdIWEFB?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-09T06:28:22-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -405,6 +394,17 @@
       ]
     },
     {
+      "titulo": "Carro invade pista contrária e bate em caminhão parado na BR-277 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuRHdwMUNzRUt2Z3czelE0MS12TmppLXp3bEJiZFR5YU5PbHlDNGd3WF81a21vQm0xTGNHWlJ2Zl93eFBHamtYb1NHMA?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-08T17:51:38-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motorista fica gravemente ferido após tombamento de bitrem na BR-277 em Morretes; outras seis pessoas ficaram feridas - Folha do Litoral News",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbnVSV1p6WHlhS2ZzcUxTeUxsQllDY3lYQlNmWExaV1c4Q1J6Ykxxd2ZaQVBJYmxmR2ZzZG9TSkdGNzAwdkZGZ1U1UHM1YWFKTzFfVTdIMjhBOTU3clRsXzFYOGpHcVJlM3ZpVlkzMXBWYjlCSzQ1RDZKREFCZDAycUtvZHlHU0RaVldveDdpWnVUMUJEdHhESTZITzBmNVhIblJXNE5MM0otUXVTMlRwYnNHNlR0MUtFbHJHSXNIRHNXbW94LUwyaXZobEdVV0hYUFlVRW1EaGh1VjZ3N0FhNk4wSnpIelI1bjZuejhGYlpKUWNZZGtoag?oc=5",
       "fonte": "Folha do Litoral News",
@@ -424,6 +424,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Via Dutra tem obras de pavimento e tapa-buraco com interdição de faixas até sábado (12) - MEON",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMTZPVjlaTVVObGZLdUx3RzRrLTdtUDA4VWpoM0lURDNTUG9Kd0M4Q1JReFRwZTAtUGM5SjRieWtDbTBPTWVESXNHbmJQZ0pXdU03empJZ2l3OVJKZFZFMndTOGxKX0JRbmI3Z3Nya2NpX004aU5iZnlrd3YtV3Vtc3EycUItQl9SREdBUVNiVlF4QmdiT2ZBbEdDazlzT3FWa1Qxa2NDczh0MDFoV2dWWkNKZUx2bXNSTE9ZbFZXNkFuQlBqT2NKMnpIcGxEdw?oc=5",
+      "fonte": "MEON",
+      "publicado_em": "2026-12-08T16:00:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -560,6 +571,17 @@
       ]
     },
     {
+      "titulo": "Caminhão tomba na BR-101 e provoca lentidão no Cabo de Santo Agostinho - Portal Fala News",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWmhoQVV6TGE1dmR2N3l3UU55Mml0SlFsZ3hGMFE5emhtVGVtcmpWQm40RGJJcmhfeGoyLVlsWjVmUWNwU0MyOE5VRmFSYUtBTVl6bkY3NmlkWS1HUVJwTGFBZUdOZG02aHVoTFBoZUlIOENJOC1UNDI0MEE0ZXhaeGoxWE11bG5xdmcw?oc=5",
+      "fonte": "Portal Fala News",
+      "publicado_em": "2026-12-08T12:12:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "Interdição de ponte provoca congestionamento entre viadutos na BR-116 - abc+",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2xEYUJNREFMaVZLaHQ4RHdrZlVHSUZOdDJnYWFROHcxRFhyWTlic25nQkdYQ1pZZmt1MEF2dldURXZLcWl1Vmt5VjQ5ODBzMXYzS3RrLTV3Y1Z3WTVQall0cVN4MWZJTVBFNTlZZjMzSnRYZ2pVbE00YWxKM0FMZXNZUkVSXzE2MnZLLURvdXprcGJCT0pvRmVQX09COW50bndN?oc=5",
       "fonte": "abc+",
@@ -621,51 +643,6 @@
       "publicado_em": "2026-12-08T10:16:00-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
-      "titulo": "Motoristas enfrentam bloqueios e obras nas rodovias Anhanguera e Bandeirantes - Fato Paulista",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT3BRc1Rkc2JSWXAwTlk3Ml8zUm0wNHlWTHJMUHpNb3BBRWphejdDTTVUWUxzWjYtUTcxWW5sc1JpRXc2aEVlbVV3OU1leWk5SHVKb0NxVXdRbzVHSEFtbURXLVJYTXpGcElZWVhVdDV1WWlyc3Z4WUowNVYwRlR1cUVUQ1dZOGNfbEZaTjFSZjNxdWpmMTFTVkl3?oc=5",
-      "fonte": "Fato Paulista",
-      "publicado_em": "2026-12-08T09:56:26-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-348",
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Motociclista fica gravemente ferido em acidente na Dutra, em São José dos Campos - G1",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbHFJbW1qcTFNTWVzdHQzalI4MW1JSkRpRG5QXzVSUUZidUgyWnBtc0F0NjVGYWxUMUxUQk9DbzNoWmI4dFFyWV9xdFNoVC1YMm1EY1BISUwzTjhmLUxpWUxWQ1g2QW5yVFB6RF9waWFOakZ4STdNc2VjTWdGVEpTWU9pRGNlOXdkTEFfVVdWeHlhazQ1MW5Za0RUeUpGZDNmc05qMEtqVkJldzZSak5qenRwV1RVN21haHFOd0thbWlheE9XVnFtX3M2WkVkblNvdUJObElCUnFIbmNaZklmbXItelhjUdIB9AFBVV95cUxOZ0ZvNlRQVUxGQ2k5MUNXOEx4UjlVdzFMa2hyblJoSmFjeXFhemZVamswR1JpZDJaX2hQcmprMklxdV9CVjl5SkZ4NmVOUS1td21rZzFPdFNjOVN4NWJlZVBwOURhRUN2TjRSYjhOZ3l3amptRndlNncwWDJCRnY3X2JDQzNCcmNiRmRzaXpIOG5keDFyLWp0WlE4ZE1JYWMtSnphUmVWT0dLMkJ5d1NUY08tdnhndHlzY2ZXV2lrVjZRWnd2eW00dGxoZS1lY082X1hHU3Z0SF8tWWZIOG1ra3lUZXBFTTRTTTllWS1lS1hFMFct?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-08T09:55:22-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Caminhão tomba na BR-101 e deixa trânsito lento - Farol de Notícias",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZFZKZnN6dG9ETlVaeHFuckN5d21zSTdqcEIzREVqZmVsU3VIcjhtbmJsTGlpcEREXzg5VWZEZ1N0Q25hbHVmVDZaNThoa2l4Q1lORks0TXB5aWp5ZGNoZjFpY3Z3azA2bFlFdUZOTnZKRVBhZzIxTVA3UVlsQkRIS256dVFfUdIBhgFBVV95cUxNZFZKZnN6dG9ETlVaeHFuckN5d21zSTdqcEIzREVqZmVsU3VIcjhtbmJsTGlpcEREXzg5VWZEZ1N0Q25hbHVmVDZaNThoa2l4Q1lORks0TXB5aWp5ZGNoZjFpY3Z3azA2bFlFdUZOTnZKRVBhZzIxTVA3UVlsQkRIS256dVFfUQ?oc=5",
-      "fonte": "Farol de Notícias",
-      "publicado_em": "2026-12-08T09:54:45-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
-      "titulo": "BR-101/SC terá alça interditada no km 263, acesso a Paulo Lopes, até julho de 2027 - Estradas",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWktFMlh1UW40UlE3eldRX2NHTG9aaWpwUlJTVWtlOU1melBnWWVRQ205N1RoVGRsNDdvZlJQd1VZWkpfUlFBR0gySTZnRzQ5UmJZM0d4UUZqakl4TmFJa1RSeXdVbFZ6d0p1UTl0T3A5QWFZWGxTQkltNXlKam9KVXZQcnlKMFNMOGJKZHpyNGpxbXpwbHVBbGR1UkVxaElsdUI5Q1AzTFU?oc=5",
-      "fonte": "Estradas",
-      "publicado_em": "2026-12-08T09:51:28-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-101"
       ]
