@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T16:31:17.271334-03:00",
+  "atualizado_em": "2026-12-09T16:37:44.045103-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -308,6 +308,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Jacareí",
+      "uf": "SP",
+      "temp": 23.5,
+      "sensacao": 27.7,
+      "umidade": 87,
+      "chuva_mm": 0.3,
+      "vento_kmh": 1.9,
+      "codigo": 55,
+      "condicao": "Chuvisco forte",
+      "icone": "🌧️",
+      "max": 29.4,
+      "min": 18.6,
+      "prob_chuva": 98,
+      "chuva_prevista_mm": 6.5,
+      "vento_max": 11.1,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Guararema",
       "uf": "SP",
       "temp": 24.0,
@@ -342,24 +360,6 @@
       "chuva_prevista_mm": 4.3,
       "vento_max": 27.7,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Esteio",
-      "uf": "RS",
-      "temp": 23.2,
-      "sensacao": 26.6,
-      "umidade": 96,
-      "chuva_mm": 0.93,
-      "vento_kmh": 12.0,
-      "codigo": 95,
-      "condicao": "Tempestade",
-      "icone": "⛈️",
-      "max": 24.5,
-      "min": 19.6,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 31.4,
-      "vento_max": 17.3,
-      "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
     },
     {
       "cidade": "Itajaí",
