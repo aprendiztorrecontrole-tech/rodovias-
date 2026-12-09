@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T16:03:01.536906-03:00",
+  "atualizado_em": "2026-12-09T16:04:25.346352-03:00",
   "estatisticas": {
     "critico": 25,
     "alto": 23,
@@ -30,6 +30,17 @@
       ]
     },
     {
+      "titulo": "Colisão na BR-116 deixa um morto e três feridos em Santa Bárbara do Leste - Diário de Caratinga",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjBKbTgwWVRaX3ptSWVYeE9oa05HTXVTYThteFdmYkUtQ0VBWEN4cWxsM3hwdXd6QmllWWFORDhfZlVEdGZqZFR4bnh6QUJYWDlOTlVUUUNtTnJnTU1keXROVWdFR25iMlcwNE5YYnJFRnVGdzdHTmtCNWtZTWRkczF2M0tmc1RucjlUeGRacjVxSFliTEhHa29hMFpuZzQ?oc=5",
+      "fonte": "Diário de Caratinga",
+      "publicado_em": "2026-12-09T15:49:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente entre caminhão e dois carros deixa três pessoas feridas na BR-376, entre PR e SC - Litorânea",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcVhyeWZMTDhpb2lrYmZTQzdlNG9tSUhCV0pCZEp1el82X1MyWGhvajQ3MjdncVR3Z09WdUpHN2gyWHdCRUpBcGlJbHpFc0lUdmdCS2Vxa05GcnViWnp2M19sMjIzQ0c2dllzcUo3OUlOSG8wM2Z2a3FZSm5rUjBxZUswcE1IX0Y0eVZjaHo1bVo3LUJHRlhUbWVnSlBJTC1kbXZrcVNXWmdlVUR0bml3?oc=5",
       "fonte": "Litorânea",
@@ -38,17 +49,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente com morte entre carreta e caminhão provoca interdição na BR-116 na Bahia - Aratu On",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSHc4OWNVVEJCM19fdmRMUVRlV0VMbWhwcHlKVmpQS1dRdjljQ2tVWExrZGhTRzdBemhBRHNPdWxUWmpPdmtVSi1TanQwTk1BN3JRWjBpYmVTem1BM3Zic3ZEVllQX0lUTGlUTGljQ21lUTZudklIY1RmSXJCTEcxVUxyNVNmNk84bi1VN1ZGemppeXFkN3B1YnAyOHVLVVVEUGFRZzMwSUc2WDhsOHBQNTZnMTlYLWR2WVBueDlmY2tBSFU?oc=5",
-      "fonte": "Aratu On",
-      "publicado_em": "2026-12-09T15:32:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -393,17 +393,6 @@
       ]
     },
     {
-      "titulo": "TJMG mantém condenação de motorista por morte de casal na BR-116, mas reduz pena para 24 anos e 6 meses - Diário de Caratinga",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTnVSVzYtazZPd0JxTUZadVJTcnBLLVpicExxcjBma0E1aVZpMWh1RGpxYW9QdC1KNmk2RFhvaU1nZjE4b05LdWRoeHRrUzZZRFpKUGcxYXB3WEpqUnlBa0RieVotb3R0TmV6eWJLWWxkbTlHeUlFTERFYVMxMnAybElueVo1TU5WNDdKRjJFSElTUlRNM2k5YS1PR0poVXloNDc2WWwzTmVwTHFSTUpxdTBxYVVoQS1GNnd6dHlVNndxZ0lZdGpoTFI0NUhscC1MTTFVclV3SFo1cUxOaWc?oc=5",
-      "fonte": "Diário de Caratinga",
-      "publicado_em": "2026-12-09T10:32:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Jovem de 25 anos morre após carro invadir a contramão e bater em BMW na BR-277 - Banda B",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUhldWt3WmFkRElCRW5YOGN6REdkdkwwUU1HZFB3d3J1OC00eWtuc3lYMVRXUzVrWnRkRTY3c0dJX2JPN1BrbV9PWTh6elhmSHhNSERITnpkQlFCVENQNmhCdHRPM25kY2pJcUN3NXhOZzdEZUNKZUZHNFBkRGc2RVhlZVhmSVg3aEplUE03VUZGX0RVN1FXUdIBngFBVV95cUxQaGdxbmZzZlN1cllJdVhlbjUwbTY5dUZzcWNSYlJXZFBZNUhJOTNucHE1eFAyQXBxZXJnaFptMk8yR2UwaDJ1VWY3N2d0dHg3TGYwUFFVUDdWVEp6Y0JyM0EwRldmQ19FWnh2dXZwVlJzaW5QenhYbmE4eDRGclhZTUVIVDhhNG5zSGNteGE5bXp2OGcyQjk5V3JGM3Zzdw?oc=5",
       "fonte": "Banda B",
@@ -591,17 +580,6 @@
       ]
     },
     {
-      "titulo": "VÍDEO: Acidente entre van e carreta interdita BR-376 e provoca filas - CBN Total",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSmpPSVZwbjBjQzFiN0RwRjJLZVlvQ3ljUzVxYWNmRkZ0alYteVU1dGgxUXpZMENSazZydnRmM2p2cXNUTzI5dHVraUV1RUdFYUxzN2VYQkFFQlczSk5mdVBoZWpsLXRWNmRhNHY3MjNsOUZreFBZTjRma1RfQ0ZGWlZkSzh4VUVPdkNNQUFuX1ZxSnRxRDBaNUxGeXZvcDFncFE?oc=5",
-      "fonte": "CBN Total",
-      "publicado_em": "2026-12-09T08:39:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Bom Dia Paraná mostra movimento ao vivo na BR-277 nesta quarta-feira (09) - G1",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQLXFjalBtN2ljempoMlc0c24ycDNaNUdMVmE1NFhjTWtSWVFuNnE0Nkp0STQxRWZSdFpRY3VvSHZQYVk1MW5SRXc0dS1MRE93SUt4MWstTzRGRnpkMnBUdWQ3TF93dEhTLUpRVHQzMzZoRWg5ZElZU0YxOUdRTzFkU0RkSzBLbUhIX3duNXp1RTloUmZBWUNBQUNId2NId3Z2RVRvd3A2UFhGazZucXVMMnZWb1dsSVFvd3l4eEFzajVZZG9XWF9BMjNMZ19PWThFMGY4MkxWbDBmZEFDRF91dTh2ajJsQ21WQU5xTdIB7AFBVV95cUxQLXFjalBtN2ljempoMlc0c24ycDNaNUdMVmE1NFhjTWtSWVFuNnE0Nkp0STQxRWZSdFpRY3VvSHZQYVk1MW5SRXc0dS1MRE93SUt4MWstTzRGRnpkMnBUdWQ3TF93dEhTLUpRVHQzMzZoRWg5ZElZU0YxOUdRTzFkU0RkSzBLbUhIX3duNXp1RTloUmZBWUNBQUNId2NId3Z2RVRvd3A2UFhGazZucXVMMnZWb1dsSVFvd3l4eEFzajVZZG9XWF9BMjNMZ19PWThFMGY4MkxWbDBmZEFDRF91dTh2ajJsQ21WQU5xTQ?oc=5",
       "fonte": "G1",
@@ -610,6 +588,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Grave acidente na BR-376 em Ortigueira resulta na morte de motorista de caminhão - Paraná Urgente",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnJDNnY1WWxpamdtZ0pWWDRfYlFMMm1KUjVvX0tscUpGbDN2YUd0VnhfSkJlRG8xeWo4aGZmV2pZa1ZydWpXM1JrSGtKNlBVdk0xR0lGU25KbEliRG41bXcxTURQS3VWenJYdnpoLUJFZXR5Ny0xWnRGTTE1R2p4d1RjSDRaRTJvVWNVOFVWNlo2X2kyaFFuTlpEbUpKNmVhMjBKbVFwSWNoSHYtZ05ibG9QRmlkS29qZk1LVkJn?oc=5",
+      "fonte": "Paraná Urgente",
+      "publicado_em": "2026-12-09T08:34:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -765,6 +754,17 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "BR-376 terá bloqueios temporários nesta quarta e quinta; veja os trechos - Tribuna do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXJLQm1xSU9SZlVnT0lSajRON2I4M3E0cmJnYTd1eGJVd3VseXhQOG1ZRHp1OHNfUjFmM2JEdzBPQmFVQ3UzT2hzb21vTjJvUU5nWXNoY2NvRjhIekRnVDZMRkk2dTQzSXpmeDdQQnQwdUJBaTFzallHLXJpUjJUdXhQVjRaaHFvR0hwUjZhcWtKTmRqbVRlc3UtQUU0V1hCc3FuYnBOVXYybWd00gGyAUFVX3lxTE1YdWxXTWlvaTNxSkV4SlI2cGFCTE5oME5KNEJ0TU5aeTJtUFFxWkk0N3RROFRBRndObGs5cmdDWUIyUEtFcDBERW53LU1abDFVU3V6ZVRpdHgxbGt1VWFTQV85OWhXX3lEZjBuNTRvSDBiR1BRR3FhWTdTVWZRU0lkM1FnMTdlSFZBTlBFYlpuSW45Vk5XNTJiNWRYSGZETXhDeURLU2NrSXk5RkM2Q09zYlE?oc=5",
+      "fonte": "Tribuna do Paraná",
+      "publicado_em": "2026-12-08T19:39:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
