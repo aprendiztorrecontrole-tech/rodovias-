@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-09T03:26:55.247931-03:00",
+  "atualizado_em": "2026-12-09T04:04:38.859489-03:00",
   "estatisticas": {
-    "critico": 14,
+    "critico": 15,
     "alto": 17,
-    "medio": 10,
-    "baixo": 20
+    "medio": 9,
+    "baixo": 23
   },
   "itens": [
+    {
+      "titulo": "Motorista morre após carreta carregada com frango tombar na BR-376, em Ortigueira - CGN",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSXduUWdXMlZuWFFGbUk2d2x5Z014WDVrd0F3MF9JTV90UWdBRm5ya3M5UEFqcjVrN0hKaGdkOHI3NU4yS2ZIOUpLeW1Cb20zQ3Fpb2RDSXdWYkhEVDdmQmoyYU13X1QwbnJ6VEpBb3RfVWVmSUpaMUZPODRJNnVXaHBBR3ZWMHh1Z0FSN0xlUlNCRXQ5RjVvREtmY3p2ZnM4emlmam0tTUkxMEVidnM0QnQ3bDhCUQ?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-09T03:28:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Carga de vergalhões em bobinas cai na pista e provoca congestionamento na Fernão Dias - Jornal de Lavras",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42S1VVVHdRVWwzaW5rZjJXc2VMSmc0WHJuUDhSZE1ScVNXcWJqY3VnV3RNU2hVNHlxM0VrczVWTEFodUZtQ0VvWUlyWkRhOU1pSnFLcDlja3hac0R3UEFKQXo1LUpULTRhUkdDSXd4aFNtZDFfaWhR?oc=5",
@@ -171,6 +182,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carro invade pista contrária e bate em caminhão parado na BR-277 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ1VoQ1NiSWFDYjdyWjNTVFZUVnpRRjRyMkhnQTFsaVJMTkRlWkpSNEhEeVFNQkVweXdmaElzeVhZd3M2Tk9BS2dOVDF1RHk2VTRwZTZjNGVLbHBJQVh6dnBZOUtxZWZoMkpDWHJNOWM0NW1qT1VER29jeEIzejlEU0M3LXNfTUI0RFFkWmtkbnVvQ1hfbFd0bUU5RkpweTh1?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-08T17:51:38-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -575,23 +597,24 @@
       ]
     },
     {
+      "titulo": "Concessões da BR-116 e BR-282 têm leilões previstos para 2027 - SCC10",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXNqWWFaYXNlUGR4WTZsbjNfYllvQzduMFA5TjQ4eWpubVRQb1VJWUQwTzBBRTZ3R0h4SjBzTXJleVRDWnRlSkxTZ2xoM0w0UDd4NFIwdTFVYy1xM1BFakRSMm40UDZfT2c3RmVXNEVFUnBtTUFWRUNTSl9CZWg0akZnWGZsbV9kRVFYTVFRdkdpbFBzQ2x1MWdR?oc=5",
+      "fonte": "SCC10",
+      "publicado_em": "2026-12-08T08:59:38-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116",
+        "BR-282"
+      ]
+    },
+    {
       "titulo": "Morre jovem que se envolveu em acindente de moto na BR-116, em Caratinga - Diário de Caratinga",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdU9JYkx3a0RhSVQ2TlNfM0VUT1VOYVkxdHoxaldMQkFKdDI0b3cxOU1FSUd4VVVxNlN1M25CX2wwbjJ0c1dnQnBTVl8tRW4xblUzRlVhTTZXNjVoYXFRdGZaVFlEWlRmRS1TYWhZR0RYRVdpYXBvWWM2RWtaZ3ZPQkNaWkE0dEVNMy1JYVI3RGNuN1QzbmlWc2RsY3ppd2lQNF93Y0Q0RjRYTUdxOXdtdmcyZw?oc=5",
       "fonte": "Diário de Caratinga",
       "publicado_em": "2026-12-08T08:54:00-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Obras na Via Dutra seguem até sábado (12) e podem provocar alterações no trânsito - AgoraVale",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONm1ZOXh3UG1Gb2xTRXpVcDg0OUIxTE5TVmNCYkl1eFQ4RGZLTUpyMmdnVVg2NUgySVRRR2dvNlpVUEs4LWxLeklGbHp4R1YzSnRoRlVHck9IWjlEbnp5Q0dxR05NRDBRNkxGalBSQmpZZGhjcG4tU1U5OWoyM3RSckZ6M1NGTTJxdnRXWFRUYTNKSkEzeVhwQVhyTkhlcGVSOWsyX0ltY2dzZzdjMXpoRzJ1UTBOV2VFamRrYXpmSQ?oc=5",
-      "fonte": "AgoraVale",
-      "publicado_em": "2026-12-08T08:49:12-03:00",
-      "resumo": "",
-      "severidade": "medio",
       "eixos": [
         "BR-116"
       ]
@@ -671,6 +694,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Bispo de Leopoldina se fere na BR-116, em Miradouro (MG) - folhadepatrocinio.com",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxa3I0UXFIUDVjNkZqTXdLZ2RxaWNrUmNSZ09SU3c4Zkg2akd0dThyY25Za3E2dk9tTm5jQzczZ0FCM2J4WnRuNUxpcEJmbExmWEl6NG1ZMTZBRXNoV3dyc29WaV9iV1dmYnJ3RnBQNFF2VXRY?oc=5",
+      "fonte": "folhadepatrocinio.com",
+      "publicado_em": "2026-12-08T06:20:20-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
