@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-09T16:04:25.346352-03:00",
+  "atualizado_em": "2026-12-09T16:08:05.135662-03:00",
   "estatisticas": {
-    "critico": 25,
+    "critico": 27,
     "alto": 23,
     "medio": 5,
-    "baixo": 23
+    "baixo": 22
   },
   "itens": [
     {
@@ -14,17 +14,6 @@
       "publicado_em": "2026-12-09T15:56:10-03:00",
       "resumo": "",
       "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Engavetamento entre quatro carretas deixa uma pessoa morta e interdita a BR-381, em Extrema - BH 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR3kwTG5NMmxtWHliSjZQcWsxd2JWcTg3aXFKYzhtdV9xdDl4Nnd6NnVhLXMyWFB5ZGc5cnR4dFpuSmtoTlV5dEZlU0ZaTHUyMVBzcWthOFJ2ZGJPajFqZjc3cmVhLXNQWGRQYWFCS0ZUSkI4SG0tSU1JaXgtZkNJZkZIY1FfbEJWcktfcW90UEh3enhGU2NkUzlZaEFJbVlXbG5UNGMtelhLMW85Y3FILXRaV2dBbnFfOUlSUDhoWjE0REpLYXFubg?oc=5",
-      "fonte": "BH 24 Horas",
-      "publicado_em": "2026-12-09T15:52:48-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-381"
       ]
@@ -52,6 +41,17 @@
       ]
     },
     {
+      "titulo": "Acidente com morte entre carreta e caminhão provoca interdição na BR-116 na Bahia - Aratu On",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSHc4OWNVVEJCM19fdmRMUVRlV0VMbWhwcHlKVmpQS1dRdjljQ2tVWExrZGhTRzdBemhBRHNPdWxUWmpPdmtVSi1TanQwTk1BN3JRWjBpYmVTem1BM3Zic3ZEVllQX0lUTGlUTGljQ21lUTZudklIY1RmSXJCTEcxVUxyNVNmNk84bi1VN1ZGemppeXFkN3B1YnAyOHVLVVVEUGFRZzMwSUc2WDhsOHBQNTZnMTlYLWR2WVBueDlmY2tBSFU?oc=5",
+      "fonte": "Aratu On",
+      "publicado_em": "2026-12-09T15:32:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Colisão frontal entre duas picapes na BR-116 deixa um morto e um ferido grave em Santa Rita de Minas - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaGdEY002Y2ZTdzdITUt6dWV0T2Q5TnEyV2RTYlFJS3QzcmRKbzY0MmNsTFdjdzFyVHVyRkc5bTMwX0hkNGxzVi1GeW85WVZUTGVSekM2dDl5NDZ6bUJxQ0FrMmpJV3h1eXFRU1BSNlR3aXJTcWR1UzR4RTFPWDBBQ2d4R1UyYmtmQ2lVZlVXQjFJN2Z3Rk9HejNFVmpNQ0NqSmlkQndtZEx3aWpZTW5mdkNKSE9Fa3Jzbmc2X0NuYlNjWVlnVUlUZjB4eUVJQQ?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -74,17 +74,6 @@
       ]
     },
     {
-      "titulo": "PRF alerta para risco de animais soltos após tombamento de caminhão na BR-116 - Rádio Acústica FM",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tOUlFajdPQm9vQWNWbXptZm5MSEZZQzY1QnZtRlBQRFQ0NVJsSTlJNmxKdEhhVjZ2YWhKR0t6NTJkTVNGQTNjSG9HalcwNm9KQks5dkxrOFltb1RWNXMyMHZyaHotdUp4NFlmcFRkTmxKY0JscVUwQ29XWG1LZw?oc=5",
-      "fonte": "Rádio Acústica FM",
-      "publicado_em": "2026-12-09T14:44:23-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-376 fecha principal ligação com Santa Catarina e deixa feridos - G1",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdjR3THU4WVBzd1dCSzdsMXNmSHQ3a3oxa1UwQThONUxLYTdlZldySTZOaFJMTUdrYTVValpqOVhHQWpma0hiNjlCc2k1TXdzcVR4Umg1RWx6MFlPdmt0MHZLYU9UaUdPbktldnJIMGptc01ESHhxVVN3QzFvVHJnNUdJeHByTDZrY19uTG53Q2p2RFRNMzcyakR3UHF6QUh2WVhtcEgyZkFtTHpJNlFmcmRVRG83SkN2dDVHMkJKV2dYbVlsS2h3NTh1a0c2bEpnOERDbm5xVVJUdmEwYkRMUFpIcHVxNDVqNURPbmF0WkZsODgyeUlGMVY2QXVTd2Nn0gGPAkFVX3lxTE9zR3hBTjM0cjdmbmJ3N0lIcUhhWDkySndtaGNBZ1hTWUI4b3cySDMxTDd1ZXBxbVdQYVp2SHV3MXpuNXowa0ZJUWJFejA3Yi1VT09WQ3lSeDlGdWxxalFxa0gxTjh5MFlZNjNCR3hpdmhMY2RLdlhSUjYyNVRkVjZSU3FNY19nTXU4Q1VQNDhFVXc0Q3ptWUVtR0Q4dUFHUWZIanQ0TzlEcFdyams1THJLdTh1MWRuRTNOdm9Kbm5IOWxlMHBDUlhUMXFTMmhjWHZ3cTVLQ2lHaUVwSHljZHhPTXVQUEVEWFhRU2FScW52Q3RsUlk5Ui1acU1nSjlKTTNhb0poU2taa0JIV0FBV0k?oc=5",
       "fonte": "G1",
@@ -93,6 +82,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Motorista morre em engavetamento com quatro carretas na Fernão Dias, em Extrema - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMzUycThjekt3WFcxTWlkWnRVRzV0MXRvZ0lxYnBGVW9jQ1RqUEsxT2tmUW1aTVRPczhwZTI4SGVjNUs1NUpmT3d2Z25tZzNBSzZhc0NXZC15MnZVaUFQS2t0eGxzZ0ZqRTZHbmxoUmJ6bW9Qdl9qd0xZTlNLd0NHbUdwNjdXRkxXQk1fOFNrVTRZcXdSYkV0YXpUN0pyT2daVW5LalVPNGZKSGFoSGpLLTZUWFNRTWPSAbcBQVVfeXFMTTM1MnE4Y3pLd1hXMU1pZFp0VUc1dDF0b2dJcWJwRlVvY0NUalBLMU9rZlFtWk1UT3M4cGUyOEhlYzVLNTVKZk93dmdubWczQUs2YXNDV2QteTJ2VWlBUEtrdHhsc2dGakU2R25saFJiem1vUHZfandMWU5TS3dDR21HcDY3V0ZMV0JNXzhTa1U0WXF3UmJFdGF6VDdKck9nWlVuS2pVTzRmSkhhaEhqSy02VFhTUU1j?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-09T14:13:49-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -349,7 +349,7 @@
       ]
     },
     {
-      "titulo": "Acidente na Via Dutra deixa motorista ferido em São José - Life Informa",
+      "titulo": "Acidente entre caminhões causa congestionamento na Via Dutra em São José dos Campos - Life Informa",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDhpQXZ4azBzS3k1OWhZWUYxN0pPM3RTMnFiT1dRdHVtZUxCWlFKSnpMX1prdzdLalZvOHlvS0gxRWd0a25RZUtUX19kZmtsZVNoZlIxZGd1R2NhSVdYYV9wemN0UEFPUTZVR1pDUlVKUXdwM3ZObHhyMFBvQ1Z5a0xkTHNLSTFqRTEzZkM1QW9CVHdzSElFY2dfSUdfSUlWMDNONy1MZUc?oc=5",
       "fonte": "Life Informa",
       "publicado_em": "2026-12-09T10:53:50-03:00",
@@ -809,6 +809,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Motorista de ônibus que tombou e matou 7 corinthianos na BR-381, na Grande BH, é condenado - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUFppd2hkbVRtQ3p0UXFCMjVMNnh4SkowY0VieGV6bGV5eVlKWmxjZ2JJWTF5R2FidmtGYWZRc01pSktIUldrVGI0dUVpX2o4M3FNakRBdFViSUlIT1Uwd2RiSnA1dGpleDQ1TlpvejhCWjQ5VVdqLUJRV0Y3QXlrc3N0TkhXN2FMcS1ucU5sVE1TX0R3S09UQTQ4MWVDUjlja21mZWZYZlE3Ti00aGt4cjFNT05RTTN5bjM0M3gwaEZqV3dfNngtaDg3c3ZXLXZV?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-08T18:16:07-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
