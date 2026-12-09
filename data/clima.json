@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T20:45:33.897137-03:00",
+  "atualizado_em": "2026-12-09T20:55:07.929341-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -396,24 +396,6 @@
       "chuva_prevista_mm": 16.2,
       "vento_max": 17.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Betim",
-      "uf": "MG",
-      "temp": 20.8,
-      "sensacao": 24.4,
-      "umidade": 97,
-      "chuva_mm": 0.4,
-      "vento_kmh": 2.2,
-      "codigo": 61,
-      "condicao": "Chuva fraca",
-      "icone": "🌦️",
-      "max": 29.6,
-      "min": 18.7,
-      "prob_chuva": 84,
-      "chuva_prevista_mm": 10.7,
-      "vento_max": 10.6,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     }
   ]
 }

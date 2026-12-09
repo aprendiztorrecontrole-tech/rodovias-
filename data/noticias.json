@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-09T20:45:27.822074-03:00",
+  "atualizado_em": "2026-12-09T20:54:31.908271-03:00",
   "estatisticas": {
     "critico": 23,
     "alto": 25,
-    "medio": 4,
+    "medio": 5,
     "baixo": 23
   },
   "itens": [
@@ -327,17 +327,6 @@
       ]
     },
     {
-      "titulo": "PRF atende acidente com morte na BR-277, em Candói - Portal Cantagalo",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGtTN29JRXRYRVUwbURjX2I3NGtDMmVnNUhyeXRWdHlMTHlpdjNUSHRWNThtb2VUcTBSM1JTVW5Lc3F5TjY5UVhZb0lCMDJ6NVNUMVVhTjVaeXdBOGt2bjN5Qzh0V1dOQ2swTmhSUVRXaC1mM0QyTTl0LUlVeV9sX1drWl9WekFOT1l3U25yOXMxUQ?oc=5",
-      "fonte": "Portal Cantagalo",
-      "publicado_em": "2026-12-09T12:23:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Cavalo é atropelado na BR-153, em Novo Cabrais - - Portal OCorreio",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZQlhYVk9ySXNEV3JlMUx4NzZUeno1T2hGeENNdXI4Z0FtclVLaFNLakdxQUdoWllJWHZfaXN3ZWJQeGJ6OEdfRHJ6OG5TZmNEdGxoeTltQ0RRcG12NTJILTRtdTJBTXZrS0hKLWJiVUI2TnBncGg3akk5Tlc?oc=5",
       "fonte": "- Portal OCorreio",
@@ -368,17 +357,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente com caminhão e van na BR-376 deixa feridos em Guaratuba - Band",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUzA3RzJMRlk1TFVPQ01SSkwzOTY4Q3RPTjFjWE9LczRYYzZ4cl9KSDY4UnVKaVZhZDQ0a3F6c0xEU1dwWi16RWM2M2NaNzRsYk5mQm1jc0x1eTdiOGZnLVVoczY3UDNwVXQ4cHZLZ1FobTZzMFRaUG1JUm80bmdlVkNiSEpjbzFSRHRNNzRtZnVRa2sxMDVDMk9EZ19ldkh3alE?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-09T12:07:02-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -423,17 +401,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Grave acidente com caminhão e carreta interdita totalmente a BR-376 em Guaratuba, sentido SC - O JANELÃO",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSzVjWkFTYVFtb0c2NDRyY3M4dG1lb1VZUnUwbnpxWkhaNEgzVC1rUGxVY1ZJQmJNMjRpa2xib29FLU1nbFlWMDR5cHVydVVsSzBWRGVPNDhNQ3M3U1ZiS1ZBSDNSTHFzRk4xRXZWVEdmYnNfM1VaT2VzLVJEUVA3dEdfcUJxRW1HbktzY29HT2VUbE1vaW9HNWxnZWtEeGJVRWZRRk5lcWtkdjRSUl93eDRZT1JHcWZJS2c1Tw?oc=5",
-      "fonte": "O JANELÃO",
-      "publicado_em": "2026-12-09T11:05:34-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -525,6 +492,17 @@
       ]
     },
     {
+      "titulo": "Trânsito de trecho da BR-277 entra em pare e siga no Paraná - Litorânea",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMnFpQm1Nblp5Z2p2QWE0aGptdWJjQS1ndnFvNEo1VFZkRzdfTHpYNzFFZU1YdHJLQ0VOOWZaYW83a183SlBtNWVnUERnM3BxUUozQjQ1V0g4Ql9zODhwbng1RGROR0x5eVBzUi16RUIxdUtGb2hvY3ZIcTJZeUdBMHM4ZHduTVQ1?oc=5",
+      "fonte": "Litorânea",
+      "publicado_em": "2026-12-09T10:07:04-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motociclista fica ferido após batida na PR-151 em Palmeira; outro motorista não parou - Gazeta de Palmeira",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON1FncVNaa25qc3ZlNE1fejdYZzlmQnozZkpXMi1oZUlYUGRHRVozVGhxV09EbTF2MzQwSE4wbW9VYjhqY1hWVEJzWG5DRExIYWV4R2hzZm8xZDNWa2tnUHl4cnNnM1VhTUJrMEszT01ncUpZLW9wODlKR0JQcFk5ZnRnTmlXVTlNOUZHdGY5T0ZIazl5dTJTU1c5ZlNDcFJUa19ocklYZmlsNzNSVjZCSDMxdDFWdGMzOHNrSGo3d0g5R2gtbjV0VTZn?oc=5",
       "fonte": "Gazeta de Palmeira",
@@ -555,6 +533,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-376 - G1",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONzY3Xzd3VzBTZGdSWlNrUU9YTFlfWlNxWGc3a1FVd0dZcm1RSUpNNXJOeHd2QmVmZVlsQktVVlZweGdoYzFfZVJmSW1ONFAtdXllUnJvU0xxR3lhWDA1ckVDbUpaZWJ1eDZOY1p3WTY4SDVkcno1MFZTaHlRMGEtQ3NocXZDM2VJc1ZXSmR0aUcxcDRkU1pXZmFWM0dQU3lMWDI2UzZR0gGmAUFVX3lxTE43NjdfN3dXMFNkZ1JaU2tRT1hMWV9aU3FYZzdrUVV3R1lybVFJSk01ck54d3ZCZWZlWWxCS1VWVnB4Z2hjMV9lUmZJbU40UC11eWVScm9TTHFHeWFYMDVyRUNtSlplYnV4Nk5jWndZNjhINWRyejUwVlNoeVEwYS1Dc2hxdkMzZUlzVldKZHRpRzFwNGRTWldmYVYzR1BTeUxYMjZTNlE?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-09T09:55:57-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -597,6 +586,17 @@
       "publicado_em": "2026-12-09T09:30:02-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Colisão na BR-277 em Candói mata motorista e deixa passageira ferida - Preto no Branco",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONGVOT1hnRDhEYUNWdUF5SE5abFlRTUZpWG9vNW1pZlpjUW5pVjRvX0o1ZlU5ejdxV3YybTZpcjhQTGNweENodEJjcEdoblQteU5UTnpwYzF2SURmX0xqM0x3ZnhueG5qUk9FWV9vNE5jQUtsSy1rSTl4cFJodFlUa0ozSXdTZ2FDOEFGWnR6OFlrcFdoZzFtM09oZmszbTdTcjJLSmpHVEhrOHJKVGpoWQ?oc=5",
+      "fonte": "Preto no Branco",
+      "publicado_em": "2026-12-09T09:24:42-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
@@ -732,6 +732,17 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Motorista morre após caminhão tombar na BR-376 em Ortigueira - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORHd1cjZ0UVBNbnBWOWdfalF4NExxd0JqTGRMVHJGTDQyV0dzdTkxbWlfN0lleTNubjNaNW91V3RFZkhsSzdkTEJqM1FYTDZkTW5kTEUwU2JzT3JGZEZwckoxZFVXd2MyZkQzTEtTTjh2VGdkaHo0WVlBZTBpajFDVG9HX2ctOXNma0JUMnk4QkExYmV3bURVM2lNMHRIc3lKNFHSAaoBQVVfeXFMTUlmc3ZyalJIWU5jT2tOa3FhTzhpMWphZHdnRlFvTXVmY0dVMEdSLTdrQllubV9lVjlUbUlFMlFCVUU2X1UyVkVxVHVDRWIyOFhTcU9pWjI3c2dSakVqVEdNdmQ5bFVuOWhyV3ItdjBBY0RqUEtXZ2VUN3p6MlpndlNOelpYajc3SWVWbnF3anB6Q0s5VmJPNGdBZ1lEa2JNT2p5REVrMnhZOFE?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-09T07:17:01-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
