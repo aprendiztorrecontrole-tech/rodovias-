@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-08T21:27:08.631817-03:00",
+  "atualizado_em": "2026-12-08T21:35:00.943572-03:00",
   "estatisticas": {
     "critico": 12,
     "alto": 18,
     "medio": 12,
-    "baixo": 16
+    "baixo": 15
   },
   "itens": [
     {
@@ -60,6 +60,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Trânsito ao vivo Rodovia Anhanguera, km 36 – Cajamar/SP - Destaque Regional",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzliS041dXhLTklLVDNKN05YYS1nLUFPaldPbnh3UTdBSzhkNmlUSEgycHRwRjBVQ1JrQ3hWNTJkMlhpRDZUejVjQi1YUnlOcVh5bjBXcUZzOGhTcWhHYURoUWZwdlQySkhQOU1QUUZwTldfOTB0ZmxObExJaGhLUFI4V25TYzJtZWJBTw?oc=5",
+      "fonte": "Destaque Regional",
+      "publicado_em": "2026-12-08T18:30:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -627,28 +638,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Driver injured after car leaves the road on PR-151 in Carambeí - bntonline.com.br",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVltdzdtM2c4Z2wwbFhmN0ZsaHVPbEZ3TTNDRGk0enNid3FEQjdsYnh3LWZsOTBPNmZIVnVMNHpyT2NsaThTMTQ4NG1xak8xRDZpeWMzdGh2U0xvM3luMFh4M05BOWl1VUs5Tll6QnNqdnZteDFtUkhKdFdMU245OFFHTFlOUWhwNWNSR2dDYjZUekdyOXFEaWhhNGNMWG8?oc=5",
-      "fonte": "bntonline.com.br",
-      "publicado_em": "2026-12-07T21:33:17-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Two women are injured in accident on PR-151 in Sengés - bntonline.com.br",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOUtkN1FJVk9UZE92VHIxLUlIU1JHNFlFRFRRTGppVkRDc054dXQxWmczbkU5RjdDb2xMOWk2cFdaRV93bXk0azVHWlB5c211TzlBdHBEbFpTbDlYelEwSi1PZ2RGTXgtOU5uV09oeXhfZHc3SHR0Z1pKOF82Ti0wMEVwNlNZbW9EaWlmODlpM0xrZVU?oc=5",
-      "fonte": "bntonline.com.br",
-      "publicado_em": "2026-12-07T21:33:15-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
