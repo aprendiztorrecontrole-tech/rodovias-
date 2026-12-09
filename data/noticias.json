@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-09T17:27:10.252779-03:00",
+  "atualizado_em": "2026-12-09T17:28:17.458316-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 25,
+    "critico": 22,
+    "alto": 24,
     "medio": 4,
     "baixo": 26
   },
@@ -63,14 +63,14 @@
       ]
     },
     {
-      "titulo": "Colisão na BR-116 deixa um morto e três feridos em Santa Bárbara do Leste - Diário de Caratinga",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjBKbTgwWVRaX3ptSWVYeE9oa05HTXVTYThteFdmYkUtQ0VBWEN4cWxsM3hwdXd6QmllWWFORDhfZlVEdGZqZFR4bnh6QUJYWDlOTlVUUUNtTnJnTU1keXROVWdFR25iMlcwNE5YYnJFRnVGdzdHTmtCNWtZTWRkczF2M0tmc1RucjlUeGRacjVxSFliTEhHa29hMFpuZzQ?oc=5",
-      "fonte": "Diário de Caratinga",
-      "publicado_em": "2026-12-09T15:49:00-03:00",
+      "titulo": "Engavetamento entre quatro carretas deixa uma pessoa morta e interdita a BR-381, em Extrema - BH 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR3kwTG5NMmxtWHliSjZQcWsxd2JWcTg3aXFKYzhtdV9xdDl4Nnd6NnVhLXMyWFB5ZGc5cnR4dFpuSmtoTlV5dEZlU0ZaTHUyMVBzcWthOFJ2ZGJPajFqZjc3cmVhLXNQWGRQYWFCS0ZUSkI4SG0tSU1JaXgtZkNJZkZIY1FfbEJWcktfcW90UEh3enhGU2NkUzlZaEFJbVlXbG5UNGMtelhLMW85Y3FILXRaV2dBbnFfOUlSUDhoWjE0REpLYXFubg?oc=5",
+      "fonte": "BH 24 Horas",
+      "publicado_em": "2026-12-09T15:52:48-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "BR-116"
+        "BR-381"
       ]
     },
     {
@@ -91,6 +91,17 @@
       "publicado_em": "2026-12-09T15:45:39-03:00",
       "resumo": "",
       "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carreta e caminhão provoca morte e interdição na BR-116 na Bahia - Aratu On",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSHc4OWNVVEJCM19fdmRMUVRlV0VMbWhwcHlKVmpQS1dRdjljQ2tVWExrZGhTRzdBemhBRHNPdWxUWmpPdmtVSi1TanQwTk1BN3JRWjBpYmVTem1BM3Zic3ZEVllQX0lUTGlUTGljQ21lUTZudklIY1RmSXJCTEcxVUxyNVNmNk84bi1VN1ZGemppeXFkN3B1YnAyOHVLVVVEUGFRZzMwSUc2WDhsOHBQNTZnMTlYLWR2WVBueDlmY2tBSFU?oc=5",
+      "fonte": "Aratu On",
+      "publicado_em": "2026-12-09T15:32:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -613,17 +624,6 @@
       ]
     },
     {
-      "titulo": "Grave acidente na BR-376 em Ortigueira resulta na morte de motorista de caminhão - Paraná Urgente",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnJDNnY1WWxpamdtZ0pWWDRfYlFMMm1KUjVvX0tscUpGbDN2YUd0VnhfSkJlRG8xeWo4aGZmV2pZa1ZydWpXM1JrSGtKNlBVdk0xR0lGU25KbEliRG41bXcxTURQS3VWenJYdnpoLUJFZXR5Ny0xWnRGTTE1R2p4d1RjSDRaRTJvVWNVOFVWNlo2X2kyaFFuTlpEbUpKNmVhMjBKbVFwSWNoSHYtZ05ibG9QRmlkS29qZk1LVkJn?oc=5",
-      "fonte": "Paraná Urgente",
-      "publicado_em": "2026-12-09T08:34:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Estradas do Paraná nesta quarta-feira: acidente na BR-376 e obras na BR-277 - Tribuna do Paraná",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYTVrUkZERk1haUtweFc4V3lDZXRfNzMtNVczQ05UR3RyRUhOYVRqVXdUTkFJd1FoeVRhamZDS3NLRlEwQlBYYmVlUXZHTzhTT3hZMFJGUWxMRGhUbXNCRlppSEpjUEtsMUJhOERuQUdjY19sMW9WMXdaekU5ZVZncThMdGNISF9NR3lQUXdhVjd6OFFPb2hjRDFoRW9GSEd1RldOUWY3UDdxb1dfSU1YNUx5VV9fbkpDQlZQctIBwgFBVV95cUxOdVctNDI4bFdSNkhVR3BCdHU0RWw2bm51ZEVEMVlORHdycElaQVpjV0Jnd0hQS2FNVTlWeHZzQy10a2tHSjlxc2VBYXYtQjh5R0FBSGlreW00aE5oSDdnNnlqV2FwV3NhNjlqSXhrVmI3eTFQakJaUmRkUVl1T3VrQTdSZTdMT01XTm9xMXlLNXEzOVgwY2RER0ZTc2hyT2hhMVNfUkJyYnpybzJmR0dDRG9Yc3VGQWlFZldReTRNWENqZw?oc=5",
       "fonte": "Tribuna do Paraná",
@@ -724,17 +724,6 @@
       ]
     },
     {
-      "titulo": "Ônibus de viagem tomba na BR-376 e deixa 10 pessoas feridas em Ponta Grossa; oito pessoas saem ilesas - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5COE1mVFpYYkI4Zko3cE5zTTYzQmtSM0tzQTJXWGlIb1ZKV2hHVEVjWXp4emRXbTE3eFhCanZwZDREZDd5RWJWQUJpOXNVa3QyZldEcGNGM0lLM1VPNFV2OTA3c2drUjhDOGtxOWJiRFJXenoxZDhR0gF8QVVfeXFMT1hEOFFON3U0Wm0yQnpETW53Mll0aFR2MnhteUhNQUtCLU5vTlNLZndIbVJEc0xBTExUeUJFYjNaZmVqMDFjcUtDR3RJdkNCU2Rka3c4WmpFMVF5TnlvX2NCT2VOYVlHX0dCaTJFWDNFbkFmYTFRZUlwaEM5Yw?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-09T03:29:27-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Jogadores de futsal morrem após carro capotar na PR-151; outras duas pessoas ficam feridas - Banda B",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdE9sTGo2V01SNURrdXI4dmZCZmg0WC1aY3N4azBNQ29qcWI4aEVTWlVKN1ZZZi05LXgzeWVtdjhmelRIS0JCaTc1TDRJczRacDlaOWZsQ0h6TDFUTWt4MVlkSzdHdWNFamtCaGRaZjdBSzdldXc1YWtXUWh3QlpFYlVBUl80N2RBZnZYbDc5OGlweXB3MEHSAZsBQVVfeXFMT2M3a1lBcTVPajlqWDdwTlpsSHI3Z3RiR0N0RjdfV0Y1WkV3aDF3ckliek8wbXEtUGkwMTRDRVBzTkJ6NUduRTZFVkVyRnRUZk10YWFyN3BzS2hWZWJ5eWhWTmk1MHlUaVVlRUd5dXF6ZFg2cEFucWhzU1pfR0tDNGdWWTNzQlF1RG9NTXg0ejRpOVpjeHFuaGRFYmc?oc=5",
       "fonte": "Banda B",
@@ -831,17 +820,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Motorista de ônibus que tombou e matou 7 corinthianos na BR-381, na Grande BH, é condenado - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUFppd2hkbVRtQ3p0UXFCMjVMNnh4SkowY0VieGV6bGV5eVlKWmxjZ2JJWTF5R2FidmtGYWZRc01pSktIUldrVGI0dUVpX2o4M3FNakRBdFViSUlIT1Uwd2RiSnA1dGpleDQ1TlpvejhCWjQ5VVdqLUJRV0Y3QXlrc3N0TkhXN2FMcS1ucU5sVE1TX0R3S09UQTQ4MWVDUjlja21mZWZYZlE3Ti00aGt4cjFNT05RTTN5bjM0M3gwaEZqV3dfNngtaDg3c3ZXLXZV?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-08T18:16:07-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     },
     {

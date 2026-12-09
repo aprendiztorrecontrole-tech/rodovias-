@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T17:27:46.206367-03:00",
+  "atualizado_em": "2026-12-09T17:28:54.104999-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -380,22 +380,22 @@
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
     },
     {
-      "cidade": "Itajaí",
-      "uf": "SC",
-      "temp": 23.1,
-      "sensacao": 25.9,
-      "umidade": 95,
-      "chuva_mm": 0.18,
-      "vento_kmh": 15.3,
-      "codigo": 53,
-      "condicao": "Chuvisco",
+      "cidade": "Betim",
+      "uf": "MG",
+      "temp": 26.0,
+      "sensacao": 29.6,
+      "umidade": 73,
+      "chuva_mm": 0.1,
+      "vento_kmh": 4.5,
+      "codigo": 51,
+      "condicao": "Chuvisco fraco",
       "icone": "🌦️",
-      "max": 26.0,
-      "min": 21.9,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 16.2,
-      "vento_max": 17.2,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+      "max": 29.6,
+      "min": 18.7,
+      "prob_chuva": 69,
+      "chuva_prevista_mm": 10.7,
+      "vento_max": 10.6,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     }
   ]
 }
