@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T07:26:13.632969-03:00",
+  "atualizado_em": "2026-12-09T07:28:21.382935-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -290,6 +290,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Cubatão",
+      "uf": "SP",
+      "temp": 24.3,
+      "sensacao": 28.1,
+      "umidade": 82,
+      "chuva_mm": 0.0,
+      "vento_kmh": 3.1,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 27.0,
+      "min": 21.6,
+      "prob_chuva": 86,
+      "chuva_prevista_mm": 2.2,
+      "vento_max": 9.2,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Jacareí",
       "uf": "SP",
       "temp": 21.2,
@@ -323,24 +341,6 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 4.4,
       "vento_max": 8.7,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Candiota",
-      "uf": "RS",
-      "temp": 20.4,
-      "sensacao": 19.4,
-      "umidade": 67,
-      "chuva_mm": 0.03,
-      "vento_kmh": 15.9,
-      "codigo": 51,
-      "condicao": "Chuvisco fraco",
-      "icone": "🌦️",
-      "max": 26.0,
-      "min": 18.2,
-      "prob_chuva": 86,
-      "chuva_prevista_mm": 15.2,
-      "vento_max": 26.6,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
