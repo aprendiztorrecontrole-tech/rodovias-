@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T12:18:00.406456-03:00",
+  "atualizado_em": "2026-12-09T12:26:21.606721-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -272,6 +272,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Conchal",
+      "uf": "SP",
+      "temp": 29.6,
+      "sensacao": 34.4,
+      "umidade": 62,
+      "chuva_mm": 0.0,
+      "vento_kmh": 10.4,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 30.3,
+      "min": 19.7,
+      "prob_chuva": 88,
+      "chuva_prevista_mm": 4.1,
+      "vento_max": 25.3,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Cubatão",
       "uf": "SP",
       "temp": 26.9,
@@ -378,24 +396,6 @@
       "chuva_prevista_mm": 21.0,
       "vento_max": 19.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Betim",
-      "uf": "MG",
-      "temp": 28.7,
-      "sensacao": 34.3,
-      "umidade": 57,
-      "chuva_mm": 0.0,
-      "vento_kmh": 4.8,
-      "codigo": 1,
-      "condicao": "Predominantemente limpo",
-      "icone": "🌤️",
-      "max": 29.3,
-      "min": 18.7,
-      "prob_chuva": 69,
-      "chuva_prevista_mm": 1.6,
-      "vento_max": 12.2,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     }
   ]
 }
