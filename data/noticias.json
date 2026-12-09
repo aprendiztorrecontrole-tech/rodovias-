@@ -1,12 +1,56 @@
 {
-  "atualizado_em": "2026-12-09T10:54:01.465918-03:00",
+  "atualizado_em": "2026-12-09T11:45:45.693284-03:00",
   "estatisticas": {
-    "critico": 21,
-    "alto": 22,
-    "medio": 9,
+    "critico": 22,
+    "alto": 23,
+    "medio": 8,
     "baixo": 17
   },
   "itens": [
+    {
+      "titulo": "Carreta tomba na Rodovia Régis Bittencourt em Embu das Artes e deixa trânsito lento no sentido sul - Jornal SP Repórter News",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVTNzN3NIcXAySWtWWEdVMFJnbDdxYXZuaXJFZG8zSXkwT1U0S1Q3bFE2WjRZczBVOXdNRjdoRE43aTl0XzhSWXFhcF9KS0c3WVE5Nkh2ZzB3c1BOWHFndklYWkpBS0R3TEVmY1ZUN1lOTVhtUWFGLUx2dU9RVjJIZU9CZjd0S0pkTVpsTGo1U29SWldtRWdIMUpjQkhNUzc1eTBqYTZQdUFqOFRpNG9ULTI2S1otZ0M2cHJVNlBTNHd4cUtZUkFITWhQRXVJT01JUkwwRy1qc2k2cV9DRk9TZG9B?oc=5",
+      "fonte": "Jornal SP Repórter News",
+      "publicado_em": "2026-12-09T11:24:31-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente na Fernão Dias deixa uma vítima fatal e provoca congestionamento - Portal da Cidade - Atibaia / SP",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcWZrRHRVcTdIb1pmc1hkbTZsU1RvRi1LS3FrQWVCdEpvTHFCMlFBUGd3TmlidnAyOUhfUUhvVHljbU0zbWFXMm1hYWZXejV1OWZXYjlfRHhTcTZqVWRFX2VNN3M0bU1ZR3ZqemV5WlFNVy03V0k0cTFhVl9pY0lxdzBvdHJjWV9fVGlTUjh1MzY4Z1dlYkRGZy1Qdnp1ajNKMDIwTm9hbG5yNVVDZzIxUDhuU2V1TXV0ODMzOElzX013cUZiNGFDMw?oc=5",
+      "fonte": "Portal da Cidade - Atibaia / SP",
+      "publicado_em": "2026-12-09T11:06:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Engavetamento com quatro carretas deixa um morto e causa 15 km de congestionamento na BR-381, em MG - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbXNmTXp3UTJNQlFRRVlSZlNIemQzY2U0dk1kRDN1TkMxM01zeURkM3FYcGRnREdYYnhyWjAzcVlUVHVHb0QyTUdaSHJFNWFIMktpYkZfM05IVGRqRXlkNUZmSzEzWHJzUERKQmZXQmVUOEF1aUJBQVFLU3BiaG5pRjdnNm1hOVZkSlBVcDVoRS11UWNiSUx6bDdBZ3FpaFkxemxEWlZFWF91dndXZjFid043eGRLWlc3ak9OaWN5b3NVVGYyX2NPMGt0LVQ2SHdLdzczZEtwMmtNUQ?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-09T11:01:21-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente na Via Dutra deixa motorista ferido em São José - Life Informa",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDhpQXZ4azBzS3k1OWhZWUYxN0pPM3RTMnFiT1dRdHVtZUxCWlFKSnpMX1prdzdLalZvOHlvS0gxRWd0a25RZUtUX19kZmtsZVNoZlIxZGd1R2NhSVdYYV9wemN0UEFPUTZVR1pDUlVKUXdwM3ZObHhyMFBvQ1Z5a0xkTHNLSTFqRTEzZkM1QW9CVHdzSElFY2dfSUdfSUlWMDNONy1MZUc?oc=5",
+      "fonte": "Life Informa",
+      "publicado_em": "2026-12-09T10:53:50-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Motorista morre após caminhão carregado de frango tombar na BR-376, em Ortigueira - Rádio Paiquerê FM 98.9",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQekthNXBKb0pQOFBpUEtGYUJCWlZwM0xVaUhpVE5aV3JRaGFPaG1USWZDQkwzQk9kRGYwQXA0aWVQczdDSGhodG83bk1LSjZmbU5lU2pVYXZvVm5ESVloMDZqSDlkemVZQWpDV004ckR3bl9mdHVfMkdpWTMxUmxSdVExc01RTUpBZXlTTkM0VXYxRnJKYzBId2w0YlRqVzBMLXpNcGxVRUlGX0E?oc=5",
@@ -33,22 +77,11 @@
       "titulo": "Acidentes na Dutra complicam trânsito no Vale do Paraíba - Life Informa",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVFVCWkN2b0RWa0tuQkVtclJlVVdUSnBsaEdmUVFpbTduM3pWT3Zvb1pOMlRfYTVvOVNlU211NWo4U1N3US1USEF1c3pVbVVvRFpkcEk5YkMyelB4NTJQTzlzNnlxeGhmZkxzUWNfWTBiWHR1UVlCdGphcnpSNXB3djU0bDlGVWMxbE1HX1hpQXNUQkh2?oc=5",
       "fonte": "Life Informa",
-      "publicado_em": "2026-12-09T10:39:06-03:00",
+      "publicado_em": "2026-12-09T10:41:15-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Obras na Fernão Dias (BR-381) em São Paulo interditam faixas até sexta (11) - Estradas",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQVhlUElGSTlyWm5HLUVKeTNTNzh4azZKaFVDbVI0RXdLOS0wT3oyN1R0TmpvN2VDb2pzRXA0YkR0T1VVaktjRk5LRTEyT2g3ZlgzeXJyQ2Y0RUo1dlF1cURObXhoWVVRU0pyLU5jVTEyTDVzeGlPNDlSUldNS2ZDQjUzbER6dTlhU1JWWjlpc1REUjZXbEpBeU1PZXM?oc=5",
-      "fonte": "Estradas",
-      "publicado_em": "2026-12-09T10:37:44-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -173,17 +206,6 @@
       ]
     },
     {
-      "titulo": "Tragédia na BR-277: motorista de Guarapuava morre após grave colisão com BMW em Candói nesta quarta (9) - G+ Notícias",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSGNIcUlGT2NhOEFFR3JCZjVLbVUzeWtRTnJ1cjFnTG5YQlJTaTR5WHNYcDV2TDh5ckhLZi1TLVB4d1ljOEU4ZXo3a29fbWVkT3hvX0Nvc3dNWnJlZ05qWlVFa1E4VjI5bkFoTXNaTzdZWGZpXzByb3U2R3huNWh2SmNaazFzcUM4SXRTQk53Yy1TRzlUampTVWFqeHNGV25xVmxNOFZySE93b3c2SDJaTWJSdEttZGxIckxsSXdoVDRxYjdC?oc=5",
-      "fonte": "G+ Notícias",
-      "publicado_em": "2026-12-09T09:41:53-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Motorista de uma das carretas morre em acidente na BR-381, em Extrema - Jornal + Bragança",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaFNqNE0yallFdkJLMmlvbTIwUGZ0U3loS2dGSjhmcVlGdWF4N3k1WG5kOTdvdEh3a05HQXQySjE4V2NRSlhjX3FrVVB3S3pLazdIWTlPUzMzNTZvbThNZTFrY0lLSGFaaTFyV3IyMmlWUHNJRE9PSGo1WUpGUHJDZFhCb19ldGVMclBfQm1Lcks4TWZHSHpvRDZjbUxrYm1hQjVLRVJQdEpJQUYyU3JWU0ZtS3M?oc=5",
       "fonte": "Jornal + Bragança",
@@ -272,17 +294,6 @@
       ]
     },
     {
-      "titulo": "Caminhão envolvido em acidente com morte na BR-376 tinha placas de Cascavel - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaHpSaUFUQmhsWXVjdGRvaWZSc1pIQldhcEpXNGNnaFVYOG92czNEYTdUVVhjWGZmVlgxakU2Vi1XenUyNnBmQnV3NG1saWtwWUNVNVBKZlNkQmtnVm52QjdwMUlTSnZ2c3U4ZkNhYUdaaXRSY21XS1ZXMVk5LXVrd3EwVEc1WGZmNFNObGpIUVhJVV9fUjl5RFRseVMyMzdaNVlNV0FfTHlZX1REWTJOSURoWDV3YnB0Rmc?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-09T08:52:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Caminhão tomba para fora da rodovia e carreta fica destruída em acidente que interdita a BR-376 - ND Mais",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU1p5VzRSTWhFUlJuRzJ5X1hKNDBMdGhpUGZoYUJFamNldTVsS1Nrb2Y2RktBUk5HNkVNRDFjQklPYlo0SjF5LXQ3VDM1dGJfMXhmMDlhTlFpM0VSYkRIWEdxYVctTi1CVDVWN2l6UElieTdOcnktekl2Nk9md2U5bElaelJQRVpSdUJ3TnZocWRmZmFtM0YzME9ULWI?oc=5",
       "fonte": "ND Mais",
@@ -339,6 +350,28 @@
       ]
     },
     {
+      "titulo": "Grave acidente com caminhão mobiliza equipes de resgate na BR-376 - Diário dos Campos",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcWZGNEpIcU1LNEdEVjQ2dFBITmVSajBOUUhWNC1VTHV1WkdEYlJmZk40bmtqbk5pUm90QS0xZ0JvLWpZUjJaU1VWYldEUW9nT29sVERvbWNUcUROMUFLZnkzRzE0eEVuTmZSdGhZRVhGaW9ZWjI4c3FUWFpLT1liN1QwenR6a0l1SDdXcExpSGYwYl9PQlpzYmF0LUNud9IBowFBVV95cUxOaGROQm1yMlBXdzdnVTM4bDZBRG5Jamh0RmwxcVhQaVNDYUNaTUh5ajk2VlFNNkdHU2l4bjByZWs4eFE2eHBlNzNzTkJFZWFiZzdSTHhUTzF0S25WLWd4NW44M2h0YkpVdWsyTjJ3WHkxY1JpdmtOT2hORlA2a2xVUWNXWDZKV0VpN0FFT1pLVFJNOEFybUhpZkYyMTNSX2lFekMw?oc=5",
+      "fonte": "Diário dos Campos",
+      "publicado_em": "2026-12-09T08:23:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Trânsito de trecho da BR-277 entra em pare e siga no Paraná; veja local e programação - G1",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZEdjbUNhbXNPc1M3R1ZpV1o5czRrUl9oWW1wMGkzbU5YLVFabV93azEySkVuLXJ1SEVPYURMRWpyVHM1YXJPWGtVUWhyMUhEdThiZlBMbnVSTzRRX05HQ1hYSkZ6YjIzeGtHbWpqSHF2Qzk2Y1BBLU5Lb0RtTWpHS1F6Ul85bVM5cGNuQ256MVpGV05CcDlVVjdrN1J3amg2dWlpUExyclk2MFM4VDZuc1JfNnhnbVJKVkx5SmNsbi16YlJNc28xQmtBbHg5NkxGQlhwTF9OZ181YS0xV3dwX2FXZG4zUUJ6YU5FOHJWbnlhUVVueVHSAfYBQVVfeXFMUGRHY21DYW1zT3NTN0dWaVdaOXM0a1JfaFltcDBpM21OWC1RWm1fd2sxMkpFbi1ydUhFT2FETEVqclRzNWFyT1hrVVFocjFIRHU4YmZQTG51Uk80UV9OR0NYWEpGemIyM3hrR21qakhxdkM5NmNQQS1OS29EbU1qR0tRelJfOW1TOXBjbkNuejFaRldOQnA5VVY3azdSd2poNnVpaVBMcnJZNjBTOFQ2bnNSXzZ4Z21SSlZMeUpjbG4temJSTXNvMUJrQWx4OTZMRkJYcExfTmdfNWEtMVd3cF9hV2RuM1FCemFORThyVm55YVFVbnlR?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-09T08:21:02-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Caminhão carregado com frango tomba, sai da pista e motorista morre em grave acidente na BR-376 - Banda B",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TVFhjS25oLWZILVJ2U1l1Z1IxbURGR1hlSHF4bmxvZlg3UGRpbm82U3pJOHFlVnVCYS04RURvS3FoWDBTYVR0UkxCUHNEazFhWF9DU0ZRdTY1ZlNMcU1mSVQwWVIzbDVCUFZEZUVxc0YySHY4WDZ2VlZCVUZ2Zw?oc=5",
       "fonte": "Banda B",
@@ -361,7 +394,18 @@
       ]
     },
     {
-      "titulo": "Carreta envolvida em acidente com morte na BR-376 tinha placas de Cascavel - CGN",
+      "titulo": "Acidente entre caminhões interdita faixas da Dutra, em São José dos Campos - G1",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLUNRRjY2a2RUQUE4T2phM3ExR0xCYlNWQ2tRQU9JNjl1SnViVUJYMy0xeXFOdG0xNHh6R1NyWmQ2eWdzSmlIdXNVbzhsb0Q2YzNDNzdzWWp4d0pEOFhlOXRFc1B6VlpfY0RNb1FSMUNLVEgwU0lFMS00Q1VZVXRWZnVoSkdSMGxqaEhKVUJDQUUwbHNrWlk5V1JlOEgtQS1QVjFmakNWaUVuZ2psR3poTWtHQWJNbHZjaktTMzJoY3NEZ0VWQ1piMmM4WkcxWHpSbjRV0gHiAUFVX3lxTFBLVGlBVUc3ZUZ0djV1V2R4TjhwdERaS2JsXzROSzR2dmUzZ0ZBckFoZGo2NG1ncWl0OVcwNGRBUWJKSlp2MlJHX21USF9yd1RZNDhYa3YxOHp0Y2VDdG1wNlY4aXV5SUhjQUU5c09NQy1sWHBQdmk2Y0dLeGY3QXN2R2JoNTZBelVLRm80a2tjOG9NMlJDMDI3Ymhfek1kd1FNUks3ckZmM3F2SER1TDVNb01USXI2Um4xZ21QTmFid1FOWGpEZ0FLNXIxNk5FeVhoQUJ1VXlMTVcwVVpmUVJLOXc?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-09T07:30:44-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Caminhão envolvido em acidente com morte na BR-376 tinha placas de Cascavel - CGN",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONE1PakNQay1pNHNuLWt2WmdqbV9Wa3NJemMwYVlBVk1ESkR6NFo0c21sZkpPalBaMndfOUtYODZVY0tDbC1jN1N3ZHN4MW1aaWw1LTM2MnZFamswSklRQ25PcFRiaVJJQzA3dVU3WWVWdEhtS09XQmUxMDc3OHNpUGhxenRzMVU3ZGM5ZUxPZFZUZHk3TGw1ZzlSOHpobHVTLTV5bXBobm04T21hYVE?oc=5",
       "fonte": "CGN",
       "publicado_em": "2026-12-09T07:29:00-03:00",
@@ -389,6 +433,17 @@
       "publicado_em": "2026-12-09T07:11:44-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "OVALE: Colisão entre dois caminhões bloqueia trecho na Via Dutra em SJC - sampi.net.br",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUk5zR3lhTk9xLWlmNHhVaGtvT1prSXBtdElRVS03SXdMdENFbW9Iak1rUktvMmlZU3BiUU16MGRHaldLcjlQZGNiWXhmTDJMTkxpU2xyVEdiWktSZDc3bXFIUkRiZnFfdDdsUks1UUxkaUdMYTdEMXBMSHJ4QnpuX2NTRmNFMXVucjBVS0RaS1Q0clF4WmJMeWI2bURMNGJHaFJCZTdFWmxDaTIyLTVzVUI2ZlR6WXh4NUJYVlZsZUg1TjJnaDdZTWhmbGU?oc=5",
+      "fonte": "sampi.net.br",
+      "publicado_em": "2026-12-09T07:01:55-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -427,6 +482,17 @@
       ]
     },
     {
+      "titulo": "Motorista morre após carreta carregada com frango tombar na BR-376, em Ortigueira - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSm9HdVBwLXc1TUJyNUdOQWZ2RXpxaHlLVmtSbDhSQXM2TTJUTGxSYUJJR21uQ3Y3M0dSS3l6bkdRXzhrUWhTZWZqSFhZaUNTSE1CUl9CazJZdE9NV29kVklKZEwwOFB6WFFRUExPS2xIOGhPeUpwUmN3VGFsUjJNcUNGMUVyVGRiNHpfZURtXzk1N1dNYUlERlZvN0hXUVZ1RjhaSmc3aFFYV0QxZ2o4YS03Ml85TFNqRThpTEtWX1U?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-09T05:05:37-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Fizemos a conta: quanto tempo a duplicação da BR-153 pode economizar? - Mais Goiás",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTkwtaEpyaDFQajFWTm5YWTJlQU10RWRKTi1zcHZlYnZNX2NqQ0Y1NktSRnlQbFNnYkVoLV9pdldyUFVBNHJIem8tWUQ3WllEX29ibHp0SzV6dzNGOG56UDZvQ01vQjlxeFRVZ3Jma3Mwb3Z4dDlPV0pSdVFzalRmSkUwVXJRN08wb2xUY0tIM1FXRFJNM2tIMUw3elZpeDZxNE1NaWd4ZEM0TkE?oc=5",
       "fonte": "Mais Goiás",
@@ -457,6 +523,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Engenheiros se reúnem sob túnel da BR-116, em Novo Hamburgo, e explicam por que pilares e estacas já estão com ferros aparentes - DuduNews",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdGY5c2JzdEE4bXEyUjlNY082SjhTaDVjREFjRFRkM3V4VlBwUkVSWE9IbE9zWmdRMXY5ZFNraTdjLWtJNUlWRXpkbUlEUUk2LU9sbmNhZjJZUXlHZTZQcWtHa1lneGhwT2ZPNzNSVzFQd3RlbWNsT2lad2NURmZPaVAwY2hHOEhnZ3lieTFWS1hPV0RLcGNjVjVvWi1VNUYtLTRzYVZlZ2NLWEFveWptNFhzenJ6UFE1d2VJVHZYMVl2UGxBM3JsTVNOOGhPVGhUcWZTalpSVXM4YlBnc1JvNTB3X0M?oc=5",
+      "fonte": "DuduNews",
+      "publicado_em": "2026-12-08T22:17:32-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -501,17 +578,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Cachorro atropelado é resgatado pela PRF na Via Dutra, em Barra Mansa - G1",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUxqd2g3QjRIVDBUeTVQcW4tQVlSZmMtVFR2SjRCMWp1Um9WWklMZ1ZhOU1XdjZEYldrTk5NSWZYcXRRdVE4R0ZXNkt0aFVFLVFXeFYyN3d6djVxOFNiSFlOOWo0OVpVWnVseGZyMjQ5YUplSUl5U3dEWGNJanh2cEdUWFBnSGxYT0xXZWRSb2wzY3hmaXdtdFN2dmhGUUsxcnpRMXVwUmFPcHFaS0JMREp4TzJBcC0wSHVfd21yTTl1R3hpR3hZQW1uZW5FN1JXbnN6T19qNNIB5gFBVV95cUxOVUlUeWdlV2VuUHJjZ3hhUWRYOWZhYkN1UXFZT1FqQTN5aGY1TWpJUG14UndrQ0RFLWVzS1ZCcU95UWRaUmRaNE5YU0N4clNBZi1JaGxVLWM0YVJLOFNKOTdBNUUzOWJmVEgtUkg2OWFrRFB4Z19WT3ExYkxzTTcxS3JmcHNQMVBYOVpFdUEzOHhlVlN3Q1otWURDQjJ6SGdDT0UtajNndjNSNjM2a1BwN3BrVXR6X1FxQjNvNHRyX0FVaDhYTE5lOENZMFZTallXQnZ3NndkdldiRTFjbnZ4VGp6S2F4Zw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-08T19:10:25-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -578,17 +644,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Via Dutra tem obras de pavimento e tapa-buraco com interdição de faixas até sábado (12) - MEON",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMTZPVjlaTVVObGZLdUx3RzRrLTdtUDA4VWpoM0lURDNTUG9Kd0M4Q1JReFRwZTAtUGM5SjRieWtDbTBPTWVESXNHbmJQZ0pXdU03empJZ2l3OVJKZFZFMndTOGxKX0JRbmI3Z3Nya2NpX004aU5iZnlrd3YtV3Vtc3EycUItQl9SREdBUVNiVlF4QmdiT2ZBbEdDazlzT3FWa1Qxa2NDczh0MDFoV2dWWkNKZUx2bXNSTE9ZbFZXNkFuQlBqT2NKMnpIcGxEdw?oc=5",
-      "fonte": "MEON",
-      "publicado_em": "2026-12-08T16:00:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -722,50 +777,6 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Caminhão tomba na BR-101 e provoca lentidão no Cabo de Santo Agostinho - Portal Fala News",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWmhoQVV6TGE1dmR2N3l3UU55Mml0SlFsZ3hGMFE5emhtVGVtcmpWQm40RGJJcmhfeGoyLVlsWjVmUWNwU0MyOE5VRmFSYUtBTVl6bkY3NmlkWS1HUVJwTGFBZUdOZG02aHVoTFBoZUlIOENJOC1UNDI0MEE0ZXhaeGoxWE11bG5xdmcw?oc=5",
-      "fonte": "Portal Fala News",
-      "publicado_em": "2026-12-08T12:12:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
-      "titulo": "Interdição de ponte provoca congestionamento entre viadutos na BR-116 - abc+",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2xEYUJNREFMaVZLaHQ4RHdrZlVHSUZOdDJnYWFROHcxRFhyWTlic25nQkdYQ1pZZmt1MEF2dldURXZLcWl1Vmt5VjQ5ODBzMXYzS3RrLTV3Y1Z3WTVQall0cVN4MWZJTVBFNTlZZjMzSnRYZ2pVbE00YWxKM0FMZXNZUkVSXzE2MnZLLURvdXprcGJCT0pvRmVQX09COW50bndN?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-08T11:27:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Obras na Fernão Dias podem causar lentidão e interdições em diferentes trechos nesta semana - Varginha Online",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNnZtZ25qdVg3WTNQNk9tcWRzek1wR21McllKcl9panBTeTR2Zl8wMG4zbEQ3ZUluc1FuTkx3R19jb1JpMU5ZbUNsVmd4WWpYVU5yRFhGMV81VjBYazJIN2JJUXhTRVhodlpIRnNhRVV3V1VPclpuNThCdXc0akNkZzRRNERHZ3JjWHU0aFRQY3cwZWRNRFFPaEtHZGROWDEwQ3JOM0VhdW9PR3JXQWo3Y2pFdWo4NjJkd1ZmU0VEa1ZMUjd1YlVIYk1ZQW52Wjhi?oc=5",
-      "fonte": "Varginha Online",
-      "publicado_em": "2026-12-08T11:01:18-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Adolescente de 13 anos morre e mãe fica gravemente ferida em acidente na Fernão Dias, em Minas - Tecle Mídia",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWXdrRkotR01zREFNS2FYT25VQmpicHRyTEJUbWVaUmh4bWFsVHpTZGswVDc3SUdfWHlaUGFOWExISzRlQ2Q0V3FQcXliMlpqY1JxaWgtaFdvcDVNZWFDR0E0NE4xT3NRTnBEbGhxb294MF9USG1vUlRvYk81RkJTT0t0U2RYUjlQcE1VZ0RMLXZnd0trNVNpbmtzX2l1U0Rydm5VOVVPazN0UkZLczMxQUNkZ01YcnJkMHRuM0cxSExiaDJuOHRN?oc=5",
-      "fonte": "Tecle Mídia",
-      "publicado_em": "2026-12-08T11:00:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
