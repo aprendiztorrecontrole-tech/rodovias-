@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-09T18:53:55.113402-03:00",
+  "atualizado_em": "2026-12-09T18:59:14.489581-03:00",
   "estatisticas": {
     "critico": 22,
-    "alto": 25,
+    "alto": 26,
     "medio": 4,
-    "baixo": 21
+    "baixo": 22
   },
   "itens": [
     {
@@ -16,6 +16,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Ford Ka capota após colisão com BMW e motorista morre na BR-277 em Candói - Band",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWklpcDFTVnFFZTM3VnRWQW9tQkUtVGRjQnlsblAxX2FwV2xpbi1rWXNHY1R4elIyVGQ2dU5veDdxbXRLdVlnOXZYTzZURzNVMDNGeUhpWFZSR19yWk9BVFBnLTNELUw4UFV4ZHRVc01yN0hHSS1MdE5YVV9QNXB4V0ZTRk9QcEZIcV9zZC1ocXJzdzd0TDJ0bVp4ZHUyNEV6RjkxUV9zOUFnY3JUbkE?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-09T18:00:51-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -63,10 +74,10 @@
       ]
     },
     {
-      "titulo": "EPR Litoral Pioneiro inicia cronograma de liberações parciais da terceira faixa da BR-277 - Correio dos Campos",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVXRFMlpqM1hrMGNQVzhUZTAzbXZvdHNHVXFRaU9BXzk0N3RFbTBXU0dBczFrWTVrTFVzQUhVdjNFXzZzYmlaMzIzZHlMOEpVekNyWnU0V1Exd1lSWTgwemUtdlFoLTlsN2R2cnhULVd2MHU5SVFjYkxpSHR0dk95WUxOTHpxZ1lMLWdZSjU4UWdONWtiSHFGaWFJRS1IYnk2Z1kzN1lUcGlMV1N4VElib2RXWWhZaXZLUUVwOVBfdC1feHBuTHI4?oc=5",
-      "fonte": "Correio dos Campos",
-      "publicado_em": "2026-12-09T16:25:44-03:00",
+      "titulo": "EPR Litoral Pioneiro inicia cronograma de liberações parciais da terceira faixa da BR-277 - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONWpuZFlBOHFZcDVFandhMlFQdHhraGwtTk1BSTBZRG9jVXRYM0t2c05fa0hZQXY3cldfckRVUUZGSExPNVRXSFlZcndjZXJYS1NlM3hIUzZ0QmVxOHRVSkYxUTdpU1dlR0FxSlpZTk5YbkwxcmxBdWRLMVVGOFNoLWNYT0UwVFZLajFzTFdEYUhnS3Joa1JhRFFsd2llY1B5R0dxV0wwcjR6cXU5bFI0ckw4RVVwY1BLM2xyZlR3?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-09T16:43:43-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -349,6 +360,17 @@
       ]
     },
     {
+      "titulo": "Acidente com caminhão e van na BR-376 deixa feridos em Guaratuba - Band",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUzA3RzJMRlk1TFVPQ01SSkwzOTY4Q3RPTjFjWE9LczRYYzZ4cl9KSDY4UnVKaVZhZDQ0a3F6c0xEU1dwWi16RWM2M2NaNzRsYk5mQm1jc0x1eTdiOGZnLVVoczY3UDNwVXQ4cHZLZ1FobTZzMFRaUG1JUm80bmdlVkNiSEpjbzFSRHRNNzRtZnVRa2sxMDVDMk9EZ19ldkh3alE?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-09T12:07:02-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Novo ponto de parada para caminhoneiros na BR-381 terá vagas para bitrem, tomadas para frigorífico e área para cargas perigosas - Blog do Caminhoneiro",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZTRqSmk2R1hVem1wM2NuQ29Zc2tjMEpScmJhMVFqdHlEOS1oNEFVQlh2VUkzdUZJY2ZPUzhXNmFwU3BWVUQ0TEttZl9mV1c3WEljbDExQmd3aG1VcnJyS05NTUl3bE12cWkyVHNCR0NGeFp4UnBhY01zRXVzRXRCOUZBRWhWZEw4aUhjdi1STkFCaXFyVXNkbVhDZWZkcTNBZGZjaG9LNDNEYzVNZ1hVSlhlZWJnQ1VrNEVaSWVYOFlhRWhWWXBiMFRrR21ianNZNy1kdklJU2hUZm93WWZJWXJNaldublJiV0QyR0JPcDBYVFJlTUFaT0ln?oc=5",
       "fonte": "Blog do Caminhoneiro",
@@ -366,17 +388,6 @@
       "publicado_em": "2026-12-09T11:42:00-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Jovem de 25 anos morre após invadir a contramão e bater em BMW na BR-277 - Tá No Site",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQjRDSVdTX2V5UElORXB3NjZ3UlhuT1hFdlYtMF9wLW8xM01wd2txLXlfMjVobDMyQklWVWpOVldZeWxrd2tTVkV5WEdvMWx1eHFpSDBHekJXUWFFakV6RWhNYzVTYjNnaGJSOGdZUzZPZHBROEZvaXZnQlhtMzlOUHlySGVLZkF0U21qcXlNdkRiTlo5VEIwd1VVOEFra01sWmp6cFNNVmhJcDl4OEhha2s0Uk1kdDk2UGc?oc=5",
-      "fonte": "Tá No Site",
-      "publicado_em": "2026-12-09T11:36:16-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-277"
       ]
@@ -401,6 +412,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Grave acidente com caminhão e carreta interdita totalmente a BR-376 em Guaratuba, sentido SC - O JANELÃO",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSzVjWkFTYVFtb0c2NDRyY3M4dG1lb1VZUnUwbnpxWkhaNEgzVC1rUGxVY1ZJQmJNMjRpa2xib29FLU1nbFlWMDR5cHVydVVsSzBWRGVPNDhNQ3M3U1ZiS1ZBSDNSTHFzRk4xRXZWVEdmYnNfM1VaT2VzLVJEUVA3dEdfcUJxRW1HbktzY29HT2VUbE1vaW9HNWxnZWtEeGJVRWZRRk5lcWtkdjRSUl93eDRZT1JHcWZJS2c1Tw?oc=5",
+      "fonte": "O JANELÃO",
+      "publicado_em": "2026-12-09T11:05:34-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -459,17 +481,6 @@
       ]
     },
     {
-      "titulo": "Jovem de 25 anos morre após carro invadir a contramão e bater em BMW na BR-277 - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUhldWt3WmFkRElCRW5YOGN6REdkdkwwUU1HZFB3d3J1OC00eWtuc3lYMVRXUzVrWnRkRTY3c0dJX2JPN1BrbV9PWTh6elhmSHhNSERITnpkQlFCVENQNmhCdHRPM25kY2pJcUN3NXhOZzdEZUNKZUZHNFBkRGc2RVhlZVhmSVg3aEplUE03VUZGX0RVN1FXUdIBngFBVV95cUxQaGdxbmZzZlN1cllJdVhlbjUwbTY5dUZzcWNSYlJXZFBZNUhJOTNucHE1eFAyQXBxZXJnaFptMk8yR2UwaDJ1VWY3N2d0dHg3TGYwUFFVUDdWVEp6Y0JyM0EwRldmQ19FWnh2dXZwVlJzaW5QenhYbmE4eDRGclhZTUVIVDhhNG5zSGNteGE5bXp2OGcyQjk5V3JGM3Zzdw?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-09T10:32:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-376 em Tijucas do Sul: batida entre van e carreta deixa seis feridos e bloqueia rodovia sentido Santa Catarina - Folha de Curitiba",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VdFZScUI0VGpmdGtIV1dGMU45eTZZaXViVU5zRE82UkNTRE9ybmU4Zmo1dzNxbVllcHFMZGV5YnBVSE5xQ0hMNHllbVR4Zm1tYzJUc2FXbGtJUWNWdmE5Z3cwbUVRY1pJd3ZqeEh1UmpBSEhCaVFBU0JfS2d5Yjg?oc=5",
       "fonte": "Folha de Curitiba",
@@ -489,6 +500,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Motorista morre após Ford Ka invadir contramão e bater de frente com BMW na BR-277, em Candói - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaTFGTlBieVJWNDRsYmc1VWZaZEh0ZEs1aFhjMlJZWWE3UHhtM0p4c04zdUdNTGt6UTBzVG5EWmRTUmNMZnc2NUNiMVZ4WjRZcXhDRFRxR2ZhUGxYa1h4dl9MMUNQc3lvMFJLakd3ejFYWTdtcEt2bEZGeWI4X3dvdmxENmFkUVNfWFppTlRoUzZ2dzlPckFUZ3hYUUR6OXJCcFIyUTlRODZSVzRXTFpqTVFmb1NOR2haN3BMZmlRRDhITFU?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-09T10:07:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -735,6 +757,17 @@
       ]
     },
     {
+      "titulo": "Ônibus de viagem tomba na BR-376 e deixa 10 pessoas feridas em Ponta Grossa; oito pessoas saem ilesas - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5COE1mVFpYYkI4Zko3cE5zTTYzQmtSM0tzQTJXWGlIb1ZKV2hHVEVjWXp4emRXbTE3eFhCanZwZDREZDd5RWJWQUJpOXNVa3QyZldEcGNGM0lLM1VPNFV2OTA3c2drUjhDOGtxOWJiRFJXenoxZDhR0gF8QVVfeXFMT1hEOFFON3U0Wm0yQnpETW53Mll0aFR2MnhteUhNQUtCLU5vTlNLZndIbVJEc0xBTExUeUJFYjNaZmVqMDFjcUtDR3RJdkNCU2Rka3c4WmpFMVF5TnlvX2NCT2VOYVlHX0dCaTJFWDNFbkFmYTFRZUlwaEM5Yw?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-09T03:29:27-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Motorista morre após carreta carregada com frango tombar na BR-376, em Ortigueira - CGN",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSXduUWdXMlZuWFFGbUk2d2x5Z014WDVrd0F3MF9JTV90UWdBRm5ya3M5UEFqcjVrN0hKaGdkOHI3NU4yS2ZIOUpLeW1Cb20zQ3Fpb2RDSXdWYkhEVDdmQmoyYU13X1QwbnJ6VEpBb3RfVWVmSUpaMUZPODRJNnVXaHBBR3ZWMHh1Z0FSN0xlUlNCRXQ5RjVvREtmY3p2ZnM4emlmam0tTUkxMEVidnM0QnQ3bDhCUQ?oc=5",
       "fonte": "CGN",
@@ -776,17 +809,6 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "BR-376 terá bloqueios temporários nesta quarta e quinta; veja os trechos - Tribuna do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXJLQm1xSU9SZlVnT0lSajRON2I4M3E0cmJnYTd1eGJVd3VseXhQOG1ZRHp1OHNfUjFmM2JEdzBPQmFVQ3UzT2hzb21vTjJvUU5nWXNoY2NvRjhIekRnVDZMRkk2dTQzSXpmeDdQQnQwdUJBaTFzallHLXJpUjJUdXhQVjRaaHFvR0hwUjZhcWtKTmRqbVRlc3UtQUU0V1hCc3FuYnBOVXYybWd00gGyAUFVX3lxTE1YdWxXTWlvaTNxSkV4SlI2cGFCTE5oME5KNEJ0TU5aeTJtUFFxWkk0N3RROFRBRndObGs5cmdDWUIyUEtFcDBERW53LU1abDFVU3V6ZVRpdHgxbGt1VWFTQV85OWhXX3lEZjBuNTRvSDBiR1BRR3FhWTdTVWZRU0lkM1FnMTdlSFZBTlBFYlpuSW45Vk5XNTJiNWRYSGZETXhDeURLU2NrSXk5RkM2Q09zYlE?oc=5",
-      "fonte": "Tribuna do Paraná",
-      "publicado_em": "2026-12-08T19:39:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
