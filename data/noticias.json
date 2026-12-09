@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-09T00:08:37.094159-03:00",
+  "atualizado_em": "2026-12-09T00:09:34.508150-03:00",
   "estatisticas": {
-    "critico": 13,
+    "critico": 14,
     "alto": 18,
-    "medio": 10,
-    "baixo": 20
+    "medio": 12,
+    "baixo": 19
   },
   "itens": [
     {
@@ -27,6 +27,18 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Motoristas enfrentam 41 km de filas na BR-376 e BR-116 após vazamento de diesel; veja os pontos de lentidão - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRG82UE5kSGVPcWtya2JtNnN6WjRoOUFITV9KOV9BMFo4WWpvYUltNjJTYWY0V0dWWXR1ek9aQXAtRmNuUUVmcW1TMk9zQ0NMcW5weDBjeUZLcUtNblFUTUlxZ1hmM09INkktUGdJd2F5VzNyS2RoQ2x0cHNTanRTR3o1dGhfSDBsaGRKcGR3bnQ5dk1C0gGaAUFVX3lxTE1fMnh0enB3cWtMdk9Va3pUVXE1THdrbTdfajdobU92STJmM3cweTljUS0tZzg3U295M01BY3RlQ2Y1ZkJVME5feHZ2UzhXQnI3THlEV3dWRGtrOEZlcDRkaEdCdEpmRW1DQ2FGRXdfRFVqeXBGcE1kM1RTemc0VW0zQ0pCeXNrbVJFMy1ONkdOc2QxQjV6T3JSNVE?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-08T22:38:24-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376",
+        "BR-116"
       ]
     },
     {
@@ -85,6 +97,17 @@
       ]
     },
     {
+      "titulo": "Trânsito ao vivo Rodovia Anhanguera, km 36 – Cajamar/SP - Destaque Regional",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzliS041dXhLTklLVDNKN05YYS1nLUFPaldPbnh3UTdBSzhkNmlUSEgycHRwRjBVQ1JrQ3hWNTJkMlhpRDZUejVjQi1YUnlOcVh5bjBXcUZzOGhTcWhHYURoUWZwdlQySkhQOU1QUUZwTldfOTB0ZmxObExJaGhLUFI4V25TYzJtZWJBTw?oc=5",
+      "fonte": "Destaque Regional",
+      "publicado_em": "2026-12-08T18:59:06-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
       "titulo": "Batida entre caminhão e carreta deixa um morto na Rodovia Anhanguera, em Santa Rita do Passa Quatro - Notícias de São José do Rio Pardo",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNalB4eTlETEw0TkFWbGxQcGRoeGp0SGVQMkN4UzljaEREbFk3OGc1ZjJjRmY0Q2t1bVVOQUI5X1lLUVpwamRnTWxGSXZ0Z0o2ZHpsSWFueEtldWxHLU55QkRKcGVINUtIX1A2Nk5QQVBnVEo3dGRQWVlKN1hGZlVvR3B2THJ1b3dhSVZ3eXJfNWpTVm8xZ240MldMRGNTV3lpRUxKb01YZmdXblh0bUlEWUg0a09xejM3ZXIyNEVSTEZzZ0Nmamo3Ng?oc=5",
       "fonte": "Notícias de São José do Rio Pardo",
@@ -115,17 +138,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Trânsito ao vivo Rodovia Anhanguera, km 36 – Cajamar/SP - Destaque Regional",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzliS041dXhLTklLVDNKN05YYS1nLUFPaldPbnh3UTdBSzhkNmlUSEgycHRwRjBVQ1JrQ3hWNTJkMlhpRDZUejVjQi1YUnlOcVh5bjBXcUZzOGhTcWhHYURoUWZwdlQySkhQOU1QUUZwTldfOTB0ZmxObExJaGhLUFI4V25TYzJtZWJBTw?oc=5",
-      "fonte": "Destaque Regional",
-      "publicado_em": "2026-12-08T18:30:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
       ]
     },
     {
@@ -279,6 +291,17 @@
       "publicado_em": "2026-12-08T13:00:25-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Via Dutra terá alterações no tráfego para obras de pavimentação até sábado; confira trechos e horários - Click Guarulhos",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOUtLVG1HRklETHB1SnBLUG54VU1mS2RLVFBCQWtQb0ZTc0pESHRZVmt5NFBkelBmY3JnX2RneTkwTW5FV1BOb1dzMXVaSUUyV2Y5THUtSTI0ZXhKQkVkcXYzSlVWMG9pSnRPQUJ4bmpjbjdWbEFGQ1BYRmxIR0plSnRBZkpWcUNubmJXemZ5T1NoenVkb19GTng1SndPWEltU1VpYnNwVHYxTTZiM3QySGRmSWpXbjFKT0pSMlF4ZzlDMmlNNUdlbm05bW5fTVJTbUZpSHRUckpsek1YVGtSSg?oc=5",
+      "fonte": "Click Guarulhos",
+      "publicado_em": "2026-12-08T12:50:05-03:00",
+      "resumo": "",
+      "severidade": "medio",
       "eixos": [
         "BR-116"
       ]
@@ -552,24 +575,23 @@
       ]
     },
     {
-      "titulo": "Concessões da BR-116 e BR-282 têm leilões previstos para 2027 - SCC10",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXNqWWFaYXNlUGR4WTZsbjNfYllvQzduMFA5TjQ4eWpubVRQb1VJWUQwTzBBRTZ3R0h4SjBzTXJleVRDWnRlSkxTZ2xoM0w0UDd4NFIwdTFVYy1xM1BFakRSMm40UDZfT2c3RmVXNEVFUnBtTUFWRUNTSl9CZWg0akZnWGZsbV9kRVFYTVFRdkdpbFBzQ2x1MWdR?oc=5",
-      "fonte": "SCC10",
-      "publicado_em": "2026-12-08T08:59:38-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116",
-        "BR-282"
-      ]
-    },
-    {
       "titulo": "Morre jovem que se envolveu em acindente de moto na BR-116, em Caratinga - Diário de Caratinga",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdU9JYkx3a0RhSVQ2TlNfM0VUT1VOYVkxdHoxaldMQkFKdDI0b3cxOU1FSUd4VVVxNlN1M25CX2wwbjJ0c1dnQnBTVl8tRW4xblUzRlVhTTZXNjVoYXFRdGZaVFlEWlRmRS1TYWhZR0RYRVdpYXBvWWM2RWtaZ3ZPQkNaWkE0dEVNMy1JYVI3RGNuN1QzbmlWc2RsY3ppd2lQNF93Y0Q0RjRYTUdxOXdtdmcyZw?oc=5",
       "fonte": "Diário de Caratinga",
       "publicado_em": "2026-12-08T08:54:00-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Obras na Via Dutra seguem até sábado (12) e podem provocar alterações no trânsito - AgoraVale",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONm1ZOXh3UG1Gb2xTRXpVcDg0OUIxTE5TVmNCYkl1eFQ4RGZLTUpyMmdnVVg2NUgySVRRR2dvNlpVUEs4LWxLeklGbHp4R1YzSnRoRlVHck9IWjlEbnp5Q0dxR05NRDBRNkxGalBSQmpZZGhjcG4tU1U5OWoyM3RSckZ6M1NGTTJxdnRXWFRUYTNKSkEzeVhwQVhyTkhlcGVSOWsyX0ltY2dzZzdjMXpoRzJ1UTBOV2VFamRrYXpmSQ?oc=5",
+      "fonte": "AgoraVale",
+      "publicado_em": "2026-12-08T08:49:12-03:00",
+      "resumo": "",
+      "severidade": "medio",
       "eixos": [
         "BR-116"
       ]
@@ -663,17 +685,6 @@
       ]
     },
     {
-      "titulo": "Bispo de Leopoldina se fere na BR-116, em Miradouro (MG) - folhadepatrocinio.com",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxa3I0UXFIUDVjNkZqTXdLZ2RxaWNrUmNSZ09SU3c4Zkg2akd0dThyY25Za3E2dk9tTm5jQzczZ0FCM2J4WnRuNUxpcEJmbExmWEl6NG1ZMTZBRXNoV3dyc29WaV9iV1dmYnJ3RnBQNFF2VXRY?oc=5",
-      "fonte": "folhadepatrocinio.com",
-      "publicado_em": "2026-12-08T06:20:20-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Motorista morre após colisão entre caminhão e carreta na SP-330 - São Carlos Agora",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZFlGQllTSGw1OWVpcU4tcFNSa21abHdBVWZZcFZGSmRRaEI3T2h0VWhtVVVhYk9aSWpaZU01TVMyQndCLVgwZDFTVnhqeU1qazVkRk5JZ1BnN2tEdTN3VHlCajhpaUNuVEpodHM0c2hab2FwOUU4enpGdEExTW9LUjhHejNuWnFtVGxHN09SVy1NeHhabHl2eFRjMnM4OXBKdnI4Qm8zM1RCX1NNMEp4YWxGVTQ4dzFNMDJkcQ?oc=5",
       "fonte": "São Carlos Agora",
@@ -682,6 +693,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Vídeo! Prisão e apreensão de drogas: homens são flagrados com 320 kg de maconha após perseguição na BR-376 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2dRdWtGLW5vMXRfOUg2S09KLTBWYTMyaTUtdXd5akdQc1pLaERXU3RRa2M5LVNGNklfLUowYXB2TV9sM0Q2RjJUSFRPeEllNzdpRHhNdldUSEsyVzhVbElBd3p3SkFUQnp1VVVfTFNBMW9QVnZBVGRRSzZ6RnVNX2NwbzBJTURMQnfSAY8BQVVfeXFMTVcxbjk2bVNfYjF4YWJlbnhic1lBX25HMDlqX3Bwc0lVVW92U0s1UW44by1rYWRUQUZKUFA0V0VIRk9NMU1qNGVrWmRjaHZKdHhMVHExeU53R3h1N1FUaUI5NFVPa2tERDgzdzdDVXRHRlBJSUNMU0ktM3kzTDFQVHhTSTFEYW1DT2JRZDF6YTA?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-08T00:45:47-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     }
   ]
