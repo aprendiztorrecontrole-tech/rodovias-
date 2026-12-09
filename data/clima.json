@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T15:27:09.782711-03:00",
+  "atualizado_em": "2026-12-09T15:29:53.398315-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -236,6 +236,24 @@
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
     },
     {
+      "cidade": "Piracicaba",
+      "uf": "SP",
+      "temp": 22.8,
+      "sensacao": 26.4,
+      "umidade": 99,
+      "chuva_mm": 0.35,
+      "vento_kmh": 10.7,
+      "codigo": 95,
+      "condicao": "Tempestade",
+      "icone": "⛈️",
+      "max": 29.9,
+      "min": 19.9,
+      "prob_chuva": 94,
+      "chuva_prevista_mm": 9.7,
+      "vento_max": 14.9,
+      "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
+    },
+    {
       "cidade": "Paulínia",
       "uf": "SP",
       "temp": 27.9,
@@ -378,24 +396,6 @@
       "chuva_prevista_mm": 21.0,
       "vento_max": 19.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Betim",
-      "uf": "MG",
-      "temp": 29.1,
-      "sensacao": 33.1,
-      "umidade": 57,
-      "chuva_mm": 0.0,
-      "vento_kmh": 2.0,
-      "codigo": 1,
-      "condicao": "Predominantemente limpo",
-      "icone": "🌤️",
-      "max": 29.3,
-      "min": 18.7,
-      "prob_chuva": 69,
-      "chuva_prevista_mm": 1.6,
-      "vento_max": 12.2,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     }
   ]
 }
