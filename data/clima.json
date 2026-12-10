@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10T15:08:44.329050-03:00",
+  "atualizado_em": "2026-12-10T15:14:24.961773-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -326,24 +326,6 @@
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
-      "cidade": "Guararema",
-      "uf": "SP",
-      "temp": 25.5,
-      "sensacao": 27.5,
-      "umidade": 75,
-      "chuva_mm": 0.15,
-      "vento_kmh": 15.0,
-      "codigo": 53,
-      "condicao": "Chuvisco",
-      "icone": "🌦️",
-      "max": 28.7,
-      "min": 19.0,
-      "prob_chuva": 94,
-      "chuva_prevista_mm": 1.1,
-      "vento_max": 19.2,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Candiota",
       "uf": "RS",
       "temp": 27.3,
@@ -377,6 +359,24 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 10.7,
       "vento_max": 25.1,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Itajaí",
+      "uf": "SC",
+      "temp": 28.8,
+      "sensacao": 33.6,
+      "umidade": 72,
+      "chuva_mm": 0.0,
+      "vento_kmh": 14.1,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 29.2,
+      "min": 21.2,
+      "prob_chuva": 88,
+      "chuva_prevista_mm": 1.5,
+      "vento_max": 15.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
