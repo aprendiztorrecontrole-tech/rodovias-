@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-10T17:54:11.855065-03:00",
+  "atualizado_em": "2026-12-10T17:58:13.468355-03:00",
   "estatisticas": {
-    "critico": 32,
-    "alto": 18,
+    "critico": 31,
+    "alto": 20,
     "medio": 4,
-    "baixo": 24
+    "baixo": 25
   },
   "itens": [
     {
@@ -25,6 +25,17 @@
       "publicado_em": "2026-12-10T16:30:51-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Motorista provoca dois acidentes na BR-116 e é preso pela PRF na região serrana do RJ - R7",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcTZyX2g0NmxaU0FneEM4S2hrY0hUSkptUWU0b0NaSEdaYUFNTjFuVmlRaFdWWVhha1h2NERNWnVVTHNJSlVhOUxrV3c5bzk4bFR6a1hoTGdRY1MxeUE4VmNQaTl5SHBhUjdGWmhoWVhuNlBrS0pWbFBBd1lGNS1reWtRTWRFWTRYQ01EcHV6UFoxek53QnF2OHRkclU2R3dLZ0dCZjQ3OURyZWZvNllWcUdzMmRWVWs4VXR0dnBHWUg5Nk1HMDdCRVF0UGZUVDFjWVJ6SG1GQQ?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-12-10T16:27:07-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -273,17 +284,6 @@
       ]
     },
     {
-      "titulo": "Duas pessoas morrem após carro sair da pista, bater contra estrutura e pegar fogo na BR-277 - Oeste Notícias",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZkpXekVqX1ZJYWVyZTduRTZjVGc3QUsxWkhibS1sekhpZ3E2UnFROXNvc0R2WTcySElSZkkyYU50Qmh1djJHc2l3eTBwZlgySjdjc3RwV1R2VEtPRktPME9LTk5nYVVJcGJIZHpxV1UxVENDZjBOMmdTWm1UWXJ2alMyWGNWSXFkU2xMeUdISHFtRXhfdXBFRVZpdWpXdlBKQzFiUWhDVGFuZndFZk1TcHlsNW5pemkyTHAzaDhCOHA2SnJVWjZCc3EzZlc?oc=5",
-      "fonte": "Oeste Notícias",
-      "publicado_em": "2026-12-10T14:05:24-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Motociclista morre em colisão frontal com carreta na BR-369 - G1",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNckItZkZ6eDBWX05sd2ZnYllqX0p0aTVSMkZUYUZER2l0enZOOXJLREo3a1M0NERPRjVQUjBVY3dEY0N0RW5SQW9QOHlyX09LeWluOGZvbkwxeHZURC1hMjVHSVNoazNrSDl4M0tjQllaYXdmc09EcDRvZzFmcV91WkJvOHpKdTBaQS1vSVpXZUVZNEFfbmU1V2Y3NS1fajJyMGlXaDhEUFQ0Tk8ydk1JdDhMZE5ZdWh3cW5kV1JTVW1ubmg2UW53S1BoZDhjSzdFRmhTb2pEVXFfaGNMa19nRllCSjFkcGpmVnoyOG9RT2xtV2tD0gH0AUFVX3lxTE1yQi1mRnp4MFZfTmx3ZmdiWWpfSnRpNVIyRlRhRkRHaXR6dk45cktESjdrUzQ0RE9GNVBSMFVjd0RjQ3RFblJBb1A4eXJfT0t5aW44Zm9uTDF4dlRELWEyNUdJU2hrM2tIOXgzS2NCWVphd2ZzT0RwNG9nMWZxX3VaQm84ekp1MFpBLW9JWldlRVk0QV9uZTVXZjc1LV9qMnIwaVdoOERQVDROTzJ2TUl0OExkTll1aHdxbmRXUlNVbW5uaDZRbndLUGhkOGNLN0VGaFNvakRVcV9oY0xrX2dGWUJKMWRwamZWejI4b1FPbG1Xa0M?oc=5",
       "fonte": "G1",
@@ -325,6 +325,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Carona de Ecosport relata momentos de tensão após caminhão e carreta se envolverem em acidente na BR-277 - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcFJZUlg1MnNWLW5IWXREM3g0LW9ZSDNQc1VNZkRzMjhtYnRzZG9LY2pRMVM4eGRld045Y0JXR2hSU0l0a2dpbVJ4YnBzLXFYUHktT0dpd2ZVOTZEOEEtSFBuVmJ1N1BoQ1pEdllxb2wxdk94b3U0dkRrekxrd1BXZ3VNZlI3Y0NjU1lJZ2ZZN2t2MjlibDByZlZWeGhMcVlGN0xaN3N2cDlodWVuWGVQTnFIUnVMdU5fN3BqVnEzdTJoWi1CRTVaVFJlSXdfSHBnZklYeFpGVkx5WlpZMXJRUQ?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-10T12:38:02-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -774,6 +785,17 @@
       "publicado_em": "2026-12-10T06:13:00-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Carro sai da pista, bate contra objeto fixo e pega fogo na BR-277, em Curitiba - Catve",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSFhqeXg2QXBTYjg1TUZ2aXlQejhGU2RhbVR1V08tWDFwcEV0b3htaWVYQmVjc3d6VW1YV2NZWlJac1duWmIxRUgwTzF0VmdpYXM0MXpqN0EwRG9hYXZEZTAxZWlhcDRlUVFVcUJQbkdmSEtxbXNLOXdQejB5cDB4TXZrT3c3WWZLSzVXWVhHcFFJd2JiYUp2RmRVMnZwYmFnWnc4cFVUcjNiOHB0OTE2Vg?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-10T02:54:23-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-277"
       ]
