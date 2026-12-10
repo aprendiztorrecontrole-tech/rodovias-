@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-10T00:51:59.763937-03:00",
+  "atualizado_em": "2026-12-10T01:04:57.682829-03:00",
   "estatisticas": {
-    "critico": 20,
-    "alto": 28,
+    "critico": 21,
+    "alto": 27,
     "medio": 4,
-    "baixo": 19
+    "baixo": 18
   },
   "itens": [
     {
@@ -63,6 +63,17 @@
       ]
     },
     {
+      "titulo": "Acidente na BR-376 - G1",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMlpCOWxubTNkUG1lNHUyRzIzbDFxWE1va2pNcTFhQ0szM2s5aUdvV1JqZjJPcF9vY3phMk03UHNaLXFLZ3dRdnhrcFhHeGFYa01RbjZXTlNnSlZVRHR3X3BGa2wxVHhZNDN5LWxLM0ZtdG84bzAwWDRxZUVwYzFKWnItTmZ3bEJfU2dQSVpYdFd6dGpGQXpR0gGmAUFVX3lxTE43NjdfN3dXMFNkZ1JaU2tRT1hMWV9aU3FYZzdrUVV3R1lybVFJSk01ck54d3ZCZWZlWWxCS1VWVnB4Z2hjMV9lUmZJbU40UC11eWVScm9TTHFHeWFYMDVyRUNtSlplYnV4Nk5jWndZNjhINWRyejUwVlNoeVEwYS1Dc2hxdkMzZUlzVldKZHRpRzFwNGRTWldmYVYzR1BTeUxYMjZTNlE?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-09T19:53:45-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Acidente entre caminhão e moto deixa um morto e um ferido grave na BR-369, em Corbélia - Catve",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2JDVGdDNkkxQk9pQWY3M1kteG5PbzkydkxnZ0VaS2RmWUZNQ24tYVhoRHBEVXRMVG5wak9QSjlnWWRNVlpKN2tFN2xheDN2bTRrbzFKdXNrdS04RDlHVEVybzFUU0RFNUlya1hBLThkTUlEckFONGxBUW5ZMkxpMUsxMDBiMVRDY1JZQXRZUXJkNjJDeXQ1SjVZUExyVlRIbzBxSTktcnFqd0Q1bDROdkVKU1VjaTMxOTRTWQ?oc=5",
       "fonte": "Catve",
@@ -118,10 +129,10 @@
       ]
     },
     {
-      "titulo": "EPR Litoral Pioneiro inicia cronograma de liberações parciais da terceira faixa da BR-277 - Correio dos Campos",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVXRFMlpqM1hrMGNQVzhUZTAzbXZvdHNHVXFRaU9BXzk0N3RFbTBXU0dBczFrWTVrTFVzQUhVdjNFXzZzYmlaMzIzZHlMOEpVekNyWnU0V1Exd1lSWTgwemUtdlFoLTlsN2R2cnhULVd2MHU5SVFjYkxpSHR0dk95WUxOTHpxZ1lMLWdZSjU4UWdONWtiSHFGaWFJRS1IYnk2Z1kzN1lUcGlMV1N4VElib2RXWWhZaXZLUUVwOVBfdC1feHBuTHI4?oc=5",
-      "fonte": "Correio dos Campos",
-      "publicado_em": "2026-12-09T16:25:44-03:00",
+      "titulo": "EPR Litoral Pioneiro inicia cronograma de liberações parciais da terceira faixa da BR-277 - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONWpuZFlBOHFZcDVFandhMlFQdHhraGwtTk1BSTBZRG9jVXRYM0t2c05fa0hZQXY3cldfckRVUUZGSExPNVRXSFlZcndjZXJYS1NlM3hIUzZ0QmVxOHRVSkYxUTdpU1dlR0FxSlpZTk5YbkwxcmxBdWRLMVVGOFNoLWNYT0UwVFZLajFzTFdEYUhnS3Joa1JhRFFsd2llY1B5R0dxV0wwcjR6cXU5bFI0ckw4RVVwY1BLM2xyZlR3?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-09T16:43:43-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -140,6 +151,17 @@
       ]
     },
     {
+      "titulo": "Colisão na BR-116 deixa um morto e três feridos em Santa Bárbara do Leste - Diário de Caratinga",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjBKbTgwWVRaX3ptSWVYeE9oa05HTXVTYThteFdmYkUtQ0VBWEN4cWxsM3hwdXd6QmllWWFORDhfZlVEdGZqZFR4bnh6QUJYWDlOTlVUUUNtTnJnTU1keXROVWdFR25iMlcwNE5YYnJFRnVGdzdHTmtCNWtZTWRkczF2M0tmc1RucjlUeGRacjVxSFliTEhHa29hMFpuZzQ?oc=5",
+      "fonte": "Diário de Caratinga",
+      "publicado_em": "2026-12-09T15:49:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente entre caminhão e dois carros deixa três pessoas feridas na BR-376, entre PR e SC - Litorânea",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcVhyeWZMTDhpb2lrYmZTQzdlNG9tSUhCV0pCZEp1el82X1MyWGhvajQ3MjdncVR3Z09WdUpHN2gyWHdCRUpBcGlJbHpFc0lUdmdCS2Vxa05GcnViWnp2M19sMjIzQ0c2dllzcUo3OUlOSG8wM2Z2a3FZSm5rUjBxZUswcE1IX0Y0eVZjaHo1bVo3LUJHRlhUbWVnSlBJTC1kbXZrcVNXWmdlVUR0bml3?oc=5",
       "fonte": "Litorânea",
@@ -148,17 +170,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carreta e caminhão provoca morte e interdição na BR-116 na Bahia - Aratu On",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSHc4OWNVVEJCM19fdmRMUVRlV0VMbWhwcHlKVmpQS1dRdjljQ2tVWExrZGhTRzdBemhBRHNPdWxUWmpPdmtVSi1TanQwTk1BN3JRWjBpYmVTem1BM3Zic3ZEVllQX0lUTGlUTGljQ21lUTZudklIY1RmSXJCTEcxVUxyNVNmNk84bi1VN1ZGemppeXFkN3B1YnAyOHVLVVVEUGFRZzMwSUc2WDhsOHBQNTZnMTlYLWR2WVBueDlmY2tBSFU?oc=5",
-      "fonte": "Aratu On",
-      "publicado_em": "2026-12-09T15:32:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -371,17 +382,6 @@
       ]
     },
     {
-      "titulo": "Acidente com caminhão e van na BR-376 deixa feridos em Guaratuba - Band",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUzA3RzJMRlk1TFVPQ01SSkwzOTY4Q3RPTjFjWE9LczRYYzZ4cl9KSDY4UnVKaVZhZDQ0a3F6c0xEU1dwWi16RWM2M2NaNzRsYk5mQm1jc0x1eTdiOGZnLVVoczY3UDNwVXQ4cHZLZ1FobTZzMFRaUG1JUm80bmdlVkNiSEpjbzFSRHRNNzRtZnVRa2sxMDVDMk9EZ19ldkh3alE?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-09T12:07:02-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Acidentes complicam trânsito na Dutra e provocam filas em SJCampos e Caçapava - Portal Aqui Vale",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRHk5OUNfSDRMMVY1cTI3UExhLXNZNFV5YWktNk5WOTJBVS1sUmp5LVAtNXFYblVDMEM1clpFYmFkMDhXRmZEcHptUlRRMXJRTV9PVG1DZGg1a0ViVUlEbHlmYXVHMnlsNlFqZmEyQllWaTMzWVpjemFHaFVNMW00MVNFanZyWmZnNXk0STVZcHFubkhwWjhSNlZ1ZlBwRDFDYWdFeUF2QnM1Nkk?oc=5",
       "fonte": "Portal Aqui Vale",
@@ -448,17 +448,6 @@
       ]
     },
     {
-      "titulo": "Grave acidente com caminhão e carreta interdita totalmente a BR-376 em Guaratuba, sentido SC - O JANELÃO",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSzVjWkFTYVFtb0c2NDRyY3M4dG1lb1VZUnUwbnpxWkhaNEgzVC1rUGxVY1ZJQmJNMjRpa2xib29FLU1nbFlWMDR5cHVydVVsSzBWRGVPNDhNQ3M3U1ZiS1ZBSDNSTHFzRk4xRXZWVEdmYnNfM1VaT2VzLVJEUVA3dEdfcUJxRW1HbktzY29HT2VUbE1vaW9HNWxnZWtEeGJVRWZRRk5lcWtkdjRSUl93eDRZT1JHcWZJS2c1Tw?oc=5",
-      "fonte": "O JANELÃO",
-      "publicado_em": "2026-12-09T11:05:34-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "BR-381 registra engavetamento com um morto e 15 km de lentidão - O Tempo",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUDlXVE9HbFJqb0UyQ0RJSzQ1Qko3cjFaaWNaNEp0MjNmRTVJLUJSN3JnTWNxamd0SVdqcVN3OGgtaTJ5bnZMUXVIZEo1QjBuNHcydG5GSkx6SVRmd1ZBbmxtaDdWLVk1Z3VBUUlDLXdGUWJyN3NvMWRnQjRFaElNRF9QN1lQUkh4dGZ3cUtEWU9FRmo5ZWZjamVkV0JPS2tKTU5iUU5rdXlaeUl4aWxYTU9BbUc?oc=5",
       "fonte": "O Tempo",
@@ -492,6 +481,17 @@
       ]
     },
     {
+      "titulo": "Caminhoneiro morre em tombamento na BR-376 em Ortigueira: carreta frigorífica carregada de frango saiu da pista no km 323 - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONktXMUc3VEJaUHBoZm9jdzkxck1KdjZKMHFxY0xFdVdxNGJXTV92Y3lzRmUxck11cTBheWFJR25qanFXeFNJWjJza1JyaUZiU2ZCTXJFMHhmVEJCb296dE5Yb05Kb3RNWnRjRXNHa1NYbDNFUVlrN1lkRW9WUlFJS0RrMVhZdw?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-09T10:43:51-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Acidente na BR-376 em Tijucas do Sul: batida entre van e carreta deixa seis feridos e bloqueia rodovia sentido Santa Catarina - Folha de Curitiba",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VdFZScUI0VGpmdGtIV1dGMU45eTZZaXViVU5zRE82UkNTRE9ybmU4Zmo1dzNxbVllcHFMZGV5YnBVSE5xQ0hMNHllbVR4Zm1tYzJUc2FXbGtJUWNWdmE5Z3cwbUVRY1pJd3ZqeEh1UmpBSEhCaVFBU0JfS2d5Yjg?oc=5",
       "fonte": "Folha de Curitiba",
@@ -509,17 +509,6 @@
       "publicado_em": "2026-12-09T10:07:36-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "URGENTE: engavetamento bloqueia totalmente a BR-376 na divisa entre Paraná e Santa Catarina - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb3BDUnFWckdRZE9UZDZua3NVYl9SMkd6UEhpZEl4MGpxd1ozWUVuTGJBNF81cW01S1gyN0lKa3Zxcm13cHVFQzdsQlNqMG9rYXJhVUMyUzVMY0RfbmpMTzdRMmJvV0wyVjlkaFE2WjZsTlp0bjA1WGtPb0tfcDE0UWVzYVBXQkxndDk4X1I4VnhFdDRwSFQyMXIxZmg3SFRsUFNYRTVENTFIOFFkV1dxbFlmVUM0RjQ?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-09T10:06:34-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-376"
       ]
@@ -657,6 +646,17 @@
       ]
     },
     {
+      "titulo": "PRF prende homem com carro furtado e sinais de adulteração na Rodovia Fernão Dias - Jornal Estância de Atibaia",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbnNNVElXVjlnTjRyNE1MRHloQ2hEX3NXdjRrVzhkQ2F6V0tsM2FhNGJOcE9oaUM1SDgyZ0dXb2tMTERfVko3SDhLSXN0Mm9PVFVzRlp1UDF5SkxoZG45UjFEQ3F4YmZQc2V2OHdLS0lyZ0thUmpHbkhnMGRmUmdhTHJMNm96aUpqZkMwaUk4Z2ZnSUVlMmlNVzV3eWU0WUtBX0U3em9xWFFuQXFiY3JoUmMzTWZHcHdUX0kwMVRB?oc=5",
+      "fonte": "Jornal Estância de Atibaia",
+      "publicado_em": "2026-12-09T08:50:15-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Caminhão tomba para fora da rodovia e carreta fica destruída em acidente que interdita a BR-376 - ND Mais",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU1p5VzRSTWhFUlJuRzJ5X1hKNDBMdGhpUGZoYUJFamNldTVsS1Nrb2Y2RktBUk5HNkVNRDFjQklPYlo0SjF5LXQ3VDM1dGJfMXhmMDlhTlFpM0VSYkRIWEdxYVctTi1CVDVWN2l6UElieTdOcnktekl2Nk9md2U5bElaelJQRVpSdUJ3TnZocWRmZmFtM0YzME9ULWI?oc=5",
       "fonte": "ND Mais",
@@ -765,17 +765,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Ônibus de viagem tomba na BR-376 e deixa 10 pessoas feridas em Ponta Grossa; oito pessoas saem ilesas - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5COE1mVFpYYkI4Zko3cE5zTTYzQmtSM0tzQTJXWGlIb1ZKV2hHVEVjWXp4emRXbTE3eFhCanZwZDREZDd5RWJWQUJpOXNVa3QyZldEcGNGM0lLM1VPNFV2OTA3c2drUjhDOGtxOWJiRFJXenoxZDhR0gF8QVVfeXFMT1hEOFFON3U0Wm0yQnpETW53Mll0aFR2MnhteUhNQUtCLU5vTlNLZndIbVJEc0xBTExUeUJFYjNaZmVqMDFjcUtDR3RJdkNCU2Rka3c4WmpFMVF5TnlvX2NCT2VOYVlHX0dCaTJFWDNFbkFmYTFRZUlwaEM5Yw?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-09T03:29:27-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
