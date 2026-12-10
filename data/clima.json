@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10T19:01:39.930166-03:00",
+  "atualizado_em": "2026-12-10T19:12:10.259011-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -308,22 +308,22 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Guararema",
+      "cidade": "Jacareí",
       "uf": "SP",
-      "temp": 23.6,
-      "sensacao": 26.7,
-      "umidade": 85,
+      "temp": 23.9,
+      "sensacao": 27.5,
+      "umidade": 86,
       "chuva_mm": 0.0,
-      "vento_kmh": 8.4,
+      "vento_kmh": 6.7,
       "codigo": 3,
       "condicao": "Encoberto",
       "icone": "☁️",
-      "max": 27.0,
-      "min": 19.0,
-      "prob_chuva": 94,
-      "chuva_prevista_mm": 3.7,
-      "vento_max": 21.7,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+      "max": 26.7,
+      "min": 19.2,
+      "prob_chuva": 82,
+      "chuva_prevista_mm": 3.0,
+      "vento_max": 18.7,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Candiota",
