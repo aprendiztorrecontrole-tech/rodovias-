@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-10T03:21:43.675943-03:00",
+  "atualizado_em": "2026-12-10T04:13:17.538208-03:00",
   "estatisticas": {
-    "critico": 17,
-    "alto": 28,
+    "critico": 19,
+    "alto": 27,
     "medio": 4,
-    "baixo": 20
+    "baixo": 19
   },
   "itens": [
     {
@@ -19,12 +19,12 @@
       ]
     },
     {
-      "titulo": "Siate é acionado para atender acidente de trânsito na marginal da Br-277 em Cascavel - CGN",
+      "titulo": "Motorista de 63 anos perde o controle de S-10 e cai em barranco na BR-277 em Cascavel - CGN",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVZsa2JGT0VUMm1ibVJGQ3B6Skl6a2c4RTgtNkdxRi12Y1JTYXR5c1VKbXZDQUVCVEtqZVQzc0tSaGFQbTNob28zRHhPT2FaQlVsTXNpM2ZoODVEc0Q3RkUxZ1hYa1ZnRTF2ZFBqN2UxU050QUFWMlNzR19vdUc3NjBKR2R6ckJ6akhJR0pCTmJraC1uMFQ2Y2kyVGVlTklGRHhrRDZvSkktVVQtNWhJ?oc=5",
       "fonte": "CGN",
       "publicado_em": "2026-12-09T23:28:00-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "baixo",
       "eixos": [
         "BR-277"
       ]
@@ -71,17 +71,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente entre caminhão e moto deixa um morto e um ferido grave na BR-369, em Corbélia - Catve",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2JDVGdDNkkxQk9pQWY3M1kteG5PbzkydkxnZ0VaS2RmWUZNQ24tYVhoRHBEVXRMVG5wak9QSjlnWWRNVlpKN2tFN2xheDN2bTRrbzFKdXNrdS04RDlHVEVybzFUU0RFNUlya1hBLThkTUlEckFONGxBUW5ZMkxpMUsxMDBiMVRDY1JZQXRZUXJkNjJDeXQ1SjVZUExyVlRIbzBxSTktcnFqd0Q1bDROdkVKU1VjaTMxOTRTWQ?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-09T19:47:09-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
       ]
     },
     {
@@ -349,6 +338,17 @@
       ]
     },
     {
+      "titulo": "PRF atende acidente com morte na BR-277, em Candói - Portal Cantagalo",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGtTN29JRXRYRVUwbURjX2I3NGtDMmVnNUhyeXRWdHlMTHlpdjNUSHRWNThtb2VUcTBSM1JTVW5Lc3F5TjY5UVhZb0lCMDJ6NVNUMVVhTjVaeXdBOGt2bjN5Qzh0V1dOQ2swTmhSUVRXaC1mM0QyTTl0LUlVeV9sX1drWl9WekFOT1l3U25yOXMxUQ?oc=5",
+      "fonte": "Portal Cantagalo",
+      "publicado_em": "2026-12-09T12:23:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Cavalo é atropelado na BR-153, em Novo Cabrais - - Portal OCorreio",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZQlhYVk9ySXNEV3JlMUx4NzZUeno1T2hGeENNdXI4Z0FtclVLaFNLakdxQUdoWllJWHZfaXN3ZWJQeGJ6OEdfRHJ6OG5TZmNEdGxoeTltQ0RRcG12NTJILTRtdTJBTXZrS0hKLWJiVUI2TnBncGg3akk5Tlc?oc=5",
       "fonte": "- Portal OCorreio",
@@ -456,6 +456,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Motorista morre após caminhão carregado de frango tombar na BR-376, em Ortigueira - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQekthNXBKb0pQOFBpUEtGYUJCWlZwM0xVaUhpVE5aV3JRaGFPaG1USWZDQkwzQk9kRGYwQXA0aWVQczdDSGhodG83bk1LSjZmbU5lU2pVYXZvVm5ESVloMDZqSDlkemVZQWpDV004ckR3bl9mdHVfMkdpWTMxUmxSdVExc01RTUpBZXlTTkM0VXYxRnJKYzBId2w0YlRqVzBMLXpNcGxVRUlGX0E?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-09T10:50:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -746,23 +757,12 @@
       ]
     },
     {
-      "titulo": "Fizemos a conta: quanto tempo a duplicação da BR-153 pode economizar? - Mais Goiás",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTkwtaEpyaDFQajFWTm5YWTJlQU10RWRKTi1zcHZlYnZNX2NqQ0Y1NktSRnlQbFNnYkVoLV9pdldyUFVBNHJIem8tWUQ3WllEX29ibHp0SzV6dzNGOG56UDZvQ01vQjlxeFRVZ3Jma3Mwb3Z4dDlPV0pSdVFzalRmSkUwVXJRN08wb2xUY0tIM1FXRFJNM2tIMUw3elZpeDZxNE1NaWd4ZEM0TkE?oc=5",
-      "fonte": "Mais Goiás",
-      "publicado_em": "2026-12-09T04:03:06-03:00",
+      "titulo": "Motorista morre após carreta carregada com frango tombar na BR-376, em Ortigueira - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSm9HdVBwLXc1TUJyNUdOQWZ2RXpxaHlLVmtSbDhSQXM2TTJUTGxSYUJJR21uQ3Y3M0dSS3l6bkdRXzhrUWhTZWZqSFhZaUNTSE1CUl9CazJZdE9NV29kVklKZEwwOFB6WFFRUExPS2xIOGhPeUpwUmN3VGFsUjJNcUNGMUVyVGRiNHpfZURtXzk1N1dNYUlERlZvN0hXUVZ1RjhaSmc3aFFYV0QxZ2o4YS03Ml85TFNqRThpTEtWX1U?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-09T05:05:37-03:00",
       "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Ônibus de viagem tomba na BR-376 e deixa 10 pessoas feridas em Ponta Grossa; oito pessoas saem ilesas - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5COE1mVFpYYkI4Zko3cE5zTTYzQmtSM0tzQTJXWGlIb1ZKV2hHVEVjWXp4emRXbTE3eFhCanZwZDREZDd5RWJWQUJpOXNVa3QyZldEcGNGM0lLM1VPNFV2OTA3c2drUjhDOGtxOWJiRFJXenoxZDhR0gF8QVVfeXFMT1hEOFFON3U0Wm0yQnpETW53Mll0aFR2MnhteUhNQUtCLU5vTlNLZndIbVJEc0xBTExUeUJFYjNaZmVqMDFjcUtDR3RJdkNCU2Rka3c4WmpFMVF5TnlvX2NCT2VOYVlHX0dCaTJFWDNFbkFmYTFRZUlwaEM5Yw?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-09T03:29:27-03:00",
-      "resumo": "",
-      "severidade": "baixo",
+      "severidade": "critico",
       "eixos": [
         "BR-376"
       ]
