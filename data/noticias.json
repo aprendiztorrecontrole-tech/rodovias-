@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-10T11:51:45.476205-03:00",
+  "atualizado_em": "2026-12-10T11:57:46.022140-03:00",
   "estatisticas": {
-    "critico": 26,
+    "critico": 25,
     "alto": 18,
     "medio": 4,
-    "baixo": 23
+    "baixo": 22
   },
   "itens": [
+    {
+      "titulo": "Ponta Grossa: batida frontal entre dois carros na PR-151 mobiliza Bombeiros e deixa trânsito parcialmente interditado - MZ Notícia",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMkZ6SkZLWVVpZmhnME1LUjNCYk45am92SldUVGJ3Zk1uaEI5ZUNLaWE3allTUGE0ZGtjMUh3Y21MV3VsWmhkVkJzdHU1OGZoV2JMOUZ1VmwwS1lDMTE5Tm1oXzUyYlVHYzVta05pVXp2S3BrQlRIOUdyMVhjQ0xUdUF2NmhvMXNYTk1va2J4d3A1R3RjcWlIcjRWY19oTFJCMFp6czR4T1hJSnNXQ0E1eWtfLWJiYW1yM25iQkJFSC1DOGllOUUxMlJMVGQ4Rk5LMmhibnppb0E0Zw?oc=5",
+      "fonte": "MZ Notícia",
+      "publicado_em": "2026-12-10T11:48:16-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
+      ]
+    },
     {
       "titulo": "Batida frontal entre dois veículos é registrada na PR-151, em Ponta Grossa - P1 News",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdUNSNktienc5Y1lqXzQyTDdUWGptQk1QRUJRM1RJUjY2alptWEZIZG5xV2xWbmhwWlp1aWlKRHZRYkdNNUM1cmFmR0I4TmxoUXZnaFBWQnNSb2FpNXJDM2RjNlNwR0dYVU5HR2hEVGhpdkhLUkEzRENVUVF3aWcyTWgtR0ZQdXA0MHB4SERmUXkxVjdINThhZXlpT2p1MWhteGtZbE5kUGM5Zw?oc=5",
@@ -104,17 +115,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motociclista de 22 anos morre em grave acidente na BR-369, entre Arapongas e Apucarana - Dia a Dia Arapongas",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTEhQeGlwUGJkNTBhTjY5VmxHRERWWXFTaVF4OHpuSUZ6bWV4MHRSTldOMkhmak9PSkpmX2VKMk5ta1V6Zmgyc2loTU5zLWwxemlESVppSWxtQ2YwS21YOXNIM0xmX05hX2FZaEYxb2ZkcnhxTXFzbzNzQm5pMUxoQm1aRGl0V2hEUFBLeWo0Y2JEMzFPZjcxbElVRV9rQ1NJb3dMMkpkVWFra1IxaHRNa2RvdVRCdWMyTHJkOF9McnA5UnRuY3hlOXBmd19PUEZzSEE?oc=5",
-      "fonte": "Dia a Dia Arapongas",
-      "publicado_em": "2026-12-10T10:08:56-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
       ]
     },
     {
@@ -360,17 +360,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre caminhão e moto deixa um morto e um ferido grave na BR-369, no Paraná - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb1Q5ZXRMVzA2RW9rX2YtV1RCS1NUaGVmY3R4WWo4ekwxSjhvR3pjTy0xTUFPa3A2Z1VZVm53QzRwWXZPX0tibmdvRXpoM2x2N0dWcXhTX01pRnZjVmZhTnNnNm9xa2Zad3JZN1ZfQTNxTGlzME9WdXEwSF80OVpBSUpPdlp4U0JmMGJYNklUckZBRDR4XzJGWEdmRmU1S2EyLU8xdkdRUEdPUjN1?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-10T06:38:36-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "Carro bate contra estrutura de concreto, pega fogo e deixa mortos na BR-277; vídeo mostra veículo em chamas - Banda B",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZzdabjJDd3RNeWd2RjdqakxqVU02MDVkSVIwMkRMdFJKTkNxMXBoUHpGTEIzVGQyYkhXbVVvRm9nclpyd0I3cXhWR19pc09VdVJzTjlwaWx2TUJCbnVOcWxjbXcwNzZkM3gxajZwbHJkemQwNGVSelVyQ3ZmVm1kSUQySElDWnNldU10eWxTWFhVNHBjcXFDeU5xNE5GbUt3MVZRbnJKekoyVzEzT1l30gG0AUFVX3lxTE1zSjUwbzlCSERMaXpjNXFrenhjaXhaMm5uWkt5cUxkV0wxM2RWRmhiSWFmSVpNb2twbjhCWW1tbVRRVS1MaUpURGxrTEx2d3lxdGJYM25JLXJQblp3bHpSWUJQWFFkQ1RoV0dsdk5Jb3NPNVJWRnAwbmpjZElPOHRUckJheWhfUnk1RndhMWZOa0R2MUxNUnFBaTRqV2h0U2lrOVhQeTJtUmd5UC1QVEc4MUNpYw?oc=5",
       "fonte": "Banda B",
@@ -423,6 +412,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente entre caminhão e moto deixa um morto e um ferido grave na BR-369, em Corbélia - Catve",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2JDVGdDNkkxQk9pQWY3M1kteG5PbzkydkxnZ0VaS2RmWUZNQ24tYVhoRHBEVXRMVG5wak9QSjlnWWRNVlpKN2tFN2xheDN2bTRrbzFKdXNrdS04RDlHVEVybzFUU0RFNUlya1hBLThkTUlEckFONGxBUW5ZMkxpMUsxMDBiMVRDY1JZQXRZUXJkNjJDeXQ1SjVZUExyVlRIbzBxSTktcnFqd0Q1bDROdkVKU1VjaTMxOTRTWQ?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-09T19:47:09-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -668,17 +668,6 @@
       ]
     },
     {
-      "titulo": "Trecho da BR-277, no Litoral do Paraná, teve lentidão de quilômetros por causa de acidente - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTTdScUZabXRMNmJSOGtRRVd2MEJoRUgyVThRNVhROHNfbURvYmZuanJjWWlka3R2RG9vWjF0MEJiQzNocU9WN0c3aWtqUGxCNUpLdmllYXcyN3NTTWxxN3RIQXVEN0NianhpXzZDQmVIQ2hNYml2UWJaN2p0Sy1nZ2FwRG5HTF9uRUtPYVRmTkJYRkZpMFpCbVZVNXlONTlvTHRLMkUwdWgtZU9qZEtZc2VobG13NF9nSFdndjhhR0pKUUlSTGtvUDZsYnd3d9IB0wFBVV95cUxQSF9sdC1lZXo5MlhIVVZaUGZaWnMyTWlrQUxKVnVYNDZuVU5XX3pBU1NUWUVwZ0xjQmhfQXlWYW1DbFl3TVR4b29sTjl4WmdlZW1mNW4tNjVWa25vLTMzblVKcFB2VEJlb1oxejBOczF5Tjh2dEx4Vjk1c3pMMnN6ZnlJa1RPT3ZTcEVKSGV4dG04MDZFU1k5X2VtYjZuR2lPUWxyTUN0cGU3aVhEdkJsTGxPazZoclRHWXl5aFV2TEE0b1ktRGRlYk9QcnJZNkFUbWNV?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-09T13:12:08-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Engavetamento entre cinco carretas deixa uma pessoa morta na Fernão Dias, em MG - BHAZ",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZHJOeV9sd2h1LXlRS1JuNWRjMzlDWHhSOXNKbTI0M2VqNFp2dEJEOW4ydEx3dU5SeVh0cTF6QW5NcE84VWp0VEFKeTFzcXBjY2FiSWQzRGhldFplWkwzVHQwRWJabU1DMHNaMnh3aGJRRGVYWDk1d29xa1czYVJWLU94Y1B0OHZKZFp5TjZZbmVnZ2d3eV9DZ1dDakF6NkgyRzNhQ1pDY1V6cVJ2Sm9SM1pSRmo?oc=5",
       "fonte": "BHAZ",
@@ -775,17 +764,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Novo ponto de parada para caminhoneiros na BR-381 terá vagas para bitrem, tomadas para frigorífico e área para cargas perigosas - Blog do Caminhoneiro",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZTRqSmk2R1hVem1wM2NuQ29Zc2tjMEpScmJhMVFqdHlEOS1oNEFVQlh2VUkzdUZJY2ZPUzhXNmFwU3BWVUQ0TEttZl9mV1c3WEljbDExQmd3aG1VcnJyS05NTUl3bE12cWkyVHNCR0NGeFp4UnBhY01zRXVzRXRCOUZBRWhWZEw4aUhjdi1STkFCaXFyVXNkbVhDZWZkcTNBZGZjaG9LNDNEYzVNZ1hVSlhlZWJnQ1VrNEVaSWVYOFlhRWhWWXBiMFRrR21ianNZNy1kdklJU2hUZm93WWZJWXJNaldublJiV0QyR0JPcDBYVFJlTUFaT0ln?oc=5",
-      "fonte": "Blog do Caminhoneiro",
-      "publicado_em": "2026-12-09T11:54:37-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
