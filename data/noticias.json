@@ -1,23 +1,12 @@
 {
-  "atualizado_em": "2026-12-10T04:26:54.079972-03:00",
+  "atualizado_em": "2026-12-10T05:38:31.738334-03:00",
   "estatisticas": {
-    "critico": 19,
-    "alto": 27,
+    "critico": 22,
+    "alto": 24,
     "medio": 4,
     "baixo": 19
   },
   "itens": [
-    {
-      "titulo": "Motorista de 63 anos perde o controle de S-10 e cai em barranco na BR-277 em Cascavel - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRHdFZWI1Uk1GZmY5dEdTbWpINzZhN3U3MkdTWDE1WEhKeC1yemVqNmZpSU0wb3JiNHdEMVRZanpSQWh5SXMtd09IMF85VWpVSWNWek1feWpDLUgxRk5WWnhiTVpwNk5EREtxZ0NYSFlnTEFUbjY5c2s1alEza0lUVEc3X1R6UnlqZ0hhT0JpLU8yX2tCQWpCZDJuekg0SWdXek9zOWF1OVJfZTEwazNnNTZCa0F3T2RtZ2tidEFXcFdtbmxWZ1dR?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-10T04:19:47-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
     {
       "titulo": "Idoso de 73 anos morre e quatro pessoas ficam feridas em acidente na BR-476; duas crianças estão em estado grave - Banda B",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdl9ONU5JVHlUOWN6bmkyU1hjN1BFV1laOGtmT1QwWTdNalBVdEV6RHE5UXNRX3dlSHVNbTlOdmwtOVhuWEFrZWZtdnFXRnhOazUzQ0VKSmpwT0V0TnczcDNiZUloNjhfaEczT3gxX1dTekpvMUtOdzNYemFidU12S2tsUDRqYWp4N2dLR2tKckdab1oyRDBzVkE1Ui1DODVsSWfSAacBQVVfeXFMUC1NTWd5d1BLQXdJQWR4TzZNaHR5c0h3d1FUX0EtTmtybnA5blZRZzhyQlptbzdjZk1pcWYzRzg4LUN1YnRDR2txQnNHTGNQWUJyaEdwNWFPbHN5VElEVExPVVYwUE85bFZNRXFCUlJfN0xZMWxCWk4zdFhlN2VIR0RGdHpOV3JKdG9Bb2VCYUZUZlp0QlRNRjFiMVdqcW0xU203bmhITWc?oc=5",
@@ -27,6 +16,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Motorista de 63 anos perde o controle de S-10 e cai em barranco na BR-277 em Cascavel - CGN",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVZsa2JGT0VUMm1ibVJGQ3B6Skl6a2c4RTgtNkdxRi12Y1JTYXR5c1VKbXZDQUVCVEtqZVQzc0tSaGFQbTNob28zRHhPT2FaQlVsTXNpM2ZoODVEc0Q3RkUxZ1hYa1ZnRTF2ZFBqN2UxU050QUFWMlNzR19vdUc3NjBKR2R6ckJ6akhJR0pCTmJraC1uMFQ2Y2kyVGVlTklGRHhrRDZvSkktVVQtNWhJ?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-09T23:28:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -96,6 +96,17 @@
       ]
     },
     {
+      "titulo": "Ford Ka capota após colisão com BMW e motorista morre na BR-277 em Candói - Band",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWklpcDFTVnFFZTM3VnRWQW9tQkUtVGRjQnlsblAxX2FwV2xpbi1rWXNHY1R4elIyVGQ2dU5veDdxbXRLdVlnOXZYTzZURzNVMDNGeUhpWFZSR19yWk9BVFBnLTNELUw4UFV4ZHRVc01yN0hHSS1MdE5YVV9QNXB4V0ZTRk9QcEZIcV9zZC1ocXJzdzd0TDJ0bVp4ZHUyNEV6RjkxUV9zOUFnY3JUbkE?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-09T18:00:51-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Engavetamento deixa feridos e causa bloqueio da BR-376, sentido Santa Catarina - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSTR4cmY2a1pWTU5pSUZuYU9UV1I3ZlZQZEd3aHJHVHllc3RZMzk2eTJwTEkwSXo2dXE2NERpc0dERFRrNWNKUU1nMzJSRnoyT2xWUkpfQ2xCOTd1RmN6bWdyazhLVDBaVTNKbEJydTRaWENSX1JteEtkejM2MW5kUnVxaVhzNWRDS1ZzZG9OY2Q4SldvNmFuWWxyYndieEwtUDYyWk9yb0QtLUFlTlh0bnpIX2w?oc=5",
       "fonte": "CBN Curitiba",
@@ -104,17 +115,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Motociclista de 56 anos fica ferido em acidente na PR-151 - Mídia Sudoeste",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMFdxSUoySVIwM1RCZnNzVUR3NHNZZnQxQzBZUGFZUDNCU0dVNkNocm5NZkI0d1NUODc0aUg2UUd5UjVEdF8tUy1Pb3BYNkR6WVdSSnFRV3RMRGN2cjFWc0JPcEwtZUtNX3Y4aUVXOWZxQ0ZRMmRiVlVPS19kdl9FZHE4RDZwVC1JYXhCV3FhZVVKaE5kRkk3MjBmVEs?oc=5",
-      "fonte": "Mídia Sudoeste",
-      "publicado_em": "2026-12-09T16:58:06-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
@@ -129,10 +129,10 @@
       ]
     },
     {
-      "titulo": "EPR Litoral Pioneiro inicia cronograma de liberações parciais da terceira faixa da BR-277 - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONWpuZFlBOHFZcDVFandhMlFQdHhraGwtTk1BSTBZRG9jVXRYM0t2c05fa0hZQXY3cldfckRVUUZGSExPNVRXSFlZcndjZXJYS1NlM3hIUzZ0QmVxOHRVSkYxUTdpU1dlR0FxSlpZTk5YbkwxcmxBdWRLMVVGOFNoLWNYT0UwVFZLajFzTFdEYUhnS3Joa1JhRFFsd2llY1B5R0dxV0wwcjR6cXU5bFI0ckw4RVVwY1BLM2xyZlR3?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-09T16:43:43-03:00",
+      "titulo": "EPR Litoral Pioneiro inicia cronograma de liberações parciais da terceira faixa da BR-277 - Correio dos Campos",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVXRFMlpqM1hrMGNQVzhUZTAzbXZvdHNHVXFRaU9BXzk0N3RFbTBXU0dBczFrWTVrTFVzQUhVdjNFXzZzYmlaMzIzZHlMOEpVekNyWnU0V1Exd1lSWTgwemUtdlFoLTlsN2R2cnhULVd2MHU5SVFjYkxpSHR0dk95WUxOTHpxZ1lMLWdZSjU4UWdONWtiSHFGaWFJRS1IYnk2Z1kzN1lUcGlMV1N4VElib2RXWWhZaXZLUUVwOVBfdC1feHBuTHI4?oc=5",
+      "fonte": "Correio dos Campos",
+      "publicado_em": "2026-12-09T16:25:44-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -170,6 +170,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carreta e caminhão provoca morte e interdição na BR-116 na Bahia - Aratu On",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSHc4OWNVVEJCM19fdmRMUVRlV0VMbWhwcHlKVmpQS1dRdjljQ2tVWExrZGhTRzdBemhBRHNPdWxUWmpPdmtVSi1TanQwTk1BN3JRWjBpYmVTem1BM3Zic3ZEVllQX0lUTGlUTGljQ21lUTZudklIY1RmSXJCTEcxVUxyNVNmNk84bi1VN1ZGemppeXFkN3B1YnAyOHVLVVVEUGFRZzMwSUc2WDhsOHBQNTZnMTlYLWR2WVBueDlmY2tBSFU?oc=5",
+      "fonte": "Aratu On",
+      "publicado_em": "2026-12-09T15:32:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -214,6 +225,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Motorista morre em engavetamento com quatro carretas na Fernão Dias, em Extrema - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMzUycThjekt3WFcxTWlkWnRVRzV0MXRvZ0lxYnBGVW9jQ1RqUEsxT2tmUW1aTVRPczhwZTI4SGVjNUs1NUpmT3d2Z25tZzNBSzZhc0NXZC15MnZVaUFQS2t0eGxzZ0ZqRTZHbmxoUmJ6bW9Qdl9qd0xZTlNLd0NHbUdwNjdXRkxXQk1fOFNrVTRZcXdSYkV0YXpUN0pyT2daVW5LalVPNGZKSGFoSGpLLTZUWFNRTWPSAbcBQVVfeXFMTTM1MnE4Y3pLd1hXMU1pZFp0VUc1dDF0b2dJcWJwRlVvY0NUalBLMU9rZlFtWk1UT3M4cGUyOEhlYzVLNTVKZk93dmdubWczQUs2YXNDV2QteTJ2VWlBUEtrdHhsc2dGakU2R25saFJiem1vUHZfandMWU5TS3dDR21HcDY3V0ZMV0JNXzhTa1U0WXF3UmJFdGF6VDdKck9nWlVuS2pVTzRmSkhhaEhqSy02VFhTUU1j?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-09T14:13:49-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -283,17 +305,6 @@
       ]
     },
     {
-      "titulo": "Trecho da BR-277, no Litoral do Paraná, teve lentidão de quilômetros por causa de acidente - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTTdScUZabXRMNmJSOGtRRVd2MEJoRUgyVThRNVhROHNfbURvYmZuanJjWWlka3R2RG9vWjF0MEJiQzNocU9WN0c3aWtqUGxCNUpLdmllYXcyN3NTTWxxN3RIQXVEN0NianhpXzZDQmVIQ2hNYml2UWJaN2p0Sy1nZ2FwRG5HTF9uRUtPYVRmTkJYRkZpMFpCbVZVNXlONTlvTHRLMkUwdWgtZU9qZEtZc2VobG13NF9nSFdndjhhR0pKUUlSTGtvUDZsYnd3d9IB0wFBVV95cUxQSF9sdC1lZXo5MlhIVVZaUGZaWnMyTWlrQUxKVnVYNDZuVU5XX3pBU1NUWUVwZ0xjQmhfQXlWYW1DbFl3TVR4b29sTjl4WmdlZW1mNW4tNjVWa25vLTMzblVKcFB2VEJlb1oxejBOczF5Tjh2dEx4Vjk1c3pMMnN6ZnlJa1RPT3ZTcEVKSGV4dG04MDZFU1k5X2VtYjZuR2lPUWxyTUN0cGU3aVhEdkJsTGxPazZoclRHWXl5aFV2TEE0b1ktRGRlYk9QcnJZNkFUbWNV?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-09T13:12:08-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Engavetamento entre cinco carretas deixa uma pessoa morta na Fernão Dias, em MG - BHAZ",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZHJOeV9sd2h1LXlRS1JuNWRjMzlDWHhSOXNKbTI0M2VqNFp2dEJEOW4ydEx3dU5SeVh0cTF6QW5NcE84VWp0VEFKeTFzcXBjY2FiSWQzRGhldFplWkwzVHQwRWJabU1DMHNaMnh3aGJRRGVYWDk1d29xa1czYVJWLU94Y1B0OHZKZFp5TjZZbmVnZ2d3eV9DZ1dDakF6NkgyRzNhQ1pDY1V6cVJ2Sm9SM1pSRmo?oc=5",
       "fonte": "BHAZ",
@@ -327,17 +338,6 @@
       ]
     },
     {
-      "titulo": "Motorista morre em engavetamento com quatro carretas na Fernão Dias, em Extrema - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWElKbWQ1ZzZQdm5CYVk0b3lBYXlRWHA5dWUzRDg0elB3d3FoWmV5MnFxT0IxTUpRQm9BdnZKaldZbm1OUXJtUXM0Z0VITDRTR2NtTE9OcVpENXlFNmhKNGItS0FEckJqTmM2eUNOcUpkM1lnaHdOcllVWUxKZjhzOHFKQmhyenNfWC1jWmI5M01uOEdSQVlSUDlIVXNVX2JYUUxINk1XRHBKV25SVW5sYlZR0gG3AUFVX3lxTE0zNTJxOGN6S3dYVzFNaWRadFVHNXQxdG9nSXFicEZVb2NDVGpQSzFPa2ZRbVpNVE9zOHBlMjhIZWM1SzU1SmZPd3Znbm1nM0FLNmFzQ1dkLXkydlVpQVBLa3R4bHNnRmpFNkdubGhSYnptb1B2X2p3TFlOU0t3Q0dtR3A2N1dGTFdCTV84U2tVNFlxd1JiRXRhelQ3SnJPZ1pVbktqVU80ZkpIYWhIakstNlRYU1FNYw?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-09T12:40:25-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Engavetamento entre quatro carretas deixa uma pessoa morta e provoca 15 km de congestionamento na Fernão Dias - Jornal Estância de Atibaia",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWG05TjhMTUtNR1czcGwydHFJRUNyUHdVYURTVW5ZWV9WMkQycHljM1RTdG13V2hzeVBkeHl5R05aTHR1YW1XVUh3LW9Iam5meHE4Z3ZNcjNfaFUtMXhZWFdVUnktOVRGSEtQSjJDMjBLSVhqallaSDhhVk5DZ0kyMjZSWFBVb0hTVWtqdlN4REkwbzZaOWpPYjZyc1dCVnRhZVdjMXMtYnJaRkZMbkM1dFM0aDF6czBvTjBfRlloaWQwUlp0TFZtbl9yTnlGTkhmMlV0QmNOanpsb0xBQkNRZ3lMYw?oc=5",
       "fonte": "Jornal Estância de Atibaia",
@@ -346,17 +346,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "PRF atende acidente com morte na BR-277, em Candói - Portal Cantagalo",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGtTN29JRXRYRVUwbURjX2I3NGtDMmVnNUhyeXRWdHlMTHlpdjNUSHRWNThtb2VUcTBSM1JTVW5Lc3F5TjY5UVhZb0lCMDJ6NVNUMVVhTjVaeXdBOGt2bjN5Qzh0V1dOQ2swTmhSUVRXaC1mM0QyTTl0LUlVeV9sX1drWl9WekFOT1l3U25yOXMxUQ?oc=5",
-      "fonte": "Portal Cantagalo",
-      "publicado_em": "2026-12-09T12:23:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -437,6 +426,17 @@
       ]
     },
     {
+      "titulo": "Jovem de 25 anos morre em acidente na BR-277 - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMWtqZFJFZlpBWnJyRG1kVEhqWHJ2MFFfRTQ4cTlLNm52dmk3VzZTaDUtSV9jMHpTZEVhNF8zYk9SejgzcDloTFlZbENMb0hYNlRubjdfVWd6WXdNbTViZGwxUm9tUUJQOEF6eExoelVIUjN6THVCaWRUQmFocGk5Szh2NGxRTmvSAY8BQVVfeXFMTXU0NGt0Zk0zU1JtLU92dXp6WmpxNkQzeFBpSjdjUUVaNHk0d01zU3dWTmJDN3lvVm5xTFEtSkxkNEZ2U3NsMjYyZ29MX1JxUTJVcHIwODBnLVhfczlaODVueXN5bElCR0ZYR1hkRms2LVdpbUNBRTduQXktQmN0UWRBbFhmT251cHhieEtkNFU?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-09T11:20:15-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Acidente na Fernão Dias deixa uma vítima fatal e provoca congestionamento - Portal da Cidade - Atibaia / SP",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcWZrRHRVcTdIb1pmc1hkbTZsU1RvRi1LS3FrQWVCdEpvTHFCMlFBUGd3TmlidnAyOUhfUUhvVHljbU0zbWFXMm1hYWZXejV1OWZXYjlfRHhTcTZqVWRFX2VNN3M0bU1ZR3ZqemV5WlFNVy03V0k0cTFhVl9pY0lxdzBvdHJjWV9fVGlTUjh1MzY4Z1dlYkRGZy1Qdnp1ajNKMDIwTm9hbG5yNVVDZzIxUDhuU2V1TXV0ODMzOElzX013cUZiNGFDMw?oc=5",
       "fonte": "Portal da Cidade - Atibaia / SP",
@@ -470,6 +470,17 @@
       ]
     },
     {
+      "titulo": "Motorista morre após caminhão carregado de frango tombar na BR-376, em Ortigueira - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQekthNXBKb0pQOFBpUEtGYUJCWlZwM0xVaUhpVE5aV3JRaGFPaG1USWZDQkwzQk9kRGYwQXA0aWVQczdDSGhodG83bk1LSjZmbU5lU2pVYXZvVm5ESVloMDZqSDlkemVZQWpDV004ckR3bl9mdHVfMkdpWTMxUmxSdVExc01RTUpBZXlTTkM0VXYxRnJKYzBId2w0YlRqVzBMLXpNcGxVRUlGX0E?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-09T10:50:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Acidentes na Dutra complicam trânsito no Vale do Paraíba - Life Informa",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVFVCWkN2b0RWa0tuQkVtclJlVVdUSnBsaEdmUVFpbTduM3pWT3Zvb1pOMlRfYTVvOVNlU211NWo4U1N3US1USEF1c3pVbVVvRFpkcEk5YkMyelB4NTJQTzlzNnlxeGhmZkxzUWNfWTBiWHR1UVlCdGphcnpSNXB3djU0bDlGVWMxbE1HX1hpQXNUQkh2?oc=5",
       "fonte": "Life Informa",
@@ -478,6 +489,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Caminhoneiro morre em tombamento na BR-376 em Ortigueira: carreta frigorífica carregada de frango saiu da pista no km 323 - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONktXMUc3VEJaUHBoZm9jdzkxck1KdjZKMHFxY0xFdVdxNGJXTV92Y3lzRmUxck11cTBheWFJR25qanFXeFNJWjJza1JyaUZiU2ZCTXJFMHhmVEJCb296dE5Yb05Kb3RNWnRjRXNHa1NYbDNFUVlrN1lkRW9WUlFJS0RrMVhZdw?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-09T10:43:51-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -503,6 +525,17 @@
       ]
     },
     {
+      "titulo": "Motorista morre após Ford Ka invadir contramão e bater de frente com BMW na BR-277, em Candói - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaTFGTlBieVJWNDRsYmc1VWZaZEh0ZEs1aFhjMlJZWWE3UHhtM0p4c04zdUdNTGt6UTBzVG5EWmRTUmNMZnc2NUNiMVZ4WjRZcXhDRFRxR2ZhUGxYa1h4dl9MMUNQc3lvMFJLakd3ejFYWTdtcEt2bEZGeWI4X3dvdmxENmFkUVNfWFppTlRoUzZ2dzlPckFUZ3hYUUR6OXJCcFIyUTlRODZSVzRXTFpqTVFmb1NOR2haN3BMZmlRRDhITFU?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-09T10:07:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "URGENTE: engavetamento bloqueia totalmente a BR-376 na divisa entre Paraná e Santa Catarina - MZ Notícia",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb3BDUnFWckdRZE9UZDZua3NVYl9SMkd6UEhpZEl4MGpxd1ozWUVuTGJBNF81cW01S1gyN0lKa3Zxcm13cHVFQzdsQlNqMG9rYXJhVUMyUzVMY0RfbmpMTzdRMmJvV0wyVjlkaFE2WjZsTlp0bjA1WGtPb0tfcDE0UWVzYVBXQkxndDk4X1I4VnhFdDRwSFQyMXIxZmg3SFRsUFNYRTVENTFIOFFkV1dxbFlmVUM0RjQ?oc=5",
       "fonte": "MZ Notícia",
@@ -511,17 +544,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Homem morre em acidente na BR-277 em Candói - Tarobá",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUWExTThqNkhxdG40OXFDWWNaMkRGNzNaV09VaGRCMzhGbVlqWFdiVjBOMkNsMHpZN3pjT3hmckVzemRtZDJzZzg0LTloeTN3dkFDWFpCR3ZiTTRyU3RyRWVnWEZGbFBlRThwM004R21FTGozY1puLW1RbnhJam5JaVNfaUNGajhq?oc=5",
-      "fonte": "Tarobá",
-      "publicado_em": "2026-12-09T10:03:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -544,17 +566,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente entre dois carros deixa uma pessoa morta na BR-277, em Candói - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM1FPbVhYWDdRdXE4QjNVSm1wUUhHS2hqZnBaNDlEdjVYLXlvX3NrUmpfRHZVLVBhNEhndnJaMHMtMVAza1JkdlhJMmtwWHRBdXhpN0wybU9YVkpDNG5wUUJDWmdaSmYzNWI2Q2JVeDI5VEpmWXlySVlMRUJxTE9nLXJoTUJNU2pxem8xRGFxSV8ydFVfZ2FxQVVRc0xjeF91eWhzRG9pYnFtZ2dfS2hfZTVVYi1rZHhZVGJYMlBB?oc=5",
-      "fonte": "RRMAIS",
-      "publicado_em": "2026-12-09T09:59:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -754,17 +765,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motorista morre após carreta carregada com frango tombar na BR-376, em Ortigueira - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSm9HdVBwLXc1TUJyNUdOQWZ2RXpxaHlLVmtSbDhSQXM2TTJUTGxSYUJJR21uQ3Y3M0dSS3l6bkdRXzhrUWhTZWZqSFhZaUNTSE1CUl9CazJZdE9NV29kVklKZEwwOFB6WFFRUExPS2xIOGhPeUpwUmN3VGFsUjJNcUNGMUVyVGRiNHpfZURtXzk1N1dNYUlERlZvN0hXUVZ1RjhaSmc3aFFYV0QxZ2o4YS03Ml85TFNqRThpTEtWX1U?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-09T05:05:37-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
