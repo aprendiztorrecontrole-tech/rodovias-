@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10T11:45:46.030552-03:00",
+  "atualizado_em": "2026-12-10T11:52:21.900780-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -272,6 +272,24 @@
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
     },
     {
+      "cidade": "Conchal",
+      "uf": "SP",
+      "temp": 28.4,
+      "sensacao": 32.0,
+      "umidade": 63,
+      "chuva_mm": 0.0,
+      "vento_kmh": 14.4,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 28.7,
+      "min": 19.1,
+      "prob_chuva": 69,
+      "chuva_prevista_mm": 11.1,
+      "vento_max": 20.4,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
       "cidade": "Cubatão",
       "uf": "SP",
       "temp": 27.2,
@@ -341,24 +359,6 @@
       "prob_chuva": 98,
       "chuva_prevista_mm": 0.4,
       "vento_max": 33.4,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Esteio",
-      "uf": "RS",
-      "temp": 30.5,
-      "sensacao": 33.3,
-      "umidade": 55,
-      "chuva_mm": 0.0,
-      "vento_kmh": 24.1,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 32.1,
-      "min": 20.9,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 10.7,
-      "vento_max": 25.1,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
