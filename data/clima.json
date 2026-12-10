@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10T06:38:56.780671-03:00",
+  "atualizado_em": "2026-12-10T06:42:31.820342-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -272,6 +272,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Conchal",
+      "uf": "SP",
+      "temp": 20.7,
+      "sensacao": 23.8,
+      "umidade": 94,
+      "chuva_mm": 0.0,
+      "vento_kmh": 4.3,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 27.6,
+      "min": 19.1,
+      "prob_chuva": 90,
+      "chuva_prevista_mm": 4.9,
+      "vento_max": 13.2,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Cubatão",
       "uf": "SP",
       "temp": 23.5,
@@ -377,24 +395,6 @@
       "prob_chuva": 86,
       "chuva_prevista_mm": 1.8,
       "vento_max": 17.6,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Betim",
-      "uf": "MG",
-      "temp": 20.8,
-      "sensacao": 24.6,
-      "umidade": 98,
-      "chuva_mm": 0.15,
-      "vento_kmh": 1.5,
-      "codigo": 53,
-      "condicao": "Chuvisco",
-      "icone": "🌦️",
-      "max": 27.6,
-      "min": 20.2,
-      "prob_chuva": 88,
-      "chuva_prevista_mm": 11.0,
-      "vento_max": 10.3,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     }
   ]
