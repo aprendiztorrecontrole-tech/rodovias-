@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-09T22:40:07.358889-03:00",
+  "atualizado_em": "2026-12-09T22:58:32.752595-03:00",
   "estatisticas": {
-    "critico": 19,
-    "alto": 27,
+    "critico": 21,
+    "alto": 25,
     "medio": 4,
     "baixo": 21
   },
@@ -27,6 +27,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Homem morre em acidente na BR-116, em Santa Bárbara do Leste - G1",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdEVJNGhwQW54Q1N4Q2Jpc2oxOE1aOXZmTnhKSXBQaHU4SFlOM2Z0XzlfMjdfZl8zcW4tQmNQdVowOWczbHlsSHpmVzdSdmpzMUlzM0dIa2VneDhqTkVESy1TWlFOQUI2U3JPS2VVSmp3eGlRemY2RFBVd1duUzF3bkt4YUxDUzEyS3dJMnBibXV2NG9Oc3o1Sl9EQlpYYU9oQWl2Zzd0TGhJLTYycFU3LV9ybHJiQ0tBRkh0M2p4WdIBzgFBVV95cUxNMzZpRENYYVpjUEtJa2FJMEt2TFZkWXNscE43SGRNZF9maUdsZ29veWluX3lQVS0zUEI1eEZJQms2QzhLMGk5eHhaR2NuRnZiSl9YaW4zSmJpMzlrWFZiLVBuV2h1MTRjcUcwT2daYV9oQThiRDdnUElWYjN1VnZsN0lVdFdxaGJVQ1NuYzB2VHBWZVFHb0JKNXRhNTJWR2tNaVl3cElVWWZuVjJDZFVLTmhNOUE1WEIwMDZjVnJvVWdFLV8xdHFDVmkwbkxHdw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-09T20:28:26-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -74,17 +85,6 @@
       ]
     },
     {
-      "titulo": "Carreta provoca dois acidentes na BR-116 e motorista é preso - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDRqcFRzQWFSNTNVeVhIOG1UdnRHNFlDTkhEZm41cDJENUNKNGFkampxWXMyNkpOVC1na1lYdFFJckVYMll5cEd0UzVHMU9jN05aZU9MNmxKZ3BqSXgtMmRTQTJuS1JvS2MxbXNnRExqVjl1Z2g2TUk2dkthY3MwTkZ2VkFDcXYwTk05bkZZd0Rqck1wNlhqeVhrS0xhaHQzSmFQRGMzWVpmQTlfWjVZdkJiUTFsUG_SAbwBQVVfeXFMT2hFV1FQc2laN3NiRE1DeHUyOU1nZzI0dmxLZW1IN25tRWVMWnc3R3JhdzlJV3QyMUZzdjJSY1dtaFp4eDhYdlFmTGZ3SjhNVklRRWE1UnlNNFRLeFRoRF9wMHAwY3UyOTZBRjN4UW1MV05aWDBKR01lTkgzMTdBUlVBTjRVQkR2MV9NUWlaXzgtM3NKU1l0UG4xRWRTMERtbHlIb2g2SFl2YlVYN1lNLU9XZEpJblZtdmpncDQ?oc=5",
-      "fonte": "O Dia",
-      "publicado_em": "2026-12-09T16:57:55-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente entre carreta e caminhão deixa uma pessoa morta na BR-116, em Santo Estêvão - De Olho na Cidade",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSGlLcmFzdFdKZ1k5WXdiWXdpU0tuODJTMnIta1dMdE5FUTBfaGdwYS1vajNRNUxVU3JwQTh3bks2eTczT0dlSFFHeDh6YWRRNWV2VWhXcTFjYVd2TG1pakFsTDZQV2FTUm1tYVFwQ2N1enVxdlVRR1drTjhSbnNpWWZFZEhhVjF0cWtoeDh5TG5uYlhDR0FoenhTcTJxeTVJX3RDbmJXQ3Y3NXhNdWV5U1oyZ0o?oc=5",
       "fonte": "De Olho na Cidade",
@@ -96,10 +96,10 @@
       ]
     },
     {
-      "titulo": "EPR Litoral Pioneiro inicia cronograma de liberações parciais da terceira faixa da BR-277 - Correio dos Campos",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVXRFMlpqM1hrMGNQVzhUZTAzbXZvdHNHVXFRaU9BXzk0N3RFbTBXU0dBczFrWTVrTFVzQUhVdjNFXzZzYmlaMzIzZHlMOEpVekNyWnU0V1Exd1lSWTgwemUtdlFoLTlsN2R2cnhULVd2MHU5SVFjYkxpSHR0dk95WUxOTHpxZ1lMLWdZSjU4UWdONWtiSHFGaWFJRS1IYnk2Z1kzN1lUcGlMV1N4VElib2RXWWhZaXZLUUVwOVBfdC1feHBuTHI4?oc=5",
-      "fonte": "Correio dos Campos",
-      "publicado_em": "2026-12-09T16:25:44-03:00",
+      "titulo": "EPR Litoral Pioneiro inicia cronograma de liberações parciais da terceira faixa da BR-277 - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONWpuZFlBOHFZcDVFandhMlFQdHhraGwtTk1BSTBZRG9jVXRYM0t2c05fa0hZQXY3cldfckRVUUZGSExPNVRXSFlZcndjZXJYS1NlM3hIUzZ0QmVxOHRVSkYxUTdpU1dlR0FxSlpZTk5YbkwxcmxBdWRLMVVGOFNoLWNYT0UwVFZLajFzTFdEYUhnS3Joa1JhRFFsd2llY1B5R0dxV0wwcjR6cXU5bFI0ckw4RVVwY1BLM2xyZlR3?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-09T16:43:43-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -118,17 +118,6 @@
       ]
     },
     {
-      "titulo": "Colisão na BR-116 deixa um morto e três feridos em Santa Bárbara do Leste - Diário de Caratinga",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjBKbTgwWVRaX3ptSWVYeE9oa05HTXVTYThteFdmYkUtQ0VBWEN4cWxsM3hwdXd6QmllWWFORDhfZlVEdGZqZFR4bnh6QUJYWDlOTlVUUUNtTnJnTU1keXROVWdFR25iMlcwNE5YYnJFRnVGdzdHTmtCNWtZTWRkczF2M0tmc1RucjlUeGRacjVxSFliTEhHa29hMFpuZzQ?oc=5",
-      "fonte": "Diário de Caratinga",
-      "publicado_em": "2026-12-09T15:49:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente entre caminhão e dois carros deixa três pessoas feridas na BR-376, entre PR e SC - Litorânea",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcVhyeWZMTDhpb2lrYmZTQzdlNG9tSUhCV0pCZEp1el82X1MyWGhvajQ3MjdncVR3Z09WdUpHN2gyWHdCRUpBcGlJbHpFc0lUdmdCS2Vxa05GcnViWnp2M19sMjIzQ0c2dllzcUo3OUlOSG8wM2Z2a3FZSm5rUjBxZUswcE1IX0Y0eVZjaHo1bVo3LUJHRlhUbWVnSlBJTC1kbXZrcVNXWmdlVUR0bml3?oc=5",
       "fonte": "Litorânea",
@@ -137,6 +126,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carreta e caminhão provoca morte e interdição na BR-116 na Bahia - Aratu On",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSHc4OWNVVEJCM19fdmRMUVRlV0VMbWhwcHlKVmpQS1dRdjljQ2tVWExrZGhTRzdBemhBRHNPdWxUWmpPdmtVSi1TanQwTk1BN3JRWjBpYmVTem1BM3Zic3ZEVllQX0lUTGlUTGljQ21lUTZudklIY1RmSXJCTEcxVUxyNVNmNk84bi1VN1ZGemppeXFkN3B1YnAyOHVLVVVEUGFRZzMwSUc2WDhsOHBQNTZnMTlYLWR2WVBueDlmY2tBSFU?oc=5",
+      "fonte": "Aratu On",
+      "publicado_em": "2026-12-09T15:32:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -168,6 +168,17 @@
       "publicado_em": "2026-12-09T14:44:23-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Carro cai em barranco na BR-116 e homem é resgatado de helicóptero em estado grave, na Grande Curitiba - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNck5zellGZzRBem9hR2lwbmRCdURwYzFXRWtjNVo2Q0lremxsZnhlRHYyTXh4eGQ5ZlA0dnFhdVNCVjFTWF8zdjNOOURrSlhtbDA0U1NnZVhDajdJeFltREE0b2JhN2pxQWQ0anJXN1pmRXdGM0xWMkFET2xDN0JkbWg2cXpHaG5zYnlfclA1eVPSAZYBQVVfeXFMTzBUZU1QVHVzdFpDRVBjUS1fZXA5RUo1V2c0djZNbkRndG0walZsTnNDbUVuUndxSm9ZWEFtNlNQdXdXLXhCQ1RZX3NNNDBSUlh2akdvclVkNkQ3UWNpTXBxS3hZVzI0d0NiSFlUdmpxQlc3NE5WNzIxS3lvTmhoNXdmVkxwcWdTWjN1bndPRkVpTU1ZTkhB?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-09T14:38:35-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-116"
       ]
@@ -283,17 +294,6 @@
       ]
     },
     {
-      "titulo": "Trecho da BR-277, no Litoral do Paraná, teve lentidão de quilômetros por causa de acidente - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTTdScUZabXRMNmJSOGtRRVd2MEJoRUgyVThRNVhROHNfbURvYmZuanJjWWlka3R2RG9vWjF0MEJiQzNocU9WN0c3aWtqUGxCNUpLdmllYXcyN3NTTWxxN3RIQXVEN0NianhpXzZDQmVIQ2hNYml2UWJaN2p0Sy1nZ2FwRG5HTF9uRUtPYVRmTkJYRkZpMFpCbVZVNXlONTlvTHRLMkUwdWgtZU9qZEtZc2VobG13NF9nSFdndjhhR0pKUUlSTGtvUDZsYnd3d9IB0wFBVV95cUxQSF9sdC1lZXo5MlhIVVZaUGZaWnMyTWlrQUxKVnVYNDZuVU5XX3pBU1NUWUVwZ0xjQmhfQXlWYW1DbFl3TVR4b29sTjl4WmdlZW1mNW4tNjVWa25vLTMzblVKcFB2VEJlb1oxejBOczF5Tjh2dEx4Vjk1c3pMMnN6ZnlJa1RPT3ZTcEVKSGV4dG04MDZFU1k5X2VtYjZuR2lPUWxyTUN0cGU3aVhEdkJsTGxPazZoclRHWXl5aFV2TEE0b1ktRGRlYk9QcnJZNkFUbWNV?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-09T13:12:08-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Engavetamento entre cinco carretas deixa uma pessoa morta na Fernão Dias, em MG - BHAZ",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZHJOeV9sd2h1LXlRS1JuNWRjMzlDWHhSOXNKbTI0M2VqNFp2dEJEOW4ydEx3dU5SeVh0cTF6QW5NcE84VWp0VEFKeTFzcXBjY2FiSWQzRGhldFplWkwzVHQwRWJabU1DMHNaMnh3aGJRRGVYWDk1d29xa1czYVJWLU94Y1B0OHZKZFp5TjZZbmVnZ2d3eV9DZ1dDakF6NkgyRzNhQ1pDY1V6cVJ2Sm9SM1pSRmo?oc=5",
       "fonte": "BHAZ",
@@ -335,6 +335,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "PRF atende acidente com morte na BR-277, em Candói - Portal Cantagalo",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGtTN29JRXRYRVUwbURjX2I3NGtDMmVnNUhyeXRWdHlMTHlpdjNUSHRWNThtb2VUcTBSM1JTVW5Lc3F5TjY5UVhZb0lCMDJ6NVNUMVVhTjVaeXdBOGt2bjN5Qzh0V1dOQ2swTmhSUVRXaC1mM0QyTTl0LUlVeV9sX1drWl9WekFOT1l3U25yOXMxUQ?oc=5",
+      "fonte": "Portal Cantagalo",
+      "publicado_em": "2026-12-09T12:23:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -628,17 +639,6 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQejE1eVgwR1JlbGNlcDJFRjVSREZ3RkVsaDBsWHZvTXJjcjFQRVVWNG5yNW9rZ28wZEpXVHI4c2hJT2Z3X0s0WVlqeXpLcFhiZm9aSVlsalpyQXJNbnlrZEJOUW9uZFF6M3NHVWREVktObVBiOXRzMlF1enpHZ0dvcGZscXIxZ29vbzZhSVJSTXVGdHRNczdPSll0THBadGdldnlJbjBXaE5qM3RHNEtrSGkzSHd1ZnZaa194LUhSZ9IBxAFBVV95cUxONWJNRmhwM1ZQOWlpOThuaGxyMXdkcGI4c0hyQk82M1FWLTYyS1huUVRTeXNhZmhZa2xQcTdVQUU2b1BIeXFMTlEybTI5STh1MjdMTThtcy1xVkNNMVY1b0lYbjVJczBGUlMwVDVEbklGd1hIWGVxVjU5WjVkWHk3M0ZZV1R3cGVzOU42ZlduWUgtSkhqNm56OEFoalY3NHlUUUppYjFCSnhoZzFRcHpfWHJVdmZoQUZzVjJTbExMQ0lWMS1w?oc=5",
       "fonte": "Estado de Minas",
       "publicado_em": "2026-12-09T09:04:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "PRF prende homem com carro furtado e sinais de adulteração na Rodovia Fernão Dias - Jornal Estância de Atibaia",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbnNNVElXVjlnTjRyNE1MRHloQ2hEX3NXdjRrVzhkQ2F6V0tsM2FhNGJOcE9oaUM1SDgyZ0dXb2tMTERfVko3SDhLSXN0Mm9PVFVzRlp1UDF5SkxoZG45UjFEQ3F4YmZQc2V2OHdLS0lyZ0thUmpHbkhnMGRmUmdhTHJMNm96aUpqZkMwaUk4Z2ZnSUVlMmlNVzV3eWU0WUtBX0U3em9xWFFuQXFiY3JoUmMzTWZHcHdUX0kwMVRB?oc=5",
-      "fonte": "Jornal Estância de Atibaia",
-      "publicado_em": "2026-12-09T08:50:15-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
