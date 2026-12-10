@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-10T18:18:06.724512-03:00",
+  "atualizado_em": "2026-12-10T18:24:26.801167-03:00",
   "estatisticas": {
     "critico": 32,
-    "alto": 15,
+    "alto": 14,
     "medio": 5,
     "baixo": 24
   },
   "itens": [
+    {
+      "titulo": "Caminhoneiro morre em acidente com três veículos na BR-290, em Eldorado do Sul - GZH",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQa2UzY1BhNVgzZ0hRbVJ1Y1NybUpKbmdCWnVEZHFrZkVLR2V2Rk1FeXdCbFBzd2VISF9YLUpjNjB1M0o1M081VklrUTFRdmR1UHVOMEJiRVphVnFkeHBTVHVBUElhRzdINEdPNlNiaEhZNnZJODFCS0JJQm8wOTZkV1N4YlFWOUowLTBvUGJiOWF6Mjg0MngxYXZHaFFLYUdmSXAweGZkYnpTVEQwaEVCNV90WFlMdHhMRXMzTk9BQ1dQRmpyOWplcGZ4YUFKZzVTbklvaUpTNlAtUFZoaFZ5TFlQS0VxdWdMeVVrUEgxbURsR0QwN0FxVQ?oc=5",
+      "fonte": "GZH",
+      "publicado_em": "2026-12-10T18:11:15-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-290"
+      ]
+    },
     {
       "titulo": "Carreta tomba e interdita rodovia Fernão Dias nesta quinta - Mobilidade BH",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSC03aktiRkh2RU5KR3JwTkdiRkhscURoUTRZYWJLck03Z3NyMXJrRm1SSzI3SXBHNnpkeGxEd1ZjYXg5c3NqaXcyYXJCT2tLNk5oaTFmN0paY0h3YWFNWFYxLWtfUUtia0pxak9XR2F4LXNMcHhwVy1rZ0c3RUhmUGtveE96bWdXWlVF?oc=5",
@@ -16,6 +27,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carro cai em barranco na BR-116 e homem é resgatado de helicóptero em estado grave, na Grande Curitiba - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNck5zellGZzRBem9hR2lwbmRCdURwYzFXRWtjNVo2Q0lremxsZnhlRHYyTXh4eGQ5ZlA0dnFhdVNCVjFTWF8zdjNOOURrSlhtbDA0U1NnZVhDajdJeFltREE0b2JhN2pxQWQ0anJXN1pmRXdGM0xWMkFET2xDN0JkbWg2cXpHaG5zYnlfclA1eVPSAZYBQVVfeXFMTzBUZU1QVHVzdFpDRVBjUS1fZXA5RUo1V2c0djZNbkRndG0walZsTnNDbUVuUndxSm9ZWEFtNlNQdXdXLXhCQ1RZX3NNNDBSUlh2akdvclVkNkQ3UWNpTXBxS3hZVzI0d0NiSFlUdmpxQlc3NE5WNzIxS3lvTmhoNXdmVkxwcWdTWjN1bndPRkVpTU1ZTkhB?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-10T17:19:55-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -217,17 +239,6 @@
       ]
     },
     {
-      "titulo": "Funcionárias das Lojas Cem ficam gravemente feridas em acidente na BR-153 - Gazeta do Interior",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTJwSV9Xbld0eEIwYkFSZWdlZzItN083Z0l4Y3RiekpSMXhjaG9SMkZmbEhoeVFpS1BLS1JVWk9rdXlUZlJtNzRZd2w4WTlUUFVPQWdNZi1oakJIVlhsV1NvQUxPaDdvOTdBUDhROUFLZUdBdUVGSW4wTEt6ODNEdFp6aWtpcEJ3RUQyVmlicFFEc2xsZXRReW5tNk5kOVZNc0YzSm9KVHk0RWV0eWt0WA?oc=5",
-      "fonte": "Gazeta do Interior",
-      "publicado_em": "2026-12-10T14:53:08-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Engavetamento entre quatro carretas faz uma vítima fatal na rodovia Fernão Dias (BR-381) em Extrema-MG. - Rádio Difusora Ouro Fino",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYXRZWnR5aTQyUXJLdm1HZlVmOXJ3YTh1TGEyN3FGTFJvbXU4QUV6ZzlaWFlhTzZQVERhTERaek91VkFhVXIwdzFYYjFOQV82ZzVIUkYtcHVYOWRUcTUzeEQwdEQ1dUNqMzlGa0s1bmtfa1ZZR0pBRXRVOE5XX2ZiMGFBUV85eGx6OTZYTGRrZU54ZUZlTmxnQVd0Z1JFYkpIVDBqazFudVlyemY3dWZkOExJN2NHbTczSFdPVFdnZmEzR1VJM3JiWFlLTmFRNnVsOU9HVXhub3Yzd2VKV29N?oc=5",
       "fonte": "Rádio Difusora Ouro Fino",
@@ -261,18 +272,6 @@
       ]
     },
     {
-      "titulo": "BR-163 e BR-369 podem ganhar novos pórticos de pedágio eletrônico - G1",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRFF0ZU9yT1dfXzBVaDB6cFZiV3NzM1dJb0NHT2UySTZBUEV5WGh0S3E1b3ZBMm1lMW9uQVFoYThrbGdaSmZ2TEY4ZHRLZWtHaE1oSEJ2QktHSVZZTmNROGo1UU9ieV9oeU95QnU0N2ZUTjFMenhsNTJtSDFvWUZQMFBSTGFqbXE5OG5SWTc3RkdEemRwYUVvdHlkYVo0Q2ZFdDZtZ1ZJTVd3SmFZUHFIUEF5VHhoeGUtVGJ1TjZHN3NVdVJqNXlGb01KNUJtMlZjZlFrc19QZWQ0c2hpNHByY3c4OFZoU09DT3FFd9IB-wFBVV95cUxOTjRleVdoY0d2SkZHVUE4V1NBN1RraTBDX3RWWWNWN1ZCdTdnckhQRE1hVU4ya0RPTHpxV3pvUFdyRUN5SnozX2lmdkxsY2JZZTFzdFNZZmxLSWdUNDZob3g0ekNFRnhuYVNBMExKWXVsdVZqUHdQQjZodXhUdFEwRmpPT0F1VnhRVThYNkdqdjctUTVzcFZfM3pad0h2UHdTbVB1UWxJamdpdTFEYVo2cFh4eW5wQWlwXzlJYk5ER3JwZUlFenJCYXhJNUtZd0pQaGpyLXMxWDV6U2ZQQmo5bjFGRy1KQUNTVVFCTHdYNVptaHBocmhxOGFyWQ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-10T14:39:17-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-163",
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "PBH prevê assumir 4,1 km do Anel Rodoviário após conclusão de obras na BR-381 - BH 24 Horas",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd0JWekwtV2ZMQXJPZzg5cDUwS29xeHl5cU51ZVhkT3FjTDgxeDI4UkFKZkd5czdRRl9GN3Z5OGpwWTBwd1lSSjg1QzZaMkpabUtGR29iR3lZTVJtZ1RHUC05TXkzUEEzMUxkdldJdDZudWw2cTlCTUZGUXNjUk9aSGdrd1lzSWVGZjQzQnJqV0dqY3hKTWY4bWtFLVltWU9xZ3R1WHFfVjhZOWE2cThveThZZS1BQQ?oc=5",
       "fonte": "BH 24 Horas",
@@ -281,6 +280,18 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "BR-163 e BR-369 podem ganhar novos pórticos de pedágio eletrônico - G1",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLWRmV2hGVnE1NzRYemRHQVZTMjFFSDlWNlBabmJrMjJrMnBIVzBHZjkyNWhmTzJqWElYOHZ3UDhveEtPdDlQZVo2eFo1SVV1WW4zSGZhaUc0eGp5M2ZKLVp4MWYyWDQyTzZkQUxmR1lFQkFteU5EM2dqdF9yX2pkdS1TMl9UV1hmcDZydHJNSWVpRTdkZ2I1MWhoSUZJM3VfOElXODJSa3ItSVhxVXQtSDBjZklYLTNBVzRzZ0I4bFB6dUo4N2U5LVVUdW1icWNiSHpjWGNRbEhXS0ZQazdQanFJQjlwOHJGU2Rxa3lNUWNGQXBmR0pHT29yQ2XSAfwBQVVfeXFMTS1kZldoRlZxNTc0WHpkR0FWUzIxRUg5VjZQWm5iazIyazJwSFcwR2Y5MjVoZk8yalhJWDh2d1A4b3hLT3Q5UGVaNnhaNUlVdVluM0hmYWlHNHhqeTNmSi1aeDFmMlg0Mk82ZEFMZkdZRUJBbXlORDNnanRfcl9qZHUtUzJfVFdYZnA2cnRyTUllaUU3ZGdiNTFoaElGSTN1XzhJVzgyUmtyLUlYcVV0LUgwY2ZJWC0zQVc0c2dCOGxQenVKODdlOS1VVHVtYnFjYkh6Y1hjUWxIV0tGUGs3UGpxSUI5cDhyRlNkcWt5TVFjRkFwZkdKR09vckNl?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-10T14:12:50-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-163",
+        "BR-369"
       ]
     },
     {
@@ -347,17 +358,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Caminhoneiro morre em acidente com três veículos na BR-290, em Eldorado do Sul - GZH",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQa2UzY1BhNVgzZ0hRbVJ1Y1NybUpKbmdCWnVEZHFrZkVLR2V2Rk1FeXdCbFBzd2VISF9YLUpjNjB1M0o1M081VklrUTFRdmR1UHVOMEJiRVphVnFkeHBTVHVBUElhRzdINEdPNlNiaEhZNnZJODFCS0JJQm8wOTZkV1N4YlFWOUowLTBvUGJiOWF6Mjg0MngxYXZHaFFLYUdmSXAweGZkYnpTVEQwaEVCNV90WFlMdHhMRXMzTk9BQ1dQRmpyOWplcGZ4YUFKZzVTbklvaUpTNlAtUFZoaFZ5TFlQS0VxdWdMeVVrUEgxbURsR0QwN0FxVQ?oc=5",
-      "fonte": "GZH",
-      "publicado_em": "2026-12-10T12:12:04-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-290"
       ]
     },
     {
@@ -507,7 +507,7 @@
       "titulo": "Obras causam grande congestionamento na BR-116 em São Leopoldo - DuduNews",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ2duR08zWV9tcDgzYUJnZjZGVkstQU1rb2V0U243S1V1TlRGVEp5NjJlNTRzVU5vX1hwQW1rcVREMHVBRERhd1RvUEJHRkhGRUdoV2VFRENlSjgyNmVQX0Y2NVQ1emMtaUlXYUJTZjhnVEtvRlNEa21aM2MxVXNRVG9abGhKcmRxcGUwUHhZNko?oc=5",
       "fonte": "DuduNews",
-      "publicado_em": "2026-12-10T10:10:21-03:00",
+      "publicado_em": "2026-12-10T10:11:05-03:00",
       "resumo": "",
       "severidade": "medio",
       "eixos": [
@@ -567,17 +567,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Caminhonete capota após perder roda na BR-116, em Caxias do Sul - Rádio Solaris",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUWJPb0stUUVESlZ1T0NkWU1IN0V3dnNVTmhvWDIyd0Z6U3V4QzA2aXMzTXF0WTlGWHdFYU1LNkZUZTE5Y29aSXpSNzFETENWaW5nOHpyZEJLbkdEWjhhTW1INGozQktSekg0YTBtaGdvQVhSRzJuaVdDZjRHSHByd3RHdUlHNU9sWW9zRUFzQTRSUF9zRFE?oc=5",
-      "fonte": "Rádio Solaris",
-      "publicado_em": "2026-12-10T09:16:43-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
