@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-10T01:32:00.211328-03:00",
+  "atualizado_em": "2026-12-10T02:21:31.177494-03:00",
   "estatisticas": {
-    "critico": 20,
-    "alto": 28,
+    "critico": 21,
+    "alto": 27,
     "medio": 4,
-    "baixo": 17
+    "baixo": 18
   },
   "itens": [
+    {
+      "titulo": "Idoso de 73 anos morre e quatro pessoas ficam feridas em acidente na BR-476; duas crianças estão em estado grave - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdl9ONU5JVHlUOWN6bmkyU1hjN1BFV1laOGtmT1QwWTdNalBVdEV6RHE5UXNRX3dlSHVNbTlOdmwtOVhuWEFrZWZtdnFXRnhOazUzQ0VKSmpwT0V0TnczcDNiZUloNjhfaEczT3gxX1dTekpvMUtOdzNYemFidU12S2tsUDRqYWp4N2dLR2tKckdab1oyRDBzVkE1Ui1DODVsSWfSAacBQVVfeXFMUC1NTWd5d1BLQXdJQWR4TzZNaHR5c0h3d1FUX0EtTmtybnA5blZRZzhyQlptbzdjZk1pcWYzRzg4LUN1YnRDR2txQnNHTGNQWUJyaEdwNWFPbHN5VElEVExPVVYwUE85bFZNRXFCUlJfN0xZMWxCWk4zdFhlN2VIR0RGdHpOV3JKdG9Bb2VCYUZUZlp0QlRNRjFiMVdqcW0xU203bmhITWc?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-10T00:25:43-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-476"
+      ]
+    },
     {
       "titulo": "Siate é acionado para atender acidente de trânsito na marginal da Br-277 em Cascavel - CGN",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVZsa2JGT0VUMm1ibVJGQ3B6Skl6a2c4RTgtNkdxRi12Y1JTYXR5c1VKbXZDQUVCVEtqZVQzc0tSaGFQbTNob28zRHhPT2FaQlVsTXNpM2ZoODVEc0Q3RkUxZ1hYa1ZnRTF2ZFBqN2UxU050QUFWMlNzR19vdUc3NjBKR2R6ckJ6akhJR0pCTmJraC1uMFQ2Y2kyVGVlTklGRHhrRDZvSkktVVQtNWhJ?oc=5",
@@ -60,17 +71,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-376 - G1",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMlpCOWxubTNkUG1lNHUyRzIzbDFxWE1va2pNcTFhQ0szM2s5aUdvV1JqZjJPcF9vY3phMk03UHNaLXFLZ3dRdnhrcFhHeGFYa01RbjZXTlNnSlZVRHR3X3BGa2wxVHhZNDN5LWxLM0ZtdG84bzAwWDRxZUVwYzFKWnItTmZ3bEJfU2dQSVpYdFd6dGpGQXpR0gGmAUFVX3lxTE43NjdfN3dXMFNkZ1JaU2tRT1hMWV9aU3FYZzdrUVV3R1lybVFJSk01ck54d3ZCZWZlWWxCS1VWVnB4Z2hjMV9lUmZJbU40UC11eWVScm9TTHFHeWFYMDVyRUNtSlplYnV4Nk5jWndZNjhINWRyejUwVlNoeVEwYS1Dc2hxdkMzZUlzVldKZHRpRzFwNGRTWldmYVYzR1BTeUxYMjZTNlE?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-09T19:53:45-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -129,17 +129,6 @@
       ]
     },
     {
-      "titulo": "Carreta provoca dois acidentes na BR-116 e motorista é preso - O Dia",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDRqcFRzQWFSNTNVeVhIOG1UdnRHNFlDTkhEZm41cDJENUNKNGFkampxWXMyNkpOVC1na1lYdFFJckVYMll5cEd0UzVHMU9jN05aZU9MNmxKZ3BqSXgtMmRTQTJuS1JvS2MxbXNnRExqVjl1Z2g2TUk2dkthY3MwTkZ2VkFDcXYwTk05bkZZd0Rqck1wNlhqeVhrS0xhaHQzSmFQRGMzWVpmQTlfWjVZdkJiUTFsUG_SAbwBQVVfeXFMT2hFV1FQc2laN3NiRE1DeHUyOU1nZzI0dmxLZW1IN25tRWVMWnc3R3JhdzlJV3QyMUZzdjJSY1dtaFp4eDhYdlFmTGZ3SjhNVklRRWE1UnlNNFRLeFRoRF9wMHAwY3UyOTZBRjN4UW1MV05aWDBKR01lTkgzMTdBUlVBTjRVQkR2MV9NUWlaXzgtM3NKU1l0UG4xRWRTMERtbHlIb2g2SFl2YlVYN1lNLU9XZEpJblZtdmpncDQ?oc=5",
-      "fonte": "O Dia",
-      "publicado_em": "2026-12-09T16:57:55-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente entre carreta e caminhão deixa uma pessoa morta na BR-116, em Santo Estêvão - De Olho na Cidade",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSGlLcmFzdFdKZ1k5WXdiWXdpU0tuODJTMnIta1dMdE5FUTBfaGdwYS1vajNRNUxVU3JwQTh3bks2eTczT0dlSFFHeDh6YWRRNWV2VWhXcTFjYVd2TG1pakFsTDZQV2FTUm1tYVFwQ2N1enVxdlVRR1drTjhSbnNpWWZFZEhhVjF0cWtoeDh5TG5uYlhDR0FoenhTcTJxeTVJX3RDbmJXQ3Y3NXhNdWV5U1oyZ0o?oc=5",
       "fonte": "De Olho na Cidade",
@@ -170,6 +159,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Colisão na BR-116 deixa um morto e três feridos em Santa Bárbara do Leste - Diário de Caratinga",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjBKbTgwWVRaX3ptSWVYeE9oa05HTXVTYThteFdmYkUtQ0VBWEN4cWxsM3hwdXd6QmllWWFORDhfZlVEdGZqZFR4bnh6QUJYWDlOTlVUUUNtTnJnTU1keXROVWdFR25iMlcwNE5YYnJFRnVGdzdHTmtCNWtZTWRkczF2M0tmc1RucjlUeGRacjVxSFliTEhHa29hMFpuZzQ?oc=5",
+      "fonte": "Diário de Caratinga",
+      "publicado_em": "2026-12-09T15:49:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -239,6 +239,28 @@
       ]
     },
     {
+      "titulo": "Motorista morre em engavetamento com quatro carretas na Fernão Dias, em Extrema - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMzUycThjekt3WFcxTWlkWnRVRzV0MXRvZ0lxYnBGVW9jQ1RqUEsxT2tmUW1aTVRPczhwZTI4SGVjNUs1NUpmT3d2Z25tZzNBSzZhc0NXZC15MnZVaUFQS2t0eGxzZ0ZqRTZHbmxoUmJ6bW9Qdl9qd0xZTlNLd0NHbUdwNjdXRkxXQk1fOFNrVTRZcXdSYkV0YXpUN0pyT2daVW5LalVPNGZKSGFoSGpLLTZUWFNRTWPSAbcBQVVfeXFMTTM1MnE4Y3pLd1hXMU1pZFp0VUc1dDF0b2dJcWJwRlVvY0NUalBLMU9rZlFtWk1UT3M4cGUyOEhlYzVLNTVKZk93dmdubWczQUs2YXNDV2QteTJ2VWlBUEtrdHhsc2dGakU2R25saFJiem1vUHZfandMWU5TS3dDR21HcDY3V0ZMV0JNXzhTa1U0WXF3UmJFdGF6VDdKck9nWlVuS2pVTzRmSkhhaEhqSy02VFhTUU1j?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-09T14:13:49-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "VÍDEO: Mulher se envolve em acidente na BR-116, desce para ajudar motociclistas, é atropelada e fica gravemente ferida - G1",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLUFYNy1DSkNtckZ0Q08wR2Y5dVpndmF0cXZFeTY2QmRmUTN3UTltcjBEdHpEQmFhdFJKaGZ4WFF4aG1DZHJ1X190X0w5amp2OVdHdDNobXgzZE5zS1RRS2VRMFVGMU9QYUJlWHN5N0ZRUGlESkV4dWg3ZExPUFI1WVljbG9PWlN6OXRhMGNZcnZReHVyclc3VmdBLUxaVDM0R1RUdkVOZ1hDODkxTVZDSHp4ZUxvOTjSAcYBQVVfeXFMUFRZbnhqeEcwZVRMdG92QmlqS0VLVkxZVU1CZzVTVTU3NTlYX2c0c0dsRkk2VERHc3Atb2NNNzhTQVNEU3A5TU5lbWFZZy1Wa3JPMHRnQk1ET1loc05uNDRoTXl0cnBtZjFuY2NxS2EzZE5SMXNNOGhWMXFLdGt2M1VBWjZDS2NNZE1aUUdyTldySEdHXy1GLTJMVXEzRmZYTkRCdGdBbUpTQmRSTGFzNGhGWkZnSnB4b0RENjdpQXFIVE1ROVV3?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-09T14:01:32-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Motorista de Ford Ka morre em colisão com BMW na BR-277, em Candói - Paraná Central",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY0dFM29YaGlQWHdnanVjNEVsLTJVb19lZ3BKSENCMjJaVkdPRnQwTWljMmpGSFBYT1dPaUpHWW02TGxMNUJVOEVTMzdkNFFRSk56emVfTmdLYVg3enFJVVRNMWc0TFB6aUtvR2FDN3lVTFo4Qkt0MExiWFo4dTNjaGtEVnpybTE3cHhkbnlxYmhpeVF4OE5Sek9R?oc=5",
       "fonte": "Paraná Central",
@@ -280,17 +302,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Carreta se envolve em dois acidentes na BR-116, na Rio-Teresópolis - G1",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM3V3Mm9rYWFVZmN5YjR6cWlzSmtmcHZDblZITVBzR29mTlI4TUttRkZNLW90LW5KaUtqbmdwQ29oaVNNdjVHNTVUZzVFUWxjYXU3UVg2Y25QMHlGMjJXR0hUVnZEZkVseFZFZlhKdzlqdmwxandZaFNVVV94Y0RtTmx2RHBvSTBlZUQxdEpTV0Npb2hYSWVCTUlNUzg2dmRTOHoxNWV5NHRjbFk3bjNjamJaOE5maFNSeFUxNDlIaVI5WmQ1dmdMTtIB1wFBVV95cUxNd1VGd1ZwaE9LVDVVLV9hRFBSV2JBRVdJWWZnVUJEWnhObDBETHZtLUxScTdXcC1jaG1NaURXWmFRY0Q1dGtLUXozM3NDbU4ybnJPNGlzZGlOWmQzZjRyWnhCVUx6Y3h2MTNLX0JMZlRvLXRQRWFha2QzUkhYYUNjbWItY0tIY0FHRHZVR0ZSSDJuTE1QaHpoWFFRazRFVmdOY3d2YkFMa051YW43MjM5WUVBaHB1VnU4MDJIYm1XM0tUekxxWGdjT19KcG44VGwyRFZpRDBYZw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-09T13:25:24-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -338,17 +349,6 @@
       ]
     },
     {
-      "titulo": "Motorista morre em engavetamento com quatro carretas na Fernão Dias, em Extrema - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWElKbWQ1ZzZQdm5CYVk0b3lBYXlRWHA5dWUzRDg0elB3d3FoWmV5MnFxT0IxTUpRQm9BdnZKaldZbm1OUXJtUXM0Z0VITDRTR2NtTE9OcVpENXlFNmhKNGItS0FEckJqTmM2eUNOcUpkM1lnaHdOcllVWUxKZjhzOHFKQmhyenNfWC1jWmI5M01uOEdSQVlSUDlIVXNVX2JYUUxINk1XRHBKV25SVW5sYlZR0gG3AUFVX3lxTE0zNTJxOGN6S3dYVzFNaWRadFVHNXQxdG9nSXFicEZVb2NDVGpQSzFPa2ZRbVpNVE9zOHBlMjhIZWM1SzU1SmZPd3Znbm1nM0FLNmFzQ1dkLXkydlVpQVBLa3R4bHNnRmpFNkdubGhSYnptb1B2X2p3TFlOU0t3Q0dtR3A2N1dGTFdCTV84U2tVNFlxd1JiRXRhelQ3SnJPZ1pVbktqVU80ZkpIYWhIakstNlRYU1FNYw?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-09T12:40:25-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Engavetamento entre quatro carretas deixa uma pessoa morta e provoca 15 km de congestionamento na Fernão Dias - Jornal Estância de Atibaia",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWG05TjhMTUtNR1czcGwydHFJRUNyUHdVYURTVW5ZWV9WMkQycHljM1RTdG13V2hzeVBkeHl5R05aTHR1YW1XVUh3LW9Iam5meHE4Z3ZNcjNfaFUtMXhZWFdVUnktOVRGSEtQSjJDMjBLSVhqallaSDhhVk5DZ0kyMjZSWFBVb0hTVWtqdlN4REkwbzZaOWpPYjZyc1dCVnRhZVdjMXMtYnJaRkZMbkM1dFM0aDF6czBvTjBfRlloaWQwUlp0TFZtbl9yTnlGTkhmMlV0QmNOanpsb0xBQkNRZ3lMYw?oc=5",
       "fonte": "Jornal Estância de Atibaia",
@@ -368,6 +368,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "VÍDEO: Jovem atropelada na BR-116 ao ajudar motociclistas é transferida em estado grave - abc+",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDJxWGZ2WkU2SGdjTTdRTzJnQ3NDSDdEeTZ5c1FvUldQcmdkWThRXy03WG5IdXItZWtVZGtlYzVZSDl5TW9fOEtuNTE0Y2toOUV0c3lBSUhDbGh4R2NpeEZ4WlB6dmp3VTJQU0Nqd1cyM2g4SVVmTGxMdVRJNEUxSnpLRXVXcmpFYkM4MHpTZFh1emxjYWJQZnMxQWRwd3Ixd3dMdFlZNUZxLTBfLXpMZHl4MjVxRmNTV1JJ?oc=5",
+      "fonte": "abc+",
+      "publicado_em": "2026-12-09T12:09:29-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -401,6 +412,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "PRF atende acidente com morte na BR-376, em Ortigueira - Portal Cantagalo",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNam9VbndoM1I5bnhIYkZQYURiejlrNmowd2dXZk5qVWVpemNLRzFNUWg1RjN3Z09xV3BuMkM1UkE5TmhHelZTb3VEV2lkbHFqaVk2Z0cwY3lqLXZMc0pjWWtxRGFuYWdEZl9nWThYeGdFNjB5RUVCbWlhV0REUE1ISnlKbmctV0k0ZXZ5cEFsbHVnY05XNXhz?oc=5",
+      "fonte": "Portal Cantagalo",
+      "publicado_em": "2026-12-09T11:47:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -459,17 +481,6 @@
       ]
     },
     {
-      "titulo": "Motorista morre após caminhão carregado de frango tombar na BR-376, em Ortigueira - Rádio Paiquerê FM 98.9",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQekthNXBKb0pQOFBpUEtGYUJCWlZwM0xVaUhpVE5aV3JRaGFPaG1USWZDQkwzQk9kRGYwQXA0aWVQczdDSGhodG83bk1LSjZmbU5lU2pVYXZvVm5ESVloMDZqSDlkemVZQWpDV004ckR3bl9mdHVfMkdpWTMxUmxSdVExc01RTUpBZXlTTkM0VXYxRnJKYzBId2w0YlRqVzBMLXpNcGxVRUlGX0E?oc=5",
-      "fonte": "Rádio Paiquerê FM 98.9",
-      "publicado_em": "2026-12-09T10:50:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Acidentes na Dutra complicam trânsito no Vale do Paraíba - Life Informa",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVFVCWkN2b0RWa0tuQkVtclJlVVdUSnBsaEdmUVFpbTduM3pWT3Zvb1pOMlRfYTVvOVNlU211NWo4U1N3US1USEF1c3pVbVVvRFpkcEk5YkMyelB4NTJQTzlzNnlxeGhmZkxzUWNfWTBiWHR1UVlCdGphcnpSNXB3djU0bDlGVWMxbE1HX1hpQXNUQkh2?oc=5",
       "fonte": "Life Informa",
@@ -478,17 +489,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Caminhoneiro morre em tombamento na BR-376 em Ortigueira: carreta frigorífica carregada de frango saiu da pista no km 323 - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONktXMUc3VEJaUHBoZm9jdzkxck1KdjZKMHFxY0xFdVdxNGJXTV92Y3lzRmUxck11cTBheWFJR25qanFXeFNJWjJza1JyaUZiU2ZCTXJFMHhmVEJCb296dE5Yb05Kb3RNWnRjRXNHa1NYbDNFUVlrN1lkRW9WUlFJS0RrMVhZdw?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-09T10:43:51-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -525,6 +525,17 @@
       ]
     },
     {
+      "titulo": "URGENTE: engavetamento bloqueia totalmente a BR-376 na divisa entre Paraná e Santa Catarina - MZ Notícia",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb3BDUnFWckdRZE9UZDZua3NVYl9SMkd6UEhpZEl4MGpxd1ozWUVuTGJBNF81cW01S1gyN0lKa3Zxcm13cHVFQzdsQlNqMG9rYXJhVUMyUzVMY0RfbmpMTzdRMmJvV0wyVjlkaFE2WjZsTlp0bjA1WGtPb0tfcDE0UWVzYVBXQkxndDk4X1I4VnhFdDRwSFQyMXIxZmg3SFRsUFNYRTVENTFIOFFkV1dxbFlmVUM0RjQ?oc=5",
+      "fonte": "MZ Notícia",
+      "publicado_em": "2026-12-09T10:06:34-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Motociclista fica ferido após batida na PR-151 em Palmeira; outro motorista não parou - Gazeta de Palmeira",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON1FncVNaa25qc3ZlNE1fejdYZzlmQnozZkpXMi1oZUlYUGRHRVozVGhxV09EbTF2MzQwSE4wbW9VYjhqY1hWVEJzWG5DRExIYWV4R2hzZm8xZDNWa2tnUHl4cnNnM1VhTUJrMEszT01ncUpZLW9wODlKR0JQcFk5ZnRnTmlXVTlNOUZHdGY5T0ZIazl5dTJTU1c5ZlNDcFJUa19ocklYZmlsNzNSVjZCSDMxdDFWdGMzOHNrSGo3d0g5R2gtbjV0VTZn?oc=5",
       "fonte": "Gazeta de Palmeira",
@@ -555,6 +566,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-376 - G1",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONzY3Xzd3VzBTZGdSWlNrUU9YTFlfWlNxWGc3a1FVd0dZcm1RSUpNNXJOeHd2QmVmZVlsQktVVlZweGdoYzFfZVJmSW1ONFAtdXllUnJvU0xxR3lhWDA1ckVDbUpaZWJ1eDZOY1p3WTY4SDVkcno1MFZTaHlRMGEtQ3NocXZDM2VJc1ZXSmR0aUcxcDRkU1pXZmFWM0dQU3lMWDI2UzZR0gGmAUFVX3lxTE43NjdfN3dXMFNkZ1JaU2tRT1hMWV9aU3FYZzdrUVV3R1lybVFJSk01ck54d3ZCZWZlWWxCS1VWVnB4Z2hjMV9lUmZJbU40UC11eWVScm9TTHFHeWFYMDVyRUNtSlplYnV4Nk5jWndZNjhINWRyejUwVlNoeVEwYS1Dc2hxdkMzZUlzVldKZHRpRzFwNGRTWldmYVYzR1BTeUxYMjZTNlE?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-09T09:55:57-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -743,17 +765,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Ônibus de viagem tomba na BR-376 e deixa 10 pessoas feridas em Ponta Grossa; oito pessoas saem ilesas - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5COE1mVFpYYkI4Zko3cE5zTTYzQmtSM0tzQTJXWGlIb1ZKV2hHVEVjWXp4emRXbTE3eFhCanZwZDREZDd5RWJWQUJpOXNVa3QyZldEcGNGM0lLM1VPNFV2OTA3c2drUjhDOGtxOWJiRFJXenoxZDhR0gF8QVVfeXFMT1hEOFFON3U0Wm0yQnpETW53Mll0aFR2MnhteUhNQUtCLU5vTlNLZndIbVJEc0xBTExUeUJFYjNaZmVqMDFjcUtDR3RJdkNCU2Rka3c4WmpFMVF5TnlvX2NCT2VOYVlHX0dCaTJFWDNFbkFmYTFRZUlwaEM5Yw?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-09T03:29:27-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
