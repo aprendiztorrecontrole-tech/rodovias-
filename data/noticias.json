@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-10T19:11:33.190896-03:00",
+  "atualizado_em": "2026-12-10T19:19:56.763513-03:00",
   "estatisticas": {
-    "critico": 28,
-    "alto": 17,
+    "critico": 31,
+    "alto": 16,
     "medio": 6,
     "baixo": 25
   },
@@ -52,6 +52,17 @@
       ]
     },
     {
+      "titulo": "Acidente envolvendo dois caminhões e um carro deixa um morto e bloqueia a BR-290 por quase 9 horas - Terra",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNeWhYeUxTa1JKbE1mMlQxZ1NEN0wwZzl2aW1OXzBKNkNvM3pKT2hLdVBGenloQ09lM05fZkpGVms3V2xzYTNnSFRVanBtaXBPbHJ4ekFzUFZXVVZ4eklHV25TRmFnd29rY1g0VGJtLWwtV0ZNb3k1YmM5cFlpQTdGQU9BNEdSUkxEQzB2OWE4eHhMcmI3N2xxMlFQOGszTWJTMkJEQ1pmNllubTFKVHlhcllTcDE0LWp1ZGpfTmFzNzgyNmI3dGRETWZXMmFwemtxbjVNbkhMb2IwcjdxM1FxcmZKemhkMlYyam9hZ2xhT3R6bDhGWmVINlF6WERUOE1FRVRtUEdxcGM2Vk9PZm80Y2Zpbw?oc=5",
+      "fonte": "Terra",
+      "publicado_em": "2026-12-10T17:45:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-290"
+      ]
+    },
+    {
       "titulo": "Colisão frontal entre duas caminhonetes deixa motorista gravemente ferido na BR-277, em Céu Azul - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeFNPazc2UUdPSlJuUnhUQjQtX1dzZ2FGeEswTjZCMVpvR2pRbE1iZlN0X0w4cHJlNDZqcURDakV1S25hMmtQeG9iV29GX09KYUJHUm8yVE1XSWxNeEptRVMweUgwLWhfWXA3OFFmOVhYNkI3YUJLLUI2X2Q1UVJoV2FWd2M1WFFhaGNOcU9ialNqQ1lCOUdkV3EzWFNnLXNHejV0YmhZR25Mb25tZjBoTGJfVXN1ZGVUZC1kZXFEa01ockZfNnZjOE1OWnpZeHdyNWZHVw?oc=5",
       "fonte": "Marechal News",
@@ -80,17 +91,6 @@
       "publicado_em": "2026-12-10T16:30:15-03:00",
       "resumo": "",
       "severidade": "medio",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motorista provoca dois acidentes na BR-116 e é preso pela PRF na região serrana do RJ - R7",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcTZyX2g0NmxaU0FneEM4S2hrY0hUSkptUWU0b0NaSEdaYUFNTjFuVmlRaFdWWVhha1h2NERNWnVVTHNJSlVhOUxrV3c5bzk4bFR6a1hoTGdRY1MxeUE4VmNQaTl5SHBhUjdGWmhoWVhuNlBrS0pWbFBBd1lGNS1reWtRTWRFWTRYQ01EcHV6UFoxek53QnF2OHRkclU2R3dLZ0dCZjQ3OURyZWZvNllWcUdzMmRWVWs4VXR0dnBHWUg5Nk1HMDdCRVF0UGZUVDFjWVJ6SG1GQQ?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2026-12-10T16:27:07-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -372,6 +372,17 @@
       ]
     },
     {
+      "titulo": "Capotamento seguido de incêndio na rodovia Anhanguera em Cajamar - Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ2hpRjVGSGZIQThXWVJOVjRtRlRMcWp6RXhWT2Y0cUVuOEI2eXdWU3VicTBwY0xDOWh2RzZ2eU5rbkk1Q2xJeXMydmlUVGFMZWlUcm80eC1QN0x1YkU3RDdNSW5Xb1ZtTEYzekZuTko0TGUzeVNPck16LWU4VWVMcnN1Uy1NWWxxb0R4N2VsNmc?oc=5",
+      "fonte": "Mobilidade Sampa",
+      "publicado_em": "2026-12-10T12:38:21-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
       "titulo": "Idoso de 73 anos morre e quatro pessoas ficam feridas em acidente na BR-476; duas crianças estão em estado grave - Banda B",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdl9ONU5JVHlUOWN6bmkyU1hjN1BFV1laOGtmT1QwWTdNalBVdEV6RHE5UXNRX3dlSHVNbTlOdmwtOVhuWEFrZWZtdnFXRnhOazUzQ0VKSmpwT0V0TnczcDNiZUloNjhfaEczT3gxX1dTekpvMUtOdzNYemFidU12S2tsUDRqYWp4N2dLR2tKckdab1oyRDBzVkE1Ui1DODVsSWfSAacBQVVfeXFMUC1NTWd5d1BLQXdJQWR4TzZNaHR5c0h3d1FUX0EtTmtybnA5blZRZzhyQlptbzdjZk1pcWYzRzg4LUN1YnRDR2txQnNHTGNQWUJyaEdwNWFPbHN5VElEVExPVVYwUE85bFZNRXFCUlJfN0xZMWxCWk4zdFhlN2VIR0RGdHpOV3JKdG9Bb2VCYUZUZlp0QlRNRjFiMVdqcW0xU203bmhITWc?oc=5",
       "fonte": "Banda B",
@@ -468,6 +479,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal na BR-116 deixa motorista morto e outra pessoa gravemente ferida - Vale 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLV93VDE5SDBiR3hrX2NORDhhQWJ2MW1ZUzd3clNIYWtLc2tnMGRrTkk5MkhEUWFVR2RzNkJJLUVvTVVfbWJpUzhCQlc4dGJfZlJOYkpiTHF5d05ZSHNYYlU0Vm1HU1dWUnNmbjh5SVFSdXRUcmF1SnRUMkJqUDl1d2RCU3RSeUl4MkotWkZxRndIXy1qYnM0b3JlQVNfRzZCaHZPUVBYZHFaal9iNW5Wd096V00yTUxPc0tITw?oc=5",
+      "fonte": "Vale 24 Horas",
+      "publicado_em": "2026-12-10T10:45:08-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
