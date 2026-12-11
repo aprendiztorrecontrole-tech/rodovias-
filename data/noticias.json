@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-11T18:47:00.700862-03:00",
+  "atualizado_em": "2026-12-11T19:30:13.500250-03:00",
   "estatisticas": {
-    "critico": 13,
-    "alto": 19,
+    "critico": 12,
+    "alto": 20,
     "medio": 8,
     "baixo": 20
   },
   "itens": [
+    {
+      "titulo": "Veículo de carga sai da pista e bate em árvore na BR-153, no Norte de Goiás - Jornal Opção",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSjR0S25fNy1RVUxtanktdVR5Y2VlX1B0UHpydTVfQkF2eDcyeEJYNFhxaE9pTl9PUTJsRC04U0VnbVlXRWdLTGJaYnJkQzRvZ3R2LXo4Z3JnR0F6ajh6bWdITlRES0lQNmVCb29vRUZkSzlKdFVMSkJsVXZTMk51Y0FSQUZtUGVXeHRKZDRtd0k5dEEzX1ZRa3hMX3I0VnFxVmdQQUtmQk8yeXM4TEZlNG5aRjBKaHIwemQxcTZHRGx1QWhpcGo0UjBn?oc=5",
+      "fonte": "Jornal Opção",
+      "publicado_em": "2026-12-11T19:00:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "G7News. . Uma perseguição policial a um caminhão roubado, carregado de madeira, terminou em destruição nesta quinta-feira (10/12), no Parque Novo Mundo, na Zona Norte de São Paulo.\n\nA fuga teria começado em Mauá e passado pela Rodovia Fernão Dias. Cerca de 20 veículos foram atingidos, e um carro ficou preso embaixo da carreta após o tombamento.\n\nO motorista foi preso pela Polícia Militar Rodoviária. Até a publicação da notícia, não havia informações sobre possíveis feridos.\n\nImagens: Oslaim Brito | myhood - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObUtQUVFLQU1KcUIwem4yVUd6bEhpYkxCclhQRjNjXzNVUk8yTnhjV2NIR2ZnRndYSGc4R3pJdTFJWDRUQnZubUZZeFJEcTdtekYyRE1NblRmZDlvMWFHb2FqTllDc3FtRi1HNnByODZBMlRaMmFrdzJDd1MyaUJVaGRKWWdLbjRXc05nUGJCQUhQQlFBVHFPRVV3bE81eWtabVR1LXdmVHlNcExtZnRmTWdvdW84R2hMSzh4MWtDU1ZoLU9kRzJwWm10Q1pTaC1YWnlVX3pFM3U2WlVXeXpVbFF1aEVfR2Y5SHc?oc=5",
+      "fonte": "Facebook",
+      "publicado_em": "2026-12-11T18:59:37-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Elmano anuncia acordo político para duplicar toda a BR-116 no Ceará - OpiniãoCE",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUmdUanlBSGV6MXVjcjlpOWlGQ0dlcHRvT0V1UWVremtOVkRaaTVQcVFJMUVGZ3hNVk5yM0E2Y2ZVcWhaQ1l3MXpLT0RydThUVHdnOTNOU3VtcS0tMTZvWHhKb1FCcHJZUmlpeERlSmFkQVZiaUJLUHVrU2xrV3lzYXJrbm5GVkRQTXd5MHVkWVYxMUpreEppOGxxMkloQjFHVkxHaUQySDZOWERfSzBwNGFHVVk?oc=5",
@@ -19,9 +41,9 @@
       ]
     },
     {
-      "titulo": "Motociclista morre em colisão entre moto e caminhão na Bandeirantes - www.band.com.br",
+      "titulo": "Motociclista morre em colisão entre moto e caminhão na Bandeirantes - Band",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT1hTVVBpYWZOQ3ppVTRNTGRVQ0VXcWhiTUlZOE5mVVhseDhBNjNHdWRTSVItMFdVeDh5RlIwT0N5bHBlSUlVc0k5VVg1TnVoNEhmdV94R1J6Nkd1eEZoS2xJYm5Ib1NweURyUWxxZjNXVnd5cTl2WWpWZWpKa25pcy1UdlhDVVZfYmN2Q1hFdWVsYUE0cEVTNllhWnZKX0ZUVnJoVjN3?oc=5",
-      "fonte": "www.band.com.br",
+      "fonte": "Band",
       "publicado_em": "2026-12-11T18:33:11-03:00",
       "resumo": "",
       "severidade": "critico",
@@ -225,17 +247,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Joias e pedras preciosas são apreendidas na BR-153 e podem valer mais de R$ 1 milhão, diz PM - G1",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWGZEd3Uxb0FGZkY2M3NzTXNqYnFyQV84RFdsWmVSUFYydjgtTEptRFVNcU1MM19YVE1OeE9lc2pCN3dXR3NGUFNNdUpPMFJ2cEtLemQxMi1SM1FiQUVaOHhSQlU0X3JxTnJmdmVIbThBLW1xX1k5bHdIRUw2cHJoZHBCWXZJNVpPSmZGOHluZTNSX3VVZF9WakdIV1lSNVlPNEZkeHA3TFI4cUlaNWFIVnlLXzk2SndGei1PYjRuZF9TYzdOZS1sSTBYQzRRcFZHMjNUR0w4eTFUbnFGZVN4U3JfNNIB8gFBVV95cUxPNjg3aEhmUkc0MF84RTVhMVBneENxOWVfTmpVMmJiclk4cDh1ekRFQ2FOemgyMngxb0pZcXk5Tk5SMkx3Vll2Tkk3b3Q5alJYODI4ekJtcU00bUJjWS1zVHBwekI2WnAxLWtCejJobngzVG9pRkhXbkYtOWlKMVJ5RXAya3BZOFpPZHNDcllfUk1JQXFZb2dWWVQtMGlFRUhjaWhwbklCWDZJcm9pQWtxYmNtV0FiWWhTYWhfUGVFNnRweW95a3lyMkhLWjZOTHRjcTFTak5OY3NpbXlsd1FyLUVWNTEteTFob0Y1NjBael9Mdw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-11T12:31:06-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -655,17 +666,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-99"
-      ]
-    },
-    {
-      "titulo": "Duas pessoas morrem em acidente seguido de incêndio na BR-277, em Curitiba - Portal Cantagalo",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRl8tRHFkVE4yVl9qWDBjUGZwY3FLY29QQ28xdktFTksyYWM2TzA4bzZoeDhoTV9uZ3hFQm9KdzEzUFdjbDNSbHhPaFIxRHI4WlBjTEtjTUJjaXUxLUlQWjNVNHktZGNFellNbks0bmdfaUdWN2JsdjhNNlMtX0xYTm1seXM5ZnQxZUVkUTRPV0xTbnVYSHhHNDNIblFxTF9ERExPbzYzWF9mbGlDa2lILVFR?oc=5",
-      "fonte": "Portal Cantagalo",
-      "publicado_em": "2026-12-10T19:10:28-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
