@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-11T13:08:16.813413-03:00",
+  "atualizado_em": "2026-12-11T13:12:58.312978-03:00",
   "estatisticas": {
-    "critico": 25,
-    "alto": 20,
+    "critico": 21,
+    "alto": 22,
     "medio": 12,
-    "baixo": 23
+    "baixo": 24
   },
   "itens": [
     {
@@ -38,6 +38,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "PRF apreende cerca de 100 medicamentos e anabolizantes escondidos em aparelhos na BR-277 - SOT",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVN4cDZvVENQSVNpdk53OURMdHdiVmt1a0VSMVlKS3J0d2FJNWpMRUpnV2F4dGJEWk0xallHZUVNQ0FTNUNlZTBPbWlpczZSSGNLY3dtLUQ0bEJ2N2RUd0IwTlJyRlVPRzJkSGJFaVRNclQ4ZVlSSmZNMG45VDdkYlFCYXZjcHdscGk3cThqR3ZNTW5LZmI4Z0l4Rk1oVTRQTVdvRVdoSEN6R3VYWjZMVmVHZUEzUU45WXhURHN3?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-11T11:23:50-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -85,17 +96,6 @@
       ]
     },
     {
-      "titulo": "Motorista morre carbonizado após colisão entre carro e caminhão na BR-153 em Mallet - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmE5WGtWNV9UWmRNVTdkZF9reVZoUldaWkZOQVM2NHAtT282N2hJbFZ0Q2ZEcWliZmN0OUhBTVhDUTZXa0xjUFpCaHhEUHl2NkZkakZTeXlPeGZvc1JaODRhYjlDWXhwbDFPdjBSN0pXcEp4OTVqVlNCNEhENTJrcTk4dVc1M01mYlpnUDJqMUQ1TTdCUnB1YmFiNF9UZWZQT3ZHUnhzV01rZEg3Mmc?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-11T10:20:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Motorista da Via Araucária é detido por embriaguez após bater em viatura em atendimento a acidente com dois mortos na BR-277 - Portal Nosso Dia",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQW9remFsaWlnbGYwNmZwclNIUXM3MmlGd2VaMWpCTG12Z1ZZMkJPMkxtbUJjOWx4THpkbGZqLWphdXBicnZMRV9iRGI4Qy1BM3BzUjFhekREd0JsQmtyN0F5OTVRbGVtNDZUSHJ2aktBTkFXRFFPMGhwemRPV1kxeThXUHJ6Z29mUWRlMllWTmVFQ1AwN1ZsNHJQeWVLb3hGdFkyaC1KNHJ3RG56RnItSk5DcEN2OTBYSDRHOFRmZU1pNF9KSjVKU3FkeEYwTXppUkFPRjhMUHZaeGxpOEQwdmI3SQ?oc=5",
       "fonte": "Portal Nosso Dia",
@@ -119,7 +119,7 @@
     },
     {
       "titulo": "Motorista morre carbonizado após se envolver em acidente de trânsito na BR-153 - G1",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaU8zMU56cTROX295N0JDZmNNNWpIY01feEQtTTBMT3puM2x1a1JDZFViYUNMS1daaVRTNkJmWmpwVGQ0dUgzb2lSeGZGRDg1NDl5OFo5c3hnYllSSkxpUG90Z3ZnbGNUX2Jpa0R0Y18yZjlsdEtNbV9KOXJYaXo5cTJMeEJuel9vY21HN1RQMEdKMTNwejhCVUtzSjZnSW5VZE94Y0JoVlFyVzZaSVRSVGQ5RjZOZk5zbXhoUWF5TnFaU3cxNHNaQ0RDcVBmWVJ3RUIzOGNub21GZ0VUTTJOdVlBcm9CcGo4S29ZUGlBNNIB_gFBVV95cUxQWm1tM3l3V3ZDWjB0TmN6R1dVMWQ3dEJLUmw3U3NlSnJpUjFlODVqUzE3eWJzREFrQXdZNEVnR0V5clJ2Y3dSbFZ0UHFYWWhIUHdDVUlfd0ZzaTdXa01SZ3A0cGtJcHVRblFzOVlOU3I4all2MjVHTHVPazJJMllqYjhFWXo3dU9jQl9zU2VaNVhmcW9QSVlKVmw1LWpycmlnSnYxbEZsV19iOVBfU0pwZ0Vvc085ak44VlVwcUVOdktRY1MwVkpqNFBteFRON21FSzJHNmo1MVFrRDlDbk5UMllUNWpkMGN4Um5STlZEZXctTVZ0dEF2OWFYU1RfZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWm1tM3l3V3ZDWjB0TmN6R1dVMWQ3dEJLUmw3U3NlSnJpUjFlODVqUzE3eWJzREFrQXdZNEVnR0V5clJ2Y3dSbFZ0UHFYWWhIUHdDVUlfd0ZzaTdXa01SZ3A0cGtJcHVRblFzOVlOU3I4all2MjVHTHVPazJJMllqYjhFWXo3dU9jQl9zU2VaNVhmcW9QSVlKVmw1LWpycmlnSnYxbEZsV19iOVBfU0pwZ0Vvc085ak44VlVwcUVOdktRY1MwVkpqNFBteFRON21FSzJHNmo1MVFrRDlDbk5UMllUNWpkMGN4Um5STlZEZXctTVZ0dEF2OWFYU1RfZ9IB_gFBVV95cUxQWm1tM3l3V3ZDWjB0TmN6R1dVMWQ3dEJLUmw3U3NlSnJpUjFlODVqUzE3eWJzREFrQXdZNEVnR0V5clJ2Y3dSbFZ0UHFYWWhIUHdDVUlfd0ZzaTdXa01SZ3A0cGtJcHVRblFzOVlOU3I4all2MjVHTHVPazJJMllqYjhFWXo3dU9jQl9zU2VaNVhmcW9QSVlKVmw1LWpycmlnSnYxbEZsV19iOVBfU0pwZ0Vvc085ak44VlVwcUVOdktRY1MwVkpqNFBteFRON21FSzJHNmo1MVFrRDlDbk5UMllUNWpkMGN4Um5STlZEZXctTVZ0dEF2OWFYU1RfZw?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-11T10:13:32-03:00",
       "resumo": "",
@@ -151,6 +151,17 @@
       ]
     },
     {
+      "titulo": "Identificada vítima de acidente com carro incendiado na BR-277 em Curitiba - Band",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzB0bVpscEZLVGVJOEo3cjZEcVh5RmpYUExVdDVRZ3VDZkdjV19ZcHFYM0FPY1YyZHVnbXQzZUZXcEMzVFZlSzVtQ0VOVFdMNDlMUnNIM1BTRTBES1N2UTdaX0tQSFFwd0g3c0RzOFBBZ2hlOUJIZFl6MXlvQnpDUkFkdzgxeE1pSUlMRHJvSmFTX3J1WXgzRGRSNmp5LUxhdlM5VTVpd25mUGNUWVRV?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-11T10:02:06-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Obras na BR-153 e BR-369 seguem nesta sexta-feira na região de Jacarezinho - PortalJNN",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeGhVN1prdnpwdVhCN3k3OXhUcHFmc09mZVpfS3lYYVpQTUpoam0xc25rc3VFc0kzWU5XbTRFWjRiZlZQOWJaMDg4ZzNiODBrSjlnZzk5blNhZjVQQkVyT2NkTHF4bWsxWUdNeFZLNW11R1BiWlhOakFzUmhTd2Mzbl9keWl6SFFxYml3dm4zNlFvRHd4elRWNmtNM2pTc2ExM2Z4Q0EyTQ?oc=5",
       "fonte": "PortalJNN",
@@ -171,6 +182,28 @@
       "severidade": "alto",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Gerente de loja é uma das vítimas de grave acidente com carro em chamas na BR-277 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXNkX1dMQkJKbVBUYm0zeXNjUUtwMnlmZDhRUFdWV2xSZkM5QXFYUUptT3NXT1c4NzZGaHJ2R2lnRUs4VjYxY1dTNnlBZFllVW5veEVNb2QyWlg0ZDltQlppNlFyLVJNVUdTb1BKMG9xRktucXJYeERiTmtIbmpfOXp6QTNzeVJpR1NrbmJ6cC1jYl9yVnVnUlRqdk44SnJVTFdhcWw5ZHNCbklXWU9GU3FsTEh0ODJ50gG-AUFVX3lxTE1UUkFTZjQxcGlUYTlKcmRrb1RwcldlelZTaUpGSDU0aDdMTTJyUmhaa1NleXJxUW02eGFHYXgtTzZNbFc0UU90VHBBSlpzcTE0WjZsQUd5OVFnUmhoVkhhWi1xbHBvTEJpYjBocnZyeGNxdzFNQVBGWkpNZExCaTdfU05KcFdXTFBVUWxJN3pTSWRhZVRjUlJMT3kxSU05MVpmV2tsYV9MSFoxNU84TXk5SXJkd0ItdjZtc3NFRVE?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-11T09:49:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Mulher vítima de colisão seguida de incêndio na BR-277, em Curitiba, é identificada - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXkwazZOa2FiQ0l6Nnl6Y1QxRTk3ZGJPdm9JZEZIVVQtV0VRaVBQTFRnSkFzR0hFem9xOTVKTWpBWVlQbi1aMV93QkY3dUpXNWpDYjBMSVJmb2pBSldXb1JiTGdlZE9taXg0bkVPOWs2N1A1WXlzYkhuSFJZQ080VHJXd05PRWV2MjFDc0E1M19BaTlZZ2U5NHJoZHRHWl9rblRmVURJV3Vzd1BLdUVjYjlpdDFvNHFRd21zM9IBxAFBVV95cUxPMmhLSFFXQTZ0blVZVmQ1bGFaMkdWSGkxRFFONHUwTmVRdExJU1h0SWsxLWRWQUdIMGtjZ0Q1cHduV1BlN2QzQUJrMkxNOXZnTEtzeXV0aUdYYUJybnh4Y0kxWXpuNnhNU2pZUHh4Y2VvVW05WWpYRUhtQjROajN4MkRsNklGaldabHFQSkhEUmc3UHpJRVNuem5nTnJ5X3NZN3Q5OEE4OXFVeDY0cDdGaEkyX1ROa1lZWnpZT3M0X25Nd3Bl?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-11T09:11:22-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -251,17 +284,6 @@
       ]
     },
     {
-      "titulo": "Motorista morre carbonizado após colisão seguida de incêndio na BR-153 em Mallet - Portal RDX",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWdmb2RqVVNzM3g3QUw0b3BTMjduX3V4S1BCUzJ4Zno0YThKRlZ4aU5xNnFfRG5HNjFIdU1rR2tWRkJhdS10clFvMUJHSHN6YnpwTGFQamRwcjFZYXJYMVBPa0RxRkZMODNHMjBxbEpEd0FHVVJjYnpfRzZsWDBwZGI4aGJKTTltN0VlQWdNU2pJcVpuWkh0MnV4TnRsaUtSeXJSRHZLUWFFc2p3T2l6T0E0SQ?oc=5",
-      "fonte": "Portal RDX",
-      "publicado_em": "2026-12-11T08:14:18-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Projeto prevê túnel de 4 km para reduzir riscos na BR-277 na Serra do Mar - Gazeta do Povo",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSlhnRVp0VDZ4R1dicGRyNzQxTUJ0RVVJV2VqNmFHb3N4YmE1OTM2NHRub1RGbklMNDRjN29NUTM1ZUc2NjBXVHZMVGhwSW1HLUcxcmVqZXlKMUZsYWx4eU9NU3MwYTI1ZjFZZ0ZkelhzSXNvb3F3WllTdkZYLTJpdkRPOFJlSUxwbGRlYW4zdzFIbTBDZi15MnJvSFEyVWxGSzFNOGNnQjhqVDlkV3hNZ0hoUQ?oc=5",
       "fonte": "Gazeta do Povo",
@@ -336,17 +358,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Tragédia: casal morre em acidente com três carretas e carro na BR-101 - Alagoas 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZkx0blA0ZlJUemJ0SC04MnZSZzRyTTNsbTM5RjFJVVNQUlJ1LVFCQ0cxbGozcGdZNXdabzdfZnR2RC1teFVPaVVMMEtYenVoRU9GdDM0RDFaSGNPdmU1ekhUaDEtY3AzZTdUaUxmdldxUk1mRWlUZlRDbVhuc01xZzIwcERRZDgzYUg2R3BKSTZCbC1pcWtTMlZvM296V2VjNUJNY2hEUmlWYUdIMWdZVtIBtgFBVV95cUxPd0tmV3V4U2pta25yUlFSNHQxSHZJVlU4T1Jmdnh5ZEF0aF9yTEFVYVNBVEVTa1RiZGpFZHZRUTFPeGlHM1A1U3hFLUEwbGlpLTVVQWVCSGUwZHhTWGo1MXhfa2xQZk5nNHZJcVZtX1VFM0ZIUXIxb18zaDU5QjZoNkFBUm1hVmxTWE5VbmtmWnIxanBQcHpvdFllcXpSLWVrcjN5S0dNNnVaNnR3TGpnVUlaaEtBUQ?oc=5",
-      "fonte": "Alagoas 24 Horas",
-      "publicado_em": "2026-12-11T05:29:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -537,6 +548,17 @@
       ]
     },
     {
+      "titulo": "Triunfo diz que \"monitora situação\" da BR-153, mas não anuncia plano especial de recuperação - Visão Notícias",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNTlQVHpSVW9HM3lfTUZ3RnM1QnRQa3NNZDVXbWJQWHFzc2RGX3hEQW4yZ3Jzek0wSlpjOXBxMGQ0NmY5TVFhaWlDaUw2NjdiMDBENmtVYVAtUmlMV0U3WlJndVVWQk9LV3UtT0J5bjVhcVRqYWg0TjNkOTVIT09ISUpReVhwNnM5Y3hPZFFqVHNqOXdUWTA5T2VvTmpfdG5HNk9mUTFTcEFYVnRWSThJWXREc1VQcUs3YmhoR3pqemw0SkRiZVZlSklvYnR1UQ?oc=5",
+      "fonte": "Visão Notícias",
+      "publicado_em": "2026-12-10T18:03:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Canoas realiza simulado de emergência com interdição da BR-116 neste domingo - – Prefeitura Municipal de Canoas",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUVVyRWtrMDUzX1pnQ01ZNkVMY3o5MEdCVUpsb1l3Ri1xMGVUVEl5OU5ETy1TREZPRkVKWVBkTFRkcGVvVVJMc1R2cDg3U25qaksyZGxKczVLa2FuenpVTU1qVTN4eFdnSW8zQXdmdkpVNmxBb0F0bVBLaXMxblJYVkgtRVRGZFo2a1ZrSmt4c2dvNHJGZFhENGdhRDhhYkNtdVdTLVk3eWV6LWtXOVdKUQ?oc=5",
       "fonte": "– Prefeitura Municipal de Canoas",
@@ -578,28 +600,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-290"
-      ]
-    },
-    {
-      "titulo": "BR-153 tem tombamento de bitrem em Ipiranga nesta quinta - Mobilidade Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02dV9OTl9xN04teHZMYzM0VHQxdlhCNFBOTkZUOWhnSW9oRGZCSmpiNWV5NzJnN1prenRsb2dULWxTcXVrOEpzQUdfbUVhTTlxQ1dJMTV6TjJROFB4Z2dwbmlZdDFqYkpEOHh4THVhbXpkQ3BxLWJR?oc=5",
-      "fonte": "Mobilidade Curitiba",
-      "publicado_em": "2026-12-10T17:37:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal entre duas caminhonetes deixa motorista gravemente ferido na BR-277, em Céu Azul - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeFNPazc2UUdPSlJuUnhUQjQtX1dzZ2FGeEswTjZCMVpvR2pRbE1iZlN0X0w4cHJlNDZqcURDakV1S25hMmtQeG9iV29GX09KYUJHUm8yVE1XSWxNeEptRVMweUgwLWhfWXA3OFFmOVhYNkI3YUJLLUI2X2Q1UVJoV2FWd2M1WFFhaGNOcU9ialNqQ1lCOUdkV3EzWFNnLXNHejV0YmhZR25Mb25tZjBoTGJfVXN1ZGVUZC1kZXFEa01ockZfNnZjOE1OWnpZeHdyNWZHVw?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-10T17:14:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -735,17 +735,6 @@
       ]
     },
     {
-      "titulo": "Ponta Grossa: caminhão tomba na BR-376 e deixa duas pessoas presas às ferragens - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeFdwcTQ5Y3I5a0FneFA2SGkzWUtMMi03em9YR2JzUU9RbTUzZHFGRVY4eEhwVnBSV3ptdDNuTng1SFZJaHoxQkZvUWhjMEkyQkRlWlBpMWVhSXczRjhZTEwtR1g4ODZxaThqTG5iUFdGRE1fVXZLdGNuaUZKMURwcmRHX2pEZFNUZWlGRjU3TVh2X1U1MlJXRFNqczNsVFRBZHFWTFVTMA?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-10T15:07:58-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Novos trechos de terceira faixa serão liberados na BR-277 entre Curitiba e São José dos Pinhais - União Metropolitana Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMzZyOExqMDB5MGFIZU9RNHBfdENwc3oyODJvVV9yWjZTQTVXY2tvRlJHUjA1U19FeUdOd09kU3M3QmJ4c3gyclU4ZWNGLWpDYTFyVE5yQ1NwbEduV2gtSW5QNG5ub0Jic01FZHBDSEU0Z214ZXNJNnU4MTI1SmlFamlLbTVDMjRCVVJERUh4d01HX0dQajdwMjltc2xyQnE2NDJMMllkQlkwbmFVTTZUT3NIZUhrMTM5bTRuaHVoV2RGU1U3cGlCQXB3?oc=5",
       "fonte": "União Metropolitana Curitiba",
@@ -837,17 +826,6 @@
       ]
     },
     {
-      "titulo": "Duas pessoas morrem após carro sair da pista, bater contra estrutura e pegar fogo na BR-277 - radiocristalina.com.br",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1ZfRkgwUGZwbzZtaTNJZEhDa0RYMC1sWVhGNS1RYTRHOVRxcnViS0psNFlkUHF1eldFUEoycTFaeTlMYU5pOEpBYzZzS0gzRHBVMG9XbmpoTWhNdnBkRkxlcVFsbUNpUTEwaVNGb2V3d1lpX0U3U0ZJd1Uxb1FjbmhOLWltM1hfdVFTUGNoeWpmaWk2OS1yUjZ5dGpqdmoyZVR6cE9oODhlak5FMzF0THVHYjZmdjZDXzlYWlRn?oc=5",
-      "fonte": "radiocristalina.com.br",
-      "publicado_em": "2026-12-10T14:10:23-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Motociclista morre em colisão frontal com carreta na BR-369 - G1",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNckItZkZ6eDBWX05sd2ZnYllqX0p0aTVSMkZUYUZER2l0enZOOXJLREo3a1M0NERPRjVQUjBVY3dEY0N0RW5SQW9QOHlyX09LeWluOGZvbkwxeHZURC1hMjVHSVNoazNrSDl4M0tjQllaYXdmc09EcDRvZzFmcV91WkJvOHpKdTBaQS1vSVpXZUVZNEFfbmU1V2Y3NS1fajJyMGlXaDhEUFQ0Tk8ydk1JdDhMZE5ZdWh3cW5kV1JTVW1ubmg2UW53S1BoZDhjSzdFRmhTb2pEVXFfaGNMa19nRllCSjFkcGpmVnoyOG9RT2xtV2tD0gH0AUFVX3lxTE1yQi1mRnp4MFZfTmx3ZmdiWWpfSnRpNVIyRlRhRkRHaXR6dk45cktESjdrUzQ0RE9GNVBSMFVjd0RjQ3RFblJBb1A4eXJfT0t5aW44Zm9uTDF4dlRELWEyNUdJU2hrM2tIOXgzS2NCWVphd2ZzT0RwNG9nMWZxX3VaQm84ekp1MFpBLW9JWldlRVk0QV9uZTVXZjc1LV9qMnIwaVdoOERQVDROTzJ2TUl0OExkTll1aHdxbmRXUlNVbW5uaDZRbndLUGhkOGNLN0VGaFNvakRVcV9oY0xrX2dGWUJKMWRwamZWejI4b1FPbG1Xa0M?oc=5",
       "fonte": "G1",
@@ -856,6 +834,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Helicóptero do Samu é acionado após acidente na BR-277 em Céu Azul - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd2NSZ3BFbEF0QnVxMUdCUlIzUkFJaVJwb19YejdOS2ZCOTVrLWJSTDBpX1R6bzhGOTUwQkRCQzQ1eF84SnYzVnc1UThCYkhQVTRKbS1lb2hYbjl5VlUyZlJvczQ2VVVvZG1UMVlUbTRqU3B1VEc4M0xxb2I2ZmhFVW1pWGZCQ0dHZU5YdUdkM01IbXBmZzVadDhLWXd4QlhhQTdB?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-10T13:30:31-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
