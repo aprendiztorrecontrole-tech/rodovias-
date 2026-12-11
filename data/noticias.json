@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-11T14:49:32.849370-03:00",
+  "atualizado_em": "2026-12-11T14:59:22.124194-03:00",
   "estatisticas": {
-    "critico": 18,
-    "alto": 22,
+    "critico": 15,
+    "alto": 23,
     "medio": 10,
-    "baixo": 24
+    "baixo": 25
   },
   "itens": [
     {
@@ -74,14 +74,36 @@
       ]
     },
     {
-      "titulo": "Atropelamento na BR-116: mulher com CNH cassada atinge jovem no RS - G1",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQckQtMXFfVUZQZ3NLMXhyaWp2Z19LNFptNldsbjVfdDlmbWJ2VDZrVEZaLXp1Ri1MWndZSDdqU3ZvdUFNcDFaZlJEa21UVGEtb1NNV3FJUGZfRHBQUUVfMl9pbUZvT19Xcmo2bGdaV0s0R0s4eEZaVzc3MmNlQmV0VGRRc0RQYXdCd1hjNG96ZzJPYU1yWEQzRFFXSjlvbUp3WVBqZTlUQWczeGpJcHBXOVl0Tlk4Zw?oc=5",
+      "titulo": "Casal fica ferido em acidente com motocicleta na PR-151 - Mídia Sudoeste",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQUY4NTQ4N0dxS1NFdnNkWGJRTm9GRGhIeC16dGpVd0dvcnJYTnR4MWJWZXNuUmFadXM3aUhnUTktaDdvdVB4OXBjSVZ6Rm9JYTQ2QnRPVWFpNk4xaHlJbnF5U2pMcHNlR2N3TXJOOEZRSFI3MTZqNHNOeWs0M05fN1p2V3IxNkJDYlZpSjZHb2VKMXFaWlhMcWVR?oc=5",
+      "fonte": "Mídia Sudoeste",
+      "publicado_em": "2026-12-11T11:32:12-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Jovem que ajudava motociclistas na BR-116 foi atropelada por mulher com CNH cassada, diz polícia; veja momento do acidente - G1",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQckQtMXFfVUZQZ3NLMXhyaWp2Z19LNFptNldsbjVfdDlmbWJ2VDZrVEZaLXp1Ri1MWndZSDdqU3ZvdUFNcDFaZlJEa21UVGEtb1NNV3FJUGZfRHBQUUVfMl9pbUZvT19Xcmo2bGdaV0s0R0s4eEZaVzc3MmNlQmV0VGRRc0RQYXdCd1hjNG96ZzJPYU1yWEQzRFFXSjlvbUp3WVBqZTlUQWczeGpJcHBXOVl0Tlk4Z9IBxAFBVV95cUxQTmVEcVZybmxwVHp3RDM1RGhiZTd6bXd2aU5ham1YMHpaRXRvWWl6cmpzM2xhakk0SkJ0TjhkdERpMGRSek1aanpBRm55cEdiaElQYU1FbHVwM29RU0gzbHdLbnBiR0Fjd2xHc3d1NnhUcXlrYzYydnVxWTZZbVZESUFWZzBvWmNjZktxTTZQeUNYdTUzMXhwaGNkZ1BxTVlFVFRwX2lkc2ZaV1pFUDBXUUFGNWloWUpLei1VaWIxa3dzOThE?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-11T11:27:10-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "PRF apreende cerca de 100 medicamentos e anabolizantes escondidos em aparelhos na BR-277 - SOT",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVN4cDZvVENQSVNpdk53OURMdHdiVmt1a0VSMVlKS3J0d2FJNWpMRUpnV2F4dGJEWk0xallHZUVNQ0FTNUNlZTBPbWlpczZSSGNLY3dtLUQ0bEJ2N2RUd0IwTlJyRlVPRzJkSGJFaVRNclQ4ZVlSSmZNMG45VDdkYlFCYXZjcHdscGk3cThqR3ZNTW5LZmI4Z0l4Rk1oVTRQTVdvRVdoSEN6R3VYWjZMVmVHZUEzUU45WXhURHN3?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-11T11:23:50-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -240,17 +262,6 @@
       ]
     },
     {
-      "titulo": "Casal fica ferido em acidente com motocicleta na PR-151 - Mídia Sudoeste",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQUY4NTQ4N0dxS1NFdnNkWGJRTm9GRGhIeC16dGpVd0dvcnJYTnR4MWJWZXNuUmFadXM3aUhnUTktaDdvdVB4OXBjSVZ6Rm9JYTQ2QnRPVWFpNk4xaHlJbnF5U2pMcHNlR2N3TXJOOEZRSFI3MTZqNHNOeWs0M05fN1p2V3IxNkJDYlZpSjZHb2VKMXFaWlhMcWVR?oc=5",
-      "fonte": "Mídia Sudoeste",
-      "publicado_em": "2026-12-11T08:57:44-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-277 mobiliza aeromédico em Céu Azul - Tarobá",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOTdsbXZZV3lSWDZEcnNveVZYRmVmcFJBQkNJb19scmJ2WWwzaXAyRXNHY1phdnI2Z1lEZ09BbWVuRlBvZm9Ib3NBSmRZc2IzbTZrM29zQm5RSURoV1RfUVl6TnZkemQ4VjBZcVJnSUE3WXplMzRFVXlOOHF1VHFhaUhGUU1GQWVLbTF0bmdCdGJ2UQ?oc=5",
       "fonte": "Tarobá",
@@ -391,17 +402,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Tragédia: casal morre em acidente com três carretas e carro na BR-101 - Alagoas 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZkx0blA0ZlJUemJ0SC04MnZSZzRyTTNsbTM5RjFJVVNQUlJ1LVFCQ0cxbGozcGdZNXdabzdfZnR2RC1teFVPaVVMMEtYenVoRU9GdDM0RDFaSGNPdmU1ekhUaDEtY3AzZTdUaUxmdldxUk1mRWlUZlRDbVhuc01xZzIwcERRZDgzYUg2R3BKSTZCbC1pcWtTMlZvM296V2VjNUJNY2hEUmlWYUdIMWdZVtIBtgFBVV95cUxPd0tmV3V4U2pta25yUlFSNHQxSHZJVlU4T1Jmdnh5ZEF0aF9yTEFVYVNBVEVTa1RiZGpFZHZRUTFPeGlHM1A1U3hFLUEwbGlpLTVVQWVCSGUwZHhTWGo1MXhfa2xQZk5nNHZJcVZtX1VFM0ZIUXIxb18zaDU5QjZoNkFBUm1hVmxTWE5VbmtmWnIxanBQcHpvdFllcXpSLWVrcjN5S0dNNnVaNnR3TGpnVUlaaEtBUQ?oc=5",
-      "fonte": "Alagoas 24 Horas",
-      "publicado_em": "2026-12-11T05:29:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -578,6 +578,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Triunfo diz que \"monitora situação\" da BR-153, mas não anuncia plano especial de recuperação - Visão Notícias",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNTlQVHpSVW9HM3lfTUZ3RnM1QnRQa3NNZDVXbWJQWHFzc2RGX3hEQW4yZ3Jzek0wSlpjOXBxMGQ0NmY5TVFhaWlDaUw2NjdiMDBENmtVYVAtUmlMV0U3WlJndVVWQk9LV3UtT0J5bjVhcVRqYWg0TjNkOTVIT09ISUpReVhwNnM5Y3hPZFFqVHNqOXdUWTA5T2VvTmpfdG5HNk9mUTFTcEFYVnRWSThJWXREc1VQcUs3YmhoR3pqemw0SkRiZVZlSklvYnR1UQ?oc=5",
+      "fonte": "Visão Notícias",
+      "publicado_em": "2026-12-10T18:03:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -798,28 +809,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Caminhão tomba em alça de acesso de viaduto da BR-376, em Ponta Grossa, e deixa vítimas presas - D'Ponta News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOai1XNHpwdmxPRTZCZTByRm5sd0RoQUJ2WmlaWnpQY3VCdHBjWC1kaXZJbFFYNEItN291QjRPX2dIa3hjTmVwQ1hmWmFmMkoyUUp3UnZ1NVlHVVlUbmczWl84Qk93VGlLUXlJeElmYTBwN2lGdnJEZHRCRDlvUVBmTG4wV0RZNG1iaFFMbV9XemJ0REloQ2lkaW15Y19yYTg?oc=5",
-      "fonte": "D'Ponta News",
-      "publicado_em": "2026-12-10T14:57:13-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Engavetamento entre quatro carretas faz uma vítima fatal na rodovia Fernão Dias (BR-381) em Extrema-MG. - Rádio Difusora Ouro Fino",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYXRZWnR5aTQyUXJLdm1HZlVmOXJ3YTh1TGEyN3FGTFJvbXU4QUV6ZzlaWFlhTzZQVERhTERaek91VkFhVXIwdzFYYjFOQV82ZzVIUkYtcHVYOWRUcTUzeEQwdEQ1dUNqMzlGa0s1bmtfa1ZZR0pBRXRVOE5XX2ZiMGFBUV85eGx6OTZYTGRrZU54ZUZlTmxnQVd0Z1JFYkpIVDBqazFudVlyemY3dWZkOExJN2NHbTczSFdPVFdnZmEzR1VJM3JiWFlLTmFRNnVsOU9HVXhub3Yzd2VKV29N?oc=5",
-      "fonte": "Rádio Difusora Ouro Fino",
-      "publicado_em": "2026-12-10T14:53:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
