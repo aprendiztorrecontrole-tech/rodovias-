@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-11T00:04:40.732771-03:00",
+  "atualizado_em": "2026-12-11T00:21:38.298346-03:00",
   "estatisticas": {
-    "critico": 26,
-    "alto": 16,
+    "critico": 27,
+    "alto": 15,
     "medio": 7,
     "baixo": 27
   },
@@ -11,7 +11,7 @@
       "titulo": "Pela primeira vez na história, BR-116 será bloqueada em Canoas para grande simulado de acidente com múltiplas vítimas inédito - Portal Dia Dia News",
       "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPalNyaFNOS3hSNC1rN0lNS2VlNkdUQW1nSVY4OGM4OWM5Mm5RU2lzYjk3dkdlN0JzYk9UNEdURjU1U0lFT1k0T2ViYnQ4Y0dzWFdNWS1MLWhncUt3OFlJQ0oxZzNiSUFsVmw5bi1MZ0FlanNXY3c2THJTemZ4bGNQTFFNMTF2QUZ6TWZBS291LTYwSGk3R2paVW5JQjFtLVZrVUE0b2tQS09sdEhacVNsblpiSlpPMVpaNVF5WUI2WGdiMjdlbno3YUxtWjdSMnE0Ty1hZHItSUdEb0hBSzZoS29CMlp5Nkl3MGxyRXlPZ3lldzdMS3YxRzFZbGxwdnNUcDJkRDdlb0xBMHRzLVBucmRGRWZMUQ?oc=5",
       "fonte": "Portal Dia Dia News",
-      "publicado_em": "2026-12-10T23:39:01-03:00",
+      "publicado_em": "2026-12-11T00:03:45-03:00",
       "resumo": "",
       "severidade": "medio",
       "eixos": [
@@ -27,6 +27,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente entre moto, caminhão e carreta deixa motociclista morto na rodovia Anhanguera em SP - Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeUt3dXVLQWloU2pkaDNHNHZVMlF4Z3haU3M2Z01aM3VYSnZLRFJfY1RFOUdHd2t1ZGFKcWtFXzFBUVc0ZThKQmdObXZOdC1lZ0VXczVXeWpEY29VejhZTUpCVi1VVGdwMTRpRmFyMXpRYkR0RDlJUUZoMEY5VDIzbUdUamppdHJwNFI3WkJTcTY5UWFv?oc=5",
+      "fonte": "Mobilidade Sampa",
+      "publicado_em": "2026-12-10T21:37:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -305,17 +316,6 @@
       ]
     },
     {
-      "titulo": "Ponta Grossa: caminhão tomba na BR-376 e deixa duas pessoas presas às ferragens - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeFdwcTQ5Y3I5a0FneFA2SGkzWUtMMi03em9YR2JzUU9RbTUzZHFGRVY4eEhwVnBSV3ptdDNuTng1SFZJaHoxQkZvUWhjMEkyQkRlWlBpMWVhSXczRjhZTEwtR1g4ODZxaThqTG5iUFdGRE1fVXZLdGNuaUZKMURwcmRHX2pEZFNUZWlGRjU3TVh2X1U1MlJXRFNqczNsVFRBZHFWTFVTMA?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-10T15:07:58-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Novos trechos de terceira faixa serão liberados na BR-277 entre Curitiba e São José dos Pinhais - União Metropolitana Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMzZyOExqMDB5MGFIZU9RNHBfdENwc3oyODJvVV9yWjZTQTVXY2tvRlJHUjA1U19FeUdOd09kU3M3QmJ4c3gyclU4ZWNGLWpDYTFyVE5yQ1NwbEduV2gtSW5QNG5ub0Jic01FZHBDSEU0Z214ZXNJNnU4MTI1SmlFamlLbTVDMjRCVVJERUh4d01HX0dQajdwMjltc2xyQnE2NDJMMllkQlkwbmFVTTZUT3NIZUhrMTM5bTRuaHVoV2RGU1U3cGlCQXB3?oc=5",
       "fonte": "União Metropolitana Curitiba",
@@ -471,17 +471,6 @@
       ]
     },
     {
-      "titulo": "Acidente na BR-277 deixa duas pessoas mortas em Curitiba - Plantão Maringá",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUzVFSnBkSi1lMl9UUWNvRndGbUNsbWVPOFE5TTkwYUhOYUdNS1oxSndvZzJaWTNWRnlEeEZpVXpDV09hbFZJUDFXQlg2RGdFdENpNjk2V2RnNlpKNV9LLWVzdElJS0luVkdfVmhlakgyMVh1eDM1LVQzX0VVenJBM3g0X0h4M0JrSEczSHZ4NDR1RFNRWHVqQTZoUW84N3M0WWY5X1o0ckVJQmFjMnJwVW5Dcw?oc=5",
-      "fonte": "Plantão Maringá",
-      "publicado_em": "2026-12-10T12:09:05-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "VÍDEOS: Jornal Anhanguera 1ª Edição desta quinta-feira, 10 de dezembro de 2026 - G1",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWFp3dktZb19ncjkzb3J4SzAyMXVXRlJLT1RfMDRnRFRNWW5YaHNCNm1YZURzLWRIb1JEb0FETDFNUHU1UnZ0b0p1RG5OUzJCbUltLVF3aEZ0VkhELUZCSFFlemhYRE1WOS1fS0RZeVZZQ0l6dUs0Q2lGV0d5ZUdYN1U4Sm8tenpqSDhfTzZ3UDN5dXJMMHBhal90X1hFbUd6X3pkdk9BY0V6enBoRHBROFd0WDJNenNvRngwTmFqZG93OWF5YnBiVg?oc=5",
       "fonte": "G1",
@@ -554,6 +543,17 @@
       "publicado_em": "2026-12-10T11:14:00-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
+      "titulo": "Veículo pega fogo no Morro dos Cavalos, em Palhoça, e fumaça preta toma conta da BR-101 - Agora Floripa",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY1NMXzQ3UVBQQWtPNmd3alBrZFpxdGd3dE1SQUhQN0dYbW5xNXozandfWWowS2ptYU5tbzczSDJ2STdJSEZWaldKcmRsYkItT1BHNFNwelF6R2VjTzhOLUhaS2FqRC1rR3YyRmltYlFyeENGa3B3cWFQMDVUY0hPaS1fQWRyNXZXU29PWTE2QjBmeGlMalctN2ZnbGo0U01YOVpaSGdBWjlZdU9hRms3eDk2U3U?oc=5",
+      "fonte": "Agora Floripa",
+      "publicado_em": "2026-12-10T11:07:13-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-101"
       ]
@@ -769,7 +769,7 @@
     },
     {
       "titulo": "Casal morre após carro, em alta velocidade, capotar e explodir na BR-277, em Curitiba - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RN29sSVBERHNYSndYeF9rZVJWN3hnSXV5c21VRzBha2czZHZMNWlVcW93Wi1BQ0hWdHhmdzdOU1JDNV81aERsVDZud014RkU3eGM4OFlhRTJhN3R4N2cxaDRhd3lENmpnWTE2YmpadEkwTGdFZ08wdFdBdC1BUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RN29sSVBERHNYSndYeF9rZVJWN3hnSXV5c21VRzBha2czZHZMNWlVcW93Wi1BQ0hWdHhmdzdOU1JDNV81aERsVDZud014RkU3eGM4OFlhRTJhN3R4N2cxaDRhd3lENmpnWTE2YmpadEkwTGdFZ08wdFdBdC1BUdIBgwFBVV95cUxPNGlzZGZBeUpCLVRWYTE5Nm1SNFRZUWRHcF9uNkFrUEtlcm40NmExRXZLOC05c2NnRWZUOFZsTXlFdDNrbVBtblZYRG13dm4tclQ2eGttRkZZc2ZIQVJQSDVRSk11TjZIa3JtX2t5OC13emhnUGljOUd3RmJoSXBmdVdyOA?oc=5",
       "fonte": "Bem Paraná",
       "publicado_em": "2026-12-10T08:23:00-03:00",
       "resumo": "",
