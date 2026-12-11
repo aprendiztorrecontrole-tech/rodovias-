@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-11T10:44:15.208861-03:00",
+  "atualizado_em": "2026-12-11T10:55:50.402186-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 28,
-    "medio": 9,
+    "critico": 21,
+    "alto": 27,
+    "medio": 10,
     "baixo": 26
   },
   "itens": [
@@ -30,34 +30,12 @@
       ]
     },
     {
-      "titulo": "Motorista morre carbonizado após colisão entre carro e caminhão na BR-153 em Mallet - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmE5WGtWNV9UWmRNVTdkZF9reVZoUldaWkZOQVM2NHAtT282N2hJbFZ0Q2ZEcWliZmN0OUhBTVhDUTZXa0xjUFpCaHhEUHl2NkZkakZTeXlPeGZvc1JaODRhYjlDWXhwbDFPdjBSN0pXcEp4OTVqVlNCNEhENTJrcTk4dVc1M01mYlpnUDJqMUQ1TTdCUnB1YmFiNF9UZWZQT3ZHUnhzV01rZEg3Mmc?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-11T10:20:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Motorista da Via Araucária é detido por embriaguez após bater em viatura em atendimento a acidente com dois mortos na BR-277 - Portal Nosso Dia",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQW9remFsaWlnbGYwNmZwclNIUXM3MmlGd2VaMWpCTG12Z1ZZMkJPMkxtbUJjOWx4THpkbGZqLWphdXBicnZMRV9iRGI4Qy1BM3BzUjFhekREd0JsQmtyN0F5OTVRbGVtNDZUSHJ2aktBTkFXRFFPMGhwemRPV1kxeThXUHJ6Z29mUWRlMllWTmVFQ1AwN1ZsNHJQeWVLb3hGdFkyaC1KNHJ3RG56RnItSk5DcEN2OTBYSDRHOFRmZU1pNF9KSjVKU3FkeEYwTXppUkFPRjhMUHZaeGxpOEQwdmI3SQ?oc=5",
       "fonte": "Portal Nosso Dia",
       "publicado_em": "2026-12-11T10:18:27-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Câmeras flagram acidente que matou casal na BR-277 em Curitiba - Band",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMVc2TS1WeFNYR21HdHEtN3NQT3YtSlZlaVRodmhUOXpvMldNeHB5Yjkwcnl0a0JROUdFTG8xc2VQNS1pdkFNNEYxcFJSYTNSeUNJaEFDaUM4QlU5dV8xNG1GSENZc0hsX21mZnFuWFNPdkdndkJ5SW9NQzRnSmZGeUhfM1FsVGQ5ZXZJdXBlZkhzSTdSU3d0akVLUk9tU2s?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-11T10:15:44-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
@@ -85,17 +63,6 @@
       ]
     },
     {
-      "titulo": "BR 277 - Duas pessoas morrem após carro sair da pista, bater contra estrutura e pegar fogo - Portal Guaíra",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRXZMNEp2NGs4ejNCUEQtM3lQamhwMHp5d3F3cDg5MTZGWW41Q0RJX3lTRFBXanUyd0I4V2lmb3VucF9Ibm5ZbDlIcl9jekUxdVBSZ0RINC1hOElCd1B1QTIyRUR4aWhncWFOYjZlQ2gyU19PQWNqVFlaVVRoUzdrMW1vSjlwRzQ0bEVGZkQtRllFUzZPakc0TEFrOXNyVmVRelZ3Y0U5MGpURVUwNTRxTTF3?oc=5",
-      "fonte": "Portal Guaíra",
-      "publicado_em": "2026-12-11T10:04:05-03:00",
-      "resumo": "Duas pessoas morrem após carro sair da pista, bater contra estrutura e pegar fogo",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente entre carro e moto deixa dois feridos na BR-369, em Cambé - G1",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUTE4amIwZVRUN2hORmxNQzduQUVFSzhUN0h4M3dYeUZxWXRDRE90cjQ3c0s3WnNfMTZtWDlvZ1ZwN2FDSG96OFV4WW5YSk1xd25BU1E2TnFjdXd5eU8tMkJrNEFkMnNnV3V2bmZaWW5iN1drZzU2WWktbGtCSlFVRFlnRUh4Tzd4TWVtSTFGUk1zZm1abWZKNE1OYXFfeVhaX29ONTFuRUEyN1RMZXR2YXFnNEszSVh5UF91WDF6ZFZHTUljSVpaVkhZSjF3bmw0MFBaa2tR0gHkAUFVX3lxTFBneUIwM2p5dUNia05rSTJkUDNJM3RmU0NUaTgta0dIR0ZmdlNCR19hY3UzdkNNRmRQQnJ6X2pKOV90bGJlaDQxQjdtRkRIUFRza05rMTF3QzZyRWZVdm81MWc0NGk3ai1rZ25VRXBnTTRKSEJyNW5PaDJUX3h2M0NySVRKNGJ0bk11OEZPRWZlTXRmdnlxVVRXQnJsWDRNTjNRZlEtaHl3QzQ2dG5XOXJyZ3JfSmpPQ0lOd1NnTklpTjlUM294UW5LNlJCNWd4NEdsdFZMSDNpRW5kMkZFQk5oc2t6OA?oc=5",
       "fonte": "G1",
@@ -115,6 +82,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Gerente de loja é uma das vítimas de grave acidente com carro em chamas na BR-277 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXNkX1dMQkJKbVBUYm0zeXNjUUtwMnlmZDhRUFdWV2xSZkM5QXFYUUptT3NXT1c4NzZGaHJ2R2lnRUs4VjYxY1dTNnlBZFllVW5veEVNb2QyWlg0ZDltQlppNlFyLVJNVUdTb1BKMG9xRktucXJYeERiTmtIbmpfOXp6QTNzeVJpR1NrbmJ6cC1jYl9yVnVnUlRqdk44SnJVTFdhcWw5ZHNCbklXWU9GU3FsTEh0ODJ50gG-AUFVX3lxTE1UUkFTZjQxcGlUYTlKcmRrb1RwcldlelZTaUpGSDU0aDdMTTJyUmhaa1NleXJxUW02eGFHYXgtTzZNbFc0UU90VHBBSlpzcTE0WjZsQUd5OVFnUmhoVkhhWi1xbHBvTEJpYjBocnZyeGNxdzFNQVBGWkpNZExCaTdfU05KcFdXTFBVUWxJN3pTSWRhZVRjUlJMT3kxSU05MVpmV2tsYV9MSFoxNU84TXk5SXJkd0ItdjZtc3NFRVE?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-11T09:49:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -514,17 +492,6 @@
       ]
     },
     {
-      "titulo": "BR-116 terá bloqueio em Canoas no domingo (13) - Real News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa2tqVHdBVFlXcERMamJRV08yeGtmR3hoSXZPb0dTcVdBRl9ReGMzcFppcVFicC1KdVlKMGdYdTNFd1ZKZDZqZHQ4RzlkTlRpc3liazdfaW1YY0tibjF3UGxxNHNQWXZBRmxJcmVFN3NWYzdzdnJsS244TjhzdTRFOTV6MW5fdXB2R1RVTnp1WFFYd3RwT2dtb2taQ0tLbG9kWmtN?oc=5",
-      "fonte": "Real News",
-      "publicado_em": "2026-12-10T16:30:15-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente frontal na PR-151 deixa dois condutores feridos - Mídia Sudoeste",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1lRT0hnNXR5RTB2bkhUWk1xY2oyckRBMDAzem02T2N5LVM2LVN4Y2Jod1dkZXREeUkwT01tZFF1c3BJTHNVT1ZSUE5OMzdCdVAyanIyOHA1SjdiLWRraWdBUFNVa2l1eDNLamRKUU00T0FscmNTcEZNenVzQ2MwNkdaX0ZNZnRhWWxTb1BUR1d1eGlwc1p6cnZ3SQ?oc=5",
       "fonte": "Mídia Sudoeste",
@@ -597,6 +564,17 @@
       "publicado_em": "2026-12-10T15:28:07-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Obras na BR-116 causam longas filas e trânsito lento de São Leopoldo a Novo Hamburgo - abc+",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdFhhU2ktTDk2VDFSWThlTFdtb1RtQnpKcjNMaDhuMElVUElDY0FrcEpTdUIzYUtnMzA4YkdTQzVmZm1EcS12a0VfWGNLQTU4UXp4UEFNSks2UURwZXNqc3BDUDMxRkhPaXk2U3VHaGlROHM1OVRyUXNDTlJNcEYwaUhrY0Nvd0FkV0xkSmhGUWVVbEhsSW9nODlIVzFnOC10SXNqaEc4NElYMXh0UUt4N2RRdnpWa1JyRlFUU3EzX25qQzg?oc=5",
+      "fonte": "abc+",
+      "publicado_em": "2026-12-10T15:26:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
       "eixos": [
         "BR-116"
       ]
