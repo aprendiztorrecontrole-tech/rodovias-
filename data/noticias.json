@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-11T19:44:38.224296-03:00",
+  "atualizado_em": "2026-12-11T19:48:42.637808-03:00",
   "estatisticas": {
-    "critico": 12,
+    "critico": 11,
     "alto": 20,
     "medio": 8,
-    "baixo": 20
+    "baixo": 21
   },
   "itens": [
     {
@@ -121,7 +121,7 @@
       "titulo": "Nova 381 realiza serviços de manutenção em trechos da BR-381 entre Caeté e Valadares - drd.com.br",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGl3cExvT09WNXVWOHk1cElUWlJoMTljQnVBRl9FejhncGFZZDBnZ3Nodmt3NER6MTg3UWNJUGdXX1E3NFduRGJpQjFfWU5BZW1RWGxsZGVZYWM5aGVucmZLS3BodnFiZlZEYnk0eGxwYlFvNnlxdkNyRHdBVmd3U3dYZmRiaFFSQWRhZ0k3NGpLVkdXMW0wUURnNk5fbnl5eFkzb1c2SQ?oc=5",
       "fonte": "drd.com.br",
-      "publicado_em": "2026-12-11T16:51:06-03:00",
+      "publicado_em": "2026-12-11T16:53:10-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -305,6 +305,17 @@
       ]
     },
     {
+      "titulo": "Motorista de aplicativo é preso transportando 13 kg de drogas na BR-381 - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUxXYVN6WjNnbEpLOXlZak9KVE93SUR1UmRRVzRoWHgwY2tvX1lXNWc3d0VfLUtPMm9pZms5dGxkUzJBQ1ZMMUU0c011ajRSTXBwVDZBQ1pVWVFDNjI3QW5qcnNkUW1pXy1lZU1DbGEwRU5lYVFzc1NBMjNOXzVLZDd1UFBpSTZGUUVhT0dRenFNeG9vMDZ3U2thRzhxdHJaTWpwb0RzUmxkR3oydm9DWHhfZ1dybXVoMTg5X2Z30gHDAUFVX3lxTFA0NFZLaW1IdDhfbTJIaXhYWlYwT0wwZFpGODRWRjM1dlF4Z3BkU1dSSWFRSGVlaHNXeGZ6cVZUQUtWQVY3QUJmSU9ySXZWNWN1bGI5eGJvLXY0dmkzUUlxR25YQVI2YUJRMzIzWnV6aUU1M3RKWXEtMUdwSTJxVm5SY0RIcGp0R3lCU2RGc3pWbHQ5aHlXMVBSal8yZzdGWkVTLW1aSzc5Xy1BUWlsZDNqQ2RUWFVYaWhNMG03Wk8tM3ZRaw?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-11T10:38:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Colisão entre carro e moto deixa duas pessoas gravemente feridas na BR-369, em Londrina - Rádio Paiquerê FM 98.9",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbzAyXzJYY2Z3OUppYjhqYTNFUk1xX3dScmNJalg5TGs0c3g4WGl2MTNvTXJDd0FXSlNFYjY1NURvck5oaGRReEFpbEFvOTk1QzVvMnhzbHFxRGtfbEc2UjRFNHlaQXJ1M3g4cXRfNzc4SC15amhaTkgtY1JUZTRmN0g3Y3poTTk1a0dTeU9YMEJjUVQxTURrZ1BkNTBnODlyQ0NBbFNiaXdPUlBXWDh0SDMybw?oc=5",
       "fonte": "Rádio Paiquerê FM 98.9",
@@ -378,17 +389,6 @@
       "publicado_em": "2026-12-11T09:49:00-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Mulher vítima de colisão seguida de incêndio na BR-277, em Curitiba, é identificada - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXkwazZOa2FiQ0l6Nnl6Y1QxRTk3ZGJPdm9JZEZIVVQtV0VRaVBQTFRnSkFzR0hFem9xOTVKTWpBWVlQbi1aMV93QkY3dUpXNWpDYjBMSVJmb2pBSldXb1JiTGdlZE9taXg0bkVPOWs2N1A1WXlzYkhuSFJZQ080VHJXd05PRWV2MjFDc0E1M19BaTlZZ2U5NHJoZHRHWl9rblRmVURJV3Vzd1BLdUVjYjlpdDFvNHFRd21zM9IBxAFBVV95cUxPMmhLSFFXQTZ0blVZVmQ1bGFaMkdWSGkxRFFONHUwTmVRdExJU1h0SWsxLWRWQUdIMGtjZ0Q1cHduV1BlN2QzQUJrMkxNOXZnTEtzeXV0aUdYYUJybnh4Y0kxWXpuNnhNU2pZUHh4Y2VvVW05WWpYRUhtQjROajN4MkRsNklGaldabHFQSkhEUmc3UHpJRVNuem5nTnJ5X3NZN3Q5OEE4OXFVeDY0cDdGaEkyX1ROa1lZWnpZT3M0X25Nd3Bl?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-11T09:11:22-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-277"
       ]
