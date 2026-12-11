@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T06:33:40.014342-03:00",
+  "atualizado_em": "2026-12-11T06:37:11.269546-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -308,6 +308,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Jacareí",
+      "uf": "SP",
+      "temp": 21.2,
+      "sensacao": 24.9,
+      "umidade": 95,
+      "chuva_mm": 0.0,
+      "vento_kmh": 2.5,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 28.0,
+      "min": 20.8,
+      "prob_chuva": 88,
+      "chuva_prevista_mm": 5.3,
+      "vento_max": 15.7,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Guararema",
       "uf": "SP",
       "temp": 21.8,
@@ -360,24 +378,6 @@
       "chuva_prevista_mm": 0.6,
       "vento_max": 17.0,
       "alerta": null
-    },
-    {
-      "cidade": "Itajaí",
-      "uf": "SC",
-      "temp": 24.5,
-      "sensacao": 28.3,
-      "umidade": 84,
-      "chuva_mm": 0.0,
-      "vento_kmh": 6.1,
-      "codigo": 2,
-      "condicao": "Parcialmente nublado",
-      "icone": "⛅",
-      "max": 27.1,
-      "min": 20.8,
-      "prob_chuva": 76,
-      "chuva_prevista_mm": 14.0,
-      "vento_max": 13.4,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Betim",
