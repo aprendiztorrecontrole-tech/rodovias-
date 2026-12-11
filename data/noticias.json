@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-10T21:30:34.710787-03:00",
+  "atualizado_em": "2026-12-10T21:47:22.129818-03:00",
   "estatisticas": {
-    "critico": 30,
+    "critico": 29,
     "alto": 16,
     "medio": 6,
     "baixo": 26
@@ -27,6 +27,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Idosa suspeita de atropelar mulher que prestava socorro a motociclistas na BR-116 dirigia com a CNH cassada por embriaguez - GZH",
+      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPd0NjNzRTZVhsRFF0ZEppNGtwWjlNX1ktTUZnRW5kSlI0VTZpNi14cElCalQ0cGpLZmlva2d5TzBpeHZvMXB5eUZnbDhXb0M5RWI4U1AzOG9ubXFDSGRVdzBTVWlQS1Z2M2xWOVFSVmV2TDE2NWhRbGhkci1KZFBWWW9rT3JTOVlUX0pDZU1iYVVKVnJTYXBCeDNnSWdHUmZ2TDVNa0R5Z2lBeFVqZWU1VktSNVZIVUQ5QXI0VDRWTDdCb2tHcXhLR0d0ZnJlY0NsQTliZzRWaW1JcXFtMnBqTndDWVRHS1JUZ1JGTFhoOW9GVVNlYTUwZVRpN0U1VDNwRHBuWU54TGpMRUNPVTBGTkllMVNHWjlDZWtSRC1fYzRqOEl0T0lhcWJxMWNtcVFlOXRMeA?oc=5",
+      "fonte": "GZH",
+      "publicado_em": "2026-12-10T20:06:01-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -214,17 +225,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Câmera flagra atropelamento de mulher que prestava socorro a motociclistas na BR-116 - GZH",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdlRpbXJadHZzeWRZU2xhdlpVZXpMOFg2S1dLbDY4Q21EbTdBV1hBbzhKSEpDVU12U3pyd1ZKLXp1eVU4SjFfNjhzbl9ZYnNVRjFYWHEwb29NdDhwU0hTXzQyanpodGJDUklaLVZmbDVZWnp5Z1l0elQ5dUhGamhBMGxZbjJwZEY0ckFiSWE5Zl9Id2kxZUFfdTd1VzZtaUNNQWsxSzV5QWdjWElfb1BMWC02d1ROVDZ5MG9KeGtNaWQ5dVBydnhjTlBfVkVXTzIwTzN2QXpMdkRrOUhqQ1VDY3Rpcm8zTGNFQzlkSGpYYktERlY0Z1Ewd29qbFliVEN4YVE?oc=5",
-      "fonte": "GZH",
-      "publicado_em": "2026-12-10T15:28:07-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -504,6 +504,17 @@
       ]
     },
     {
+      "titulo": "Acidente de trânsito na BR-290 - G1",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRXpEd1B6azVwbWhPbE5SNnU1YWNKLWV5blF3X0l0bGx4ejgzcERJb19ZU3gtMEJ2LWlKZzhIWWNESHlhSnZ2UVVBVmRyRWp6MGd2SG5NemsxQjN4dFlOb19EbThHVU41b05pU3dWV21ULWRGczY4Yjg3RjJnZTFDUlFHVlhyMFpLOGE0amdFU3JzcVg0bEczVVFsRlllSVJveHVsRUFtY3dESk1jcS1JVkd4eTV4VWxRZmE00gHKAUFVX3lxTE9ydlVqb2hWUmRrLTE5RmpQVlRxSF9JbFZKblhoWjljUXpYT2ppM1hGQkoxMjN4MW1rcWEwUzVMZFcydUVKM2J0ZVRzRWFrT0lSd3NrRE80WjZ0QzJnYVd6RV9JN2U4SjdiaGMzZ1V6UG9rNkNXdUxEcVkteXlLdHUtWGRZOHBZXy1TejllcnVMUDhaUERibE40MXVVM192R3k2VW45bFNRRmRWNUo0UDF0Zld5MmxTNjZPN01BajVqM252aVVvSVpCTlE?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-10T11:44:41-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-290"
+      ]
+    },
+    {
       "titulo": "Batida frontal entre dois veículos é registrada na PR-151, em Ponta Grossa - P1 News",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdUNSNktienc5Y1lqXzQyTDdUWGptQk1QRUJRM1RJUjY2alptWEZIZG5xV2xWbmhwWlp1aWlKRHZRYkdNNUM1cmFmR0I4TmxoUXZnaFBWQnNSb2FpNXJDM2RjNlNwR0dYVU5HR2hEVGhpdkhLUkEzRENVUVF3aWcyTWgtR0ZQdXA0MHB4SERmUXkxVjdINThhZXlpT2p1MWhteGtZbE5kUGM5Zw?oc=5",
       "fonte": "P1 News",
@@ -545,17 +556,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal na BR-116 deixa motorista morto e outra pessoa gravemente ferida - Vale 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLV93VDE5SDBiR3hrX2NORDhhQWJ2MW1ZUzd3clNIYWtLc2tnMGRrTkk5MkhEUWFVR2RzNkJJLUVvTVVfbWJpUzhCQlc4dGJfZlJOYkpiTHF5d05ZSHNYYlU0Vm1HU1dWUnNmbjh5SVFSdXRUcmF1SnRUMkJqUDl1d2RCU3RSeUl4MkotWkZxRndIXy1qYnM0b3JlQVNfRzZCaHZPUVBYZHFaal9iNW5Wd096V00yTUxPc0tITw?oc=5",
-      "fonte": "Vale 24 Horas",
-      "publicado_em": "2026-12-10T10:45:08-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -757,19 +757,8 @@
       ]
     },
     {
-      "titulo": "Buraco na BR-376 causa prejuízos e coloca motoristas em risco entre Apucarana e Cambira - blog do berimbau",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVVprWk5jTWl5a21MUVRKX2ZCdGRZc3ZzeDhOTmVsSEZnM1Bjdzk1b0hvYjRRdzVQSkJEZUFEdTl2ejlvaFM1MFQ5MFVaRTRSRUJZdE1weXZMdGFPWnJNZmVmWFI0RHRjcVBYZW9scjJsaTNRRWRBQnBQYzMtOE9mV1h2bExQblVCUGpaZ25Nd0pZT0VhVUxDeS1LclpQQWRlN1RhcTBFOHdxeWE0a1IwZS1KRTdXZw?oc=5",
-      "fonte": "blog do berimbau",
-      "publicado_em": "2026-12-10T08:25:29-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Casal morre após carro, em alta velocidade, capotar e explodir na BR-277, em Curitiba - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RN29sSVBERHNYSndYeF9rZVJWN3hnSXV5c21VRzBha2czZHZMNWlVcW93Wi1BQ0hWdHhmdzdOU1JDNV81aERsVDZud014RkU3eGM4OFlhRTJhN3R4N2cxaDRhd3lENmpnWTE2YmpadEkwTGdFZ08wdFdBdC1BUdIBgwFBVV95cUxPNGlzZGZBeUpCLVRWYTE5Nm1SNFRZUWRHcF9uNkFrUEtlcm40NmExRXZLOC05c2NnRWZUOFZsTXlFdDNrbVBtblZYRG13dm4tclQ2eGttRkZZc2ZIQVJQSDVRSk11TjZIa3JtX2t5OC13emhnUGljOUd3RmJoSXBmdVdyOA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RN29sSVBERHNYSndYeF9rZVJWN3hnSXV5c21VRzBha2czZHZMNWlVcW93Wi1BQ0hWdHhmdzdOU1JDNV81aERsVDZud014RkU3eGM4OFlhRTJhN3R4N2cxaDRhd3lENmpnWTE2YmpadEkwTGdFZ08wdFdBdC1BUQ?oc=5",
       "fonte": "Bem Paraná",
       "publicado_em": "2026-12-10T08:23:00-03:00",
       "resumo": "",
@@ -845,6 +834,17 @@
       ]
     },
     {
+      "titulo": "Colisão contra estrutura de concreto na BR-277 deixa dois mortos e carro em chamas - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMEE4TXNCTTgwbVRMaFpuWmVSTE1XUDl3TWYtaW1nMzNFWEthelU5Z0dqem9aS2g2R0ZmZUVRUGk0dC1kQy1BRTFMalJlbXFyVnpOQXBoUFdOdDB4Y0x5azZURTQ0Z1YzSmtDUnBIb2hhb1VZakpOU3lZUko1V0pvb0ZIYlF0Z3A5SUNQdDZNUGh0cF9YdHVSM3FNLTAwZWZYZHg3aThFbjBHWWdSel9VZFp5MFQ?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-10T06:50:15-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Carro bate contra estrutura de concreto, pega fogo e deixa mortos na BR-277; vídeo mostra veículo em chamas - Banda B",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZzdabjJDd3RNeWd2RjdqakxqVU02MDVkSVIwMkRMdFJKTkNxMXBoUHpGTEIzVGQyYkhXbVVvRm9nclpyd0I3cXhWR19pc09VdVJzTjlwaWx2TUJCbnVOcWxjbXcwNzZkM3gxajZwbHJkemQwNGVSelVyQ3ZmVm1kSUQySElDWnNldU10eWxTWFhVNHBjcXFDeU5xNE5GbUt3MVZRbnJKekoyVzEzT1l30gG0AUFVX3lxTE1zSjUwbzlCSERMaXpjNXFrenhjaXhaMm5uWkt5cUxkV0wxM2RWRmhiSWFmSVpNb2twbjhCWW1tbVRRVS1MaUpURGxrTEx2d3lxdGJYM25JLXJQblp3bHpSWUJQWFFkQ1RoV0dsdk5Jb3NPNVJWRnAwbmpjZElPOHRUckJheWhfUnk1RndhMWZOa0R2MUxNUnFBaTRqV2h0U2lrOVhQeTJtUmd5UC1QVEc4MUNpYw?oc=5",
       "fonte": "Banda B",
@@ -853,17 +853,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Vídeo! Pessoas são flagradas saqueando cargas após grave acidente com cinco veículos na BR-376 - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSUNHa1YtcjY3bmlZcTdaRER6Mnk5b2VCSHpRa0g2Szl1V21LaTgzazJYbl95LWxTS041SDFPWGtTenF0RW5kUGwwSEtiTklVLXRnd2lKMGN1a0dlT1VLNXZDLWxkVjVzakMteU1jR0JuUnNzanB3TW50MGlVWnlRWmluVlZWbGVDaldpQzJkUWFqSFh2c2hZUDFncGpGSkFaODZpUUtCa0RQNVZtSk4xRG9SY0Q4U24wai1pMi00X0E2NHJZWkFEetIBzgFBVV95cUxPZGgtRU5tZ3kwUXFRcXAwTHBLZE9uQzBqZzIzQ3RhcFFrNWxtZ1BtYXlNY2tKNG1SNFJENngtOERpNTJJUFR0LWRMd1QwWGhidHU2N1c4MUhvOGttQm4zTnNfdjlNelBVdmprVkgxNVJPV3lOQ2oydWhnWnBOY3dTb2dJSXdvRGNlVDJSS3l5QWhONVpuUl9FMHBOWE5HZV8wTXYyN2w4OU5UU1JiTjBQTkZqM1Y4Zjl0TlhXS0lvbE4yUU9tUWFRMzUyaXpGQQ?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-09T22:23:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
