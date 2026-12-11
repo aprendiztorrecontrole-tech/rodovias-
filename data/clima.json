@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T05:51:34.573357-03:00",
+  "atualizado_em": "2026-12-11T05:52:56.446470-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -143,24 +143,6 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 21.1,
       "vento_max": 15.5,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Irati",
-      "uf": "PR",
-      "temp": 18.4,
-      "sensacao": 20.4,
-      "umidade": 99,
-      "chuva_mm": 0.0,
-      "vento_kmh": 7.0,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 25.3,
-      "min": 18.3,
-      "prob_chuva": 98,
-      "chuva_prevista_mm": 12.2,
-      "vento_max": 14.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
@@ -378,6 +360,24 @@
       "chuva_prevista_mm": 0.6,
       "vento_max": 17.0,
       "alerta": null
+    },
+    {
+      "cidade": "Itajaí",
+      "uf": "SC",
+      "temp": 23.1,
+      "sensacao": 26.1,
+      "umidade": 88,
+      "chuva_mm": 0.0,
+      "vento_kmh": 8.8,
+      "codigo": 2,
+      "condicao": "Parcialmente nublado",
+      "icone": "⛅",
+      "max": 27.1,
+      "min": 20.8,
+      "prob_chuva": 76,
+      "chuva_prevista_mm": 14.0,
+      "vento_max": 13.4,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Betim",
