@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-11T19:40:24.819630-03:00",
+  "atualizado_em": "2026-12-11T19:43:25.246547-03:00",
   "estatisticas": {
     "critico": 12,
-    "alto": 19,
+    "alto": 20,
     "medio": 8,
-    "baixo": 21
+    "baixo": 20
   },
   "itens": [
     {
@@ -283,17 +283,6 @@
       ]
     },
     {
-      "titulo": "Motorista dorme ao volante e colide carro em carreta na BR-153 - Aliança News",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMEg4LXFGQm1ZQkczQWlsSzQ2Z3NrTVhhYWpsS2xwOTZITlh0NFQwdkdiZGdyMHR1QlptNTNETXV6QXRQNjVsT2huSkhzWWtxYk55NDZ0eXl3a3RnZTlhUjFHZm5iNU5iWXRCNy13R3lKdnVZOWZQRURGWlRUdjdZQTNILTVIa1NPMDYxcTh3Ty1NX0UzOVQ1TWNtYnlCVkZ50gGQAUFVX3lxTE1vVFUxS0RJTjFCTmx0ZzFOQ012NWZQWTRpQ0dWUk1hanJ2ZkJnQzFQa2M5LWpldHNRTzdBVEVSQV9NeWd6d0xnZFdsN01GTFp4ekZ1Y3ZGWG1pamFiTkY1dWRVbHNHOEhtZGRfaHQ5THhPMVRFWndxRzc0WlV3V092UlJxUFkzOWw5N2t3Qkd6Mw?oc=5",
-      "fonte": "Aliança News",
-      "publicado_em": "2026-12-11T11:26:56-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "BR-116 terá bloqueio em Canoas neste domingo para simulado de emergência - Berlinda News",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVWtPTkFOZXdNeHBtWmxkeWl3c3dMbXE3Y1VyMXVubGQ5OVN3ZlItck53bFkwVHBieUFnRi1HMFJZM3JyRGZwZ1FHQ1BGd3FXbDQ2b2Nad056elpLTENSeWhrTnByeE9WcEFEcHVNNXY5MUVNX1VqMWVabFZCQVV4d0kwaDdmVHR3XzBnODhFSW03dGhVVHBSbk5UMlRHemZ1Tl9PRg?oc=5",
       "fonte": "Berlinda News",
@@ -427,17 +416,6 @@
       ]
     },
     {
-      "titulo": "Motorista morre carbonizado após colisão entre Fiat Strada e caminhão na Br-153 no município de Mallet - nossagente.info",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZnN6QWFqcjI2bkxxSmZlM2thcnFZNlV0UUoydm40b1hTZ3RxcE9ST0F2OWhUVVV2UnNwSzA0ZHRqUVFIWHRPOHJ6aGQtTmR5NUVsQTJ4aHpPLU1OVzRySGFnQWNiRVdUdUgwa2ZJblJmalBHeFNXeWZiYWpya2s0SFN6aW5vMUREeFN1bXk5SnZfXzkxV0N1ZkhodkwwT05Wc3E1R2ZYWHJ5QURqM09iM0JxazVlWGpWNUN4azdNYmc3NG5oNXdPeENyQUg?oc=5",
-      "fonte": "nossagente.info",
-      "publicado_em": "2026-12-11T09:01:14-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-277 mobiliza aeromédico em Céu Azul - Tarobá",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOTdsbXZZV3lSWDZEcnNveVZYRmVmcFJBQkNJb19scmJ2WWwzaXAyRXNHY1phdnI2Z1lEZ09BbWVuRlBvZm9Ib3NBSmRZc2IzbTZrM29zQm5RSURoV1RfUVl6TnZkemQ4VjBZcVJnSUE3WXplMzRFVXlOOHF1VHFhaUhGUU1GQWVLbTF0bmdCdGJ2UQ?oc=5",
       "fonte": "Tarobá",
@@ -556,6 +534,28 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Tragédia: casal morre em acidente com três carretas e carro na BR-101 - Alagoas 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZkx0blA0ZlJUemJ0SC04MnZSZzRyTTNsbTM5RjFJVVNQUlJ1LVFCQ0cxbGozcGdZNXdabzdfZnR2RC1teFVPaVVMMEtYenVoRU9GdDM0RDFaSGNPdmU1ekhUaDEtY3AzZTdUaUxmdldxUk1mRWlUZlRDbVhuc01xZzIwcERRZDgzYUg2R3BKSTZCbC1pcWtTMlZvM296V2VjNUJNY2hEUmlWYUdIMWdZVtIBtgFBVV95cUxPd0tmV3V4U2pta25yUlFSNHQxSHZJVlU4T1Jmdnh5ZEF0aF9yTEFVYVNBVEVTa1RiZGpFZHZRUTFPeGlHM1A1U3hFLUEwbGlpLTVVQWVCSGUwZHhTWGo1MXhfa2xQZk5nNHZJcVZtX1VFM0ZIUXIxb18zaDU5QjZoNkFBUm1hVmxTWE5VbmtmWnIxanBQcHpvdFllcXpSLWVrcjN5S0dNNnVaNnR3TGpnVUlaaEtBUQ?oc=5",
+      "fonte": "Alagoas 24 Horas",
+      "publicado_em": "2026-12-11T05:29:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
+      "titulo": "Criança de 12 anos é ejetada de caminhão e fica gravemente ferida em acidente na BR-153 - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNjJfOFpFc2NubjF5dERYRHhNV1hzeGxudlhmc1FpNUpkU0lzSFJXMHJ1VXVBOV9iU0RSQUw4S3pDTGNDUVFLeTJfRl9IYkd0ajh3UjJRc2pMdUplZkVXTmc0dF9ySHZLU3A1Rml5eFlUR19TTFhreDFOUDdGSmNkeGNFMHh3NnZ0ZnEtRmFoTTBMdTNsSlNhQmNyYklseUx4Zm1PWmZ2WmhONVpzTXBwOHdwSFh1OTY2LTlCT2V3RmtmT3R2VXhGS2t3?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-11T04:51:28-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
