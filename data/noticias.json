@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-11T08:13:57.326116-03:00",
+  "atualizado_em": "2026-12-11T08:17:27.539539-03:00",
   "estatisticas": {
     "critico": 27,
-    "alto": 20,
-    "medio": 9,
-    "baixo": 27
+    "alto": 21,
+    "medio": 7,
+    "baixo": 26
   },
   "itens": [
     {
@@ -82,17 +82,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Nova 381 divulga cronograma de obras na BR-381 entre Caeté e Governador Valadares até sábado (12) - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDlVS0N3WjdaTWxKTTRjdVNNZjExdEdvZzkwTk5iZ0VhSFpaYnU5c3JrQ3lsZzBHV3RvYWlwc0lDczd3X3Z1dU95NkJoREdLS2pxX2NnOWVHY0dVVFZ2a2xMTm9iX3pSU1lNQm15QTJzS0l4d3pPX2NqNktscVR5dm0xbHBaSVNDdm9QQldfSG5HQjNqS2MtU0x6WWUwcDdzdnlRemxkcU1DZ1JuR0lXZnBUU2ZqYUxPeVp1QzI0d1hiN3VTYVNn?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-10T22:00:34-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -294,6 +283,17 @@
       ]
     },
     {
+      "titulo": "BR-116 terá bloqueio em Canoas no domingo (13) - Real News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa2tqVHdBVFlXcERMamJRV08yeGtmR3hoSXZPb0dTcVdBRl9ReGMzcFppcVFicC1KdVlKMGdYdTNFd1ZKZDZqZHQ4RzlkTlRpc3liazdfaW1YY0tibjF3UGxxNHNQWXZBRmxJcmVFN3NWYzdzdnJsS244TjhzdTRFOTV6MW5fdXB2R1RVTnp1WFFYd3RwT2dtb2taQ0tLbG9kWmtN?oc=5",
+      "fonte": "Real News",
+      "publicado_em": "2026-12-10T16:30:15-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente frontal na PR-151 deixa dois condutores feridos - Mídia Sudoeste",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1lRT0hnNXR5RTB2bkhUWk1xY2oyckRBMDAzem02T2N5LVM2LVN4Y2Jod1dkZXREeUkwT01tZFF1c3BJTHNVT1ZSUE5OMzdCdVAyanIyOHA1SjdiLWRraWdBUFNVa2l1eDNLamRKUU00T0FscmNTcEZNenVzQ2MwNkdaX0ZNZnRhWWxTb1BUR1d1eGlwc1p6cnZ3SQ?oc=5",
       "fonte": "Mídia Sudoeste",
@@ -469,17 +469,6 @@
         "SP-300",
         "SP-348",
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "PBH prevê assumir 4,1 km do Anel Rodoviário após conclusão de obras na BR-381 - BH 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd0JWekwtV2ZMQXJPZzg5cDUwS29xeHl5cU51ZVhkT3FjTDgxeDI4UkFKZkd5czdRRl9GN3Z5OGpwWTBwd1lSSjg1QzZaMkpabUtGR29iR3lZTVJtZ1RHUC05TXkzUEEzMUxkdldJdDZudWw2cTlCTUZGUXNjUk9aSGdrd1lzSWVGZjQzQnJqV0dqY3hKTWY4bWtFLVltWU9xZ3R1WHFfVjhZOWE2cThveThZZS1BQQ?oc=5",
-      "fonte": "BH 24 Horas",
-      "publicado_em": "2026-12-10T14:13:49-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -910,17 +899,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Engavetamento entre quatro caminhões mata motorista de 57 anos na Fernão Dias, em Extrema - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcFh6d1ZnMEhvemNteV9xTWpqOExtYjVncVZEQTRXQ3ZjY3dmWWMxUHY0Y3NFSVJWcHR6N0ItMFI1S3ZqYnJ6MXcxenRDbGR3Z3ZWU3I5LXRGczNTV1AxSUluNm81U3NVUTNybUdadlM2eUZ3RjFhaDlMNGNmWkgtZnJnNlpKTldmYjRXX2R0Ykt5OUM5ZVJJTndZRTNrdmU1eXlxT0F5UHpuZ1Q2TFpKbVkxN0E2aF9SZjlESmF1RU92eVJRSVhNZTRvZDRvYTY1?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-10T08:30:08-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
