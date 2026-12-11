@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T09:03:11.907246-03:00",
+  "atualizado_em": "2026-12-11T09:07:02.909650-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -359,6 +359,24 @@
       "prob_chuva": 4,
       "chuva_prevista_mm": 0.0,
       "vento_max": 18.9,
+      "alerta": null
+    },
+    {
+      "cidade": "Esteio",
+      "uf": "RS",
+      "temp": 24.2,
+      "sensacao": 25.7,
+      "umidade": 67,
+      "chuva_mm": 0.0,
+      "vento_kmh": 8.6,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 26.7,
+      "min": 18.9,
+      "prob_chuva": 24,
+      "chuva_prevista_mm": 0.6,
+      "vento_max": 17.0,
       "alerta": null
     },
     {
