@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T17:23:46.511840-03:00",
+  "atualizado_em": "2026-12-11T17:30:11.552131-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -290,6 +290,24 @@
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
     },
     {
+      "cidade": "Cubatão",
+      "uf": "SP",
+      "temp": 25.5,
+      "sensacao": 31.3,
+      "umidade": 92,
+      "chuva_mm": 0.05,
+      "vento_kmh": 1.9,
+      "codigo": 51,
+      "condicao": "Chuvisco fraco",
+      "icone": "🌦️",
+      "max": 34.0,
+      "min": 24.1,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 5.3,
+      "vento_max": 12.5,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Jacareí",
       "uf": "SP",
       "temp": 24.7,
@@ -362,40 +380,22 @@
       "alerta": null
     },
     {
-      "cidade": "Itajaí",
-      "uf": "SC",
-      "temp": 22.9,
-      "sensacao": 24.9,
-      "umidade": 83,
-      "chuva_mm": 0.43,
-      "vento_kmh": 12.4,
-      "codigo": 61,
-      "condicao": "Chuva fraca",
-      "icone": "🌦️",
-      "max": 29.8,
-      "min": 20.8,
-      "prob_chuva": 98,
-      "chuva_prevista_mm": 9.1,
-      "vento_max": 16.2,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Betim",
       "uf": "MG",
-      "temp": 25.2,
-      "sensacao": 28.3,
-      "umidade": 79,
+      "temp": 24.0,
+      "sensacao": 27.7,
+      "umidade": 85,
       "chuva_mm": 0.58,
-      "vento_kmh": 9.6,
-      "codigo": 95,
-      "condicao": "Tempestade",
-      "icone": "⛈️",
+      "vento_kmh": 5.1,
+      "codigo": 80,
+      "condicao": "Pancadas de chuva",
+      "icone": "🌦️",
       "max": 30.4,
       "min": 19.0,
       "prob_chuva": 65,
       "chuva_prevista_mm": 5.9,
       "vento_max": 12.9,
-      "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     }
   ]
 }
