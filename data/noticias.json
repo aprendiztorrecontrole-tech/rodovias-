@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-11T14:06:02.067096-03:00",
+  "atualizado_em": "2026-12-11T14:17:14.559089-03:00",
   "estatisticas": {
-    "critico": 19,
-    "alto": 21,
-    "medio": 11,
-    "baixo": 25
+    "critico": 18,
+    "alto": 22,
+    "medio": 9,
+    "baixo": 24
   },
   "itens": [
     {
@@ -226,6 +226,17 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-277 mobiliza aeromédico em Céu Azul - Tarobá",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOTdsbXZZV3lSWDZEcnNveVZYRmVmcFJBQkNJb19scmJ2WWwzaXAyRXNHY1phdnI2Z1lEZ09BbWVuRlBvZm9Ib3NBSmRZc2IzbTZrM29zQm5RSURoV1RfUVl6TnZkemQ4VjBZcVJnSUE3WXplMzRFVXlOOHF1VHFhaUhGUU1GQWVLbTF0bmdCdGJ2UQ?oc=5",
+      "fonte": "Tarobá",
+      "publicado_em": "2026-12-11T08:50:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -798,53 +809,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "ARTESP reconhece obrigação da AutoBAn de executar obras na Anhanguera, Bandeirantes e SP-300 e fixa prazos - atlaspublico.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaTdQYk1hOW51YlNhTm95TEhZaUNXMUloZVl2c3VMTmJPRlNpSUY1TndOUmNsQ0x5V3ZCN1ZFSlhSak5iWmU2VjVOckxleUZLRU9HVU9IMjRCMzYyU29WejFKLUlrOG5JQk56bURZNTJnbjVXSUk1cVRpTmk3bXFBdlMteDFLU2FGZG9RMmtQd0haUktiOUc1bDd1ZExWWTF6cWE4SmJtVjltMXRvdUhHZF9kTQ?oc=5",
-      "fonte": "atlaspublico.com.br",
-      "publicado_em": "2026-12-10T14:13:53-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "SP-300",
-        "SP-348",
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "PBH prevê assumir 4,1 km do Anel Rodoviário após conclusão de obras na BR-381 - BH 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd0JWekwtV2ZMQXJPZzg5cDUwS29xeHl5cU51ZVhkT3FjTDgxeDI4UkFKZkd5czdRRl9GN3Z5OGpwWTBwd1lSSjg1QzZaMkpabUtGR29iR3lZTVJtZ1RHUC05TXkzUEEzMUxkdldJdDZudWw2cTlCTUZGUXNjUk9aSGdrd1lzSWVGZjQzQnJqV0dqY3hKTWY4bWtFLVltWU9xZ3R1WHFfVjhZOWE2cThveThZZS1BQQ?oc=5",
-      "fonte": "BH 24 Horas",
-      "publicado_em": "2026-12-10T14:13:49-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "BR-163 e BR-369 podem ganhar novos pórticos de pedágio eletrônico - G1",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLWRmV2hGVnE1NzRYemRHQVZTMjFFSDlWNlBabmJrMjJrMnBIVzBHZjkyNWhmTzJqWElYOHZ3UDhveEtPdDlQZVo2eFo1SVV1WW4zSGZhaUc0eGp5M2ZKLVp4MWYyWDQyTzZkQUxmR1lFQkFteU5EM2dqdF9yX2pkdS1TMl9UV1hmcDZydHJNSWVpRTdkZ2I1MWhoSUZJM3VfOElXODJSa3ItSVhxVXQtSDBjZklYLTNBVzRzZ0I4bFB6dUo4N2U5LVVUdW1icWNiSHpjWGNRbEhXS0ZQazdQanFJQjlwOHJGU2Rxa3lNUWNGQXBmR0pHT29yQ2XSAfwBQVVfeXFMTS1kZldoRlZxNTc0WHpkR0FWUzIxRUg5VjZQWm5iazIyazJwSFcwR2Y5MjVoZk8yalhJWDh2d1A4b3hLT3Q5UGVaNnhaNUlVdVluM0hmYWlHNHhqeTNmSi1aeDFmMlg0Mk82ZEFMZkdZRUJBbXlORDNnanRfcl9qZHUtUzJfVFdYZnA2cnRyTUllaUU3ZGdiNTFoaElGSTN1XzhJVzgyUmtyLUlYcVV0LUgwY2ZJWC0zQVc0c2dCOGxQenVKODdlOS1VVHVtYnFjYkh6Y1hjUWxIV0tGUGs3UGpxSUI5cDhyRlNkcWt5TVFjRkFwZkdKR09vckNl?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-10T14:12:50-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-163",
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "Duas pessoas morrem após carro sair da pista, bater contra estrutura e pegar fogo na BR-277 - radiocristalina.com.br",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1ZfRkgwUGZwbzZtaTNJZEhDa0RYMC1sWVhGNS1RYTRHOVRxcnViS0psNFlkUHF1eldFUEoycTFaeTlMYU5pOEpBYzZzS0gzRHBVMG9XbmpoTWhNdnBkRkxlcVFsbUNpUTEwaVNGb2V3d1lpX0U3U0ZJd1Uxb1FjbmhOLWltM1hfdVFTUGNoeWpmaWk2OS1yUjZ5dGpqdmoyZVR6cE9oODhlak5FMzF0THVHYjZmdjZDXzlYWlRn?oc=5",
-      "fonte": "radiocristalina.com.br",
-      "publicado_em": "2026-12-10T14:10:23-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
