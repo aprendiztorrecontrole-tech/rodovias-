@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-11T04:46:37.652068-03:00",
+  "atualizado_em": "2026-12-11T04:51:20.489245-03:00",
   "estatisticas": {
-    "critico": 29,
-    "alto": 16,
-    "medio": 6,
+    "critico": 31,
+    "alto": 18,
+    "medio": 7,
     "baixo": 25
   },
   "itens": [
@@ -12,6 +12,17 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORFRSTUE2NDFleDhZWjZfUFFoREp3SFRDdXZVaEVmdlF0dmNCeDM1M2NhcmU3LW1TdTlwaVJBY0cyWDU1NFJrZEwtSlN4eWxnVEFoMVY3RDJXRWFPWjVUNk9IaURULUFseVN4SkVlYm82VDg5SlFNYmpWWFB0SnFUSUxQVWVGRy03ZEhxQ0dkYVpKeVVyUm93c3MwQS0wN084VW1qdkg5cnp4OU80dUdNSlhjZFJMZWtEdGRnTnpFOW5uSklJRHZVd1dn?oc=5",
       "fonte": "Marechal News",
       "publicado_em": "2026-12-11T04:29:57-03:00",
+      "resumo": "Duas pessoas morrem após carro sair da pista, bater contra estrutura e pegar fogo",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "BR 277 - Duas pessoas morrem após carro sair da pista, bater contra estrutura e pegar fogo - Portal Guaíra",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRXZMNEp2NGs4ejNCUEQtM3lQamhwMHp5d3F3cDg5MTZGWW41Q0RJX3lTRFBXanUyd0I4V2lmb3VucF9Ibm5ZbDlIcl9jekUxdVBSZ0RINC1hOElCd1B1QTIyRUR4aWhncWFOYjZlQ2gyU19PQWNqVFlaVVRoUzdrMW1vSjlwRzQ0bEVGZkQtRllFUzZPakc0TEFrOXNyVmVRelZ3Y0U5MGpURVUwNTRxTTF3?oc=5",
+      "fonte": "Portal Guaíra",
+      "publicado_em": "2026-12-11T04:00:00-03:00",
       "resumo": "Duas pessoas morrem após carro sair da pista, bater contra estrutura e pegar fogo",
       "severidade": "critico",
       "eixos": [
@@ -195,23 +206,34 @@
       ]
     },
     {
-      "titulo": "Tombamento de carreta deixa motorista gravemente ferido e causa engavetamento na Fernão Dias - Varginha Online",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYTJEOFNONEpYNjhZNmxncDA0ZHFodHFNQ2dZcDhYSG90RzVXY2pyUkpIV2xLcTJjelVYRDVBLWZ2LThSUjVPZVd4NGtXYkZSOTBiSTZxdFpoZ0hYNzhIYmFVVEtfVFZYN185UU5SVFRmSXlTbVB1ZmNPdHdJZGdSVG1KWUlMQ1dpU0VnQS10VHB5b3RtYjFrUExpcEZaN0ZCZ2JmdWE0X0EwUklydmlZYkxTMnBKNDlOcjZUakxSUGhMMm5CWVE3T1UwSlA2U3hfYmc?oc=5",
-      "fonte": "Varginha Online",
-      "publicado_em": "2026-12-10T17:09:24-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Homem de 52 anos morre após batida entre carreta e caminhão na BR-116 - G1",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcVdrS29uZVE0TE9CU1JGaXZhNk9zZGFCSUhPcUdCVm11SnBYaU5TNlV1S1FpMjdTZUlpbkZhZk9Fdi1TZVlvS1pFMDJXUGR4bG81MXZQRVRBSkRkZDI3VkZoVkNHSlp6RXpqQ014Nk9IUjVDbno0ZFNHWk82dUJIV0M2d0FPeGVBa1M2ZHZJbkI5OW1fWHdWbFdORWdYSWRjOGRRdU1VZGNaVnE5WFZYQ1RSQk0wYko0VlR2WlZLNm1OZnV2M09sM1IyVTFEMUxfbk1Ibzlkc0lvd9IB6AFBVV95cUxPRUxlMDhqZUNVV1NYZndmT1dPSmUwclRUZjBoTDRqSXNGVUNJb0NvQVRxQ3pvSVdad202TW40MDlTRzZUYXBGSG9pZDBqSzhyUTRrYjFlci1NTFFsNFd1MkU1cUtrZE90VHlFaWVWSzBydkpVOFFnLUpsY1J6cnlYdU5TOTBjTEt5M3I0dGw3bXdGemxxbVZpTW54cTFueW1wRV94RTliQWphOTdBbFd3OVFQUXFLaEtTdVNQN0ZWb01tQU5OVG1WWHpPM2tHOEFlNG0xU3ZRVWRYZi1CaWlYZldZR0ZsS2pB?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-10T16:30:51-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente frontal na PR-151 deixa dois condutores feridos - Mídia Sudoeste",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1lRT0hnNXR5RTB2bkhUWk1xY2oyckRBMDAzem02T2N5LVM2LVN4Y2Jod1dkZXREeUkwT01tZFF1c3BJTHNVT1ZSUE5OMzdCdVAyanIyOHA1SjdiLWRraWdBUFNVa2l1eDNLamRKUU00T0FscmNTcEZNenVzQ2MwNkdaX0ZNZnRhWWxTb1BUR1d1eGlwc1p6cnZ3SQ?oc=5",
+      "fonte": "Mídia Sudoeste",
+      "publicado_em": "2026-12-10T16:27:57-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Motorista provoca dois acidentes na BR-116 e é preso pela PRF na região serrana do RJ - R7",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcTZyX2g0NmxaU0FneEM4S2hrY0hUSkptUWU0b0NaSEdaYUFNTjFuVmlRaFdWWVhha1h2NERNWnVVTHNJSlVhOUxrV3c5bzk4bFR6a1hoTGdRY1MxeUE4VmNQaTl5SHBhUjdGWmhoWVhuNlBrS0pWbFBBd1lGNS1reWtRTWRFWTRYQ01EcHV6UFoxek53QnF2OHRkclU2R3dLZ0dCZjQ3OURyZWZvNllWcUdzMmRWVWs4VXR0dnBHWUg5Nk1HMDdCRVF0UGZUVDFjWVJ6SG1GQQ?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-12-10T16:27:07-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -492,6 +514,17 @@
       ]
     },
     {
+      "titulo": "Ponta Grossa: batida frontal entre dois carros na PR-151 mobiliza Bombeiros e deixa trânsito parcialmente interditado - MZ Notícia",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMkZ6SkZLWVVpZmhnME1LUjNCYk45am92SldUVGJ3Zk1uaEI5ZUNLaWE3allTUGE0ZGtjMUh3Y21MV3VsWmhkVkJzdHU1OGZoV2JMOUZ1VmwwS1lDMTE5Tm1oXzUyYlVHYzVta05pVXp2S3BrQlRIOUdyMVhjQ0xUdUF2NmhvMXNYTk1va2J4d3A1R3RjcWlIcjRWY19oTFJCMFp6czR4T1hJSnNXQ0E1eWtfLWJiYW1yM25iQkJFSC1DOGllOUUxMlJMVGQ4Rk5LMmhibnppb0E0Zw?oc=5",
+      "fonte": "MZ Notícia",
+      "publicado_em": "2026-12-10T11:49:41-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Acidente de trânsito na BR-290 - G1",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRXpEd1B6azVwbWhPbE5SNnU1YWNKLWV5blF3X0l0bGx4ejgzcERJb19ZU3gtMEJ2LWlKZzhIWWNESHlhSnZ2UVVBVmRyRWp6MGd2SG5NemsxQjN4dFlOb19EbThHVU41b05pU3dWV21ULWRGczY4Yjg3RjJnZTFDUlFHVlhyMFpLOGE0amdFU3JzcVg0bEczVVFsRlllSVJveHVsRUFtY3dESk1jcS1JVkd4eTV4VWxRZmE00gHKAUFVX3lxTE9ydlVqb2hWUmRrLTE5RmpQVlRxSF9JbFZKblhoWjljUXpYT2ppM1hGQkoxMjN4MW1rcWEwUzVMZFcydUVKM2J0ZVRzRWFrT0lSd3NrRE80WjZ0QzJnYVd6RV9JN2U4SjdiaGMzZ1V6UG9rNkNXdUxEcVkteXlLdHUtWGRZOHBZXy1TejllcnVMUDhaUERibE40MXVVM192R3k2VW45bFNRRmRWNUo0UDF0Zld5MmxTNjZPN01BajVqM252aVVvSVpCTlE?oc=5",
       "fonte": "G1",
@@ -500,6 +533,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-290"
+      ]
+    },
+    {
+      "titulo": "Batida frontal entre dois veículos é registrada na PR-151, em Ponta Grossa - P1 News",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdUNSNktienc5Y1lqXzQyTDdUWGptQk1QRUJRM1RJUjY2alptWEZIZG5xV2xWbmhwWlp1aWlKRHZRYkdNNUM1cmFmR0I4TmxoUXZnaFBWQnNSb2FpNXJDM2RjNlNwR0dYVU5HR2hEVGhpdkhLUkEzRENVUVF3aWcyTWgtR0ZQdXA0MHB4SERmUXkxVjdINThhZXlpT2p1MWhteGtZbE5kUGM5Zw?oc=5",
+      "fonte": "P1 News",
+      "publicado_em": "2026-12-10T11:27:51-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -566,6 +610,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal mobiliza equipes de socorro na PR-151, em Ponta Grossa - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmxyYkxYc2liNGRuZkZ3MEpRVjF1RUZIVEFqbHFZU2FyQzkzd1BiMWRTSHhTQ05kbUZ3NmZqLWlmTk9CUkdlSjdQRWM3aUtmOWU3T2Jiem5NR2VacTlhS085MURzRmJqZmc2RGduWEs0bE5QQVVsRFEtbFlDNXB5dU1BeHRUYTZtVms4VXFTYkdULUEwZS13dkVEVmNLMXBkbGFYUWdNb2ZYX0d30gG0AUFVX3lxTE5Oa24zRGJOS1c3MDRQVWd3Qy1TTXc4aXhEWkZrTXRVdlZYcDJCSlhRcEhDUkgyaTZtWWtJMFdTbjJaclhxV3BwR3hrc1pZaXdNWDR2cHdmRUlja3IxSXZqblRNd0FPeWxSZ25mZ0prTWFwck1lakRySnd2Mk15YWVBVk4wdlR0ZmxoZEttT0xIZ2tlQl9wUk5vUnJZbFFlUGNwUmxiRlVoemtKUEhsTGwycUZIdg?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-10T10:30:22-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -723,6 +778,18 @@
       ]
     },
     {
+      "titulo": "Obras na BR-153 e BR-369 seguem nesta quinta-feira na região de Jacarezinho - PortalJNN",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS05FUlpGRVNaZGdsVTVnS0N1RHJZTkJ5YURQWGxMWmt6WV9vN3lFWjE1TV9rTDVEcXhCMVV2VVhLeTZKUXJPSHVpTnNXVHlFZFNGeENfNzUxSkFrN3dwZ29GT1hDQ0s3X3IyRUtvQko0VGI5OTRsTGFGZWFPeU5FN1F3NWJtNWJ5ekphTTdRLXVHTGktNEttWFJURlo0cUc3a0J0OTZCYVM?oc=5",
+      "fonte": "PortalJNN",
+      "publicado_em": "2026-12-10T08:52:37-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-153",
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "Peças de motocicleta ficam espalhadas após acidente com morte na BR-369 - Catve",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VQTZKTTV0ZG5pS2NnS3lhT2dNbnEzNlhRUEJMc2NvZ1BnSXpYUEZhX1hPR1hMdzgwRW1tc1J4TDJIMVk1QUx5ZmNYVQ?oc=5",
       "fonte": "Catve",
@@ -731,17 +798,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Engavetamento entre quatro caminhões mata motorista de 57 anos na Fernão Dias, em Extrema - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcFh6d1ZnMEhvemNteV9xTWpqOExtYjVncVZEQTRXQ3ZjY3dmWWMxUHY0Y3NFSVJWcHR6N0ItMFI1S3ZqYnJ6MXcxenRDbGR3Z3ZWU3I5LXRGczNTV1AxSUluNm81U3NVUTNybUdadlM2eUZ3RjFhaDlMNGNmWkgtZnJnNlpKTldmYjRXX2R0Ykt5OUM5ZVJJTndZRTNrdmU1eXlxT0F5UHpuZ1Q2TFpKbVkxN0E2aF9SZjlESmF1RU92eVJRSVhNZTRvZDRvYTY1?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-10T08:30:08-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
