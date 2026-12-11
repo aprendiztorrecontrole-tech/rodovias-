@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-11T00:58:56.787646-03:00",
+  "atualizado_em": "2026-12-11T01:15:26.329205-03:00",
   "estatisticas": {
-    "critico": 25,
-    "alto": 17,
+    "critico": 26,
+    "alto": 16,
     "medio": 7,
-    "baixo": 27
+    "baixo": 29
   },
   "itens": [
     {
@@ -305,6 +305,17 @@
       ]
     },
     {
+      "titulo": "Ponta Grossa: caminhão tomba na BR-376 e deixa duas pessoas presas às ferragens - MZ Notícia",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeFdwcTQ5Y3I5a0FneFA2SGkzWUtMMi03em9YR2JzUU9RbTUzZHFGRVY4eEhwVnBSV3ptdDNuTng1SFZJaHoxQkZvUWhjMEkyQkRlWlBpMWVhSXczRjhZTEwtR1g4ODZxaThqTG5iUFdGRE1fVXZLdGNuaUZKMURwcmRHX2pEZFNUZWlGRjU3TVh2X1U1MlJXRFNqczNsVFRBZHFWTFVTMA?oc=5",
+      "fonte": "MZ Notícia",
+      "publicado_em": "2026-12-10T15:07:58-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Novos trechos de terceira faixa serão liberados na BR-277 entre Curitiba e São José dos Pinhais - União Metropolitana Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMzZyOExqMDB5MGFIZU9RNHBfdENwc3oyODJvVV9yWjZTQTVXY2tvRlJHUjA1U19FeUdOd09kU3M3QmJ4c3gyclU4ZWNGLWpDYTFyVE5yQ1NwbEduV2gtSW5QNG5ub0Jic01FZHBDSEU0Z214ZXNJNnU4MTI1SmlFamlLbTVDMjRCVVJERUh4d01HX0dQajdwMjltc2xyQnE2NDJMMllkQlkwbmFVTTZUT3NIZUhrMTM5bTRuaHVoV2RGU1U3cGlCQXB3?oc=5",
       "fonte": "União Metropolitana Curitiba",
@@ -335,6 +346,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Caminhão tomba na BR-376 e deixa duas vítimas presas às ferragens em Ponta Grossa - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYlV1SHMyQTdJZ3NKLW1xSVRLOWxqcEhhR29wVHZXYXpsNW1HLTBjU0VNT2t5M3FZVWRPdG5oR0lsTFN1WmlybGg2bGtweHRHTng4azA4TFItV2dXcHZnbU8tTUZjeEtiV1loMVNFV2tpbjRKbWVaRkdER3labVB3UUJWUjI3WkNHRTFlVVFpR2ZhOEJvTnpWU2JEakxWZ3BkeGdCVGk4eEVLMnpSdDdNWDNXZ2RmcHc3bVpQTdIBxAFBVV95cUxPN0RLOVcwSmIwTXRkSkExdnc1SlhYNkJzek1YOGVocmlGMmQ5aE8zUVF4WkZtNGpyVzNUWm16ejN2QWY0MmZYd2xkX0wxSHcxWFlabkpLcmtQeWltcnNodTA0YWU1S3NXaVpIMm5hTGFlYUk2NWRpUmR3MF9fekpMc2p4U2pmUjJIdjJZNUJqaUd0S1RqYWx3YXJlZHdOc0l2N1pwelBwbDBQYkt5NDlmaXpJUzJCdkVia29SNFFSelZNY0g1?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-10T14:48:56-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -369,6 +391,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Duas pessoas morrem após carro sair da pista, bater contra estrutura e pegar fogo na BR-277 - Oeste Notícias",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZkpXekVqX1ZJYWVyZTduRTZjVGc3QUsxWkhibS1sekhpZ3E2UnFROXNvc0R2WTcySElSZkkyYU50Qmh1djJHc2l3eTBwZlgySjdjc3RwV1R2VEtPRktPME9LTk5nYVVJcGJIZHpxV1UxVENDZjBOMmdTWm1UWXJ2alMyWGNWSXFkU2xMeUdISHFtRXhfdXBFRVZpdWpXdlBKQzFiUWhDVGFuZndFZk1TcHlsNW5pemkyTHAzaDhCOHA2SnJVWjZCc3EzZlc?oc=5",
+      "fonte": "Oeste Notícias",
+      "publicado_em": "2026-12-10T14:05:24-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -446,17 +479,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-277 deixa duas pessoas mortas em Curitiba - Plantão Maringá",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUzVFSnBkSi1lMl9UUWNvRndGbUNsbWVPOFE5TTkwYUhOYUdNS1oxSndvZzJaWTNWRnlEeEZpVXpDV09hbFZJUDFXQlg2RGdFdENpNjk2V2RnNlpKNV9LLWVzdElJS0luVkdfVmhlakgyMVh1eDM1LVQzX0VVenJBM3g0X0h4M0JrSEczSHZ4NDR1RFNRWHVqQTZoUW84N3M0WWY5X1o0ckVJQmFjMnJwVW5Dcw?oc=5",
-      "fonte": "Plantão Maringá",
-      "publicado_em": "2026-12-10T12:09:05-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
