@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T19:30:51.536152-03:00",
+  "atualizado_em": "2026-12-11T19:41:03.013844-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -254,6 +254,24 @@
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
+      "cidade": "Paulínia",
+      "uf": "SP",
+      "temp": 22.1,
+      "sensacao": 25.8,
+      "umidade": 94,
+      "chuva_mm": 0.23,
+      "vento_kmh": 4.2,
+      "codigo": 53,
+      "condicao": "Chuvisco",
+      "icone": "🌦️",
+      "max": 29.7,
+      "min": 20.9,
+      "prob_chuva": 87,
+      "chuva_prevista_mm": 12.4,
+      "vento_max": 11.9,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Conchal",
       "uf": "SP",
       "temp": 22.0,
@@ -305,24 +323,6 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 4.4,
       "vento_max": 16.2,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Guararema",
-      "uf": "SP",
-      "temp": 22.3,
-      "sensacao": 26.0,
-      "umidade": 94,
-      "chuva_mm": 0.23,
-      "vento_kmh": 5.3,
-      "codigo": 53,
-      "condicao": "Chuvisco",
-      "icone": "🌦️",
-      "max": 30.1,
-      "min": 20.8,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 6.0,
-      "vento_max": 18.5,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
