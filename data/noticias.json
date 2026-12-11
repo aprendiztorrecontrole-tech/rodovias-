@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-11T10:55:50.402186-03:00",
+  "atualizado_em": "2026-12-11T11:12:11.524730-03:00",
   "estatisticas": {
-    "critico": 21,
-    "alto": 27,
+    "critico": 22,
+    "alto": 29,
     "medio": 10,
-    "baixo": 26
+    "baixo": 25
   },
   "itens": [
+    {
+      "titulo": "Colisão entre carretas deixa ferido e provoca 9 km de congestionamento na Fernão Dias - Terra do Mandu",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRm14ZGtBUWk4cGhoXzREcTd0dHJNMURoLW9TYnJ5M1BGY3FvYlFCc01Cb3pNdkIwb1NrR0tzRXl6VkZDeVF5aFpTZVNCSWVBQW9IT3NMOTAybDdGblZCMUZjSnZrZkZfbzM5UHBUUXRPcUZpVjNpdmh0azJIRTF1cWptUjRKZFd3VW9xdldsV1VqTkRrODRZQnRFaUlnUXFNOEZYaFJnamxWM1VZbW5pZVZsRXA4cWJYMTZqazVPTEM2M3VtTmtkeHhaZHZsV0lx?oc=5",
+      "fonte": "Terra do Mandu",
+      "publicado_em": "2026-12-11T11:07:24-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Remoção de caminhão causa bloqueio da BR-277, em direção a Curitiba - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMjJuWHNkb2NUZDRjNTNGSGZuVTgzMzdKaE9xQmhTdmpUcUNIUHNhdmYxaHBWSkMzMllYeVIzbWJZZV9OamdRYzJFRjFvX1BWSWRGRlYtenloSndNR0x6Y0NJbGFzZkloZkJPdnNVMlFZTzFlQVFzT0I2Y3RPNG00bDVqMENMNXBPVEZZMG82d3IxbHdZdlF0azhfSVVLY3RaU3preGRB?oc=5",
@@ -38,6 +49,28 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Câmeras flagram acidente que matou casal na BR-277 em Curitiba - Band",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMVc2TS1WeFNYR21HdHEtN3NQT3YtSlZlaVRodmhUOXpvMldNeHB5Yjkwcnl0a0JROUdFTG8xc2VQNS1pdkFNNEYxcFJSYTNSeUNJaEFDaUM4QlU5dV8xNG1GSENZc0hsX21mZnFuWFNPdkdndkJ5SW9NQzRnSmZGeUhfM1FsVGQ5ZXZJdXBlZkhzSTdSU3d0akVLUk9tU2s?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-11T10:15:44-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motorista morre carbonizado após se envolver em acidente de trânsito na BR-153 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaU8zMU56cTROX295N0JDZmNNNWpIY01feEQtTTBMT3puM2x1a1JDZFViYUNMS1daaVRTNkJmWmpwVGQ0dUgzb2lSeGZGRDg1NDl5OFo5c3hnYllSSkxpUG90Z3ZnbGNUX2Jpa0R0Y18yZjlsdEtNbV9KOXJYaXo5cTJMeEJuel9vY21HN1RQMEdKMTNwejhCVUtzSjZnSW5VZE94Y0JoVlFyVzZaSVRSVGQ5RjZOZk5zbXhoUWF5TnFaU3cxNHNaQ0RDcVBmWVJ3RUIzOGNub21GZ0VUTTJOdVlBcm9CcGo4S29ZUGlBNNIB_gFBVV95cUxQWm1tM3l3V3ZDWjB0TmN6R1dVMWQ3dEJLUmw3U3NlSnJpUjFlODVqUzE3eWJzREFrQXdZNEVnR0V5clJ2Y3dSbFZ0UHFYWWhIUHdDVUlfd0ZzaTdXa01SZ3A0cGtJcHVRblFzOVlOU3I4all2MjVHTHVPazJJMllqYjhFWXo3dU9jQl9zU2VaNVhmcW9QSVlKVmw1LWpycmlnSnYxbEZsV19iOVBfU0pwZ0Vvc085ak44VlVwcUVOdktRY1MwVkpqNFBteFRON21FSzJHNmo1MVFrRDlDbk5UMllUNWpkMGN4Um5STlZEZXctTVZ0dEF2OWFYU1RfZw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-11T10:13:32-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -91,6 +124,17 @@
       "publicado_em": "2026-12-11T09:49:00-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motoristas ficam feridos após colisão frontal entre carro e caminhão carregado com pneus na BR-277 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnpxQk1hVmxtOWNqeWs5ekRlLUhTNFI4U252THNBZjhEck84LXRSNE5wRVhvOGdJaXdZMExjUEdERk5tM1lXeTYwV1pxZXplOGIxcXVXZ3hSczR1SEhjcURWdlFja1AyTlpKX01WQ2ZNMHhPVGYxMXJUdmF1Q2N2NWNuYVU1T1hNYktvOVNmdlAyTHIyelZLVm4xNFBOeE1QMDEzeEQzbVdLcEtELUVXTVFJUFPSAboBQVVfeXFMTjJwX3U3a1REVVotS1M5bmFhNWJ2Z2wwMEtpOGNqQWdqcmZ4di1NdWdQWEJwYTNORnNxalAxejg0b05yYnlMNzAtYUotOTZ0WjFCRWpFZU9wN0JaNkxiaTBPMU84TTI2dC1wRHNaZFZyRXBDSEpGWmIteEh1YXVmV0xtMjF3YU9NcTI3eU4wR2ZDeUo2ZUprel9zQmtENjJGV2R2dGNKU09rMlltX1VycEtqNmFWT1BJZVN3?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-11T09:02:46-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-277"
       ]
@@ -487,6 +531,17 @@
       "publicado_em": "2026-12-10T16:30:51-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-116 terá bloqueio em Canoas no domingo (13) - Real News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa2tqVHdBVFlXcERMamJRV08yeGtmR3hoSXZPb0dTcVdBRl9ReGMzcFppcVFicC1KdVlKMGdYdTNFd1ZKZDZqZHQ4RzlkTlRpc3liazdfaW1YY0tibjF3UGxxNHNQWXZBRmxJcmVFN3NWYzdzdnJsS244TjhzdTRFOTV6MW5fdXB2R1RVTnp1WFFYd3RwT2dtb2taQ0tLbG9kWmtN?oc=5",
+      "fonte": "Real News",
+      "publicado_em": "2026-12-10T16:30:15-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -899,39 +954,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Veículo pega fogo no Morro dos Cavalos, em Palhoça, e fumaça preta toma conta da BR-101 - Agora Floripa",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY1NMXzQ3UVBQQWtPNmd3alBrZFpxdGd3dE1SQUhQN0dYbW5xNXozandfWWowS2ptYU5tbzczSDJ2STdJSEZWaldKcmRsYkItT1BHNFNwelF6R2VjTzhOLUhaS2FqRC1rR3YyRmltYlFyeENGa3B3cWFQMDVUY0hPaS1fQWRyNXZXU29PWTE2QjBmeGlMalctN2ZnbGo0U01YOVpaSGdBWjlZdU9hRms3eDk2U3U?oc=5",
-      "fonte": "Agora Floripa",
-      "publicado_em": "2026-12-10T11:07:13-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
-      "titulo": "Duas pessoas morrem em acidente de trânsito após carro pegar fogo na BR-277, em Curitiba - União Metropolitana Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnlVUU41X3VzLXgwY3ZSaDd2dTJMOWIxemc2aVAtaG5qTEwxaFZudEpkR3M0SjkzRGJlNDdXS0ItNThHZmJlS281RUgxNVRrOFk0eUpEdU83ejhHanoxQU9JSjVsUWhLRVJoVUZuQnR2Mlk5eG9Qd2ZnSFNad2ZtMDJDbC04UDR4NmdRdnBfdmJyWU5KbmdDaFZNdGhtTW90TTNVNHJzcUdEc2xIUGpZT2FjckJtTU9jb0tCdmMyaw?oc=5",
-      "fonte": "União Metropolitana Curitiba",
-      "publicado_em": "2026-12-10T11:02:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motorista morre em engavetamento envolvendo quatro caminhões na Fernão Dias - BLOG DO MADEIRA",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORnptdUVFU0JlV2hEeGRBa0Vxa0MzUXR1cHJpNDNjR1hrMGt3cy1Ja1dzUTZhdWRZS2dTaUFSX2xKeGw2SmxqQjNjS3M3ekVzMngzZkJscUZrTTlQYXBkR0J3eXpac19BMVpKejEyb3ZqYTNNSmRrVVdxSjBUOXhmNlhJdWx1aUVhVkhWdmZwZFlWeFpGaEdyUDQzNEwwc1dzb0NtdXdtcng?oc=5",
-      "fonte": "BLOG DO MADEIRA",
-      "publicado_em": "2026-12-10T10:58:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
