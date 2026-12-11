@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T17:01:25.522614-03:00",
+  "atualizado_em": "2026-12-11T17:08:24.341866-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -326,22 +326,22 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Guararema",
-      "uf": "SP",
-      "temp": 24.9,
-      "sensacao": 28.7,
-      "umidade": 82,
-      "chuva_mm": 0.03,
-      "vento_kmh": 5.5,
-      "codigo": 51,
-      "condicao": "Chuvisco fraco",
-      "icone": "🌦️",
-      "max": 30.1,
-      "min": 20.8,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 6.0,
-      "vento_max": 18.5,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+      "cidade": "Candiota",
+      "uf": "RS",
+      "temp": 26.1,
+      "sensacao": 25.4,
+      "umidade": 44,
+      "chuva_mm": 0.0,
+      "vento_kmh": 11.1,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 27.5,
+      "min": 15.9,
+      "prob_chuva": 3,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 20.6,
+      "alerta": null
     },
     {
       "cidade": "Esteio",

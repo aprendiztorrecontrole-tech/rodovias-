@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-11T17:00:49.764168-03:00",
+  "atualizado_em": "2026-12-11T17:07:46.544869-03:00",
   "estatisticas": {
-    "critico": 15,
+    "critico": 14,
     "alto": 19,
     "medio": 10,
     "baixo": 21
   },
   "itens": [
+    {
+      "titulo": "Operação bate-choco remove 420 toneladas de rochas de encosta na BR-277 - Agora Litoral",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeFBsUmdnNEJhdzJGd25XSkVUclo4Z21aWnY5YUo2N2hVRVFDd24zQ2tRYldpRXM1LUVrbHp3amFXblRIUHFJN0owTW5CaWhFZVdMTzQwWVFsb2ZnNmhLNmc1eVFWcXNhbWJld1JGektaU2xQVXhRY29fOTgtT21hSXNlMG4ycU81eVNMVDRlazNyNFhhUUV0TS1qOXp3RTdEYTl2eHBfVWY5bS1kejlYRA?oc=5",
+      "fonte": "Agora Litoral",
+      "publicado_em": "2026-12-11T17:01:45-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Nova 381 realiza serviços de manutenção em trechos da BR-381 entre Caeté e Valadares - drd.com.br",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGl3cExvT09WNXVWOHk1cElUWlJoMTljQnVBRl9FejhncGFZZDBnZ3Nodmt3NER6MTg3UWNJUGdXX1E3NFduRGJpQjFfWU5BZW1RWGxsZGVZYWM5aGVucmZLS3BodnFiZlZEYnk0eGxwYlFvNnlxdkNyRHdBVmd3U3dYZmRiaFFSQWRhZ0k3NGpLVkdXMW0wUURnNk5fbnl5eFkzb1c2SQ?oc=5",
@@ -108,7 +119,7 @@
     },
     {
       "titulo": "Acidente entre carro e moto deixa dois feridos na BR-369, em Cambé - G1",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZVdQekJmRlMtLWFUcVlfbjRVUFBEMWpSMU5vS3ladnZXZmlBeGVtWGZTbE5LTXg0elFyN1ZTQWFWMjRiVzF1aTZ4Z01WMjg4TkhZMXdMSDRSLUh2RTBNVmpRTjhSa2V4WUxUckdFeS16cjIxZXJZdWRPZWVNQmdab0dSMFhGbUpyenJKRlZQdTlJNjREOW5uVkUwM0ZrT2NuQndBVVhuc1FodjVPSE52Tm5oUlpSOEREdldtMENpenFhTXdHUUJ2ZjRTY3R5SFczM0FOVjB3OElnQ2FLbWtxTzdkbFNHVXZLdW1KU2x30gH8AUFVX3lxTE1lT09HTU1UQWF5UG8yY0RLZnBsQWJaTEVEWVd2REwzQ2toam9NbDd1akxwVDdlUGJnZmQ5TkxyQU40NGVqaXZhcHFobzBZc2huSW5tQXVpOW5vbU0wRFpobExucVZ1VEN2UWIzR2E3OVBmNkNVNUhrTWptY1oxVlZIT2plSmVDbldKM2h4YVUyaUxiUzlfcy1VLWtYdnBtSEptMjJvcE1weWZwNS1MOC04b1pLTjhFMVhoVkNUTmdYcGY4WFVCSkt6NjZSU0JpMDJLbWhUYVVaUHpyWVotOXBaRldBMHVuZ001a1RvOURzaWNKOHRtamtnc2RncQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZU9PR01NVEFheVBvMmNES2ZwbEFiWkxFRFlXdkRMM0NraGpvTWw3dWpMcFQ3ZVBiZ2ZkOU5MckFONDRlaml2YXBxaG8wWXNobklubUF1aTlub21NMERaaGxMbnFWdVRDdlFiM0dhNzlQZjZDVTVIa01qbWNaMVZWSE9qZUplQ25XSjNoeGFVMmlMYlM5X3MtVS1rWHZwbUhKbTIyb3BNcHlmcDUtTDgtOG9aS044RTFYaFZDVE5nWHBmOFhVQkpLejY2UlNCaTAyS21oVGFVWlB6cllaLTlwWkZXQTB1bmdNNWtUbzlEc2ljSjh0bWprZ3NkZ3HSAfwBQVVfeXFMTWVPT0dNTVRBYXlQbzJjREtmcGxBYlpMRURZV3ZETDNDa2hqb01sN3VqTHBUN2VQYmdmZDlOTHJBTjQ0ZWppdmFwcWhvMFlzaG5Jbm1BdWk5bm9tTTBEWmhsTG5xVnVUQ3ZRYjNHYTc5UGY2Q1U1SGtNam1jWjFWVkhPamVKZUNuV0ozaHhhVTJpTGJTOV9zLVUta1h2cG1ISm0yMm9wTXB5ZnA1LUw4LThvWktOOEUxWGhWQ1ROZ1hwZjhYVUJKS3o2NlJTQmkwMkttaFRhVVpQenJZWi05cFpGV0EwdW5nTTVrVG85RHNpY0o4dG1qa2dzZGdx?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-11T13:11:46-03:00",
       "resumo": "",
@@ -258,17 +269,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-153",
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "Jetta atinge moto, deixa duas pessoas em estado grave e motorista foge na BR-369, no Paraná - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmQxd181WHBFNFdKelZWWTZtMmJKUDBfallhc2tYZ1ktaFRQcF82QnBkTmt1Y0pReHp4c0ZhemNzU0daNXlyLVhiRl8tampLYURYcGQ2RlFrcmU1aVo2b2Nob3JXWVNIZ084Y3Y2R2QwTm1rYnRfdEViV2xJSDJuM0oyT0lUZ05DVGo2RWFrYkx6Q21vRndObGQtTXRRMFN0eVl5bFN4SVJGcm00OW5hbzczdTM?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-11T09:49:43-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
         "BR-369"
       ]
     },
@@ -534,17 +534,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motorista morre após caminhão bater na traseira de carreta na BR-116, em Santo Estêvão - página da notícia",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdVlNN2Z2Z0Ftc1hXeUZ1NFdrWDZEZThqdFUtZ3lvb1ZMVlU2YTU5aFdyLTJPT2NZbFNISk5lRUJKSkJ1UGN5aFQzWWNTMHZLRUlUX1NLbHZlaW5TV094VV9pd3lSNXMycmZ4bEU3XzVwU3FFbmxxcXRuaXlmX3UxRm5UeHN4ZzkxU3BtYjhialQ4eGlUaVRkaU4tRVltanF4MzBmdjlzVVkxQnF5OGdrT3Z4UHVISVlEY1p2bU52NzhRU2FSMmkyRzhkcDE2aXNK?oc=5",
-      "fonte": "página da notícia",
-      "publicado_em": "2026-12-10T20:44:44-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
