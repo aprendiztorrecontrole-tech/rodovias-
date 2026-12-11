@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-11T12:37:30.630972-03:00",
+  "atualizado_em": "2026-12-11T12:54:01.516855-03:00",
   "estatisticas": {
-    "critico": 20,
-    "alto": 23,
-    "medio": 11,
-    "baixo": 29
+    "critico": 22,
+    "alto": 22,
+    "medio": 12,
+    "baixo": 25
   },
   "itens": [
+    {
+      "titulo": "BR-116 terá bloqueio em Canoas neste domingo; veja os desvios - Agora RS",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUzRlZGltS0tCODZqb1ZCZFBYUm50UUZ4UFRnLXd3SFNrSkZpYnFKNV9Mc2pSYTdMZUt5TW1Kc1pYQU1YRjRkb2tNTDBodGR4X21SbHBLWGRHVDNFbWV6S1lkU3M4RDlyaENvWFkzTnFrNGt3UTYzOVZjenktdERRbnpBS3VIODhzSldoWHNPQQ?oc=5",
+      "fonte": "Agora RS",
+      "publicado_em": "2026-12-11T12:37:48-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "BR-116 será interditada em Canoas para simulado de emergência neste domingo - expansao.co",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORktGeU5waDhLeDFrYWlZLVdEcEtEUWsxU3BocTVYNUhQWkVJMk5VYlBBU1g0NFF3eFpTcElJWExTUVZrQ3d0WmJxeWJBcll2S21ERXpabHVqRXBreHM5NHBwbWNmVVNXS2xwWEhKTkJsU3ljd2x4dFdEQThSMmFxRFI0enR6UFJVUzJhczJtNjBGaTJydXp4WG5IZE4?oc=5",
@@ -52,17 +63,6 @@
       ]
     },
     {
-      "titulo": "PRF apreende remédios e anabolizantes na BR-277 no oeste do Paraná; veja vídeo - TNOnline - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeWxLd0k2NWxEb0ZOclRVRXRPZF9WRHpZbEJJV2xNa1JVZ2N5MEJDRGtlNHpYeF9lTnJfSFJhVVRzR281WjJOY3BTN2hqSmhsbG1DVlllYXkxa1YxQ1Nsd2NkOEpZSDdVemNGc3piTnJ4bEl5Y00yVWVCV24tM1Q4NFFJNXBfLUFtRjNiVW9HNzVOSkNqZG50cElZY0pJM3lORHQ5am5VQlJSd1RYREZRWG5GNVBXOVpxanVHTS16OWNwcGNoOGVhbtIB0wFBVV95cUxONG9QOTdFYWpkd2hVUlpUZHdrMUM4NmVwMk9admhzWENHVjRPb3RzSnJIQ29HNWpqWXhJWGNTclh0Q19id3lVOHR3c0w1Z1hGREpIV09CT0ZGbFRKVTJqM1g0TkhpMy00SjJEWUJNbjBzX0Q2eDFvbXhDcXhTSllfZkRjMmg5OElWWExkSVEtalYyeW5GcWN2S0pVeXNUYWEtUE9jOUZrMG9lUGNkYS1NRFhVODRUUGotV0hMQWE5c1pDb0JyaWhuNDFjaHVTMjhnaVVR?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-11T10:52:01-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Remoção de caminhão causa bloqueio da BR-277, em direção a Curitiba - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMjJuWHNkb2NUZDRjNTNGSGZuVTgzMzdKaE9xQmhTdmpUcUNIUHNhdmYxaHBWSkMzMllYeVIzbWJZZV9OamdRYzJFRjFvX1BWSWRGRlYtenloSndNR0x6Y0NJbGFzZkloZkJPdnNVMlFZTzFlQVFzT0I2Y3RPNG00bDVqMENMNXBPVEZZMG82d3IxbHdZdlF0azhfSVVLY3RaU3preGRB?oc=5",
       "fonte": "CBN Curitiba",
@@ -91,6 +91,17 @@
       "publicado_em": "2026-12-11T10:18:27-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Câmeras flagram acidente que matou casal na BR-277 em Curitiba - Band",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMVc2TS1WeFNYR21HdHEtN3NQT3YtSlZlaVRodmhUOXpvMldNeHB5Yjkwcnl0a0JROUdFTG8xc2VQNS1pdkFNNEYxcFJSYTNSeUNJaEFDaUM4QlU5dV8xNG1GSENZc0hsX21mZnFuWFNPdkdndkJ5SW9NQzRnSmZGeUhfM1FsVGQ5ZXZJdXBlZkhzSTdSU3d0akVLUk9tU2s?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-11T10:15:44-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
@@ -129,23 +140,24 @@
       ]
     },
     {
+      "titulo": "Obras na BR-153 e BR-369 seguem nesta sexta-feira na região de Jacarezinho - PortalJNN",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeGhVN1prdnpwdVhCN3k3OXhUcHFmc09mZVpfS3lYYVpQTUpoam0xc25rc3VFc0kzWU5XbTRFWjRiZlZQOWJaMDg4ZzNiODBrSjlnZzk5blNhZjVQQkVyT2NkTHF4bWsxWUdNeFZLNW11R1BiWlhOakFzUmhTd2Mzbl9keWl6SFFxYml3dm4zNlFvRHd4elRWNmtNM2pTc2ExM2Z4Q0EyTQ?oc=5",
+      "fonte": "PortalJNN",
+      "publicado_em": "2026-12-11T09:59:38-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-153",
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "Acidente entre carro e moto deixa dois feridos na BR-369, em Cambé - G1",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUTE4amIwZVRUN2hORmxNQzduQUVFSzhUN0h4M3dYeUZxWXRDRE90cjQ3c0s3WnNfMTZtWDlvZ1ZwN2FDSG96OFV4WW5YSk1xd25BU1E2TnFjdXd5eU8tMkJrNEFkMnNnV3V2bmZaWW5iN1drZzU2WWktbGtCSlFVRFlnRUh4Tzd4TWVtSTFGUk1zZm1abWZKNE1OYXFfeVhaX29ONTFuRUEyN1RMZXR2YXFnNEszSVh5UF91WDF6ZFZHTUljSVpaVkhZSjF3bmw0MFBaa2tR0gHkAUFVX3lxTFBneUIwM2p5dUNia05rSTJkUDNJM3RmU0NUaTgta0dIR0ZmdlNCR19hY3UzdkNNRmRQQnJ6X2pKOV90bGJlaDQxQjdtRkRIUFRza05rMTF3QzZyRWZVdm81MWc0NGk3ai1rZ25VRXBnTTRKSEJyNW5PaDJUX3h2M0NySVRKNGJ0bk11OEZPRWZlTXRmdnlxVVRXQnJsWDRNTjNRZlEtaHl3QzQ2dG5XOXJyZ3JfSmpPQ0lOd1NnTklpTjlUM294UW5LNlJCNWd4NEdsdFZMSDNpRW5kMkZFQk5oc2t6OA?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-11T09:58:31-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "Jetta atinge moto, deixa duas pessoas em estado grave e motorista foge na BR-369, no Paraná - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmQxd181WHBFNFdKelZWWTZtMmJKUDBfallhc2tYZ1ktaFRQcF82QnBkTmt1Y0pReHp4c0ZhemNzU0daNXlyLVhiRl8tampLYURYcGQ2RlFrcmU1aVo2b2Nob3JXWVNIZ084Y3Y2R2QwTm1rYnRfdEViV2xJSDJuM0oyT0lUZ05DVGo2RWFrYkx6Q21vRndObGQtTXRRMFN0eVl5bFN4SVJGcm00OW5hbzczdTM?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-11T09:49:43-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-369"
       ]
@@ -316,6 +328,17 @@
       ]
     },
     {
+      "titulo": "Tragédia: casal morre em acidente com três carretas e carro na BR-101 - Alagoas 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZkx0blA0ZlJUemJ0SC04MnZSZzRyTTNsbTM5RjFJVVNQUlJ1LVFCQ0cxbGozcGdZNXdabzdfZnR2RC1teFVPaVVMMEtYenVoRU9GdDM0RDFaSGNPdmU1ekhUaDEtY3AzZTdUaUxmdldxUk1mRWlUZlRDbVhuc01xZzIwcERRZDgzYUg2R3BKSTZCbC1pcWtTMlZvM296V2VjNUJNY2hEUmlWYUdIMWdZVtIBtgFBVV95cUxPd0tmV3V4U2pta25yUlFSNHQxSHZJVlU4T1Jmdnh5ZEF0aF9yTEFVYVNBVEVTa1RiZGpFZHZRUTFPeGlHM1A1U3hFLUEwbGlpLTVVQWVCSGUwZHhTWGo1MXhfa2xQZk5nNHZJcVZtX1VFM0ZIUXIxb18zaDU5QjZoNkFBUm1hVmxTWE5VbmtmWnIxanBQcHpvdFllcXpSLWVrcjN5S0dNNnVaNnR3TGpnVUlaaEtBUQ?oc=5",
+      "fonte": "Alagoas 24 Horas",
+      "publicado_em": "2026-12-11T05:29:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "BR 277 - Duas pessoas morrem após carro sair da pista, bater contra estrutura e pegar fogo - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORFRSTUE2NDFleDhZWjZfUFFoREp3SFRDdXZVaEVmdlF0dmNCeDM1M2NhcmU3LW1TdTlwaVJBY0cyWDU1NFJrZEwtSlN4eWxnVEFoMVY3RDJXRWFPWjVUNk9IaURULUFseVN4SkVlYm82VDg5SlFNYmpWWFB0SnFUSUxQVWVGRy03ZEhxQ0dkYVpKeVVyUm93c3MwQS0wN084VW1qdkg5cnp4OU80dUdNSlhjZFJMZWtEdGRnTnpFOW5uSklJRHZVd1dn?oc=5",
       "fonte": "Marechal News",
@@ -346,17 +369,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "BR-101 terá interdição parcial em Criciúma (SC) para trabalhos de manutenção - Estradas",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdW9YcnRiNVQya0ZfVTZlY0xPOEVadVAtbmFJZ1duNFJSOEFWOTM1RnlvTE1PYUJWZDhrRkpGNWNDTTBTX04xOUdaYXJHWXAxWjQ1cUU3Wm1vc0ZxT3BGX3llZUxONVFKOEFhN3k3Z1VJN1NNQnREczBGVWRQNlVQUVgzdXJTcDZUNmxFZ2k0UVpzbXZPTTItWG02ZEM0cV9D?oc=5",
-      "fonte": "Estradas",
-      "publicado_em": "2026-12-11T00:01:08-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -481,6 +493,17 @@
       ]
     },
     {
+      "titulo": "Caminhoneiro morre em acidente com três veículos na BR-290, em Eldorado do Sul - GZH",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQa2UzY1BhNVgzZ0hRbVJ1Y1NybUpKbmdCWnVEZHFrZkVLR2V2Rk1FeXdCbFBzd2VISF9YLUpjNjB1M0o1M081VklrUTFRdmR1UHVOMEJiRVphVnFkeHBTVHVBUElhRzdINEdPNlNiaEhZNnZJODFCS0JJQm8wOTZkV1N4YlFWOUowLTBvUGJiOWF6Mjg0MngxYXZHaFFLYUdmSXAweGZkYnpTVEQwaEVCNV90WFlMdHhMRXMzTk9BQ1dQRmpyOWplcGZ4YUFKZzVTbklvaUpTNlAtUFZoaFZ5TFlQS0VxdWdMeVVrUEgxbURsR0QwN0FxVQ?oc=5",
+      "fonte": "GZH",
+      "publicado_em": "2026-12-10T18:16:01-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-290"
+      ]
+    },
+    {
       "titulo": "BR-277 registra duas colisões frontais nesta quinta-feira - Mobilidade Curitiba",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOemNPOFMtbGRnNlkxbzdxenA5bkNkaEs4RGtBYlRXTmQ2T2V4VWM2dElRU3ZJcnN2M3VhS21zTU1TRUNFamNULS1RV1lLTXp0WVptSHBvcExFZEl1RzhNQWU4aWRNTENyQnRmZEQ5SEtiVVpaM1BRaHoyTVIzT0NpblgtT0xyenlFNHFIWUlNbw?oc=5",
       "fonte": "Mobilidade Curitiba",
@@ -500,17 +523,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Triunfo diz que \"monitora situação\" da BR-153, mas não anuncia plano especial de recuperação - Visão Notícias",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNTlQVHpSVW9HM3lfTUZ3RnM1QnRQa3NNZDVXbWJQWHFzc2RGX3hEQW4yZ3Jzek0wSlpjOXBxMGQ0NmY5TVFhaWlDaUw2NjdiMDBENmtVYVAtUmlMV0U3WlJndVVWQk9LV3UtT0J5bjVhcVRqYWg0TjNkOTVIT09ISUpReVhwNnM5Y3hPZFFqVHNqOXdUWTA5T2VvTmpfdG5HNk9mUTFTcEFYVnRWSThJWXREc1VQcUs3YmhoR3pqemw0SkRiZVZlSklvYnR1UQ?oc=5",
-      "fonte": "Visão Notícias",
-      "publicado_em": "2026-12-10T18:03:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -572,17 +584,6 @@
       "titulo": "BR-153 tem tombamento de bitrem em Ipiranga nesta quinta - Mobilidade Curitiba",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02dV9OTl9xN04teHZMYzM0VHQxdlhCNFBOTkZUOWhnSW9oRGZCSmpiNWV5NzJnN1prenRsb2dULWxTcXVrOEpzQUdfbUVhTTlxQ1dJMTV6TjJROFB4Z2dwbmlZdDFqYkpEOHh4THVhbXpkQ3BxLWJR?oc=5",
       "fonte": "Mobilidade Curitiba",
-      "publicado_em": "2026-12-10T17:37:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Acidente entre Peugeot e caminhonete na BR-153 - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUDhqYUtMWVNTQlVDSzRUYlVsQ2d3amRIX0x3TWxDRG9xbjdldFNYZkdUa2tyUmgxb1lzU0w4aUdiY0hxaUI3VWN5dXprcGdYVXR4WEdwdjhxeFB1eklkR0EyX2NGMnlENzhrM2NiUjFaUkJUeVdRdUtZUUt3Q0RQeFlxWjhWY3owVFdPY2xHQU1qN1Ny?oc=5",
-      "fonte": "Mobilidade Sampa",
       "publicado_em": "2026-12-10T17:37:00-03:00",
       "resumo": "",
       "severidade": "alto",
@@ -687,6 +688,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Pai sofre ferimentos graves e filhos escapam ilesos de acidente na BR-153 - BNT - Boca no Trombone",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa0JPcTdFNkVYbzVLUHlKNHVtZWdkYXFDcXpKdTdlc3VnSHFNbGZhRUJaNzBlR3ZmbzVmT0lBVEp5eVdYRFUzMUlYQ0FqTXRtdVNWZzBYbjUzRDdxMnFoUGRqMkZ2Y0V4OVRJcjdNdTlwU1NvcW9FNUo0NDFBNm5UalVESmN1U1dhRVQ5YjBobm9xZDMtVDlVVlFuU256MHNL?oc=5",
+      "fonte": "BNT - Boca no Trombone",
+      "publicado_em": "2026-12-10T15:34:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -880,17 +892,6 @@
       ]
     },
     {
-      "titulo": "Carro capota após acidente na Dutra em Guaratinguetá - Band",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHVwcXhtUkRmb25mNEI4Z1hGSjlOaHctWTBBSG4xN1JiNVczNmJVV05NWlVHdEhXTzEwTzlWRUoyZzllUGZ2aV9wT1MxU0dJR2hEdERlX1JKRmtjZTExa1huN2hXVEtkdmdBRnNCN1VtYmMtcUdVZGo2d3dBazF5UER0bTVudmVGeXRobmhmV0gxTGt3eG04WURMOEo0QzFQMmhFSWhHVQ?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-10T12:58:51-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Confira os destaques do Jornal Anhanguera 1ª Edição desta quinta-feira (10) - G1",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON3RxcXJxaURUT1pmYVlwbjl2MUJfV0JwMVB3WkxYalI0OUtsLWpwWUtSYXgtWkhKTFV5S2tna3BqSmtHOWNtb2lHT1NqVGVCS0RuaFJ6THp5cG1iNGw3SVlTX1F2Nkd4dmdoOTMtOHN5ZHA1dmpISllST09MZ3RtSVJ1UXVmOER5YjNSMGR4SXM1TUdrOHV3Zk05S1ZHNWptOVFySnliR3NkSnROc3BmenZtZ2dQekJpMDFBVUVxOWd3U3FIVzBJRGdBNVRrMEhBTGx5OUpscDhBUlnSAeoBQVVfeXFMUC1RaS1kaXp1MndnclhubVBvekJzaGwzdUNzYU1QVlQ4NmxEeFJreklNMElMcUdVdTNLZjhtWHVOaXpJQXowWlE5b3RBRXJ5TkpNTmduZU54ZTVGUXpvS3BQTGF4X0tuSC00MVZRVEtSZWpRdHhQaDFQczUyemNzZm9MRXZFN2Jvb21UbjJOa3ZKalJKOGV3YmZib0tKZ2xmckRmS0FYaGpEZDBwRVRINENWUllGM2l1WGNZN3BjUmt4MUxyckltOUpUa05Nclpwb3QwdGxsMzliY29LeVI3VWtnZWtXT1VlWjNR?oc=5",
       "fonte": "G1",
@@ -899,28 +900,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Carro capota, pega fogo e deixa policial ferida na rodovia Anhanguera em Cajamar - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ2hpRjVGSGZIQThXWVJOVjRtRlRMcWp6RXhWT2Y0cUVuOEI2eXdWU3VicTBwY0xDOWh2RzZ2eU5rbkk1Q2xJeXMydmlUVGFMZWlUcm80eC1QN0x1YkU3RDdNSW5Xb1ZtTEYzekZuTko0TGUzeVNPck16LWU4VWVMcnN1Uy1NWWxxb0R4N2VsNmc?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-10T12:38:21-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Carona de Ecosport relata momentos de tensão após caminhão e carreta se envolverem em acidente na BR-277 - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcFJZUlg1MnNWLW5IWXREM3g0LW9ZSDNQc1VNZkRzMjhtYnRzZG9LY2pRMVM4eGRld045Y0JXR2hSU0l0a2dpbVJ4YnBzLXFYUHktT0dpd2ZVOTZEOEEtSFBuVmJ1N1BoQ1pEdllxb2wxdk94b3U0dkRrekxrd1BXZ3VNZlI3Y0NjU1lJZ2ZZN2t2MjlibDByZlZWeGhMcVlGN0xaN3N2cDlodWVuWGVQTnFIUnVMdU5fN3BqVnEzdTJoWi1CRTVaVFJlSXdfSHBnZklYeFpGVkx5WlpZMXJRUQ?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-10T12:38:02-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
