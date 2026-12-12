@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-12T19:25:23.154340-03:00",
+  "atualizado_em": "2026-12-12T19:43:23.433578-03:00",
   "estatisticas": {
-    "critico": 15,
+    "critico": 16,
     "alto": 13,
     "medio": 4,
-    "baixo": 18
+    "baixo": 16
   },
   "itens": [
+    {
+      "titulo": "Motociclista embriagado atropela agente da PRF durante blitz na BR-277, em Paranaguá - Litorânea",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0s2cnJhOG1EejAyS3BMemdwTDBMN042NjZWSW5iZDV1QzlKT2JBVExnbmNHZVRrVmtNVmVXTUwyaTVGa05HaG02NXd2NW9CWWFadU1OUmsxbWcxNDdqNTgxYmZpQldTMXFnemhGWlh6cmxwVjdqWDh4REVXZzY2MEFfRjlGdkZQelpLajI2ajFwV3hzMVM0UUgzT1gtMHRqcXZWT01uSE0?oc=5",
+      "fonte": "Litorânea",
+      "publicado_em": "2026-12-12T19:31:16-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Motociclista embriagado fura blitz na BR-277 e atropela policial - Band News FM Curitiba",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmJUV19VNDlHX3NVRzRWSUFQQW5jYVVBaTZxRkl3T2VUODh5RW5TMUg0cUJWR3lDUW9PZ3BrdTY2ZGlmU1J1NHp6N3k2R3ljellmZ1QxWnVDQlExM1k0ZTdYNlZPaUZ3LXJtbXNYVXY2TXRrSkZ0S2h3VlJiQ0pNcms2azF6ZGJFdEJXN3o0SGYyeng2SGM3MUJncE8?oc=5",
@@ -82,6 +93,28 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal entre duas picapes na BR-116 deixa um morto e um ferido grave em Santa Rita de Minas - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaGdEY002Y2ZTdzdITUt6dWV0T2Q5TnEyV2RTYlFJS3QzcmRKbzY0MmNsTFdjdzFyVHVyRkc5bTMwX0hkNGxzVi1GeW85WVZUTGVSekM2dDl5NDZ6bUJxQ0FrMmpJV3h1eXFRU1BSNlR3aXJTcWR1UzR4RTFPWDBBQ2d4R1UyYmtmQ2lVZlVXQjFJN2Z3Rk9HejNFVmpNQ0NqSmlkQndtZEx3aWpZTW5mdkNKSE9Fa3Jzbmc2X0NuYlNjWVlnVUlUZjB4eUVJQQ?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-12T18:32:45-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-381 é totalmente interditada após queda de árvore em Sabará - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3hfZk9zVFROejZDUk1SQk1fLVI3MkNpUFMyMmQ4OVZsZ1Y0V09uSDdpREJkM3VRcm9Zczlhb3N3cmFGa0dodmdhY1BYZUlUQ01UZXZxcjZjcUc5TVN3UzZzdkFxQzhNeUdtazAtTTBBZTloa2J4Q2k2VnlubElRTk1RaHRmM0htMUNiX2pyMUhLdGt5eU12ZlJUckItV1NSd0cxZXJuX3g0TUFaN01KMA?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-12T18:24:27-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -305,28 +338,6 @@
       ]
     },
     {
-      "titulo": "PRF recupera carro furtado na BR-116, em Curitiba - Portal Cantagalo",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGYyc09hQkVHVlR2SmhHdmJLcEVFZ0xFZUQxMjEwZUpFUjQ4cGNqa0F5dXVCbDlZd21naENxdnpJSnlPeGx0c1JxSnZ1S25tZ1B2NFBPV01WUUhLN3JZa2FqTEY1RnFvd3dvdkhZd3U1VkU5T1lpS2ZPRVRqYkRyQUh6QXBJc1hGNDI4V2t4b1g?oc=5",
-      "fonte": "Portal Cantagalo",
-      "publicado_em": "2026-12-12T08:54:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "BR-277 interditada na manhã deste sábado (12) - G1",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS1lfSnAybjZXQVFxLWJvaFQxVG93NWJvOTAxaHNHQnZkX1ZIOE9hT0o5c1dSUmNvUWcwRGtoRy1fdUpOY0FFNWFKTHhWR1RVekFySVlwZkdHc3NNTFZ6bUZKbkNjWE11UXdOZXRiUjVyYi0tWHBFY2lZSzJPMkhVczdqVzJnVGRTSkVEcU82QjlKaUNDeXVJRlJDbEFnRVNCby1tMl8yS1A1RVdlUUdQMEdpR2diTkhxR3lpWWc5dlZUWFotSUg3SGg0SVowWUY40gHQAUFVX3lxTE1LWV9KcDJuNldBUXEtYm9oVDFUb3c1Ym85MDFoc0dCdmRfVkg4T2FPSjlzV1JSY29RZzBEa2hHLV91Sk5jQUU1YUpMeFZHVFV6QXJJWXBmR0dzc01MVnptRkpuQ2NYTXVRd05ldGJSNXJiLS1YcEVjaVlLMk8ySFVzN2pXMmdUZFNKRURxTzZCOUppQ0N5dUlGUkNsQWdFU0JvLW0yXzJLUDVFV2VRR1AwR2lHZ2JOSHFHeWlZZzl2VlRYWi1JSDdIaDRJWjBZRjg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-12T08:46:24-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "PRF apreende 300 cigarros eletrônicos e medicamentos emagrecedores na BR-376 - G1",
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUDRhU3FSZ0o0enpDR0NSS2RnNVlTbFJaRDEzS0pldDBLU05nbGxpZ3pHRV9kbFh0eVllOTlETkJDX3V1eWxZVG1BWW9pTnhYTW5zRVR0b1FFbllUTFlSY2ZoUF9KYUdtTjlyVnQxN0dFR1VnSUZBTk85ZFhydll2WkltN19TRC1PUjFZV3piVnM1bjdRUFlSck9vbTE2REo2bGhnN1QwZC1DaGpBTy10cVljcnQ2c1V1bWxOblZ5Q3B1SXJfMWJSMm1ra2JrTFRwOVlpWXYyWldhVnMyRzdCa1dsdzllV0NfR0JLTEdPemQ3eGduUWdFUlBZWEfSAfwBQVVfeXFMTVA0YVNxUmdKNHp6Q0dDUktkZzVZU2xSWkQxM0tKZXQwS1NOZ2xsaWd6R0VfZGxYdHlZZTk5RE5CQ191dXlsWVRtQVlvaU54WE1uc0VUdG9RRW5ZVExZUmNmaFBfSmFHbU45clZ0MTdHRUdVZ0lGQU5POWRYcnZZdlpJbTdfU0QtT1IxWVd6YlZzNW43UVBZUnJPb20xNkRKNmxoZzdUMGQtQ2hqQU8tdHFZY3J0NnNVdW1sTm5WeUNwdUlyXzFiUjJta2tia0xUcDlZaVl2MlpXYVZzMkc3QmtXbHc5ZVdDX0dCS0xHT3pkN3hnblFnRVJQWVhH?oc=5",
       "fonte": "G1",
@@ -412,17 +423,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Ultrapassagem proibida leva à apreensão de medicamentos, bebidas e cigarros eletrônicos na BR-369 - Portal 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLW1BeXNFMXByajFpZENqY1RqV1RNVXJ5NTVGd1BfbkVsbnIyNzJzS2oyLVE2VS1ScFdYY1dCNXNiVldMRzREZUQtcEs1czBDMjNOM0taSHpvNE5xOXllak05ZXZpNWJ1NS1hWEE2UHpHMHhnanZTT0J5b3EwVUs0c2xBdjh6a1pKb09NVDZkVjVUOEwweVBsZHBfQVhpclUzalhRM1dXTTltdXRQSzJCMXBGSTYyMTJwOVVnSmkwT21NcEZZTU9pcTVnY2lQRnh4MGFjSTFNQmhLdzliYkxSV1NUQnpxeGZwZHVVVkNxZVZmSG8?oc=5",
-      "fonte": "Portal 24 Horas",
-      "publicado_em": "2026-12-12T06:37:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
       ]
     },
     {
@@ -542,17 +542,6 @@
       "publicado_em": "2026-12-11T20:39:25-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Mulher é presa com 15 kg de maconha, haxixe e skunk em ônibus na Fernão Dias em Pouso Alegre - Varginha Online",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVW1lQUxnaVZlS2kxcW11Snl3dWNtREdnZElFMURzREdIeERMcWNLWjhIR09KNTN6WUItclowOURlb2NXVlpTTVFscU9zd1JxT2dnRDdlS2c0MkJERU1nTFBlNUd6Ny1aZk4xbTRieFhYZmNxYzl6NGRYYy1QYTdxWVRPVmVwNV84ZVMwNFN4QXRvTnpMMDE1dW9DaWFoWW96WktR?oc=5",
-      "fonte": "Varginha Online",
-      "publicado_em": "2026-12-11T19:33:16-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-381"
       ]
