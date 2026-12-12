@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-12T01:16:25.716249-03:00",
+  "atualizado_em": "2026-12-12T01:21:03.881217-03:00",
   "estatisticas": {
-    "critico": 10,
+    "critico": 11,
     "alto": 19,
     "medio": 8,
-    "baixo": 22
+    "baixo": 23
   },
   "itens": [
     {
@@ -38,6 +38,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Operação retira 420 toneladas de rochas da BR-277 na Serra do Mar - Tribuna do Interior",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQUpqZGdMTDZjRUF0RTd3QlNXSzhBaExGMTZzTmZiYXZHYzlhYmR4QWJrQjNMSC0yZ2pzSWpxN1lKRTQ4a0JSNTVDWmRGUFlBU3hjaFdTU2pjeWotU1NaZEMwdUN6X2Q2Y3lBV2FhUHExSWRtc0oxTmtxd3djSTBrTHM1b08xVndmNWE3TEo4SWZJUnU1dVdQQzd2YTFEWVJkYlZpVHg4QzhDcE43R0xiRXZMdW5sd2VmcC1SVGZwUzFGOEdadkpHNWlTb05hc1luajNvQmNyWGNQUQ?oc=5",
+      "fonte": "Tribuna do Interior",
+      "publicado_em": "2026-12-11T20:57:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -633,6 +644,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Tragédia: casal morre em acidente com três carretas e carro na BR-101 - Alagoas 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZkx0blA0ZlJUemJ0SC04MnZSZzRyTTNsbTM5RjFJVVNQUlJ1LVFCQ0cxbGozcGdZNXdabzdfZnR2RC1teFVPaVVMMEtYenVoRU9GdDM0RDFaSGNPdmU1ekhUaDEtY3AzZTdUaUxmdldxUk1mRWlUZlRDbVhuc01xZzIwcERRZDgzYUg2R3BKSTZCbC1pcWtTMlZvM296V2VjNUJNY2hEUmlWYUdIMWdZVtIBtgFBVV95cUxPd0tmV3V4U2pta25yUlFSNHQxSHZJVlU4T1Jmdnh5ZEF0aF9yTEFVYVNBVEVTa1RiZGpFZHZRUTFPeGlHM1A1U3hFLUEwbGlpLTVVQWVCSGUwZHhTWGo1MXhfa2xQZk5nNHZJcVZtX1VFM0ZIUXIxb18zaDU5QjZoNkFBUm1hVmxTWE5VbmtmWnIxanBQcHpvdFllcXpSLWVrcjN5S0dNNnVaNnR3TGpnVUlaaEtBUQ?oc=5",
+      "fonte": "Alagoas 24 Horas",
+      "publicado_em": "2026-12-11T05:29:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
