@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-12T10:59:15.832742-03:00",
+  "atualizado_em": "2026-12-12T11:04:51.764959-03:00",
   "estatisticas": {
-    "critico": 9,
-    "alto": 13,
+    "critico": 10,
+    "alto": 12,
     "medio": 5,
     "baixo": 25
   },
@@ -25,17 +25,6 @@
       "publicado_em": "2026-12-12T09:20:29-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "BR-277 interditada na manhã deste sábado (12) - G1",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS1lfSnAybjZXQVFxLWJvaFQxVG93NWJvOTAxaHNHQnZkX1ZIOE9hT0o5c1dSUmNvUWcwRGtoRy1fdUpOY0FFNWFKTHhWR1RVekFySVlwZkdHc3NNTFZ6bUZKbkNjWE11UXdOZXRiUjVyYi0tWHBFY2lZSzJPMkhVczdqVzJnVGRTSkVEcU82QjlKaUNDeXVJRlJDbEFnRVNCby1tMl8yS1A1RVdlUUdQMEdpR2diTkhxR3lpWWc5dlZUWFotSUg3SGg0SVowWUY40gHQAUFVX3lxTE1LWV9KcDJuNldBUXEtYm9oVDFUb3c1Ym85MDFoc0dCdmRfVkg4T2FPSjlzV1JSY29RZzBEa2hHLV91Sk5jQUU1YUpMeFZHVFV6QXJJWXBmR0dzc01MVnptRkpuQ2NYTXVRd05ldGJSNXJiLS1YcEVjaVlLMk8ySFVzN2pXMmdUZFNKRURxTzZCOUppQ0N5dUlGUkNsQWdFU0JvLW0yXzJLUDVFV2VRR1AwR2lHZ2JOSHFHeWlZZzl2VlRYWi1JSDdIaDRJWjBZRjg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-12T08:46:24-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
@@ -415,17 +404,6 @@
       ]
     },
     {
-      "titulo": "Homem é preso com R$ 1 milhão em joias e pedras preciosas na BR-153, em Talismã - Jornal Opção | Tocantins",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOblp5dVFNREd3aFJfc0dzUVdPa1JUYXlMdGFYOHU1Rll2Y3VfenBoWm1xX2JueEk1RzYyaHlMOVBsY2owRkFzMl96Q0h0RE9QejQwU01nUUx6RGhQc0Yyb3MxdXFmN0syTTR4VUhPQkdFYzdUTE1DMlczSFA5ZnhGNTdtSDkzZzM2ZXJUZFVXc1VrR2ZaQkR3Z3AwY3dSZHd3RV9lODQ1WU5fbnY4MHpwdExybm1UOFpCbEQ5eFFSYlRGcVdVQTY3Vnpn?oc=5",
-      "fonte": "Jornal Opção | Tocantins",
-      "publicado_em": "2026-12-11T15:32:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Jovem é atropelada na BR-116 após descer do carro para ajudar vítimas de acidente - R7",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObmdOVElIRkRSZDFaOElkSUFUMDRtdEJJZldTVE5Bek9MQUpwai03U29tNXhPdjhLU0U3eWtXOC1QUERUeDA2dFREX0d3VUtkc0NxN0QyYjRKekVheW9wUjBlQmo0M25VNzV5U0lCUm83ZEsyT0xrNDFvLXRtUDB5QWp3bmRsSG4xNjR3Xzdpd3VsanVPVDQ0S1hrb1BPUHRmTU5BLTlkT09jdTEydkc4ckp3TjVteGRXV2pBZkV1ZUtBeGp2X0VzTlZNbmxQczkzdm02dXNBSGR3ZEszUHR4X2gydXU?oc=5",
       "fonte": "R7",
@@ -467,6 +445,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motorista morre carbonizado após colisão seguida de incêndio na BR-153 em Mallet - Portal da Cidade - União da Vitória / PR",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcUZROXJaaVZyUVdpd19HMWlwZ1pmZTFhNEJSSjFRaDNLdDhqeDJXY09rTW56cGRhekxQcVlya0VkdVQ4Wm81eTlNdEUyblRtU0gyenZWTzd0OUg5SDhKckVGaW1SZkVabDZwWm02TUVJTlVGVDJZUFFuMGxxczBxRXR4RmwxdzFWdjZ1VmhFLS1vOTNOaGFUVlRkUS1raV9pUDFLTU9YZzE5UTVXTEdFcWR6NWRGSkVRZ3hId05mTC1rUU9ia0VTNU9FcUxMTnctZnM2T0J1SW9KVTZzY1ZPUHI5MkE?oc=5",
+      "fonte": "Portal da Cidade - União da Vitória / PR",
+      "publicado_em": "2026-12-11T13:29:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -555,6 +544,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "PRF apreende cerca de 100 medicamentos e anabolizantes escondidos em aparelhos na BR-277 - SOT",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVN4cDZvVENQSVNpdk53OURMdHdiVmt1a0VSMVlKS3J0d2FJNWpMRUpnV2F4dGJEWk0xallHZUVNQ0FTNUNlZTBPbWlpczZSSGNLY3dtLUQ0bEJ2N2RUd0IwTlJyRlVPRzJkSGJFaVRNclQ4ZVlSSmZNMG45VDdkYlFCYXZjcHdscGk3cThqR3ZNTW5LZmI4Z0l4Rk1oVTRQTVdvRVdoSEN6R3VYWjZMVmVHZUEzUU45WXhURHN3?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-11T11:23:50-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
