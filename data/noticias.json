@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-12T17:04:22.156684-03:00",
+  "atualizado_em": "2026-12-12T17:24:21.427195-03:00",
   "estatisticas": {
-    "critico": 9,
-    "alto": 8,
-    "medio": 5,
-    "baixo": 23
+    "critico": 10,
+    "alto": 10,
+    "medio": 4,
+    "baixo": 21
   },
   "itens": [
+    {
+      "titulo": "Acidente com derramamento de carga e bloqueio total travam rodovia Régis Bittencourt - Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbllrZjVET3U4cnNxWjM3QVllN1VzTEIxQzVQMWdDQ2tmNzFWakE5MEJjLTRoYkdOOGthNFY2ZURBVXNwbkVlWWlWUjZsT2ZMVFVVd19QbXVlQlZtWlFJc1lCOVdHSm1QVlBwaXRkQ21iOXJZbHJISXhMWUo2ZDJVMVE2eUNxWDEzeW12eDdBcmhUX1U4alZrSXpPYk0wZmxR?oc=5",
+      "fonte": "Mobilidade Sampa",
+      "publicado_em": "2026-12-12T17:17:27-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Após retirada de 420 toneladas de rochas, BR-277 tem trânsito normalizado na Serra do Mar - Portal Nosso Dia",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjNqd3RhTGRkTEtyZ1QwNFE2ZEdLRXFQR3VBcExXUGJ5TkhZWTBHT0tMZlBqM1NCdkxHUkw0X19ISFBIeXRPLW9HRHFsa2ZHUUJJbEFIeXdiSFY5alhTbDZkZVo1SkFPdXFDQ0p6blN0c3N0QS1hMmtCRExVTm5qZGJrV250bEhXWHAtVUlVLXl6TFB6U053OS03THBiV2JRN1hVMnhtYzhQZEVHX2tKNl93QQ?oc=5",
@@ -228,6 +239,17 @@
       ]
     },
     {
+      "titulo": "Incêndio em vegetação mobiliza bombeiros às margens da BR-153, em Concórdia - Aliança News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlNVWFBJNm5FVTg4OTJiV1NCSTBHM3QwSFJjcVBfX1oxbW1GRGlNZXFxN243RFlmcUUxUTNwYXlwcy1yazJKb3RrWkNIRnpyZmNrbzcxZ0R6cFFDOXd2RXdISU5SMm5yMk0wWVoyRFVieDB1UXlRdmRFankyRjRjTlIyY2dDUnN2LUN5MzFQdVRNVXNWMUxsd2x5a3Y1SW5DWlZRTG1IVHRHTFYzUmkwd2pORELSAaABQVVfeXFMT3h5VHVmTFVQbnl4akZtSUJfYnRMSXRRUWxPcllwTHdUVC1mS3FLUGN0ZUpMUl9iSXZYZ050Y2lvYzl2TENFZU1VWE05ODlXR2hNLURaQ1YwZnJYbXdtSDhZNDBVUU4zUXVab0tMZWdLOXJKUWtvN09nWVZwV3I1VUFLYTRqbFNYMFFRRE9ZU2FKTThmeVdGOUxGZkJRbXB1Sw?oc=5",
+      "fonte": "Aliança News",
+      "publicado_em": "2026-12-12T07:56:58-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "ACIDENTE - Carro e moto colidem na marginal da BR-381 - Folha do Povo Itatiaiuçu",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWTR6aFhnbHVULWl4RWxUa0ZIa0hlZGxKNFFtR3dCSVk0dzNBSlFxaGtZOEE2RE1DbWdoNkVFSVgtTVNRd0lCODBfYTh0LTNqUEx6ZzhkQnJYazJOWFl4N0pobHBITUc5ZG9fYzdySWNSU0dSS1lpWGdqdFNuaHdKeFowZ3pQZld3WjdfbFRINnM?oc=5",
       "fonte": "Folha do Povo Itatiaiuçu",
@@ -371,17 +393,6 @@
       ]
     },
     {
-      "titulo": "Carro pega fogo na PR-151 em Piraí do Sul e motorista deixa o local - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWjc1M2NmYTR2ZmZWTGtTaU1zamFhTy04dTJzQ0VGN0x3Z2h2Sy0tVDUxbThaRHZOTnJYekY4X0JCU251UDdQZHUtSVJuV0I4ZW9pZkZZbzBhU1VtNlR6Y1F4VjJOeFc5Q1NBNUxXWDZTOE9TQ1U2UzBJN2lkX0ljRVJPTDJ1VlE5RElEZGpTSUwzeUtIT3dNQw?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-11T19:11:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Veículo de carga sai da pista e bate em árvore na BR-153, no Norte de Goiás - Jornal Opção",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSjR0S25fNy1RVUxtanktdVR5Y2VlX1B0UHpydTVfQkF2eDcyeEJYNFhxaE9pTl9PUTJsRC04U0VnbVlXRWdLTGJaYnJkQzRvZ3R2LXo4Z3JnR0F6ajh6bWdITlRES0lQNmVCb29vRUZkSzlKdFVMSkJsVXZTMk51Y0FSQUZtUGVXeHRKZDRtd0k5dEEzX1ZRa3hMX3I0VnFxVmdQQUtmQk8yeXM4TEZlNG5aRjBKaHIwemQxcTZHRGx1QWhpcGo0UjBn?oc=5",
       "fonte": "Jornal Opção",
@@ -459,6 +470,17 @@
       ]
     },
     {
+      "titulo": "Jovem de Rialma luta pela vida após acidente na BR-153; Família pede orações - JORNAL DO VALE",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUTcwdTBxZi1RX0JEanNNUjBWaGc5Qi1rdG14ZGxjbzlSSzVMaUxpS1JkTjhaa3JreGgwX1dFM1lxSVJkSHBNeUttek9kcjVqZ0dza2NCc1o0d3NzYm9pMUg5NUJUYWUyLUp6V25PVzYxeTcyWHMtZlFhR1ZOLTJacVlKbFpjY1hqNmVqUXdXdEp4c0N0RTJJN2FLamdpb18tci1J?oc=5",
+      "fonte": "JORNAL DO VALE",
+      "publicado_em": "2026-12-11T17:57:44-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Acidentes e caminhão parado afetam rodovia Fernão Dias - Mobilidade Sampa",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSUNXZWVYVksteFUwdDBJVHZtM1B6cGQ2RXNPbnhNWEVkR1Z6d3pyV2N4REdPRlJ3VDl1VnlNeGJUT2lXb2ZJVzBpQTVsMFI5TFFNajZpUkZHOUU5RElhRVotLUQtc1k4SlI4MlZIOGFyS3FGM0xhV2VldHVrTzlXM3JRUXFGX18yMUphWkZfeFh3LV9jSWROMGZLUHM3WUhldThmeWxJNFY?oc=5",
       "fonte": "Mobilidade Sampa",
@@ -478,28 +500,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Obras de sinalização na BR-116 terão interdições de faixa em Mafra e Rio Negro neste domingo - Rádio Clube de Canoinhas",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSGtiODF5emhORTVMRnNRMHBLQ1NvbTNWWkU2QVdDT2FGbUJxa2RNcUxTMk8zQkRncUR3UnNVaFcyeVJiLTlhRm9LV3RTS0dTVEYzaVhWNGNEUXFDeGo5VzZnaWFYX0QtN2NvcHJFWVR6a2dzWjNGSDRTQXNEdXY5RGxKMUR3b2cybHJiQjlqX1cyY21HSVJMekxYWm91cXljQVBPc3JwS0hYNWNDRjhFRUdOc3FQN3R2SWg5Yk1ZVnVCd1BhNlhMcEViTzNXZw?oc=5",
-      "fonte": "Rádio Clube de Canoinhas",
-      "publicado_em": "2026-12-11T17:09:49-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Com foco na BR-101, PRF inicia a maior operação de trânsito do ano em SC - Portal Engeplus",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVnhpNDBnTGw2VW1LQjh3QTlqYmdDd1pDMnRjUkpZcnhhR1hWanlqMF9fYjJ5RFB2SHJudlhPSkNudTlqdldTc3BaMmtqbVBaQnhBbFVia3d1Z0ppQzhEQkhsYXlWclhrQ1k2T3J4cmZ5NDhKajZmenJxTGlnbjhZa3JMMjkwQlZsNXNRRjY5NnFNZjE2MWlTdjhoclBneU1ZRlBzVzRB?oc=5",
-      "fonte": "Portal Engeplus",
-      "publicado_em": "2026-12-11T17:05:56-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
       ]
     }
   ]
