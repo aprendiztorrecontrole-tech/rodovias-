@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-11T20:49:59.477091-03:00",
+  "atualizado_em": "2026-12-11T21:35:23.741437-03:00",
   "estatisticas": {
-    "critico": 11,
-    "alto": 19,
-    "medio": 8,
-    "baixo": 18
+    "critico": 10,
+    "alto": 18,
+    "medio": 6,
+    "baixo": 16
   },
   "itens": [
     {
@@ -118,17 +118,6 @@
       ]
     },
     {
-      "titulo": "Nova 381 realiza serviços de manutenção em trechos da BR-381 entre Caeté e Valadares - drd.com.br",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGl3cExvT09WNXVWOHk1cElUWlJoMTljQnVBRl9FejhncGFZZDBnZ3Nodmt3NER6MTg3UWNJUGdXX1E3NFduRGJpQjFfWU5BZW1RWGxsZGVZYWM5aGVucmZLS3BodnFiZlZEYnk0eGxwYlFvNnlxdkNyRHdBVmd3U3dYZmRiaFFSQWRhZ0k3NGpLVkdXMW0wUURnNk5fbnl5eFkzb1c2SQ?oc=5",
-      "fonte": "drd.com.br",
-      "publicado_em": "2026-12-11T16:53:10-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Operação bate-choco remove mais de 400 toneladas de materiais durante limpeza de encosta na BR-277 - Folha do Litoral",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcndzeWlNSk1CYlBJMEY2cm1VQTJ3Y1dQM1ZSSXE1bVljLXhCWG9fUV85MERGMDJveUtZdktCSUlUSWFON1dMTUdlMXluYmIyVGZ2Z1R6TEdjU3pmSlhZMV90Y0RTWU1wVUJtZm5rd2ZKQVZCSU1rcWhnVVQ2MFAzU3NpSTlra19qNUptckFwTGJfcUo2Z1BJX0lfcVBYODlvNk9LWjBLM3p2UkdJZTZ1dUF4VjlZN1MzalhGb2g0bTRtRDV6Q3hHVjE5cVpaemJkT0ZsNjhvZ1doQk9hMWVtZURR?oc=5",
       "fonte": "Folha do Litoral",
@@ -195,17 +184,6 @@
       ]
     },
     {
-      "titulo": "Área de descanso para caminhoneiros entra em nova fase de obras na BR-381 - O Popular JM",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUNiMXRsMVBZZ3ViVDB2MU9yMkdVeGg1b1J0UXNoNlIwV2xMX0p6Y1pXWE9obFVQWEJIemU3SGlQOTNOUVp6dDgwQ2RvUVJpTzY5dDVnNnN4T1Y0ek9SVG1hbEw1Y2lYM0NNUmpjM3RBVk9XRFJTNnNnVTVZb2EtRDVZUUxuLTJJLUZyZ0xXTDNHNWk0ZFpjNjJKWllDNUszY3c?oc=5",
-      "fonte": "O Popular JM",
-      "publicado_em": "2026-12-11T14:39:36-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Remoção de caminhão causa bloqueio da BR-277, em direção a Curitiba - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMjJuWHNkb2NUZDRjNTNGSGZuVTgzMzdKaE9xQmhTdmpUcUNIUHNhdmYxaHBWSkMzMllYeVIzbWJZZV9OamdRYzJFRjFvX1BWSWRGRlYtenloSndNR0x6Y0NJbGFzZkloZkJPdnNVMlFZTzFlQVFzT0I2Y3RPNG00bDVqMENMNXBPVEZZMG82d3IxbHdZdlF0azhfSVVLY3RaU3preGRB?oc=5",
       "fonte": "CBN Curitiba",
@@ -247,6 +225,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Joias e pedras preciosas são apreendidas na BR-153 e podem valer mais de R$ 1 milhão, diz PM - G1",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWGZEd3Uxb0FGZkY2M3NzTXNqYnFyQV84RFdsWmVSUFYydjgtTEptRFVNcU1MM19YVE1OeE9lc2pCN3dXR3NGUFNNdUpPMFJ2cEtLemQxMi1SM1FiQUVaOHhSQlU0X3JxTnJmdmVIbThBLW1xX1k5bHdIRUw2cHJoZHBCWXZJNVpPSmZGOHluZTNSX3VVZF9WakdIV1lSNVlPNEZkeHA3TFI4cUlaNWFIVnlLXzk2SndGei1PYjRuZF9TYzdOZS1sSTBYQzRRcFZHMjNUR0w4eTFUbnFGZVN4U3JfNNIB8gFBVV95cUxPNjg3aEhmUkc0MF84RTVhMVBneENxOWVfTmpVMmJiclk4cDh1ekRFQ2FOemgyMngxb0pZcXk5Tk5SMkx3Vll2Tkk3b3Q5alJYODI4ekJtcU00bUJjWS1zVHBwekI2WnAxLWtCejJobngzVG9pRkhXbkYtOWlKMVJ5RXAya3BZOFpPZHNDcllfUk1JQXFZb2dWWVQtMGlFRUhjaWhwbklCWDZJcm9pQWtxYmNtV0FiWWhTYWhfUGVFNnRweW95a3lyMkhLWjZOTHRjcTFTak5OY3NpbXlsd1FyLUVWNTEteTFob0Y1NjBael9Mdw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-11T12:31:06-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -305,17 +294,6 @@
       ]
     },
     {
-      "titulo": "Motorista de aplicativo é preso transportando 13 kg de drogas na BR-381 - Estado de Minas",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUxXYVN6WjNnbEpLOXlZak9KVE93SUR1UmRRVzRoWHgwY2tvX1lXNWc3d0VfLUtPMm9pZms5dGxkUzJBQ1ZMMUU0c011ajRSTXBwVDZBQ1pVWVFDNjI3QW5qcnNkUW1pXy1lZU1DbGEwRU5lYVFzc1NBMjNOXzVLZDd1UFBpSTZGUUVhT0dRenFNeG9vMDZ3U2thRzhxdHJaTWpwb0RzUmxkR3oydm9DWHhfZ1dybXVoMTg5X2Z30gHDAUFVX3lxTFA0NFZLaW1IdDhfbTJIaXhYWlYwT0wwZFpGODRWRjM1dlF4Z3BkU1dSSWFRSGVlaHNXeGZ6cVZUQUtWQVY3QUJmSU9ySXZWNWN1bGI5eGJvLXY0dmkzUUlxR25YQVI2YUJRMzIzWnV6aUU1M3RKWXEtMUdwSTJxVm5SY0RIcGp0R3lCU2RGc3pWbHQ5aHlXMVBSal8yZzdGWkVTLW1aSzc5Xy1BUWlsZDNqQ2RUWFVYaWhNMG03Wk8tM3ZRaw?oc=5",
-      "fonte": "Estado de Minas",
-      "publicado_em": "2026-12-11T10:38:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Colisão entre carro e moto deixa duas pessoas gravemente feridas na BR-369, em Londrina - Rádio Paiquerê FM 98.9",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbzAyXzJYY2Z3OUppYjhqYTNFUk1xX3dScmNJalg5TGs0c3g4WGl2MTNvTXJDd0FXSlNFYjY1NURvck5oaGRReEFpbEFvOTk1QzVvMnhzbHFxRGtfbEc2UjRFNHlaQXJ1M3g4cXRfNzc4SC15amhaTkgtY1JUZTRmN0g3Y3poTTk1a0dTeU9YMEJjUVQxTURrZ1BkNTBnODlyQ0NBbFNiaXdPUlBXWDh0SDMybw?oc=5",
       "fonte": "Rádio Paiquerê FM 98.9",
@@ -357,17 +335,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-290"
-      ]
-    },
-    {
-      "titulo": "Rodoanel e BR-381: obras que precisam caminhar juntas - Jornal A Notícia",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObXphWmp1czNsbkphSXBSLUs1bThFZE1JZnJ3YXd1cHZrNm5RZHJjRUdZaUlXdTJueXZ4T29tci1zYTAtT3p4V01MTzU0WWxVcVV0cndQZVRGOG9GUDJEVy12YjhHWmV5UUdCbTFwMlVwaGE5VUI4SzcxLUF6U2F2SlplY1V6RlBrZmRtMG8wSWNTcDI4R0Y1Zg?oc=5",
-      "fonte": "Jornal A Notícia",
-      "publicado_em": "2026-12-11T10:10:40-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -526,17 +493,6 @@
       ]
     },
     {
-      "titulo": "Tragédia: casal morre em acidente com três carretas e carro na BR-101 - Alagoas 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZkx0blA0ZlJUemJ0SC04MnZSZzRyTTNsbTM5RjFJVVNQUlJ1LVFCQ0cxbGozcGdZNXdabzdfZnR2RC1teFVPaVVMMEtYenVoRU9GdDM0RDFaSGNPdmU1ekhUaDEtY3AzZTdUaUxmdldxUk1mRWlUZlRDbVhuc01xZzIwcERRZDgzYUg2R3BKSTZCbC1pcWtTMlZvM296V2VjNUJNY2hEUmlWYUdIMWdZVtIBtgFBVV95cUxPd0tmV3V4U2pta25yUlFSNHQxSHZJVlU4T1Jmdnh5ZEF0aF9yTEFVYVNBVEVTa1RiZGpFZHZRUTFPeGlHM1A1U3hFLUEwbGlpLTVVQWVCSGUwZHhTWGo1MXhfa2xQZk5nNHZJcVZtX1VFM0ZIUXIxb18zaDU5QjZoNkFBUm1hVmxTWE5VbmtmWnIxanBQcHpvdFllcXpSLWVrcjN5S0dNNnVaNnR3TGpnVUlaaEtBUQ?oc=5",
-      "fonte": "Alagoas 24 Horas",
-      "publicado_em": "2026-12-11T05:29:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
       "titulo": "Criança de 12 anos é ejetada de caminhão e fica gravemente ferida em acidente na BR-153 - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNjJfOFpFc2NubjF5dERYRHhNV1hzeGxudlhmc1FpNUpkU0lzSFJXMHJ1VXVBOV9iU0RSQUw4S3pDTGNDUVFLeTJfRl9IYkd0ajh3UjJRc2pMdUplZkVXTmc0dF9ySHZLU3A1Rml5eFlUR19TTFhreDFOUDdGSmNkeGNFMHh3NnZ0ZnEtRmFoTTBMdTNsSlNhQmNyYklseUx4Zm1PWmZ2WmhONVpzTXBwOHdwSFh1OTY2LTlCT2V3RmtmT3R2VXhGS2t3?oc=5",
       "fonte": "Marechal News",
@@ -600,28 +556,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Corpo carbonizado em acidente entre carro e ônibus na BR-153 ainda não foi identificado - G1",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbjhIRy0tWU9NNDFHS3JnUkZycUJYaVVFTWVsSm5yWXpGNkl4QTVjZi1xeUt0dDE3aXVaQzR1d3kzVDJoV1p3SGpjZGtPVmlYZlZfUlNKeE4zNC1UcFV6V3QyZEVCZDVFSmdKdTd3eFpsWEw5dGxtMWxLZlZnWU5IUU9odDRvWG9kUDJBZ3pkbGtPcVp5QlNjMm0zNWs4V19DTmdRVy1TZldIejRoRHRrclhadGJiV3VqRkZRRWJPOEFLZl9wTVNzREVqUFI3RU9nUXpKRFpiQkxfR0dVMTBDWFFNYS1QdTNTbmtVcVUwYThCVWg4MjZV0gGGAkFVX3lxTE9WZVRCMmd6SEJ6RWhMZDZLREJCUC1uclVRelRfVVVwckNHT3A0VG9kd3FBdTg3SjRVYmhZOFcxRVI3MG1OWWZoVFlKbllFdzNqcVNkU2FhNGpxOUs2RWlfZ2Jad1I0OXZBaDhHbGtxTFJmY3o3cjJoNmo0SVZDc0ZyWlp6TEpNeW94TzVfT3lvcDFGTThiZWV1TURSU1dVRnY4T1BpdEEyOG92Q2pwdnFPekZ3dmotT3ZUSXNRdXJEanpRbXZYeVpuRTd4cDlWNVRwWTFfbXFueHhadXliSFI5MUZkdFRpMEVOTEhCNEhrVW5kNkdqZmlQcmFYUnM4MkNpalhOT0E?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-10T21:14:07-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Com apenas cinco pessoas, fábrica aos pés da Serra do Mar no Paraná equipa montanhistas de todo o Brasil - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdzB0eEFUZ3I0bW1xQmNuMEVLYW1lZGg4UDFxb3czMFVWblc5WFZXTXZhX2hLSFNRYWdwRm5vYXhGc1dHOGZHYy1PWlFmam9FamRFVHk0V0FTaXJOZjNvU3ZOMGpESFYxTUVqNkpFZ1R0WllUejJjbEd5V1FOY0k2M3VGY0FqYTdNbVRuelVxbVpZRG1BRUhxbHRWeHBTRWFqVEJxZWVMNmtoQmxPQktLVGlkTm5uN2k3MEppRnVub2NxTW5JaXpXVFJQTGZhbklROGVhajZ30gHbAUFVX3lxTE1XUVBtMjR6UVZtOTRhUzBPamkxZWF6X3Vfak5RUVI3X1VqZjJ0Z21VRlQtTzJOdjFiTGVrR3pxd3dZV3p0V0ZtOXJqeS03Q1pvRl9LZlp6MHc0Wm4zQkNNa2k1QWJQNEJBYjMwNEFxVEo1aTMzN05uVWF5Mjg3bmMxblp2S3RUZWpEb2RPNi1aVWQtWkNVUmdOLTQ4N051bXh5YkhUcmdHRGZQSTQwdTBOWm1DNGU5aUxwWGU5VjEwNW90ZDQ0SHJBNjd6TVRUS0JQakFJU1didFVJaw?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-10T21:00:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
