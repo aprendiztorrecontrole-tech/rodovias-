@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-12T03:46:47.557613-03:00",
+  "atualizado_em": "2026-12-12T04:20:14.923711-03:00",
   "estatisticas": {
-    "critico": 10,
+    "critico": 11,
     "alto": 20,
-    "medio": 8,
-    "baixo": 23
+    "medio": 7,
+    "baixo": 22
   },
   "itens": [
     {
@@ -41,6 +41,17 @@
       ]
     },
     {
+      "titulo": "Incêndio destrói carro na PR-151 em Piraí do Sul; motorista fugiu - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWEpMYldNQUMtMllJU0h6MjNhdG9meWNUM1d3Ml9KS2Q1TWF3ZDJabG5ldnpYbnc0NXRyYkVienpGamM2bi1xemkzajJsMWFGb0o5NnZZZkh0bHRuOGFSVWZmM3hWTUdtNkNJeW9zajlyZVI0ZWJscnA0dkNmVU9YbkpzNGU1T0prN1oyNFlTYVVkVmhQZVdXSUVqOFlpRlY4V0dnTjFoZ9IBrwFBVV95cUxPYi1IQWhCa21uUDRsMmVTT0JGR2dndVhBR091X3hQa1NTQWlIc1Y3WG1GY05EQmpwZHNVaW1uV2VNSUFkdUdKM2lnN2tqdktvdmo3T2lGalpjdDltaHpDcFhfcW9yME9nbE4ybHZxbzVGT1VtT1VwbEhhbkFIUGIzTVJwaFMzaURMclBRZGxNbWxlSEw1T1Z3Y1ZqMEZHTjBqOTVSSVBDNG42ZzJnX1hN?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-11T21:18:16-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Operação retira 420 toneladas de rochas da BR-277 na Serra do Mar - Tribuna do Interior",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQUpqZGdMTDZjRUF0RTd3QlNXSzhBaExGMTZzTmZiYXZHYzlhYmR4QWJrQjNMSC0yZ2pzSWpxN1lKRTQ4a0JSNTVDWmRGUFlBU3hjaFdTU2pjeWotU1NaZEMwdUN6X2Q2Y3lBV2FhUHExSWRtc0oxTmtxd3djSTBrTHM1b08xVndmNWE3TEo4SWZJUnU1dVdQQzd2YTFEWVJkYlZpVHg4QzhDcE43R0xiRXZMdW5sd2VmcC1SVGZwUzFGOEdadkpHNWlTb05hc1luajNvQmNyWGNQUQ?oc=5",
       "fonte": "Tribuna do Interior",
@@ -71,17 +82,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carro pega fogo na PR-151 em Piraí do Sul e motorista deixa o local - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWjc1M2NmYTR2ZmZWTGtTaU1zamFhTy04dTJzQ0VGN0x3Z2h2Sy0tVDUxbThaRHZOTnJYekY4X0JCU251UDdQZHUtSVJuV0I4ZW9pZkZZbzBhU1VtNlR6Y1F4VjJOeFc5Q1NBNUxXWDZTOE9TQ1U2UzBJN2lkX0ljRVJPTDJ1VlE5RElEZGpTSUwzeUtIT3dNQw?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-11T19:11:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
@@ -283,17 +283,6 @@
       ]
     },
     {
-      "titulo": "Área de descanso para caminhoneiros entra em nova fase de obras na BR-381 - O Popular JM",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUNiMXRsMVBZZ3ViVDB2MU9yMkdVeGg1b1J0UXNoNlIwV2xMX0p6Y1pXWE9obFVQWEJIemU3SGlQOTNOUVp6dDgwQ2RvUVJpTzY5dDVnNnN4T1Y0ek9SVG1hbEw1Y2lYM0NNUmpjM3RBVk9XRFJTNnNnVTVZb2EtRDVZUUxuLTJJLUZyZ0xXTDNHNWk0ZFpjNjJKWllDNUszY3c?oc=5",
-      "fonte": "O Popular JM",
-      "publicado_em": "2026-12-11T14:39:36-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Remoção de caminhão causa bloqueio da BR-277, em direção a Curitiba - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMjJuWHNkb2NUZDRjNTNGSGZuVTgzMzdKaE9xQmhTdmpUcUNIUHNhdmYxaHBWSkMzMllYeVIzbWJZZV9OamdRYzJFRjFvX1BWSWRGRlYtenloSndNR0x6Y0NJbGFzZkloZkJPdnNVMlFZTzFlQVFzT0I2Y3RPNG00bDVqMENMNXBPVEZZMG82d3IxbHdZdlF0azhfSVVLY3RaU3preGRB?oc=5",
       "fonte": "CBN Curitiba",
@@ -437,17 +426,6 @@
       ]
     },
     {
-      "titulo": "Motorista morre carbonizado após se envolver em acidente de trânsito na BR-153 - G1",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWm1tM3l3V3ZDWjB0TmN6R1dVMWQ3dEJLUmw3U3NlSnJpUjFlODVqUzE3eWJzREFrQXdZNEVnR0V5clJ2Y3dSbFZ0UHFYWWhIUHdDVUlfd0ZzaTdXa01SZ3A0cGtJcHVRblFzOVlOU3I4all2MjVHTHVPazJJMllqYjhFWXo3dU9jQl9zU2VaNVhmcW9QSVlKVmw1LWpycmlnSnYxbEZsV19iOVBfU0pwZ0Vvc085ak44VlVwcUVOdktRY1MwVkpqNFBteFRON21FSzJHNmo1MVFrRDlDbk5UMllUNWpkMGN4Um5STlZEZXctTVZ0dEF2OWFYU1RfZ9IB_gFBVV95cUxQWm1tM3l3V3ZDWjB0TmN6R1dVMWQ3dEJLUmw3U3NlSnJpUjFlODVqUzE3eWJzREFrQXdZNEVnR0V5clJ2Y3dSbFZ0UHFYWWhIUHdDVUlfd0ZzaTdXa01SZ3A0cGtJcHVRblFzOVlOU3I4all2MjVHTHVPazJJMllqYjhFWXo3dU9jQl9zU2VaNVhmcW9QSVlKVmw1LWpycmlnSnYxbEZsV19iOVBfU0pwZ0Vvc085ak44VlVwcUVOdktRY1MwVkpqNFBteFRON21FSzJHNmo1MVFrRDlDbk5UMllUNWpkMGN4Um5STlZEZXctTVZ0dEF2OWFYU1RfZw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-11T10:13:32-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Motorista morre em colisão frontal na BR-290 em Cachoeira do Sul - Agora RS",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSi1BNVU2cUFybVR4clNKdFhGeUVJUW9OR19qdDhkS25Db1FWcGhLdDA5ZWVaVkFlSmNxTERLcVNEVUF2OHZTbUdCd0Nrc1lMRkJDbjBPSWw1VnpyaVRaTnB6dHJRcXRkTFJLdlJpWDNCYmFWQzZ4V1N1MW0xUVJxVklobw?oc=5",
       "fonte": "Agora RS",
@@ -512,6 +490,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Motorista morre carbonizado após colisão entre Fiat Strada e caminhão na Br-153 no município de Mallet - nossagente.info",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZnN6QWFqcjI2bkxxSmZlM2thcnFZNlV0UUoydm40b1hTZ3RxcE9ST0F2OWhUVVV2UnNwSzA0ZHRqUVFIWHRPOHJ6aGQtTmR5NUVsQTJ4aHpPLU1OVzRySGFnQWNiRVdUdUgwa2ZJblJmalBHeFNXeWZiYWpya2s0SFN6aW5vMUREeFN1bXk5SnZfXzkxV0N1ZkhodkwwT05Wc3E1R2ZYWHJ5QURqM09iM0JxazVlWGpWNUN4azdNYmc3NG5oNXdPeENyQUg?oc=5",
+      "fonte": "nossagente.info",
+      "publicado_em": "2026-12-11T09:01:14-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
