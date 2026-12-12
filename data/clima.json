@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-12T07:22:42.318669-03:00",
+  "atualizado_em": "2026-12-12T07:25:56.710156-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -272,24 +272,6 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Conchal",
-      "uf": "SP",
-      "temp": 22.9,
-      "sensacao": 26.4,
-      "umidade": 92,
-      "chuva_mm": 0.0,
-      "vento_kmh": 7.8,
-      "codigo": 2,
-      "condicao": "Parcialmente nublado",
-      "icone": "⛅",
-      "max": 29.4,
-      "min": 19.7,
-      "prob_chuva": 95,
-      "chuva_prevista_mm": 8.5,
-      "vento_max": 22.7,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Cubatão",
       "uf": "SP",
       "temp": 24.1,
@@ -378,6 +360,24 @@
       "chuva_prevista_mm": 12.4,
       "vento_max": 13.9,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
+      "cidade": "Itajaí",
+      "uf": "SC",
+      "temp": 19.8,
+      "sensacao": 21.7,
+      "umidade": 86,
+      "chuva_mm": 0.0,
+      "vento_kmh": 5.0,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 25.1,
+      "min": 19.3,
+      "prob_chuva": 59,
+      "chuva_prevista_mm": 0.2,
+      "vento_max": 12.2,
+      "alerta": null
     },
     {
       "cidade": "Betim",

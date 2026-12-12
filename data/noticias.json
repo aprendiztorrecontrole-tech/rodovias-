@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-12T07:22:04.829287-03:00",
+  "atualizado_em": "2026-12-12T07:25:17.374621-03:00",
   "estatisticas": {
-    "critico": 10,
-    "alto": 16,
+    "critico": 11,
+    "alto": 18,
     "medio": 8,
-    "baixo": 24
+    "baixo": 22
   },
   "itens": [
     {
@@ -49,17 +49,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Ultrapassagens proibidas levam à abordagem e apreensão de mercadorias na BR-369 - CGN",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkVKN0tjWHFVRWFUaTRSX0FTSjVXbm1Cd0ZpVWhoN2ZVM2FYa3loVTA5VEZOTGoyOERvTXpaRzNRTUhwMzVSUTRoREJYNHQwcjRTbDh1cHNDdm9nTW9WeXhkOTU1SlFzcV9VdldkOTFxeDNuWkpBc25nYi1sSnFCcGZYSnNaRzFNMjJ6Q2hOS3VOTi1DOTBSV3pzRmhfcEs5T084aEVWN0RPXzFXTUlRb1FHT3A?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-12T05:53:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
       ]
     },
     {
@@ -225,6 +214,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Acidente provoca fila na BR-101 e bloqueia faixa no Morro dos Cavalos - Portal Engeplus",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQUNobGNaTm53MGVONWRibUg3VWw5c0tOcmVWOVRZV3I3czJCN18tb2FHN0NZekgwOFpVcDVtbUFoblZROHJxejkxM3NYM3hUaURGSEtyLXFqa3JDRGREcFZmUzFVb2tVZ1hNWVNyWjFLOF9WN2RUVE9vdUk2TF9HUXFDeDBnSXR4dDcxX3lUNU1Oc0ZxZWFCYklYRlJYbG9LSXV3?oc=5",
+      "fonte": "Portal Engeplus",
+      "publicado_em": "2026-12-11T18:00:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
@@ -448,17 +448,6 @@
       ]
     },
     {
-      "titulo": "PRF apreende cerca de 100 medicamentos e anabolizantes escondidos em aparelhos na BR-277 - SOT",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVN4cDZvVENQSVNpdk53OURMdHdiVmt1a0VSMVlKS3J0d2FJNWpMRUpnV2F4dGJEWk0xallHZUVNQ0FTNUNlZTBPbWlpczZSSGNLY3dtLUQ0bEJ2N2RUd0IwTlJyRlVPRzJkSGJFaVRNclQ4ZVlSSmZNMG45VDdkYlFCYXZjcHdscGk3cThqR3ZNTW5LZmI4Z0l4Rk1oVTRQTVdvRVdoSEN6R3VYWjZMVmVHZUEzUU45WXhURHN3?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-11T11:23:50-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "BR-116 terá bloqueio em Canoas neste domingo para simulado de emergência - Berlinda News",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVWtPTkFOZXdNeHBtWmxkeWl3c3dMbXE3Y1VyMXVubGQ5OVN3ZlItck53bFkwVHBieUFnRi1HMFJZM3JyRGZwZ1FHQ1BGd3FXbDQ2b2Nad056elpLTENSeWhrTnByeE9WcEFEcHVNNXY5MUVNX1VqMWVabFZCQVV4d0kwaDdmVHR3XzBnODhFSW03dGhVVHBSbk5UMlRHemZ1Tl9PRg?oc=5",
       "fonte": "Berlinda News",
@@ -514,6 +503,17 @@
       ]
     },
     {
+      "titulo": "Motorista morre em colisão frontal na BR-290 em Cachoeira do Sul - Agora RS",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSi1BNVU2cUFybVR4clNKdFhGeUVJUW9OR19qdDhkS25Db1FWcGhLdDA5ZWVaVkFlSmNxTERLcVNEVUF2OHZTbUdCd0Nrc1lMRkJDbjBPSWw1VnpyaVRaTnB6dHJRcXRkTFJLdlJpWDNCYmFWQzZ4V1N1MW0xUVJxVklobw?oc=5",
+      "fonte": "Agora RS",
+      "publicado_em": "2026-12-11T10:11:53-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-290"
+      ]
+    },
+    {
       "titulo": "Rodoanel e BR-381: obras que precisam caminhar juntas - Jornal A Notícia",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObXphWmp1czNsbkphSXBSLUs1bThFZE1JZnJ3YXd1cHZrNm5RZHJjRUdZaUlXdTJueXZ4T29tci1zYTAtT3p4V01MTzU0WWxVcVV0cndQZVRGOG9GUDJEVy12YjhHWmV5UUdCbTFwMlVwaGE5VUI4SzcxLUF6U2F2SlplY1V6RlBrZmRtMG8wSWNTcDI4R0Y1Zg?oc=5",
       "fonte": "Jornal A Notícia",
@@ -522,17 +522,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Gerente de lojas de 39 anos é identificada como vítima de acidente que matou casal na BR-277, em Curitiba - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMmt5LS12UDh3bTNHR2RBZERLYXZPZmwwNHRZVnQzUkJpeXB2UmtYQnZDTXpjWWs1bkJGQjZ4TldwS3lQeXlQb1JzZTlfYVpialoyb0lHRzNMVVdKWnNid1p4QnktWEh4UVlRU3B2bW91d1h2azRqclZINFctR3B6Y0htOGxCbm0waTY4NnptN1o3ZlNINUhrRlZtOExZcFNoZ1hlVWhjdkRuSUJOYWN1YVh6SFJhZ0NSUjhpU0RNVGIyOFdjQ0ljeg?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-11T10:09:55-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -545,6 +534,17 @@
       "eixos": [
         "BR-153",
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Gerente de loja é uma das vítimas de grave acidente com carro em chamas na BR-277 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXNkX1dMQkJKbVBUYm0zeXNjUUtwMnlmZDhRUFdWV2xSZkM5QXFYUUptT3NXT1c4NzZGaHJ2R2lnRUs4VjYxY1dTNnlBZFllVW5veEVNb2QyWlg0ZDltQlppNlFyLVJNVUdTb1BKMG9xRktucXJYeERiTmtIbmpfOXp6QTNzeVJpR1NrbmJ6cC1jYl9yVnVnUlRqdk44SnJVTFdhcWw5ZHNCbklXWU9GU3FsTEh0ODJ50gG-AUFVX3lxTE1UUkFTZjQxcGlUYTlKcmRrb1RwcldlelZTaUpGSDU0aDdMTTJyUmhaa1NleXJxUW02eGFHYXgtTzZNbFc0UU90VHBBSlpzcTE0WjZsQUd5OVFnUmhoVkhhWi1xbHBvTEJpYjBocnZyeGNxdzFNQVBGWkpNZExCaTdfU05KcFdXTFBVUWxJN3pTSWRhZVRjUlJMT3kxSU05MVpmV2tsYV9MSFoxNU84TXk5SXJkd0ItdjZtc3NFRVE?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-11T09:49:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -571,7 +571,7 @@
     },
     {
       "titulo": "Colisão entre três carretas e um carro deixa dois mortos e dois feridos na BR-101, em Pilar - G1",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRUt1ODBOamM2R2pMMGd0VkVpRXhJNlVkb0tIVHZrV1hDcXFBVl84WjZ1TVdTb2Z1M1lSQ3FLVXpTT0p3ZmUxMlF3Ri1ubGJCZE9vWjREdjdtWEhWS3lJM1QwTXZpOXc2LUtTcmZXaHk0elo0TDg5Q2RNcEZoUnRvcmgwTGRyRnpDZW9jZlRhQUxTS3JUUUZTak1heHlNM3h0em8xWk5kdUVQX1Fabk1jUERENDNFdnR4MDhGdTJJNVFfTWJ1OWdDUnNsczI4NVU3dmk1bTJSV0NaZFMxajd1btIB7wFBVV95cUxQdnZPZ2N5WGZRZ3VsX2xQUjBUS3lzRXFnR1NrTHRjMzQ2QmVqa3hrR21jdXg5Vl9fMVcwdGxGY1ctY0x5NWx0Nk1JZmlOV2xIY1cyTkdJZEFwSFpkNXRmYmRYM0pydGtaUndPY193VG5VTzYwSTFvMU5YaGxaN21DNkFJZ05MRHZVS1JWTmU2eDhLQjRyQnBVajBsVWpfaEpiMHlfR3JwS1BmRWlTVlhxdDItQ1h5YXZfT2R1VnRxaG5zV2RYeXlzYURydUNsNG9iRm5uR1dreHg1NEZwaXZTMDk5MHNncDYwTlhOVF82bw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdnZPZ2N5WGZRZ3VsX2xQUjBUS3lzRXFnR1NrTHRjMzQ2QmVqa3hrR21jdXg5Vl9fMVcwdGxGY1ctY0x5NWx0Nk1JZmlOV2xIY1cyTkdJZEFwSFpkNXRmYmRYM0pydGtaUndPY193VG5VTzYwSTFvMU5YaGxaN21DNkFJZ05MRHZVS1JWTmU2eDhLQjRyQnBVajBsVWpfaEpiMHlfR3JwS1BmRWlTVlhxdDItQ1h5YXZfT2R1VnRxaG5zV2RYeXlzYURydUNsNG9iRm5uR1dreHg1NEZwaXZTMDk5MHNncDYwTlhOVF82b9IB7wFBVV95cUxQdnZPZ2N5WGZRZ3VsX2xQUjBUS3lzRXFnR1NrTHRjMzQ2QmVqa3hrR21jdXg5Vl9fMVcwdGxGY1ctY0x5NWx0Nk1JZmlOV2xIY1cyTkdJZEFwSFpkNXRmYmRYM0pydGtaUndPY193VG5VTzYwSTFvMU5YaGxaN21DNkFJZ05MRHZVS1JWTmU2eDhLQjRyQnBVajBsVWpfaEpiMHlfR3JwS1BmRWlTVlhxdDItQ1h5YXZfT2R1VnRxaG5zV2RYeXlzYURydUNsNG9iRm5uR1dreHg1NEZwaXZTMDk5MHNncDYwTlhOVF82bw?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-11T08:49:43-03:00",
       "resumo": "",
@@ -622,6 +622,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Mulher morta em grave acidente na BR-277 é identificada - Massa.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JXzZxLU56MTEwUWZWRE1DQnVMVHJDendTbEFZVXY3X2VxVzZ5WmNDNE5OY2IwaGhtbG1UdXZFdVJQT2hkRURtZWs0d2c5aFJiOXJabDBmRk9Fc3g1VDlpTGVCN1RxbmI0RlE?oc=5",
+      "fonte": "Massa.com.br",
+      "publicado_em": "2026-12-11T08:04:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
