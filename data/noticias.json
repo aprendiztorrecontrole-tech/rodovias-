@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-12T14:52:34.093245-03:00",
+  "atualizado_em": "2026-12-12T15:08:16.108241-03:00",
   "estatisticas": {
     "critico": 9,
     "alto": 9,
     "medio": 5,
-    "baixo": 27
+    "baixo": 26
   },
   "itens": [
     {
@@ -14,6 +14,17 @@
       "publicado_em": "2026-12-12T14:39:24-03:00",
       "resumo": "",
       "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "PRF recupera carro furtado na BR-116, em Curitiba - Portal Cantagalo",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGYyc09hQkVHVlR2SmhHdmJLcEVFZ0xFZUQxMjEwZUpFUjQ4cGNqa0F5dXVCbDlZd21naENxdnpJSnlPeGx0c1JxSnZ1S25tZ1B2NFBPV01WUUhLN3JZa2FqTEY1RnFvd3dvdkhZd3U1VkU5T1lpS2ZPRVRqYkRyQUh6QXBJc1hGNDI4V2t4b1g?oc=5",
+      "fonte": "Portal Cantagalo",
+      "publicado_em": "2026-12-12T14:38:19-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-116"
       ]
@@ -470,17 +481,6 @@
       ]
     },
     {
-      "titulo": "Motorista de aplicativo é preso com 13 kg de drogas na BR-381, em MG - Últimas Notícias",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUDlVcE5MR3ZROXFVT3UteWVKVWZGVmFfN2JTT01ZY2ZRbjBfQk1xaHdPa0hDZDhKcTlVWHBNUHdGV0c3T25vemZFOTVVSlRwX0R6UXNTeF8tQXlBbzdfeHhoVWN6RU1hVDNKN3dsTXNFa0lRUmxrTktGaC1ybk1FSFM3R3JiLW9LVjdSd0ZIemVCWVQ3T3hmVTBINUN5eHhMY0V5dFE1SjVNMTg?oc=5",
-      "fonte": "Últimas Notícias",
-      "publicado_em": "2026-12-11T16:34:48-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Rodovia presidente Dutra registra pontos de congestionamento nos dois sentidos nesta sexta (11) - Costa Norte",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZUJNQ2NQc2Y0d1lCN0dMQjFueVFYa3phS2JiWld0WUFpN180TEtvSEFSSWtCb2g3TDlyOVVEYW56NWs5eDNZV3I3OENDOUNMaUVBd2Z6SG8xcXdjazF5NWpMa215aF9GNTkzYzFLZHFJcEJxTXRsVW5YNlNYNmVXUllyQnJrSVZPdkdobTkyQnl4NGR4WjlSYnl3NUo1YVNyVzFpajBmaVk1enhNUXBTX1Btbi1nMnQwLWEwTnlyTkJIRDU5c1BwYnhDY21JemJRcGFENWtOT0g3QWsyZHc40gHkAUFVX3lxTE52LWMydVNRRUZ1dFlYZW5TbEF0SV84eUJqZjEwclBBaERNV19DR3N2WUxYS2d0VE1DXzVMR1h0T2tpSURHbnItUENvY0cwV1BoU3U2VF9XR3FVcGRfZDJsMFFqTnlIV2l6NDV3ZDVHQWRERUhTeGhlODRSN2p4MmI4UmNpUFdfWjkxR3c1b25XMmFXNTNSdWdMRVBvOGV6MWs3eGJFR1BDcDl6WnpUMFJ6a2NYdmlCb0lRdURwN2pnem1kUEU0d2RwQXpoeWNfMGZOZ3dnNTFzZW5yTFpzU25nY3lhbg?oc=5",
       "fonte": "Costa Norte",
@@ -514,14 +514,14 @@
       ]
     },
     {
-      "titulo": "PRF apreende drogas em carro na BR-381 que seriam levadas para Valadares - drd.com.br",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFV5LXY3NDZHWlNKSHJjVjZON3h5cFJYYlhLb09Yc2gtSl9KazZWQzRSWWEwQkJGNG1pSk9QX2hvdVhRbWMyS1d0Z2RhaFBMYmxod25FTm5PTkxEc3N4ZHo4dzQ0UDRKT1JYcEFESzY3amRkOTBuM1Z0YmxPWldlQnRDN2dEY2dnUzhkdmEyM000dkdma1d3?oc=5",
-      "fonte": "drd.com.br",
-      "publicado_em": "2026-12-11T15:51:01-03:00",
+      "titulo": "BR-116 em Canoas terá bloqueio total por 4h no domingo - Jornal do Comércio",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS2NDaGprSHprVjNZZGZTNWdKVzI3UUNUZjVyOHk5TUlsbzFiZ1VONlJsdnpnU0YyODdyY3BPbjViTl9NbUlkN1RDWWFKU2FveTQ3cnRNaU5YR183Zzlvc2NkM0tIbndrNXVoRm84RkpERnc4V0RlSFlzUjhlWmkyRTI5bHgyWHpwVmo1amFicnd3Nm1veG8xSWVtN0VBYWttanNnR09LM0lmZlBZcDN1eUFQQ3Y4Rko1TTNuNTBTdEs?oc=5",
+      "fonte": "Jornal do Comércio",
+      "publicado_em": "2026-12-11T16:02:09-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "alto",
       "eixos": [
-        "BR-381"
+        "BR-116"
       ]
     },
     {
@@ -544,17 +544,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Jovem é atropelada na BR-116 após descer do carro para ajudar vítimas de acidente - R7",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObmdOVElIRkRSZDFaOElkSUFUMDRtdEJJZldTVE5Bek9MQUpwai03U29tNXhPdjhLU0U3eWtXOC1QUERUeDA2dFREX0d3VUtkc0NxN0QyYjRKekVheW9wUjBlQmo0M25VNzV5U0lCUm83ZEsyT0xrNDFvLXRtUDB5QWp3bmRsSG4xNjR3Xzdpd3VsanVPVDQ0S1hrb1BPUHRmTU5BLTlkT09jdTEydkc4ckp3TjVteGRXV2pBZkV1ZUtBeGp2X0VzTlZNbmxQczkzdm02dXNBSGR3ZEszUHR4X2gydXU?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2026-12-11T15:06:27-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
