@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-12T15:08:16.108241-03:00",
+  "atualizado_em": "2026-12-12T15:24:07.509648-03:00",
   "estatisticas": {
-    "critico": 9,
-    "alto": 9,
-    "medio": 5,
+    "critico": 10,
+    "alto": 8,
+    "medio": 4,
     "baixo": 26
   },
   "itens": [
@@ -27,6 +27,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Funcionário da Guarda de Americana morre após bater moto contra caminhão na Rodovia dos Bandeirantes - Portal Atualidade",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOelZGd3JjTzZUYnMwdGdmMWJsbHRaS1pIV2FiNkpnalBRM2ZqNE1vM3RiN3J3eEplUG5scERJVHg4am8zRDVvM3NwWGFYQmdaRGcySmdLME1HVGFzd0FDRVZPWlRINE1qZncwZllYYjhLOERYWUpjaV9MdzBQRjdIY0ZsdGtXTHc2OEhQSFhzTVZOcnZPZlNwNFRvUlRpTnd6Ui14OWVUa3d1dDEzQzRWWncyRFF3QXFVMW5zcV9aZEFXUVRJN0tJSmNzR1pOZw?oc=5",
+      "fonte": "Portal Atualidade",
+      "publicado_em": "2026-12-12T12:45:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
@@ -481,17 +492,6 @@
       ]
     },
     {
-      "titulo": "Rodovia presidente Dutra registra pontos de congestionamento nos dois sentidos nesta sexta (11) - Costa Norte",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZUJNQ2NQc2Y0d1lCN0dMQjFueVFYa3phS2JiWld0WUFpN180TEtvSEFSSWtCb2g3TDlyOVVEYW56NWs5eDNZV3I3OENDOUNMaUVBd2Z6SG8xcXdjazF5NWpMa215aF9GNTkzYzFLZHFJcEJxTXRsVW5YNlNYNmVXUllyQnJrSVZPdkdobTkyQnl4NGR4WjlSYnl3NUo1YVNyVzFpajBmaVk1enhNUXBTX1Btbi1nMnQwLWEwTnlyTkJIRDU5c1BwYnhDY21JemJRcGFENWtOT0g3QWsyZHc40gHkAUFVX3lxTE52LWMydVNRRUZ1dFlYZW5TbEF0SV84eUJqZjEwclBBaERNV19DR3N2WUxYS2d0VE1DXzVMR1h0T2tpSURHbnItUENvY0cwV1BoU3U2VF9XR3FVcGRfZDJsMFFqTnlIV2l6NDV3ZDVHQWRERUhTeGhlODRSN2p4MmI4UmNpUFdfWjkxR3c1b25XMmFXNTNSdWdMRVBvOGV6MWs3eGJFR1BDcDl6WnpUMFJ6a2NYdmlCb0lRdURwN2pnem1kUEU0d2RwQXpoeWNfMGZOZ3dnNTFzZW5yTFpzU25nY3lhbg?oc=5",
-      "fonte": "Costa Norte",
-      "publicado_em": "2026-12-11T16:31:48-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Operação bate-choco remove mais de 400 toneladas de materiais durante limpeza de encosta na BR-277 - Folha do Litoral",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcndzeWlNSk1CYlBJMEY2cm1VQTJ3Y1dQM1ZSSXE1bVljLXhCWG9fUV85MERGMDJveUtZdktCSUlUSWFON1dMTUdlMXluYmIyVGZ2Z1R6TEdjU3pmSlhZMV90Y0RTWU1wVUJtZm5rd2ZKQVZCSU1rcWhnVVQ2MFAzU3NpSTlra19qNUptckFwTGJfcUo2Z1BJX0lfcVBYODlvNk9LWjBLM3p2UkdJZTZ1dUF4VjlZN1MzalhGb2g0bTRtRDV6Q3hHVjE5cVpaemJkT0ZsNjhvZ1doQk9hMWVtZURR?oc=5",
       "fonte": "Folha do Litoral",
@@ -511,17 +511,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "BR-116 em Canoas terá bloqueio total por 4h no domingo - Jornal do Comércio",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS2NDaGprSHprVjNZZGZTNWdKVzI3UUNUZjVyOHk5TUlsbzFiZ1VONlJsdnpnU0YyODdyY3BPbjViTl9NbUlkN1RDWWFKU2FveTQ3cnRNaU5YR183Zzlvc2NkM0tIbndrNXVoRm84RkpERnc4V0RlSFlzUjhlWmkyRTI5bHgyWHpwVmo1amFicnd3Nm1veG8xSWVtN0VBYWttanNnR09LM0lmZlBZcDN1eUFQQ3Y4Rko1TTNuNTBTdEs?oc=5",
-      "fonte": "Jornal do Comércio",
-      "publicado_em": "2026-12-11T16:02:09-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
