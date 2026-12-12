@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-12T14:48:43.075353-03:00",
+  "atualizado_em": "2026-12-12T14:53:12.423061-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -308,24 +308,6 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Jacareí",
-      "uf": "SP",
-      "temp": 24.9,
-      "sensacao": 29.1,
-      "umidade": 85,
-      "chuva_mm": 0.25,
-      "vento_kmh": 5.3,
-      "codigo": 55,
-      "condicao": "Chuvisco forte",
-      "icone": "🌧️",
-      "max": 28.8,
-      "min": 20.2,
-      "prob_chuva": 90,
-      "chuva_prevista_mm": 18.5,
-      "vento_max": 19.0,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Guararema",
       "uf": "SP",
       "temp": 25.5,
@@ -360,6 +342,24 @@
       "chuva_prevista_mm": 1.4,
       "vento_max": 26.6,
       "alerta": null
+    },
+    {
+      "cidade": "Esteio",
+      "uf": "RS",
+      "temp": 26.2,
+      "sensacao": 29.2,
+      "umidade": 68,
+      "chuva_mm": 0.0,
+      "vento_kmh": 13.8,
+      "codigo": 1,
+      "condicao": "Predominantemente limpo",
+      "icone": "🌤️",
+      "max": 26.7,
+      "min": 18.2,
+      "prob_chuva": 86,
+      "chuva_prevista_mm": 1.6,
+      "vento_max": 18.6,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Itajaí",
