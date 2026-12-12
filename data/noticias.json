@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-12T02:17:43.414127-03:00",
+  "atualizado_em": "2026-12-12T02:53:37.699463-03:00",
   "estatisticas": {
-    "critico": 11,
-    "alto": 19,
+    "critico": 10,
+    "alto": 20,
     "medio": 8,
-    "baixo": 22
+    "baixo": 23
   },
   "itens": [
     {
@@ -60,6 +60,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carro pega fogo na PR-151 em Piraí do Sul e motorista deixa o local - BNT - Boca no Trombone",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWjc1M2NmYTR2ZmZWTGtTaU1zamFhTy04dTJzQ0VGN0x3Z2h2Sy0tVDUxbThaRHZOTnJYekY4X0JCU251UDdQZHUtSVJuV0I4ZW9pZkZZbzBhU1VtNlR6Y1F4VjJOeFc5Q1NBNUxXWDZTOE9TQ1U2UzBJN2lkX0ljRVJPTDJ1VlE5RElEZGpTSUwzeUtIT3dNQw?oc=5",
+      "fonte": "BNT - Boca no Trombone",
+      "publicado_em": "2026-12-11T19:11:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -459,6 +470,17 @@
       ]
     },
     {
+      "titulo": "Gerente de lojas de 39 anos é identificada como vítima de acidente que matou casal na BR-277, em Curitiba - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMmt5LS12UDh3bTNHR2RBZERLYXZPZmwwNHRZVnQzUkJpeXB2UmtYQnZDTXpjWWs1bkJGQjZ4TldwS3lQeXlQb1JzZTlfYVpialoyb0lHRzNMVVdKWnNid1p4QnktWEh4UVlRU3B2bW91d1h2azRqclZINFctR3B6Y0htOGxCbm0waTY4NnptN1o3ZlNINUhrRlZtOExZcFNoZ1hlVWhjdkRuSUJOYWN1YVh6SFJhZ0NSUjhpU0RNVGIyOFdjQ0ljeg?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-11T10:09:55-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Obras na BR-153 e BR-369 seguem nesta sexta-feira na região de Jacarezinho - PortalJNN",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeGhVN1prdnpwdVhCN3k3OXhUcHFmc09mZVpfS3lYYVpQTUpoam0xc25rc3VFc0kzWU5XbTRFWjRiZlZQOWJaMDg4ZzNiODBrSjlnZzk5blNhZjVQQkVyT2NkTHF4bWsxWUdNeFZLNW11R1BiWlhOakFzUmhTd2Mzbl9keWl6SFFxYml3dm4zNlFvRHd4elRWNmtNM2pTc2ExM2Z4Q0EyTQ?oc=5",
       "fonte": "PortalJNN",
@@ -493,17 +515,6 @@
       ]
     },
     {
-      "titulo": "Motoristas ficam feridos após colisão frontal entre carro e caminhão carregado com pneus na BR-277 - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnpxQk1hVmxtOWNqeWs5ekRlLUhTNFI4U252THNBZjhEck84LXRSNE5wRVhvOGdJaXdZMExjUEdERk5tM1lXeTYwV1pxZXplOGIxcXVXZ3hSczR1SEhjcURWdlFja1AyTlpKX01WQ2ZNMHhPVGYxMXJUdmF1Q2N2NWNuYVU1T1hNYktvOVNmdlAyTHIyelZLVm4xNFBOeE1QMDEzeEQzbVdLcEtELUVXTVFJUFPSAboBQVVfeXFMTjJwX3U3a1REVVotS1M5bmFhNWJ2Z2wwMEtpOGNqQWdqcmZ4di1NdWdQWEJwYTNORnNxalAxejg0b05yYnlMNzAtYUotOTZ0WjFCRWpFZU9wN0JaNkxiaTBPMU84TTI2dC1wRHNaZFZyRXBDSEpGWmIteEh1YXVmV0xtMjF3YU9NcTI3eU4wR2ZDeUo2ZUprel9zQmtENjJGV2R2dGNKU09rMlltX1VycEtqNmFWT1BJZVN3?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-11T09:02:46-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-277 mobiliza aeromédico em Céu Azul - Tarobá",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOTdsbXZZV3lSWDZEcnNveVZYRmVmcFJBQkNJb19scmJ2WWwzaXAyRXNHY1phdnI2Z1lEZ09BbWVuRlBvZm9Ib3NBSmRZc2IzbTZrM29zQm5RSURoV1RfUVl6TnZkemQ4VjBZcVJnSUE3WXplMzRFVXlOOHF1VHFhaUhGUU1GQWVLbTF0bmdCdGJ2UQ?oc=5",
       "fonte": "Tarobá",
@@ -516,7 +527,7 @@
     },
     {
       "titulo": "Colisão entre três carretas e um carro deixa dois mortos e dois feridos na BR-101, em Pilar - G1",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRUt1ODBOamM2R2pMMGd0VkVpRXhJNlVkb0tIVHZrV1hDcXFBVl84WjZ1TVdTb2Z1M1lSQ3FLVXpTT0p3ZmUxMlF3Ri1ubGJCZE9vWjREdjdtWEhWS3lJM1QwTXZpOXc2LUtTcmZXaHk0elo0TDg5Q2RNcEZoUnRvcmgwTGRyRnpDZW9jZlRhQUxTS3JUUUZTak1heHlNM3h0em8xWk5kdUVQX1Fabk1jUERENDNFdnR4MDhGdTJJNVFfTWJ1OWdDUnNsczI4NVU3dmk1bTJSV0NaZFMxajd1btIB7wFBVV95cUxQdnZPZ2N5WGZRZ3VsX2xQUjBUS3lzRXFnR1NrTHRjMzQ2QmVqa3hrR21jdXg5Vl9fMVcwdGxGY1ctY0x5NWx0Nk1JZmlOV2xIY1cyTkdJZEFwSFpkNXRmYmRYM0pydGtaUndPY193VG5VTzYwSTFvMU5YaGxaN21DNkFJZ05MRHZVS1JWTmU2eDhLQjRyQnBVajBsVWpfaEpiMHlfR3JwS1BmRWlTVlhxdDItQ1h5YXZfT2R1VnRxaG5zV2RYeXlzYURydUNsNG9iRm5uR1dreHg1NEZwaXZTMDk5MHNncDYwTlhOVF82bw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdnZPZ2N5WGZRZ3VsX2xQUjBUS3lzRXFnR1NrTHRjMzQ2QmVqa3hrR21jdXg5Vl9fMVcwdGxGY1ctY0x5NWx0Nk1JZmlOV2xIY1cyTkdJZEFwSFpkNXRmYmRYM0pydGtaUndPY193VG5VTzYwSTFvMU5YaGxaN21DNkFJZ05MRHZVS1JWTmU2eDhLQjRyQnBVajBsVWpfaEpiMHlfR3JwS1BmRWlTVlhxdDItQ1h5YXZfT2R1VnRxaG5zV2RYeXlzYURydUNsNG9iRm5uR1dreHg1NEZwaXZTMDk5MHNncDYwTlhOVF82b9IB7wFBVV95cUxQdnZPZ2N5WGZRZ3VsX2xQUjBUS3lzRXFnR1NrTHRjMzQ2QmVqa3hrR21jdXg5Vl9fMVcwdGxGY1ctY0x5NWx0Nk1JZmlOV2xIY1cyTkdJZEFwSFpkNXRmYmRYM0pydGtaUndPY193VG5VTzYwSTFvMU5YaGxaN21DNkFJZ05MRHZVS1JWTmU2eDhLQjRyQnBVajBsVWpfaEpiMHlfR3JwS1BmRWlTVlhxdDItQ1h5YXZfT2R1VnRxaG5zV2RYeXlzYURydUNsNG9iRm5uR1dreHg1NEZwaXZTMDk5MHNncDYwTlhOVF82bw?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-11T08:49:43-03:00",
       "resumo": "",
