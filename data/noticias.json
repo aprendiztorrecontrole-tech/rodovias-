@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-12T04:20:14.923711-03:00",
+  "atualizado_em": "2026-12-12T04:24:29.522023-03:00",
   "estatisticas": {
     "critico": 11,
     "alto": 20,
     "medio": 7,
-    "baixo": 22
+    "baixo": 24
   },
   "itens": [
+    {
+      "titulo": "Caminhão bate na traseira de carro, derrama carga de soja e provoca interdição total na BR-277; veja vídeo - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZmdkWTNzWG5JLU41SkhQcjRyRERwWmVpN1Ffdmd2N3cyU3QyZVd1bDl6WjdIRHhHR1BHY0NWS051clZMZUxxZzVhay1VNWtwR2RVZ3pOTW9hbHphMFdPNTEzWEVfU3pxQW1LUzVZeEliUDNjaVdaSzV0bFA1TjhaRUtfNGNVbS1KV3lXSWRFUDhuQ004YXpEV0ExWW9IY0hwcHhMRy02YlBHR2RFOVVOUlNZQ0pMSGk5N0HSAb8BQVVfeXFMUExCSjRoWVdKS3ZsYWVLS3ZjV1R1bFJlaDFHWnB6RklDbnN5eGkxTzE5b25qaVFRcE1uSkNGWFVlR1hmSno0R2k5QVhOeHMtdEZwaTNnZE44WkNrb0ptcWpYbzU0ZXV3MlhWSlFfOHlDT25ydW52TGU1ODFjTGtTd295SmJTSVlIYmtMY3JDRmE4bjEtTXduWi1ZTG1PaWlCR0pabmgyZzdSYzV5UGkzaE94Q2NZQS0td0FoX1pad00?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-12T03:26:47-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Funcionário da Gama morre após bater moto em traseira de caminhão na Rodovia dos Bandeirantes - SB Notícias",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZll3bHVTaXM0UmF3aktTVHY1c01BV2VfUjRxV1QtcGNEOXhKNjZrY2Z2QVRaaVJRRjBwZHlmejJ3M2lFcWJidzdWT2pTVldFMGRKTHp3Rmp4X3hBcmVIMW83S0M4VHNmbTJ0ZmZTVU9MSnQ0N0NOUHk2WG9kaW0wZjQ5NGI3d1NoeGw5Ql84S2ppUm53Ync5NmRidGdFVzU3Y0ZOdmxqcmpwMG9tV3p0Z1ZpQmtOQzVPZkMwX2t1dXNfNjZYSUlpS2lDMm94RWc?oc=5",
@@ -261,17 +272,6 @@
       ]
     },
     {
-      "titulo": "Buracos na BR-369 em Arapongas persistem após obras anunciadas pela concessionária - Gazeta do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVmV2X2t3TmNSbWhlazVSdDlDcTRMeTFFVUhuaHdMNWpGRkFpcG91blBKX2lwMkd5VVlzMFFWZW9wNjkwd2VYbnptRjg3WEI0d0hIWXBfanBNNW9nQjVuM3c4NEJZYUphaXRGWGtPUlZ3ZDBMdUw2eDFBdXpfYm96OEZ3?oc=5",
-      "fonte": "Gazeta do Paraná",
-      "publicado_em": "2026-12-11T15:46:23-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "Jovem é atropelada na BR-116 após descer do carro para ajudar vítimas de acidente - R7",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObmdOVElIRkRSZDFaOElkSUFUMDRtdEJJZldTVE5Bek9MQUpwai03U29tNXhPdjhLU0U3eWtXOC1QUERUeDA2dFREX0d3VUtkc0NxN0QyYjRKekVheW9wUjBlQmo0M25VNzV5U0lCUm83ZEsyT0xrNDFvLXRtUDB5QWp3bmRsSG4xNjR3Xzdpd3VsanVPVDQ0S1hrb1BPUHRmTU5BLTlkT09jdTEydkc4ckp3TjVteGRXV2pBZkV1ZUtBeGp2X0VzTlZNbmxQczkzdm02dXNBSGR3ZEszUHR4X2gydXU?oc=5",
       "fonte": "R7",
@@ -280,6 +280,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Área de descanso para caminhoneiros entra em nova fase de obras na BR-381 - O Popular JM",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUNiMXRsMVBZZ3ViVDB2MU9yMkdVeGg1b1J0UXNoNlIwV2xMX0p6Y1pXWE9obFVQWEJIemU3SGlQOTNOUVp6dDgwQ2RvUVJpTzY5dDVnNnN4T1Y0ek9SVG1hbEw1Y2lYM0NNUmpjM3RBVk9XRFJTNnNnVTVZb2EtRDVZUUxuLTJJLUZyZ0xXTDNHNWk0ZFpjNjJKWllDNUszY3c?oc=5",
+      "fonte": "O Popular JM",
+      "publicado_em": "2026-12-11T14:39:36-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -371,6 +382,17 @@
       ]
     },
     {
+      "titulo": "PRF apreende cerca de 100 medicamentos e anabolizantes escondidos em aparelhos na BR-277 - SOT",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVN4cDZvVENQSVNpdk53OURMdHdiVmt1a0VSMVlKS3J0d2FJNWpMRUpnV2F4dGJEWk0xallHZUVNQ0FTNUNlZTBPbWlpczZSSGNLY3dtLUQ0bEJ2N2RUd0IwTlJyRlVPRzJkSGJFaVRNclQ4ZVlSSmZNMG45VDdkYlFCYXZjcHdscGk3cThqR3ZNTW5LZmI4Z0l4Rk1oVTRQTVdvRVdoSEN6R3VYWjZMVmVHZUEzUU45WXhURHN3?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-11T11:23:50-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "BR-116 terá bloqueio em Canoas neste domingo para simulado de emergência - Berlinda News",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVWtPTkFOZXdNeHBtWmxkeWl3c3dMbXE3Y1VyMXVubGQ5OVN3ZlItck53bFkwVHBieUFnRi1HMFJZM3JyRGZwZ1FHQ1BGd3FXbDQ2b2Nad056elpLTENSeWhrTnByeE9WcEFEcHVNNXY5MUVNX1VqMWVabFZCQVV4d0kwaDdmVHR3XzBnODhFSW03dGhVVHBSbk5UMlRHemZ1Tl9PRg?oc=5",
       "fonte": "Berlinda News",
@@ -426,6 +448,17 @@
       ]
     },
     {
+      "titulo": "Motorista morre carbonizado após se envolver em acidente de trânsito na BR-153 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWm1tM3l3V3ZDWjB0TmN6R1dVMWQ3dEJLUmw3U3NlSnJpUjFlODVqUzE3eWJzREFrQXdZNEVnR0V5clJ2Y3dSbFZ0UHFYWWhIUHdDVUlfd0ZzaTdXa01SZ3A0cGtJcHVRblFzOVlOU3I4all2MjVHTHVPazJJMllqYjhFWXo3dU9jQl9zU2VaNVhmcW9QSVlKVmw1LWpycmlnSnYxbEZsV19iOVBfU0pwZ0Vvc085ak44VlVwcUVOdktRY1MwVkpqNFBteFRON21FSzJHNmo1MVFrRDlDbk5UMllUNWpkMGN4Um5STlZEZXctTVZ0dEF2OWFYU1RfZ9IB_gFBVV95cUxQWm1tM3l3V3ZDWjB0TmN6R1dVMWQ3dEJLUmw3U3NlSnJpUjFlODVqUzE3eWJzREFrQXdZNEVnR0V5clJ2Y3dSbFZ0UHFYWWhIUHdDVUlfd0ZzaTdXa01SZ3A0cGtJcHVRblFzOVlOU3I4all2MjVHTHVPazJJMllqYjhFWXo3dU9jQl9zU2VaNVhmcW9QSVlKVmw1LWpycmlnSnYxbEZsV19iOVBfU0pwZ0Vvc085ak44VlVwcUVOdktRY1MwVkpqNFBteFRON21FSzJHNmo1MVFrRDlDbk5UMllUNWpkMGN4Um5STlZEZXctTVZ0dEF2OWFYU1RfZw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-11T10:13:32-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Motorista morre em colisão frontal na BR-290 em Cachoeira do Sul - Agora RS",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSi1BNVU2cUFybVR4clNKdFhGeUVJUW9OR19qdDhkS25Db1FWcGhLdDA5ZWVaVkFlSmNxTERLcVNEVUF2OHZTbUdCd0Nrc1lMRkJDbjBPSWw1VnpyaVRaTnB6dHJRcXRkTFJLdlJpWDNCYmFWQzZ4V1N1MW0xUVJxVklobw?oc=5",
       "fonte": "Agora RS",
@@ -471,6 +504,17 @@
       ]
     },
     {
+      "titulo": "Jetta atinge moto, deixa duas pessoas em estado grave e motorista foge na BR-369, no Paraná - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmQxd181WHBFNFdKelZWWTZtMmJKUDBfallhc2tYZ1ktaFRQcF82QnBkTmt1Y0pReHp4c0ZhemNzU0daNXlyLVhiRl8tampLYURYcGQ2RlFrcmU1aVo2b2Nob3JXWVNIZ084Y3Y2R2QwTm1rYnRfdEViV2xJSDJuM0oyT0lUZ05DVGo2RWFrYkx6Q21vRndObGQtTXRRMFN0eVl5bFN4SVJGcm00OW5hbzczdTM?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-11T09:49:43-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "Gerente de loja é uma das vítimas de grave acidente com carro em chamas na BR-277 - Banda B",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXNkX1dMQkJKbVBUYm0zeXNjUUtwMnlmZDhRUFdWV2xSZkM5QXFYUUptT3NXT1c4NzZGaHJ2R2lnRUs4VjYxY1dTNnlBZFllVW5veEVNb2QyWlg0ZDltQlppNlFyLVJNVUdTb1BKMG9xRktucXJYeERiTmtIbmpfOXp6QTNzeVJpR1NrbmJ6cC1jYl9yVnVnUlRqdk44SnJVTFdhcWw5ZHNCbklXWU9GU3FsTEh0ODJ50gG-AUFVX3lxTE1UUkFTZjQxcGlUYTlKcmRrb1RwcldlelZTaUpGSDU0aDdMTTJyUmhaa1NleXJxUW02eGFHYXgtTzZNbFc0UU90VHBBSlpzcTE0WjZsQUd5OVFnUmhoVkhhWi1xbHBvTEJpYjBocnZyeGNxdzFNQVBGWkpNZExCaTdfU05KcFdXTFBVUWxJN3pTSWRhZVRjUlJMT3kxSU05MVpmV2tsYV9MSFoxNU84TXk5SXJkd0ItdjZtc3NFRVE?oc=5",
       "fonte": "Banda B",
@@ -490,17 +534,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Motorista morre carbonizado após colisão entre Fiat Strada e caminhão na Br-153 no município de Mallet - nossagente.info",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZnN6QWFqcjI2bkxxSmZlM2thcnFZNlV0UUoydm40b1hTZ3RxcE9ST0F2OWhUVVV2UnNwSzA0ZHRqUVFIWHRPOHJ6aGQtTmR5NUVsQTJ4aHpPLU1OVzRySGFnQWNiRVdUdUgwa2ZJblJmalBHeFNXeWZiYWpya2s0SFN6aW5vMUREeFN1bXk5SnZfXzkxV0N1ZkhodkwwT05Wc3E1R2ZYWHJ5QURqM09iM0JxazVlWGpWNUN4azdNYmc3NG5oNXdPeENyQUg?oc=5",
-      "fonte": "nossagente.info",
-      "publicado_em": "2026-12-11T09:01:14-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -567,17 +600,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Mulher morta em grave acidente na BR-277 é identificada - Massa.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JXzZxLU56MTEwUWZWRE1DQnVMVHJDendTbEFZVXY3X2VxVzZ5WmNDNE5OY2IwaGhtbG1UdXZFdVJQT2hkRURtZWs0d2c5aFJiOXJabDBmRk9Fc3g1VDlpTGVCN1RxbmI0RlE?oc=5",
-      "fonte": "Massa.com.br",
-      "publicado_em": "2026-12-11T08:04:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
