@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-12T11:21:22.933837-03:00",
+  "atualizado_em": "2026-12-12T11:29:44.502819-03:00",
   "estatisticas": {
     "critico": 8,
     "alto": 12,
-    "medio": 5,
-    "baixo": 25
+    "medio": 6,
+    "baixo": 24
   },
   "itens": [
     {
@@ -30,9 +30,31 @@
       ]
     },
     {
+      "titulo": "BR-277 interditada na manhã deste sábado (12) - G1",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS1lfSnAybjZXQVFxLWJvaFQxVG93NWJvOTAxaHNHQnZkX1ZIOE9hT0o5c1dSUmNvUWcwRGtoRy1fdUpOY0FFNWFKTHhWR1RVekFySVlwZkdHc3NNTFZ6bUZKbkNjWE11UXdOZXRiUjVyYi0tWHBFY2lZSzJPMkhVczdqVzJnVGRTSkVEcU82QjlKaUNDeXVJRlJDbEFnRVNCby1tMl8yS1A1RVdlUUdQMEdpR2diTkhxR3lpWWc5dlZUWFotSUg3SGg0SVowWUY40gHQAUFVX3lxTE1LWV9KcDJuNldBUXEtYm9oVDFUb3c1Ym85MDFoc0dCdmRfVkg4T2FPSjlzV1JSY29RZzBEa2hHLV91Sk5jQUU1YUpMeFZHVFV6QXJJWXBmR0dzc01MVnptRkpuQ2NYTXVRd05ldGJSNXJiLS1YcEVjaVlLMk8ySFVzN2pXMmdUZFNKRURxTzZCOUppQ0N5dUlGUkNsQWdFU0JvLW0yXzJLUDVFV2VRR1AwR2lHZ2JOSHFHeWlZZzl2VlRYWi1JSDdIaDRJWjBZRjg?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-12T08:46:24-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Polícia identifica motorista que atropelou e matou pedestre na PR-151 em PG - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU0ZWRFV2c3VYYzRxZWN2RmVrUnlNd1Nzcjdzbkw5czhSWkdWZGpMZGdmQWI4QVZqQkJUR1J4UXFyS1BzcjZoUG1EMXpNbTNjWTAyOFRneGF1NHpHOXFFUnZ5aV9VeFlUOHpsaU5WVlVGWDhHck9qZnBfTDRiVk1Xa3VacktUMk1DbmVwYklJUW1PcmZ1OGpCRUZQTnlNZVg4N2Zn?oc=5",
       "fonte": "BNT - Boca no Trombone",
+      "publicado_em": "2026-12-12T08:34:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Police identify driver who ran over and killed pedestrian on PR-151 in PG - bntonline.com.br",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONWJmRGd2em11NmdnR2FLelQ0S3dPNTJOM0ljM2RFT1A3NFZXY29WdDdFa2ptSDhxWUJvTEZXcDRtNndQV3BJd3JWNkljTU52QjF6U1NMcEZkYXJZU2Z2UFJnNzU1YXVYZXhMNWlMTWVoR0xzVHBqZzVONzBhd0tZalZzTTNtWVY0clBYcXBDckZPMlFDVVdLZWYzcjNIZGlDTEdTbzVnN2NNWnNHcGc?oc=5",
+      "fonte": "bntonline.com.br",
       "publicado_em": "2026-12-12T08:34:00-03:00",
       "resumo": "",
       "severidade": "baixo",
@@ -122,17 +144,6 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkVKN0tjWHFVRWFUaTRSX0FTSjVXbm1Cd0ZpVWhoN2ZVM2FYa3loVTA5VEZOTGoyOERvTXpaRzNRTUhwMzVSUTRoREJYNHQwcjRTbDh1cHNDdm9nTW9WeXhkOTU1SlFzcV9VdldkOTFxeDNuWkpBc25nYi1sSnFCcGZYSnNaRzFNMjJ6Q2hOS3VOTi1DOTBSV3pzRmhfcEs5T084aEVWN0RPXzFXTUlRb1FHT3A?oc=5",
       "fonte": "CGN",
       "publicado_em": "2026-12-12T05:53:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "Patrulha rural apreende medicamentos, perfumes e cigarros eletrônicos na BR-369 - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQmdTNjBpQWlLejNIeVNKMEtxWE9saHpRdDVtb0drQ2YyWVZBS1psekRCSFBsVURHOEdQRk9vUnlocVNONmtkX1BlNDk5cGFQbzdkV1BKMWlSS1dnSlNON0VSQ09kcW8tYkdVdVJrT3B4azUxdE5iMlVRUlJUbVNsNFlVZF9jN3hWUzFTZmo4UVFfeVZtaXlvSWxHSVVUblhEX05iVkJCdUxWei1fdjUxWDdaaVpPdW5DdWVwU293?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-12T05:16:00-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -272,6 +283,17 @@
       ]
     },
     {
+      "titulo": "DNIT alerta para alterações no trânsito da BR-116/RS neste fim de semana - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOVZtQlFCbzM2Zy05MlVpODZjZ2NTeVk0WTJMLXA5UU1TQU9saWhYbElrNTlmUG1uYmZ3NGZsejIzdXlGYnBYTHBhcjBVeEZDaXBJRy1ISnREU1k2cVpSR2lTRHNtU3BvTlRwUlF0US05RjdVWVhPYkYtTDlRWjQ2LS1aZ0MwNHhILVJDYWtGcFdnSExCcGpCLUR6dDlPQQ?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-11T18:14:53-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Suspeita de racha: casal fica gravemente ferido na BR-369, em Cambé - Band",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjhRTGNVUlc3T3lWMVhUdU04ampUcHd4b3Q3ZzRXQ3VlOXNqVG5teGdGaVctYzF2Ym9qVnVtd240TkI1MEZCbVVaRkZ5d1FlNlhJemFveGtTaE1McW1Mb0kzbUhDTUpSRThVczNQYkh1b3ZCdHdYdFV6aTJKNXhhVXBhTFhXeFpjMm9hdHR2al9pSVRNVy1zR3V0THJ3azlvSTVz?oc=5",
       "fonte": "Band",
@@ -302,17 +324,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Com foco na BR-101, PRF inicia a maior operação de trânsito do ano em SC - Portal Engeplus",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVnhpNDBnTGw2VW1LQjh3QTlqYmdDd1pDMnRjUkpZcnhhR1hWanlqMF9fYjJ5RFB2SHJudlhPSkNudTlqdldTc3BaMmtqbVBaQnhBbFVia3d1Z0ppQzhEQkhsYXlWclhrQ1k2T3J4cmZ5NDhKajZmenJxTGlnbjhZa3JMMjkwQlZsNXNRRjY5NnFNZjE2MWlTdjhoclBneU1ZRlBzVzRB?oc=5",
-      "fonte": "Portal Engeplus",
-      "publicado_em": "2026-12-11T17:05:56-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -426,17 +437,6 @@
       ]
     },
     {
-      "titulo": "Carro cai em barranco na BR-116 e homem é resgatado de helicóptero em estado grave, na Grande Curitiba - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNck5zellGZzRBem9hR2lwbmRCdURwYzFXRWtjNVo2Q0lremxsZnhlRHYyTXh4eGQ5ZlA0dnFhdVNCVjFTWF8zdjNOOURrSlhtbDA0U1NnZVhDajdJeFltREE0b2JhN2pxQWQ0anJXN1pmRXdGM0xWMkFET2xDN0JkbWg2cXpHaG5zYnlfclA1eVPSAZYBQVVfeXFMTzBUZU1QVHVzdFpDRVBjUS1fZXA5RUo1V2c0djZNbkRndG0walZsTnNDbUVuUndxSm9ZWEFtNlNQdXdXLXhCQ1RZX3NNNDBSUlh2akdvclVkNkQ3UWNpTXBxS3hZVzI0d0NiSFlUdmpxQlc3NE5WNzIxS3lvTmhoNXdmVkxwcWdTWjN1bndPRkVpTU1ZTkhB?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-11T14:18:45-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Remoção de caminhão causa bloqueio da BR-277, em direção a Curitiba - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMjJuWHNkb2NUZDRjNTNGSGZuVTgzMzdKaE9xQmhTdmpUcUNIUHNhdmYxaHBWSkMzMllYeVIzbWJZZV9OamdRYzJFRjFvX1BWSWRGRlYtenloSndNR0x6Y0NJbGFzZkloZkJPdnNVMlFZTzFlQVFzT0I2Y3RPNG00bDVqMENMNXBPVEZZMG82d3IxbHdZdlF0azhfSVVLY3RaU3preGRB?oc=5",
       "fonte": "CBN Curitiba",
@@ -525,6 +525,17 @@
       ]
     },
     {
+      "titulo": "BR-116 será interditada em Canoas para simulado de emergência neste domingo - Expansão",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORktGeU5waDhLeDFrYWlZLVdEcEtEUWsxU3BocTVYNUhQWkVJMk5VYlBBU1g0NFF3eFpTcElJWExTUVZrQ3d0WmJxeWJBcll2S21ERXpabHVqRXBreHM5NHBwbWNmVVNXS2xwWEhKTkJsU3ljd2x4dFdEQThSMmFxRFI0enR6UFJVUzJhczJtNjBGaTJydXp4WG5IZE4?oc=5",
+      "fonte": "Expansão",
+      "publicado_em": "2026-12-11T11:50:12-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Engavetamento com caminhões e Onix deixa vítima presa nas ferragens na rodovia Anhanguera em SP - Mobilidade Sampa",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeUtXTUFZdXNPQ1RMbHNMeWlNWXFfblZjc1Y5UzhyN3k3SXllQnRDSG9lVjBWUzl1ZGUyYlJYN24tbTBJMHZsbVJSSmdsb3NpQzdINzJpdEw5Ql9NMV8tY0M4WDlfT09VTnU4ZktWU2lRdXh2eTZDWG5ZWTVxOFN3UEFrSGxnUmcybHVRQm41YnJvZUVZeHg2MFpSU1ZvQQ?oc=5",
       "fonte": "Mobilidade Sampa",
@@ -544,17 +555,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Jovem que ajudava motociclistas na BR-116 foi atropelada por mulher com CNH cassada, diz polícia; veja momento do acidente - G1",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQckQtMXFfVUZQZ3NLMXhyaWp2Z19LNFptNldsbjVfdDlmbWJ2VDZrVEZaLXp1Ri1MWndZSDdqU3ZvdUFNcDFaZlJEa21UVGEtb1NNV3FJUGZfRHBQUUVfMl9pbUZvT19Xcmo2bGdaV0s0R0s4eEZaVzc3MmNlQmV0VGRRc0RQYXdCd1hjNG96ZzJPYU1yWEQzRFFXSjlvbUp3WVBqZTlUQWczeGpJcHBXOVl0Tlk4Z9IBxAFBVV95cUxQTmVEcVZybmxwVHp3RDM1RGhiZTd6bXd2aU5ham1YMHpaRXRvWWl6cmpzM2xhakk0SkJ0TjhkdERpMGRSek1aanpBRm55cEdiaElQYU1FbHVwM29RU0gzbHdLbnBiR0Fjd2xHc3d1NnhUcXlrYzYydnVxWTZZbVZESUFWZzBvWmNjZktxTTZQeUNYdTUzMXhwaGNkZ1BxTVlFVFRwX2lkc2ZaV1pFUDBXUUFGNWloWUpLei1VaWIxa3dzOThE?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-11T11:27:10-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
