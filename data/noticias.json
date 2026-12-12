@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2026-12-12T20:50:20.951672-03:00",
+  "atualizado_em": "2026-12-12T20:57:16.162102-03:00",
   "estatisticas": {
     "critico": 16,
-    "alto": 12,
+    "alto": 13,
     "medio": 4,
-    "baixo": 20
+    "baixo": 19
   },
   "itens": [
     {
-      "titulo": "Queda de árvore interdita totalmente a BR-381 em Sabará - Estado de Minas",
+      "titulo": "Queda de árvore interdita totalmente a BR-381, em Sabará - Estado de Minas",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZlllMDJQdE1jbEt6czVoT0J3MmZVQnFtWGUxU0l4bks4eGFLMEpfQjU1anRReHZyT0FMTUpYZDZxWmtMU1ZJcnpxQjVQVlo5Snd4VTdyM0d5VDU0TklHTGxOWlN3S1dpLVN1bTl3X3MtdnNLYUh2TER0aVU4dkpLUU5tY0RCdU8wQ0tpd091UUIzNk9wS3laekxrdkJRNzFOcWhfTzJkc3DSAa4BQVVfeXFMTjRtcEZNbHA3UVQwUWJfZGFKOUg0eVBpWFdTMk5raVloc0JsR3BRMHdFUE41R2xCVFRiWEVRVFFnMXFMQ3lrMUhnc1RuVlNxeVM3bmQtRXl4ZHBOTnVpYW1mWkVucUFORnVFQnZBVnBOQmNlM1FmblNFMHVKa1NOYk54NzdKRm9sZ0VvUkNsb3Bmd1ZGLUE1TmFFOS1sdGJLVnJYel90V1k1aGI1eG13?oc=5",
       "fonte": "Estado de Minas",
       "publicado_em": "2026-12-12T20:37:00-03:00",
@@ -382,6 +382,17 @@
       ]
     },
     {
+      "titulo": "BR-277 interditada na manhã deste sábado (12) - G1",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS1lfSnAybjZXQVFxLWJvaFQxVG93NWJvOTAxaHNHQnZkX1ZIOE9hT0o5c1dSUmNvUWcwRGtoRy1fdUpOY0FFNWFKTHhWR1RVekFySVlwZkdHc3NNTFZ6bUZKbkNjWE11UXdOZXRiUjVyYi0tWHBFY2lZSzJPMkhVczdqVzJnVGRTSkVEcU82QjlKaUNDeXVJRlJDbEFnRVNCby1tMl8yS1A1RVdlUUdQMEdpR2diTkhxR3lpWWc5dlZUWFotSUg3SGg0SVowWUY40gHQAUFVX3lxTE1LWV9KcDJuNldBUXEtYm9oVDFUb3c1Ym85MDFoc0dCdmRfVkg4T2FPSjlzV1JSY29RZzBEa2hHLV91Sk5jQUU1YUpMeFZHVFV6QXJJWXBmR0dzc01MVnptRkpuQ2NYTXVRd05ldGJSNXJiLS1YcEVjaVlLMk8ySFVzN2pXMmdUZFNKRURxTzZCOUppQ0N5dUlGUkNsQWdFU0JvLW0yXzJLUDVFV2VRR1AwR2lHZ2JOSHFHeWlZZzl2VlRYWi1JSDdIaDRJWjBZRjg?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-12T08:46:24-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "PRF apreende 300 cigarros eletrônicos e medicamentos emagrecedores na BR-376 - G1",
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUDRhU3FSZ0o0enpDR0NSS2RnNVlTbFJaRDEzS0pldDBLU05nbGxpZ3pHRV9kbFh0eVllOTlETkJDX3V1eWxZVG1BWW9pTnhYTW5zRVR0b1FFbllUTFlSY2ZoUF9KYUdtTjlyVnQxN0dFR1VnSUZBTk85ZFhydll2WkltN19TRC1PUjFZV3piVnM1bjdRUFlSck9vbTE2REo2bGhnN1QwZC1DaGpBTy10cVljcnQ2c1V1bWxOblZ5Q3B1SXJfMWJSMm1ra2JrTFRwOVlpWXYyWldhVnMyRzdCa1dsdzllV0NfR0JLTEdPemQ3eGduUWdFUlBZWEfSAfwBQVVfeXFMTVA0YVNxUmdKNHp6Q0dDUktkZzVZU2xSWkQxM0tKZXQwS1NOZ2xsaWd6R0VfZGxYdHlZZTk5RE5CQ191dXlsWVRtQVlvaU54WE1uc0VUdG9RRW5ZVExZUmNmaFBfSmFHbU45clZ0MTdHRUdVZ0lGQU5POWRYcnZZdlpJbTdfU0QtT1IxWVd6YlZzNW43UVBZUnJPb20xNkRKNmxoZzdUMGQtQ2hqQU8tdHFZY3J0NnNVdW1sTm5WeUNwdUlyXzFiUjJta2tia0xUcDlZaVl2MlpXYVZzMkc3QmtXbHc5ZVdDX0dCS0xHT3pkN3hnblFnRVJQWVhH?oc=5",
       "fonte": "G1",
@@ -566,17 +577,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Operação retira 420 toneladas de rochas da BR-277 na Serra do Mar - Tribuna do Interior",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQUpqZGdMTDZjRUF0RTd3QlNXSzhBaExGMTZzTmZiYXZHYzlhYmR4QWJrQjNMSC0yZ2pzSWpxN1lKRTQ4a0JSNTVDWmRGUFlBU3hjaFdTU2pjeWotU1NaZEMwdUN6X2Q2Y3lBV2FhUHExSWRtc0oxTmtxd3djSTBrTHM1b08xVndmNWE3TEo4SWZJUnU1dVdQQzd2YTFEWVJkYlZpVHg4QzhDcE43R0xiRXZMdW5sd2VmcC1SVGZwUzFGOEdadkpHNWlTb05hc1luajNvQmNyWGNQUQ?oc=5",
-      "fonte": "Tribuna do Interior",
-      "publicado_em": "2026-12-11T20:57:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
