@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-12T17:38:03.186065-03:00",
+  "atualizado_em": "2026-12-12T17:48:47.281260-03:00",
   "estatisticas": {
-    "critico": 11,
+    "critico": 12,
     "alto": 10,
     "medio": 4,
-    "baixo": 24
+    "baixo": 23
   },
   "itens": [
     {
@@ -93,6 +93,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Colisão entre dois caminhões provoca congestionamento de três quilômetros na BR-277 - Portal Nova Santa Rosa",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQXlCQkZkWnY3T094NENaZ184NGc1a1NFWGswU2dnSWNnc3FSTGduRDh2cmJlVWtqVGVZZXpqUUNLS1pBNC1WOTBraFdHM3I5ZG1oZnMxLV9GM2s2NzdHb29IN1BqOVBqbnlDMmlabGswQ0pPamN5dzNzOWJ3RGJ5WVFwek5uZmJYU1RZOEFJSElzV2t2TVI2bktpdmN3NmY3N3dqU3I3N0hJYUs3b3pmUC10dURXbXhqVkRrYmphWjdzbDZC?oc=5",
+      "fonte": "Portal Nova Santa Rosa",
+      "publicado_em": "2026-12-12T14:21:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -533,17 +544,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Vai pegar a estrada? BR-116 terá interdições de faixa neste domingo - Riomafra Mix",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemRKWXB5VkNVejNFY19RSG9STmthNjdiZTJHdEhnMjJQTGl0ZkpqVjh1TUlKNWxJSFlDeGcxWTNwS044Z3M4Wl9hbW5CeTBEN2k1VUVnTUFwX3pVZVVBcVpuSTBMMllfaUxxbGkzQ1QyVThOd01JSk9JVEw5M3VwaEczSGxJWTdRNkRuLThDeXpUb0NwZXhJd2xiU1dsTE1aWkFkUUQzMTBfQkFJSEpVeFp3?oc=5",
-      "fonte": "Riomafra Mix",
-      "publicado_em": "2026-12-11T17:38:08-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
