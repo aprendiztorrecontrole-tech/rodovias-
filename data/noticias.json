@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-12T09:55:29.526743-03:00",
+  "atualizado_em": "2026-12-12T10:24:31.669910-03:00",
   "estatisticas": {
-    "critico": 15,
-    "alto": 15,
-    "medio": 5,
-    "baixo": 23
+    "critico": 11,
+    "alto": 12,
+    "medio": 4,
+    "baixo": 26
   },
   "itens": [
     {
@@ -16,17 +16,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Carro é prensado entre caminhões, jovem morre e mulher sofre ferimentos graves na BR-101 - TVBV ONLINE",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjE0QUZhQkN0LTQ2UlVoakxtQ0tCcVNYRFYxTndzZWplZS1Ma2dCNFc4VHZNS2hqVDNVNjE1T3AtWTZVbThKUDB1SW5KdEdPRWpORVg1SmtCeFM0d25TNWVJTlctRGtZWm95c2ZYLVN4MzdsdllKc2dnNUR1NEliMUZabHl0d0ZyRU8tZjhSUVpKN0RQYkZTc3ZCbS1fbC1UT2lZTno2Q291bE9aRW1zWkJR?oc=5",
-      "fonte": "TVBV ONLINE",
-      "publicado_em": "2026-12-12T09:41:47-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -217,6 +206,17 @@
       ]
     },
     {
+      "titulo": "Carro pega fogo na PR-151 em Piraí do Sul e motorista deixa o local - BNT - Boca no Trombone",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWjc1M2NmYTR2ZmZWTGtTaU1zamFhTy04dTJzQ0VGN0x3Z2h2Sy0tVDUxbThaRHZOTnJYekY4X0JCU251UDdQZHUtSVJuV0I4ZW9pZkZZbzBhU1VtNlR6Y1F4VjJOeFc5Q1NBNUxXWDZTOE9TQ1U2UzBJN2lkX0ljRVJPTDJ1VlE5RElEZGpTSUwzeUtIT3dNQw?oc=5",
+      "fonte": "BNT - Boca no Trombone",
+      "publicado_em": "2026-12-11T19:11:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Veículo de carga sai da pista e bate em árvore na BR-153, no Norte de Goiás - Jornal Opção",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSjR0S25fNy1RVUxtanktdVR5Y2VlX1B0UHpydTVfQkF2eDcyeEJYNFhxaE9pTl9PUTJsRC04U0VnbVlXRWdLTGJaYnJkQzRvZ3R2LXo4Z3JnR0F6ajh6bWdITlRES0lQNmVCb29vRUZkSzlKdFVMSkJsVXZTMk51Y0FSQUZtUGVXeHRKZDRtd0k5dEEzX1ZRa3hMX3I0VnFxVmdQQUtmQk8yeXM4TEZlNG5aRjBKaHIwemQxcTZHRGx1QWhpcGo0UjBn?oc=5",
       "fonte": "Jornal Opção",
@@ -291,6 +291,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Vai pegar a estrada? BR-116 terá interdições de faixa neste domingo - Riomafra Mix",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemRKWXB5VkNVejNFY19RSG9STmthNjdiZTJHdEhnMjJQTGl0ZkpqVjh1TUlKNWxJSFlDeGcxWTNwS044Z3M4Wl9hbW5CeTBEN2k1VUVnTUFwX3pVZVVBcVpuSTBMMllfaUxxbGkzQ1QyVThOd01JSk9JVEw5M3VwaEczSGxJWTdRNkRuLThDeXpUb0NwZXhJd2xiU1dsTE1aWkFkUUQzMTBfQkFJSEpVeFp3?oc=5",
+      "fonte": "Riomafra Mix",
+      "publicado_em": "2026-12-11T17:38:08-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -449,7 +460,7 @@
     },
     {
       "titulo": "Acidente entre carro e moto deixa dois feridos na BR-369, em Cambé - G1",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZU9PR01NVEFheVBvMmNES2ZwbEFiWkxFRFlXdkRMM0NraGpvTWw3dWpMcFQ3ZVBiZ2ZkOU5MckFONDRlaml2YXBxaG8wWXNobklubUF1aTlub21NMERaaGxMbnFWdVRDdlFiM0dhNzlQZjZDVTVIa01qbWNaMVZWSE9qZUplQ25XSjNoeGFVMmlMYlM5X3MtVS1rWHZwbUhKbTIyb3BNcHlmcDUtTDgtOG9aS044RTFYaFZDVE5nWHBmOFhVQkpLejY2UlNCaTAyS21oVGFVWlB6cllaLTlwWkZXQTB1bmdNNWtUbzlEc2ljSjh0bWprZ3NkZ3HSAfwBQVVfeXFMTWVPT0dNTVRBYXlQbzJjREtmcGxBYlpMRURZV3ZETDNDa2hqb01sN3VqTHBUN2VQYmdmZDlOTHJBTjQ0ZWppdmFwcWhvMFlzaG5Jbm1BdWk5bm9tTTBEWmhsTG5xVnVUQ3ZRYjNHYTc5UGY2Q1U1SGtNam1jWjFWVkhPamVKZUNuV0ozaHhhVTJpTGJTOV9zLVUta1h2cG1ISm0yMm9wTXB5ZnA1LUw4LThvWktOOEUxWGhWQ1ROZ1hwZjhYVUJKS3o2NlJTQmkwMkttaFRhVVpQenJZWi05cFpGV0EwdW5nTTVrVG85RHNpY0o4dG1qa2dzZGdx?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZVdQekJmRlMtLWFUcVlfbjRVUFBEMWpSMU5vS3ladnZXZmlBeGVtWGZTbE5LTXg0elFyN1ZTQWFWMjRiVzF1aTZ4Z01WMjg4TkhZMXdMSDRSLUh2RTBNVmpRTjhSa2V4WUxUckdFeS16cjIxZXJZdWRPZWVNQmdab0dSMFhGbUpyenJKRlZQdTlJNjREOW5uVkUwM0ZrT2NuQndBVVhuc1FodjVPSE52Tm5oUlpSOEREdldtMENpenFhTXdHUUJ2ZjRTY3R5SFczM0FOVjB3OElnQ2FLbWtxTzdkbFNHVXZLdW1KU2x30gH8AUFVX3lxTE1lT09HTU1UQWF5UG8yY0RLZnBsQWJaTEVEWVd2REwzQ2toam9NbDd1akxwVDdlUGJnZmQ5TkxyQU40NGVqaXZhcHFobzBZc2huSW5tQXVpOW5vbU0wRFpobExucVZ1VEN2UWIzR2E3OVBmNkNVNUhrTWptY1oxVlZIT2plSmVDbldKM2h4YVUyaUxiUzlfcy1VLWtYdnBtSEptMjJvcE1weWZwNS1MOC04b1pLTjhFMVhoVkNUTmdYcGY4WFVCSkt6NjZSU0JpMDJLbWhUYVVaUHpyWVotOXBaRldBMHVuZ001a1RvOURzaWNKOHRtamtnc2RncQ?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-11T13:11:46-03:00",
       "resumo": "",
@@ -558,89 +569,23 @@
       ]
     },
     {
+      "titulo": "Motorista de aplicativo é preso transportando 13 kg de drogas na BR-381 - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUxXYVN6WjNnbEpLOXlZak9KVE93SUR1UmRRVzRoWHgwY2tvX1lXNWc3d0VfLUtPMm9pZms5dGxkUzJBQ1ZMMUU0c011ajRSTXBwVDZBQ1pVWVFDNjI3QW5qcnNkUW1pXy1lZU1DbGEwRU5lYVFzc1NBMjNOXzVLZDd1UFBpSTZGUUVhT0dRenFNeG9vMDZ3U2thRzhxdHJaTWpwb0RzUmxkR3oydm9DWHhfZ1dybXVoMTg5X2Z30gHDAUFVX3lxTFA0NFZLaW1IdDhfbTJIaXhYWlYwT0wwZFpGODRWRjM1dlF4Z3BkU1dSSWFRSGVlaHNXeGZ6cVZUQUtWQVY3QUJmSU9ySXZWNWN1bGI5eGJvLXY0dmkzUUlxR25YQVI2YUJRMzIzWnV6aUU1M3RKWXEtMUdwSTJxVm5SY0RIcGp0R3lCU2RGc3pWbHQ5aHlXMVBSal8yZzdGWkVTLW1aSzc5Xy1BUWlsZDNqQ2RUWFVYaWhNMG03Wk8tM3ZRaw?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-11T10:38:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Colisão frontal entre Hilux e Saveiro deixa dois homens feridos na BR-277 - correio do ar",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVGF0akFjZHM2aWI0R1d4T3NTQ1lieTB4ZDRFY2NXUjZQbDNZS3dJYUFrUWFzaEF2dWlsSm1CTkU2cTdBY3kzblBWa1V0akNCdi04OEUxSERWaGhxVGNjSTdGX2ZMVUxmZnpVblByckIzamVWYXFLeVVjSTQxelNkd3JOS1ZYVVhoWF9nUVNhVnJ1WHZXUUpwLW5LY293alZXZlExQ25aZXJaeU5UNGxTdnhJZmdhbGc?oc=5",
       "fonte": "correio do ar",
       "publicado_em": "2026-12-11T10:36:46-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Colisão entre carro e moto deixa duas pessoas gravemente feridas na BR-369, em Londrina - Rádio Paiquerê FM 98.9",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbzAyXzJYY2Z3OUppYjhqYTNFUk1xX3dScmNJalg5TGs0c3g4WGl2MTNvTXJDd0FXSlNFYjY1NURvck5oaGRReEFpbEFvOTk1QzVvMnhzbHFxRGtfbEc2UjRFNHlaQXJ1M3g4cXRfNzc4SC15amhaTkgtY1JUZTRmN0g3Y3poTTk1a0dTeU9YMEJjUVQxTURrZ1BkNTBnODlyQ0NBbFNiaXdPUlBXWDh0SDMybw?oc=5",
-      "fonte": "Rádio Paiquerê FM 98.9",
-      "publicado_em": "2026-12-11T10:21:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "Câmeras flagram acidente que matou casal na BR-277 em Curitiba - Band",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMVc2TS1WeFNYR21HdHEtN3NQT3YtSlZlaVRodmhUOXpvMldNeHB5Yjkwcnl0a0JROUdFTG8xc2VQNS1pdkFNNEYxcFJSYTNSeUNJaEFDaUM4QlU5dV8xNG1GSENZc0hsX21mZnFuWFNPdkdndkJ5SW9NQzRnSmZGeUhfM1FsVGQ5ZXZJdXBlZkhzSTdSU3d0akVLUk9tU2s?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-11T10:15:44-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motorista morre carbonizado após se envolver em acidente de trânsito na BR-153 - G1",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWm1tM3l3V3ZDWjB0TmN6R1dVMWQ3dEJLUmw3U3NlSnJpUjFlODVqUzE3eWJzREFrQXdZNEVnR0V5clJ2Y3dSbFZ0UHFYWWhIUHdDVUlfd0ZzaTdXa01SZ3A0cGtJcHVRblFzOVlOU3I4all2MjVHTHVPazJJMllqYjhFWXo3dU9jQl9zU2VaNVhmcW9QSVlKVmw1LWpycmlnSnYxbEZsV19iOVBfU0pwZ0Vvc085ak44VlVwcUVOdktRY1MwVkpqNFBteFRON21FSzJHNmo1MVFrRDlDbk5UMllUNWpkMGN4Um5STlZEZXctTVZ0dEF2OWFYU1RfZ9IB_gFBVV95cUxQWm1tM3l3V3ZDWjB0TmN6R1dVMWQ3dEJLUmw3U3NlSnJpUjFlODVqUzE3eWJzREFrQXdZNEVnR0V5clJ2Y3dSbFZ0UHFYWWhIUHdDVUlfd0ZzaTdXa01SZ3A0cGtJcHVRblFzOVlOU3I4all2MjVHTHVPazJJMllqYjhFWXo3dU9jQl9zU2VaNVhmcW9QSVlKVmw1LWpycmlnSnYxbEZsV19iOVBfU0pwZ0Vvc085ak44VlVwcUVOdktRY1MwVkpqNFBteFRON21FSzJHNmo1MVFrRDlDbk5UMllUNWpkMGN4Um5STlZEZXctTVZ0dEF2OWFYU1RfZw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-11T10:13:32-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motorista morre em colisão frontal na BR-290 em Cachoeira do Sul - Agora RS",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSi1BNVU2cUFybVR4clNKdFhGeUVJUW9OR19qdDhkS25Db1FWcGhLdDA5ZWVaVkFlSmNxTERLcVNEVUF2OHZTbUdCd0Nrc1lMRkJDbjBPSWw1VnpyaVRaTnB6dHJRcXRkTFJLdlJpWDNCYmFWQzZ4V1N1MW0xUVJxVklobw?oc=5",
-      "fonte": "Agora RS",
-      "publicado_em": "2026-12-11T10:11:53-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-290"
-      ]
-    },
-    {
-      "titulo": "Rodoanel e BR-381: obras que precisam caminhar juntas - Jornal A Notícia",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObXphWmp1czNsbkphSXBSLUs1bThFZE1JZnJ3YXd1cHZrNm5RZHJjRUdZaUlXdTJueXZ4T29tci1zYTAtT3p4V01MTzU0WWxVcVV0cndQZVRGOG9GUDJEVy12YjhHWmV5UUdCbTFwMlVwaGE5VUI4SzcxLUF6U2F2SlplY1V6RlBrZmRtMG8wSWNTcDI4R0Y1Zg?oc=5",
-      "fonte": "Jornal A Notícia",
-      "publicado_em": "2026-12-11T10:10:40-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Gerente de lojas de 39 anos é identificada como vítima de acidente que matou casal na BR-277, em Curitiba - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMmt5LS12UDh3bTNHR2RBZERLYXZPZmwwNHRZVnQzUkJpeXB2UmtYQnZDTXpjWWs1bkJGQjZ4TldwS3lQeXlQb1JzZTlfYVpialoyb0lHRzNMVVdKWnNid1p4QnktWEh4UVlRU3B2bW91d1h2azRqclZINFctR3B6Y0htOGxCbm0waTY4NnptN1o3ZlNINUhrRlZtOExZcFNoZ1hlVWhjdkRuSUJOYWN1YVh6SFJhZ0NSUjhpU0RNVGIyOFdjQ0ljeg?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-11T10:09:55-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Identificada vítima de acidente com carro incendiado na BR-277 em Curitiba - Band",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzB0bVpscEZLVGVJOEo3cjZEcVh5RmpYUExVdDVRZ3VDZkdjV19ZcHFYM0FPY1YyZHVnbXQzZUZXcEMzVFZlSzVtQ0VOVFdMNDlMUnNIM1BTRTBES1N2UTdaX0tQSFFwd0g3c0RzOFBBZ2hlOUJIZFl6MXlvQnpDUkFkdzgxeE1pSUlMRHJvSmFTX3J1WXgzRGRSNmp5LUxhdlM5VTVpd25mUGNUWVRV?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-11T10:02:06-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
