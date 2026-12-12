@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-12T18:10:52.038933-03:00",
+  "atualizado_em": "2026-12-12T18:40:44.864868-03:00",
   "estatisticas": {
-    "critico": 13,
-    "alto": 9,
+    "critico": 11,
+    "alto": 10,
     "medio": 4,
-    "baixo": 21
+    "baixo": 20
   },
   "itens": [
+    {
+      "titulo": "BR-381 é totalmente interditada após queda de árvore em Sabará - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRllWbGZLQ0JTc1RrUDZKSVp1TDVOWVZiM1pBRGNJdG9FckE0Z2JQWGVqcDEtTUlmNUpqM053QWV3U29LcG9LRTRCTnlIbV9YbDdXQktXRElTbHhCV09lUmhhTmQxVXNDVk9lblNITUNEU2w5M1prS0x1Zl9IWjJlcGswcmFMd19sYzIwb2xXWXpHZW8wenozWS1pa29nYldiU0tObmtwN0ozR0k?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-12T18:24:27-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Tombamento na Régis Bittencourt (BR-116) provoca 15 km de congestionamento - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQclFKR2VUTDFhdzA0V2hBa3FtVktnMkdyM3lGVE91UGNmaW5RSUljLWhkRlpDWlZOamJ1bGl2eUtua01aaEFDVXZZOXBvelItY05rZnhrQUVCc0FVRVdHZzRJbjd1dTJCcVd4bGFUU25DT0RuTF9NVHdhRzFsblhseDB5VXU3OFFDcTJvTVF4TlNVX0ZNRnB4QUI4LTVpdw?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-12T18:16:11-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "BR-381 é interditada após queda de árvore em Sabará - Rádio Itatiaia",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNTlHcW02Vmh5aGsyVnlfQmFocWdaZ0RUNXUzZkdjdk1vZ1gxTUFFbk02YmthXzg5MWlkcWxuV3VyRkxURS1CQ3RXTHJQVmw4R3NDa3lSNDFFbnhyTkZXQTZ0YkdiVUFwWXE1MlJna2tMbkVlcnhuNU5LTFR6dFRzLU5FU2ZxOVBxWkZxZjdzZGZCTjJOWTM2bnl3Q3lEV0U?oc=5",
@@ -91,17 +113,6 @@
       "publicado_em": "2026-12-12T14:39:24-03:00",
       "resumo": "",
       "severidade": "medio",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "PRF recupera carro furtado na BR-116, em Curitiba - Portal Cantagalo",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGYyc09hQkVHVlR2SmhHdmJLcEVFZ0xFZUQxMjEwZUpFUjQ4cGNqa0F5dXVCbDlZd21naENxdnpJSnlPeGx0c1JxSnZ1S25tZ1B2NFBPV01WUUhLN3JZa2FqTEY1RnFvd3dvdkhZd3U1VkU5T1lpS2ZPRVRqYkRyQUh6QXBJc1hGNDI4V2t4b1g?oc=5",
-      "fonte": "Portal Cantagalo",
-      "publicado_em": "2026-12-12T14:38:19-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-116"
       ]
@@ -195,17 +206,6 @@
       ]
     },
     {
-      "titulo": "Carro é prensado entre caminhões, jovem morre e mulher sofre ferimentos graves na BR-101 - TVBV ONLINE",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjE0QUZhQkN0LTQ2UlVoakxtQ0tCcVNYRFYxTndzZWplZS1Ma2dCNFc4VHZNS2hqVDNVNjE1T3AtWTZVbThKUDB1SW5KdEdPRWpORVg1SmtCeFM0d25TNWVJTlctRGtZWm95c2ZYLVN4MzdsdllKc2dnNUR1NEliMUZabHl0d0ZyRU8tZjhSUVpKN0RQYkZTc3ZCbS1fbC1UT2lZTno2Q291bE9aRW1zWkJR?oc=5",
-      "fonte": "TVBV ONLINE",
-      "publicado_em": "2026-12-12T09:42:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
       "titulo": "EPR conclui limpeza de encosta na Serra do Mar e trânsito na BR-277 está normalizado - Litorânea",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcFAyN3JTbWxVYlByaVdOM0J6Wm9obzlUdFIyWV9TY0REQmF5TVVXOHg0MHN1WEx4TXAzZlpWMjkydS1MSkZ1cTR1Y3o2SnZPVW9wUFZveUFjVlFaVzg2aGwwNVMwYTluUE94Ukt0amd3eUloVi1zc0MzckNvTWhxMHhZeVZLZDlTQzZBajc5eTlVTkl6eDZRTnlpdndjeXN0TGRkWHA5ZTVwUQ?oc=5",
       "fonte": "Litorânea",
@@ -217,14 +217,14 @@
       ]
     },
     {
-      "titulo": "BR-277 interditada na manhã deste sábado (12) - G1",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS1lfSnAybjZXQVFxLWJvaFQxVG93NWJvOTAxaHNHQnZkX1ZIOE9hT0o5c1dSUmNvUWcwRGtoRy1fdUpOY0FFNWFKTHhWR1RVekFySVlwZkdHc3NNTFZ6bUZKbkNjWE11UXdOZXRiUjVyYi0tWHBFY2lZSzJPMkhVczdqVzJnVGRTSkVEcU82QjlKaUNDeXVJRlJDbEFnRVNCby1tMl8yS1A1RVdlUUdQMEdpR2diTkhxR3lpWWc5dlZUWFotSUg3SGg0SVowWUY40gHQAUFVX3lxTE1LWV9KcDJuNldBUXEtYm9oVDFUb3c1Ym85MDFoc0dCdmRfVkg4T2FPSjlzV1JSY29RZzBEa2hHLV91Sk5jQUU1YUpMeFZHVFV6QXJJWXBmR0dzc01MVnptRkpuQ2NYTXVRd05ldGJSNXJiLS1YcEVjaVlLMk8ySFVzN2pXMmdUZFNKRURxTzZCOUppQ0N5dUlGUkNsQWdFU0JvLW0yXzJLUDVFV2VRR1AwR2lHZ2JOSHFHeWlZZzl2VlRYWi1JSDdIaDRJWjBZRjg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-12T08:46:24-03:00",
+      "titulo": "PRF recupera carro furtado na BR-116, em Curitiba - Portal Cantagalo",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGYyc09hQkVHVlR2SmhHdmJLcEVFZ0xFZUQxMjEwZUpFUjQ4cGNqa0F5dXVCbDlZd21naENxdnpJSnlPeGx0c1JxSnZ1S25tZ1B2NFBPV01WUUhLN3JZa2FqTEY1RnFvd3dvdkhZd3U1VkU5T1lpS2ZPRVRqYkRyQUh6QXBJc1hGNDI4V2t4b1g?oc=5",
+      "fonte": "Portal Cantagalo",
+      "publicado_em": "2026-12-12T08:54:00-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "baixo",
       "eixos": [
-        "BR-277"
+        "BR-116"
       ]
     },
     {
@@ -459,6 +459,17 @@
       ]
     },
     {
+      "titulo": "Carro pega fogo na PR-151 em Piraí do Sul e motorista deixa o local - BNT - Boca no Trombone",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWjc1M2NmYTR2ZmZWTGtTaU1zamFhTy04dTJzQ0VGN0x3Z2h2Sy0tVDUxbThaRHZOTnJYekY4X0JCU251UDdQZHUtSVJuV0I4ZW9pZkZZbzBhU1VtNlR6Y1F4VjJOeFc5Q1NBNUxXWDZTOE9TQ1U2UzBJN2lkX0ljRVJPTDJ1VlE5RElEZGpTSUwzeUtIT3dNQw?oc=5",
+      "fonte": "BNT - Boca no Trombone",
+      "publicado_em": "2026-12-11T19:11:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Veículo de carga sai da pista e bate em árvore na BR-153, no Norte de Goiás - Jornal Opção",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSjR0S25fNy1RVUxtanktdVR5Y2VlX1B0UHpydTVfQkF2eDcyeEJYNFhxaE9pTl9PUTJsRC04U0VnbVlXRWdLTGJaYnJkQzRvZ3R2LXo4Z3JnR0F6ajh6bWdITlRES0lQNmVCb29vRUZkSzlKdFVMSkJsVXZTMk51Y0FSQUZtUGVXeHRKZDRtd0k5dEEzX1ZRa3hMX3I0VnFxVmdQQUtmQk8yeXM4TEZlNG5aRjBKaHIwemQxcTZHRGx1QWhpcGo0UjBn?oc=5",
       "fonte": "Jornal Opção",
@@ -485,39 +496,6 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUmdUanlBSGV6MXVjcjlpOWlGQ0dlcHRvT0V1UWVremtOVkRaaTVQcVFJMUVGZ3hNVk5yM0E2Y2ZVcWhaQ1l3MXpLT0RydThUVHdnOTNOU3VtcS0tMTZvWHhKb1FCcHJZUmlpeERlSmFkQVZiaUJLUHVrU2xrV3lzYXJrbm5GVkRQTXd5MHVkWVYxMUpreEppOGxxMkloQjFHVkxHaUQySDZOWERfSzBwNGFHVVk?oc=5",
       "fonte": "OpiniãoCE",
       "publicado_em": "2026-12-11T18:45:46-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre em colisão entre moto e caminhão na Bandeirantes - Band",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT1hTVVBpYWZOQ3ppVTRNTGRVQ0VXcWhiTUlZOE5mVVhseDhBNjNHdWRTSVItMFdVeDh5RlIwT0N5bHBlSUlVc0k5VVg1TnVoNEhmdV94R1J6Nkd1eEZoS2xJYm5Ib1NweURyUWxxZjNXVnd5cTl2WWpWZWpKa25pcy1UdlhDVVZfYmN2Q1hFdWVsYUE0cEVTNllhWnZKX0ZUVnJoVjN3?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-11T18:33:11-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
-      "titulo": "Rodovia 262, que liga Sabará a Caeté, passará por reparos emergenciais; BR-381 vira alternativa - O Tempo",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV3QydTFSSlZ4TG1vYllNZDdyTnE5QWJLeXFOWWZ5aHRuOVhGQWplN2VncjZnQjI0dm5vTHNWZFNZSE5KLXh0ZV9jR2V2NjEzTzBFVXczZ25SUzE4S0ZCQ09UZ1A3aG5PR1VZWjN2S0FQeEpEaXc3c0FqTk1FWFFqSVNKT2x3eUJsOEtZcjhFN2w4WmEzRmRGbWlpRjE4aDN1X0FVUWpZYmUyUE5WRkJsTEpsUHhmOHVMQzFKRDUxZGxqZzlmemZlZGhFSEpaTnFtbkxB?oc=5",
-      "fonte": "O Tempo",
-      "publicado_em": "2026-12-11T18:25:27-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "DNIT alerta para alterações no trânsito da BR-116/RS neste fim de semana - Estradas",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOVZtQlFCbzM2Zy05MlVpODZjZ2NTeVk0WTJMLXA5UU1TQU9saWhYbElrNTlmUG1uYmZ3NGZsejIzdXlGYnBYTHBhcjBVeEZDaXBJRy1ISnREU1k2cVpSR2lTRHNtU3BvTlRwUlF0US05RjdVWVhPYkYtTDlRWjQ2LS1aZ0MwNHhILVJDYWtGcFdnSExCcGpCLUR6dDlPQQ?oc=5",
-      "fonte": "Estradas",
-      "publicado_em": "2026-12-11T18:14:53-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
