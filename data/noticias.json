@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-13T15:23:37.945132-03:00",
+  "atualizado_em": "2026-12-13T15:31:45.811209-03:00",
   "estatisticas": {
-    "critico": 15,
+    "critico": 16,
     "alto": 17,
-    "medio": 7,
+    "medio": 5,
     "baixo": 19
   },
   "itens": [
@@ -38,17 +38,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Vídeo: carro bate no meio-fio e duas pessoas ficam feridas no bairro Bandeirantes, em Sete Lagoas - Tecle Mídia",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRE9ZMkRhNEpocHpjeHhTM3NhX1NYaWhjaVZuV2JTNWhNSzN2eWFyS2ZfWVhDNnhnSjBDSGw1U05TRHAxcU4zNy1udHZqMVFqSHNXYm9wVWd4X2NSR0trV1l5MmxscHZ2UFNpeWFSQnJOR2xLRnJINWxyZkJ1My12YUV3UmZWNmhRRnhydTBqd2RGQjYtVU9ja005OFpzSGFSbE1POUJ3YTdEX3d0ZzNqYUNBNWctT2JieHhleTlLbC1wYVlWREg3SWpR?oc=5",
-      "fonte": "Tecle Mídia",
-      "publicado_em": "2026-12-13T14:20:06-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-348"
       ]
     },
     {
@@ -258,6 +247,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Queda de árvore bloqueia os dois sentidos da BR-381 em Sabará - BH 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHdJbXdxQkRJcWU5dTBFUFoxSnhlb2tWR29MYTkzRWlyVENkVGd0cmhxSjRhek9PbzRkY1JoekdwVmpfV2lmcklZdnVRZUpUeWJIeFl3S2xEa05aR3pPRC1yVXJZRXVWdzdjZ0pLT25wLUVxYkJYM2RQMDZrMVBLalhTQ3dJek5FTnIzRUZEaEkwMExfV09Jb1JKdG15SEFuUGc?oc=5",
+      "fonte": "BH 24 Horas",
+      "publicado_em": "2026-12-13T09:40:20-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -504,6 +504,17 @@
       ]
     },
     {
+      "titulo": "Guarda Municipal de Americana morre após colisão de moto com caminhão na Rodovia dos Bandeirantes - RCA1",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ0tzWXE4YUNvOVIxOEo3eUE4TzBfbWNkeDBEXzJJazlfOU9OWlMwaDZMYnFvS3BOZEpYNnd1c2gzOHpaaTFpaENTbnNhMjR5LUFzV0h0NnljUmw2U3pvUjVweWxlcklWVnRrTFZQS2ZSYmg4UlBnV0dSeHFyZHg2MDh1d2dIUF9EWkpNV1JiSjBxWHNoUWpDd24waU94U2ltTFRqanhoV2NSamt6blVTaVRpcXlMa1lCdFHSAboBQVVfeXFMT0NLc1lxOGFDbzlSMThKN3lBOE8wX21jZHgwRF8ySWs5XzlPTlpTMGg2TGJxb0twTmRKWDZ3dXNoMzh6WmkxaWhDU25zYTI0eS1Bc1dIdDZ5Y1JsNlN6b1I1cHlsZXJJVlZ0a0xWUEtmUmJoOFJQZ1dHUnhxcmR4NjA4dXdnSFBfRFpKTVdSYkowcVhzaFFqQ3duMGlPeFNpbUxUamp4aFdjUmprem5VU2lUaXF5TGtZQnRR?oc=5",
+      "fonte": "RCA1",
+      "publicado_em": "2026-12-12T20:05:21-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
       "titulo": "Motociclista embriagado atropela agente da PRF durante blitz na BR-277, em Paranaguá - Litorânea",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0s2cnJhOG1EejAyS3BMemdwTDBMN042NjZWSW5iZDV1QzlKT2JBVExnbmNHZVRrVmtNVmVXTUwyaTVGa05HaG02NXd2NW9CWWFadU1OUmsxbWcxNDdqNTgxYmZpQldTMXFnemhGWlh6cmxwVjdqWDh4REVXZzY2MEFfRjlGdkZQelpLajI2ajFwV3hzMVM0UUgzT1gtMHRqcXZWT01uSE0?oc=5",
       "fonte": "Litorânea",
@@ -622,28 +633,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "MUDANÇAS NO TRÂNSITO 🚧| A manhã deste domingo (13) deve ser de muita atenção para os motoristas que passam pela BR-116, em Canoas. Um simulado de acidente de grande proporção vai bloquear a pista no sentido interior-capital, a partir das 9 ho - Instagram",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uVjBOUTJsU1A2UXRKMHBjS1l1M0dyV2FVX0FBV0k0LWRJa0NDYjBiT2kybnBlRHZNQW5ZUU1DRTVKNV9RQVFNMEY5LUlpanNCeFE?oc=5",
-      "fonte": "Instagram",
-      "publicado_em": "2026-12-12T15:27:48-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "BR-116: Simulado de acidente provoca alterações no trânsito em Canoas neste domingo; confira - abc+",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQd3c4dFQwU0tNUXNVcTBwNUNYdWxpd0RSZHVwQkkxanQtQjVtRWhxWTdpM1JHNW9sWWRwQ0JtMngyZkUxU1pSTGNzNjIzaGxVU0p6V0h6aERLR3k0RUpUR04zUzFMQXJ3VnVuR3pOSXhQZmdEVmR4eXpNRzlmWnN3NVg4T2V2NU5RZUNOWll3NU5mR1Fyd2pNSHFmZmFDQmNubEtnaHlpTHgzMk9BbDk0NlFoNTMxd2VvRkRBMzc4LWZ4bzZVRXE5Q1o2UFd1azJFQllYV0pDelFMd2dmWFo4WWlpNU01eE8zNkRJLUlpa2dRaTlJWDNrZW9MNjFoUQ?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-12T15:26:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
