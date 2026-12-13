@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-13T14:11:36.657869-03:00",
+  "atualizado_em": "2026-12-13T14:28:34.051993-03:00",
   "estatisticas": {
-    "critico": 17,
-    "alto": 18,
+    "critico": 15,
+    "alto": 17,
     "medio": 7,
-    "baixo": 18
+    "baixo": 19
   },
   "itens": [
+    {
+      "titulo": "Vídeo: carro bate no meio-fio e duas pessoas ficam feridas no bairro Bandeirantes, em Sete Lagoas - Tecle Mídia",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRE9ZMkRhNEpocHpjeHhTM3NhX1NYaWhjaVZuV2JTNWhNSzN2eWFyS2ZfWVhDNnhnSjBDSGw1U05TRHAxcU4zNy1udHZqMVFqSHNXYm9wVWd4X2NSR0trV1l5MmxscHZ2UFNpeWFSQnJOR2xLRnJINWxyZkJ1My12YUV3UmZWNmhRRnhydTBqd2RGQjYtVU9ja005OFpzSGFSbE1POUJ3YTdEX3d0ZzNqYUNBNWctT2JieHhleTlLbC1wYVlWREg3SWpR?oc=5",
+      "fonte": "Tecle Mídia",
+      "publicado_em": "2026-12-13T14:20:06-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-348"
+      ]
+    },
     {
       "titulo": "Carreta carregada de peixe tomba e interdita a Fernão Dias, em Carmo da Cachoeira, MG - G1",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb3N0VjQ3RTV6dHI4YjJUMG9zSHg1S1M1RUdicU95NHE0bXJ3Ukc3bXIxRTJhdDd1WkNnS3Q1X1Y4RWFxMG5oLXFiaHFFWFZ2NkZFT05Qd0pwcFBvYkN6dUNaMnd1Qm1wYW4yS0ZKWEFpcnZ6TDJkUVZZaVpON05YNjVEUzBzWm9UR1p0bFhhT1ZBTjJXMGVjbHdVa2czVDFrZkRCQ1J6TlVTQWUteTYycWxTLXpTV1NOdDV2bm5VTjJabjI5OElmRVB6cUszNFHSAd4BQVVfeXFMT1l1NDI0b09HV3dfLXZGN3I0YXdkbndIVDN6ZGhkN01LYU5iQU1jNkpQMHBFNkVQMXY1dHl2R0tXaGFnSFNuQWxDWjZzMTYzSEJ5OXcwMlRhVFRPNExhR2hLbmtkZ3BwNExLdFJEU0x5YXlBdEZPVnlJTEdwNVM2eVVHaGNKWHNia1RVUlBYTEFYRWMyRndHblo5VS1BZzItZ1dwcHNJVmFGTTJIMEw5dlRKTDBNcVNPOE1wX3BKczVaVGVfa2tfZ2hIb3JOUTducEZwb3NlZXVSa0x1S0x3?oc=5",
@@ -471,17 +482,6 @@
       ]
     },
     {
-      "titulo": "Guarda Municipal de Americana morre após colisão de moto com caminhão na Rodovia dos Bandeirantes - RCA1",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ0tzWXE4YUNvOVIxOEo3eUE4TzBfbWNkeDBEXzJJazlfOU9OWlMwaDZMYnFvS3BOZEpYNnd1c2gzOHpaaTFpaENTbnNhMjR5LUFzV0h0NnljUmw2U3pvUjVweWxlcklWVnRrTFZQS2ZSYmg4UlBnV0dSeHFyZHg2MDh1d2dIUF9EWkpNV1JiSjBxWHNoUWpDd24waU94U2ltTFRqanhoV2NSamt6blVTaVRpcXlMa1lCdFHSAboBQVVfeXFMT0NLc1lxOGFDbzlSMThKN3lBOE8wX21jZHgwRF8ySWs5XzlPTlpTMGg2TGJxb0twTmRKWDZ3dXNoMzh6WmkxaWhDU25zYTI0eS1Bc1dIdDZ5Y1JsNlN6b1I1cHlsZXJJVlZ0a0xWUEtmUmJoOFJQZ1dHUnhxcmR4NjA4dXdnSFBfRFpKTVdSYkowcVhzaFFqQ3duMGlPeFNpbUxUamp4aFdjUmprem5VU2lUaXF5TGtZQnRR?oc=5",
-      "fonte": "RCA1",
-      "publicado_em": "2026-12-12T20:05:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
       "titulo": "Motociclista embriagado atropela agente da PRF durante blitz na BR-277, em Paranaguá - Litorânea",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0s2cnJhOG1EejAyS3BMemdwTDBMN042NjZWSW5iZDV1QzlKT2JBVExnbmNHZVRrVmtNVmVXTUwyaTVGa05HaG02NXd2NW9CWWFadU1OUmsxbWcxNDdqNTgxYmZpQldTMXFnemhGWlh6cmxwVjdqWDh4REVXZzY2MEFfRjlGdkZQelpLajI2ajFwV3hzMVM0UUgzT1gtMHRqcXZWT01uSE0?oc=5",
       "fonte": "Litorânea",
@@ -523,17 +523,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Interdição total na BR-381 em Sabará após queda de árvore - Conexão 424",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU2pJYlNzTlNtOHJhdU9MUVFObGh4WUVKSTI0dmNQcW9fRU9YTGNJVkN4eEpwMVF4amFOR0g1aUhpT2lNdG5iTWozM1ZqLW1vVkRyekJvbmFRSGd6UlI0THcyMFVlbWREOE9UaklJbmVPYWtCOTZZeGltRHF1UWc5blEtVTc?oc=5",
-      "fonte": "Conexão 424",
-      "publicado_em": "2026-12-12T18:53:22-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -655,17 +644,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Colisão entre dois caminhões provoca congestionamento de três quilômetros na BR-277 - Portal Nova Santa Rosa",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQXlCQkZkWnY3T094NENaZ184NGc1a1NFWGswU2dnSWNnc3FSTGduRDh2cmJlVWtqVGVZZXpqUUNLS1pBNC1WOTBraFdHM3I5ZG1oZnMxLV9GM2s2NzdHb29IN1BqOVBqbnlDMmlabGswQ0pPamN5dzNzOWJ3RGJ5WVFwek5uZmJYU1RZOEFJSElzV2t2TVI2bktpdmN3NmY3N3dqU3I3N0hJYUs3b3pmUC10dURXbXhqVkRrYmphWjdzbDZC?oc=5",
-      "fonte": "Portal Nova Santa Rosa",
-      "publicado_em": "2026-12-12T14:21:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
