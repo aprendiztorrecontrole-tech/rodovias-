@@ -1,12 +1,56 @@
 {
-  "atualizado_em": "2026-12-13T07:11:35.564201-03:00",
+  "atualizado_em": "2026-12-13T07:51:01.359922-03:00",
   "estatisticas": {
-    "critico": 16,
+    "critico": 19,
     "alto": 12,
-    "medio": 5,
-    "baixo": 18
+    "medio": 4,
+    "baixo": 20
   },
   "itens": [
+    {
+      "titulo": "Carro colide contra poste e deixa quatro jovens feridos na BR-116, em Caxias do Sul - Leouve",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdkdNRVlPWndyZWVGd3dKdDA5QU9GdXI0bGpqZnBCdzNxWmVKcjYwRHNscjdOcVdiSmtYZkxxa21JblB5LWZ3QjhCXzJHMFFNUWdoVGtHUHBXUHB2ci11RTVGcTdOMlM3Q0NsOXhWazJEWE00bjJ0OWRNaUVZa0gyLWxGRTdfTXNHQ0ZDWnN6alQzMHV6XzlyWE93X0lRQTRZVzFtMERidXlCSVJQMzAwc25oZW1sT0pjOTBlNUZPcm5kdFdXSkE?oc=5",
+      "fonte": "Leouve",
+      "publicado_em": "2026-12-13T07:45:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-116 deixa quatro jovens feridos em Caxias do Sul - - Difusora",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZm91ckxjbk1IRlpBUkRCOXRKWUtZM3Y2Wk9ndkIzek1LU0MycEtZeGY5NEZzU2FzUXRNbzllOG94S3BOOVNkaENES0NfeFc1TF9ENzZiLTJqT0Q3bHl3RkJVN3praG9hYlYyckhCaHJUd1ktXzBrUjU0alpxY1BKbFlmeWhBMnhtbVBOWUZ0T0lBTHVCS3pqRA?oc=5",
+      "fonte": "Difusora",
+      "publicado_em": "2026-12-13T07:34:21-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre após colidir contra caminhão estacionado em Nova Bandeirantes - Notícia Exata",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVhrNHZLcUVzbVE3QzFpdDZoZTdnSFpfTkpGdjR4d0V0MzBMSjlGV2REaWx3S3p6TzIzQnVsMjBydElIVnN3SC1mclpfR2tQUEg4ZUkyQ2prMzV4UkoxXzhuYzFqZHhrcVE0bDlZbHNuR0xFTFYwcVk5OS1fOGI3NklmVUczMHl6R2M0SlowakNSd0kxZUpSbUlfMnZtUmdpeDFGdlptUmlaMHU3dUZCallIOHZzTEdO?oc=5",
+      "fonte": "Notícia Exata",
+      "publicado_em": "2026-12-13T07:23:52-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
+      "titulo": "Motorista morre carbonizado após bater na traseira de caminhão parado na BR-153 no Paraná - Radar BO",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3FIUFRrMW9UeEJiREdLUHllQlkwbzBIcEtnZXlMVWQ5SDVkZnRKc3ItelJyUHU2VUNKRWFrbXlMUjRVX2FQS1Q2bWgzRDVhVmY0Rkt4b1VKT2Nsd0NJWnRHYS1kVFB1VVFWYVp6ODNnNVU0OVJyY0VHQ0xsbTJhRkw2QzNCclFBTzdrOWdBbTlsRGh3N3ZMa1YxLVdHQnBjV3l4SFBQNzItdDNJSElKQVFBdw?oc=5",
+      "fonte": "Radar BO",
+      "publicado_em": "2026-12-13T07:16:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "PRF é atropelado por motociclista durante operação na BR-277, em Paranaguá - Portal Alto Piquiri",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFZnNGsyM3FaSVNsd0p4RkZiX2xsTXVDeHRBSTYteTNTTEtXb21OZVpJRmdGaHNzb0lLWmpDMUVlQ3RQeFpiRk1qREJvQ3VXdXo4TFkzdHBYeG9IOWFPNlo2cnZVbFNjdWlDbm8yT2lNWFZGb2xLQ2YtOUk5SVpHRHVJMnZueU81NndqeVJFZEtESGZLRU1vam5JdEluYi1iLXZuX0xObms1R2tnMk5sSUdDVHVYa2ZhYktxellhNDNxZw?oc=5",
@@ -16,6 +60,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Caminhão carregado com frango tomba, sai da pista e motorista morre em grave acidente na BR-376 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TVFhjS25oLWZILVJ2U1l1Z1IxbURGR1hlSHF4bmxvZlg3UGRpbm82U3pJOHFlVnVCYS04RURvS3FoWDBTYVR0UkxCUHNEazFhWF9DU0ZRdTY1ZlNMcU1mSVQwWVIzbDVCUFZEZUVxc0YySHY4WDZ2VlZCVUZ2Z9IBgwFBVV95cUxNTFlPZ3lwejVLOTZrWVozcjRQVWpYNjZmNTlleHN2TFFzVWhkTlpFcXdJV0UycVNxVnRDSjVBYkZVRzRKNmJ6TXJFMnY2czlGUUVXdC1xaVk2QWMxQkNDdU5vdmlwS0ZuMHdGbkFCUE1aNC05YjJReU8za0p0REl6eGpoMA?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-13T06:02:47-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -75,17 +130,6 @@
       ]
     },
     {
-      "titulo": "Interdição total da BR-381 é registrada no km 411, em Sabará - BH 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZC1ScF9tOGdiekNwa0Y2UjZ6Z2Iwa3BoSFdReDIxU0VmQVBtaHR6S1lzMDV3eHBLTkpOQnZWMGVUVjBNUF9lRmlkclZJandrZWRRcExxYzFfd2tqNTRMRWNmTFJ3VnhIMTljSGFuY1hTT0phWWdCdEJ4ZjdiQTFrZW9pYkFZS2VVQ0FWY2pCOGgtXzZtWkU4SEk2YzBQV2s?oc=5",
-      "fonte": "BH 24 Horas",
-      "publicado_em": "2026-12-12T22:19:02-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Policial fica em estado gravíssimo após ser atropelado na BR-277 - Tribuna do Interior",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaGI1U2phbm83N3ZGLVlCck5LSEpCTlBoT21felFSVGdaQl9WMFJ5MDZiNWNGYzVadGdzX0p2dlNOVkJuSVBFa1hZMG8yRGpGN1hycWY5d0pJSzhwSThyVTRkbUtTUndYWkg5MW5laklKYnBaZlJWVDFySHctakFLYVRSdW9lbTVuelBGQTBBZEUtT2ZOMXNmUmRoQkJXRjBybnVuR1AwbEtPNGZmLVBwYWV4ZUdncFBpWVBzMjNaYkRhYWIzejUxalZTeXlFal9CUVhHVDFYZ1ZCcUlCdXpNQlhUOTJLc3VWY21mZnJTZk5UZ0Jad3Jn?oc=5",
       "fonte": "Tribuna do Interior",
@@ -119,6 +163,17 @@
       ]
     },
     {
+      "titulo": "PRF recupera carro furtado na BR-116, em Curitiba - Portal Cantagalo",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGYyc09hQkVHVlR2SmhHdmJLcEVFZ0xFZUQxMjEwZUpFUjQ4cGNqa0F5dXVCbDlZd21naENxdnpJSnlPeGx0c1JxSnZ1S25tZ1B2NFBPV01WUUhLN3JZa2FqTEY1RnFvd3dvdkhZd3U1VkU5T1lpS2ZPRVRqYkRyQUh6QXBJc1hGNDI4V2t4b1g?oc=5",
+      "fonte": "Portal Cantagalo",
+      "publicado_em": "2026-12-12T20:55:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Queda de árvore interdita totalmente a BR-381, em Sabará - Estado de Minas",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZlllMDJQdE1jbEt6czVoT0J3MmZVQnFtWGUxU0l4bks4eGFLMEpfQjU1anRReHZyT0FMTUpYZDZxWmtMU1ZJcnpxQjVQVlo5Snd4VTdyM0d5VDU0TklHTGxOWlN3S1dpLVN1bTl3X3MtdnNLYUh2TER0aVU4dkpLUU5tY0RCdU8wQ0tpd091UUIzNk9wS3laekxrdkJRNzFOcWhfTzJkc3DSAa4BQVVfeXFMTjRtcEZNbHA3UVQwUWJfZGFKOUg0eVBpWFdTMk5raVloc0JsR3BRMHdFUE41R2xCVFRiWEVRVFFnMXFMQ3lrMUhnc1RuVlNxeVM3bmQtRXl4ZHBOTnVpYW1mWkVucUFORnVFQnZBVnBOQmNlM1FmblNFMHVKa1NOYk54NzdKRm9sZ0VvUkNsb3Bmd1ZGLUE1TmFFOS1sdGJLVnJYel90V1k1aGI1eG13?oc=5",
       "fonte": "Estado de Minas",
@@ -127,6 +182,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Guarda Municipal de Americana morre após colisão de moto com caminhão na Rodovia dos Bandeirantes - RCA1",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ0tzWXE4YUNvOVIxOEo3eUE4TzBfbWNkeDBEXzJJazlfOU9OWlMwaDZMYnFvS3BOZEpYNnd1c2gzOHpaaTFpaENTbnNhMjR5LUFzV0h0NnljUmw2U3pvUjVweWxlcklWVnRrTFZQS2ZSYmg4UlBnV0dSeHFyZHg2MDh1d2dIUF9EWkpNV1JiSjBxWHNoUWpDd24waU94U2ltTFRqanhoV2NSamt6blVTaVRpcXlMa1lCdFHSAboBQVVfeXFMT0NLc1lxOGFDbzlSMThKN3lBOE8wX21jZHgwRF8ySWs5XzlPTlpTMGg2TGJxb0twTmRKWDZ3dXNoMzh6WmkxaWhDU25zYTI0eS1Bc1dIdDZ5Y1JsNlN6b1I1cHlsZXJJVlZ0a0xWUEtmUmJoOFJQZ1dHUnhxcmR4NjA4dXdnSFBfRFpKTVdSYkowcVhzaFFqQ3duMGlPeFNpbUxUamp4aFdjUmprem5VU2lUaXF5TGtZQnRR?oc=5",
+      "fonte": "RCA1",
+      "publicado_em": "2026-12-12T20:05:21-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
@@ -339,17 +405,6 @@
       ]
     },
     {
-      "titulo": "Atualização dos bloqueios e desvios de trânsito para simulado deste domingo na BR-116 - Notícias da Aldeia",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNREhtaEFUMFhoTi1DV3REQ1EyUkNfc0lCM3BZTVZNRW8yMkdCendqb1Qtd1YzVkszVmNzbHI0MlAtSjR2WXMzaVZkcmUxV0hxTDNWYXh3cmtSWFJyd3hIRFhKVkFaX2dqMllKMmlva3gtdHUtWDlra1ktN3hWd0VEd1FMR01RLU1vRXR3eWNMQ0ZwSTVmMkxreUU5REZuZE1TRlRZeHVQTmFlYk1yd0NHLV8wM0ZsdU40alE?oc=5",
-      "fonte": "Notícias da Aldeia",
-      "publicado_em": "2026-12-12T14:39:24-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Colisão entre dois caminhões provoca congestionamento de três quilômetros na BR-277 - Portal Nova Santa Rosa",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQXlCQkZkWnY3T094NENaZ184NGc1a1NFWGswU2dnSWNnc3FSTGduRDh2cmJlVWtqVGVZZXpqUUNLS1pBNC1WOTBraFdHM3I5ZG1oZnMxLV9GM2s2NzdHb29IN1BqOVBqbnlDMmlabGswQ0pPamN5dzNzOWJ3RGJ5WVFwek5uZmJYU1RZOEFJSElzV2t2TVI2bktpdmN3NmY3N3dqU3I3N0hJYUs3b3pmUC10dURXbXhqVkRrYmphWjdzbDZC?oc=5",
       "fonte": "Portal Nova Santa Rosa",
@@ -358,17 +413,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Incêndio em caminhão bloqueia pista e causa congestionamento na BR-116 em Campina Grande do Sul - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcmp4cmJwbmlRNFctek5OSGxQQmFUNms4eU5HVVdoQ3lnZHlXOV9XRlFtTDdJRjRVNUdBMVVmZEJUR09zTHFzOG5jMko4X1FrTjRVcDRnenB1d05NZ3VQM0tkVGhiVVg5VFAtSzB1SE9aSkFYZXV6TUtWNUZKa1FwcF9oMjd2Sk00RVdWZjVBZE5PMl9YSjNOUmw4dWs5ai01UkV5ZWxn?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-12T14:17:07-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
