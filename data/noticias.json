@@ -1,23 +1,12 @@
 {
-  "atualizado_em": "2026-12-13T19:49:24.410408-03:00",
+  "atualizado_em": "2026-12-13T19:52:30.009744-03:00",
   "estatisticas": {
     "critico": 14,
     "alto": 19,
     "medio": 7,
-    "baixo": 17
+    "baixo": 16
   },
   "itens": [
-    {
-      "titulo": "Acidente entre i30 e Ranger deixa motorista em estado grave na BR-277 - pretonobranco.com.br",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU1JLN1EzeHU5UmRXLTVHeGs4Z1Ftb2JmQnBvdDZidl9kMkFSOEh2QWY5ZWwwRWk3WUd0eWRRSU9MS3psYlhINDBPa3VXT0M3VE53WS14bzVVd1dFb2s2dWxRRnladlcwOUJoNVRUVnJRdGZ5UVkycGlSODBVWlZvWjVkbkowWUdlVElQRUFBX2ZpWVl4UU1ER2d5Q0hfanZIakJWM0xqVmszT1BuS0NLYkdn?oc=5",
-      "fonte": "pretonobranco.com.br",
-      "publicado_em": "2026-12-13T19:38:55-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
     {
       "titulo": "BR-277, na Serra do Mar no Paraná, terá bloqueio total nesta madrugada de segunda - Bem Paraná",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUNkY3WExfcU9vcURxY0w5akdTNnpWQ3loMXZqbHVWT3hUejFLQmRWY2dSdXc0dy0ydUkwT3pyMDh6LVdYODE2WjBPRGFsaE9CQ0hFdmdVQ0swWV9zbGFMRThHblNmUTFUSDYwbjhaTFNYQi1KY2dKcUhnMNIBgAFBVV95cUxObkRnWnludk5aN2FSTUJ2NzR5cUxJNUFFQWhxODVURzVaeHR5SzcyQ2Y0SEY5NGRyc0VBa2QwcG1TZWNqa2t1YXhBRGw3UExYNlhSbDBaRFhLSzBUZC1DN29VQk5DRnk4S3JCa005SFgtcHZoVXFzVDJZZVVqaVp0Uw?oc=5",
@@ -60,6 +49,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carreta e carro deixa feridos e interdita totalmente trecho da BR-101, em Rio das Ostras - G1",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYmptZXdkQlR3eC00U2xlX0VwY3F3S2x2QWozTDF2OW9uRW1XeXZiaFRCN0NxTGZGY0pnSkV5dUVZLVFHaHNJQmxqTWRKaXRrS2c1UDFTMW03dTRqSU1sa0x4VzM4VFpZX1E4Y0NtWDZoNnhoSnBtTnFfNndUeG1URnJTNjRKNW9TN2JPVkdYRlhNanA2TzVDUFNFRTZQOXZkeUQ3TFVKQ3BNSkVndVgtSFNnUzZlMVVqbGZodjdjVm04eXBDZXIzQVhPR2dIU3VudFlPejhnbl9aRHZrYmJDM1U5aDBnZTVJZ2VjUmljcDhDRzU3SWx3V2tVZW3SAYsCQVVfeXFMUGNBV3FtblR5aWlIUlFRZVhUNEhDS1BJUUNLODFnby1uRjhWVExkek0zT1JKZ1NsZ0V0QWNjXzNsM3pzZVJYN3FzbVF4MXBVNTVyQURTTFBtZTg2VFdvNUxBa3N6d09kVUlqQUdVeVU2SGlIeERBN1lLdTVyZnoxdkk2bi10MXNEYnRXRnNEQnp3X2R6dWpxUUJSU19MMmc1R3NjTzdhQU02dFRPNlRKeG1jbmN6ZEdadXVwQmxyMThoTHVmNmVCdEhSUUtzYWo2ZHVERGZUSF93ZURTNE04YVJPclJfR1lJZ21qUVRRcU01R2xzQ3Vfd21PeHNmMTFzQm5zVFNtVGFEaHRZ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-13T17:58:46-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
@@ -622,17 +622,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Vídeo - Queda de árvore de grande porte interdita totalmente a BR-381 nos dois sentidos, em Sabará - Itabira Online",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVDdRYnEyZEtBWVJIYjExVFUxZ3kwS3ExTkpOM2c2RXZ6ZjAyaU1NcVU2b2tFc2tfeXZqV2JPTlJ4RF9tTlVpN1o5TE1GZ29hdTFMbmxjSEo1MGRXQ216WWRmNFpucXd4bllCaWhhVm1qZk15SWVjdU8xc3lxZlBYZzNxWmtDUFVfTml5SnRLbHBOLXlTaUUzYUl1VkNhZkpWalhpT09SZ1A5bHU1T2xrMzhUcjl3Rmg1N0h6YVJyZHYyWWpJSFV4XzJEZnI3RlktMEE?oc=5",
-      "fonte": "Itabira Online",
-      "publicado_em": "2026-12-12T19:51:58-03:00",
-      "resumo": "Queda de árvore de grande porte interdita totalmente a BR-381 nos dois sentidos, em Sabará",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
