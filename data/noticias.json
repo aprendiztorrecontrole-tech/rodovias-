@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-13T00:12:03.560536-03:00",
+  "atualizado_em": "2026-12-13T00:23:48.876397-03:00",
   "estatisticas": {
-    "critico": 17,
-    "alto": 13,
+    "critico": 18,
+    "alto": 12,
     "medio": 6,
-    "baixo": 22
+    "baixo": 23
   },
   "itens": [
     {
@@ -184,17 +184,6 @@
       ]
     },
     {
-      "titulo": "BR-381 é interditada após queda de árvore em Sabará, MG - Conexão 424",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMk05Y19uZzUwMXE4UGdGdnMzUmhoNUMxSXdVSmxpa1BFcWdZakR5dVN0dnp0UTZZZGQ2Y1J3YlBpcWgwaFhRVUdkQTZIOGVGUlF0cFFReDVCVk5QVVRycFhBaWtXNDFndFJwQTBja3d5eFlLYnhwTS1jV0lOdzJuU1FVdDBaOWFybWdzdDZQZ2s5WGM?oc=5",
-      "fonte": "Conexão 424",
-      "publicado_em": "2026-12-12T18:54:09-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Interdição total na BR-381 em Sabará após queda de árvore - Conexão 424",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU2pJYlNzTlNtOHJhdU9MUVFObGh4WUVKSTI0dmNQcW9fRU9YTGNJVkN4eEpwMVF4amFOR0g1aUhpT2lNdG5iTWozM1ZqLW1vVkRyekJvbmFRSGd6UlI0THcyMFVlbWREOE9UaklJbmVPYWtCOTZZeGltRHF1UWc5blEtVTc?oc=5",
       "fonte": "Conexão 424",
@@ -294,6 +283,17 @@
       ]
     },
     {
+      "titulo": "Engavetamento na BR-381, na divisa de Betim com São Joaquim de Bicas, deixa três feridos - O TEMPO Betim",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdmtZYWFYN0JyWFlHV3duZU4tNHptQ2F1X1pKSkdvbzZfYVBFdzc2SS0tMXNmRlVJNFBnWkoyNTBkYUM1Uk9lZDZ4ZDdfb3p0YnRVVnctTnp6SHpvTmV3OUIxQzVMUnQxQktzUFlFc0ZibkktdzhxOGJER2ZvcndmdzAxX21HOE1Kc0YwMGpsQVdTUTh1OXVUSUdLaTItbEFOVkFSWnBEaXBqTXBHWUg3YlRON3E5RkdIY3RjTGFERDNCcXphUzlwTjJzd0djejYtblHSAdcBQVVfeXFMT2xocEFHZG5TVktiR1p5Y2Q0Mk1JQjZPR0dPckNZMTJwZzBVaEo2RUJHNW92dDh2dlZZMzhfUnpXNWlreVVPcFkyT0tncEJWNG51REtSRGhGbGxyY1lPVG5ZNHFvbjA0eGhzUVl1MktSaFUyNU9RX3ctSGVrb042aEltM0g3QlRRZkdPaWFOS3FJTWJKTF9DMUNxVmoxOFA0ZnB4QlFhWXJXQkRENGtDY2NPNW9RdkdyYXhxcW9veFJOV2x0VFR4cjdCTkgtcm1OTlBsMTdtUDA?oc=5",
+      "fonte": "O TEMPO Betim",
+      "publicado_em": "2026-12-12T16:42:47-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Após retirada de 420 toneladas de rochas, BR-277 tem trânsito normalizado na Serra do Mar - Portal Nosso Dia",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjNqd3RhTGRkTEtyZ1QwNFE2ZEdLRXFQR3VBcExXUGJ5TkhZWTBHT0tMZlBqM1NCdkxHUkw0X19ISFBIeXRPLW9HRHFsa2ZHUUJJbEFIeXdiSFY5alhTbDZkZVo1SkFPdXFDQ0p6blN0c3N0QS1hMmtCRExVTm5qZGJrV250bEhXWHAtVUlVLXl6TFB6U053OS03THBiV2JRN1hVMnhtYzhQZEVHX2tKNl93QQ?oc=5",
       "fonte": "Portal Nosso Dia",
@@ -368,6 +368,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Incêndio em caminhão bloqueia pista e causa congestionamento na BR-116 em Campina Grande do Sul - Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcmp4cmJwbmlRNFctek5OSGxQQmFUNms4eU5HVVdoQ3lnZHlXOV9XRlFtTDdJRjRVNUdBMVVmZEJUR09zTHFzOG5jMko4X1FrTjRVcDRnenB1d05NZ3VQM0tkVGhiVVg5VFAtSzB1SE9aSkFYZXV6TUtWNUZKa1FwcF9oMjd2Sk00RVdWZjVBZE5PMl9YSjNOUmw4dWs5ai01UkV5ZWxn?oc=5",
+      "fonte": "Mobilidade Sampa",
+      "publicado_em": "2026-12-12T14:17:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
