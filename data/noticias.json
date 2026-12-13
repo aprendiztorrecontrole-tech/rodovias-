@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-13T14:53:08.621264-03:00",
+  "atualizado_em": "2026-12-13T15:06:39.046668-03:00",
   "estatisticas": {
-    "critico": 16,
+    "critico": 15,
     "alto": 17,
     "medio": 8,
     "baixo": 20
   },
   "itens": [
+    {
+      "titulo": "Mais de 400 toneladas de rochas são retiradas da encosta da BR-277 - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT0pBZUU4UUx0QzRoVTdpZzhuU2RfdkNCQzhaOFNYdmlRbDVwUTdfbUsyOTdnM0VnMHpERnQyQVJjWDJ1WkdGOUl2b3pBNXE4SDU2YWNnOWotWU5lZHpVQy1Dck81dnZTMjBiTTBJQmpuTHFpenNiUm55TnA4b2J0Slp5NXQxR2tYN25KSnljSUx5RG9FNlMydm9rOFJaYWM?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2026-12-13T14:54:54-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "BR-277 terceiras faixas Curitiba: EPR libera novos trechos nos dois sentidos entre a capital e São José dos Pinhais - Folha de Curitiba",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPek1WVUdTWGxyT0tCWldVRW5mcmswSllZRkoyM3F4MnoxZ3l5X2ZpV01oMXdrRmtpOHJ2dy1ZMFgyWEtuQlYtWTFMQ0owbi1zamt5Z3V2MS1lRkZ4RFdDRmd6R0JwcURidHlNRW1Id0xvczB3ZFRoTUhSYTNrR2dyMDFqRW10akluajBTRFp3?oc=5",
@@ -16,6 +27,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro e moto deixa homem ferido na BR-369 - TNOnline - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWFZZN3RlMXg2SUloNlR2em9qNnY4aTEtclVxb0w0R2pnTl84ZW15OTBNeUJuZWNua2dueHJFdTJXMXhzaDNkU2JqNEdHQnZtT2NlRDF0UjEyU3RaU3FraE9hbHZzeUFmNTJlaENhZGs0VmRHUzEyXzFXLXUyMEJ0Ykt3SktMRU1XdWw3M3c0MkFXX2RDMnNTMlo4dkR6ZDBmOTBzTFFqNmZNaHhV0gG3AUFVX3lxTFA1ZDdXNjBscnVuOExidFZ5ejNqdU5BQlN2eENfbGJ6R2Rzek1nNXlNbkdyUG14NEpRUFA4cFZia1BIclJhVUdKSDB5ZnlsWWN0Y2Zab0xwWlhZLWxWSkhLMUhVUXpqSVpmczFaa3R1TzdQdjJVQldlS1dHMmlUWDQ3QU1sZEVzRkVZbEFxcEp4YlAzSy1RT2JJb0tzLUZZSmFYekJFT051clpXNWl6RnBGRnlPQUQ2QQ?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-13T14:42:18-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -104,17 +126,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Policial rodoviário federal é atropelado por motociclista embriagado e fica em estado grave na BR-277 - Ponto da Notícia",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU3FDTl9DNnJPRVoxUjF3VTJENUVKc2ZEdmJtVTNweHZHNjJvdHVuY0FmQ1B0ZnBPVDRMc1lsMHJySWgzNjVjdlRxYV9ONDRFYngzN3pKV0d3eVVvb1F4TG5kRWNYd0RsdVh0T0ZxRlNUR09DUHQ0aVZCTmR5NWpob3FBTWwyTFhJQmZQTVZmLWVOR2tmUmZtenNMRHJHVzJ0b3UxeFllcmZCel9uM3kyNkNGbnNiVFFZZTd0SjI0bmx3dTFfc05yVmZKOGdfUTAzRjlJZUxUOA?oc=5",
-      "fonte": "Ponto da Notícia",
-      "publicado_em": "2026-12-13T11:42:01-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -515,17 +526,6 @@
       ]
     },
     {
-      "titulo": "Guarda Municipal de Americana morre após colisão de moto com caminhão na Rodovia dos Bandeirantes - RCA1",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ0tzWXE4YUNvOVIxOEo3eUE4TzBfbWNkeDBEXzJJazlfOU9OWlMwaDZMYnFvS3BOZEpYNnd1c2gzOHpaaTFpaENTbnNhMjR5LUFzV0h0NnljUmw2U3pvUjVweWxlcklWVnRrTFZQS2ZSYmg4UlBnV0dSeHFyZHg2MDh1d2dIUF9EWkpNV1JiSjBxWHNoUWpDd24waU94U2ltTFRqanhoV2NSamt6blVTaVRpcXlMa1lCdFHSAboBQVVfeXFMT0NLc1lxOGFDbzlSMThKN3lBOE8wX21jZHgwRF8ySWs5XzlPTlpTMGg2TGJxb0twTmRKWDZ3dXNoMzh6WmkxaWhDU25zYTI0eS1Bc1dIdDZ5Y1JsNlN6b1I1cHlsZXJJVlZ0a0xWUEtmUmJoOFJQZ1dHUnhxcmR4NjA4dXdnSFBfRFpKTVdSYkowcVhzaFFqQ3duMGlPeFNpbUxUamp4aFdjUmprem5VU2lUaXF5TGtZQnRR?oc=5",
-      "fonte": "RCA1",
-      "publicado_em": "2026-12-12T20:05:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
       "titulo": "Motociclista embriagado atropela agente da PRF durante blitz na BR-277, em Paranaguá - Litorânea",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0s2cnJhOG1EejAyS3BMemdwTDBMN042NjZWSW5iZDV1QzlKT2JBVExnbmNHZVRrVmtNVmVXTUwyaTVGa05HaG02NXd2NW9CWWFadU1OUmsxbWcxNDdqNTgxYmZpQldTMXFnemhGWlh6cmxwVjdqWDh4REVXZzY2MEFfRjlGdkZQelpLajI2ajFwV3hzMVM0UUgzT1gtMHRqcXZWT01uSE0?oc=5",
       "fonte": "Litorânea",
@@ -611,17 +611,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Policial da PRF é atropelado durante fiscalização na BR-277, em Paranaguá - TVCI",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUTZkakZ6YU9kZDZ1WWRtX2xEV3hqcENEUGFQRmRYWU44eV9fYWdzZkxfbHpzaUtCWkVabndad1cweHQxMmZNaFhtTkVMR0xPUDFfLTRHUE9sN2hxMFJSVkVkRHN3OU1EUGIwMjJfb1lyNUtqR1pBM0ZoT1B3NlViQVNXYUc1REtmd1lKbHROM1lfSm9HRzhld0tZaTFQV3dpUTFWdnVtNA?oc=5",
-      "fonte": "TVCI",
-      "publicado_em": "2026-12-12T17:57:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
