@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-13T20:48:08.532111-03:00",
+  "atualizado_em": "2026-12-13T20:53:40.934002-03:00",
   "estatisticas": {
-    "critico": 16,
-    "alto": 21,
+    "critico": 17,
+    "alto": 19,
     "medio": 7,
-    "baixo": 15
+    "baixo": 13
   },
   "itens": [
     {
@@ -16,6 +16,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal mata uma pessoa e deixa três gravemente feridas na BR-116, em Mandirituba - Portal Cantagalo",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVHpxZDMwR19UazlXcVd6STBuUXJ2REpjRmJqdFdyOTZGcW16RlY3ckRhVUZYWjI4SDVERTNtYW1KM2RUU1RCT2lqN3hybUFUbTVLSUNVZ0t3MVRwVl9vMXJBUGlHR014NURoVmszOVRPZ0dES1hSSllqaTNPRDRxWTBITTU2UktnU3pKZG9yb28zQ3RqOU1QaDliRmpHTGs2RFRsWTRjMFRKS2JEeTg4eHNpZDc2T3A4WU9oR21sYWVieFVjM3c?oc=5",
+      "fonte": "Portal Cantagalo",
+      "publicado_em": "2026-12-13T20:13:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -71,28 +82,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "PRF é atropelado durante abordagem na Br-277, em Paranaguá - Band",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcDJVVmlqRlU2amhYYjVUN1FvZF9uUnBMenlLSnVsWENnT3FUMFFHWFFya2lCUjlDZnQya2FjSDFqeTN6bUxDSlczSEZCUG9ZeUotdnFBSTY2bEEzWHhUME0wY2lkSTNVT3huZlpQYjVybVhaNTdTZ1pEVmtLeFVJUngxbVo5bTNXeEpyUWtwU01PSWQ3N05HbQ?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-13T18:03:53-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carreta e carro deixa feridos e interdita totalmente trecho da BR-101, em Rio das Ostras - G1",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYmptZXdkQlR3eC00U2xlX0VwY3F3S2x2QWozTDF2OW9uRW1XeXZiaFRCN0NxTGZGY0pnSkV5dUVZLVFHaHNJQmxqTWRKaXRrS2c1UDFTMW03dTRqSU1sa0x4VzM4VFpZX1E4Y0NtWDZoNnhoSnBtTnFfNndUeG1URnJTNjRKNW9TN2JPVkdYRlhNanA2TzVDUFNFRTZQOXZkeUQ3TFVKQ3BNSkVndVgtSFNnUzZlMVVqbGZodjdjVm04eXBDZXIzQVhPR2dIU3VudFlPejhnbl9aRHZrYmJDM1U5aDBnZTVJZ2VjUmljcDhDRzU3SWx3V2tVZW3SAYsCQVVfeXFMUGNBV3FtblR5aWlIUlFRZVhUNEhDS1BJUUNLODFnby1uRjhWVExkek0zT1JKZ1NsZ0V0QWNjXzNsM3pzZVJYN3FzbVF4MXBVNTVyQURTTFBtZTg2VFdvNUxBa3N6d09kVUlqQUdVeVU2SGlIeERBN1lLdTVyZnoxdkk2bi10MXNEYnRXRnNEQnp3X2R6dWpxUUJSU19MMmc1R3NjTzdhQU02dFRPNlRKeG1jbmN6ZEdadXVwQmxyMThoTHVmNmVCdEhSUUtzYWo2ZHVERGZUSF93ZURTNE04YVJPclJfR1lJZ21qUVRRcU01R2xzQ3Vfd21PeHNmMTFzQm5zVFNtVGFEaHRZ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-13T17:58:46-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -203,17 +192,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Ponte São Raimundo, de cerca de 477 m, será inaugurada terça na BR-116 em pacote de obras de R$ 309 milhões - CPG Click Petróleo e Gás",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdnBJcV96cGRWTjU1SFVxYU5BbjlQWmR1QXRHUDRyQjIyNnNSTjF3Q1lBVjkzUzVQZlNEaFlKNmVFZmRlc0ZNeGJPYlcxaUJ6a05lRjdGQndvUWpHa05RU1RTemJYY1VOOGlKbHN0RXh0cmVwOVBMUmpVay1IRU1jQ3ZjaEhSR1FuNWg1S3dCaWlmNGFNSkJWQmZDVktkbzJrSzB3a2d4eVM2dW43Q3lqc0tfYXE2NmNrdE40Zm1PQm56S3Q3VXdfdlRvZVc5YjlMTmJOQWwzNlJfM3Uz?oc=5",
-      "fonte": "CPG Click Petróleo e Gás",
-      "publicado_em": "2026-12-13T14:21:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -578,17 +556,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Motociclista desobedece ordem de parada e atropela PRF na BR-277 (PR) - Estradas",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeEF2X1pPXzJON2dyREIyaFA4QXJ2bjhDaHRVd2Jiako5YVJnc2hBeWdKZUNHTHloNXZHc0d4eUlhdVd2N3F3czJzVHRqVmNpaUs4QjM3MFJ4WktSYkYwdmV2d2tmTktFN0lFQkZ5VlFpS1RIZHk3MDdXYUJCVm1oU1ktSWdaN3JRSEJkbXMwZHFTWExKOVlSdFZud2hoM2djeU84M0dLcThLclVVR1pXbVM1SUxGbVE?oc=5",
-      "fonte": "Estradas",
-      "publicado_em": "2026-12-13T00:27:56-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
