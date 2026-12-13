@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-13T05:33:18.124278-03:00",
+  "atualizado_em": "2026-12-13T05:49:20.481746-03:00",
   "estatisticas": {
-    "critico": 18,
-    "alto": 13,
+    "critico": 19,
+    "alto": 12,
     "medio": 5,
-    "baixo": 22
+    "baixo": 21
   },
   "itens": [
     {
@@ -42,17 +42,6 @@
       ]
     },
     {
-      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de sábado, 12 de dezembro de 2026 - Lance Goias",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSzFFeFlMdExrR05VWTNScEJ4WFN3Y1RLNEM2NWtOalNfODdkYzNqM3VBU0tzY1VZVk5tdEJGTU55WDF5VW1SVWJDV3pVZDRuRUFVaXdDeFdTOGZ1YlhvZXpjV29wMm9zS0htcDNtbDAzb3ExZE5CeWJSbm9XZjJDdllqTW95WWUzRHhzWFlvaXdOTFd6b0VQMXNUeFBoOWhxcXNSVFhXTG5odw?oc=5",
-      "fonte": "Lance Goias",
-      "publicado_em": "2026-12-12T23:44:18-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
       "titulo": "Motociclista morre após perder o controle e bater em defensa metálica na rodovia Anhanguera em Valinhos - Mobilidade Sampa",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcXNRNlhwaC1NVzE5bV96VjdHbExQUklJYy1MdlZ2NFhNd1huOVRmN2dtdEpndDhEV1BWZFpuY2x3LXZONmFVdmliQkhLQVd4R19fZFh5TWdfUkxuX0F0MnBia1VxbDhDOXoyM29mU1V2V1o2UUxlRTlrcWl0NGx0QTB4R1ZwSzNjbDk2dk1RdHJZTnRWU0RldDZR?oc=5",
       "fonte": "Mobilidade Sampa",
@@ -72,17 +61,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Interdição total da BR-381 é registrada no km 411, em Sabará - BH 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZC1ScF9tOGdiekNwa0Y2UjZ6Z2Iwa3BoSFdReDIxU0VmQVBtaHR6S1lzMDV3eHBLTkpOQnZWMGVUVjBNUF9lRmlkclZJandrZWRRcExxYzFfd2tqNTRMRWNmTFJ3VnhIMTljSGFuY1hTT0phWWdCdEJ4ZjdiQTFrZW9pYkFZS2VVQ0FWY2pCOGgtXzZtWkU4SEk2YzBQV2s?oc=5",
-      "fonte": "BH 24 Horas",
-      "publicado_em": "2026-12-12T22:19:02-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -479,6 +457,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Jovem de 22 anos morre após carro ficar prensado entre caminhões na BR-101 em SC; mãe fica ferida - G1",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYThheWNNUnNFdkZTVWx1NGtCYkdBa2UwX0JYM2tIVlhPMHdJY0ZIdlo5VUZLSl9rVVBxVllZVXVZVmxZSVJWRXp5VENSdTFMRGFGbTk4YldEY1JBQ0JxOHJjQVBxVkgwT29qNnNWMnlsR0RhdFRLLVFvUzdmSC1nanpGeHJlU2tqUXFQNDE1ckl2cDRGczRpbmpYeEd1NF8xdWJfUUl5VUFTb1NNNnlKeVNpZUI0MVVjMzZhU1kwNXJtZnZwbG1OUVFFMEdScHB5RUNzRDNXZFc0QkxqeHFybnhWVGpkQdIB5gFBVV95cUxPYThheWNNUnNFdkZTVWx1NGtCYkdBa2UwX0JYM2tIVlhPMHdJY0ZIdlo5VUZLSl9rVVBxVllZVXVZVmxZSVJWRXp5VENSdTFMRGFGbTk4YldEY1JBQ0JxOHJjQVBxVkgwT29qNnNWMnlsR0RhdFRLLVFvUzdmSC1nanpGeHJlU2tqUXFQNDE1ckl2cDRGczRpbmpYeEd1NF8xdWJfUUl5VUFTb1NNNnlKeVNpZUI0MVVjMzZhU1kwNXJtZnZwbG1OUVFFMEdScHB5RUNzRDNXZFc0QkxqeHFybnhWVGpkQQ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-12T10:27:21-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
