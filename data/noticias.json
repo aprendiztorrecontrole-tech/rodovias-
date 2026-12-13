@@ -1,21 +1,65 @@
 {
-  "atualizado_em": "2026-12-13T11:05:02.960219-03:00",
+  "atualizado_em": "2026-12-13T11:39:57.513256-03:00",
   "estatisticas": {
-    "critico": 19,
-    "alto": 15,
-    "medio": 6,
-    "baixo": 17
+    "critico": 18,
+    "alto": 17,
+    "medio": 7,
+    "baixo": 16
   },
   "itens": [
     {
-      "titulo": "Pneu estoura, ônibus derruba poste e atinge moto na Anhanguera - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ19Velh3TURSdzBNdDYzNTJnTXpfdmlDT2JSQzBBY3lQdjVDcDdIcHZXLXdVdXo4QXNIbHFydTBJOHRpOHFPZDFkdVJlZ1ZYOGFUdEk5X0dCTlRIMko2aFdfWVJ4eXVrcnNDNXN5WWRHbnBmdHE5VW1LdGxjYnNETXZjeDJadVU0N0Z3ZjVBeHpNSUxkNkVNOWczQmZVNDJtaEx1eA?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-13T11:01:17-03:00",
+      "titulo": "Motociclista perde a vida após colidir em guard-rail na Rodovia Anhanguera em Valinhos - Comando Notícia",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOUtlS1REVUR0SHNnNGN3LVpLTkpDTnNmRFNfUEJBX1RKSkRwSndVV2pwZkdHUXFqb3l3aTFxSE1pN0EyN0lzSkhsSTNBSHdqWU5XLVlaM2VzekZxOVZybnpTTmxmbzdtLXZXUDVwdUlRUzNwUk1UTHNhTWVJdVhIVk1EVHJNUlBtamFSdlczWXpzN3hGTVJORDUzdWJVSWpQLU8xVk04c2JCc0NzTEl3R1JOeWUxWnZZ?oc=5",
+      "fonte": "Comando Notícia",
+      "publicado_em": "2026-12-13T11:24:44-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Motociclista atropela policial rodoviário federal durante fiscalização na BR-277, em Paranaguá - Correio do Lago",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUW5RTTdQdHhpN21weElJbUxkOXhOUFA2a2lWZHJFOEF6RFpDV0RuLUVYZklGNFhmcU8ycUdhLXpWQV9qQk1tdHladFFCR2dWRU9vUzdlNHRaa2xWaENjaFMyOS03UVNHTTBkQ0FjS2VELVVrb1VjTUtwR1pVUTQ1cGhFR21vc0tuLVFmMUN5MVVYV2ZfTzZzdFYtc3JNQWJaTVJELUhVUGlHYjNvTnJERWY4dW9VcjktYlZMOUZ3YW9xTU9kNG9RQmtVdXFsakJkUTNySnhIQWQ4QQ?oc=5",
+      "fonte": "Correio do Lago",
+      "publicado_em": "2026-12-13T11:23:58-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-13T11:16:06-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Pneu estoura, ônibus derruba poste de Wi-Fi e causa acidente com moto na rodovia Anhanguera - Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ19Velh3TURSdzBNdDYzNTJnTXpfdmlDT2JSQzBBY3lQdjVDcDdIcHZXLXdVdXo4QXNIbHFydTBJOHRpOHFPZDFkdVJlZ1ZYOGFUdEk5X0dCTlRIMko2aFdfWVJ4eXVrcnNDNXN5WWRHbnBmdHE5VW1LdGxjYnNETXZjeDJadVU0N0Z3ZjVBeHpNSUxkNkVNOWczQmZVNDJtaEx1eA?oc=5",
+      "fonte": "Mobilidade Sampa",
+      "publicado_em": "2026-12-13T11:01:17-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
+      "titulo": "PRF atropelado na BR-277 permanece internado em estado gravíssimo - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa2xkQy1DaTlrVGVXNEI4emhZM3BuVDVzem9MeXhjZWprb0tIbVV3WXB2dUlKSldGNTdGem5kYjJiTzFCNzNCazR1RFNfTElRX3JxXzFuOHVEclFDOXA5dF9nZnNZanRGMmF6akk0RjV0Nl9iMXExUFF5YnB1U0dkc2sycjRpRTNzN2Z5S3ZNUzlScUpNNUxYQzNUcVBYQQ?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2026-12-13T10:30:08-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -71,17 +115,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Queda de árvore bloqueia os dois sentidos da BR-381 em Sabará - BH 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHdJbXdxQkRJcWU5dTBFUFoxSnhlb2tWR29MYTkzRWlyVENkVGd0cmhxSjRhek9PbzRkY1JoekdwVmpfV2lmcklZdnVRZUpUeWJIeFl3S2xEa05aR3pPRC1yVXJZRXVWdzdjZ0pLT25wLUVxYkJYM2RQMDZrMVBLalhTQ3dJek5FTnIzRUZEaEkwMExfV09Jb1JKdG15SEFuUGc?oc=5",
-      "fonte": "BH 24 Horas",
-      "publicado_em": "2026-12-13T09:40:20-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -350,17 +383,6 @@
       ]
     },
     {
-      "titulo": "Guarda Municipal de Americana morre após colisão de moto com caminhão na Rodovia dos Bandeirantes - RCA1",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ0tzWXE4YUNvOVIxOEo3eUE4TzBfbWNkeDBEXzJJazlfOU9OWlMwaDZMYnFvS3BOZEpYNnd1c2gzOHpaaTFpaENTbnNhMjR5LUFzV0h0NnljUmw2U3pvUjVweWxlcklWVnRrTFZQS2ZSYmg4UlBnV0dSeHFyZHg2MDh1d2dIUF9EWkpNV1JiSjBxWHNoUWpDd24waU94U2ltTFRqanhoV2NSamt6blVTaVRpcXlMa1lCdFHSAboBQVVfeXFMT0NLc1lxOGFDbzlSMThKN3lBOE8wX21jZHgwRF8ySWs5XzlPTlpTMGg2TGJxb0twTmRKWDZ3dXNoMzh6WmkxaWhDU25zYTI0eS1Bc1dIdDZ5Y1JsNlN6b1I1cHlsZXJJVlZ0a0xWUEtmUmJoOFJQZ1dHUnhxcmR4NjA4dXdnSFBfRFpKTVdSYkowcVhzaFFqQ3duMGlPeFNpbUxUamp4aFdjUmprem5VU2lUaXF5TGtZQnRR?oc=5",
-      "fonte": "RCA1",
-      "publicado_em": "2026-12-12T20:05:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
       "titulo": "Motociclista embriagado atropela agente da PRF durante blitz na BR-277, em Paranaguá - Litorânea",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0s2cnJhOG1EejAyS3BMemdwTDBMN042NjZWSW5iZDV1QzlKT2JBVExnbmNHZVRrVmtNVmVXTUwyaTVGa05HaG02NXd2NW9CWWFadU1OUmsxbWcxNDdqNTgxYmZpQldTMXFnemhGWlh6cmxwVjdqWDh4REVXZzY2MEFfRjlGdkZQelpLajI2ajFwV3hzMVM0UUgzT1gtMHRqcXZWT01uSE0?oc=5",
       "fonte": "Litorânea",
@@ -622,17 +644,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Antes da temporada de verão, operação retira 420 toneladas de rochas de encosta da BR-277 - JB Litoral",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU0hILW9LNDVlanVDdGlVMmNyTUZneGZ4eDl6ZmJxLUdRVmZwaklOczliU2RnQUprSFA3Q0lpSzQ1Rk5BY1hFYl94NzZJSkZ6c3UyR2o4bTVZSDBQR1FLdDlHdVVHTUVaMU9rTnpRdktBMHpReGcxVFdEREZDN0lTdG9EMHBwWXVoLUM5anh6YkdtdnNGY2lMandGT1UwcUdPaXQ3clYtRXFyNHBSbC0xOFpadVYwTXRjc0tndDlHTQ?oc=5",
-      "fonte": "JB Litoral",
-      "publicado_em": "2026-12-12T11:30:57-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
