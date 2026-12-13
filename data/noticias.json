@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-12T22:18:31.913437-03:00",
+  "atualizado_em": "2026-12-12T22:32:45.985572-03:00",
   "estatisticas": {
-    "critico": 13,
+    "critico": 14,
     "alto": 14,
     "medio": 4,
-    "baixo": 22
+    "baixo": 21
   },
   "itens": [
     {
@@ -27,17 +27,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "PRF recupera carro furtado na BR-116, em Curitiba - Portal Cantagalo",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGYyc09hQkVHVlR2SmhHdmJLcEVFZ0xFZUQxMjEwZUpFUjQ4cGNqa0F5dXVCbDlZd21naENxdnpJSnlPeGx0c1JxSnZ1S25tZ1B2NFBPV01WUUhLN3JZa2FqTEY1RnFvd3dvdkhZd3U1VkU5T1lpS2ZPRVRqYkRyQUh6QXBJc1hGNDI4V2t4b1g?oc=5",
-      "fonte": "Portal Cantagalo",
-      "publicado_em": "2026-12-12T20:55:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -71,6 +60,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Interdição total da BR-381 é registrada no km 411, em Sabará - BH 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZC1ScF9tOGdiekNwa0Y2UjZ6Z2Iwa3BoSFdReDIxU0VmQVBtaHR6S1lzMDV3eHBLTkpOQnZWMGVUVjBNUF9lRmlkclZJandrZWRRcExxYzFfd2tqNTRMRWNmTFJ3VnhIMTljSGFuY1hTT0phWWdCdEJ4ZjdiQTFrZW9pYkFZS2VVQ0FWY2pCOGgtXzZtWkU4SEk2YzBQV2s?oc=5",
+      "fonte": "BH 24 Horas",
+      "publicado_em": "2026-12-12T19:52:30-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -126,17 +126,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Interdição total da BR-381 é registrada no km 411, em Sabará - BH 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZC1ScF9tOGdiekNwa0Y2UjZ6Z2Iwa3BoSFdReDIxU0VmQVBtaHR6S1lzMDV3eHBLTkpOQnZWMGVUVjBNUF9lRmlkclZJandrZWRRcExxYzFfd2tqNTRMRWNmTFJ3VnhIMTljSGFuY1hTT0phWWdCdEJ4ZjdiQTFrZW9pYkFZS2VVQ0FWY2pCOGgtXzZtWkU4SEk2YzBQV2s?oc=5",
-      "fonte": "BH 24 Horas",
-      "publicado_em": "2026-12-12T19:01:36-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -577,6 +566,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Moto bate em caminhão e deixa um morto na Bandeirantes - Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbnI4Y29NbXJQVTF2dTJXbFNmUk9LRU5NM1hJVGtVRVJxSmdSeExGLWdkR0xvV0p0cWoyRzhzdEpCSC1ldXQ1Sl9JU2xLdS04bnRQcXl4bjBXbTd5ZFdoTlRlemE4Y0NyY1A1MGhhcmVJanZ6R2J5RTRNdGtsOGFITzVPdVRxSEMyWEQyYnFuV3NjLVFBa3Uxak9wRldNa00zWnotN1p0TQ?oc=5",
+      "fonte": "Mobilidade Sampa",
+      "publicado_em": "2026-12-11T23:18:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
