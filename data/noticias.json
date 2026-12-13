@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-13T18:44:18.535117-03:00",
+  "atualizado_em": "2026-12-13T18:47:15.169135-03:00",
   "estatisticas": {
-    "critico": 15,
+    "critico": 16,
     "alto": 19,
     "medio": 7,
-    "baixo": 19
+    "baixo": 17
   },
   "itens": [
     {
@@ -27,6 +27,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre após colidir contra caminhão estacionado em Nova Bandeirantes - Web Rádio Terra",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0RQVTFwQkRldTJlUE9RWURTRE1ubjRZWko4bzBTa0tQMlhmcnh6dThBWnZ1bmxjXzNQLW5FMXNoVUo5M2VZNzNXMXVFVjlxZmhMR1QtYWo3dEduZjVHazR5dC1EUTZJU0g4RnhUSVg1eHJ0WllaRmd6RjFOOVk3SUFfb1htUzFGZ0VVcnhXOVVFQ0lYeFdNRW5aeW5HNHR4NEQyQi13Z203Q2ZvdVFRQ25hSUw?oc=5",
+      "fonte": "Web Rádio Terra",
+      "publicado_em": "2026-12-13T17:16:18-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
@@ -71,17 +82,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "PRF divulga nota de repúdio após motociclista atropelar policial na BR-277, no Paraná - Portal Alto Piquiri",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdEZRZDRlblZ2Z0VoTTE3NTIwTmFlN2xIbEplY1NyM05fUTFYU1NTeHFQWnp3dWxuai1pa2JFX2ZTenphNEoyQmI3WHB4VGlZR2drcVlvOFV3c0NlTE9pRkJKY3BiYzc2V3h4Z0ZOdXNvaXh0R1p4VWpxV2doR0I3X21Yc3NkU19ER3lSd2pwd2FseWhKVWRjU3ZPa0RPSWI3WFR4NDhCUVQ3cmNOWXpYMXNsNG05RnNMVE1iYWR2LTduU19kY010NXlXeG1QTldx?oc=5",
-      "fonte": "Portal Alto Piquiri",
-      "publicado_em": "2026-12-13T15:31:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -415,17 +415,6 @@
       ]
     },
     {
-      "titulo": "Motociclista morre após colidir contra caminhão estacionado em Nova Bandeirantes - Notícia Exata",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVhrNHZLcUVzbVE3QzFpdDZoZTdnSFpfTkpGdjR4d0V0MzBMSjlGV2REaWx3S3p6TzIzQnVsMjBydElIVnN3SC1mclpfR2tQUEg4ZUkyQ2prMzV4UkoxXzhuYzFqZHhrcVE0bDlZbHNuR0xFTFYwcVk5OS1fOGI3NklmVUczMHl6R2M0SlowakNSd0kxZUpSbUlfMnZtUmdpeDFGdlptUmlaMHU3dUZCallIOHZzTEdO?oc=5",
-      "fonte": "Notícia Exata",
-      "publicado_em": "2026-12-13T07:23:52-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
       "titulo": "Brigada Comunitária combate incêndio em trator em propriedade rural na BR-369 - Jandaia Online",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUJpRjJiaWJuOHc1VHpqVTV5dm5PeV9hRmFnZndhQjVwZ002RndBcE9jNEg5blRnVG5aNVFKeUVnSnM3WUpMQjdENWVLd2I4U2owYk13X3A3RVBQRThPcFJGVER5QTlta1plM2wtUUtuOUlJdjFxcGt3S21MNDlaVEg1T2dEeFVEeHFndEZCOTRmWl9aSWdkNnRwZTY1SGJlOGlHNU4xUU1nLWs?oc=5",
       "fonte": "Jandaia Online",
@@ -603,17 +592,6 @@
       ]
     },
     {
-      "titulo": "Vídeo - Queda de árvore de grande porte interdita totalmente a BR-381 nos dois sentidos, em Sabará - Itabira Online",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVDdRYnEyZEtBWVJIYjExVFUxZ3kwS3ExTkpOM2c2RXZ6ZjAyaU1NcVU2b2tFc2tfeXZqV2JPTlJ4RF9tTlVpN1o5TE1GZ29hdTFMbmxjSEo1MGRXQ216WWRmNFpucXd4bllCaWhhVm1qZk15SWVjdU8xc3lxZlBYZzNxWmtDUFVfTml5SnRLbHBOLXlTaUUzYUl1VkNhZkpWalhpT09SZ1A5bHU1T2xrMzhUcjl3Rmg1N0h6YVJyZHYyWWpJSFV4XzJEZnI3RlktMEE?oc=5",
-      "fonte": "Itabira Online",
-      "publicado_em": "2026-12-12T19:51:58-03:00",
-      "resumo": "Queda de árvore de grande porte interdita totalmente a BR-381 nos dois sentidos, em Sabará",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Motociclista embriagado atropela agente da PRF durante blitz na BR-277, em Paranaguá - Litorânea",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0s2cnJhOG1EejAyS3BMemdwTDBMN042NjZWSW5iZDV1QzlKT2JBVExnbmNHZVRrVmtNVmVXTUwyaTVGa05HaG02NXd2NW9CWWFadU1OUmsxbWcxNDdqNTgxYmZpQldTMXFnemhGWlh6cmxwVjdqWDh4REVXZzY2MEFfRjlGdkZQelpLajI2ajFwV3hzMVM0UUgzT1gtMHRqcXZWT01uSE0?oc=5",
       "fonte": "Litorânea",
@@ -633,6 +611,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Geraldo José Vieira Cardoso, da Guarda de Americana, morre em acidente na Bandeirantes - Terra Brasil Notícias",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTkdMZE5iV2Z2b3FoZGFQVHJPb2hyUW5RbE5JX1JFby02S0VfSnRNVGM1dFVhUFNHaFBxbm53UG1DdC1IR01MbjY4VkdjeEN0ZWRKN3VtSl9vMC1kU3p5NWJURUh3dFJYWXJrc1BCZXNRMHlvZUJSTzJZQVdoYm14OFR4blpubjVQNmJkUFpySnM0TjY3dWRiZDBPc3RlbFByREZEUHM5NGlZYTZrNjdTTUgweDNnZ0lfNzVvWWM2Z0J6Q0U?oc=5",
+      "fonte": "Terra Brasil Notícias",
+      "publicado_em": "2026-12-12T19:07:23-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
