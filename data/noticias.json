@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-13T18:28:13.431178-03:00",
+  "atualizado_em": "2026-12-13T18:40:41.376312-03:00",
   "estatisticas": {
     "critico": 15,
     "alto": 18,
     "medio": 7,
-    "baixo": 18
+    "baixo": 19
   },
   "itens": [
     {
@@ -16,17 +16,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carreta e carro deixa feridos e interdita totalmente trecho da BR-101, em Rio das Ostras - G1",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYmptZXdkQlR3eC00U2xlX0VwY3F3S2x2QWozTDF2OW9uRW1XeXZiaFRCN0NxTGZGY0pnSkV5dUVZLVFHaHNJQmxqTWRKaXRrS2c1UDFTMW03dTRqSU1sa0x4VzM4VFpZX1E4Y0NtWDZoNnhoSnBtTnFfNndUeG1URnJTNjRKNW9TN2JPVkdYRlhNanA2TzVDUFNFRTZQOXZkeUQ3TFVKQ3BNSkVndVgtSFNnUzZlMVVqbGZodjdjVm04eXBDZXIzQVhPR2dIU3VudFlPejhnbl9aRHZrYmJDM1U5aDBnZTVJZ2VjUmljcDhDRzU3SWx3V2tVZW3SAYsCQVVfeXFMUGNBV3FtblR5aWlIUlFRZVhUNEhDS1BJUUNLODFnby1uRjhWVExkek0zT1JKZ1NsZ0V0QWNjXzNsM3pzZVJYN3FzbVF4MXBVNTVyQURTTFBtZTg2VFdvNUxBa3N6d09kVUlqQUdVeVU2SGlIeERBN1lLdTVyZnoxdkk2bi10MXNEYnRXRnNEQnp3X2R6dWpxUUJSU19MMmc1R3NjTzdhQU02dFRPNlRKeG1jbmN6ZEdadXVwQmxyMThoTHVmNmVCdEhSUUtzYWo2ZHVERGZUSF93ZURTNE04YVJPclJfR1lJZ21qUVRRcU01R2xzQ3Vfd21PeHNmMTFzQm5zVFNtVGFEaHRZ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-13T17:58:46-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -71,6 +60,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "PRF divulga nota de repúdio após motociclista atropelar policial na BR-277, no Paraná - Portal Alto Piquiri",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdEZRZDRlblZ2Z0VoTTE3NTIwTmFlN2xIbEplY1NyM05fUTFYU1NTeHFQWnp3dWxuai1pa2JFX2ZTenphNEoyQmI3WHB4VGlZR2drcVlvOFV3c0NlTE9pRkJKY3BiYzc2V3h4Z0ZOdXNvaXh0R1p4VWpxV2doR0I3X21Yc3NkU19ER3lSd2pwd2FseWhKVWRjU3ZPa0RPSWI3WFR4NDhCUVQ3cmNOWXpYMXNsNG05RnNMVE1iYWR2LTduU19kY010NXlXeG1QTldx?oc=5",
+      "fonte": "Portal Alto Piquiri",
+      "publicado_em": "2026-12-13T15:31:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -141,7 +141,7 @@
     },
     {
       "titulo": "Carreta carregada de peixe tomba e interdita a Fernão Dias, em Carmo da Cachoeira, MG - G1",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWXU0MjRvT0dXd18tdkY3cjRhd2Rud0hUM3pkaGQ3TUthTmJBTWM2SlAwcEU2RVAxdjV0eXZHS1doYWdIU25BbENaNnMxNjNIQnk5dzAyVGFUVE80TGFHaEtua2RncHA0TEt0UkRTTHlheUF0Rk9WeUlMR3A1UzZ5VUdoY0pYc2JrVFVSUFhMQVhFYzJGd0duWjlVLUFnMi1nV3Bwc0lWYUZNMkgwTDl2VEpMME1xU084TXBfcEpzNVpUZV9ra19naEhvck5RN25wRnBvc2VldVJrTHVLTHfSAd4BQVVfeXFMT1l1NDI0b09HV3dfLXZGN3I0YXdkbndIVDN6ZGhkN01LYU5iQU1jNkpQMHBFNkVQMXY1dHl2R0tXaGFnSFNuQWxDWjZzMTYzSEJ5OXcwMlRhVFRPNExhR2hLbmtkZ3BwNExLdFJEU0x5YXlBdEZPVnlJTEdwNVM2eVVHaGNKWHNia1RVUlBYTEFYRWMyRndHblo5VS1BZzItZ1dwcHNJVmFGTTJIMEw5dlRKTDBNcVNPOE1wX3BKczVaVGVfa2tfZ2hIb3JOUTducEZwb3NlZXVSa0x1S0x3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb3N0VjQ3RTV6dHI4YjJUMG9zSHg1S1M1RUdicU95NHE0bXJ3Ukc3bXIxRTJhdDd1WkNnS3Q1X1Y4RWFxMG5oLXFiaHFFWFZ2NkZFT05Qd0pwcFBvYkN6dUNaMnd1Qm1wYW4yS0ZKWEFpcnZ6TDJkUVZZaVpON05YNjVEUzBzWm9UR1p0bFhhT1ZBTjJXMGVjbHdVa2czVDFrZkRCQ1J6TlVTQWUteTYycWxTLXpTV1NOdDV2bm5VTjJabjI5OElmRVB6cUszNFHSAd4BQVVfeXFMT1l1NDI0b09HV3dfLXZGN3I0YXdkbndIVDN6ZGhkN01LYU5iQU1jNkpQMHBFNkVQMXY1dHl2R0tXaGFnSFNuQWxDWjZzMTYzSEJ5OXcwMlRhVFRPNExhR2hLbmtkZ3BwNExLdFJEU0x5YXlBdEZPVnlJTEdwNVM2eVVHaGNKWHNia1RVUlBYTEFYRWMyRndHblo5VS1BZzItZ1dwcHNJVmFGTTJIMEw5dlRKTDBNcVNPOE1wX3BKczVaVGVfa2tfZ2hIb3JOUTducEZwb3NlZXVSa0x1S0x3?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-13T14:02:47-03:00",
       "resumo": "",
@@ -313,6 +313,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carro derruba poste em acidente na marginal da BR-277 em Cascavel - CGN",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTDh1Y3RtbEFtRlVRLVU2RVJjbVMzb29qWG1BelgzNzQ1QUJILURhbll4RHI1MmlFbXBWcGRqd2Q0NWFId2VSM3VmRWN2VkRTSjJkeGdwd0xaQ1ZDSjJOTXAwNmozOG9xZGU2T21IYVZQejA1QWY4NkVTSXdIbGVfLWM3aGYzWmhBQzlGVHIwZ3NUZk0wY2pldTBrZWpZSk1Kenc?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-13T09:59:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
