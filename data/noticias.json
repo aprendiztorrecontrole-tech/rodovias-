@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-13T11:43:16.037878-03:00",
+  "atualizado_em": "2026-12-13T11:53:18.940073-03:00",
   "estatisticas": {
-    "critico": 19,
-    "alto": 17,
-    "medio": 6,
-    "baixo": 16
+    "critico": 18,
+    "alto": 19,
+    "medio": 7,
+    "baixo": 14
   },
   "itens": [
+    {
+      "titulo": "Acidente com ônibus na Serra das Araras deixa uma morta e 48 feridos; pista da BR-116 foi bloqueada para resgate e perícia. - Repórter Maceió",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPajFGcURMZHBHTlplQnZtR0Q0bVJKXzd3cDhhSUVoM3Z1Vk1mZDNqdmM4ZHV4M3k5RE5fQkx1YzVKSkl2M1RVR25BN0s4ZTF2ZGNiYXpMNkYtQzJ1ZklTUnk0Tmt5dmtnencxWUlITmc2YmRScVlRRFZ3WU9JX3F3a3A3ZkFqb0g1ZE9PM3Q2c0tGekZjeHVLSW1COFJybG8xNEdnVUNKNlBGM3NwLUxVSGhWc293T0QxanRtSmlrc3JJYU5hZklZNURCdnZDZVRQUTlUX1dXN2hxcjc3NVZKQUl4Z1hxeTQ?oc=5",
+      "fonte": "Repórter Maceió",
+      "publicado_em": "2026-12-13T11:25:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Motociclista perde a vida após colidir em guard-rail na Rodovia Anhanguera em Valinhos - Comando Notícia",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOUtlS1REVUR0SHNnNGN3LVpLTkpDTnNmRFNfUEJBX1RKSkRwSndVV2pwZkdHUXFqb3l3aTFxSE1pN0EyN0lzSkhsSTNBSHdqWU5XLVlaM2VzekZxOVZybnpTTmxmbzdtLXZXUDVwdUlRUzNwUk1UTHNhTWVJdVhIVk1EVHJNUlBtamFSdlczWXpzN3hGTVJORDUzdWJVSWpQLU8xVk04c2JCc0NzTEl3R1JOeWUxWnZZ?oc=5",
@@ -115,17 +126,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Queda de árvore bloqueia os dois sentidos da BR-381 em Sabará - BH 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHdJbXdxQkRJcWU5dTBFUFoxSnhlb2tWR29MYTkzRWlyVENkVGd0cmhxSjRhek9PbzRkY1JoekdwVmpfV2lmcklZdnVRZUpUeWJIeFl3S2xEa05aR3pPRC1yVXJZRXVWdzdjZ0pLT25wLUVxYkJYM2RQMDZrMVBLalhTQ3dJek5FTnIzRUZEaEkwMExfV09Jb1JKdG15SEFuUGc?oc=5",
-      "fonte": "BH 24 Horas",
-      "publicado_em": "2026-12-13T09:40:20-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -250,23 +250,23 @@
       ]
     },
     {
+      "titulo": "Motociclista desrespeita ordem de parada e deixa policial rodoviário federal em estado gravíssimo na BR-277 - Portal Nova Santa Rosa",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ0J2NHRDdXQ3UVV6d3J2a2Z2Ujkwb1ZqZU9ka3lvc0VxaHdPUWFvXzlOS040VTJhY1IyUVpmYmI1N3BmeTRwRzNZM0M5TGZ4TU5haDg0eGRvbFRhZW9KMEFYNU5KLWRwTm11VGhEMmRTcVBsclRqZDJFMzhQSGo2RjdyUUc3X0RHMFRFVGhiMGpuRzhqUjlxalFrWlBoZkF4aU9LUTVseGpPeEFOejIwamFiYjJVZVVXQThwUEo3QklYakRnSlp4TWROUEZDRVdhVjM5WUQ4MGNUNENfNDNMaVE0bGMzdWVNNUE?oc=5",
+      "fonte": "Portal Nova Santa Rosa",
+      "publicado_em": "2026-12-13T06:44:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Atenção, motoristas! Trabalhos começam neste domingo (13) na Serra da Esperança e BR-277 terá sistema Pare e Siga - G+ Notícias",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWkVSbUNuZ3ZPWS0wRi1JamRkaUw1N3JsdGVRdGo2Z1VRVktGWTdHVmNBemEyTkZCbTZTa0xFbkI0dUVrbUpyWWlKUGtKU29DNS1iWHBXLWdGN2VhSFpNdlZrMnBwaGM2eUY0OVRWSy1rcUxXU0w5cEMxMVNkaVpCbzFhSjYtSXNzUkQtdElFZ21YYUFhemFNZEtTa3djR21fNVRnS1lXNHR1cy1fRXl2WkJ3dk5kc0JoVFRRal9teGx6dkFlRUpHQ1Y5WjB3RHoz?oc=5",
       "fonte": "G+ Notícias",
       "publicado_em": "2026-12-13T06:35:43-03:00",
       "resumo": "",
       "severidade": "medio",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motociclista desrespeita ordem de parada e deixa policial rodoviário federal em estado gravíssimo na BR-277 - Portal Nova Santa Rosa",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONEloN1ZnY2wzb1lOZy1MVXJEZWpDakEzMGkyWG01bHpCcXpMNVdGSFNXSjdEU0tnb2hqc2RrY3hOVmFFRl9BUS1DbmY5UUVHeHN6WmRyTzNSOVgwUzhEUUQ3T1g5bE5wZHhZak1idDlaZ09FemZOcWlVckt4S1g5bXpWZUg2ckdqajlFbklwMUo1eG1IQWxWVExEbi1tbkxsRE5UekNhdDBFV2lhZEdyUXlWNUVla2dVRlRpZmw0aldzZkNWSHB5VjZfSnlLakNEVTVoWERROGdxbWgybkM0RFpJcVo?oc=5",
-      "fonte": "Portal Nova Santa Rosa",
-      "publicado_em": "2026-12-13T06:24:09-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-277"
       ]
@@ -292,6 +292,17 @@
       "eixos": [
         "BR-116",
         "BR-386"
+      ]
+    },
+    {
+      "titulo": "Vídeo! Pessoas são flagradas saqueando cargas após grave acidente com cinco veículos na BR-376 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSUNHa1YtcjY3bmlZcTdaRER6Mnk5b2VCSHpRa0g2Szl1V21LaTgzazJYbl95LWxTS041SDFPWGtTenF0RW5kUGwwSEtiTklVLXRnd2lKMGN1a0dlT1VLNXZDLWxkVjVzakMteU1jR0JuUnNzanB3TW50MGlVWnlRWmluVlZWbGVDaldpQzJkUWFqSFh2c2hZUDFncGpGSkFaODZpUUtCa0RQNVZtSk4xRG9SY0Q4U24wai1pMi00X0E2NHJZWkFEetIBzgFBVV95cUxPZGgtRU5tZ3kwUXFRcXAwTHBLZE9uQzBqZzIzQ3RhcFFrNWxtZ1BtYXlNY2tKNG1SNFJENngtOERpNTJJUFR0LWRMd1QwWGhidHU2N1c4MUhvOGttQm4zTnNfdjlNelBVdmprVkgxNVJPV3lOQ2oydWhnWnBOY3dTb2dJSXdvRGNlVDJSS3l5QWhONVpuUl9FMHBOWE5HZV8wTXYyN2w4OU5UU1JiTjBQTkZqM1Y4Zjl0TlhXS0lvbE4yUU9tUWFRMzUyaXpGQQ?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-13T03:29:38-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -328,14 +339,14 @@
       ]
     },
     {
-      "titulo": "Policial fica em estado gravíssimo após ser atropelado na BR-277 - Tribuna do Interior",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaGI1U2phbm83N3ZGLVlCck5LSEpCTlBoT21felFSVGdaQl9WMFJ5MDZiNWNGYzVadGdzX0p2dlNOVkJuSVBFa1hZMG8yRGpGN1hycWY5d0pJSzhwSThyVTRkbUtTUndYWkg5MW5laklKYnBaZlJWVDFySHctakFLYVRSdW9lbTVuelBGQTBBZEUtT2ZOMXNmUmRoQkJXRjBybnVuR1AwbEtPNGZmLVBwYWV4ZUdncFBpWVBzMjNaYkRhYWIzejUxalZTeXlFal9CUVhHVDFYZ1ZCcUlCdXpNQlhUOTJLc3VWY21mZnJTZk5UZ0Jad3Jn?oc=5",
-      "fonte": "Tribuna do Interior",
-      "publicado_em": "2026-12-12T21:33:00-03:00",
+      "titulo": "Nova 381 divulga cronograma de obras na BR-381 entre Caeté e Governador Valadares até sábado (12) - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDlVS0N3WjdaTWxKTTRjdVNNZjExdEdvZzkwTk5iZ0VhSFpaYnU5c3JrQ3lsZzBHV3RvYWlwc0lDczd3X3Z1dU95NkJoREdLS2pxX2NnOWVHY0dVVFZ2a2xMTm9iX3pSU1lNQm15QTJzS0l4d3pPX2NqNktscVR5dm0xbHBaSVNDdm9QQldfSG5HQjNqS2MtU0x6WWUwcDdzdnlRemxkcU1DZ1JuR0lXZnBUU2ZqYUxPeVp1QzI0d1hiN3VTYVNn?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-12T21:22:02-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "medio",
       "eixos": [
-        "BR-277"
+        "BR-381"
       ]
     },
     {
@@ -369,17 +380,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Guarda Municipal de Americana morre após colisão de moto com caminhão na Rodovia dos Bandeirantes - RCA1",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ0tzWXE4YUNvOVIxOEo3eUE4TzBfbWNkeDBEXzJJazlfOU9OWlMwaDZMYnFvS3BOZEpYNnd1c2gzOHpaaTFpaENTbnNhMjR5LUFzV0h0NnljUmw2U3pvUjVweWxlcklWVnRrTFZQS2ZSYmg4UlBnV0dSeHFyZHg2MDh1d2dIUF9EWkpNV1JiSjBxWHNoUWpDd24waU94U2ltTFRqanhoV2NSamt6blVTaVRpcXlMa1lCdFHSAboBQVVfeXFMT0NLc1lxOGFDbzlSMThKN3lBOE8wX21jZHgwRF8ySWs5XzlPTlpTMGg2TGJxb0twTmRKWDZ3dXNoMzh6WmkxaWhDU25zYTI0eS1Bc1dIdDZ5Y1JsNlN6b1I1cHlsZXJJVlZ0a0xWUEtmUmJoOFJQZ1dHUnhxcmR4NjA4dXdnSFBfRFpKTVdSYkowcVhzaFFqQ3duMGlPeFNpbUxUamp4aFdjUmprem5VU2lUaXF5TGtZQnRR?oc=5",
-      "fonte": "RCA1",
-      "publicado_em": "2026-12-12T20:05:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
       ]
     },
     {
