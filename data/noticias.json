@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-13T17:04:14.612695-03:00",
+  "atualizado_em": "2026-12-13T17:21:18.165710-03:00",
   "estatisticas": {
     "critico": 16,
-    "alto": 18,
+    "alto": 16,
     "medio": 7,
     "baixo": 19
   },
@@ -27,17 +27,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal entre duas picapes na BR-116 deixa um morto e um ferido grave em Santa Rita de Minas - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaGdEY002Y2ZTdzdITUt6dWV0T2Q5TnEyV2RTYlFJS3QzcmRKbzY0MmNsTFdjdzFyVHVyRkc5bTMwX0hkNGxzVi1GeW85WVZUTGVSekM2dDl5NDZ6bUJxQ0FrMmpJV3h1eXFRU1BSNlR3aXJTcWR1UzR4RTFPWDBBQ2d4R1UyYmtmQ2lVZlVXQjFJN2Z3Rk9HejNFVmpNQ0NqSmlkQndtZEx3aWpZTW5mdkNKSE9Fa3Jzbmc2X0NuYlNjWVlnVUlUZjB4eUVJQQ?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-13T15:40:46-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -96,17 +85,6 @@
       ]
     },
     {
-      "titulo": "Ônibus de excursão que levava crianças tomba na Dutra, no Rio; acidente deixa um morto e 46 feridos - Estadão",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXZVcmI1azdiYlhLSjBXQTdPU2x2NW9pVlUybThWRlZDcTVVWXE0UXRQWEpEbl9FdFZpbklISExCeDRzV0kyQkhsQ1FFUDR1Yk1iY0J2dzczTlhXSTJObnN5Z0hvM1ZfS2phRnVYVm5UbGxTX0JxZGFCX2FybVJ6Ym9yUjJZS2Nmb25tWGNKOGdKaEJMNE5qbjFmaDY5WDJTdzgyT3pOQzQ2WGtNalBkQ9IBtgFBVV95cUxPdHJabmJmTHFSNGkwbkhWdU5lbmhDUV9ZZTFuNVRLUEI2ZlpsdEN3WTY1TnR1dXppa2lEM0FkNnZvLW50WGc1aXdjdEVOZ25hSEc0bGFiZTE5YTE1Yy1STmM1RUN2VFJMREs5Q1hLNlR5SzkzOER5cGk2N2lhNWc5UFFfcWdqVGdWUWl4VllTbC1VMFB3ZWFwbmJaNlVjR0RpZTZTeVNBdWRrUFpYWWFzemxNanRiUQ?oc=5",
-      "fonte": "Estadão",
-      "publicado_em": "2026-12-13T14:36:56-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Vídeo: carro bate no meio-fio e duas pessoas ficam feridas no bairro Bandeirantes, em Sete Lagoas - Tecle Mídia",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRE9ZMkRhNEpocHpjeHhTM3NhX1NYaWhjaVZuV2JTNWhNSzN2eWFyS2ZfWVhDNnhnSjBDSGw1U05TRHAxcU4zNy1udHZqMVFqSHNXYm9wVWd4X2NSR0trV1l5MmxscHZ2UFNpeWFSQnJOR2xLRnJINWxyZkJ1My12YUV3UmZWNmhRRnhydTBqd2RGQjYtVU9ja005OFpzSGFSbE1POUJ3YTdEX3d0ZzNqYUNBNWctT2JieHhleTlLbC1wYVlWREg3SWpR?oc=5",
       "fonte": "Tecle Mídia",
@@ -115,6 +93,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Ônibus de excursão que levava crianças tomba na Dutra, no Rio; acidente deixa um morto - BOL",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUHJRWW9DVE1iRDJNcVhLSmRsUUpxMmFodzI5ampYbThzdHNST1NCU2lac2lGRHhjcFVEYTNOWTBqZjhaUTZ4LTNld3NiUmpkY29TYXd3Z2RFT1ZmNHI3RXp0Vzc0T1owUmc3V1JlN0RsWkNrcjVERUxITWloZllsNzFVMXFrUzR4SHZDNWJTLTJtVmFFcXZ1NWt0RHpzT05zR19QRVQ0WDA5cy15SkJMVWswT1c4czRjX3dKZFBDYmRxT0ZtdEgzdm1oeXVOZjJFRzQ5RUFn0gHWAUFVX3lxTE9QclFZb0NUTWJEMk1xWEtKZGxRSnEyYWh3MjlqalhtOHN0c1JPU0JTaVpzaUZEeGNwVURhM05ZMGpmOFpRNngtM2V3c2JSamRjb1Nhd3dnZEVPVmY0cjdFenRXNzRPWjBSZzdXUmU3RGxaQ2tyNURFTEhNaWhmWWw3MVUxcWtTNHhIdkM1YlMtMm1WYUVxdnU1a3REenNPTnNHX1BFVDRYMDlzLXlKQkxVazBPVzhzNGNfd0pkUENiZHFPRm10SDN2bWh5dU5mMkVHNDlFQWc?oc=5",
+      "fonte": "BOL",
+      "publicado_em": "2026-12-13T14:08:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -209,7 +198,7 @@
       "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
       "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-13T11:16:06-03:00",
+      "publicado_em": "2026-12-13T11:15:49-03:00",
       "resumo": "",
       "severidade": "medio",
       "eixos": [
@@ -390,6 +379,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal entre duas picapes na BR-116 deixa um morto e um ferido grave em Santa Rita de Minas - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaGdEY002Y2ZTdzdITUt6dWV0T2Q5TnEyV2RTYlFJS3QzcmRKbzY0MmNsTFdjdzFyVHVyRkc5bTMwX0hkNGxzVi1GeW85WVZUTGVSekM2dDl5NDZ6bUJxQ0FrMmpJV3h1eXFRU1BSNlR3aXJTcWR1UzR4RTFPWDBBQ2d4R1UyYmtmQ2lVZlVXQjFJN2Z3Rk9HejNFVmpNQ0NqSmlkQndtZEx3aWpZTW5mdkNKSE9Fa3Jzbmc2X0NuYlNjWVlnVUlUZjB4eUVJQQ?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-13T07:20:54-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -603,19 +603,8 @@
       ]
     },
     {
-      "titulo": "Interdição total na BR-381 em Sabará após queda de árvore - Conexão 424",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU2pJYlNzTlNtOHJhdU9MUVFObGh4WUVKSTI0dmNQcW9fRU9YTGNJVkN4eEpwMVF4amFOR0g1aUhpT2lNdG5iTWozM1ZqLW1vVkRyekJvbmFRSGd6UlI0THcyMFVlbWREOE9UaklJbmVPYWtCOTZZeGltRHF1UWc5blEtVTc?oc=5",
-      "fonte": "Conexão 424",
-      "publicado_em": "2026-12-12T18:53:22-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Integrante da Guarda de Americana morre em acidente entre moto e caminhão na Bandeirantes - G1",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbW83M2kyQlJjVU9UTE9fX05PRS1NRmJrZWlESGtJLUZtSDU5aHpMS3Btc3FUaU5PT3pxV3dZUGYxSURCelJaUVQwOEZqTDdyY3F3eTRXM0hKNUNxbGctaUt3UVpQcFFDLWFPbm5GOVNNQjRtOXI2QWdiVGc4TEt5R0hOT24yc0gxb3lyRmVvXzlXc3dWdFRQd0Y2SjBpVF85T0JZd21iazc3Tm1SNUxmZ3dlR0dIYU5SZ2JGZnNBY3IzLVBwSm5FVDVaSmFocDk4WFdndHRSc2xyRzh6RmU0ei15S1lsWTBnRXZodF96NVZ0RHVrSkIyY3pFRdIB-wFBVV95cUxQbW83M2kyQlJjVU9UTE9fX05PRS1NRmJrZWlESGtJLUZtSDU5aHpMS3Btc3FUaU5PT3pxV3dZUGYxSURCelJaUVQwOEZqTDdyY3F3eTRXM0hKNUNxbGctaUt3UVpQcFFDLWFPbm5GOVNNQjRtOXI2QWdiVGc4TEt5R0hOT24yc0gxb3lyRmVvXzlXc3dWdFRQd0Y2SjBpVF85T0JZd21iazc3Tm1SNUxmZ3dlR0dIYU5SZ2JGZnNBY3IzLVBwSm5FVDVaSmFocDk4WFdndHRSc2xyRzh6RmU0ei15S1lsWTBnRXZodF96NVZ0RHVrSkIyY3pFRQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORVlBVDFXaFB4MDNkMHhYVUFjTml6QjJUV0tmTmd0Q1Fjd3dzUWYyQTlHN2N0MW9uRldUalphM2FsV01lYUZucFI0WEdmd1AzdzAtM3pyYU1hbFdMTzRIdXVUTTFyLUg1a29ESC0zNXJJQkVaY3dWZGhlMldGNUo5UmlOZnNxY1pfakJBazk1azU0b3hsbS1fNHNxak1Wb2dGYTB3Ymx6OEdyckI2OXg5ampwajVBeTdURFFoVDZFN3hBWmRuX3ZCYXRGMmFXVVdQNWgtWmxEZ05iYXdGMzFFR2k3N3hQQ3lNVjFLVNIB-wFBVV95cUxQbW83M2kyQlJjVU9UTE9fX05PRS1NRmJrZWlESGtJLUZtSDU5aHpMS3Btc3FUaU5PT3pxV3dZUGYxSURCelJaUVQwOEZqTDdyY3F3eTRXM0hKNUNxbGctaUt3UVpQcFFDLWFPbm5GOVNNQjRtOXI2QWdiVGc4TEt5R0hOT24yc0gxb3lyRmVvXzlXc3dWdFRQd0Y2SjBpVF85T0JZd21iazc3Tm1SNUxmZ3dlR0dIYU5SZ2JGZnNBY3IzLVBwSm5FVDVaSmFocDk4WFdndHRSc2xyRzh6RmU0ei15S1lsWTBnRXZodF96NVZ0RHVrSkIyY3pFRQ?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-12T18:48:53-03:00",
       "resumo": "",
@@ -655,17 +644,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente com derramamento de carga e bloqueio total travam rodovia Régis Bittencourt - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbllrZjVET3U4cnNxWjM3QVllN1VzTEIxQzVQMWdDQ2tmNzFWakE5MEJjLTRoYkdOOGthNFY2ZURBVXNwbkVlWWlWUjZsT2ZMVFVVd19QbXVlQlZtWlFJc1lCOVdHSm1QVlBwaXRkQ21iOXJZbHJISXhMWUo2ZDJVMVE2eUNxWDEzeW12eDdBcmhUX1U4alZrSXpPYk0wZmxR?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-12T17:17:27-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
