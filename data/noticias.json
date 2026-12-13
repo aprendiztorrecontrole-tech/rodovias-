@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-13T08:32:56.272758-03:00",
+  "atualizado_em": "2026-12-13T08:59:39.092320-03:00",
   "estatisticas": {
     "critico": 16,
-    "alto": 13,
+    "alto": 14,
     "medio": 4,
-    "baixo": 19
+    "baixo": 17
   },
   "itens": [
+    {
+      "titulo": "Acidente deixa quatro jovens feridos na BR-116 em Caxias do Sul - Rádio Caxias",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdU5EbjZoV2ZmdnpLRVBZZ0swMnZtOXppNWZTRktralpNeTkwdFRDSWtOYS1tMzBNRWRhcGN5ay12ZDZ6MTVBbjVHcG9JbGs0WXVXQVBYb2hPLWRBNWxwOTJ5aV9GSE5rc2tQeHdKYzJRZzdRT2JYcnBtd1diQjlKVHBTR0ZoN3lpOFQ5SkRBbDNEWmlLaF9xS2l6WQ?oc=5",
+      "fonte": "Rádio Caxias",
+      "publicado_em": "2026-12-13T08:53:41-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Policial rodoviário é atropelado durante operação na BR-277, em Paranaguá; estado é gravíssimo - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV29hUW43aXNVM05zeUFrWGJkVkRiazYyMTd6MFVra1N2cnNvSHlBUGRqY1Zxc3Y4aC1hcDl5a0drSWJsMzlJLTdaNTNTS28zektjQU10TThkY1hEWGM4TEZoZnpxSkQxeXlLZmdIbmVzX0c0R1dzY1lfS1dpWDhOalBWOHJudmFHVjRsNzM0S2VsTGl2V2lnQlUxalROUTJRSFM5dnhoQ1l2M3BDX01pUU9pRDk0NUFBQlRYV3lSSnJZU3hjQ1VqSw?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-13T08:43:16-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Carro colide contra poste e deixa quatro jovens feridos na BR-116, em Caxias do Sul - Leouve",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdkdNRVlPWndyZWVGd3dKdDA5QU9GdXI0bGpqZnBCdzNxWmVKcjYwRHNscjdOcVdiSmtYZkxxa21JblB5LWZ3QjhCXzJHMFFNUWdoVGtHUHBXUHB2ci11RTVGcTdOMlM3Q0NsOXhWazJEWE00bjJ0OWRNaUVZa0gyLWxGRTdfTXNHQ0ZDWnN6alQzMHV6XzlyWE93X0lRQTRZVzFtMERidXlCSVJQMzAwc25oZW1sT0pjOTBlNUZPcm5kdFdXSkE?oc=5",
@@ -38,6 +60,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal entre duas picapes na BR-116 deixa um morto e um ferido grave em Santa Rita de Minas - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaGdEY002Y2ZTdzdITUt6dWV0T2Q5TnEyV2RTYlFJS3QzcmRKbzY0MmNsTFdjdzFyVHVyRkc5bTMwX0hkNGxzVi1GeW85WVZUTGVSekM2dDl5NDZ6bUJxQ0FrMmpJV3h1eXFRU1BSNlR3aXJTcWR1UzR4RTFPWDBBQ2d4R1UyYmtmQ2lVZlVXQjFJN2Z3Rk9HejNFVmpNQ0NqSmlkQndtZEx3aWpZTW5mdkNKSE9Fa3Jzbmc2X0NuYlNjWVlnVUlUZjB4eUVJQQ?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-13T07:20:54-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -196,14 +229,14 @@
       ]
     },
     {
-      "titulo": "Guarda Municipal de Americana morre após colisão de moto com caminhão na Rodovia dos Bandeirantes - RCA1",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ0tzWXE4YUNvOVIxOEo3eUE4TzBfbWNkeDBEXzJJazlfOU9OWlMwaDZMYnFvS3BOZEpYNnd1c2gzOHpaaTFpaENTbnNhMjR5LUFzV0h0NnljUmw2U3pvUjVweWxlcklWVnRrTFZQS2ZSYmg4UlBnV0dSeHFyZHg2MDh1d2dIUF9EWkpNV1JiSjBxWHNoUWpDd24waU94U2ltTFRqanhoV2NSamt6blVTaVRpcXlMa1lCdFHSAboBQVVfeXFMT0NLc1lxOGFDbzlSMThKN3lBOE8wX21jZHgwRF8ySWs5XzlPTlpTMGg2TGJxb0twTmRKWDZ3dXNoMzh6WmkxaWhDU25zYTI0eS1Bc1dIdDZ5Y1JsNlN6b1I1cHlsZXJJVlZ0a0xWUEtmUmJoOFJQZ1dHUnhxcmR4NjA4dXdnSFBfRFpKTVdSYkowcVhzaFFqQ3duMGlPeFNpbUxUamp4aFdjUmprem5VU2lUaXF5TGtZQnRR?oc=5",
-      "fonte": "RCA1",
-      "publicado_em": "2026-12-12T20:05:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
+      "titulo": "Vídeo - Queda de árvore de grande porte interdita totalmente a BR-381 nos dois sentidos, em Sabará - Itabira Online",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVDdRYnEyZEtBWVJIYjExVFUxZ3kwS3ExTkpOM2c2RXZ6ZjAyaU1NcVU2b2tFc2tfeXZqV2JPTlJ4RF9tTlVpN1o5TE1GZ29hdTFMbmxjSEo1MGRXQ216WWRmNFpucXd4bllCaWhhVm1qZk15SWVjdU8xc3lxZlBYZzNxWmtDUFVfTml5SnRLbHBOLXlTaUUzYUl1VkNhZkpWalhpT09SZ1A5bHU1T2xrMzhUcjl3Rmg1N0h6YVJyZHYyWWpJSFV4XzJEZnI3RlktMEE?oc=5",
+      "fonte": "Itabira Online",
+      "publicado_em": "2026-12-12T19:51:58-03:00",
+      "resumo": "Queda de árvore de grande porte interdita totalmente a BR-381 nos dois sentidos, em Sabará",
+      "severidade": "baixo",
       "eixos": [
-        "SP-348"
+        "BR-381"
       ]
     },
     {
@@ -229,6 +262,17 @@
       ]
     },
     {
+      "titulo": "Geraldo José Vieira Cardoso, da Guarda de Americana, morre em acidente na Bandeirantes - Terra Brasil Notícias",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTkdMZE5iV2Z2b3FoZGFQVHJPb2hyUW5RbE5JX1JFby02S0VfSnRNVGM1dFVhUFNHaFBxbm53UG1DdC1IR01MbjY4VkdjeEN0ZWRKN3VtSl9vMC1kU3p5NWJURUh3dFJYWXJrc1BCZXNRMHlvZUJSTzJZQVdoYm14OFR4blpubjVQNmJkUFpySnM0TjY3dWRiZDBPc3RlbFByREZEUHM5NGlZYTZrNjdTTUgweDNnZ0lfNzVvWWM2Z0J6Q0U?oc=5",
+      "fonte": "Terra Brasil Notícias",
+      "publicado_em": "2026-12-12T19:07:23-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
       "titulo": "Guarda municipal de Americana morre em acidente na Rodovia Bandeirantes - Portal VV8",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQUNRTTdEOHlCU25zbjB3QkRfajVoOGNLbmRYQUtCR1BGdVBvY0xiS21HbWZqNm9qNXZvTFFzZXZJXzVqS0x0U0Z6NV83RV92cGVydDJjeTZCM3VuUnVMdDJ0VFh1N0RCbWd0S0lZcE82WmFBemgyMTlrMkMyNVpOeUlpWDRzUGF5TVNWQkRiaFY0MWRCSDRRX3d1VXNxc2RQUThXQzQ4bXhVaVZjZVh3?oc=5",
       "fonte": "Portal VV8",
@@ -237,6 +281,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "BR-381 é interditada após queda de árvore em Sabará, MG - Conexão 424",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMk05Y19uZzUwMXE4UGdGdnMzUmhoNUMxSXdVSmxpa1BFcWdZakR5dVN0dnp0UTZZZGQ2Y1J3YlBpcWgwaFhRVUdkQTZIOGVGUlF0cFFReDVCVk5QVVRycFhBaWtXNDFndFJwQTBja3d5eFlLYnhwTS1jV0lOdzJuU1FVdDBaOWFybWdzdDZQZ2s5WGM?oc=5",
+      "fonte": "Conexão 424",
+      "publicado_em": "2026-12-12T18:54:09-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -259,17 +314,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal entre duas picapes na BR-116 deixa um morto e um ferido grave em Santa Rita de Minas - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaGdEY002Y2ZTdzdITUt6dWV0T2Q5TnEyV2RTYlFJS3QzcmRKbzY0MmNsTFdjdzFyVHVyRkc5bTMwX0hkNGxzVi1GeW85WVZUTGVSekM2dDl5NDZ6bUJxQ0FrMmpJV3h1eXFRU1BSNlR3aXJTcWR1UzR4RTFPWDBBQ2d4R1UyYmtmQ2lVZlVXQjFJN2Z3Rk9HejNFVmpNQ0NqSmlkQndtZEx3aWpZTW5mdkNKSE9Fa3Jzbmc2X0NuYlNjWVlnVUlUZjB4eUVJQQ?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-12T18:32:45-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -438,17 +482,6 @@
       ]
     },
     {
-      "titulo": "BR-376 pode ganhar terceira faixa entre Ponta Grossa e Curitiba após avanço na ANTT - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYlItVzlITjl1UG5JbmhPX0Y0LXJEWWNvVmRrWnA2LWJ1TVpsVEI5LTRleEE2WUZPQWVQamxleTRUOTh5YmFyY1Z4TXNlV0hOR1FPYm5RSmgxOVBXTE83SXNXSFpEZ25IOFFRY1FzMEFlcjhyQWJpUVZ3N21RbndOTWp6Zm4xeExNYXRfanZfTWJBM3hJRlhHaHVkazBMMzdDbHVIM1k3NW1aM3NPelE?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-12T12:09:56-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Motociclista que morreu na Bandeirantes era guarda municipal em Americana - eLimeira",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTTFjck9xWGkzbmREWWlfS1BXSEhxM0dLZDQzS2lnR1hxZVA0SU5GNXB6amhsS1l4S1ZrMmgxUjBlTXZod2ZmbDJmZXpna0NtVk5UMFZnLU81UXFUdW5PNXRWQWpqVXFac3lrZ1B1eW1teDBFQVhleWs2VXMxSThmZ1E3TmJXaVFxZ3ZHVmVpWW9XajYyMzZ6dW0tNzEwUjZvNEh2TXM0dndobGVpZldadDZRY1ZaQQ?oc=5",
       "fonte": "eLimeira",
@@ -534,50 +567,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "BR-277 interditada na manhã deste sábado (12) - G1",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS1lfSnAybjZXQVFxLWJvaFQxVG93NWJvOTAxaHNHQnZkX1ZIOE9hT0o5c1dSUmNvUWcwRGtoRy1fdUpOY0FFNWFKTHhWR1RVekFySVlwZkdHc3NNTFZ6bUZKbkNjWE11UXdOZXRiUjVyYi0tWHBFY2lZSzJPMkhVczdqVzJnVGRTSkVEcU82QjlKaUNDeXVJRlJDbEFnRVNCby1tMl8yS1A1RVdlUUdQMEdpR2diTkhxR3lpWWc5dlZUWFotSUg3SGg0SVowWUY40gHQAUFVX3lxTE1LWV9KcDJuNldBUXEtYm9oVDFUb3c1Ym85MDFoc0dCdmRfVkg4T2FPSjlzV1JSY29RZzBEa2hHLV91Sk5jQUU1YUpMeFZHVFV6QXJJWXBmR0dzc01MVnptRkpuQ2NYTXVRd05ldGJSNXJiLS1YcEVjaVlLMk8ySFVzN2pXMmdUZFNKRURxTzZCOUppQ0N5dUlGUkNsQWdFU0JvLW0yXzJLUDVFV2VRR1AwR2lHZ2JOSHFHeWlZZzl2VlRYWi1JSDdIaDRJWjBZRjg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-12T08:46:24-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "PRF apreende 300 cigarros eletrônicos e medicamentos emagrecedores na BR-376 - G1",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUDRhU3FSZ0o0enpDR0NSS2RnNVlTbFJaRDEzS0pldDBLU05nbGxpZ3pHRV9kbFh0eVllOTlETkJDX3V1eWxZVG1BWW9pTnhYTW5zRVR0b1FFbllUTFlSY2ZoUF9KYUdtTjlyVnQxN0dFR1VnSUZBTk85ZFhydll2WkltN19TRC1PUjFZV3piVnM1bjdRUFlSck9vbTE2REo2bGhnN1QwZC1DaGpBTy10cVljcnQ2c1V1bWxOblZ5Q3B1SXJfMWJSMm1ra2JrTFRwOVlpWXYyWldhVnMyRzdCa1dsdzllV0NfR0JLTEdPemQ3eGduUWdFUlBZWEfSAfwBQVVfeXFMTVA0YVNxUmdKNHp6Q0dDUktkZzVZU2xSWkQxM0tKZXQwS1NOZ2xsaWd6R0VfZGxYdHlZZTk5RE5CQ191dXlsWVRtQVlvaU54WE1uc0VUdG9RRW5ZVExZUmNmaFBfSmFHbU45clZ0MTdHRUdVZ0lGQU5POWRYcnZZdlpJbTdfU0QtT1IxWVd6YlZzNW43UVBZUnJPb20xNkRKNmxoZzdUMGQtQ2hqQU8tdHFZY3J0NnNVdW1sTm5WeUNwdUlyXzFiUjJta2tia0xUcDlZaVl2MlpXYVZzMkc3QmtXbHc5ZVdDX0dCS0xHT3pkN3hnblFnRVJQWVhH?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-12T08:41:43-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Polícia identifica motorista que atropelou e matou pedestre na PR-151 em PG - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU0ZWRFV2c3VYYzRxZWN2RmVrUnlNd1Nzcjdzbkw5czhSWkdWZGpMZGdmQWI4QVZqQkJUR1J4UXFyS1BzcjZoUG1EMXpNbTNjWTAyOFRneGF1NHpHOXFFUnZ5aV9VeFlUOHpsaU5WVlVGWDhHck9qZnBfTDRiVk1Xa3VacktUMk1DbmVwYklJUW1PcmZ1OGpCRUZQTnlNZVg4N2Zn?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-12T08:34:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Police identify driver who ran over and killed pedestrian on PR-151 in PG - bntonline.com.br",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONWJmRGd2em11NmdnR2FLelQ0S3dPNTJOM0ljM2RFT1A3NFZXY29WdDdFa2ptSDhxWUJvTEZXcDRtNndQV3BJd3JWNkljTU52QjF6U1NMcEZkYXJZU2Z2UFJnNzU1YXVYZXhMNWlMTWVoR0xzVHBqZzVONzBhd0tZalZzTTNtWVY0clBYcXBDckZPMlFDVVdLZWYzcjNIZGlDTEdTbzVnN2NNWnNHcGc?oc=5",
-      "fonte": "bntonline.com.br",
-      "publicado_em": "2026-12-12T08:34:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
