@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-13T15:46:41.281991-03:00",
+  "atualizado_em": "2026-12-13T15:56:23.355894-03:00",
   "estatisticas": {
     "critico": 15,
     "alto": 17,
-    "medio": 6,
-    "baixo": 17
+    "medio": 7,
+    "baixo": 19
   },
   "itens": [
     {
@@ -60,6 +60,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Vídeo: carro bate no meio-fio e duas pessoas ficam feridas no bairro Bandeirantes, em Sete Lagoas - Tecle Mídia",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRE9ZMkRhNEpocHpjeHhTM3NhX1NYaWhjaVZuV2JTNWhNSzN2eWFyS2ZfWVhDNnhnSjBDSGw1U05TRHAxcU4zNy1udHZqMVFqSHNXYm9wVWd4X2NSR0trV1l5MmxscHZ2UFNpeWFSQnJOR2xLRnJINWxyZkJ1My12YUV3UmZWNmhRRnhydTBqd2RGQjYtVU9ja005OFpzSGFSbE1POUJ3YTdEX3d0ZzNqYUNBNWctT2JieHhleTlLbC1wYVlWREg3SWpR?oc=5",
+      "fonte": "Tecle Mídia",
+      "publicado_em": "2026-12-13T14:20:06-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
@@ -261,6 +272,17 @@
       ]
     },
     {
+      "titulo": "Queda de árvore bloqueia os dois sentidos da BR-381 em Sabará - BH 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHdJbXdxQkRJcWU5dTBFUFoxSnhlb2tWR29MYTkzRWlyVENkVGd0cmhxSjRhek9PbzRkY1JoekdwVmpfV2lmcklZdnVRZUpUeWJIeFl3S2xEa05aR3pPRC1yVXJZRXVWdzdjZ0pLT25wLUVxYkJYM2RQMDZrMVBLalhTQ3dJek5FTnIzRUZEaEkwMExfV09Jb1JKdG15SEFuUGc?oc=5",
+      "fonte": "BH 24 Horas",
+      "publicado_em": "2026-12-13T09:40:20-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Acidente na BR-153 deixa dois feridos em Rebouças - Portal Vvale",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1LUWZPMU1VZlljZUlSRG9IQzVrTUJsbks4VGQ5aGF0cDVUV0E0UllPS1FaQTRFbkwxWW5kNGdGZ3JTdGtNd3VCZUdB?oc=5",
       "fonte": "Portal Vvale",
@@ -388,6 +410,17 @@
       "publicado_em": "2026-12-13T06:44:00-03:00",
       "resumo": "",
       "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Atenção, motoristas! Trabalhos começam neste domingo (13) na Serra da Esperança e BR-277 terá sistema Pare e Siga - G+ Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWkVSbUNuZ3ZPWS0wRi1JamRkaUw1N3JsdGVRdGo2Z1VRVktGWTdHVmNBemEyTkZCbTZTa0xFbkI0dUVrbUpyWWlKUGtKU29DNS1iWHBXLWdGN2VhSFpNdlZrMnBwaGM2eUY0OVRWSy1rcUxXU0w5cEMxMVNkaVpCbzFhSjYtSXNzUkQtdElFZ21YYUFhemFNZEtTa3djR21fNVRnS1lXNHR1cy1fRXl2WkJ3dk5kc0JoVFRRal9teGx6dkFlRUpHQ1Y5WjB3RHoz?oc=5",
+      "fonte": "G+ Notícias",
+      "publicado_em": "2026-12-13T06:35:43-03:00",
+      "resumo": "",
+      "severidade": "medio",
       "eixos": [
         "BR-277"
       ]
