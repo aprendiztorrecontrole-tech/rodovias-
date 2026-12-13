@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-13T17:40:30.589260-03:00",
+  "atualizado_em": "2026-12-13T17:41:47.122849-03:00",
   "estatisticas": {
     "critico": 16,
     "alto": 18,
     "medio": 7,
-    "baixo": 16
+    "baixo": 17
   },
   "itens": [
     {
@@ -93,6 +93,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente deixa pista parcialmente interditada na BR-277 em Nova Laranjeiras - Catve",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLWhUajNVYmEwaWYxS3ZSbzZVTlFENkNzckF4Q2hhTG1DcXhkcVE1Y2ZnQjQ5aDdBRnB6ZWdfZ2FCeHlpaWFjZERsekJxMExURFFBY21DTExjRVlzQ1poVW9LRzRuOF9haHZ0OGxCd2l4Yk1hWmZQTTJ3a3RZZ0hPVERzdzBoUUJkUnZmbUJKeEllUVlVMEJYQXhnUkhLZzU0OWIxdm9GaEJUUzNOTHlz?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-13T14:26:42-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -283,17 +294,6 @@
       ]
     },
     {
-      "titulo": "Carro derruba poste em acidente na marginal da BR-277 em Cascavel - CGN",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTDh1Y3RtbEFtRlVRLVU2RVJjbVMzb29qWG1BelgzNzQ1QUJILURhbll4RHI1MmlFbXBWcGRqd2Q0NWFId2VSM3VmRWN2VkRTSjJkeGdwd0xaQ1ZDSjJOTXAwNmozOG9xZGU2T21IYVZQejA1QWY4NkVTSXdIbGVfLWM3aGYzWmhBQzlGVHIwZ3NUZk0wY2pldTBrZWpZSk1Kenc?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-13T09:59:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Queda de árvore bloqueia os dois sentidos da BR-381 em Sabará - BH 24 Horas",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHdJbXdxQkRJcWU5dTBFUFoxSnhlb2tWR29MYTkzRWlyVENkVGd0cmhxSjRhek9PbzRkY1JoekdwVmpfV2lmcklZdnVRZUpUeWJIeFl3S2xEa05aR3pPRC1yVXJZRXVWdzdjZ0pLT25wLUVxYkJYM2RQMDZrMVBLalhTQ3dJek5FTnIzRUZEaEkwMExfV09Jb1JKdG15SEFuUGc?oc=5",
       "fonte": "BH 24 Horas",
@@ -324,6 +324,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Queda de árvore de grande porte interditou totalmente a BR-381 na Curva da Macumba, em Sabará - As Notícias Online",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMmVqZzNBX1hDNHdWdTh3M3pQckVlX3NpZUhycnZVcXJlZGRDR2lfNjBxUTFRR1I0Nm5ldklPRzUzM1BndWtKZDlMcC0yRkhnQmJ2LWhCdS1yZ0ZyM1hkX2JFcXoyOVkyeHgtT3VacGpZQnh1ZmxzQUp0VFJzMU1vTjVVQmNNOExoT3pTRUM5NlBWM3JnNllpTmZLbnRJN3NwTGdUTTJwaExVbkVoUFJLOVdvc1JnNkIxQldMMHdfdDl2aWZXcFhrMmQtcVZ6RHFoRUE?oc=5",
+      "fonte": "As Notícias Online",
+      "publicado_em": "2026-12-13T09:15:36-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
