@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-13T10:41:07.439000-03:00",
+  "atualizado_em": "2026-12-13T11:00:48.902796-03:00",
   "estatisticas": {
     "critico": 18,
-    "alto": 14,
+    "alto": 15,
     "medio": 5,
     "baixo": 17
   },
   "itens": [
+    {
+      "titulo": "PRF atropelado na BR-277 permanece internado em estado gravíssimo - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa2xkQy1DaTlrVGVXNEI4emhZM3BuVDVzem9MeXhjZWprb0tIbVV3WXB2dUlKSldGNTdGem5kYjJiTzFCNzNCazR1RFNfTElRX3JxXzFuOHVEclFDOXA5dF9nZnNZanRGMmF6akk0RjV0Nl9iMXExUFF5YnB1U0dkc2sycjRpRTNzN2Z5S3ZNUzlScUpNNUxYQzNUcVBYQQ?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2026-12-13T10:30:08-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Sampi Campinas: Motociclista morre após bater sozinho na Anhanguera - sampi.net.br",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLXdfUzBicEtDWnM2eVF4Y1FHbV9uc0hUV2xrNjc3QXVFWXR3RXpDeUh6TDBpT3VhWjEzdW1FampYUkJYZW16bDF5QTVHNkd0d0t6aGRqajQ4SGZhdXlTWGZDUF9VTFZ5d25xRlk5dDdOMzJ0VzhVRjF4dC1pVGRVWng2WUM2UDRGVDN5RXkxN1Jkc0FQT21XMHM2VERvLXd0SEJtMXZDVjBYbmJ1UTh3cG1hMjQzUQ?oc=5",
@@ -82,17 +93,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Queda de árvore de grande porte interditou totalmente a BR-381 na Curva da Macumba, em Sabará - As Notícias Online",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMmVqZzNBX1hDNHdWdTh3M3pQckVlX3NpZUhycnZVcXJlZGRDR2lfNjBxUTFRR1I0Nm5ldklPRzUzM1BndWtKZDlMcC0yRkhnQmJ2LWhCdS1yZ0ZyM1hkX2JFcXoyOVkyeHgtT3VacGpZQnh1ZmxzQUp0VFJzMU1vTjVVQmNNOExoT3pTRUM5NlBWM3JnNllpTmZLbnRJN3NwTGdUTTJwaExVbkVoUFJLOVdvc1JnNkIxQldMMHdfdDl2aWZXcFhrMmQtcVZ6RHFoRUE?oc=5",
-      "fonte": "As Notícias Online",
-      "publicado_em": "2026-12-13T09:15:36-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -314,6 +314,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "BR-116: Acidente provoca longos congestionamentos na Régis Bittencourt - boca.com.br",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PcHByRng0RUtDNmZ2U2Zvd1RRZjhGUVY2UnBReHpRX1BoSW9oS3JWSFY5cFozaGJaZGFhNFREVHBtQTFoWllJWHFHZWlqbElvY1NUSlphaEUtYlQ4RjVSUktpQW5ITkIzN3dSUm53?oc=5",
+      "fonte": "boca.com.br",
+      "publicado_em": "2026-12-12T20:55:29-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
