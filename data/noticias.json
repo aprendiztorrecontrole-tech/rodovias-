@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-12T22:00:49.432463-03:00",
+  "atualizado_em": "2026-12-12T22:11:28.813939-03:00",
   "estatisticas": {
-    "critico": 14,
-    "alto": 13,
+    "critico": 13,
+    "alto": 14,
     "medio": 4,
     "baixo": 22
   },
@@ -56,6 +56,17 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1ZzaUk5UFR0UjFwVS1tMkpVaHJHVXE3eWN5UGZsbGpfOVQwVTR6VDd1Ynh2dkpRejY4UDZwdzZwdU9xQV9pMkR1M1lUS3Awa3VvQ1JVZ3hkWXM2Y1lJWC1BREdJSUFzdUxsWTlISE41THRObWdLRjhfOEMzVXFoclRIY0Vtc0lyb1lpRDAyeHF3QWRTeklnU2szUHk0WG5rcmsycWR3Zk56Q0ZHWVHSAbYBQVVfeXFMTVJQdUxFaHZQdl9qNFIzM2JIYTM2bzBjTTFSYl9sQjJYaWd6RWk1NHRuWVNQSDlpaEpkQklrN09XUXRmNWo4czBsMXdBeW04QTJNNE9RM3AzSjRXNWdDY3VUSlBpTXlsRUxXSTFFY3Q5aks4UF84VzM1WHllckltaXhtU3pRd0lyMVhyRVZPRm54ejJTMEdDODBCSnIwMjJGNFpZdkQ0UDh1c3pMc2JvRGNJc3hLS2c?oc=5",
       "fonte": "aRede",
       "publicado_em": "2026-12-12T20:13:31-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Policial rodoviário federal é atropelado em estado gravíssimo por motociclista na BR-277 - CGN",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNEZKdHY2aDhLWTJqSkJtSkdHcDVpcHVYbUZvZ0tBbk11S1V4TFhwVmtDYlI3eVJPdFRkWEVOSUpvT0RxU3JSempjUjZIM0ZEYTJ6eXExRFRtQ3FJNlNwamlCeFg0b0xyNFdoRjMycE8ydGRfZDN1di1VYl93Y1VzbmRKNXVPb1Z1aWxlb2ZkYzc1azJBc2JpZDZfakkyMm4taGpJSzUwbG9aUmNab1dSMUtnRkdDZlZEREdWQjJlbnc?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-12T20:12:00-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -569,25 +580,14 @@
       ]
     },
     {
-      "titulo": "Funcionário da Gama morre após bater moto em traseira de caminhão na Rodovia dos Bandeirantes - SB Notícias",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZll3bHVTaXM0UmF3aktTVHY1c01BV2VfUjRxV1QtcGNEOXhKNjZrY2Z2QVRaaVJRRjBwZHlmejJ3M2lFcWJidzdWT2pTVldFMGRKTHp3Rmp4X3hBcmVIMW83S0M4VHNmbTJ0ZmZTVU9MSnQ0N0NOUHk2WG9kaW0wZjQ5NGI3d1NoeGw5Ql84S2ppUm53Ync5NmRidGdFVzU3Y0ZOdmxqcmpwMG9tV3p0Z1ZpQmtOQzVPZkMwX2t1dXNfNjZYSUlpS2lDMm94RWc?oc=5",
-      "fonte": "SB Notícias",
-      "publicado_em": "2026-12-11T22:10:00-03:00",
+      "titulo": "Acidente entre moto e caminhão mata homem de 56 anos na Rodovia dos Bandeirantes - Região Hoje",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcUk1bEREdEFrQjZ2c0N2Q2ZBQ3liSE5xTC05VVZlMWhhSm9NZmVYcFRLNnJ1V2Rlalp3RURCZldNN0NaeEYyQzkteXh6NlFLdW9FXzZvWjhvZXR2NG1NVE12S1FLRnU4aEE4SEQzcVFKVDU5a0tnOFczM0NMc1U1emE4WFpFTjFjaXBUWUtyNXdlQUNzZ3BvaGdFYTlXMllOZml3dmNQUUg1ai05NDRib2x3MjdUMjJmUVU4c1JSbnV2ZGM0T213dXZFTHhiQjgzdWxRTUhWUHp2MkFtMmdPT3lRd0VwQQ?oc=5",
+      "fonte": "Região Hoje",
+      "publicado_em": "2026-12-11T22:42:00-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Carreta cegonha bate em limitador de altura e derruba três carros na rodovia Anhanguera em Campinas - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTnJISHRfMG1FVnQzS2JBcDdzWmpoZVlTWEdBOXc0WlJGVnd4MGYzSDk3ZUZwYXAzVUY3V1FhcC1kRzVOY29SUWJRQTRTbDdUQUZyWVIzUVVpTE5Wa2RZNlktMkVhTFRkRDI0WjByYTBPUTMzMlJFLW9SVTNHWFFLQnBoVjU2d25ZVENkS1RmNVZyWlM1eTZKNnpXYnBObW8?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-11T22:03:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
       ]
     }
   ]
