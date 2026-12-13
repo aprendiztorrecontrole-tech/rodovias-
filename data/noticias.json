@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-13T20:22:08.685081-03:00",
+  "atualizado_em": "2026-12-13T20:38:48.011010-03:00",
   "estatisticas": {
-    "critico": 15,
-    "alto": 19,
+    "critico": 14,
+    "alto": 20,
     "medio": 7,
-    "baixo": 16
+    "baixo": 15
   },
   "itens": [
     {
@@ -181,6 +181,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Ponte São Raimundo, de cerca de 477 m, será inaugurada terça na BR-116 em pacote de obras de R$ 309 milhões - CPG Click Petróleo e Gás",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdnBJcV96cGRWTjU1SFVxYU5BbjlQWmR1QXRHUDRyQjIyNnNSTjF3Q1lBVjkzUzVQZlNEaFlKNmVFZmRlc0ZNeGJPYlcxaUJ6a05lRjdGQndvUWpHa05RU1RTemJYY1VOOGlKbHN0RXh0cmVwOVBMUmpVay1IRU1jQ3ZjaEhSR1FuNWg1S3dCaWlmNGFNSkJWQmZDVktkbzJrSzB3a2d4eVM2dW43Q3lqc0tfYXE2NmNrdE40Zm1PQm56S3Q3VXdfdlRvZVc5YjlMTmJOQWwzNlJfM3Uz?oc=5",
+      "fonte": "CPG Click Petróleo e Gás",
+      "publicado_em": "2026-12-13T14:21:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -379,17 +390,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carro derruba poste em acidente na marginal da BR-277 em Cascavel - CGN",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTDh1Y3RtbEFtRlVRLVU2RVJjbVMzb29qWG1BelgzNzQ1QUJILURhbll4RHI1MmlFbXBWcGRqd2Q0NWFId2VSM3VmRWN2VkRTSjJkeGdwd0xaQ1ZDSjJOTXAwNmozOG9xZGU2T21IYVZQejA1QWY4NkVTSXdIbGVfLWM3aGYzWmhBQzlGVHIwZ3NUZk0wY2pldTBrZWpZSk1Kenc?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-13T09:59:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -592,6 +592,17 @@
       ]
     },
     {
+      "titulo": "Interdição total da BR-381 é registrada no km 411, em Sabará - BH 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZC1ScF9tOGdiekNwa0Y2UjZ6Z2Iwa3BoSFdReDIxU0VmQVBtaHR6S1lzMDV3eHBLTkpOQnZWMGVUVjBNUF9lRmlkclZJandrZWRRcExxYzFfd2tqNTRMRWNmTFJ3VnhIMTljSGFuY1hTT0phWWdCdEJ4ZjdiQTFrZW9pYkFZS2VVQ0FWY2pCOGgtXzZtWkU4SEk2YzBQV2s?oc=5",
+      "fonte": "BH 24 Horas",
+      "publicado_em": "2026-12-12T22:19:02-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Motociclista de 45 anos morre após colidir contra guard-rail na Rodovia Anhanguera, em Campinas - Zatum",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWw5V2phS3dETjU4WVZqV0lRV0JaZmU2N0RyOVA2UWEyYThBZ3hKX2pVdkI5ZVM3UVRUY1YtYVBya2c3RlY2aUkybm4yVDgxT3JSVVItUzdhazdxX2pNVE1LZUt5UUtqZkhQQ2Jkb3JrRk1NQVVleG93VGZDZ1VwMHNxSDREb0JXZEdDTnpKbTFXenBfY1YxdFlSNW1NUk9lVWhxUU1pLVFKTjN0LVRZa01KSzBrNFJKODBNZlNTajRaNXo5dGZIRm5wMlJLQQ?oc=5",
       "fonte": "Zatum",
@@ -603,17 +614,6 @@
       ]
     },
     {
-      "titulo": "Integrante da Guarda de Americana morre em acidente entre moto e caminhão na Bandeirantes - Comando Notícia",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdnA4UEFCbkFYc2pvNzcxeW1GWFFseWNyOGFjRnpTeWZXbVlpbl9xdXJEWGttZlhkNjhXSG1JU3ItcW9BaVpzZEJEQmhuWGl6XzhvNmNmVkRyNHlEYTNReUhoSnRnS2sxbnUxbW5GSm9mY19JSVFraWRIMzZVeVdGOTc0blMwTDg2R19mSWRVVDlLdlJPNTBYZWV2MVZJbkpKaUFydUREQTR3eEpvMGg4N3B6NlVIaVVyWnRieQ?oc=5",
-      "fonte": "Comando Notícia",
-      "publicado_em": "2026-12-12T20:56:09-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
       "titulo": "BR-116: Acidente provoca longos congestionamentos na Régis Bittencourt - boca.com.br",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PcHByRng0RUtDNmZ2U2Zvd1RRZjhGUVY2UnBReHpRX1BoSW9oS3JWSFY5cFozaGJaZGFhNFREVHBtQTFoWllJWHFHZWlqbElvY1NUSlphaEUtYlQ4RjVSUktpQW5ITkIzN3dSUm53?oc=5",
       "fonte": "boca.com.br",
@@ -622,17 +622,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Queda de árvore interdita totalmente a BR-381, em Sabará - Estado de Minas",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZlllMDJQdE1jbEt6czVoT0J3MmZVQnFtWGUxU0l4bks4eGFLMEpfQjU1anRReHZyT0FMTUpYZDZxWmtMU1ZJcnpxQjVQVlo5Snd4VTdyM0d5VDU0TklHTGxOWlN3S1dpLVN1bTl3X3MtdnNLYUh2TER0aVU4dkpLUU5tY0RCdU8wQ0tpd091UUIzNk9wS3laekxrdkJRNzFOcWhfTzJkc3DSAa4BQVVfeXFMTjRtcEZNbHA3UVQwUWJfZGFKOUg0eVBpWFdTMk5raVloc0JsR3BRMHdFUE41R2xCVFRiWEVRVFFnMXFMQ3lrMUhnc1RuVlNxeVM3bmQtRXl4ZHBOTnVpYW1mWkVucUFORnVFQnZBVnBOQmNlM1FmblNFMHVKa1NOYk54NzdKRm9sZ0VvUkNsb3Bmd1ZGLUE1TmFFOS1sdGJLVnJYel90V1k1aGI1eG13?oc=5",
-      "fonte": "Estado de Minas",
-      "publicado_em": "2026-12-12T20:37:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
