@@ -1,21 +1,65 @@
 {
-  "atualizado_em": "2026-12-13T09:40:21.746239-03:00",
+  "atualizado_em": "2026-12-13T10:17:47.837617-03:00",
   "estatisticas": {
     "critico": 16,
-    "alto": 13,
-    "medio": 3,
-    "baixo": 18
+    "alto": 14,
+    "medio": 5,
+    "baixo": 16
   },
   "itens": [
     {
-      "titulo": "Queda de árvore de grande porte interditou totalmente a BR-381 na Curva da Macumba, em Sabará - As Notícias Online",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMmVqZzNBX1hDNHdWdTh3M3pQckVlX3NpZUhycnZVcXJlZGRDR2lfNjBxUTFRR1I0Nm5ldklPRzUzM1BndWtKZDlMcC0yRkhnQmJ2LWhCdS1yZ0ZyM1hkX2JFcXoyOVkyeHgtT3VacGpZQnh1ZmxzQUp0VFJzMU1vTjVVQmNNOExoT3pTRUM5NlBWM3JnNllpTmZLbnRJN3NwTGdUTTJwaExVbkVoUFJLOVdvc1JnNkIxQldMMHdfdDl2aWZXcFhrMmQtcVZ6RHFoRUE?oc=5",
-      "fonte": "As Notícias Online",
-      "publicado_em": "2026-12-13T09:15:36-03:00",
+      "titulo": "BR-116 está bloqueada no trecho de Canoas para realização de simulado - Agência GBC",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbTczQ0Y3RkFCZ2VEaEd1ay16UWcydGNkYXRZTlROaDJ5NlNzQ3ZYRHdlMDlnWmpfeHZDV0x6bEx1a3F5NERMUnNZaXNiT0xUdTM4a3JXeHB3M0lJcFJPejZ6TDNSUk5vem5YdmFnczc1QnNpZjhZZHktb09haTdTNGhVeFV1RldTVFh0MVJ5cGNzam9kdExROFczQUVVSFRNUnFGdUliUQ?oc=5",
+      "fonte": "Agência GBC",
+      "publicado_em": "2026-12-13T10:02:51-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-381 terá 107 obras entre Caeté e Governador Valadares nesta semana; saiba mais - DeFato Online",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNXE1b1ktbUlKajQwenRzVUZPLXhDektkNVJXNTBFbEZfTGpwbDB3NndSaWJfS3ZTd1Bfd2Jfbm02V1VoS3BBX05nbW84WHBEc2F1c3ZFVTAyVHZPNnZyRDlvQnU0TV9pdjdJNXFjM2RpN2MwVE5rTGI3TElseEQ1VUFvX29ST3BJQ2d4Y25vazlHaTdGWVdLVGlOUzQzMF8xb0RNSndQZlp4OGxhbXc?oc=5",
+      "fonte": "DeFato Online",
+      "publicado_em": "2026-12-13T10:02:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carro derruba poste em acidente na marginal da BR-277 em Cascavel - CGN",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTDh1Y3RtbEFtRlVRLVU2RVJjbVMzb29qWG1BelgzNzQ1QUJILURhbll4RHI1MmlFbXBWcGRqd2Q0NWFId2VSM3VmRWN2VkRTSjJkeGdwd0xaQ1ZDSjJOTXAwNmozOG9xZGU2T21IYVZQejA1QWY4NkVTSXdIbGVfLWM3aGYzWmhBQzlGVHIwZ3NUZk0wY2pldTBrZWpZSk1Kenc?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-13T09:59:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Queda de árvore bloqueia os dois sentidos da BR-381 em Sabará - BH 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHdJbXdxQkRJcWU5dTBFUFoxSnhlb2tWR29MYTkzRWlyVENkVGd0cmhxSjRhek9PbzRkY1JoekdwVmpfV2lmcklZdnVRZUpUeWJIeFl3S2xEa05aR3pPRC1yVXJZRXVWdzdjZ0pLT25wLUVxYkJYM2RQMDZrMVBLalhTQ3dJek5FTnIzRUZEaEkwMExfV09Jb1JKdG15SEFuUGc?oc=5",
+      "fonte": "BH 24 Horas",
+      "publicado_em": "2026-12-13T09:40:20-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-153 deixa dois feridos em Rebouças - Portal Vvale",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM1Foc0hFV1hOYjh4c2pqZld0QTZBWG1vTUNvTlpVZllJQ1lpYWJWNnhLUnhvSVhZMVhCTVVCM18wcks3YmZBdFh1YmdkSXVLM1g5Ri1qNnRFTmdFRDlLUW1jUU1Ka0V0cXFudjEwTV9aNjc3U0xLTkdLMWxnTURaWVJ0akhsTUs3OGtTcg?oc=5",
+      "fonte": "Portal Vvale",
+      "publicado_em": "2026-12-13T09:39:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -27,6 +71,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre após bater em caminhão estacionado em Nova Bandeirantes - Nativa News",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX2FFUDFKejhneUVPdHNjTWt4UzVZdkRKTVFpMlk2QUlrejluRG03Q2lNYlBzUUdWNDVWV25xNy1ydWxSRWZxT3lLVzlSTGZ2OVdfVUVWWGtVSjJ0UkFuMk5rT18tQVQxQ0xHNndfQ2s5dUtYdDZJZUlnaGszYlR6dUU5UXFFcWhVV2E3OS0tNW9UNlpRbzZvSlFycUR0TWd3N1VnMk9Ea3BEQQ?oc=5",
+      "fonte": "Nativa News",
+      "publicado_em": "2026-12-13T08:52:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
@@ -107,6 +162,17 @@
       ]
     },
     {
+      "titulo": "Motociclista desrespeita ordem de parada e deixa policial rodoviário federal em estado gravíssimo na BR-277 - Portal Nova Santa Rosa",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONEloN1ZnY2wzb1lOZy1MVXJEZWpDakEzMGkyWG01bHpCcXpMNVdGSFNXSjdEU0tnb2hqc2RrY3hOVmFFRl9BUS1DbmY5UUVHeHN6WmRyTzNSOVgwUzhEUUQ3T1g5bE5wZHhZak1idDlaZ09FemZOcWlVckt4S1g5bXpWZUg2ckdqajlFbklwMUo1eG1IQWxWVExEbi1tbkxsRE5UekNhdDBFV2lhZEdyUXlWNUVla2dVRlRpZmw0aldzZkNWSHB5VjZfSnlLakNEVTVoWERROGdxbWgybkM0RFpJcVo?oc=5",
+      "fonte": "Portal Nova Santa Rosa",
+      "publicado_em": "2026-12-13T06:24:09-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Caminhão carregado com frango tomba, sai da pista e motorista morre em grave acidente na BR-376 - Banda B",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TVFhjS25oLWZILVJ2U1l1Z1IxbURGR1hlSHF4bmxvZlg3UGRpbm82U3pJOHFlVnVCYS04RURvS3FoWDBTYVR0UkxCUHNEazFhWF9DU0ZRdTY1ZlNMcU1mSVQwWVIzbDVCUFZEZUVxc0YySHY4WDZ2VlZCVUZ2Z9IBgwFBVV95cUxNTFlPZ3lwejVLOTZrWVozcjRQVWpYNjZmNTlleHN2TFFzVWhkTlpFcXdJV0UycVNxVnRDSjVBYkZVRzRKNmJ6TXJFMnY2czlGUUVXdC1xaVk2QWMxQkNDdU5vdmlwS0ZuMHdGbkFCUE1aNC05YjJReU8za0p0REl6eGpoMA?oc=5",
       "fonte": "Banda B",
@@ -174,17 +240,6 @@
       ]
     },
     {
-      "titulo": "Interdição total da BR-381 é registrada no km 411, em Sabará - BH 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZC1ScF9tOGdiekNwa0Y2UjZ6Z2Iwa3BoSFdReDIxU0VmQVBtaHR6S1lzMDV3eHBLTkpOQnZWMGVUVjBNUF9lRmlkclZJandrZWRRcExxYzFfd2tqNTRMRWNmTFJ3VnhIMTljSGFuY1hTT0phWWdCdEJ4ZjdiQTFrZW9pYkFZS2VVQ0FWY2pCOGgtXzZtWkU4SEk2YzBQV2s?oc=5",
-      "fonte": "BH 24 Horas",
-      "publicado_em": "2026-12-12T22:19:02-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Policial fica em estado gravíssimo após ser atropelado na BR-277 - Tribuna do Interior",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaGI1U2phbm83N3ZGLVlCck5LSEpCTlBoT21felFSVGdaQl9WMFJ5MDZiNWNGYzVadGdzX0p2dlNOVkJuSVBFa1hZMG8yRGpGN1hycWY5d0pJSzhwSThyVTRkbUtTUndYWkg5MW5laklKYnBaZlJWVDFySHctakFLYVRSdW9lbTVuelBGQTBBZEUtT2ZOMXNmUmRoQkJXRjBybnVuR1AwbEtPNGZmLVBwYWV4ZUdncFBpWVBzMjNaYkRhYWIzejUxalZTeXlFal9CUVhHVDFYZ1ZCcUlCdXpNQlhUOTJLc3VWY21mZnJTZk5UZ0Jad3Jn?oc=5",
       "fonte": "Tribuna do Interior",
@@ -223,17 +278,6 @@
       "fonte": "Estado de Minas",
       "publicado_em": "2026-12-12T20:37:00-03:00",
       "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Vídeo - Queda de árvore de grande porte interdita totalmente a BR-381 nos dois sentidos, em Sabará - Itabira Online",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVDdRYnEyZEtBWVJIYjExVFUxZ3kwS3ExTkpOM2c2RXZ6ZjAyaU1NcVU2b2tFc2tfeXZqV2JPTlJ4RF9tTlVpN1o5TE1GZ29hdTFMbmxjSEo1MGRXQ216WWRmNFpucXd4bllCaWhhVm1qZk15SWVjdU8xc3lxZlBYZzNxWmtDUFVfTml5SnRLbHBOLXlTaUUzYUl1VkNhZkpWalhpT09SZ1A5bHU1T2xrMzhUcjl3Rmg1N0h6YVJyZHYyWWpJSFV4XzJEZnI3RlktMEE?oc=5",
-      "fonte": "Itabira Online",
-      "publicado_em": "2026-12-12T19:51:58-03:00",
-      "resumo": "Queda de árvore de grande porte interdita totalmente a BR-381 nos dois sentidos, em Sabará",
       "severidade": "baixo",
       "eixos": [
         "BR-381"
@@ -460,17 +504,6 @@
       ]
     },
     {
-      "titulo": "BR-376 pode ganhar terceira faixa entre Ponta Grossa e Curitiba após avanço na ANTT - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYlItVzlITjl1UG5JbmhPX0Y0LXJEWWNvVmRrWnA2LWJ1TVpsVEI5LTRleEE2WUZPQWVQamxleTRUOTh5YmFyY1Z4TXNlV0hOR1FPYm5RSmgxOVBXTE83SXNXSFpEZ25IOFFRY1FzMEFlcjhyQWJpUVZ3N21RbndOTWp6Zm4xeExNYXRfanZfTWJBM3hJRlhHaHVkazBMMzdDbHVIM1k3NW1aM3NPelE?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-12T12:09:56-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Motociclista que morreu na Bandeirantes era guarda municipal em Americana - eLimeira",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTTFjck9xWGkzbmREWWlfS1BXSEhxM0dLZDQzS2lnR1hxZVA0SU5GNXB6amhsS1l4S1ZrMmgxUjBlTXZod2ZmbDJmZXpna0NtVk5UMFZnLU81UXFUdW5PNXRWQWpqVXFac3lrZ1B1eW1teDBFQVhleWs2VXMxSThmZ1E3TmJXaVFxZ3ZHVmVpWW9XajYyMzZ6dW0tNzEwUjZvNEh2TXM0dndobGVpZldadDZRY1ZaQQ?oc=5",
       "fonte": "eLimeira",
@@ -530,28 +563,6 @@
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYThheWNNUnNFdkZTVWx1NGtCYkdBa2UwX0JYM2tIVlhPMHdJY0ZIdlo5VUZLSl9rVVBxVllZVXVZVmxZSVJWRXp5VENSdTFMRGFGbTk4YldEY1JBQ0JxOHJjQVBxVkgwT29qNnNWMnlsR0RhdFRLLVFvUzdmSC1nanpGeHJlU2tqUXFQNDE1ckl2cDRGczRpbmpYeEd1NF8xdWJfUUl5VUFTb1NNNnlKeVNpZUI0MVVjMzZhU1kwNXJtZnZwbG1OUVFFMEdScHB5RUNzRDNXZFc0QkxqeHFybnhWVGpkQdIB5gFBVV95cUxPYThheWNNUnNFdkZTVWx1NGtCYkdBa2UwX0JYM2tIVlhPMHdJY0ZIdlo5VUZLSl9rVVBxVllZVXVZVmxZSVJWRXp5VENSdTFMRGFGbTk4YldEY1JBQ0JxOHJjQVBxVkgwT29qNnNWMnlsR0RhdFRLLVFvUzdmSC1nanpGeHJlU2tqUXFQNDE1ckl2cDRGczRpbmpYeEd1NF8xdWJfUUl5VUFTb1NNNnlKeVNpZUI0MVVjMzZhU1kwNXJtZnZwbG1OUVFFMEdScHB5RUNzRDNXZFc0QkxqeHFybnhWVGpkQQ?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-12T10:27:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
-      "titulo": "Motorista que matou pedestre e fugiu na BR-376 é identificado e indiciado - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmVwM2FsdDlzSHptU2hrNS1Cd2FuM0QyY0VMREtydjRFS1pfSjZCbGt6VDExNUo0aVNXUklLUmpNODBUTUstbnUzbFVBdzZzUUprRXRUd2tpcEh6a0o1YjBQbHBzSWVUdF9NR2loam15cXI5aTlieUNXN3JKQlhNM1BJUk8wN2o1QlpiNzg4dF9GaFJkU1pPM3YtSVQ4ZHds?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-12T10:05:23-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Carro é prensado entre caminhões, jovem morre e mulher sofre ferimentos graves na BR-101 - TVBV ONLINE",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjE0QUZhQkN0LTQ2UlVoakxtQ0tCcVNYRFYxTndzZWplZS1Ma2dCNFc4VHZNS2hqVDNVNjE1T3AtWTZVbThKUDB1SW5KdEdPRWpORVg1SmtCeFM0d25TNWVJTlctRGtZWm95c2ZYLVN4MzdsdllKc2dnNUR1NEliMUZabHl0d0ZyRU8tZjhSUVpKN0RQYkZTc3ZCbS1fbC1UT2lZTno2Q291bE9aRW1zWkJR?oc=5",
-      "fonte": "TVBV ONLINE",
-      "publicado_em": "2026-12-12T09:42:21-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
