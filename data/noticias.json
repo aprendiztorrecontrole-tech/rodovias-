@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-13T19:14:00.840391-03:00",
+  "atualizado_em": "2026-12-13T19:38:55.689972-03:00",
   "estatisticas": {
-    "critico": 13,
-    "alto": 19,
-    "medio": 8,
-    "baixo": 20
+    "critico": 15,
+    "alto": 17,
+    "medio": 7,
+    "baixo": 17
   },
   "itens": [
+    {
+      "titulo": "Jovem morre após acidente entre carro e motocicleta na BR-153, no sul do Tocantins - Surgiu",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWRULUxxT0YwaDdsNDF6bjN3cmhQOG1jWXlQN21sTmxvZW9hRXBFUnQzVTEtcU9aaFNvUy1VRjdRbWVZeThTU2tJMUlNNWdLTTBTaGd3NDNLVzJLRlR0VDY4Q0NxUV9aT1g3dmpzZDZnOEg3c2ZPMHAwc3hQUkQxRWVVOVNCejJtcjVtY2xPQUdpYldZc0dnNXh4Vm5MWVdhQ3c4UHhGVXBjb0p5VlJOOU9pTEM4QQ?oc=5",
+      "fonte": "Surgiu",
+      "publicado_em": "2026-12-13T19:12:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Vai pegar a BR-277 de madrugada? Trecho terá bloqueio total nesta segunda - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUZTRE04QTdqYWpPNW9EcVA3YWZWQmYzVGhqT1VEZmZ0X1RCcWV5RVE0T256ZmF6X3lFX2EzbnJKYmlRQ0dPXzFpdURpQWtncG5EMEpFTVJxeE43RnpEOTFreVR0NXEyel9INzVXMXVXRXc3TE4zYXZJbnowVURCY0NETm56TFppRldBNTdmUHBMcmg3WjZzdHBVYzI4bEg5X3p0Zm5YQnZkbXJ50gGyAUFVX3lxTE9aLXdiTzVHT2dOc00zZklPUlU3U00zaXhXblZTLVRUUHg1R2lCSVR6dnZmMVBweHMxa3ZNYVdkYV9JLUdzWmRoUVR5Rm8zVU1vX09ZdmkwdjJnel9tVWRZTE1Vd2JEM1NfTDZkUTlTSTBoZlBreVNPYmhEWWlqMGgxa2lhbkZKX0s3cVAxcUhsSzFoc3E0ZGJJY2R4NzZZeGZXNThiMmJxMUtBUFFrZjFZREE?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-13T19:02:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Empresário sofre acidente após caminhonete capotar na BR-153, no Tocantins - Surgiu",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV0FRMFNfNnlxRHJmemljVlRIa1EyX2VPb1lyRFlVZ1I4MVhBOFVvVGNQXzZiSG1BRVduU05vRXJKcUxQbS1oMERrbUkwX28yYzFPVEdRWE14b1pyV3V4VWtkUHZiTWJqcE5Hbl8xSzdMNy00bC11aEpDSUNRY0c1RExneFkwOVFBVkVjWmhEbmZnTmh5S0RnYVpXYXNYUmxBdm1HajA4NTJFbnc?oc=5",
@@ -27,17 +49,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carreta e carro deixa feridos e interdita totalmente trecho da BR-101, em Rio das Ostras - G1",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYmptZXdkQlR3eC00U2xlX0VwY3F3S2x2QWozTDF2OW9uRW1XeXZiaFRCN0NxTGZGY0pnSkV5dUVZLVFHaHNJQmxqTWRKaXRrS2c1UDFTMW03dTRqSU1sa0x4VzM4VFpZX1E4Y0NtWDZoNnhoSnBtTnFfNndUeG1URnJTNjRKNW9TN2JPVkdYRlhNanA2TzVDUFNFRTZQOXZkeUQ3TFVKQ3BNSkVndVgtSFNnUzZlMVVqbGZodjdjVm04eXBDZXIzQVhPR2dIU3VudFlPejhnbl9aRHZrYmJDM1U5aDBnZTVJZ2VjUmljcDhDRzU3SWx3V2tVZW3SAYsCQVVfeXFMUGNBV3FtblR5aWlIUlFRZVhUNEhDS1BJUUNLODFnby1uRjhWVExkek0zT1JKZ1NsZ0V0QWNjXzNsM3pzZVJYN3FzbVF4MXBVNTVyQURTTFBtZTg2VFdvNUxBa3N6d09kVUlqQUdVeVU2SGlIeERBN1lLdTVyZnoxdkk2bi10MXNEYnRXRnNEQnp3X2R6dWpxUUJSU19MMmc1R3NjTzdhQU02dFRPNlRKeG1jbmN6ZEdadXVwQmxyMThoTHVmNmVCdEhSUUtzYWo2ZHVERGZUSF93ZURTNE04YVJPclJfR1lJZ21qUVRRcU01R2xzQ3Vfd21PeHNmMTFzQm5zVFNtVGFEaHRZ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-13T17:58:46-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -82,17 +93,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "PRF divulga nota de repúdio após motociclista atropelar policial na BR-277, no Paraná - Portal Alto Piquiri",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdEZRZDRlblZ2Z0VoTTE3NTIwTmFlN2xIbEplY1NyM05fUTFYU1NTeHFQWnp3dWxuai1pa2JFX2ZTenphNEoyQmI3WHB4VGlZR2drcVlvOFV3c0NlTE9pRkJKY3BiYzc2V3h4Z0ZOdXNvaXh0R1p4VWpxV2doR0I3X21Yc3NkU19ER3lSd2pwd2FseWhKVWRjU3ZPa0RPSWI3WFR4NDhCUVQ3cmNOWXpYMXNsNG05RnNMVE1iYWR2LTduU19kY010NXlXeG1QTldx?oc=5",
-      "fonte": "Portal Alto Piquiri",
-      "publicado_em": "2026-12-13T15:31:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -148,17 +148,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Ponte São Raimundo, de cerca de 477 m, será inaugurada terça na BR-116 em pacote de obras de R$ 309 milhões - CPG Click Petróleo e Gás",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdnBJcV96cGRWTjU1SFVxYU5BbjlQWmR1QXRHUDRyQjIyNnNSTjF3Q1lBVjkzUzVQZlNEaFlKNmVFZmRlc0ZNeGJPYlcxaUJ6a05lRjdGQndvUWpHa05RU1RTemJYY1VOOGlKbHN0RXh0cmVwOVBMUmpVay1IRU1jQ3ZjaEhSR1FuNWg1S3dCaWlmNGFNSkJWQmZDVktkbzJrSzB3a2d4eVM2dW43Q3lqc0tfYXE2NmNrdE40Zm1PQm56S3Q3VXdfdlRvZVc5YjlMTmJOQWwzNlJfM3Uz?oc=5",
-      "fonte": "CPG Click Petróleo e Gás",
-      "publicado_em": "2026-12-13T14:21:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -247,17 +236,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motociclista atropela policial rodoviário federal durante fiscalização na BR-277, em Paranaguá - Correio do Lago",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUW5RTTdQdHhpN21weElJbUxkOXhOUFA2a2lWZHJFOEF6RFpDV0RuLUVYZklGNFhmcU8ycUdhLXpWQV9qQk1tdHladFFCR2dWRU9vUzdlNHRaa2xWaENjaFMyOS03UVNHTTBkQ0FjS2VELVVrb1VjTUtwR1pVUTQ1cGhFR21vc0tuLVFmMUN5MVVYV2ZfTzZzdFYtc3JNQWJaTVJELUhVUGlHYjNvTnJERWY4dW9VcjktYlZMOUZ3YW9xTU9kNG9RQmtVdXFsakJkUTNySnhIQWQ4QQ?oc=5",
-      "fonte": "Correio do Lago",
-      "publicado_em": "2026-12-13T11:38:40-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -492,34 +470,12 @@
       ]
     },
     {
-      "titulo": "Motorista de 57 anos é flagrado embriagado após fazer zigue-zague na BR-277, em Cascavel - Radar BO",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYzVXN0FQM29qX0xuNXJPdkdteS15blh2Mlllc21YQm9SV3F0TFlDVkU3UzJiZkpVaWQwSV9ocDJEV25OcjZiNGxWRnNUQ3Y2MERTQUdfTkNVWERDdm1UdThPRGdTZ25UelJlUmZUcktxOVBXN0JLYXpMaHRjdHBnMHp3QkNqZFpjV21ZTDZOUnV3UVZBdTlDQkcwNWRHdVRkbkVwVWZMV1NadTcwVU5VUw?oc=5",
-      "fonte": "Radar BO",
-      "publicado_em": "2026-12-13T06:46:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Motociclista desrespeita ordem de parada e deixa policial rodoviário federal em estado gravíssimo na BR-277 - Portal Nova Santa Rosa",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ0J2NHRDdXQ3UVV6d3J2a2Z2Ujkwb1ZqZU9ka3lvc0VxaHdPUWFvXzlOS040VTJhY1IyUVpmYmI1N3BmeTRwRzNZM0M5TGZ4TU5haDg0eGRvbFRhZW9KMEFYNU5KLWRwTm11VGhEMmRTcVBsclRqZDJFMzhQSGo2RjdyUUc3X0RHMFRFVGhiMGpuRzhqUjlxalFrWlBoZkF4aU9LUTVseGpPeEFOejIwamFiYjJVZVVXQThwUEo3QklYakRnSlp4TWROUEZDRVdhVjM5WUQ4MGNUNENfNDNMaVE0bGMzdWVNNUE?oc=5",
       "fonte": "Portal Nova Santa Rosa",
       "publicado_em": "2026-12-13T06:44:00-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Atenção, motoristas! Trabalhos começam neste domingo (13) na Serra da Esperança e BR-277 terá sistema Pare e Siga - G+ Notícias",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWkVSbUNuZ3ZPWS0wRi1JamRkaUw1N3JsdGVRdGo2Z1VRVktGWTdHVmNBemEyTkZCbTZTa0xFbkI0dUVrbUpyWWlKUGtKU29DNS1iWHBXLWdGN2VhSFpNdlZrMnBwaGM2eUY0OVRWSy1rcUxXU0w5cEMxMVNkaVpCbzFhSjYtSXNzUkQtdElFZ21YYUFhemFNZEtTa3djR21fNVRnS1lXNHR1cy1fRXl2WkJ3dk5kc0JoVFRRal9teGx6dkFlRUpHQ1Y5WjB3RHoz?oc=5",
-      "fonte": "G+ Notícias",
-      "publicado_em": "2026-12-13T06:35:43-03:00",
-      "resumo": "",
-      "severidade": "medio",
       "eixos": [
         "BR-277"
       ]
@@ -614,6 +570,17 @@
       ]
     },
     {
+      "titulo": "Integrante da Guarda de Americana morre em acidente entre moto e caminhão na Bandeirantes - Comando Notícia",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdnA4UEFCbkFYc2pvNzcxeW1GWFFseWNyOGFjRnpTeWZXbVlpbl9xdXJEWGttZlhkNjhXSG1JU3ItcW9BaVpzZEJEQmhuWGl6XzhvNmNmVkRyNHlEYTNReUhoSnRnS2sxbnUxbW5GSm9mY19JSVFraWRIMzZVeVdGOTc0blMwTDg2R19mSWRVVDlLdlJPNTBYZWV2MVZJbkpKaUFydUREQTR3eEpvMGg4N3B6NlVIaVVyWnRieQ?oc=5",
+      "fonte": "Comando Notícia",
+      "publicado_em": "2026-12-12T20:56:09-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
       "titulo": "BR-116: Acidente provoca longos congestionamentos na Régis Bittencourt - boca.com.br",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PcHByRng0RUtDNmZ2U2Zvd1RRZjhGUVY2UnBReHpRX1BoSW9oS3JWSFY5cFozaGJaZGFhNFREVHBtQTFoWllJWHFHZWlqbElvY1NUSlphaEUtYlQ4RjVSUktpQW5ITkIzN3dSUm53?oc=5",
       "fonte": "boca.com.br",
@@ -655,17 +622,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Motociclista embriagado atropela agente da PRF durante blitz na BR-277, em Paranaguá - Litorânea",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0s2cnJhOG1EejAyS3BMemdwTDBMN042NjZWSW5iZDV1QzlKT2JBVExnbmNHZVRrVmtNVmVXTUwyaTVGa05HaG02NXd2NW9CWWFadU1OUmsxbWcxNDdqNTgxYmZpQldTMXFnemhGWlh6cmxwVjdqWDh4REVXZzY2MEFfRjlGdkZQelpLajI2ajFwV3hzMVM0UUgzT1gtMHRqcXZWT01uSE0?oc=5",
-      "fonte": "Litorânea",
-      "publicado_em": "2026-12-12T19:31:16-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
