@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-12T23:23:11.913365-03:00",
+  "atualizado_em": "2026-12-12T23:47:06.502782-03:00",
   "estatisticas": {
-    "critico": 14,
+    "critico": 16,
     "alto": 13,
-    "medio": 4,
-    "baixo": 22
+    "medio": 6,
+    "baixo": 23
   },
   "itens": [
+    {
+      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de sábado, 12 de dezembro de 2026 - Lance Goias",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSzFFeFlMdExrR05VWTNScEJ4WFN3Y1RLNEM2NWtOalNfODdkYzNqM3VBU0tzY1VZVk5tdEJGTU55WDF5VW1SVWJDV3pVZDRuRUFVaXdDeFdTOGZ1YlhvZXpjV29wMm9zS0htcDNtbDAzb3ExZE5CeWJSbm9XZjJDdllqTW95WWUzRHhzWFlvaXdOTFd6b0VQMXNUeFBoOWhxcXNSVFhXTG5odw?oc=5",
+      "fonte": "Lance Goias",
+      "publicado_em": "2026-12-12T23:44:18-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre após perder o controle e bater em defensa metálica na rodovia Anhanguera em Valinhos - Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcXNRNlhwaC1NVzE5bV96VjdHbExQUklJYy1MdlZ2NFhNd1huOVRmN2dtdEpndDhEV1BWZFpuY2x3LXZONmFVdmliQkhLQVd4R19fZFh5TWdfUkxuX0F0MnBia1VxbDhDOXoyM29mU1V2V1o2UUxlRTlrcWl0NGx0QTB4R1ZwSzNjbDk2dk1RdHJZTnRWU0RldDZR?oc=5",
+      "fonte": "Mobilidade Sampa",
+      "publicado_em": "2026-12-12T23:31:58-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
+      ]
+    },
     {
       "titulo": "Atropelamento deixa um pedestre morto e bloqueia pistas na rodovia Anhanguera em São Paulo - Mobilidade Sampa",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUVJUVEhBaUliekNBM2FHb3lxN3VLZXN1cDIzSEVOUVFNN1o1R25JN0YwNDN5Q2NMejNUMXVLY2dUV1ZzYklaSEZUaVNuOWYyUzZ4UkRWN2pndU4za3Frb2dqUWFlVkIyV2NVSjR0amtmRHBEdzdoUXpVNzFKNGI4ZnhrZTY4ekpOekdacE5nVGlIOUFtRkE?oc=5",
@@ -30,6 +52,17 @@
       ]
     },
     {
+      "titulo": "Nova 381 divulga cronograma de obras na BR-381 entre Caeté e Governador Valadares até sábado (12) - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDlVS0N3WjdaTWxKTTRjdVNNZjExdEdvZzkwTk5iZ0VhSFpaYnU5c3JrQ3lsZzBHV3RvYWlwc0lDczd3X3Z1dU95NkJoREdLS2pxX2NnOWVHY0dVVFZ2a2xMTm9iX3pSU1lNQm15QTJzS0l4d3pPX2NqNktscVR5dm0xbHBaSVNDdm9QQldfSG5HQjNqS2MtU0x6WWUwcDdzdnlRemxkcU1DZ1JuR0lXZnBUU2ZqYUxPeVp1QzI0d1hiN3VTYVNn?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-12T21:22:02-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Motorista de 57 anos é flagrado embriagado após fazer zigue-zague na BR-277, em Cascavel - CGN",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHdocUd2OWpPNWdzczdFZG1hdTZZR0hFdVlPN3dacEtqMFN4REtqeDdoX1lKX1duOHVpVFVsVlpmZkpyQ0dpYU5HcmpudW5TSF84YjUzenpJbGxWa29qcjVqY20tOTJ4WUFPQUZDcDFkdnd0SFVjalYzTFZuMVFVOFNZZFRYU1Zrck5JcUFoRGxTbVlOaVFDd200dThnaFN5OEZ3Vm9UX1F1UnluWXZ1N2gxQVRDbmtZTlpNaDdQZw?oc=5",
       "fonte": "CGN",
@@ -38,6 +71,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motociclista de 45 anos morre após colidir contra guard-rail na Rodovia Anhanguera, em Campinas - Zatum",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWw5V2phS3dETjU4WVZqV0lRV0JaZmU2N0RyOVA2UWEyYThBZ3hKX2pVdkI5ZVM3UVRUY1YtYVBya2c3RlY2aUkybm4yVDgxT3JSVVItUzdhazdxX2pNVE1LZUt5UUtqZkhQQ2Jkb3JrRk1NQVVleG93VGZDZ1VwMHNxSDREb0JXZEdDTnpKbTFXenBfY1YxdFlSNW1NUk9lVWhxUU1pLVFKTjN0LVRZa01KSzBrNFJKODBNZlNTajRaNXo5dGZIRm5wMlJLQQ?oc=5",
+      "fonte": "Zatum",
+      "publicado_em": "2026-12-12T21:03:38-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -67,17 +111,6 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1ZzaUk5UFR0UjFwVS1tMkpVaHJHVXE3eWN5UGZsbGpfOVQwVTR6VDd1Ynh2dkpRejY4UDZwdzZwdU9xQV9pMkR1M1lUS3Awa3VvQ1JVZ3hkWXM2Y1lJWC1BREdJSUFzdUxsWTlISE41THRObWdLRjhfOEMzVXFoclRIY0Vtc0lyb1lpRDAyeHF3QWRTeklnU2szUHk0WG5rcmsycWR3Zk56Q0ZHWVHSAbYBQVVfeXFMTVJQdUxFaHZQdl9qNFIzM2JIYTM2bzBjTTFSYl9sQjJYaWd6RWk1NHRuWVNQSDlpaEpkQklrN09XUXRmNWo4czBsMXdBeW04QTJNNE9RM3AzSjRXNWdDY3VUSlBpTXlsRUxXSTFFY3Q5aks4UF84VzM1WHllckltaXhtU3pRd0lyMVhyRVZPRm54ejJTMEdDODBCSnIwMjJGNFpZdkQ0UDh1c3pMc2JvRGNJc3hLS2c?oc=5",
       "fonte": "aRede",
       "publicado_em": "2026-12-12T20:13:31-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Policial rodoviário federal é atropelado em estado gravíssimo por motociclista na BR-277 - CGN",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNEZKdHY2aDhLWTJqSkJtSkdHcDVpcHVYbUZvZ0tBbk11S1V4TFhwVmtDYlI3eVJPdFRkWEVOSUpvT0RxU3JSempjUjZIM0ZEYTJ6eXExRFRtQ3FJNlNwamlCeFg0b0xyNFdoRjMycE8ydGRfZDN1di1VYl93Y1VzbmRKNXVPb1Z1aWxlb2ZkYzc1azJBc2JpZDZfakkyMm4taGpJSzUwbG9aUmNab1dSMUtnRkdDZlZEREdWQjJlbnc?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-12T20:12:00-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -272,6 +305,17 @@
       ]
     },
     {
+      "titulo": "BR-116 terá bloqueio em Canoas para simulado de grave acidente de trânsito - Agência GBC",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTXhNSG9qMUc5WlhUekZlVm1lQ2xnNUFwTW53eGl2dG1icEtqRzZRU3FLWVJvOVF3cFloWFVuZHgzT05OSlVlRzBFT2V4TkRXSlFSNkI2blVURDJPMWc3WlZMMVZfcXNDVjk1OGJmWnFoWjRZUHdVaFFxV2w1b1pHRmRrR2FYX003NlRLMDc0UGhnU2xWLUhuVk4tRkFSejNxYnZjMEs3MjhQMGhLRWc?oc=5",
+      "fonte": "Agência GBC",
+      "publicado_em": "2026-12-12T16:14:01-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "MUDANÇAS NO TRÂNSITO 🚧| A manhã deste domingo (13) deve ser de muita atenção para os motoristas que passam pela BR-116, em Canoas. Um simulado de acidente de grande proporção vai bloquear a pista no sentido interior-capital, a partir das 9 ho - Instagram",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uVjBOUTJsU1A2UXRKMHBjS1l1M0dyV2FVX0FBV0k0LWRJa0NDYjBiT2kybnBlRHZNQW5ZUU1DRTVKNV9RQVFNMEY5LUlpanNCeFE?oc=5",
       "fonte": "Instagram",
@@ -441,6 +485,17 @@
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUDRhU3FSZ0o0enpDR0NSS2RnNVlTbFJaRDEzS0pldDBLU05nbGxpZ3pHRV9kbFh0eVllOTlETkJDX3V1eWxZVG1BWW9pTnhYTW5zRVR0b1FFbllUTFlSY2ZoUF9KYUdtTjlyVnQxN0dFR1VnSUZBTk85ZFhydll2WkltN19TRC1PUjFZV3piVnM1bjdRUFlSck9vbTE2REo2bGhnN1QwZC1DaGpBTy10cVljcnQ2c1V1bWxOblZ5Q3B1SXJfMWJSMm1ra2JrTFRwOVlpWXYyWldhVnMyRzdCa1dsdzllV0NfR0JLTEdPemQ3eGduUWdFUlBZWEfSAfwBQVVfeXFMTVA0YVNxUmdKNHp6Q0dDUktkZzVZU2xSWkQxM0tKZXQwS1NOZ2xsaWd6R0VfZGxYdHlZZTk5RE5CQ191dXlsWVRtQVlvaU54WE1uc0VUdG9RRW5ZVExZUmNmaFBfSmFHbU45clZ0MTdHRUdVZ0lGQU5POWRYcnZZdlpJbTdfU0QtT1IxWVd6YlZzNW43UVBZUnJPb20xNkRKNmxoZzdUMGQtQ2hqQU8tdHFZY3J0NnNVdW1sTm5WeUNwdUlyXzFiUjJta2tia0xUcDlZaVl2MlpXYVZzMkc3QmtXbHc5ZVdDX0dCS0xHT3pkN3hnblFnRVJQWVhH?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-12T08:41:43-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Polícia identifica motorista que atropelou e matou pedestre na BR-376 em PG - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTkRrallDTnJkQVdxc3Z3NE40UXBIa2RSVTNpcjd0MlptRmZYcnZrdnFjWkZuekJhMU9jQXZWcXduNTlJeU1ONmNNWGMwdE5NdS1pd0Fwal9RUmh2YWJsSWFySGJOVjUxajNXdUh6Z24wRV9sZHY0OGlxenVIdWt6U3k0TFlsY1lmWnJIZzk0eWdUeDZqU0lDUTJxcERLdjRBclJPVGN2Sm16LS0ycDVMMWV5ajTSAbwBQVVfeXFMUHh1YjlXTVJCQklhekNiTlVuLWhCR2lBV0lValFQbTF1UU5TMXJha0hIeENWQWNuZHpfVzlrTVB2NXZiaWdjVzZIZk93NFozQ2FiMURHOW5NSW92RzJBSjBzbDFuSDI2ejdaeUJJRnpyS21JMGJTa1lPaWZkVlRzMGdlYkRhMGo5NGo4b0xnWDZQeTVJT3ZSUllUVmh1ZFFwdzhkNzZRdUI3aGI1VV9fS3JtMmh2NHRwUTRTdHk?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-12T08:35:52-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
