@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-13T05:49:20.481746-03:00",
+  "atualizado_em": "2026-12-13T06:16:29.431693-03:00",
   "estatisticas": {
-    "critico": 19,
+    "critico": 16,
     "alto": 12,
     "medio": 5,
-    "baixo": 21
+    "baixo": 19
   },
   "itens": [
     {
@@ -116,28 +116,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Policial rodoviário federal é atropelado por motociclista na BR-277 no PR - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR1ZzaUk5UFR0UjFwVS1tMkpVaHJHVXE3eWN5UGZsbGpfOVQwVTR6VDd1Ynh2dkpRejY4UDZwdzZwdU9xQV9pMkR1M1lUS3Awa3VvQ1JVZ3hkWXM2Y1lJWC1BREdJSUFzdUxsWTlISE41THRObWdLRjhfOEMzVXFoclRIY0Vtc0lyb1lpRDAyeHF3QWRTeklnU2szUHk0WG5rcmsycWR3Zk56Q0ZHWVHSAbYBQVVfeXFMTVJQdUxFaHZQdl9qNFIzM2JIYTM2bzBjTTFSYl9sQjJYaWd6RWk1NHRuWVNQSDlpaEpkQklrN09XUXRmNWo4czBsMXdBeW04QTJNNE9RM3AzSjRXNWdDY3VUSlBpTXlsRUxXSTFFY3Q5aks4UF84VzM1WHllckltaXhtU3pRd0lyMVhyRVZPRm54ejJTMEdDODBCSnIwMjJGNFpZdkQ0UDh1c3pMc2JvRGNJc3hLS2c?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-12T20:13:31-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Guarda Municipal de Americana morre após colisão de moto com caminhão na Rodovia dos Bandeirantes - RCA1",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ0tzWXE4YUNvOVIxOEo3eUE4TzBfbWNkeDBEXzJJazlfOU9OWlMwaDZMYnFvS3BOZEpYNnd1c2gzOHpaaTFpaENTbnNhMjR5LUFzV0h0NnljUmw2U3pvUjVweWxlcklWVnRrTFZQS2ZSYmg4UlBnV0dSeHFyZHg2MDh1d2dIUF9EWkpNV1JiSjBxWHNoUWpDd24waU94U2ltTFRqanhoV2NSamt6blVTaVRpcXlMa1lCdFHSAboBQVVfeXFMT0NLc1lxOGFDbzlSMThKN3lBOE8wX21jZHgwRF8ySWs5XzlPTlpTMGg2TGJxb0twTmRKWDZ3dXNoMzh6WmkxaWhDU25zYTI0eS1Bc1dIdDZ5Y1JsNlN6b1I1cHlsZXJJVlZ0a0xWUEtmUmJoOFJQZ1dHUnhxcmR4NjA4dXdnSFBfRFpKTVdSYkowcVhzaFFqQ3duMGlPeFNpbUxUamp4aFdjUmprem5VU2lUaXF5TGtZQnRR?oc=5",
-      "fonte": "RCA1",
-      "publicado_em": "2026-12-12T20:05:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
       ]
     },
     {
@@ -600,39 +578,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Homem morre após colidir moto contra caminhão na Rodovia dos Bandeirantes, em SBO - Keller Stocco",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX0wyRmF6M3NZVUd4Q2tMclo3WUg5aUdpMlluVV9Cb2k0WmI4YnQ0TFV3MzNVbkVGOTRpSGViWmlzNkVCenNxbENQdXRKb3VGVzlfdFZ6dHhiRUVmVWFNRUpVUEl6a1U3X2ZrS01vUEV6SU9MbllvZ2xvdC1EbEJXMlBSb01jeERMOVlpakhZQUtqWmotRFdIUmZoenN4c3g0bzZyUTRSN0dOd1d0?oc=5",
-      "fonte": "Keller Stocco",
-      "publicado_em": "2026-12-12T06:13:15-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
-      "titulo": "BR 277 - Duas pessoas morrem após carro sair da pista, bater contra estrutura e pegar fogo - Portal Guaíra",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRXZMNEp2NGs4ejNCUEQtM3lQamhwMHp5d3F3cDg5MTZGWW41Q0RJX3lTRFBXanUyd0I4V2lmb3VucF9Ibm5ZbDlIcl9jekUxdVBSZ0RINC1hOElCd1B1QTIyRUR4aWhncWFOYjZlQ2gyU19PQWNqVFlaVVRoUzdrMW1vSjlwRzQ0bEVGZkQtRllFUzZPakc0TEFrOXNyVmVRelZ3Y0U5MGpURVUwNTRxTTF3?oc=5",
-      "fonte": "Portal Guaíra",
-      "publicado_em": "2026-12-12T06:06:18-03:00",
-      "resumo": "Duas pessoas morrem após carro sair da pista, bater contra estrutura e pegar fogo",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Ultrapassagens proibidas levam à abordagem e apreensão de mercadorias na BR-369 - CGN",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkVKN0tjWHFVRWFUaTRSX0FTSjVXbm1Cd0ZpVWhoN2ZVM2FYa3loVTA5VEZOTGoyOERvTXpaRzNRTUhwMzVSUTRoREJYNHQwcjRTbDh1cHNDdm9nTW9WeXhkOTU1SlFzcV9VdldkOTFxeDNuWkpBc25nYi1sSnFCcGZYSnNaRzFNMjJ6Q2hOS3VOTi1DOTBSV3pzRmhfcEs5T084aEVWN0RPXzFXTUlRb1FHT3A?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-12T05:53:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
       ]
     }
   ]
