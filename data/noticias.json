@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-14T12:17:53.117792-03:00",
+  "atualizado_em": "2026-12-14T12:33:33.168152-03:00",
   "estatisticas": {
-    "critico": 28,
-    "alto": 20,
+    "critico": 29,
+    "alto": 19,
     "medio": 7,
-    "baixo": 9
+    "baixo": 10
   },
   "itens": [
+    {
+      "titulo": "Capotamento de Honda Fit deixa morto na rodovia Anhanguera - Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQXZTZEduOGJRTW9zZi04MHQ2blNfR0J2aUFXUUM2SzY2TXV0SlhSbHpLbFh0NDlLWG8xekdDTU9QQXBSYXFPMG8tWk9oOG1zWXhMeTQzcWh0RmRobDF0bktsUUZUaFdRdVFOYjFCREo2MERuZEMxUXo0R1BrNDdHQUxfRUxtLWNLbkFVdWRJVi1GMUtRY3VneGMzNHBlM0xjb3c?oc=5",
+      "fonte": "Mobilidade Sampa",
+      "publicado_em": "2026-12-14T12:19:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
+      ]
+    },
     {
       "titulo": "Batida entre carro e caminhão deixa um morto na BR-381 - Estado de Minas",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWEVpQjZWVk9VbzFieURMRFBHbVkxRnUxSjE5VzZjXzV2cEhfQm5fVWpoNVZEWTRqNHJFOUNCWWhXaVlvZThMYlNiRm5uXzZjYnhFRC1FQUpLSmFjNldCOThoei05MXo1NmtSa0hva1VaSVN0b0VuUGJ0cGpBMVl6d1JDTC1Hc0twUm9YWXFlQVRWWjQ0TzRJTVNTTElXWjVtOGd6OWpWUdIBrAFBVV95cUxOVU5yanlRVHRGN3JjWmZvSG9zS2xOaEFjcVVfN3RNUzZfTVhkSHpfOXY2MnNhUFpGQXZNdURJMWFhSDNpQ3dEdzhXT1lqNERRV0ZOU0Nrc3FJU1Y4Zk5GMFJZdmFUTUthQ19kdkFubUM0X1lhM0xwME5USl9oWVc0OGtEdlVNakgtTVYwUl9QWWVnVV9vUHNEZElOZTZiYWNXUFUtcnlmekZMTzlJ?oc=5",
@@ -16,6 +27,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Servidor da Guarda Municipal de Americana morre após acidente na Rodovia dos Bandeirantes - Porto Ferreira Hoje",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbk0tSThmejUybFNDN2FuY284Z0tLZDY4RW8wMUlJNXBNaUZFbUhMWmdzM1FPMnU2VjNHSFl0S1RnRTU4cTc4SkN5ekRmUHMtdmY4blNZQnpEdC1NNXZiQ3hhZHdIMDJKQ2pQOVIwa1pGbHpzZWZrcDUxUl9MamZnU2FJNEdOcC1sLXVxaGpzb0pLeFlJT3RBTUQ0N010Z3JFZGtDbmlSelItTVVWU0JZamhLZWtMd0RSY05ITFM3dXVHYWhGZTJwaGRFNndsczhJdWE1YmQtako1T1Q5YzRJ?oc=5",
+      "fonte": "Porto Ferreira Hoje",
+      "publicado_em": "2026-12-14T11:58:01-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
@@ -140,14 +162,14 @@
       ]
     },
     {
-      "titulo": "Acidente na BR-381 deixa uma pessoa morta em São Gonçalo do Rio Abaixo - Conexão 424",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb1kwM2toTnNXMXZybFBBS1VVanF6Rnhmc05QZmprQzlic0gxX1IxU3hoRjVQU3dpMFk2Q2FDcndzVzVZVlo4bjJWMlA3Ym91Z0xRZVg4NzhneEhBSXlUS2lwdm0xSDdkanFmekg4akZXb0FZV1c5SS1mVXZDVm9GYkdELVJYNi1EY2c?oc=5",
-      "fonte": "Conexão 424",
-      "publicado_em": "2026-12-14T10:32:54-03:00",
+      "titulo": "Servidor da Guarda Municipal de Americana morre em acidente entre moto e caminhão na Rodovia dos Bandeirantes - Tribuna Liberal",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbEowdDdqM05IRWdhTkxKcDF0Vm1VbFY4cng5WGwzNG1TRERTcElEeUprRGRIOGN0aWZpTWtoSF82NEtBcnBMMnJyNTV3NjJxc3ZoclRGZjIwdW9xRnF4NlFWVUhHVVRtS1Q3M1RjQ3lrSWNKTklEUURWR2hPSlh6LUJsNnFUSk9oQTVteE9HcW9BQUdFcDc2a2c5MVBETmFoYVd4c0FIcTlZSUdHVFAxTlRIZTdTZEl3MWtMUTlYYTN4NXBMNnFCYUlJQmowS1RlYkhoUTExNnJfUnhxcjVDUUNxUEVNUQ?oc=5",
+      "fonte": "Tribuna Liberal",
+      "publicado_em": "2026-12-14T10:21:00-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
-        "BR-381"
+        "SP-348"
       ]
     },
     {
@@ -214,17 +236,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Casal de 26 anos morre em colisão entre moto e caminhonete na BR-153, em Uruaçu - JORNAL DO VALE",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZTN2Q1h4SWluaks5TVdQMXVINXVwUGZBS3lqQ1c3cFhPV180czNvYUpOZERqTjFPQkwyMkJ0ZlZQUjR5clZJemJfV0p6NWp3LTJRYkpuLXRqNWxnNERCbjViY0hYU2RVTm1wOFNta2RLMGlLUE9KQ2ZLczBncEQ0SnU2U0pJaFc1a3VjbUg3SUhBSlhpcGRKWkp1a0RvbnNoZjF4TGJPUQ?oc=5",
-      "fonte": "JORNAL DO VALE",
-      "publicado_em": "2026-12-14T10:02:58-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -335,6 +346,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Carreta com agrotóxicos tomba na BR-376 entre Mauá da Serra e Ortigueira e mobiliza Bombeiros, Motiva e PRF - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcHhuTkR4TWVVWFRGWVVDM252ZllqeUo3YjAxZm9UcXFvaDZYeVBYVWFVQ0taNUhJU3Fyb0J2TWw1dGJXZG5leWhqdW1sUTNWVkV0VlBHMi1vYnIxeEhzc0tLQ0JTLUFPNENiM0REVV9WR044UW5HN3p3Y1hPT190UXVqa2dSemhRUEpr?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-14T09:08:17-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -544,17 +566,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Jovem morre após acidente entre carro e motocicleta na BR-153, no sul do Tocantins - Surgiu",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWRULUxxT0YwaDdsNDF6bjN3cmhQOG1jWXlQN21sTmxvZW9hRXBFUnQzVTEtcU9aaFNvUy1VRjdRbWVZeThTU2tJMUlNNWdLTTBTaGd3NDNLVzJLRlR0VDY4Q0NxUV9aT1g3dmpzZDZnOEg3c2ZPMHAwc3hQUkQxRWVVOVNCejJtcjVtY2xPQUdpYldZc0dnNXh4Vm5MWVdhQ3c4UHhGVXBjb0p5VlJOOU9pTEM4QQ?oc=5",
-      "fonte": "Surgiu",
-      "publicado_em": "2026-12-13T19:12:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
