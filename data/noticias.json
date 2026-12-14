@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-14T15:50:52.373757-03:00",
+  "atualizado_em": "2026-12-14T16:02:18.197289-03:00",
   "estatisticas": {
     "critico": 31,
-    "alto": 20,
+    "alto": 21,
     "medio": 5,
-    "baixo": 12
+    "baixo": 10
   },
   "itens": [
+    {
+      "titulo": "Mulher morre em colisão frontal entre carro e carreta na BR-381, em São Gonçalo do Rio Abaixo - MaisVip",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVDlpSlJTQTF0RTlSd3V5M0JZUWxqUGsyc2p6dWhlQl9rWlhwZjBtQ3k1MlBXTmUxZ1lsVnBuTnh6Tk83TEFQeE9tWmpiVFBRc01LTElPVW5DRGI2LUg1WERBN3hobGE1d2w0NFNOdTM1dEZBQXo3RjR5TkNiS2NoelhpNmx5clJnMU5TWjNObzY0YWI2dFRham04cGRqYlMtMHNsN2xlWFhSRzU4WWptZ3NLNVp1dHR1WlJOOVI4REJWNEhKZnFMVjlYT2hSQQ?oc=5",
+      "fonte": "MaisVip",
+      "publicado_em": "2026-12-14T15:53:16-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Batida entre carro e caminhão deixa um morto na BR-381 - Patos em Destaque",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fQm5ucU1ENkk4WDNtQTlqREJ3cjU2SmhKVk9lU1BKZE1tU3lVUDVUYnp3bzl2R1ZEaEJ4aldWdkh0NnBoQWxWd0tKTHNHclhDdG1BT0pmYngyQkpLOVFQZWxCcw?oc=5",
@@ -41,18 +52,6 @@
       ]
     },
     {
-      "titulo": "BR-324 E BR-116 SERÃO LEILOADAS COM R$ 14,3 BI EM INVESTIMENTOS - Bahia Econômica",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSG9IRXJpcWxZMGxBY1I2R1VfVUExeEVNLUpjeGlLcUN3YzJFTTEyRVJpY0RvTm5HQ0ttZkt6OTlyWTdDWW01VE1hWk50YTI3bzBRNTJOUXlLS2tvRFNEdnQ1VjVvV3MxV1FEVHpqNlJXRmRVN2RVTmRiNzVZeWtWcjhBMExZVXdpcjhPNWhHVjZLaE5uM0IxU2V6R2trNHhPYmxtZjE1VklOcjhzOFhvUzctRTQ?oc=5",
-      "fonte": "Bahia Econômica",
-      "publicado_em": "2026-12-14T15:04:12-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-324",
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "BR-101 Sul, em Criciúma, terá 'Simulado de Atendimento' com cenário de acidente nesta terça-feira - fetrancesc",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ1Y3d0hyQmE0aFlwUWZBYTF4QVBxeVZSZmgzdFE2a2QwYzNxR3c1VXpSMkxMLVRwX3BVdjVUdWRzbllWVjIzOU15ckZlUHlPOUx5NG9IS0dQX1doTkE3d1dLOFBiNHdybXpSVEszUlNNYkJaaGhiTzdjMkEwQjRWMW1pcG1sUjJqVmRUeHRVZU5uZjY4STlfbGJfbU8tZ1Z1YTZ3XzQ2enhKNW15NmVyakJ0Mk5Ld201Y3Q0VDVfbXRKcjVKbmZn?oc=5",
       "fonte": "fetrancesc",
@@ -72,17 +71,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre após bater contra caminhão estacionado em Nova Bandeirantes - notícia infoco",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONm1IbkNzZklqdVNNaFc4b1BwVE9yVzJSX3FWVVZVNzdTT01wcEZPcEdPRThLd1dyQ1U0NXlIZVhpT1ZTM3JBS1d4a0Vad3haaHdGN2RGUzMtMVBxLVBiRGZUVG9KOVI1ZUY0NEE3YlpVNDdnOWdPY0lHYlF6ZzZtanBrSklrejJnYWljSjVoUUxpOFhOWXBoai1uajRkZ0VTcU5La0psNGg5OTNzYm1WUUNLTkZyQzZyYzVnaEJMRUJLeE0?oc=5",
-      "fonte": "notícia infoco",
-      "publicado_em": "2026-12-14T14:16:12-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
       ]
     },
     {
@@ -189,6 +177,17 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnk2UkJMa3JsMWptVVQydzNlY3d2Wk1rUEpNcnBvU3l1bzcwTGE4cjY0VWFxNWlFRVhGQm1ONW1tb2VrMXBKVWtKZUg1VFFnZ1hzM3B3M01mWkNYZ0VrQjF3MHZjRlJ1WUFqa3lqdmdlX0I2TlRRbGNlRE5VMkZpeTB6UFl4MGpfOVFmLTAyQ01vMlF5d1lDcEh2d3dHbU1kVGpNLWdMMlgxNkU?oc=5",
       "fonte": "Terra do Mandu",
       "publicado_em": "2026-12-14T11:53:51-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Mulher de 21 anos morre em acidente de moto na Fernão Dias - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbVV6UFBoeE9uUG1IeXdKSXNlREpJN2dyeU5iR1d6bFFqYmlQWVRrOHR2eWhiZHFVVld0VUFTanAzTFBaRmxfbWJNbXJoeVdlRlF2UnpjNjg1Wnk2UGI4UFZmeHNtaDVwbWFIVENWanNwaHBqNkRLTW82a3VCWUw2SC1rRVgtaHl4UlhMZDREVkRLV3hrLVVz0gGcAUFVX3lxTFBFVXJVVm1YWm5kTzdpRUNycEdXbURqZ2pyamJhQ2VMZTFabUxFVzAzTDhyTjc0VmthRkZ0ejI0YmN4UGFIWkNjRi1Hb1cxR2NmS1RfVHZ6R25qbEJJT09UdVhLcFdVai0wLWlPV2V2VUMyU28yQ3NvY1VRWmFobWpUWHZXV2Jmcy1sTVhDTGplQWdkRUZBQVBfbUUzSw?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-14T11:47:23-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -394,17 +393,6 @@
       ]
     },
     {
-      "titulo": "Colisão entre dois caminhões interdita parcialmente trecho da BR-153, em Prata - V9 Vitoriosa",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdmM3LVZsY3lzM1Rtd3hWaWRZUVZ1dTR1MGxKSlh1NnFxQ3Y4Q19oNV9LQWdkbWFVTG15UkFXVDFCcUdFeHBpcG4zRmpiS2NfVjBGM3JHNzdFMndxcFowZHlrVTEtMGJkbncwSHBlR0dLZFplVjBVcnViYWJxYmFRZjA1WnhfQy02NFlNVGc3M0lrOFpmakhDdnp1cVhiUVV6V2lPNDk3SQ?oc=5",
-      "fonte": "V9 Vitoriosa",
-      "publicado_em": "2026-12-14T09:57:26-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Acidente grave envolve carreta, caminhonete e carro e deixa trânsito em Pare e Siga na BR-381 - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2lKNE8wVFE4bmdYTy1KcTN3ZFc5N2plTkduek1fQjBJQnpIczhBQ0dlODhzMVBZMC1ITmg5cmw3REJQRE1xUjAtY2FuUU9QU2ZYZW14UUVJNmdPZGhrZDFDb3kxbzBSQ1VVUDdZTEZfZlJ6QmpSRFpPVzVRek9Ja3dlX25qendZTDg2ejF6b2ptU3ZnRzI5ejdUWThSUzlnUy1ncDdSUV9LYW0xbHg4V0NOUl9yVFdXQ05TcWh3T3hvMms?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -471,14 +459,14 @@
       ]
     },
     {
-      "titulo": "Carreta com agrotóxicos tomba na BR-376 entre Mauá da Serra e Ortigueira e mobiliza Bombeiros, Motiva e PRF - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcHhuTkR4TWVVWFRGWVVDM252ZllqeUo3YjAxZm9UcXFvaDZYeVBYVWFVQ0taNUhJU3Fyb0J2TWw1dGJXZG5leWhqdW1sUTNWVkV0VlBHMi1vYnIxeEhzc0tLQ0JTLUFPNENiM0REVV9WR044UW5HN3p3Y1hPT190UXVqa2dSemhRUEpr?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-14T09:08:17-03:00",
+      "titulo": "Acidente entre caminhão, carro e moto interdita a Via Dutra no sentido SP - Metrópoles",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0NJR2xxekQ1N3c0MU1lS2RhMWlwcmd3c3BEc01nZkFoMFVFQllzaklHUUE3VXNYUXZyaFk3N2tSbXBVWHEwdkFLVUdmZThKczEtaFZhTEtmMTY4c2NvRUVhYWI3M3NwNXJyVlZVTWpsRkQ2VlVyS3lpdGV2d3VaaWRveUkteC1XZnZOZFJvbmlOVVZNQ2ZZNk8yRFRxR24zd1Zybi14SkFleXRXblE?oc=5",
+      "fonte": "Metrópoles",
+      "publicado_em": "2026-12-14T09:09:00-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "alto",
       "eixos": [
-        "BR-376"
+        "BR-116"
       ]
     },
     {
@@ -724,6 +712,17 @@
       ]
     },
     {
+      "titulo": "Motociclista morre após colidir contra caminhão estacionado em Nova Bandeirantes - Web Rádio Terra",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0RQVTFwQkRldTJlUE9RWURTRE1ubjRZWko4bzBTa0tQMlhmcnh6dThBWnZ1bmxjXzNQLW5FMXNoVUo5M2VZNzNXMXVFVjlxZmhMR1QtYWo3dEduZjVHazR5dC1EUTZJU0g4RnhUSVg1eHJ0WllaRmd6RjFOOVk3SUFfb1htUzFGZ0VVcnhXOVVFQ0lYeFdNRW5aeW5HNHR4NEQyQi13Z203Q2ZvdVFRQ25hSUw?oc=5",
+      "fonte": "Web Rádio Terra",
+      "publicado_em": "2026-12-13T17:16:18-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
       "titulo": "Trânsito volta ao normal na Serra do Mar após operação bate-choco - TNOnline - TNOnline",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN1JqSFV4ekdYSGRaZFJDdmJ2dm9OTEJQbHVIbkI2Q0xoYkRYQ2wwRkRjRWJENGotY3dNc0I5N3NvaElwcXNtVlBaV2VFdGM1RjBWU1F1TWVwYTAyQW1MUExJNXZVakZaUWpVV3puS2lPR3FlUWtuRXoweGpqM3E5ZHpxYW5xRWR0TllvUHVTbTVkQ1RGQ2VSR3lWV0JkY2dwdEdVdnpYYXlVWlRZTkh4cmU4OVJSOWhu0gHDAUFVX3lxTFBmMXBpN09tRzRwdDNaYTVqUEpjOTktM2xYdDFxYTVMLW5DaDRfRGJGTTlPdmdoWHFlc2NNQlp3bml6YWVxdXNOMXlwNjl0SmgxODBXRnpkT0RIV09YeF9sZUV6dlNvelRwclFNTnBQNk53M29TT2o0VmE2MHpyQVZSY3ZhTkdKY2wxakN2VmhtbFNZSHpLT0RxdDVYMTYzSl9wMGh6UllmQUtab1JWRW5La0hZaFBibGxESjZKVTlpdVpOZw?oc=5",
       "fonte": "TNOnline",
@@ -743,17 +742,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Ônibus com crianças tomba na Dutra e deixa um morto no Rio - comunhao.com.br",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FbnVwQjc1aUZldXJvVTVmdzI3TGVScERFLVdjdGVpRi11Q2ZCRkl3UjhkTTZoTklaVTJ6eFNrNEQyT25SLXc3VzQwR0pOOVlXYlFUcU5jZkVfcTI1MjBWcVg5bnBZczljODhWYg?oc=5",
-      "fonte": "comunhao.com.br",
-      "publicado_em": "2026-12-13T15:57:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
