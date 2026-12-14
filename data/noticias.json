@@ -1,19 +1,41 @@
 {
-  "atualizado_em": "2026-12-14T10:25:31.623795-03:00",
+  "atualizado_em": "2026-12-14T10:55:35.856327-03:00",
   "estatisticas": {
-    "critico": 22,
-    "alto": 21,
-    "medio": 7,
+    "critico": 21,
+    "alto": 24,
+    "medio": 6,
     "baixo": 10
   },
   "itens": [
     {
-      "titulo": "Acidente entre carreta e carro deixa um morto na BR-381 - O Tempo",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTFE4OW1rdXpkQWhjcGcxY1hQU1NBSk1JSmprZ1JQYWR6X3dOZl9MeDhlSllnZHFPSkExUzhYVGRNU2gxNkZXcFpyNjlSaUxXMGl6S2pKdFNkaXZTektQZWlCV3Jjay1MbTdGeGJFQXVTMHZpRW1nM09LcUJna3d0TklKWnMyX2lIbG9iaW9EZzlZdEM2OG0xd1dva3RXd1ZmX1E?oc=5",
-      "fonte": "O Tempo",
-      "publicado_em": "2026-12-14T10:18:03-03:00",
+      "titulo": "Acidente entre carro e carreta deixa uma pessoa morta na BR-381, em MG - Por Dentro de Minas",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQXzh2ZHZhM3VjRWx6bndzUEdtRXBnREd3aHI0YXdkc2pqd2hLYjhZbkdUbWpWNGUxRGNCWVJIOExjdmktbkItYkNhR2VYV0VsNDZldDF4dUN0dm9PME1HZUJudExzMXBGdDAyWm5LVWY0eUpGaVhCVnoxS1NvRWNmdzZmVzVhTXZFMGxid0NHY3JQTXg3N3I5TnlCV3J3Zmk5SXB0a1ZabVpQQi1wcE00YWdodjNzVDJZRjA2NjFnRFBqOC1j?oc=5",
+      "fonte": "Por Dentro de Minas",
+      "publicado_em": "2026-12-14T10:43:56-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Engavetamento de cinco veículos causa lentidão na Rodovia Anhanguera em Sumaré - Portal VV8",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEZCY0owRFBfNlZzSm80OEV2MTY2VkFnYU45NThINzY2amY3U0JRT2ZjVE5EeEFMdjZjejR6TDd3V2phcVZGNnVxUDhtS29VLS1iQVRmdnNnVWhtTmhBVjF1Y3dSbjA0Y0tRRUhFSWlrMWN4alFLUTlkWGpoS1J2dkhtd3dJTUdwVVhZNTdla2lIZWRLUWFhaWdVdjNJMktOSUgwd2JpeEF3WWZqeUhzUU50SjRpeGRV?oc=5",
+      "fonte": "Portal VV8",
+      "publicado_em": "2026-12-14T10:37:33-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-381 deixa uma pessoa morta em São Gonçalo do Rio Abaixo - Conexão 424",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb1kwM2toTnNXMXZybFBBS1VVanF6Rnhmc05QZmprQzlic0gxX1IxU3hoRjVQU3dpMFk2Q2FDcndzVzVZVlo4bjJWMlA3Ym91Z0xRZVg4NzhneEhBSXlUS2lwdm0xSDdkanFmekg4akZXb0FZV1c5SS1mVXZDVm9GYkdELVJYNi1EY2c?oc=5",
+      "fonte": "Conexão 424",
+      "publicado_em": "2026-12-14T10:32:54-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-381"
       ]
@@ -22,9 +44,20 @@
       "titulo": "Acidente entre dois carros e uma carreta deixa uma pessoa morta na BR-381, em São Gonçalo do Rio Abaixo - BHAZ",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeS12VVNOMEFkQ21UbmZtVUVkUlRMbDlwVHVONU8yTG0tbFpPUWhtbDRHSXFDZ0ZFU1VnazUtUldzaHY3UDhuQVVRSG94c3paUnY1YlVtT2ZLMjI3Vk12c29tSEpORkROOU5Hakt2SkJDekUxNTFtVDZ5OFVWOE9WVGVnNE0tejBvcVVhOGJNTkt6VFU5c3BJMjNGVklqdVpfUWwyU01CNDVLQU1XZWNLQQ?oc=5",
       "fonte": "BHAZ",
-      "publicado_em": "2026-12-14T10:17:27-03:00",
+      "publicado_em": "2026-12-14T10:18:12-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carreta e carro deixa um morto na BR-381 - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTFE4OW1rdXpkQWhjcGcxY1hQU1NBSk1JSmprZ1JQYWR6X3dOZl9MeDhlSllnZHFPSkExUzhYVGRNU2gxNkZXcFpyNjlSaUxXMGl6S2pKdFNkaXZTektQZWlCV3Jjay1MbTdGeGJFQXVTMHZpRW1nM09LcUJna3d0TklKWnMyX2lIbG9iaW9EZzlZdEM2OG0xd1dva3RXd1ZmX1E?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-14T10:18:03-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-381"
       ]
@@ -110,7 +143,7 @@
       "titulo": "Acidente grave envolve carreta, caminhonete e carro e deixa trânsito em Pare e Siga na BR-381 - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2lKNE8wVFE4bmdYTy1KcTN3ZFc5N2plTkduek1fQjBJQnpIczhBQ0dlODhzMVBZMC1ITmg5cmw3REJQRE1xUjAtY2FuUU9QU2ZYZW14UUVJNmdPZGhrZDFDb3kxbzBSQ1VVUDdZTEZfZlJ6QmpSRFpPVzVRek9Ja3dlX25qendZTDg2ejF6b2ptU3ZnRzI5ejdUWThSUzlnUy1ncDdSUV9LYW0xbHg4V0NOUl9yVFdXQ05TcWh3T3hvMms?oc=5",
       "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-14T09:56:11-03:00",
+      "publicado_em": "2026-12-14T09:55:51-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -151,17 +184,6 @@
       ]
     },
     {
-      "titulo": "Motociclista morre após bater contra caminhão estacionado em Nova Bandeirantes - notícia infoco",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONm1IbkNzZklqdVNNaFc4b1BwVE9yVzJSX3FWVVZVNzdTT01wcEZPcEdPRThLd1dyQ1U0NXlIZVhpT1ZTM3JBS1d4a0Vad3haaHdGN2RGUzMtMVBxLVBiRGZUVG9KOVI1ZUY0NEE3YlpVNDdnOWdPY0lHYlF6ZzZtanBrSklrejJnYWljSjVoUUxpOFhOWXBoai1uajRkZ0VTcU5La0psNGg5OTNzYm1WUUNLTkZyQzZyYzVnaEJMRUJLeE0?oc=5",
-      "fonte": "notícia infoco",
-      "publicado_em": "2026-12-14T09:25:31-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
       "titulo": "Carreta carregada com agrotóxicos tomba na BR-376 - Nova Era News",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQckFjQ19VdnhDNmJwX2N2NkpTdnM4QVMtYjA5WW10WEs1bjAtbUs0X2hYdlViX0ZyY1EtWkRRR1N3ZlNXMFhJNlB5TTNkN09LZi1qNDB6N2dxYktwZTFud2xnYXVvT3Z3OXVGY0Y1MDEwZ1pDTXd5Q0p6VF9HbmFwcXM5cw?oc=5",
       "fonte": "Nova Era News",
@@ -181,6 +203,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente entre caminhão, carro e moto interdita a Via Dutra no sentido SP - Metrópoles",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0NJR2xxekQ1N3c0MU1lS2RhMWlwcmd3c3BEc01nZkFoMFVFQllzaklHUUE3VXNYUXZyaFk3N2tSbXBVWHEwdkFLVUdmZThKczEtaFZhTEtmMTY4c2NvRUVhYWI3M3NwNXJyVlZVTWpsRkQ2VlVyS3lpdGV2d3VaaWRveUkteC1XZnZOZFJvbmlOVVZNQ2ZZNk8yRFRxR24zd1Zybi14SkFleXRXblE?oc=5",
+      "fonte": "Metrópoles",
+      "publicado_em": "2026-12-14T09:09:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -283,14 +316,14 @@
       ]
     },
     {
-      "titulo": "Nova 381 avança com obras de pavimento, drenagem e sinalização na BR-381 - As Notícias Online",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQanEtV3d5RmNJTjJ6X1pEZnpGaTRlcHJaNFUtRjlTU1J4TzlwemQ4ZUtYMHNDWGw4aV9sUFhkdm1ZN0UyUS1JMU9BdFJILVlNaEdFX2FGR250Vm5SOUQwYzU5RXNoSGFKbmtMcWZwM0pyd0dkeWxTSXRMYnRIUk5wajluRzJBRkV4bDQyWmdXQnI4QVR3TnpoTnJGejkyTVViOHFvMXhYQzRtTkJHT3IzRmpuWVMzdw?oc=5",
-      "fonte": "As Notícias Online",
-      "publicado_em": "2026-12-14T07:29:20-03:00",
+      "titulo": "Policial da PRF morre após ser atropelado por motociclista na BR-277 em Paranaguá - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2l0RzlqQ2ZHX3ZtdXFPblBMWGdJaVRSa1BFU2tRMTVtSjhWbDhFcUVndmU0T241eTRDell6ZHVnalhiOEFiVHlPZUQ0NjBaa1ZpS1lJc3FCNGJvb2xDQk1fU0pfWDVtTXRXYV9OQkRXcTVxWkxMbXg0djNqQUtHb181bmRJOVFjVkVnN253MWVnS003UjBGTFBGZnhfVk1zWHRYN21qY0tUb3hNeXVqMFhwNzZsQTVM0gHAAUFVX3lxTFBvRG5mQ3hFMmp5UHMzSFg0ZzRuUURUbEZIa0xOMU1HMHExVW5Lbk1YaU1jdXBwWFVGdVl0WENFcEQzd2YtTE1xU2kxV085NnItbWd0THNUQzByVXZRZVRmVWRCZHZoeWFYbi04X0Zyb2xVTG5JWUQ4Z3ctYk1Jd2sxaEItdmNELVZpWkhjRUpvRFZ0R21YZzRBZGpEWF9mcWZNb0tlNEdOODhfb3FZNkw5aC1CZndKNnUtV2o2TDlDOQ?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-14T07:26:26-03:00",
       "resumo": "",
-      "severidade": "medio",
+      "severidade": "critico",
       "eixos": [
-        "BR-381"
+        "BR-277"
       ]
     },
     {
@@ -445,6 +478,28 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre após colidir contra caminhão estacionado em Nova Bandeirantes - Web Rádio Terra",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0RQVTFwQkRldTJlUE9RWURTRE1ubjRZWko4bzBTa0tQMlhmcnh6dThBWnZ1bmxjXzNQLW5FMXNoVUo5M2VZNzNXMXVFVjlxZmhMR1QtYWo3dEduZjVHazR5dC1EUTZJU0g4RnhUSVg1eHJ0WllaRmd6RjFOOVk3SUFfb1htUzFGZ0VVcnhXOVVFQ0lYeFdNRW5aeW5HNHR4NEQyQi13Z203Q2ZvdVFRQ25hSUw?oc=5",
+      "fonte": "Web Rádio Terra",
+      "publicado_em": "2026-12-13T17:16:18-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
+      "titulo": "Trânsito volta ao normal na Serra do Mar após operação bate-choco - TNOnline - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN1JqSFV4ekdYSGRaZFJDdmJ2dm9OTEJQbHVIbkI2Q0xoYkRYQ2wwRkRjRWJENGotY3dNc0I5N3NvaElwcXNtVlBaV2VFdGM1RjBWU1F1TWVwYTAyQW1MUExJNXZVakZaUWpVV3puS2lPR3FlUWtuRXoweGpqM3E5ZHpxYW5xRWR0TllvUHVTbTVkQ1RGQ2VSR3lWV0JkY2dwdEdVdnpYYXlVWlRZTkh4cmU4OVJSOWhu0gHDAUFVX3lxTFBmMXBpN09tRzRwdDNaYTVqUEpjOTktM2xYdDFxYTVMLW5DaDRfRGJGTTlPdmdoWHFlc2NNQlp3bml6YWVxdXNOMXlwNjl0SmgxODBXRnpkT0RIV09YeF9sZUV6dlNvelRwclFNTnBQNk53M29TT2o0VmE2MHpyQVZSY3ZhTkdKY2wxakN2VmhtbFNZSHpLT0RxdDVYMTYzSl9wMGh6UllmQUtab1JWRW5La0hZaFBibGxESjZKVTlpdVpOZw?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-13T16:27:55-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -613,17 +668,6 @@
       ]
     },
     {
-      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-13T11:15:49-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Pneu estoura, ônibus derruba poste de Wi-Fi e causa acidente com moto na rodovia Anhanguera - Mobilidade Sampa",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ19Velh3TURSdzBNdDYzNTJnTXpfdmlDT2JSQzBBY3lQdjVDcDdIcHZXLXdVdXo4QXNIbHFydTBJOHRpOHFPZDFkdVJlZ1ZYOGFUdEk5X0dCTlRIMko2aFdfWVJ4eXVrcnNDNXN5WWRHbnBmdHE5VW1LdGxjYnNETXZjeDJadVU0N0Z3ZjVBeHpNSUxkNkVNOWczQmZVNDJtaEx1eA?oc=5",
       "fonte": "Mobilidade Sampa",
@@ -632,39 +676,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Operação bate-choco remove 400 toneladas de materiais em limpeza de talude na BR-277/PR - Estradas",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT0pSVXg5M1EtOWZvM3pQT0dQV3p0Qk5scjZQRXQ4S3R6X0RUbXJfNGlaN0tmRGVKS0IxYXpScFUwdGJVQ3NFd2FHNkJ6OTk5Z3JUd0NfZFVBbEk0OG9aYzROTmE2VzNFWHo4Tk9hTFFjUEpVOHlQNUlHelJJbUpVRmhvNWg3cXRxVWZFUHpqSnhYT0pEUzRGTk1JNDUwTVJRcnduZ19kUWs4alRKU290Mlh3?oc=5",
-      "fonte": "Estradas",
-      "publicado_em": "2026-12-13T10:37:39-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Sampi Campinas: Motociclista morre após bater sozinho na Anhanguera - sampi.net.br",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLXdfUzBicEtDWnM2eVF4Y1FHbV9uc0hUV2xrNjc3QXVFWXR3RXpDeUh6TDBpT3VhWjEzdW1FampYUkJYZW16bDF5QTVHNkd0d0t6aGRqajQ4SGZhdXlTWGZDUF9VTFZ5d25xRlk5dDdOMzJ0VzhVRjF4dC1pVGRVWng2WUM2UDRGVDN5RXkxN1Jkc0FQT21XMHM2VERvLXd0SEJtMXZDVjBYbmJ1UTh3cG1hMjQzUQ?oc=5",
-      "fonte": "sampi.net.br",
-      "publicado_em": "2026-12-13T10:29:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Sampi Campinas: Guarda de Americana morre em acidente na Bandeirantes - sampi.net.br",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLUkyN2JtMzlrWUNMS20zRDR3bDVKenZfVk11ZEZGM2g0ZlNuZ0swVjF2M3VWZWMzY29YYzlVTkM1bUZ4NXd6WFJvMmFMYVRScHBYdVY3UzNpcnkwOVRCOW5DbVFGNUZYNzdYcFVKZUJqOVJ5dVh3cmxqNEdFdkZ3NUZ5Ti00VXFFaVlNZm9ORWRNQU9fNmM2V1luR3FjS2R5TDUxMHNOSUNlb3YtSVMwc1NFd0lBTUFV?oc=5",
-      "fonte": "sampi.net.br",
-      "publicado_em": "2026-12-13T10:29:08-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
       ]
     }
   ]
