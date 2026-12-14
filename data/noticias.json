@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-14T15:08:37.691771-03:00",
+  "atualizado_em": "2026-12-14T15:16:23.580403-03:00",
   "estatisticas": {
     "critico": 32,
-    "alto": 17,
+    "alto": 18,
     "medio": 5,
     "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Motociclista de aplicativo fica gravemente ferido em colisão na BR-153 em Rio Preto - Diário da Região",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPemJVNXFjRy1sREhBNXc3YVdIQmJRTHRBZ3BYbnh3TXI5OHdvUWpibHJ1dFJQd0t6VmZWM1gyNXZYZFJHYmZ3bmJxVkJoeUdrOEhkY1d1OGx5ZVlmVDFKOFNBUnVVVmszUTFNajdIWEhXai1aQ1BySTMxRmE5Qi1HdzV2Qi0ydF82eHkxRnVlenQ0cUhpRWhGczBMYUhLQnV5eHk0UEwzYjAyWElqUi14akx6MWx6SVQwb0FIeQ?oc=5",
+      "fonte": "Diário da Região",
+      "publicado_em": "2026-12-14T15:08:01-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Engavetamento com cinco carros causa fila na rodovia Anhanguera - Mobilidade Sampa",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNanM4M0dJRTBSaU1FX0NkTW9Zc1pKOW5aWXY5aWpIeUNXTm1MU0RtaWMyMHUwOVFDWkVOS3l1NHY1X00tVlJvQ1p4cklNVGctUXktcndvc2RXTnI1SndNR0U2OTY1TTE0UjFXT1FrWmhQa1hCbkpTYUoxdUVqeVdJOFR4SlRIRERVMF9NRXdySzhyVUZLcEQw?oc=5",
@@ -20,7 +31,7 @@
     },
     {
       "titulo": "BR-324 E BR-116 SERÃO LEILOADAS COM R$ 14,3 BI EM INVESTIMENTOS - Bahia Econômica",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcDh1bWplaUtmWkZqZ2pORGZlNEdIYnE5X041dlBGTE1EdVlWeE55ckRJd1ZoamMwTFMwQUdiZTJvMnhtcEdBWjktLVBzQ3lmSkNoVEZIV0NoN0pONXVTZGFxRWpjVzZFSGNoRXd5ZVhsTlZYZXk1Q0VhMVNLSUdhVS14dFByMWhCcXVUSGdKLU9BeEQ2SXVVcUNKeldKVmNuT0EwRFhaQWdJVEZOUk9vcjR0OGhrUHNTVWc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSG9IRXJpcWxZMGxBY1I2R1VfVUExeEVNLUpjeGlLcUN3YzJFTTEyRVJpY0RvTm5HQ0ttZkt6OTlyWTdDWW01VE1hWk50YTI3bzBRNTJOUXlLS2tvRFNEdnQ1VjVvV3MxV1FEVHpqNlJXRmRVN2RVTmRiNzVZeWtWcjhBMExZVXdpcjhPNWhHVjZLaE5uM0IxU2V6R2trNHhPYmxtZjE1VklOcjhzOFhvUzctRTQ?oc=5",
       "fonte": "Bahia Econômica",
       "publicado_em": "2026-12-14T15:04:12-03:00",
       "resumo": "",
@@ -50,6 +61,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Grave colisão entre caminhões termina com motorista morto na BR-153 em MG - Surgiu",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc3JKUkUtSE5jTGt2UFdhcTRrSk9zXzdxN3lySG96dGJOLU5PTWt2VWNwX3ZHTDdVMXJ1dTlwaUlEeGJwems5RzB3XzQtMGFZVGl2WlhILTZsQ1dCRlJLaF9nX3FiODVkZ2twUkhvU1JXbzNLZWpENi02QjJ0VnJWdmt6cldfTHNnLTFLWVdDMVVfRlRIa3FzekZyZ2ZOZTZDZHJqR0RyVjNRa1VhWU9pdmF4dGs?oc=5",
+      "fonte": "Surgiu",
+      "publicado_em": "2026-12-14T13:49:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -83,17 +105,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Batida entre carro e caminhão deixa um morto na BR-381 - Estado de Minas",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWEVpQjZWVk9VbzFieURMRFBHbVkxRnUxSjE5VzZjXzV2cEhfQm5fVWpoNVZEWTRqNHJFOUNCWWhXaVlvZThMYlNiRm5uXzZjYnhFRC1FQUpLSmFjNldCOThoei05MXo1NmtSa0hva1VaSVN0b0VuUGJ0cGpBMVl6d1JDTC1Hc0twUm9YWXFlQVRWWjQ0TzRJTVNTTElXWjVtOGd6OWpWUdIBrAFBVV95cUxOVU5yanlRVHRGN3JjWmZvSG9zS2xOaEFjcVVfN3RNUzZfTVhkSHpfOXY2MnNhUFpGQXZNdURJMWFhSDNpQ3dEdzhXT1lqNERRV0ZOU0Nrc3FJU1Y4Zk5GMFJZdmFUTUthQ19kdkFubUM0X1lhM0xwME5USl9oWVc0OGtEdlVNakgtTVYwUl9QWWVnVV9vUHNEZElOZTZiYWNXUFUtcnlmekZMTzlJ?oc=5",
-      "fonte": "Estado de Minas",
-      "publicado_em": "2026-12-14T12:03:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -328,17 +339,6 @@
       ]
     },
     {
-      "titulo": "Batida entre carro e carreta deixa um morto e interdita a BR-381 em São Gonçalo do Rio Abaixo - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa2p2WlVmSldzejV3TEF4SGk3LWU3UWJxT0FpQzJtME9vQVJ1RHAtclBxZW9qcXBwbXg2ZlExU3JRQTBsQnR4eGE0bmRKWUJDVjQ5djg2WE1HZ0FaNEUwRGxQcUhzSzZEb2picTd2UFdUTVl4Qk9yNEliUmpmU2dIZlhfN0NqSFpXZWVyaERFbkE0dy1zWGl0Wl9haXpYNzlhc1RnaExLQkVHU2dVbW1PLWFWb1pua2luS193T01HbEFUN005c0d6SjVlNHkxZWlvSThabk9oNA?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-14T10:02:27-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Colisão entre dois caminhões interdita parcialmente trecho da BR-153, em Prata - V9 Vitoriosa",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdmM3LVZsY3lzM1Rtd3hWaWRZUVZ1dTR1MGxKSlh1NnFxQ3Y4Q19oNV9LQWdkbWFVTG15UkFXVDFCcUdFeHBpcG4zRmpiS2NfVjBGM3JHNzdFMndxcFowZHlrVTEtMGJkbncwSHBlR0dLZFplVjBVcnViYWJxYmFRZjA1WnhfQy02NFlNVGc3M0lrOFpmakhDdnp1cVhiUVV6V2lPNDk3SQ?oc=5",
       "fonte": "V9 Vitoriosa",
@@ -446,6 +446,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Casal de 26 anos morre em acidente entre moto e caminhonete na BR-153 - Mídia Bahia",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iVi1OUGJ5U0hRSy01S2JmckhyQ05iNXhfWGJxcExTeEs4eHhjMEsxMVNEbndCeV9nY3pidW1HYzBnd3BUcXpfcjZvS0dBZEFwLVdhZEs3UkRWdXF6UGY4MF9XeHIxMWc5MEJvbVNPcGdpajJKVXRJUF83QQ?oc=5",
+      "fonte": "Mídia Bahia",
+      "publicado_em": "2026-12-14T08:49:17-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
