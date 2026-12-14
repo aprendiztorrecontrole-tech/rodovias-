@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-14T08:58:49.988946-03:00",
+  "atualizado_em": "2026-12-14T09:24:53.032300-03:00",
   "estatisticas": {
-    "critico": 17,
-    "alto": 18,
+    "critico": 18,
+    "alto": 17,
     "medio": 9,
-    "baixo": 11
+    "baixo": 10
   },
   "itens": [
+    {
+      "titulo": "Carreta com agrotóxicos tomba na BR-376 entre Mauá da Serra e Ortigueira e mobiliza Bombeiros, Motiva e PRF - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcHhuTkR4TWVVWFRGWVVDM252ZllqeUo3YjAxZm9UcXFvaDZYeVBYVWFVQ0taNUhJU3Fyb0J2TWw1dGJXZG5leWhqdW1sUTNWVkV0VlBHMi1vYnIxeEhzc0tLQ0JTLUFPNENiM0REVV9WR044UW5HN3p3Y1hPT190UXVqa2dSemhRUEpr?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-14T09:08:17-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Casal de 26 anos morre em acidente entre moto e caminhonete na BR-153 - Mídia Bahia",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iVi1OUGJ5U0hRSy01S2JmckhyQ05iNXhfWGJxcExTeEs4eHhjMEsxMVNEbndCeV9nY3pidW1HYzBnd3BUcXpfcjZvS0dBZEFwLVdhZEs3UkRWdXF6UGY4MF9XeHIxMWc5MEJvbVNPcGdpajJKVXRJUF83QQ?oc=5",
@@ -104,6 +115,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Policial da PRF morre após ser atropelado por motociclista na BR-277 em Paranaguá - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2l0RzlqQ2ZHX3ZtdXFPblBMWGdJaVRSa1BFU2tRMTVtSjhWbDhFcUVndmU0T241eTRDell6ZHVnalhiOEFiVHlPZUQ0NjBaa1ZpS1lJc3FCNGJvb2xDQk1fU0pfWDVtTXRXYV9OQkRXcTVxWkxMbXg0djNqQUtHb181bmRJOVFjVkVnN253MWVnS003UjBGTFBGZnhfVk1zWHRYN21qY0tUb3hNeXVqMFhwNzZsQTVM0gHAAUFVX3lxTFBvRG5mQ3hFMmp5UHMzSFg0ZzRuUURUbEZIa0xOMU1HMHExVW5Lbk1YaU1jdXBwWFVGdVl0WENFcEQzd2YtTE1xU2kxV085NnItbWd0THNUQzByVXZRZVRmVWRCZHZoeWFYbi04X0Zyb2xVTG5JWUQ4Z3ctYk1Jd2sxaEItdmNELVZpWkhjRUpvRFZ0R21YZzRBZGpEWF9mcWZNb0tlNEdOODhfb3FZNkw5aC1CZndKNnUtV2o2TDlDOQ?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-14T07:26:26-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -225,17 +247,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente entre i30 e Ranger deixa motorista em estado grave na BR-277 - Preto no Branco",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU1JLN1EzeHU5UmRXLTVHeGs4Z1Ftb2JmQnBvdDZidl9kMkFSOEh2QWY5ZWwwRWk3WUd0eWRRSU9MS3psYlhINDBPa3VXT0M3VE53WS14bzVVd1dFb2s2dWxRRnladlcwOUJoNVRUVnJRdGZ5UVkycGlSODBVWlZvWjVkbkowWUdlVElQRUFBX2ZpWVl4UU1ER2d5Q0hfanZIakJWM0xqVmszT1BuS0NLYkdn?oc=5",
-      "fonte": "Preto no Branco",
-      "publicado_em": "2026-12-13T19:38:55-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -379,17 +390,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Vídeo: carro bate no meio-fio e duas pessoas ficam feridas no bairro Bandeirantes, em Sete Lagoas - Tecle Mídia",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRE9ZMkRhNEpocHpjeHhTM3NhX1NYaWhjaVZuV2JTNWhNSzN2eWFyS2ZfWVhDNnhnSjBDSGw1U05TRHAxcU4zNy1udHZqMVFqSHNXYm9wVWd4X2NSR0trV1l5MmxscHZ2UFNpeWFSQnJOR2xLRnJINWxyZkJ1My12YUV3UmZWNmhRRnhydTBqd2RGQjYtVU9ja005OFpzSGFSbE1POUJ3YTdEX3d0ZzNqYUNBNWctT2JieHhleTlLbC1wYVlWREg3SWpR?oc=5",
-      "fonte": "Tecle Mídia",
-      "publicado_em": "2026-12-13T14:20:06-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-348"
       ]
     },
     {
@@ -599,17 +599,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Queda de árvore de grande porte interditou totalmente a BR-381 na Curva da Macumba, em Sabará - As Notícias Online",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMmVqZzNBX1hDNHdWdTh3M3pQckVlX3NpZUhycnZVcXJlZGRDR2lfNjBxUTFRR1I0Nm5ldklPRzUzM1BndWtKZDlMcC0yRkhnQmJ2LWhCdS1yZ0ZyM1hkX2JFcXoyOVkyeHgtT3VacGpZQnh1ZmxzQUp0VFJzMU1vTjVVQmNNOExoT3pTRUM5NlBWM3JnNllpTmZLbnRJN3NwTGdUTTJwaExVbkVoUFJLOVdvc1JnNkIxQldMMHdfdDl2aWZXcFhrMmQtcVZ6RHFoRUE?oc=5",
-      "fonte": "As Notícias Online",
-      "publicado_em": "2026-12-13T09:15:36-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
