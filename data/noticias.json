@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-13T20:53:40.934002-03:00",
+  "atualizado_em": "2026-12-13T21:23:55.115175-03:00",
   "estatisticas": {
-    "critico": 17,
+    "critico": 15,
     "alto": 19,
     "medio": 7,
-    "baixo": 13
+    "baixo": 14
   },
   "itens": [
+    {
+      "titulo": "BR-116 é totalmente bloqueada após acidente com morte e três feridos graves - Tribuna do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2haVmtQQXdzT0VDUnZLaWxkM0VaUXEtWElZcU1yQWtyWl9zUUZPQVFGNXhPejU2VEx1cEFxSElzQW50RENETFVFMGYwQWRYTnU5YmtzakJLSV9JRVozOUg5b2hGMW5rZ0hLbXQtaXd4bG9kYkxuSWJFd3VqZXJmc3BsRzROOGdKc3MwWjRDQkJmZC1PYWgtM0gydlVKeGRzWlNVazVfR1poNjFD0gGyAUFVX3lxTE5FTVl0UWZwaFhrTzNfTHFPbF94TDBRYXp3R01MdzAyY2lmQjdLdzlyVTlwMTBjaDhmdmJndEhXei12N29XMzNUeHdrMERSaUFTU2xOQ1FfMGVHYV9Hb0V3X0pEZEhXRXpmd2xLbzFDUVFvN01PSkVEaGh5R1VFMWVZQ2c0QmwzRk9haHlBMmQ1Y21FWjZSS29zbHdXakJMbXFLNzVwZ1l1bUotZjB0cU1HUGc?oc=5",
+      "fonte": "Tribuna do Paraná",
+      "publicado_em": "2026-12-13T21:01:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Moça de 21 anos morre em acidente de moto na Fernão Dias - Terra do Mandu",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGgxMFFfUlRUelpUMDA4VDROMnA0SW92MllsRUR6Nnk5czRVWjRxYW9nd1g3UGhrOEh2TDVhV3d1emk3bVllWVBLZUwxaXN6QnZtdnZSaTlwODRveGxiM0VIM0pJZkFjY0h1YlI1TEJmcklmaWZvVDlrSGtFTWJYeGxpQ0l1S293QU9qb2VxUm1hU1ZkN2c1UF9xb0Z2MlROZ1RxQjVxVGJPQQ?oc=5",
@@ -16,17 +27,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal mata uma pessoa e deixa três gravemente feridas na BR-116, em Mandirituba - Portal Cantagalo",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVHpxZDMwR19UazlXcVd6STBuUXJ2REpjRmJqdFdyOTZGcW16RlY3ckRhVUZYWjI4SDVERTNtYW1KM2RUU1RCT2lqN3hybUFUbTVLSUNVZ0t3MVRwVl9vMXJBUGlHR014NURoVmszOVRPZ0dES1hSSllqaTNPRDRxWTBITTU2UktnU3pKZG9yb28zQ3RqOU1QaDliRmpHTGs2RFRsWTRjMFRKS2JEeTg4eHNpZDc2T3A4WU9oR21sYWVieFVjM3c?oc=5",
-      "fonte": "Portal Cantagalo",
-      "publicado_em": "2026-12-13T20:13:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -192,6 +192,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Ponte São Raimundo, de cerca de 477 m, será inaugurada terça na BR-116 em pacote de obras de R$ 309 milhões - CPG Click Petróleo e Gás",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdnBJcV96cGRWTjU1SFVxYU5BbjlQWmR1QXRHUDRyQjIyNnNSTjF3Q1lBVjkzUzVQZlNEaFlKNmVFZmRlc0ZNeGJPYlcxaUJ6a05lRjdGQndvUWpHa05RU1RTemJYY1VOOGlKbHN0RXh0cmVwOVBMUmpVay1IRU1jQ3ZjaEhSR1FuNWg1S3dCaWlmNGFNSkJWQmZDVktkbzJrSzB3a2d4eVM2dW43Q3lqc0tfYXE2NmNrdE40Zm1PQm56S3Q3VXdfdlRvZVc5YjlMTmJOQWwzNlJfM3Uz?oc=5",
+      "fonte": "CPG Click Petróleo e Gás",
+      "publicado_em": "2026-12-13T14:21:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -440,7 +451,7 @@
       "titulo": "Acidente deixa quatro jovens feridos na BR-116 em Caxias do Sul - Rádio Caxias",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdU5EbjZoV2ZmdnpLRVBZZ0swMnZtOXppNWZTRktralpNeTkwdFRDSWtOYS1tMzBNRWRhcGN5ay12ZDZ6MTVBbjVHcG9JbGs0WXVXQVBYb2hPLWRBNWxwOTJ5aV9GSE5rc2tQeHdKYzJRZzdRT2JYcnBtd1diQjlKVHBTR0ZoN3lpOFQ5SkRBbDNEWmlLaF9xS2l6WQ?oc=5",
       "fonte": "Rádio Caxias",
-      "publicado_em": "2026-12-13T08:53:41-03:00",
+      "publicado_em": "2026-12-13T08:55:52-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -559,6 +570,17 @@
       ]
     },
     {
+      "titulo": "Motociclista desobedece ordem de parada e atropela PRF na BR-277 (PR) - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeEF2X1pPXzJON2dyREIyaFA4QXJ2bjhDaHRVd2Jiako5YVJnc2hBeWdKZUNHTHloNXZHc0d4eUlhdVd2N3F3czJzVHRqVmNpaUs4QjM3MFJ4WktSYkYwdmV2d2tmTktFN0lFQkZ5VlFpS1RIZHk3MDdXYUJCVm1oU1ktSWdaN3JRSEJkbXMwZHFTWExKOVlSdFZud2hoM2djeU84M0dLcThLclVVR1pXbVM1SUxGbVE?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-13T00:27:56-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motociclista morre após perder o controle e bater em defensa metálica na rodovia Anhanguera em Valinhos - Mobilidade Sampa",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcXNRNlhwaC1NVzE5bV96VjdHbExQUklJYy1MdlZ2NFhNd1huOVRmN2dtdEpndDhEV1BWZFpuY2x3LXZONmFVdmliQkhLQVd4R19fZFh5TWdfUkxuX0F0MnBia1VxbDhDOXoyM29mU1V2V1o2UUxlRTlrcWl0NGx0QTB4R1ZwSzNjbDk2dk1RdHJZTnRWU0RldDZR?oc=5",
       "fonte": "Mobilidade Sampa",
@@ -589,39 +611,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Motociclista de 45 anos morre após colidir contra guard-rail na Rodovia Anhanguera, em Campinas - Zatum",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWw5V2phS3dETjU4WVZqV0lRV0JaZmU2N0RyOVA2UWEyYThBZ3hKX2pVdkI5ZVM3UVRUY1YtYVBya2c3RlY2aUkybm4yVDgxT3JSVVItUzdhazdxX2pNVE1LZUt5UUtqZkhQQ2Jkb3JrRk1NQVVleG93VGZDZ1VwMHNxSDREb0JXZEdDTnpKbTFXenBfY1YxdFlSNW1NUk9lVWhxUU1pLVFKTjN0LVRZa01KSzBrNFJKODBNZlNTajRaNXo5dGZIRm5wMlJLQQ?oc=5",
-      "fonte": "Zatum",
-      "publicado_em": "2026-12-12T21:03:38-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Integrante da Guarda de Americana morre em acidente entre moto e caminhão na Bandeirantes - Comando Notícia",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdnA4UEFCbkFYc2pvNzcxeW1GWFFseWNyOGFjRnpTeWZXbVlpbl9xdXJEWGttZlhkNjhXSG1JU3ItcW9BaVpzZEJEQmhuWGl6XzhvNmNmVkRyNHlEYTNReUhoSnRnS2sxbnUxbW5GSm9mY19JSVFraWRIMzZVeVdGOTc0blMwTDg2R19mSWRVVDlLdlJPNTBYZWV2MVZJbkpKaUFydUREQTR3eEpvMGg4N3B6NlVIaVVyWnRieQ?oc=5",
-      "fonte": "Comando Notícia",
-      "publicado_em": "2026-12-12T20:56:09-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
-      "titulo": "BR-116: Acidente provoca longos congestionamentos na Régis Bittencourt - boca.com.br",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PcHByRng0RUtDNmZ2U2Zvd1RRZjhGUVY2UnBReHpRX1BoSW9oS3JWSFY5cFozaGJaZGFhNFREVHBtQTFoWllJWHFHZWlqbElvY1NUSlphaEUtYlQ4RjVSUktpQW5ITkIzN3dSUm53?oc=5",
-      "fonte": "boca.com.br",
-      "publicado_em": "2026-12-12T20:55:29-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
