@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-13T23:53:39.859138-03:00",
+  "atualizado_em": "2026-12-13T23:57:48.986262-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -14,7 +14,7 @@
       "icone": "☁️",
       "max": 28.2,
       "min": 16.6,
-      "prob_chuva": 96,
+      "prob_chuva": 99,
       "chuva_prevista_mm": 1.6,
       "vento_max": 14.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -32,7 +32,7 @@
       "icone": "🌫️",
       "max": 28.6,
       "min": 16.6,
-      "prob_chuva": 86,
+      "prob_chuva": 88,
       "chuva_prevista_mm": 3.1,
       "vento_max": 11.3,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -50,10 +50,10 @@
       "icone": "☁️",
       "max": 28.1,
       "min": 20.4,
-      "prob_chuva": 75,
+      "prob_chuva": 97,
       "chuva_prevista_mm": 0.0,
       "vento_max": 15.2,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Balsa Nova",
@@ -68,7 +68,7 @@
       "icone": "🌫️",
       "max": 28.3,
       "min": 16.2,
-      "prob_chuva": 90,
+      "prob_chuva": 86,
       "chuva_prevista_mm": 3.1,
       "vento_max": 14.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -86,7 +86,7 @@
       "icone": "☁️",
       "max": 28.4,
       "min": 16.6,
-      "prob_chuva": 89,
+      "prob_chuva": 85,
       "chuva_prevista_mm": 3.4,
       "vento_max": 14.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -104,7 +104,7 @@
       "icone": "🌫️",
       "max": 27.1,
       "min": 16.6,
-      "prob_chuva": 96,
+      "prob_chuva": 99,
       "chuva_prevista_mm": 4.9,
       "vento_max": 13.3,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -122,10 +122,10 @@
       "icone": "☁️",
       "max": 27.1,
       "min": 16.4,
-      "prob_chuva": 83,
+      "prob_chuva": 86,
       "chuva_prevista_mm": 2.3,
       "vento_max": 15.4,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Quitandinha",
@@ -140,7 +140,7 @@
       "icone": "🌫️",
       "max": 28.6,
       "min": 16.8,
-      "prob_chuva": 89,
+      "prob_chuva": 85,
       "chuva_prevista_mm": 2.4,
       "vento_max": 13.3,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -158,10 +158,10 @@
       "icone": "🌤️",
       "max": 27.9,
       "min": 17.3,
-      "prob_chuva": 69,
+      "prob_chuva": 63,
       "chuva_prevista_mm": 1.3,
       "vento_max": 16.2,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+      "alerta": null
     },
     {
       "cidade": "Paulo Frontin",
@@ -176,7 +176,7 @@
       "icone": "🌤️",
       "max": 28.3,
       "min": 16.9,
-      "prob_chuva": 82,
+      "prob_chuva": 83,
       "chuva_prevista_mm": 1.0,
       "vento_max": 12.8,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
@@ -194,7 +194,7 @@
       "icone": "☀️",
       "max": 28.2,
       "min": 18.1,
-      "prob_chuva": 61,
+      "prob_chuva": 55,
       "chuva_prevista_mm": 1.4,
       "vento_max": 13.4,
       "alerta": null
@@ -230,7 +230,7 @@
       "icone": "⛅",
       "max": 30.4,
       "min": 20.4,
-      "prob_chuva": 83,
+      "prob_chuva": 77,
       "chuva_prevista_mm": 5.4,
       "vento_max": 12.4,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
@@ -248,10 +248,10 @@
       "icone": "🌤️",
       "max": 31.5,
       "min": 21.4,
-      "prob_chuva": 68,
+      "prob_chuva": 63,
       "chuva_prevista_mm": 1.7,
       "vento_max": 11.0,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+      "alerta": null
     },
     {
       "cidade": "Paulínia",
@@ -266,10 +266,10 @@
       "icone": "🌤️",
       "max": 31.6,
       "min": 20.8,
-      "prob_chuva": 73,
+      "prob_chuva": 61,
       "chuva_prevista_mm": 2.0,
       "vento_max": 10.4,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+      "alerta": null
     },
     {
       "cidade": "Conchal",
@@ -284,10 +284,10 @@
       "icone": "🌤️",
       "max": 31.4,
       "min": 20.0,
-      "prob_chuva": 94,
+      "prob_chuva": 77,
       "chuva_prevista_mm": 2.8,
       "vento_max": 10.8,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Cubatão",
@@ -302,7 +302,7 @@
       "icone": "🌫️",
       "max": 27.1,
       "min": 22.9,
-      "prob_chuva": 97,
+      "prob_chuva": 98,
       "chuva_prevista_mm": 4.0,
       "vento_max": 8.9,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -320,10 +320,28 @@
       "icone": "☁️",
       "max": 30.4,
       "min": 19.4,
-      "prob_chuva": 83,
+      "prob_chuva": 77,
       "chuva_prevista_mm": 4.1,
       "vento_max": 11.8,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
+      "cidade": "Guararema",
+      "uf": "SP",
+      "temp": 20.7,
+      "sensacao": 23.6,
+      "umidade": 98,
+      "chuva_mm": 0.0,
+      "vento_kmh": 7.9,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 31.0,
+      "min": 18.9,
+      "prob_chuva": 96,
+      "chuva_prevista_mm": 3.0,
+      "vento_max": 14.0,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Candiota",
@@ -338,7 +356,7 @@
       "icone": "☁️",
       "max": 27.4,
       "min": 19.1,
-      "prob_chuva": 96,
+      "prob_chuva": 100,
       "chuva_prevista_mm": 8.6,
       "vento_max": 25.9,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -392,10 +410,10 @@
       "icone": "☁️",
       "max": 31.8,
       "min": 18.8,
-      "prob_chuva": 63,
+      "prob_chuva": 82,
       "chuva_prevista_mm": 2.2,
       "vento_max": 10.6,
-      "alerta": null
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     }
   ]
 }
