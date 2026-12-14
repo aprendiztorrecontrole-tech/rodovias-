@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-14T20:30:15.931775-03:00",
+  "atualizado_em": "2026-12-14T20:58:46.417877-03:00",
   "estatisticas": {
-    "critico": 35,
-    "alto": 15,
-    "medio": 7,
-    "baixo": 15
+    "critico": 34,
+    "alto": 16,
+    "medio": 8,
+    "baixo": 16
   },
   "itens": [
+    {
+      "titulo": "Identificado casal que morreu após acidente na BR-153, em Uruaçu - Jornal Populacional",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTXk1TFVvekw3bzFpZUJKRFVZVjNRNlEzTVRQdzV2cktTTDAzQ1RONWNTZUgzY0dqQlB2WXNqdnEtT2NyWjJwams1bk9fdzB6cGtPMGlxRm0xdS1YeUp1N1dULWdqenowQ0ktQ2owNFE2VXJKTThZSXVVOFNCUHh6OVRuamJmV3FzR0x4VnE1d1pyT1JsWE5mT1huTGhYbVFDekhPbG1sVFNqQ3BYUVA5NlJGNklmZXFyVnByUg?oc=5",
+      "fonte": "Jornal Populacional",
+      "publicado_em": "2026-12-14T20:13:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Caminhão tomba na BR-116 e carga é alvo de tentativa de saque - Portal Salvador FM",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdEdVaGwxRHRTcjAzTWR0Q1Bldkt1T2taYkdqTWV2RFBjcnprOFBCR3Q0YUR4cHJ2dkpVXzFHTFMwcDJlZlN5QUw5MTA1X0Z3ZFJqVXBybTVhWF9RUGN0M0tBeWpwU3p0eUNOOUF0UUxhQTdGQ1hyckdXSnhad093Nm5UQXFIWXNpcE5ma1ZXMXoybW0wTU1FVlIyMUpROXVmeldrVllMQQ?oc=5",
@@ -30,6 +41,17 @@
       ]
     },
     {
+      "titulo": "Aparecida prevê gastar R$ 41,8 milhões em dois viadutos na BR-153, mas obras ainda não têm data de entrega - Mais Goiás",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMUpkMHJNLTBzWHpnZno3TzlJV1ptN0hpUm01eHUwbVphRzJtMlN0RFpDQUxmSlBRc0h4blV3cHFuOEZTU2VnMWhUQkVZNDV3bTh4ZnZybDI5am5ubkhpajA3UTIxRmg2Wmk0RExSWE9LWXhrTXFFMXlhYU9FbDZLVTE2bnBBS0VWZjR5dmJraW5PUG4wYnRsYkFvRmt5Q2dXdV95Yzhlb3RwY1NsVjdwN3FWQXY1VnpXSjFPSTFER2laVFJNN0xQdGN3TVZxZ1pWUUV4WTdJQlRRMUhMZFVDaE95alh1SWROTk9sN0V4QmhFUzN5?oc=5",
+      "fonte": "Mais Goiás",
+      "publicado_em": "2026-12-14T19:59:54-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Vídeo flagra New Fiesta completamente em chamas na BR-369, em Cascavel - CGN",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLXB1ODZNXzVXYTQ5cmZUWVVJamdBVElpUW5QRGJMX3FucEZiWkw3YTlNTFBfSVUxUzVXb0o4TTRmelZTX1VLOExhemNiQWY4N2NTZzA2UGZzeExFUGlPSEZjNm52eEUydzNDb0ZYeGo2QmNndkFQbmwweHVBb1phbEJQWXZsUnc5ZWRzSDFUOW1HMy1jU01OWlZJcTkxR0lVaXhJUUFySQ?oc=5",
       "fonte": "CGN",
@@ -38,6 +60,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Jovem de Borda da Mata que morreu em acidente na Fernão Dias é identificada - Portal da Cidade - Pouso Alegre / MG",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUTh4dUdOZ3ZGZVJzemFFa1BHeEtmWi1HLWZtMTlXSDROLVJ2bmh4S2VOcEZmNk4zTXhNNFpBSmMtVE15aDFKSjZ4S0NMOS1lQmR6ZnVmUTloLXJJeHR0RGZ3YXl6aGtScUo3cnlhTmRQSnBxMmQwZXVvY3dwU0lodEJ5c0NxMEVlQzJvNGxjSS1HM2VoTzlBZXB1Z0ktWFZoYzREYjVtQUgzdU04SFNRZ25GQXFYR1lTV0phRWdEWXdGLU9yeHVIbWlYTTg1OVdi?oc=5",
+      "fonte": "Portal da Cidade - Pouso Alegre / MG",
+      "publicado_em": "2026-12-14T19:38:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -129,17 +162,6 @@
       ]
     },
     {
-      "titulo": "Taxista fica gravemente ferido em batida com caminhão na BR-116, em Inhapim - G1",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMVBsenlzNlU0anRudmhKNXZXbzZpNlRGR3FEZGVTNkVHV3hPYm1PLUNvZnhDRVJhOXFlY0hCTUQ3VHVJR2d3UnFlS2dFRmloMWluR3dYeHQzazZuX3RLZVZCN2huVk5zY1NMWXNyVVltYnNTcG9kUUtodUJ6bUd4S0M2ZFpGdG9wUXJITGZWRjBwSi1ZZV9JVDZ0UThYSXRKMEdyRC11TzJsNXJBZDFoYWZPRjUtMUZHQ2MtLXJfeXgwNkh3RUl6OC0wY2nSAdsBQVVfeXFMT0FpVUI3dDhyWk5JS0p3RUZQT1dpOEhrSzlIQzd3NE4xSE8zYWdsa2FfSjU0UndZdWl2eTVTclJGbDNuc0gwQS0yWnVzVzBLVVZoUllHODVVQUlnVXdHN2hZSkh4dWx0Slgwdm1saHA3dFFFMllCTlY4N21URm9aNGhDNktsOXp4ckxVVzJjNXNvbzVYWHJXb1ZkekN6cnYzbUpVS3JCRFk1ZG9PMTMtUU45QkNvODRtZ0FXQld1VFhlSkk0TGhtVWJDR1FNUm5NNkItUlItZjFDQnNr?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-14T16:59:15-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Caminhão sai da pista e colide contra árvore na BR-277, em Guaraniaçu - RRMAIS",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdy15dExKSlBKSEVURElnOS15QklObVlITVB0NjY4aWZ2a1F2cXh5ZEIzT19FSTlNZXYwUVgzcHF5ZVVlMTlHd3hFWlJkVjBaT2tQeDIzUXc3TFFRZm5MZDVWaVNtbkRGWGtPNG9wXzdWeFExSUJaMnZLVXJiZEFGSjlmU3hUY0NyaTk0RnkycG5CQWlSR3B0TjdfVTJZQUtwVWsxXy1mekRhQQ?oc=5",
       "fonte": "RRMAIS",
@@ -181,6 +203,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Elmano anuncia acordo para duplicar BR-116 entre Icó e Brejo Santo - O POVO",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTEJKZ1VtU1BuNFZDVkxEMGRhZVR4eS1zS1M0RXdZYzJpQjlIdG0wX0tZMHBzVElSaGpta3pZRmJlZ3JTREFvOGNPV09wTEZETkV0YXcxUFRuY1lveldCQ0U5djFTNUdTbDZBRFV6ZUo5WFhNVDFmYkQ0U1Q0WnRDVkk2ZlI5Z0hYb04ydG4yampYZHJXVjF3VlhSek5fRmZYMDhkUE9UZk1mZEFQdEZLSkh0MTI2ZDEzVmNYYnQ2aHY?oc=5",
+      "fonte": "O POVO",
+      "publicado_em": "2026-12-14T16:11:21-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -239,6 +272,17 @@
       ]
     },
     {
+      "titulo": "Acidente na BR 101 deixa um morto e cinco feridos em Iconha - A Gazeta",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
+      "fonte": "A Gazeta",
+      "publicado_em": "2026-12-14T14:57:18-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "BR-101 Sul, em Criciúma, terá 'Simulado de Atendimento' com cenário de acidente nesta terça-feira - fetrancesc",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ1Y3d0hyQmE0aFlwUWZBYTF4QVBxeVZSZmgzdFE2a2QwYzNxR3c1VXpSMkxMLVRwX3BVdjVUdWRzbllWVjIzOU15ckZlUHlPOUx5NG9IS0dQX1doTkE3d1dLOFBiNHdybXpSVEszUlNNYkJaaGhiTzdjMkEwQjRWMW1pcG1sUjJqVmRUeHRVZU5uZjY4STlfbGJfbU8tZ1Z1YTZ3XzQ2enhKNW15NmVyakJ0Mk5Ld201Y3Q0VDVfbXRKcjVKbmZn?oc=5",
       "fonte": "fetrancesc",
@@ -291,17 +335,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-423"
-      ]
-    },
-    {
-      "titulo": "Mulher morre em acidente envolvendo moto e caminhão na Fernão Dias em Camanducaia-MG. - Rádio Difusora Ouro Fino",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2V3VlN2ZTFaVEd0cG8zNThGUVJ2MmEzVUY0bDNjc19lRGUxNnRoSFN6Sll4eVZ3YjRHdXU0OUNEM3JPMEZPZnJmT25rWFd5V01SNnVTanVDSTB0T3NfbEdoejlnNkd1TnZyamJkYU41RENENWFXUXF5azFKM3FVYnRyay11clIxSlFMY2YwclNHc0lab1VIZEtBSWNDQVlTOVVOTGpXa2RkVDBzSHo5YkZTcjh0MjdkNGJuN3JpaW8xV0U0NG5TeG5n?oc=5",
-      "fonte": "Rádio Difusora Ouro Fino",
-      "publicado_em": "2026-12-14T12:28:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -382,17 +415,6 @@
       ]
     },
     {
-      "titulo": "Motociclista de 21 anos que morreu na BR-277 será velada na Capela do Guarujá - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pRk1yc0xLcEdzWUdwb0ZnRDVGaHJjYVg5a3BiSk1JcWhrVlh6aUFNTlQ3VFpFbkI4RVkzZkJ1clc1NzhmWl94NXFjbw?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-14T11:16:52-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Grave acidente na BR-116, em Inhapim - Diário de Caratinga",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQmo5cTZhY3h3QnR2TENIMFExMWlLd29teF9DMG14R2lGLUJ4VEFwWU0tNHEwUDRrQUpsZTljc0F3Nk9QM1NnM3lLVXhpXzNZRDllNFR4VWJVX2Y4dC1ZQ2V1ZUV2dVE1UWxBV09CSWl0SjZORkpSclh2bXVkd2I4N29ZM3Nvdw?oc=5",
       "fonte": "Diário de Caratinga",
@@ -467,17 +489,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Jovem de 21 anos morre após acidente entre duas motos e caminhão na BR-277, em Céu Azul - SOT",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFZjTzVkNmlDeVVaVjZwMDIwM2Rsbi15S052SXdzU2FLSFdDZjBnY2plVlNGSHUzcm5lTDFXMEJ2YXRSRHRycGEtX3p6RnpCT2otT09kTGJCd0JUTFAyR0RBbWYtc2JwNnVabE1lNGVqZlZ0Qm9uM2EzdEhuQUF3Vm1aV0lJNnp0b0Z6OUR2a0J5eDZ5ZXVNZzJPZTRaZGV0NktFWGxleTBOZ3FnYVFuN01LcldfdVk3VUFJ?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-14T10:20:32-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -613,14 +624,14 @@
       ]
     },
     {
-      "titulo": "Casal de 26 anos morre após motocicleta ser atingida por caminhonete na BR-153 - 180graus",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWVhhX3BmSkhFdWlXYmJ4RDV3SHlsd2JTbGRxSWdKVmxNUXplUDFsandRdmttTGxFclRleEdNdmN1SU51N2xRVHVJUEtvWllORjlBWGxOUFl4enNyZGlhQkJlalZ6QXVRVVhKR3l5RUtObFRPdmMwRkJ0NEE4QXFqZGZ3WTVsY0F0WEVaUlc5M21RdHZJaUd3OFduRUxHNTJMTjV4M3ZJVV9vekZGX2c?oc=5",
-      "fonte": "180graus",
-      "publicado_em": "2026-12-14T08:58:14-03:00",
+      "titulo": "Carreta com agrotóxicos tomba na BR-376 entre Mauá da Serra e Ortigueira e mobiliza Bombeiros, Motiva e PRF - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcHhuTkR4TWVVWFRGWVVDM252ZllqeUo3YjAxZm9UcXFvaDZYeVBYVWFVQ0taNUhJU3Fyb0J2TWw1dGJXZG5leWhqdW1sUTNWVkV0VlBHMi1vYnIxeEhzc0tLQ0JTLUFPNENiM0REVV9WR044UW5HN3p3Y1hPT190UXVqa2dSemhRUEpr?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-14T09:08:17-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "BR-153"
+        "BR-376"
       ]
     },
     {
@@ -712,6 +723,17 @@
       ]
     },
     {
+      "titulo": "Morre policial rodoviário federal atropelado durante fiscalização na BR-277, no Paraná - CRN1.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRDR6VDl2THhzV0FrNVIzOGhJWmp5ZFRBeGYzYTcxX2FGZlUwSi1UQlZPcjhYM2RISFpUNTZYWm5hRFdXc2ltVEZkNDhHVG1GSXhzS0FiZElnelZTWW9tNEg0Rk1GQWVXNVFVaDJIMW9WRUtNczNMY0oyRDI1Y3dqSlQxM2RrVlVuaHloUG44eVJYZWFqWC1NTEdRbG9kNFRpQjJLQVFScDdaVTF2eWcyT0VEbw?oc=5",
+      "fonte": "CRN1.com",
+      "publicado_em": "2026-12-14T07:19:52-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "A manhã deste domingo (13) deve ser de muita atenção para os motoristas que passam pela BR-116, em Canoas. Um simulado de acidente de grande proporção bloqueia a pista no sentido interior-capital desde às 9 horas. O trânsito deve ser liberado apen - Instagram",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10X0UybkthMDdQQUFnajFxYW1FT2wzSExKU1J0V2FlOWwzTmNZTE8zNFlTcFhBcHpwRklRbmY2UTJTNlRBS0J0WDAzcU5zbU5lQ3VQNEhB?oc=5",
       "fonte": "Instagram",
@@ -720,6 +742,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "PRF manifesta repúdio após policial rodoviário ser atropelado durante fiscalização na BR-277, em Paranaguá - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWUZFOUtXTXlpZDk5b2g4NmhIRHFtV294b2NNeDNwYXVrWFY4aU14OHN0aVEzNG95S0tjWnQyVkIyUWlkd0VDeXF1WjR2M2ZqeVM4MW4zd2hNOXBiTDhta01ObG41RGQyUlFBVFdRMlVIb1JoTTV3VkVYZjNCY2F0aHhjdTc2amZGSXlCdGdiekVYUWZQNDlpXzZMMHJlVlBrczNQYktmQUxoZGFyRWQ0OWd2OXVpNnFzYXBYRDk0d3REcDBXVzNya19NY3V4a1ZVaWVxbWNIZUZTZnEzM2tVODlB?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-14T05:09:36-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -786,17 +819,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Moça de 21 anos morre em acidente de moto na Fernão Dias - Terra do Mandu",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGgxMFFfUlRUelpUMDA4VDROMnA0SW92MllsRUR6Nnk5czRVWjRxYW9nd1g3UGhrOEh2TDVhV3d1emk3bVllWVBLZUwxaXN6QnZtdnZSaTlwODRveGxiM0VIM0pJZkFjY0h1YlI1TEJmcklmaWZvVDlrSGtFTWJYeGxpQ0l1S293QU9qb2VxUm1hU1ZkN2c1UF9xb0Z2MlROZ1RxQjVxVGJPQQ?oc=5",
-      "fonte": "Terra do Mandu",
-      "publicado_em": "2026-12-13T20:46:48-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
