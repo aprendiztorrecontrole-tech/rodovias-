@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-14T14:14:58.408273-03:00",
+  "atualizado_em": "2026-12-14T14:39:44.008199-03:00",
   "estatisticas": {
-    "critico": 33,
+    "critico": 32,
     "alto": 18,
-    "medio": 5,
-    "baixo": 12
+    "medio": 4,
+    "baixo": 11
   },
   "itens": [
+    {
+      "titulo": "Taxista fica gravemente ferido em colisão entre carro e caminhão na BR-116 - Diário de Caratinga",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblNyUFdrQzZ2MzlvZ2xkQkRqRXgzNlNRZ1VzZU80M2Y3UkQ2cWlMR0NZaFczdmMyY1h2VVk2S3R4amFnUzZ6V2U4UjZrX1pPN0lWQmhEbU5sQWg5MXprODBqUC1LUWtnU3JlRXcxekhYX3Z4cDhPUGc5VG92N0k4dV9EM2hvM0dydWJIaVdaNktKSi1qUHhPMnQ4X2xXdDJTQ3hUZmFBVWVCdVA0NGRGbUlNSTMyT1U?oc=5",
+      "fonte": "Diário de Caratinga",
+      "publicado_em": "2026-12-14T13:44:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Recuperação de pavimento na rodovia Fernão Dias (BR-381) altera tráfego em trechos de Minas Gerais - Motiva Rodovias",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSFVOaDkxWkI5Z0RuamFIaXdUalFXLXB2bU84QVppdlVZNXpyaW1lWUFXSjBMNjVTcjNTTnh2X01fc0I1RnBJcWhmaGI2R2hCSTg1NlplSkF1V1Q4dUZucnBtbUc2MXJyX0ZUUTE1RFgwUTFVa1RtaTdoYkVVOGZMVnRqbS0wNndwd3pVVTVTSC1ZUGh3RVpJRl80QVBwRkpfeWxab19MSGUwTlRLM044YS1Relk3d3ZUV0Nz?oc=5",
@@ -206,17 +217,6 @@
       ]
     },
     {
-      "titulo": "Jovem de 21 anos morre após acidente entre duas motos e caminhão na BR-277, em Céu Azul - SOT",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFZjTzVkNmlDeVVaVjZwMDIwM2Rsbi15S052SXdzU2FLSFdDZjBnY2plVlNGSHUzcm5lTDFXMEJ2YXRSRHRycGEtX3p6RnpCT2otT09kTGJCd0JUTFAyR0RBbWYtc2JwNnVabE1lNGVqZlZ0Qm9uM2EzdEhuQUF3Vm1aV0lJNnp0b0Z6OUR2a0J5eDZ5ZXVNZzJPZTRaZGV0NktFWGxleTBOZ3FnYVFuN01LcldfdVk3VUFJ?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-14T10:20:32-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente entre dois carros e uma carreta deixa uma pessoa morta na BR-381, em São Gonçalo do Rio Abaixo - BHAZ",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeS12VVNOMEFkQ21UbmZtVUVkUlRMbDlwVHVONU8yTG0tbFpPUWhtbDRHSXFDZ0ZFU1VnazUtUldzaHY3UDhuQVVRSG94c3paUnY1YlVtT2ZLMjI3Vk12c29tSEpORkROOU5Hakt2SkJDekUxNTFtVDZ5OFVWOE9WVGVnNE0tejBvcVVhOGJNTkt6VFU5c3BJMjNGVklqdVpfUWwyU01CNDVLQU1XZWNLQQ?oc=5",
       "fonte": "BHAZ",
@@ -382,17 +382,6 @@
       ]
     },
     {
-      "titulo": "Carreta com agrotóxicos tomba na BR-376 entre Mauá da Serra e Ortigueira e mobiliza Bombeiros, Motiva e PRF - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcHhuTkR4TWVVWFRGWVVDM252ZllqeUo3YjAxZm9UcXFvaDZYeVBYVWFVQ0taNUhJU3Fyb0J2TWw1dGJXZG5leWhqdW1sUTNWVkV0VlBHMi1vYnIxeEhzc0tLQ0JTLUFPNENiM0REVV9WR044UW5HN3p3Y1hPT190UXVqa2dSemhRUEpr?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-14T09:08:17-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Casal de 26 anos morre após motocicleta ser atingida por caminhonete na BR-153 - 180graus",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWVhhX3BmSkhFdWlXYmJ4RDV3SHlsd2JTbGRxSWdKVmxNUXplUDFsandRdmttTGxFclRleEdNdmN1SU51N2xRVHVJUEtvWllORjlBWGxOUFl4enNyZGlhQkJlalZ6QXVRVVhKR3l5RUtObFRPdmMwRkJ0NEE4QXFqZGZ3WTVsY0F0WEVaUlc5M21RdHZJaUd3OFduRUxHNTJMTjV4M3ZJVV9vekZGX2c?oc=5",
       "fonte": "180graus",
@@ -429,7 +418,7 @@
       "titulo": "Família sai ilesa após carro atravessar canteiro central e capotar na BR-376 em Ponta Grossa - MZ Notícia",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdGFOOVBUV2ZVeVFWbHZxaGtMdk9zZklBVDZkVFpMcUZRWWc1dTUxLXRmMFI3MDVuaGc1WXpockNIbnZROWQ0NmhZQ1hlUGV4VUFGY1MydGFGX3p0dEVoY2V0MzBNYkVjNTNKMk1yX3lFTDgzalFpOC1ZYm1UM1JEVnIwcWlIMS14bEQ1d3JXLUpWRG5xNHNrNy03RWtrZFYtWk04WTlPbld6eTY5OWR1VWZ2N2xJTUphS0E?oc=5",
       "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-14T08:35:48-03:00",
+      "publicado_em": "2026-12-14T08:35:50-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -492,14 +481,14 @@
       ]
     },
     {
-      "titulo": "Morre policial rodoviário federal atropelado durante fiscalização na BR-277, no Paraná - CRN1.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRDR6VDl2THhzV0FrNVIzOGhJWmp5ZFRBeGYzYTcxX2FGZlUwSi1UQlZPcjhYM2RISFpUNTZYWm5hRFdXc2ltVEZkNDhHVG1GSXhzS0FiZElnelZTWW9tNEg0Rk1GQWVXNVFVaDJIMW9WRUtNczNMY0oyRDI1Y3dqSlQxM2RrVlVuaHloUG44eVJYZWFqWC1NTEdRbG9kNFRpQjJLQVFScDdaVTF2eWcyT0VEbw?oc=5",
-      "fonte": "CRN1.com",
-      "publicado_em": "2026-12-14T07:19:52-03:00",
+      "titulo": "Ônibus de excursão que levava crianças tomba na Dutra no RJ; acidente deixa um morto - Midiamax",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQazlCRC1oY2pReHpXMDQtNjF1dldzTlZCWmI3YjJTNXpMNFZ4TmVtY0FUcEpNRUJ2dkJTdzdjTTdaYWhDLU95eENzQlFuMkRRX3dKOGpZMUlPZTZpSGdHRzBSVlRHc2RkcFBTMmVBRXd0Rlg3WWFGeXhrM25HT2tvX1c0QVJwaGN5TUZMX3BpUENnTzgyaUNlVzN3c2xIZDRhWUVFMjcxNA?oc=5",
+      "fonte": "Midiamax",
+      "publicado_em": "2026-12-14T07:56:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
-        "BR-277"
+        "BR-116"
       ]
     },
     {
@@ -731,28 +720,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "O secretário da Defesa Civil de Canoas, Vanderlei Marcos, avalia o simulado de acidente grave que parou a BR-116 na manhã deste domingo (13) em Canoas, junto à Praça do Avião. A operação mobilizou dezenas de voluntários, forças de segurança e ate - Instagram",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAteVlkb0VvbVhvLUpxUk96RVVmSXlmajFTZktxSS1BODh2al96LTNndkUxWXpTODBCYnluTGpleTV1S2ZlWU5XeTZHODJBUTZjdkFxVVRB?oc=5",
-      "fonte": "Instagram",
-      "publicado_em": "2026-12-13T14:38:54-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Ônibus de excursão que levava crianças tomba na Dutra, no Rio; acidente deixa um morto - O Liberal",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSWI2eFZtS3ZNT1VhdlpqdFptLS1hd1ZNSGdRVnQ5bjg5OVIxajAxekJ0d0FxTXgwb0VSZnozRnNQMHdPYVB2YXJjckNITGZlR0NiQTBGWVd0VHl4WUc1T2FzYkt5TzNndEg3YTY5cmZMM1ZpQ2xRcVVudmFFcWxiZ29fRERETmhaa3hnRl9OTVljSHBCNnM4aTV4SHRtb0JaNDAtWEtPc083ZW9lemRReExxNjlCNm9aMGtZNkZkeWtGOEJRc1A2TWtB?oc=5",
-      "fonte": "O Liberal",
-      "publicado_em": "2026-12-13T14:23:23-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
