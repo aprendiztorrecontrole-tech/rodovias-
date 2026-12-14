@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-14T17:09:14.992030-03:00",
+  "atualizado_em": "2026-12-14T17:28:18.393339-03:00",
   "estatisticas": {
-    "critico": 37,
+    "critico": 38,
     "alto": 19,
     "medio": 7,
-    "baixo": 11
+    "baixo": 12
   },
   "itens": [
     {
@@ -38,6 +38,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Caminhão sai da pista e colide contra árvore na BR-277, em Guaraniaçu - RRMAIS",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdy15dExKSlBKSEVURElnOS15QklObVlITVB0NjY4aWZ2a1F2cXh5ZEIzT19FSTlNZXYwUVgzcHF5ZVVlMTlHd3hFWlJkVjBaT2tQeDIzUXc3TFFRZm5MZDVWaVNtbkRGWGtPNG9wXzdWeFExSUJaMnZLVXJiZEFGSjlmU3hUY0NyaTk0RnkycG5CQWlSR3B0TjdfVTJZQUtwVWsxXy1mekRhQQ?oc=5",
+      "fonte": "RRMAIS",
+      "publicado_em": "2026-12-14T16:55:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -93,6 +104,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Moradora de Ipatinga morre em acidente na BR-381 - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTU5XTlVsb3RxVU5iUWZZSTBQNWFySkc2SmEzZm5TOEFJRTluMDJUY2E1dkZzZWR6RjVySzZnWHdKeXprczV3U18xVDBXT1lGamRpdUdmUExxQy01UzJKcngxckhfUDhORndDUmlZdlZuQnVBMEM5VUcydHFtbzJFZndsMDhEbWxGeFVlZVhwUVI?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-14T15:54:48-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -192,6 +214,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre após bater contra caminhão estacionado em Nova Bandeirantes - notícia infoco",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONm1IbkNzZklqdVNNaFc4b1BwVE9yVzJSX3FWVVZVNzdTT01wcEZPcEdPRThLd1dyQ1U0NXlIZVhpT1ZTM3JBS1d4a0Vad3haaHdGN2RGUzMtMVBxLVBiRGZUVG9KOVI1ZUY0NEE3YlpVNDdnOWdPY0lHYlF6ZzZtanBrSklrejJnYWljSjVoUUxpOFhOWXBoai1uajRkZ0VTcU5La0psNGg5OTNzYm1WUUNLTkZyQzZyYzVnaEJMRUJLeE0?oc=5",
+      "fonte": "notícia infoco",
+      "publicado_em": "2026-12-14T14:16:12-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
@@ -657,21 +690,10 @@
       ]
     },
     {
-      "titulo": "Ônibus de excursão que levava crianças tomba na Dutra no RJ; acidente deixa um morto - Midiamax",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQazlCRC1oY2pReHpXMDQtNjF1dldzTlZCWmI3YjJTNXpMNFZ4TmVtY0FUcEpNRUJ2dkJTdzdjTTdaYWhDLU95eENzQlFuMkRRX3dKOGpZMUlPZTZpSGdHRzBSVlRHc2RkcFBTMmVBRXd0Rlg3WWFGeXhrM25HT2tvX1c0QVJwaGN5TUZMX3BpUENnTzgyaUNlVzN3c2xIZDRhWUVFMjcxNA?oc=5",
-      "fonte": "Midiamax",
-      "publicado_em": "2026-12-14T07:56:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Morre policial rodoviário federal atropelado durante fiscalização na BR-277, no Paraná - CRN1.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRDR6VDl2THhzV0FrNVIzOGhJWmp5ZFRBeGYzYTcxX2FGZlUwSi1UQlZPcjhYM2RISFpUNTZYWm5hRFdXc2ltVEZkNDhHVG1GSXhzS0FiZElnelZTWW9tNEg0Rk1GQWVXNVFVaDJIMW9WRUtNczNMY0oyRDI1Y3dqSlQxM2RrVlVuaHloUG44eVJYZWFqWC1NTEdRbG9kNFRpQjJLQVFScDdaVTF2eWcyT0VEbw?oc=5",
-      "fonte": "CRN1.com",
-      "publicado_em": "2026-12-14T07:19:52-03:00",
+      "titulo": "Motociclista que morreu após bater em outra moto e caminhão na BR-277 morava em Cascavel - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pNHVCSVlMRFdlWldsRlljTWtqam0zemh6S1ZicE9lZG85VE54cU1ZSldOZ051aFlOYnlmOXUzRG9sSXpvb2I3WTJfQQ?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-14T07:50:37-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -801,9 +823,9 @@
     },
     {
       "titulo": "Vai pegar a BR-277 de madrugada? Trecho terá bloqueio total nesta segunda - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUZTRE04QTdqYWpPNW9EcVA3YWZWQmYzVGhqT1VEZmZ0X1RCcWV5RVE0T256ZmF6X3lFX2EzbnJKYmlRQ0dPXzFpdURpQWtncG5EMEpFTVJxeE43RnpEOTFreVR0NXEyel9INzVXMXVXRXc3TE4zYXZJbnowVURCY0NETm56TFppRldBNTdmUHBMcmg3WjZzdHBVYzI4bEg5X3p0Zm5YQnZkbXJ50gGyAUFVX3lxTE9aLXdiTzVHT2dOc00zZklPUlU3U00zaXhXblZTLVRUUHg1R2lCSVR6dnZmMVBweHMxa3ZNYVdkYV9JLUdzWmRoUVR5Rm8zVU1vX09ZdmkwdjJnel9tVWRZTE1Vd2JEM1NfTDZkUTlTSTBoZlBreVNPYmhEWWlqMGgxa2lhbkZKX0s3cVAxcUhsSzFoc3E0ZGJJY2R4NzZZeGZXNThiMmJxMUtBUFFrZjFZREE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWi13Yk81R09nTnNNM2ZJT1JVN1NNM2l4V25WUy1UVFB4NUdpQklUenZ2ZjFQcHhzMWt2TWFXZGFfSS1Hc1pkaFFUeUZvM1VNb19PWXZpMHYyZ3pfbVVkWUxNVXdiRDNTX0w2ZFE5U0kwaGZQa3lTT2JoRFlpajBoMWtpYW5GSl9LN3FQMXFIbEsxaHNxNGRiSWNkeDc2WXhmVzU4YjJicTFLQVBRa2YxWURB0gGyAUFVX3lxTE9aLXdiTzVHT2dOc00zZklPUlU3U00zaXhXblZTLVRUUHg1R2lCSVR6dnZmMVBweHMxa3ZNYVdkYV9JLUdzWmRoUVR5Rm8zVU1vX09ZdmkwdjJnel9tVWRZTE1Vd2JEM1NfTDZkUTlTSTBoZlBreVNPYmhEWWlqMGgxa2lhbkZKX0s3cVAxcUhsSzFoc3E0ZGJJY2R4NzZZeGZXNThiMmJxMUtBUFFrZjFZREE?oc=5",
       "fonte": "Banda B",
-      "publicado_em": "2026-12-13T19:02:00-03:00",
+      "publicado_em": "2026-12-13T19:02:56-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
