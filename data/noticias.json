@@ -1,12 +1,67 @@
 {
-  "atualizado_em": "2026-12-14T11:29:18.971880-03:00",
+  "atualizado_em": "2026-12-14T12:10:44.746308-03:00",
   "estatisticas": {
-    "critico": 20,
-    "alto": 24,
+    "critico": 26,
+    "alto": 21,
     "medio": 7,
     "baixo": 10
   },
   "itens": [
+    {
+      "titulo": "Batida entre carro e caminhão deixa um morto na BR-381 - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWEVpQjZWVk9VbzFieURMRFBHbVkxRnUxSjE5VzZjXzV2cEhfQm5fVWpoNVZEWTRqNHJFOUNCWWhXaVlvZThMYlNiRm5uXzZjYnhFRC1FQUpLSmFjNldCOThoei05MXo1NmtSa0hva1VaSVN0b0VuUGJ0cGpBMVl6d1JDTC1Hc0twUm9YWXFlQVRWWjQ0TzRJTVNTTElXWjVtOGd6OWpWUdIBrAFBVV95cUxOVU5yanlRVHRGN3JjWmZvSG9zS2xOaEFjcVVfN3RNUzZfTVhkSHpfOXY2MnNhUFpGQXZNdURJMWFhSDNpQ3dEdzhXT1lqNERRV0ZOU0Nrc3FJU1Y4Zk5GMFJZdmFUTUthQ19kdkFubUM0X1lhM0xwME5USl9oWVc0OGtEdlVNakgtTVYwUl9QWWVnVV9vUHNEZElOZTZiYWNXUFUtcnlmekZMTzlJ?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-14T12:03:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Jovem de 21 anos que morreu na Fernão Dias é identificada - Terra do Mandu",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnk2UkJMa3JsMWptVVQydzNlY3d2Wk1rUEpNcnBvU3l1bzcwTGE4cjY0VWFxNWlFRVhGQm1ONW1tb2VrMXBKVWtKZUg1VFFnZ1hzM3B3M01mWkNYZ0VrQjF3MHZjRlJ1WUFqa3lqdmdlX0I2TlRRbGNlRE5VMkZpeTB6UFl4MGpfOVFmLTAyQ01vMlF5d1lDcEh2d3dHbU1kVGpNLWdMMlgxNkU?oc=5",
+      "fonte": "Terra do Mandu",
+      "publicado_em": "2026-12-14T11:52:45-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Motorista morre após caminhão-cegonha carregado de carros tombar na BR-101 em Rio Largo - O Alagoano",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRERmY29WX0NNTHFrdmd5aGl1Q0RaMmpkQWRHekNFNktSdmlpNUdGb0tCUlRpdVAwWnRFc0FRQmR0X21hM19PRlFRSHk5VmxaUUF1MFFKTDhETTlPU0h5d0RFR2liMzBDWExuTFJCVXFnRjVzXzIyV01Ia0EtZ0s2cmp0WjlsY1MtcDZpUk41THpJWUhkanVVb2xTMWNYdUJyOTk5aFZ4UkJCNm9iVEZYSHZac0ozSndra0kxNFRDQ1VvdEVUcjNpMXhSY2hQS2xTZ0N1aA?oc=5",
+      "fonte": "O Alagoano",
+      "publicado_em": "2026-12-14T11:38:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
+      "titulo": "Jovem de 21 anos morre após acidente envolvendo duas motos e caminhão na BR-277, em Céu Azul - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT2ZQdENNYmJYYVBwMlVlUDMtOUF2THBzSnMzYzNIUGFPMm5iYWpOeDd0b1BrZ3p4SGhVdkRhTk9qZGlQcW1jdHVLcC02WmU0bzlZbnBQcEdxZm4xcmJIa1ZmLXRZVlJhTGc3aWo2eWJwMzhPZVd0b0EtbWtSbDU0RnpfVUsxcWFEMU9OekRFTldkZmdfLTFTMFhxUnlhcHNrTHhPVDBPYWZKOXdVVjJnSk95QlYxdF9NdXVyUTRSc2Z2SnNmaHlXMmJzTGtNb0E?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-14T11:34:30-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Sampi Campinas: Engavetamento com cinco carros provoca filas na Anhanguera - sampi.net.br",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUVKS2FGTmNvYU9Wd1hFcThTekRseTk5RUhuNFQ0ZlZSQUlHUjJ4Y2VTNTdqS01wYnFjZkxlTWxreEtoRG4tRHpoTTNSTmFxSUFlRFhxeDhKT1BBWFdmd2pzVzc4dl9CWG1vWTEtVWtacExNN25HUlVlNmVOQXFkcndSNWkzQ2RIanlDNzVldFBUTnJlSUtSNnNBX0pvUVp0aGNHZjBkZzFHN2xRbXlOS3gtaks0UF84MjFfWXVkUQ?oc=5",
+      "fonte": "sampi.net.br",
+      "publicado_em": "2026-12-14T11:31:38-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-330"
+      ]
+    },
     {
       "titulo": "Motociclista de 21 anos morre durante colisão lateral com carreta na Fernão Dias - Portal da Cidade - Pouso Alegre / MG",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDAzd3drQ09uRkFKTkVpZllEU25DeUt2Z2hPM2tEU3daYzduUlMtMHVwQVgtMElBYzM1U2E1YVVtbnRmLXJZdU56TENxaWpZbXc2dlRGbDNSN0JtSUtxR3lNaGxVWnk3RVNBbFFvV0kya1FlOThxZDRzaC1XMEhKTGNQQjZEb2FKSEVHN1MyLUxuZEZYZEpZeHcxMmF3WnA4SWlVYUNMR19wTjNBUlQ4RjBvUU9UbFJMc1g1Wnh2bkhwRktqRFUxQTg0UTEzMGZrcG9GbjRoaWR2UQ?oc=5",
@@ -82,17 +137,6 @@
       "severidade": "medio",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-381 deixa uma pessoa morta em São Gonçalo do Rio Abaixo - Conexão 424",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb1kwM2toTnNXMXZybFBBS1VVanF6Rnhmc05QZmprQzlic0gxX1IxU3hoRjVQU3dpMFk2Q2FDcndzVzVZVlo4bjJWMlA3Ym91Z0xRZVg4NzhneEhBSXlUS2lwdm0xSDdkanFmekg4akZXb0FZV1c5SS1mVXZDVm9GYkdELVJYNi1EY2c?oc=5",
-      "fonte": "Conexão 424",
-      "publicado_em": "2026-12-14T10:32:54-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -283,6 +327,17 @@
       ]
     },
     {
+      "titulo": "Casal de 26 anos morre em acidente entre moto e caminhonete na BR-153 - Mídia Bahia",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iVi1OUGJ5U0hRSy01S2JmckhyQ05iNXhfWGJxcExTeEs4eHhjMEsxMVNEbndCeV9nY3pidW1HYzBnd3BUcXpfcjZvS0dBZEFwLVdhZEs3UkRWdXF6UGY4MF9XeHIxMWc5MEJvbVNPcGdpajJKVXRJUF83QQ?oc=5",
+      "fonte": "Mídia Bahia",
+      "publicado_em": "2026-12-14T08:49:17-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Família sai ilesa após carro atravessar canteiro central e capotar na BR-376 em Ponta Grossa - MZ Notícia",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdGFOOVBUV2ZVeVFWbHZxaGtMdk9zZklBVDZkVFpMcUZRWWc1dTUxLXRmMFI3MDVuaGc1WXpockNIbnZROWQ0NmhZQ1hlUGV4VUFGY1MydGFGX3p0dEVoY2V0MzBNYkVjNTNKMk1yX3lFTDgzalFpOC1ZYm1UM1JEVnIwcWlIMS14bEQ1d3JXLUpWRG5xNHNrNy03RWtrZFYtWk04WTlPbld6eTY5OWR1VWZ2N2xJTUphS0E?oc=5",
       "fonte": "MZ Notícia",
@@ -371,17 +426,6 @@
       ]
     },
     {
-      "titulo": "PRF manifesta repúdio após policial rodoviário ser atropelado durante fiscalização na BR-277, em Paranaguá - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWUZFOUtXTXlpZDk5b2g4NmhIRHFtV294b2NNeDNwYXVrWFY4aU14OHN0aVEzNG95S0tjWnQyVkIyUWlkd0VDeXF1WjR2M2ZqeVM4MW4zd2hNOXBiTDhta01ObG41RGQyUlFBVFdRMlVIb1JoTTV3VkVYZjNCY2F0aHhjdTc2amZGSXlCdGdiekVYUWZQNDlpXzZMMHJlVlBrczNQYktmQUxoZGFyRWQ0OWd2OXVpNnFzYXBYRDk0d3REcDBXVzNya19NY3V4a1ZVaWVxbWNIZUZTZnEzM2tVODlB?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-14T05:09:36-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Guarda Municipal de Americana lamenta morte de servidor em acidente na Rodovia dos Bandeirantes - Jornal Americanense",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPem1wVkFJMnRfYWg2Z19TSVVGanVUbUJwMGdBWHhzeVlnV3lEUF9vQTZsOWt6TkUzZzczcUNZekthT0FSejRMTUt0ajVxNTNMaF95bGdLdFNwMlRpc3BRV1NBdGhURXBvMlRlYmtaODBCUXc3U0xXTUp5SXpNbjVwU1gzZUo2X1NtV1o1Rjh6YWpLSE5TcUhJbmx4YWRVUTlPRU1weUhPeml0WWpFdXU3M2NndkFVMGxDQnVLS01BNG5hRjg2dmE1R1RDSXZaLUVuaEQxZQ?oc=5",
       "fonte": "Jornal Americanense",
@@ -429,7 +473,7 @@
       "titulo": "Acidente de trânsito deixa ao menos um morto na BR-116, em Messejana - O POVO",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM2Rpb0JZc3o3LUk0Sll5czR2VUh6ZEV1TzdTVV9kNERCUnZ5YkdFQ1VycVZkbndoTU91RWFwMVBTR2lEWTRqMXRFa1U3dDk3RVBtMDZVbDlpUnNKSF9WOGdZZVFaelkzMnJIUkpDYTY1Y19jMVFzekk1MW5nR3pQZWpfVTdRY01GWG8xeGFKNWVWZW92Y0NzNHd0RHV3YVVNY1dDUTFteGwwZGJjaUZtRnA3cW84b0FEOUsteTR6RQ?oc=5",
       "fonte": "O POVO",
-      "publicado_em": "2026-12-13T21:24:47-03:00",
+      "publicado_em": "2026-12-13T21:24:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -489,6 +533,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Jovem morre após acidente entre carro e motocicleta na BR-153, no sul do Tocantins - Surgiu",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWRULUxxT0YwaDdsNDF6bjN3cmhQOG1jWXlQN21sTmxvZW9hRXBFUnQzVTEtcU9aaFNvUy1VRjdRbWVZeThTU2tJMUlNNWdLTTBTaGd3NDNLVzJLRlR0VDY4Q0NxUV9aT1g3dmpzZDZnOEg3c2ZPMHAwc3hQUkQxRWVVOVNCejJtcjVtY2xPQUdpYldZc0dnNXh4Vm5MWVdhQ3c4UHhGVXBjb0p5VlJOOU9pTEM4QQ?oc=5",
+      "fonte": "Surgiu",
+      "publicado_em": "2026-12-13T19:12:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -654,28 +709,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Ônibus perde o controle após estouro de pneu, atinge poste e motociclista na Rodovia Anhanguera (SP-330) neste domingo (13) - Diário do Transporte",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOY2V2dFV6YzNCQXp0ekRRVTdiVzNWTUE1aXkxbmZmNERnVlVER05lRlI1Q1YtYlU3cHdLMGVaLUM0UTBULTlSbDBJNDhsZUxNb3BuZnE2c1J4cDlhcnBvc3BYVjctS1UzSzBybVQxNGtTcTFuWEd5cGRrdGV2MzFsbHZlb1lianltcElRMF9aZF9aWVlSTXdYbXBXWTVoVWROYUkxQzZQNmhUdmZwNHNWdGhVZDVKcjNpWGJxbFRoTmVDdC03N3JtelBhbVRnelJ6QWZEMGFQZ1c4U2YwRUJGemtGbXlJSFdZVHFidGRMQXBKS2J6emZN0gH8AUFVX3lxTE9LbTlVdEQ3SHEwU2NSNmM4Rld2U083TDhnUC03U3hZVUVKM2dMbngyNk4tSVUxMTByT3NQSm5TWW1BMUlXbUZuVXZYTmlGVUF2MWpmaVF5QTBWeTRtUWxuckUzUTB2UzVMbU40RHVOWU0wUzkzQ3dqRjBrUDRzVGhDS0dlLU1qbGpXaTk5WkFnN3JjcnlmTFY1aUVub3FTNjJTdmlKSmUxV2lIbEhtSU9tVXlFMWRYSWRzRnp2eXM2OXl6RlVrcG8zQzA2VFlqOFpyc0gzVFo0TDRkVFMwMmZmRjhqMFBjWFVZRFotMHpCVm42NkNDemFnZ3dSag?oc=5",
-      "fonte": "Diário do Transporte",
-      "publicado_em": "2026-12-13T12:00:48-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carro e motocicleta deixa uma pessoa morta e outra gravemente ferida na BR-153, em Cariri - Atitude Tocantins",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTnB5OHBpajNxRDdjZGIwVXlrOXEzSEkxdV9WYnJJeU9sS1FzNjRrT3B5Q2k5LWFmaGNGdGRRMzNRVUlfYjhSa1Npb1NBQlFBMFJNWWdiSUxFclp2M01nSUdyblJKX0dDMFJnNmtJQ0NXT2ZibGREZk9TNWdhSHNrUEdGcmFpa0dZNUJVMDJZQWd6MXdrbTh2OW40TldkajZ5dm05ZVpmMWtCSUExel9GbW1taG9oTU94WFd0Zy01UXBOZjU2M3JDVWJOdkFLZkoxY0E?oc=5",
-      "fonte": "Atitude Tocantins",
-      "publicado_em": "2026-12-13T12:00:32-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
