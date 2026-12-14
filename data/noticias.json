@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-14T13:15:11.899965-03:00",
+  "atualizado_em": "2026-12-14T13:52:27.580166-03:00",
   "estatisticas": {
-    "critico": 31,
-    "alto": 19,
+    "critico": 32,
+    "alto": 18,
     "medio": 6,
-    "baixo": 10
+    "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Recuperação de pavimento na rodovia Fernão Dias (BR-381) altera tráfego em trechos de Minas Gerais - Motiva Rodovias",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSFVOaDkxWkI5Z0RuamFIaXdUalFXLXB2bU84QVppdlVZNXpyaW1lWUFXSjBMNjVTcjNTTnh2X01fc0I1RnBJcWhmaGI2R2hCSTg1NlplSkF1V1Q4dUZucnBtbUc2MXJyX0ZUUTE1RFgwUTFVa1RtaTdoYkVVOGZMVnRqbS0wNndwd3pVVTVTSC1ZUGh3RVpJRl80QVBwRkpfeWxab19MSGUwTlRLM044YS1Relk3d3ZUV0Nz?oc=5",
+      "fonte": "Motiva Rodovias",
+      "publicado_em": "2026-12-14T13:36:05-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Mulher morre em acidente envolvendo moto e caminhão na Fernão Dias em Camanducaia-MG. - Rádio Difusora Ouro Fino",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2V3VlN2ZTFaVEd0cG8zNThGUVJ2MmEzVUY0bDNjc19lRGUxNnRoSFN6Sll4eVZ3YjRHdXU0OUNEM3JPMEZPZnJmT25rWFd5V01SNnVTanVDSTB0T3NfbEdoejlnNkd1TnZyamJkYU41RENENWFXUXF5azFKM3FVYnRyay11clIxSlFMY2YwclNHc0lab1VIZEtBSWNDQVlTOVVOTGpXa2RkVDBzSHo5YkZTcjh0MjdkNGJuN3JpaW8xV0U0NG5TeG5n?oc=5",
@@ -38,6 +49,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Morre Anderson Kremer, policial atropelado por motociclista na BR-277, em Paranaguá - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeFVZazBuRDRTWnRWZ3BEYjBDaTN4SEg2c0JGTHpPOTZiUTZ1NGtJMUlTWHFtbFkzVmR1TWlaTTZfMjdFRExsRkNtVlNUSFNWOXNxQXRJNGViN3liZkVaMmJVOWo3bDRFUjdveG9ibHJ0VUlSWVZud1hQZlJnbjBiR2FGMHhmVEh3OU9zVC0tZTNPdnJ3NnZVa1UxWGRzX0t1QS13WjBHSzVGQktHdnRQSUxqZ3dsam03amc?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-14T11:59:28-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -181,6 +203,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Jovem de 21 anos morre após acidente entre duas motos e caminhão na BR-277, em Céu Azul - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFZjTzVkNmlDeVVaVjZwMDIwM2Rsbi15S052SXdzU2FLSFdDZjBnY2plVlNGSHUzcm5lTDFXMEJ2YXRSRHRycGEtX3p6RnpCT2otT09kTGJCd0JUTFAyR0RBbWYtc2JwNnVabE1lNGVqZlZ0Qm9uM2EzdEhuQUF3Vm1aV0lJNnp0b0Z6OUR2a0J5eDZ5ZXVNZzJPZTRaZGV0NktFWGxleTBOZ3FnYVFuN01LcldfdVk3VUFJ?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-14T10:20:32-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -349,17 +382,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre caminhão, carro e moto interdita a Via Dutra no sentido SP - Metrópoles",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0NJR2xxekQ1N3c0MU1lS2RhMWlwcmd3c3BEc01nZkFoMFVFQllzaklHUUE3VXNYUXZyaFk3N2tSbXBVWHEwdkFLVUdmZThKczEtaFZhTEtmMTY4c2NvRUVhYWI3M3NwNXJyVlZVTWpsRkQ2VlVyS3lpdGV2d3VaaWRveUkteC1XZnZOZFJvbmlOVVZNQ2ZZNk8yRFRxR24zd1Zybi14SkFleXRXblE?oc=5",
-      "fonte": "Metrópoles",
-      "publicado_em": "2026-12-14T09:09:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Carreta com agrotóxicos tomba na BR-376 entre Mauá da Serra e Ortigueira e mobiliza Bombeiros, Motiva e PRF - Folha de Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcHhuTkR4TWVVWFRGWVVDM252ZllqeUo3YjAxZm9UcXFvaDZYeVBYVWFVQ0taNUhJU3Fyb0J2TWw1dGJXZG5leWhqdW1sUTNWVkV0VlBHMi1vYnIxeEhzc0tLQ0JTLUFPNENiM0REVV9WR044UW5HN3p3Y1hPT190UXVqa2dSemhRUEpr?oc=5",
       "fonte": "Folha de Curitiba",
@@ -379,6 +401,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Engavetamento deixa motociclista gravemente ferido e interdita pista da Dutra em Arujá - G1",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaEpaOXRkMHN3bUJjaEs2Mld6cmVxSUk3dVpuc3lFLUJaRmNRLUpjbkJLMkhHNTRlb2hqOU9POGdMX3dmMlU2N0RzOUdKZTJ3ck8xbFRzMVc3TmZfdHlGMHJrdzJTbkN1eHIwZERoRlhXdGdJbTFpT0llUnhseWdLQnZabjVFSjdwYmVobHN3MGRKWGw1SnpXMGp4WWJLZnpvSGNjcU1HUTRKMy1XUElqSUFxUDVqcUdLU0lfVGZXWEZIN2Y5QkpkSERyRE1jSEw2c3c1Q2dlalNBcTdGeGVuc2xXVW1OXzhkOFhOYW1iQ0FROThTTDRnU2VGU2MzQdIB_gFBVV95cUxOaEpaOXRkMHN3bUJjaEs2Mld6cmVxSUk3dVpuc3lFLUJaRmNRLUpjbkJLMkhHNTRlb2hqOU9POGdMX3dmMlU2N0RzOUdKZTJ3ck8xbFRzMVc3TmZfdHlGMHJrdzJTbkN1eHIwZERoRlhXdGdJbTFpT0llUnhseWdLQnZabjVFSjdwYmVobHN3MGRKWGw1SnpXMGp4WWJLZnpvSGNjcU1HUTRKMy1XUElqSUFxUDVqcUdLU0lfVGZXWEZIN2Y5QkpkSERyRE1jSEw2c3c1Q2dlalNBcTdGeGVuc2xXVW1OXzhkOFhOYW1iQ0FROThTTDRnU2VGU2MzQQ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-14T08:51:04-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -456,17 +489,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Morre Anderson Kremer, policial atropelado por motociclista na BR-277, em Paranaguá - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeFVZazBuRDRTWnRWZ3BEYjBDaTN4SEg2c0JGTHpPOTZiUTZ1NGtJMUlTWHFtbFkzVmR1TWlaTTZfMjdFRExsRkNtVlNUSFNWOXNxQXRJNGViN3liZkVaMmJVOWo3bDRFUjdveG9ibHJ0VUlSWVZud1hQZlJnbjBiR2FGMHhmVEh3OU9zVC0tZTNPdnJ3NnZVa1UxWGRzX0t1QS13WjBHSzVGQktHdnRQSUxqZ3dsam03amc?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-12-14T07:33:22-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
