@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-14T08:39:52.274673-03:00",
+  "atualizado_em": "2026-12-14T08:58:49.988946-03:00",
   "estatisticas": {
     "critico": 17,
-    "alto": 17,
+    "alto": 18,
     "medio": 9,
     "baixo": 11
   },
   "itens": [
+    {
+      "titulo": "Casal de 26 anos morre em acidente entre moto e caminhonete na BR-153 - Mídia Bahia",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iVi1OUGJ5U0hRSy01S2JmckhyQ05iNXhfWGJxcExTeEs4eHhjMEsxMVNEbndCeV9nY3pidW1HYzBnd3BUcXpfcjZvS0dBZEFwLVdhZEs3UkRWdXF6UGY4MF9XeHIxMWc5MEJvbVNPcGdpajJKVXRJUF83QQ?oc=5",
+      "fonte": "Mídia Bahia",
+      "publicado_em": "2026-12-14T08:49:17-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Família sai ilesa após carro atravessar canteiro central e capotar na BR-376 em Ponta Grossa - MZ Notícia",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdGFOOVBUV2ZVeVFWbHZxaGtMdk9zZklBVDZkVFpMcUZRWWc1dTUxLXRmMFI3MDVuaGc1WXpockNIbnZROWQ0NmhZQ1hlUGV4VUFGY1MydGFGX3p0dEVoY2V0MzBNYkVjNTNKMk1yX3lFTDgzalFpOC1ZYm1UM1JEVnIwcWlIMS14bEQ1d3JXLUpWRG5xNHNrNy03RWtrZFYtWk04WTlPbld6eTY5OWR1VWZ2N2xJTUphS0E?oc=5",
@@ -16,6 +27,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente grave na BR-153 em Uruaçu mata casal de 26 anos na madrugada - Diário Goianiense",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmpEdmlFS2wzMXNQN3BMeXAxSkQzWGx5SlE5YXpOalZpdWVtTXd5OXB4XzZ6Q1NJdEU4dkVPVG80NWJTQ2ZzRUpRZmJpY1hMemRtekcwcUJCZm8yeGFrczZvTFVZeWVSZUFURFlid2g3bXF6ZVlTc0ROOTluUFBaY25DTlA1MlhTSXl4R29WV3VQcUstMTV5SlctZW5SS0kxdV9IMnRJTnh6Y3dxa0RSbGcwaw?oc=5",
+      "fonte": "Diário Goianiense",
+      "publicado_em": "2026-12-14T08:33:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -206,6 +228,17 @@
       ]
     },
     {
+      "titulo": "Acidente entre i30 e Ranger deixa motorista em estado grave na BR-277 - Preto no Branco",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU1JLN1EzeHU5UmRXLTVHeGs4Z1Ftb2JmQnBvdDZidl9kMkFSOEh2QWY5ZWwwRWk3WUd0eWRRSU9MS3psYlhINDBPa3VXT0M3VE53WS14bzVVd1dFb2s2dWxRRnladlcwOUJoNVRUVnJRdGZ5UVkycGlSODBVWlZvWjVkbkowWUdlVElQRUFBX2ZpWVl4UU1ER2d5Q0hfanZIakJWM0xqVmszT1BuS0NLYkdn?oc=5",
+      "fonte": "Preto no Branco",
+      "publicado_em": "2026-12-13T19:38:55-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "BR-277, na Serra do Mar no Paraná, terá bloqueio total nesta madrugada de segunda - Bem Paraná",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUNkY3WExfcU9vcURxY0w5akdTNnpWQ3loMXZqbHVWT3hUejFLQmRWY2dSdXc0dy0ydUkwT3pyMDh6LVdYODE2WjBPRGFsaE9CQ0hFdmdVQ0swWV9zbGFMRThHblNmUTFUSDYwbjhaTFNYQi1KY2dKcUhnMNIBgAFBVV95cUxObkRnWnludk5aN2FSTUJ2NzR5cUxJNUFFQWhxODVURzVaeHR5SzcyQ2Y0SEY5NGRyc0VBa2QwcG1TZWNqa2t1YXhBRGw3UExYNlhSbDBaRFhLSzBUZC1DN29VQk5DRnk4S3JCa005SFgtcHZoVXFzVDJZZVVqaVp0Uw?oc=5",
       "fonte": "Bem Paraná",
@@ -229,9 +262,9 @@
     },
     {
       "titulo": "Vai pegar a BR-277 de madrugada? Trecho terá bloqueio total nesta segunda - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWi13Yk81R09nTnNNM2ZJT1JVN1NNM2l4V25WUy1UVFB4NUdpQklUenZ2ZjFQcHhzMWt2TWFXZGFfSS1Hc1pkaFFUeUZvM1VNb19PWXZpMHYyZ3pfbVVkWUxNVXdiRDNTX0w2ZFE5U0kwaGZQa3lTT2JoRFlpajBoMWtpYW5GSl9LN3FQMXFIbEsxaHNxNGRiSWNkeDc2WXhmVzU4YjJicTFLQVBRa2YxWURB0gGyAUFVX3lxTE9aLXdiTzVHT2dOc00zZklPUlU3U00zaXhXblZTLVRUUHg1R2lCSVR6dnZmMVBweHMxa3ZNYVdkYV9JLUdzWmRoUVR5Rm8zVU1vX09ZdmkwdjJnel9tVWRZTE1Vd2JEM1NfTDZkUTlTSTBoZlBreVNPYmhEWWlqMGgxa2lhbkZKX0s3cVAxcUhsSzFoc3E0ZGJJY2R4NzZZeGZXNThiMmJxMUtBUFFrZjFZREE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUZTRE04QTdqYWpPNW9EcVA3YWZWQmYzVGhqT1VEZmZ0X1RCcWV5RVE0T256ZmF6X3lFX2EzbnJKYmlRQ0dPXzFpdURpQWtncG5EMEpFTVJxeE43RnpEOTFreVR0NXEyel9INzVXMXVXRXc3TE4zYXZJbnowVURCY0NETm56TFppRldBNTdmUHBMcmg3WjZzdHBVYzI4bEg5X3p0Zm5YQnZkbXJ50gGyAUFVX3lxTE9aLXdiTzVHT2dOc00zZklPUlU3U00zaXhXblZTLVRUUHg1R2lCSVR6dnZmMVBweHMxa3ZNYVdkYV9JLUdzWmRoUVR5Rm8zVU1vX09ZdmkwdjJnel9tVWRZTE1Vd2JEM1NfTDZkUTlTSTBoZlBreVNPYmhEWWlqMGgxa2lhbkZKX0s3cVAxcUhsSzFoc3E0ZGJJY2R4NzZZeGZXNThiMmJxMUtBUFFrZjFZREE?oc=5",
       "fonte": "Banda B",
-      "publicado_em": "2026-12-13T19:02:56-03:00",
+      "publicado_em": "2026-12-13T19:02:00-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -346,6 +379,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Vídeo: carro bate no meio-fio e duas pessoas ficam feridas no bairro Bandeirantes, em Sete Lagoas - Tecle Mídia",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRE9ZMkRhNEpocHpjeHhTM3NhX1NYaWhjaVZuV2JTNWhNSzN2eWFyS2ZfWVhDNnhnSjBDSGw1U05TRHAxcU4zNy1udHZqMVFqSHNXYm9wVWd4X2NSR0trV1l5MmxscHZ2UFNpeWFSQnJOR2xLRnJINWxyZkJ1My12YUV3UmZWNmhRRnhydTBqd2RGQjYtVU9ja005OFpzSGFSbE1POUJ3YTdEX3d0ZzNqYUNBNWctT2JieHhleTlLbC1wYVlWREg3SWpR?oc=5",
+      "fonte": "Tecle Mídia",
+      "publicado_em": "2026-12-13T14:20:06-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
@@ -566,39 +610,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente deixa quatro jovens feridos na BR-116 em Caxias do Sul - Rádio Caxias",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdU5EbjZoV2ZmdnpLRVBZZ0swMnZtOXppNWZTRktralpNeTkwdFRDSWtOYS1tMzBNRWRhcGN5ay12ZDZ6MTVBbjVHcG9JbGs0WXVXQVBYb2hPLWRBNWxwOTJ5aV9GSE5rc2tQeHdKYzJRZzdRT2JYcnBtd1diQjlKVHBTR0ZoN3lpOFQ5SkRBbDNEWmlLaF9xS2l6WQ?oc=5",
-      "fonte": "Rádio Caxias",
-      "publicado_em": "2026-12-13T08:55:52-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre após bater em caminhão estacionado em Nova Bandeirantes - Nativa News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX2FFUDFKejhneUVPdHNjTWt4UzVZdkRKTVFpMlk2QUlrejluRG03Q2lNYlBzUUdWNDVWV25xNy1ydWxSRWZxT3lLVzlSTGZ2OVdfVUVWWGtVSjJ0UkFuMk5rT18tQVQxQ0xHNndfQ2s5dUtYdDZJZUlnaGszYlR6dUU5UXFFcWhVV2E3OS0tNW9UNlpRbzZvSlFycUR0TWd3N1VnMk9Ea3BEQQ?oc=5",
-      "fonte": "Nativa News",
-      "publicado_em": "2026-12-13T08:52:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
-      "titulo": "Policial rodoviário é atropelado durante operação na BR-277, em Paranaguá; estado é gravíssimo - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV29hUW43aXNVM05zeUFrWGJkVkRiazYyMTd6MFVra1N2cnNvSHlBUGRqY1Zxc3Y4aC1hcDl5a0drSWJsMzlJLTdaNTNTS28zektjQU10TThkY1hEWGM4TEZoZnpxSkQxeXlLZmdIbmVzX0c0R1dzY1lfS1dpWDhOalBWOHJudmFHVjRsNzM0S2VsTGl2V2lnQlUxalROUTJRSFM5dnhoQ1l2M3BDX01pUU9pRDk0NUFBQlRYV3lSSnJZU3hjQ1VqSw?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-12-13T08:43:16-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
