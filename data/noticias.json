@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-14T16:38:00.914812-03:00",
+  "atualizado_em": "2026-12-14T16:46:54.179300-03:00",
   "estatisticas": {
-    "critico": 32,
-    "alto": 19,
+    "critico": 36,
+    "alto": 18,
     "medio": 6,
     "baixo": 10
   },
   "itens": [
+    {
+      "titulo": "Obras na Fernão Dias: Interdições e lentidão entre Guarulhos e Vargem - Gazeta News Guarulhos",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTWIwU29PSWlfd2lGV0k2bkxzNVVCYVB6QVFleklwY3BRcmN2alZDWUNMZmlrSm1CYnZQNm03d0xlNUZLVHBmaGtQRFN6ZF9FaXAtbUp3N3VEOUJhSENNVTNCbFBlM0dmTExIUkF0YW5oY2lrRDJQZEM5OG9wdFUycEdTamNHVWRUQmlmblczYWRuN2tDN3djYjVPb2ZDZVhrN0tvRUVXWQ?oc=5",
+      "fonte": "Gazeta News Guarulhos",
+      "publicado_em": "2026-12-14T16:33:47-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Jovem de Borda da Mata que morreu em acidente na Fernão Dias é identificada - Portal da Cidade - Pouso Alegre / MG",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUTh4dUdOZ3ZGZVJzemFFa1BHeEtmWi1HLWZtMTlXSDROLVJ2bmh4S2VOcEZmNk4zTXhNNFpBSmMtVE15aDFKSjZ4S0NMOS1lQmR6ZnVmUTloLXJJeHR0RGZ3YXl6aGtScUo3cnlhTmRQSnBxMmQwZXVvY3dwU0lodEJ5c0NxMEVlQzJvNGxjSS1HM2VoTzlBZXB1Z0ktWFZoYzREYjVtQUgzdU04SFNRZ25GQXFYR1lTV0phRWdEWXdGLU9yeHVIbWlYTTg1OVdi?oc=5",
@@ -52,17 +63,6 @@
       ]
     },
     {
-      "titulo": "Motiva Costeira realiza simulado de acidente com produto perigoso na BR-101 - Jornal - Folha Popular",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2dNcEpELVFSS0RUZEsyeUxOWTlHUmJPMGVpcU8yNU5BS3hndlRvajhjUEFoVHB0TXBqMG1RQ1BlamRsWFlfcjB3NDYzUEhvSW5oejJOVEoyQ25WdGNadldaWThMRDBQcXJhNzNKNDA2WmZLWDZNNmpsYW1xSnMxcXh6aXcyREw1eXdfOElaNWt0enBSbTFYdlpQN3lnSzVjTlR3Y2pxd0F2SE5DU2RUOFVSZWZWSnJxaGl6R182ZkU?oc=5",
-      "fonte": "Jornal - Folha Popular",
-      "publicado_em": "2026-12-14T15:15:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
       "titulo": "Motociclista de aplicativo fica gravemente ferido em colisão na BR-153 em Rio Preto - Diário da Região",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPemJVNXFjRy1sREhBNXc3YVdIQmJRTHRBZ3BYbnh3TXI5OHdvUWpibHJ1dFJQd0t6VmZWM1gyNXZYZFJHYmZ3bmJxVkJoeUdrOEhkY1d1OGx5ZVlmVDFKOFNBUnVVVmszUTFNajdIWEhXai1aQ1BySTMxRmE5Qi1HdzV2Qi0ydF82eHkxRnVlenQ0cUhpRWhGczBMYUhLQnV5eHk0UEwzYjAyWElqUi14akx6MWx6SVQwb0FIeQ?oc=5",
       "fonte": "Diário da Região",
@@ -82,6 +82,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR 101 deixa um morto e cinco feridos em Iconha - A Gazeta",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
+      "fonte": "A Gazeta",
+      "publicado_em": "2026-12-14T14:57:18-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
@@ -173,6 +184,17 @@
       ]
     },
     {
+      "titulo": "Batida entre carro e caminhão deixa um morto na BR-381 - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWEVpQjZWVk9VbzFieURMRFBHbVkxRnUxSjE5VzZjXzV2cEhfQm5fVWpoNVZEWTRqNHJFOUNCWWhXaVlvZThMYlNiRm5uXzZjYnhFRC1FQUpLSmFjNldCOThoei05MXo1NmtSa0hva1VaSVN0b0VuUGJ0cGpBMVl6d1JDTC1Hc0twUm9YWXFlQVRWWjQ0TzRJTVNTTElXWjVtOGd6OWpWUdIBrAFBVV95cUxOVU5yanlRVHRGN3JjWmZvSG9zS2xOaEFjcVVfN3RNUzZfTVhkSHpfOXY2MnNhUFpGQXZNdURJMWFhSDNpQ3dEdzhXT1lqNERRV0ZOU0Nrc3FJU1Y4Zk5GMFJZdmFUTUthQ19kdkFubUM0X1lhM0xwME5USl9oWVc0OGtEdlVNakgtTVYwUl9QWWVnVV9vUHNEZElOZTZiYWNXUFUtcnlmekZMTzlJ?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-14T12:03:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Colisão entre carro e caminhão na BR-116 deixa uma pessoa morta e três feridas em estado grave - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ3FEdkJYNnhMYzZUZjNXMndZTHRSa1oxN3p5SXFFbnJ1YW1GMkhxWFM2R3J0akFobzh1WHJLVVl4NVMwT1Y3TEg4VDBONHdZOGt4M1VwaklhWHhEYmhpUjZ3azJxbjRILXpBc09WTDViUzZPc2xqa0x0YnlRcmlwTmtkODA0YXNTN3FNSktHbGdXYlVxaWtWZ2RxbnV2cjFxVExPcFpCVk4zZEZyNUlxallTRjlaX2Zqa0RRR0I2NGRPRVh0MWpFR2xydw?oc=5",
       "fonte": "CBN Curitiba",
@@ -210,6 +232,17 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnk2UkJMa3JsMWptVVQydzNlY3d2Wk1rUEpNcnBvU3l1bzcwTGE4cjY0VWFxNWlFRVhGQm1ONW1tb2VrMXBKVWtKZUg1VFFnZ1hzM3B3M01mWkNYZ0VrQjF3MHZjRlJ1WUFqa3lqdmdlX0I2TlRRbGNlRE5VMkZpeTB6UFl4MGpfOVFmLTAyQ01vMlF5d1lDcEh2d3dHbU1kVGpNLWdMMlgxNkU?oc=5",
       "fonte": "Terra do Mandu",
       "publicado_em": "2026-12-14T11:53:51-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Mulher de 21 anos morre em acidente de moto na Fernão Dias - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbVV6UFBoeE9uUG1IeXdKSXNlREpJN2dyeU5iR1d6bFFqYmlQWVRrOHR2eWhiZHFVVld0VUFTanAzTFBaRmxfbWJNbXJoeVdlRlF2UnpjNjg1Wnk2UGI4UFZmeHNtaDVwbWFIVENWanNwaHBqNkRLTW82a3VCWUw2SC1rRVgtaHl4UlhMZDREVkRLV3hrLVVz0gGcAUFVX3lxTFBFVXJVVm1YWm5kTzdpRUNycEdXbURqZ2pyamJhQ2VMZTFabUxFVzAzTDhyTjc0VmthRkZ0ejI0YmN4UGFIWkNjRi1Hb1cxR2NmS1RfVHZ6R25qbEJJT09UdVhLcFdVai0wLWlPV2V2VUMyU28yQ3NvY1VRWmFobWpUWHZXV2Jmcy1sTVhDTGplQWdkRUZBQVBfbUUzSw?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-14T11:47:23-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -415,12 +448,12 @@
       ]
     },
     {
-      "titulo": "Acidente grave envolve carreta, caminhonete e carro e deixa trânsito em Pare e Siga na BR-381 - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2lKNE8wVFE4bmdYTy1KcTN3ZFc5N2plTkduek1fQjBJQnpIczhBQ0dlODhzMVBZMC1ITmg5cmw3REJQRE1xUjAtY2FuUU9QU2ZYZW14UUVJNmdPZGhrZDFDb3kxbzBSQ1VVUDdZTEZfZlJ6QmpSRFpPVzVRek9Ja3dlX25qendZTDg2ejF6b2ptU3ZnRzI5ejdUWThSUzlnUy1ncDdSUV9LYW0xbHg4V0NOUl9yVFdXQ05TcWh3T3hvMms?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-14T09:55:51-03:00",
+      "titulo": "Batida entre carro e carreta deixa um morto e interdita a BR-381 em São Gonçalo do Rio Abaixo - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa2p2WlVmSldzejV3TEF4SGk3LWU3UWJxT0FpQzJtME9vQVJ1RHAtclBxZW9qcXBwbXg2ZlExU3JRQTBsQnR4eGE0bmRKWUJDVjQ5djg2WE1HZ0FaNEUwRGxQcUhzSzZEb2picTd2UFdUTVl4Qk9yNEliUmpmU2dIZlhfN0NqSFpXZWVyaERFbkE0dy1zWGl0Wl9haXpYNzlhc1RnaExLQkVHU2dVbW1PLWFWb1pua2luS193T01HbEFUN005c0d6SjVlNHkxZWlvSThabk9oNA?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-14T10:02:27-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
         "BR-381"
       ]
