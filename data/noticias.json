@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-14T01:34:52.626512-03:00",
+  "atualizado_em": "2026-12-14T01:43:40.577850-03:00",
   "estatisticas": {
     "critico": 17,
-    "alto": 18,
+    "alto": 17,
     "medio": 8,
-    "baixo": 11
+    "baixo": 12
   },
   "itens": [
     {
@@ -269,17 +269,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Ponte São Raimundo, de cerca de 477 m, será inaugurada terça na BR-116 em pacote de obras de R$ 309 milhões - CPG Click Petróleo e Gás",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdnBJcV96cGRWTjU1SFVxYU5BbjlQWmR1QXRHUDRyQjIyNnNSTjF3Q1lBVjkzUzVQZlNEaFlKNmVFZmRlc0ZNeGJPYlcxaUJ6a05lRjdGQndvUWpHa05RU1RTemJYY1VOOGlKbHN0RXh0cmVwOVBMUmpVay1IRU1jQ3ZjaEhSR1FuNWg1S3dCaWlmNGFNSkJWQmZDVktkbzJrSzB3a2d4eVM2dW43Q3lqc0tfYXE2NmNrdE40Zm1PQm56S3Q3VXdfdlRvZVc5YjlMTmJOQWwzNlJfM3Uz?oc=5",
-      "fonte": "CPG Click Petróleo e Gás",
-      "publicado_em": "2026-12-13T14:21:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -577,6 +566,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Queda de árvore bloqueia os dois sentidos da BR-381 em Sabará, na Grande BH - Plox",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmQtX3JqLWVtcEplcjVqLUR5cnA1anU4dUJUZ3dhMy1VdXlZN2VLZG5najg1M2toYkZtSm15aVFONkRwbWhRX0hodW1NeEZKY2F1amJnNWs4N25qWVk2TlJMdVNWWW5rZ1FUSGhSYVQ5cDA2VzNOMkZnT0VkYk5iaG1aenNMaXZFWDBnVg?oc=5",
+      "fonte": "Plox",
+      "publicado_em": "2026-12-13T06:57:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
