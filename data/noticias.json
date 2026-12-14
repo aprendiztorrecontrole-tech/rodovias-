@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-14T17:28:18.393339-03:00",
+  "atualizado_em": "2026-12-14T17:42:54.482251-03:00",
   "estatisticas": {
-    "critico": 38,
-    "alto": 19,
+    "critico": 40,
+    "alto": 17,
     "medio": 7,
     "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Colisão entre Fiorino e caminhão causa fila na rodovia Dutra - Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM3k0aTlUMnZtQi1FRm03cDhQcFZvNVVZNkdMTTg3aXJoNEtjeFg2ZWc2LXQtSkxRX2swMFlSZklvTjY3bGJRT1plbWZOY0hiT1pOYktBU29xN25TT2NVOEdmeWFsMl81WXhtU0FuU3N0ZzJ1LTJTbUJUZnNKX1pVNkVhaTM0aTNSc1pLWXIxSVVpRFlmR2NKM0JHa1hWUkk?oc=5",
+      "fonte": "Mobilidade Sampa",
+      "publicado_em": "2026-12-14T17:27:17-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Jovem de 21 anos de Borda da Mata morre em acidente de moto na Fernão Dias, em Camanducaia. - www.pousoalegre24horas.com.br",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaUVDV0FQbTVyQmMxRDJ4YV8yMWVoMkJJaEFxOERrRWV3M1ZhTnVNUDZiaG1GYndPalFrZjFlcWJ6NVNjVzA2RXhfQmtlTnlTZW1YT2RHdHQ5aXo5SVFQcjBkQzRfQmZHTGlEenNTX0RaTGozdkx3WUxkUlNyY2sxN1J3anhoMzU1cWhOYmhJcG9xa2FmcHdGaG5SS1REb3p2YW4yelpxdy1HbU1ubXh5ckxGcVQ0UElKdkNLS1lybHVTQXotZTRmLW5fVzgwWV9L?oc=5",
@@ -104,17 +115,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Moradora de Ipatinga morre em acidente na BR-381 - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTU5XTlVsb3RxVU5iUWZZSTBQNWFySkc2SmEzZm5TOEFJRTluMDJUY2E1dkZzZWR6RjVySzZnWHdKeXprczV3U18xVDBXT1lGamRpdUdmUExxQy01UzJKcngxckhfUDhORndDUmlZdlZuQnVBMEM5VUcydHFtbzJFZndsMDhEbWxGeFVlZVhwUVI?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-14T15:54:48-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -382,6 +382,17 @@
       ]
     },
     {
+      "titulo": "Motociclista de 21 anos que morreu na BR-277 será velada na Capela do Guarujá - Catve",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZEtyNldfM0hKMWZLWndmN2NtU25KN0V2RkE4ZVZsVDlYak5SdzRkd0h3MUtjNUNZTmR5WXFRUHVPVGZ0Y2tyU2hNQmtVUG5OcWFIQTZtdlBhbGVXVEtzOGdHTkJpVEVqRy1EcXd2aVhSNVM5M215TDlrRFBUeF9vS1ZyMllVMHlaSWJOTExUdFIxb3I5dVFPV1FWZWV2MUZUWW1XMHVzMWpOVHJ6c0RRQ1VR?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-14T11:16:52-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motociclista de 21 anos morre durante colisão lateral com carreta na Fernão Dias - Portal da Cidade - Pouso Alegre / MG",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDAzd3drQ09uRkFKTkVpZllEU25DeUt2Z2hPM2tEU3daYzduUlMtMHVwQVgtMElBYzM1U2E1YVVtbnRmLXJZdU56TENxaWpZbXc2dlRGbDNSN0JtSUtxR3lNaGxVWnk3RVNBbFFvV0kya1FlOThxZDRzaC1XMEhKTGNQQjZEb2FKSEVHN1MyLUxuZEZYZEpZeHcxMmF3WnA4SWlVYUNMR19wTjNBUlQ4RjBvUU9UbFJMc1g1Wnh2bkhwRktqRFUxQTg0UTEzMGZrcG9GbjRoaWR2UQ?oc=5",
       "fonte": "Portal da Cidade - Pouso Alegre / MG",
@@ -467,6 +478,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Jovem de 21 anos morre após acidente entre duas motos e caminhão na BR-277, em Céu Azul - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFZjTzVkNmlDeVVaVjZwMDIwM2Rsbi15S052SXdzU2FLSFdDZjBnY2plVlNGSHUzcm5lTDFXMEJ2YXRSRHRycGEtX3p6RnpCT2otT09kTGJCd0JUTFAyR0RBbWYtc2JwNnVabE1lNGVqZlZ0Qm9uM2EzdEhuQUF3Vm1aV0lJNnp0b0Z6OUR2a0J5eDZ5ZXVNZzJPZTRaZGV0NktFWGxleTBOZ3FnYVFuN01LcldfdVk3VUFJ?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-14T10:20:32-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -690,10 +712,10 @@
       ]
     },
     {
-      "titulo": "Motociclista que morreu após bater em outra moto e caminhão na BR-277 morava em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pNHVCSVlMRFdlWldsRlljTWtqam0zemh6S1ZicE9lZG85VE54cU1ZSldOZ051aFlOYnlmOXUzRG9sSXpvb2I3WTJfQQ?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-14T07:50:37-03:00",
+      "titulo": "Morre policial rodoviário federal atropelado durante fiscalização na BR-277, no Paraná - CRN1.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRDR6VDl2THhzV0FrNVIzOGhJWmp5ZFRBeGYzYTcxX2FGZlUwSi1UQlZPcjhYM2RISFpUNTZYWm5hRFdXc2ltVEZkNDhHVG1GSXhzS0FiZElnelZTWW9tNEg0Rk1GQWVXNVFVaDJIMW9WRUtNczNMY0oyRDI1Y3dqSlQxM2RrVlVuaHloUG44eVJYZWFqWC1NTEdRbG9kNFRpQjJLQVFScDdaVTF2eWcyT0VEbw?oc=5",
+      "fonte": "CRN1.com",
+      "publicado_em": "2026-12-14T07:19:52-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -709,17 +731,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "PRF manifesta repúdio após policial rodoviário ser atropelado durante fiscalização na BR-277, em Paranaguá - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWUZFOUtXTXlpZDk5b2g4NmhIRHFtV294b2NNeDNwYXVrWFY4aU14OHN0aVEzNG95S0tjWnQyVkIyUWlkd0VDeXF1WjR2M2ZqeVM4MW4zd2hNOXBiTDhta01ObG41RGQyUlFBVFdRMlVIb1JoTTV3VkVYZjNCY2F0aHhjdTc2amZGSXlCdGdiekVYUWZQNDlpXzZMMHJlVlBrczNQYktmQUxoZGFyRWQ0OWd2OXVpNnFzYXBYRDk0d3REcDBXVzNya19NY3V4a1ZVaWVxbWNIZUZTZnEzM2tVODlB?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-14T05:09:36-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -811,21 +822,10 @@
       ]
     },
     {
-      "titulo": "BR-277, na Serra do Mar no Paraná, terá bloqueio total nesta madrugada de segunda - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUNkY3WExfcU9vcURxY0w5akdTNnpWQ3loMXZqbHVWT3hUejFLQmRWY2dSdXc0dy0ydUkwT3pyMDh6LVdYODE2WjBPRGFsaE9CQ0hFdmdVQ0swWV9zbGFMRThHblNmUTFUSDYwbjhaTFNYQi1KY2dKcUhnMNIBgAFBVV95cUxObkRnWnludk5aN2FSTUJ2NzR5cUxJNUFFQWhxODVURzVaeHR5SzcyQ2Y0SEY5NGRyc0VBa2QwcG1TZWNqa2t1YXhBRGw3UExYNlhSbDBaRFhLSzBUZC1DN29VQk5DRnk4S3JCa005SFgtcHZoVXFzVDJZZVVqaVp0Uw?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-13T19:25:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Vai pegar a BR-277 de madrugada? Trecho terá bloqueio total nesta segunda - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWi13Yk81R09nTnNNM2ZJT1JVN1NNM2l4V25WUy1UVFB4NUdpQklUenZ2ZjFQcHhzMWt2TWFXZGFfSS1Hc1pkaFFUeUZvM1VNb19PWXZpMHYyZ3pfbVVkWUxNVXdiRDNTX0w2ZFE5U0kwaGZQa3lTT2JoRFlpajBoMWtpYW5GSl9LN3FQMXFIbEsxaHNxNGRiSWNkeDc2WXhmVzU4YjJicTFLQVBRa2YxWURB0gGyAUFVX3lxTE9aLXdiTzVHT2dOc00zZklPUlU3U00zaXhXblZTLVRUUHg1R2lCSVR6dnZmMVBweHMxa3ZNYVdkYV9JLUdzWmRoUVR5Rm8zVU1vX09ZdmkwdjJnel9tVWRZTE1Vd2JEM1NfTDZkUTlTSTBoZlBreVNPYmhEWWlqMGgxa2lhbkZKX0s3cVAxcUhsSzFoc3E0ZGJJY2R4NzZZeGZXNThiMmJxMUtBUFFrZjFZREE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUZTRE04QTdqYWpPNW9EcVA3YWZWQmYzVGhqT1VEZmZ0X1RCcWV5RVE0T256ZmF6X3lFX2EzbnJKYmlRQ0dPXzFpdURpQWtncG5EMEpFTVJxeE43RnpEOTFreVR0NXEyel9INzVXMXVXRXc3TE4zYXZJbnowVURCY0NETm56TFppRldBNTdmUHBMcmg3WjZzdHBVYzI4bEg5X3p0Zm5YQnZkbXJ50gGyAUFVX3lxTE9aLXdiTzVHT2dOc00zZklPUlU3U00zaXhXblZTLVRUUHg1R2lCSVR6dnZmMVBweHMxa3ZNYVdkYV9JLUdzWmRoUVR5Rm8zVU1vX09ZdmkwdjJnel9tVWRZTE1Vd2JEM1NfTDZkUTlTSTBoZlBreVNPYmhEWWlqMGgxa2lhbkZKX0s3cVAxcUhsSzFoc3E0ZGJJY2R4NzZZeGZXNThiMmJxMUtBUFFrZjFZREE?oc=5",
       "fonte": "Banda B",
-      "publicado_em": "2026-12-13T19:02:56-03:00",
+      "publicado_em": "2026-12-13T19:02:00-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
