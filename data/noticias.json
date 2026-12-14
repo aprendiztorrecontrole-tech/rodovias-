@@ -1,12 +1,67 @@
 {
-  "atualizado_em": "2026-12-14T10:55:35.856327-03:00",
+  "atualizado_em": "2026-12-14T11:29:18.971880-03:00",
   "estatisticas": {
-    "critico": 21,
+    "critico": 20,
     "alto": 24,
-    "medio": 6,
+    "medio": 7,
     "baixo": 10
   },
   "itens": [
+    {
+      "titulo": "Motociclista de 21 anos morre durante colisão lateral com carreta na Fernão Dias - Portal da Cidade - Pouso Alegre / MG",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDAzd3drQ09uRkFKTkVpZllEU25DeUt2Z2hPM2tEU3daYzduUlMtMHVwQVgtMElBYzM1U2E1YVVtbnRmLXJZdU56TENxaWpZbXc2dlRGbDNSN0JtSUtxR3lNaGxVWnk3RVNBbFFvV0kya1FlOThxZDRzaC1XMEhKTGNQQjZEb2FKSEVHN1MyLUxuZEZYZEpZeHcxMmF3WnA4SWlVYUNMR19wTjNBUlQ4RjBvUU9UbFJMc1g1Wnh2bkhwRktqRFUxQTg0UTEzMGZrcG9GbjRoaWR2UQ?oc=5",
+      "fonte": "Portal da Cidade - Pouso Alegre / MG",
+      "publicado_em": "2026-12-14T11:14:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Grave acidente na BR-116, em Inhapim - Diário de Caratinga",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQmo5cTZhY3h3QnR2TENIMFExMWlLd29teF9DMG14R2lGLUJ4VEFwWU0tNHEwUDRrQUpsZTljc0F3Nk9QM1NnM3lLVXhpXzNZRDllNFR4VWJVX2Y4dC1ZQ2V1ZUV2dVE1UWxBV09CSWl0SjZORkpSclh2bXVkd2I4N29ZM3Nvdw?oc=5",
+      "fonte": "Diário de Caratinga",
+      "publicado_em": "2026-12-14T11:06:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "EPR Litoral Pioneiro libera novos trechos de terceiras faixas na BR-277 - União Metropolitana Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQODJsQXd6VGZ6NEhkeWp5ZVZIeHlfWWpnU2NVdzU2MFk3ckhtUGV5ZU1nUkstcW92R3dZM3RyaDZQYUxiSVNJLWdFRnZEdi1HVDZkSUdBcXBWTlFjVEZiX2hnLXJ1azlXdmI4dEZoVVRVR3FIeUhIb1NKVEdyZUlBMnZhbEY0MkNsLXMtVkVFUXhvOUdTSkRiUk84S3FyTzBDQXBFRTVvYlRzdw?oc=5",
+      "fonte": "União Metropolitana Curitiba",
+      "publicado_em": "2026-12-14T11:02:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Engavetamento entre 5 veículos causa lentidão na Anhanguera - ACidade ON",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSXdKNEdYc0tGV2h4T2NuT2thZ0laM1BIV2F1N3F3ekFzQVdfUlAzR3RNSzNDaXVFSl9jaUNZODA0UVl5dTdaRjB0c290NGk5Vkk1dWxUVXBxMTN1NHF1SzQyWkg1YV9xcHh6WVlhdVU4M3hQWmJUcEc1cnVDRFI3emJKTmJKZXBLQi1wb3FndTdYb1dYOW9IYjl1TnhuZlB1REVvcFdLcVBEVUFyWFp4bEVoc9IBuAFBVV95cUxOWGVEWEtJamhTaHp1N1Qzb2k5TnhMU0JoM1RKaHZlTnJCd1lzWXhYbDZBUzRVTnFRMER1OGU5dmNQcXNQMFFNdXRvazFaaThpb3V0NFpFMzlVR1BaZU9mbHJTNG1kbExEWkt2NUd0WjZDVm45Ym9YWkRwbU4xTXRBemxjOXl0eDFkTTVXOHJ1NEhqZXk2emRDTi14aDkxVW10eGIxVWVFMlladVIwSGlROHY3M01EWng2?oc=5",
+      "fonte": "ACidade ON",
+      "publicado_em": "2026-12-14T11:00:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
+      "titulo": "Acidente na Dutra deixa motociclista gravemente ferido em Arujá - Correio do Povo Penedo",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFJ4anY2anc3SnpndFExaUJhbEVLVUx0YWlidGN0dkdBM1dqQ25jelZDSE9pSkV1LWVZZW5ETjF2bnBhSGtzeGtmRl9YdG5ELVhMYjBMcG1jT1FBY1c2X1lMTGpmOTVzQmRXSEtSV1pJQm9NOUNOT0xKU0xuRWlRdVQyUEFLRmxQaXZvakNRNGl4YzRRMU0zSmdmNV91RlFJeG5FbXVSMTY5allCOTRsalVNb3I?oc=5",
+      "fonte": "Correio do Povo Penedo",
+      "publicado_em": "2026-12-14T10:55:03-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Acidente entre carro e carreta deixa uma pessoa morta na BR-381, em MG - Por Dentro de Minas",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQXzh2ZHZhM3VjRWx6bndzUEdtRXBnREd3aHI0YXdkc2pqd2hLYjhZbkdUbWpWNGUxRGNCWVJIOExjdmktbkItYkNhR2VYV0VsNDZldDF4dUN0dm9PME1HZUJudExzMXBGdDAyWm5LVWY0eUpGaVhCVnoxS1NvRWNmdzZmVzVhTXZFMGxid0NHY3JQTXg3N3I5TnlCV3J3Zmk5SXB0a1ZabVpQQi1wcE00YWdodjNzVDJZRjA2NjFnRFBqOC1j?oc=5",
@@ -107,17 +162,6 @@
       ]
     },
     {
-      "titulo": "Casal de 26 anos morre em colisão entre moto e caminhonete na BR-153, em Uruaçu - JORNAL DO VALE",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZTN2Q1h4SWluaks5TVdQMXVINXVwUGZBS3lqQ1c3cFhPV180czNvYUpOZERqTjFPQkwyMkJ0ZlZQUjR5clZJemJfV0p6NWp3LTJRYkpuLXRqNWxnNERCbjViY0hYU2RVTm1wOFNta2RLMGlLUE9KQ2ZLczBncEQ0SnU2U0pJaFc1a3VjbUg3SUhBSlhpcGRKWkp1a0RvbnNoZjF4TGJPUQ?oc=5",
-      "fonte": "JORNAL DO VALE",
-      "publicado_em": "2026-12-14T10:02:58-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Batida entre carro e carreta deixa um morto e interdita a BR-381 em São Gonçalo do Rio Abaixo - Rádio Itatiaia",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa2p2WlVmSldzejV3TEF4SGk3LWU3UWJxT0FpQzJtME9vQVJ1RHAtclBxZW9qcXBwbXg2ZlExU3JRQTBsQnR4eGE0bmRKWUJDVjQ5djg2WE1HZ0FaNEUwRGxQcUhzSzZEb2picTd2UFdUTVl4Qk9yNEliUmpmU2dIZlhfN0NqSFpXZWVyaERFbkE0dy1zWGl0Wl9haXpYNzlhc1RnaExLQkVHU2dVbW1PLWFWb1pua2luS193T01HbEFUN005c0d6SjVlNHkxZWlvSThabk9oNA?oc=5",
       "fonte": "Rádio Itatiaia",
@@ -184,6 +228,17 @@
       ]
     },
     {
+      "titulo": "Motociclista morre após bater contra caminhão estacionado em Nova Bandeirantes - notícia infoco",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONm1IbkNzZklqdVNNaFc4b1BwVE9yVzJSX3FWVVZVNzdTT01wcEZPcEdPRThLd1dyQ1U0NXlIZVhpT1ZTM3JBS1d4a0Vad3haaHdGN2RGUzMtMVBxLVBiRGZUVG9KOVI1ZUY0NEE3YlpVNDdnOWdPY0lHYlF6ZzZtanBrSklrejJnYWljSjVoUUxpOFhOWXBoai1uajRkZ0VTcU5La0psNGg5OTNzYm1WUUNLTkZyQzZyYzVnaEJMRUJLeE0?oc=5",
+      "fonte": "notícia infoco",
+      "publicado_em": "2026-12-14T09:25:31-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
       "titulo": "Carreta carregada com agrotóxicos tomba na BR-376 - Nova Era News",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQckFjQ19VdnhDNmJwX2N2NkpTdnM4QVMtYjA5WW10WEs1bjAtbUs0X2hYdlViX0ZyY1EtWkRRR1N3ZlNXMFhJNlB5TTNkN09LZi1qNDB6N2dxYktwZTFud2xnYXVvT3Z3OXVGY0Y1MDEwZ1pDTXd5Q0p6VF9HbmFwcXM5cw?oc=5",
       "fonte": "Nova Era News",
@@ -225,17 +280,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Casal de 26 anos morre em acidente entre moto e caminhonete na BR-153 - Mídia Bahia",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iVi1OUGJ5U0hRSy01S2JmckhyQ05iNXhfWGJxcExTeEs4eHhjMEsxMVNEbndCeV9nY3pidW1HYzBnd3BUcXpfcjZvS0dBZEFwLVdhZEs3UkRWdXF6UGY4MF9XeHIxMWc5MEJvbVNPcGdpajJKVXRJUF83QQ?oc=5",
-      "fonte": "Mídia Bahia",
-      "publicado_em": "2026-12-14T08:49:17-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -316,10 +360,10 @@
       ]
     },
     {
-      "titulo": "Policial da PRF morre após ser atropelado por motociclista na BR-277 em Paranaguá - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2l0RzlqQ2ZHX3ZtdXFPblBMWGdJaVRSa1BFU2tRMTVtSjhWbDhFcUVndmU0T241eTRDell6ZHVnalhiOEFiVHlPZUQ0NjBaa1ZpS1lJc3FCNGJvb2xDQk1fU0pfWDVtTXRXYV9OQkRXcTVxWkxMbXg0djNqQUtHb181bmRJOVFjVkVnN253MWVnS003UjBGTFBGZnhfVk1zWHRYN21qY0tUb3hNeXVqMFhwNzZsQTVM0gHAAUFVX3lxTFBvRG5mQ3hFMmp5UHMzSFg0ZzRuUURUbEZIa0xOMU1HMHExVW5Lbk1YaU1jdXBwWFVGdVl0WENFcEQzd2YtTE1xU2kxV085NnItbWd0THNUQzByVXZRZVRmVWRCZHZoeWFYbi04X0Zyb2xVTG5JWUQ4Z3ctYk1Jd2sxaEItdmNELVZpWkhjRUpvRFZ0R21YZzRBZGpEWF9mcWZNb0tlNEdOODhfb3FZNkw5aC1CZndKNnUtV2o2TDlDOQ?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-14T07:26:26-03:00",
+      "titulo": "Morre policial rodoviário federal atropelado durante fiscalização na BR-277, no Paraná - CRN1.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRDR6VDl2THhzV0FrNVIzOGhJWmp5ZFRBeGYzYTcxX2FGZlUwSi1UQlZPcjhYM2RISFpUNTZYWm5hRFdXc2ltVEZkNDhHVG1GSXhzS0FiZElnelZTWW9tNEg0Rk1GQWVXNVFVaDJIMW9WRUtNczNMY0oyRDI1Y3dqSlQxM2RrVlVuaHloUG44eVJYZWFqWC1NTEdRbG9kNFRpQjJLQVFScDdaVTF2eWcyT0VEbw?oc=5",
+      "fonte": "CRN1.com",
+      "publicado_em": "2026-12-14T07:19:52-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -448,21 +492,10 @@
       ]
     },
     {
-      "titulo": "Jovem morre após acidente entre carro e motocicleta na BR-153, no sul do Tocantins - Surgiu",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWRULUxxT0YwaDdsNDF6bjN3cmhQOG1jWXlQN21sTmxvZW9hRXBFUnQzVTEtcU9aaFNvUy1VRjdRbWVZeThTU2tJMUlNNWdLTTBTaGd3NDNLVzJLRlR0VDY4Q0NxUV9aT1g3dmpzZDZnOEg3c2ZPMHAwc3hQUkQxRWVVOVNCejJtcjVtY2xPQUdpYldZc0dnNXh4Vm5MWVdhQ3c4UHhGVXBjb0p5VlJOOU9pTEM4QQ?oc=5",
-      "fonte": "Surgiu",
-      "publicado_em": "2026-12-13T19:12:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Vai pegar a BR-277 de madrugada? Trecho terá bloqueio total nesta segunda - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWi13Yk81R09nTnNNM2ZJT1JVN1NNM2l4V25WUy1UVFB4NUdpQklUenZ2ZjFQcHhzMWt2TWFXZGFfSS1Hc1pkaFFUeUZvM1VNb19PWXZpMHYyZ3pfbVVkWUxNVXdiRDNTX0w2ZFE5U0kwaGZQa3lTT2JoRFlpajBoMWtpYW5GSl9LN3FQMXFIbEsxaHNxNGRiSWNkeDc2WXhmVzU4YjJicTFLQVBRa2YxWURB0gGyAUFVX3lxTE9aLXdiTzVHT2dOc00zZklPUlU3U00zaXhXblZTLVRUUHg1R2lCSVR6dnZmMVBweHMxa3ZNYVdkYV9JLUdzWmRoUVR5Rm8zVU1vX09ZdmkwdjJnel9tVWRZTE1Vd2JEM1NfTDZkUTlTSTBoZlBreVNPYmhEWWlqMGgxa2lhbkZKX0s3cVAxcUhsSzFoc3E0ZGJJY2R4NzZZeGZXNThiMmJxMUtBUFFrZjFZREE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUZTRE04QTdqYWpPNW9EcVA3YWZWQmYzVGhqT1VEZmZ0X1RCcWV5RVE0T256ZmF6X3lFX2EzbnJKYmlRQ0dPXzFpdURpQWtncG5EMEpFTVJxeE43RnpEOTFreVR0NXEyel9INzVXMXVXRXc3TE4zYXZJbnowVURCY0NETm56TFppRldBNTdmUHBMcmg3WjZzdHBVYzI4bEg5X3p0Zm5YQnZkbXJ50gGyAUFVX3lxTE9aLXdiTzVHT2dOc00zZklPUlU3U00zaXhXblZTLVRUUHg1R2lCSVR6dnZmMVBweHMxa3ZNYVdkYV9JLUdzWmRoUVR5Rm8zVU1vX09ZdmkwdjJnel9tVWRZTE1Vd2JEM1NfTDZkUTlTSTBoZlBreVNPYmhEWWlqMGgxa2lhbkZKX0s3cVAxcUhsSzFoc3E0ZGJJY2R4NzZZeGZXNThiMmJxMUtBUFFrZjFZREE?oc=5",
       "fonte": "Banda B",
-      "publicado_em": "2026-12-13T19:02:56-03:00",
+      "publicado_em": "2026-12-13T19:02:00-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -569,17 +602,6 @@
       ]
     },
     {
-      "titulo": "Ônibus de excursão que levava crianças tomba na Dutra, no Rio; acidente deixa um morto - BOL",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUHJRWW9DVE1iRDJNcVhLSmRsUUpxMmFodzI5ampYbThzdHNST1NCU2lac2lGRHhjcFVEYTNOWTBqZjhaUTZ4LTNld3NiUmpkY29TYXd3Z2RFT1ZmNHI3RXp0Vzc0T1owUmc3V1JlN0RsWkNrcjVERUxITWloZllsNzFVMXFrUzR4SHZDNWJTLTJtVmFFcXZ1NWt0RHpzT05zR19QRVQ0WDA5cy15SkJMVWswT1c4czRjX3dKZFBDYmRxT0ZtdEgzdm1oeXVOZjJFRzQ5RUFn0gHWAUFVX3lxTE9QclFZb0NUTWJEMk1xWEtKZGxRSnEyYWh3MjlqalhtOHN0c1JPU0JTaVpzaUZEeGNwVURhM05ZMGpmOFpRNngtM2V3c2JSamRjb1Nhd3dnZEVPVmY0cjdFenRXNzRPWjBSZzdXUmU3RGxaQ2tyNURFTEhNaWhmWWw3MVUxcWtTNHhIdkM1YlMtMm1WYUVxdnU1a3REenNPTnNHX1BFVDRYMDlzLXlKQkxVazBPVzhzNGNfd0pkUENiZHFPRm10SDN2bWh5dU5mMkVHNDlFQWc?oc=5",
-      "fonte": "BOL",
-      "publicado_em": "2026-12-13T14:08:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Carreta carregada de peixe tomba na Fernão Dias, em Carmo da Cachoeira; pista é liberada após interdição - G1",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb3N0VjQ3RTV6dHI4YjJUMG9zSHg1S1M1RUdicU95NHE0bXJ3Ukc3bXIxRTJhdDd1WkNnS3Q1X1Y4RWFxMG5oLXFiaHFFWFZ2NkZFT05Qd0pwcFBvYkN6dUNaMnd1Qm1wYW4yS0ZKWEFpcnZ6TDJkUVZZaVpON05YNjVEUzBzWm9UR1p0bFhhT1ZBTjJXMGVjbHdVa2czVDFrZkRCQ1J6TlVTQWUteTYycWxTLXpTV1NOdDV2bm5VTjJabjI5OElmRVB6cUszNFHSAd4BQVVfeXFMT1l1NDI0b09HV3dfLXZGN3I0YXdkbndIVDN6ZGhkN01LYU5iQU1jNkpQMHBFNkVQMXY1dHl2R0tXaGFnSFNuQWxDWjZzMTYzSEJ5OXcwMlRhVFRPNExhR2hLbmtkZ3BwNExLdFJEU0x5YXlBdEZPVnlJTEdwNVM2eVVHaGNKWHNia1RVUlBYTEFYRWMyRndHblo5VS1BZzItZ1dwcHNJVmFGTTJIMEw5dlRKTDBNcVNPOE1wX3BKczVaVGVfa2tfZ2hIb3JOUTducEZwb3NlZXVSa0x1S0x3?oc=5",
       "fonte": "G1",
@@ -608,6 +630,17 @@
       "publicado_em": "2026-12-13T13:04:33-03:00",
       "resumo": "",
       "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Ônibus de excursão que levava crianças tomba na Dutra, no Rio; acidente deixa um morto e 46 feridos - Estadão",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXZVcmI1azdiYlhLSjBXQTdPU2x2NW9pVlUybThWRlZDcTVVWXE0UXRQWEpEbl9FdFZpbklISExCeDRzV0kyQkhsQ1FFUDR1Yk1iY0J2dzczTlhXSTJObnN5Z0hvM1ZfS2phRnVYVm5UbGxTX0JxZGFCX2FybVJ6Ym9yUjJZS2Nmb25tWGNKOGdKaEJMNE5qbjFmaDY5WDJTdzgyT3pOQzQ2WGtNalBkQ9IBtgFBVV95cUxPdHJabmJmTHFSNGkwbkhWdU5lbmhDUV9ZZTFuNVRLUEI2ZlpsdEN3WTY1TnR1dXppa2lEM0FkNnZvLW50WGc1aXdjdEVOZ25hSEc0bGFiZTE5YTE1Yy1STmM1RUN2VFJMREs5Q1hLNlR5SzkzOER5cGk2N2lhNWc5UFFfcWdqVGdWUWl4VllTbC1VMFB3ZWFwbmJaNlVjR0RpZTZTeVNBdWRrUFpYWWFzemxNanRiUQ?oc=5",
+      "fonte": "Estadão",
+      "publicado_em": "2026-12-13T12:39:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -643,39 +676,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Acidente com ônibus na Serra das Araras deixa uma morta e 48 feridos; pista da BR-116 foi bloqueada para resgate e perícia. - Repórter Maceió",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPajFGcURMZHBHTlplQnZtR0Q0bVJKXzd3cDhhSUVoM3Z1Vk1mZDNqdmM4ZHV4M3k5RE5fQkx1YzVKSkl2M1RVR25BN0s4ZTF2ZGNiYXpMNkYtQzJ1ZklTUnk0Tmt5dmtnencxWUlITmc2YmRScVlRRFZ3WU9JX3F3a3A3ZkFqb0g1ZE9PM3Q2c0tGekZjeHVLSW1COFJybG8xNEdnVUNKNlBGM3NwLUxVSGhWc293T0QxanRtSmlrc3JJYU5hZklZNURCdnZDZVRQUTlUX1dXN2hxcjc3NVZKQUl4Z1hxeTQ?oc=5",
-      "fonte": "Repórter Maceió",
-      "publicado_em": "2026-12-13T11:25:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motociclista perde a vida após colidir em guard-rail na Rodovia Anhanguera em Valinhos - Comando Notícia",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOUtlS1REVUR0SHNnNGN3LVpLTkpDTnNmRFNfUEJBX1RKSkRwSndVV2pwZkdHUXFqb3l3aTFxSE1pN0EyN0lzSkhsSTNBSHdqWU5XLVlaM2VzekZxOVZybnpTTmxmbzdtLXZXUDVwdUlRUzNwUk1UTHNhTWVJdVhIVk1EVHJNUlBtamFSdlczWXpzN3hGTVJORDUzdWJVSWpQLU8xVk04c2JCc0NzTEl3R1JOeWUxWnZZ?oc=5",
-      "fonte": "Comando Notícia",
-      "publicado_em": "2026-12-13T11:24:44-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Pneu estoura, ônibus derruba poste de Wi-Fi e causa acidente com moto na rodovia Anhanguera - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ19Velh3TURSdzBNdDYzNTJnTXpfdmlDT2JSQzBBY3lQdjVDcDdIcHZXLXdVdXo4QXNIbHFydTBJOHRpOHFPZDFkdVJlZ1ZYOGFUdEk5X0dCTlRIMko2aFdfWVJ4eXVrcnNDNXN5WWRHbnBmdHE5VW1LdGxjYnNETXZjeDJadVU0N0Z3ZjVBeHpNSUxkNkVNOWczQmZVNDJtaEx1eA?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-13T11:01:17-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-330"
       ]
     }
   ]
