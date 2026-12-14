@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-14T06:59:50.417213-03:00",
+  "atualizado_em": "2026-12-14T07:49:37.693587-03:00",
   "estatisticas": {
-    "critico": 14,
-    "alto": 18,
-    "medio": 7,
-    "baixo": 11
+    "critico": 13,
+    "alto": 17,
+    "medio": 8,
+    "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Morre Anderson Kremer, policial atropelado por motociclista na BR-277, em Paranaguá - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeFVZazBuRDRTWnRWZ3BEYjBDaTN4SEg2c0JGTHpPOTZiUTZ1NGtJMUlTWHFtbFkzVmR1TWlaTTZfMjdFRExsRkNtVlNUSFNWOXNxQXRJNGViN3liZkVaMmJVOWo3bDRFUjdveG9ibHJ0VUlSWVZud1hQZlJnbjBiR2FGMHhmVEh3OU9zVC0tZTNPdnJ3NnZVa1UxWGRzX0t1QS13WjBHSzVGQktHdnRQSUxqZ3dsam03amc?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-14T07:33:22-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Nova 381 avança com obras de pavimento, drenagem e sinalização na BR-381 - As Notícias Online",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQanEtV3d5RmNJTjJ6X1pEZnpGaTRlcHJaNFUtRjlTU1J4TzlwemQ4ZUtYMHNDWGw4aV9sUFhkdm1ZN0UyUS1JMU9BdFJILVlNaEdFX2FGR250Vm5SOUQwYzU5RXNoSGFKbmtMcWZwM0pyd0dkeWxTSXRMYnRIUk5wajluRzJBRkV4bDQyWmdXQnI4QVR3TnpoTnJGejkyTVViOHFvMXhYQzRtTkJHT3IzRmpuWVMzdw?oc=5",
+      "fonte": "As Notícias Online",
+      "publicado_em": "2026-12-14T07:29:20-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "PRF manifesta repúdio após policial rodoviário ser atropelado durante fiscalização na BR-277, em Paranaguá - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWUZFOUtXTXlpZDk5b2g4NmhIRHFtV294b2NNeDNwYXVrWFY4aU14OHN0aVEzNG95S0tjWnQyVkIyUWlkd0VDeXF1WjR2M2ZqeVM4MW4zd2hNOXBiTDhta01ObG41RGQyUlFBVFdRMlVIb1JoTTV3VkVYZjNCY2F0aHhjdTc2amZGSXlCdGdiekVYUWZQNDlpXzZMMHJlVlBrczNQYktmQUxoZGFyRWQ0OWd2OXVpNnFzYXBYRDk0d3REcDBXVzNya19NY3V4a1ZVaWVxbWNIZUZTZnEzM2tVODlB?oc=5",
@@ -152,9 +174,9 @@
     },
     {
       "titulo": "Vai pegar a BR-277 de madrugada? Trecho terá bloqueio total nesta segunda - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUZTRE04QTdqYWpPNW9EcVA3YWZWQmYzVGhqT1VEZmZ0X1RCcWV5RVE0T256ZmF6X3lFX2EzbnJKYmlRQ0dPXzFpdURpQWtncG5EMEpFTVJxeE43RnpEOTFreVR0NXEyel9INzVXMXVXRXc3TE4zYXZJbnowVURCY0NETm56TFppRldBNTdmUHBMcmg3WjZzdHBVYzI4bEg5X3p0Zm5YQnZkbXJ50gGyAUFVX3lxTE9aLXdiTzVHT2dOc00zZklPUlU3U00zaXhXblZTLVRUUHg1R2lCSVR6dnZmMVBweHMxa3ZNYVdkYV9JLUdzWmRoUVR5Rm8zVU1vX09ZdmkwdjJnel9tVWRZTE1Vd2JEM1NfTDZkUTlTSTBoZlBreVNPYmhEWWlqMGgxa2lhbkZKX0s3cVAxcUhsSzFoc3E0ZGJJY2R4NzZZeGZXNThiMmJxMUtBUFFrZjFZREE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWi13Yk81R09nTnNNM2ZJT1JVN1NNM2l4V25WUy1UVFB4NUdpQklUenZ2ZjFQcHhzMWt2TWFXZGFfSS1Hc1pkaFFUeUZvM1VNb19PWXZpMHYyZ3pfbVVkWUxNVXdiRDNTX0w2ZFE5U0kwaGZQa3lTT2JoRFlpajBoMWtpYW5GSl9LN3FQMXFIbEsxaHNxNGRiSWNkeDc2WXhmVzU4YjJicTFLQVBRa2YxWURB0gGyAUFVX3lxTE9aLXdiTzVHT2dOc00zZklPUlU3U00zaXhXblZTLVRUUHg1R2lCSVR6dnZmMVBweHMxa3ZNYVdkYV9JLUdzWmRoUVR5Rm8zVU1vX09ZdmkwdjJnel9tVWRZTE1Vd2JEM1NfTDZkUTlTSTBoZlBreVNPYmhEWWlqMGgxa2lhbkZKX0s3cVAxcUhsSzFoc3E0ZGJJY2R4NzZZeGZXNThiMmJxMUtBUFFrZjFZREE?oc=5",
       "fonte": "Banda B",
-      "publicado_em": "2026-12-13T19:02:00-03:00",
+      "publicado_em": "2026-12-13T19:02:56-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -181,6 +203,28 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "PRF é atropelado durante abordagem na Br-277, em Paranaguá - Band",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcDJVVmlqRlU2amhYYjVUN1FvZF9uUnBMenlLSnVsWENnT3FUMFFHWFFya2lCUjlDZnQya2FjSDFqeTN6bUxDSlczSEZCUG9ZeUotdnFBSTY2bEEzWHhUME0wY2lkSTNVT3huZlpQYjVybVhaNTdTZ1pEVmtLeFVJUngxbVo5bTNXeEpyUWtwU01PSWQ3N05HbQ?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-13T18:03:53-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre após colidir contra caminhão estacionado em Nova Bandeirantes - Web Rádio Terra",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0RQVTFwQkRldTJlUE9RWURTRE1ubjRZWko4bzBTa0tQMlhmcnh6dThBWnZ1bmxjXzNQLW5FMXNoVUo5M2VZNzNXMXVFVjlxZmhMR1QtYWo3dEduZjVHazR5dC1EUTZJU0g4RnhUSVg1eHJ0WllaRmd6RjFOOVk3SUFfb1htUzFGZ0VVcnhXOVVFQ0lYeFdNRW5aeW5HNHR4NEQyQi13Z203Q2ZvdVFRQ25hSUw?oc=5",
+      "fonte": "Web Rádio Terra",
+      "publicado_em": "2026-12-13T17:16:18-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
@@ -247,17 +291,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Ponte São Raimundo, de cerca de 477 m, será inaugurada terça na BR-116 em pacote de obras de R$ 309 milhões - CPG Click Petróleo e Gás",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdnBJcV96cGRWTjU1SFVxYU5BbjlQWmR1QXRHUDRyQjIyNnNSTjF3Q1lBVjkzUzVQZlNEaFlKNmVFZmRlc0ZNeGJPYlcxaUJ6a05lRjdGQndvUWpHa05RU1RTemJYY1VOOGlKbHN0RXh0cmVwOVBMUmpVay1IRU1jQ3ZjaEhSR1FuNWg1S3dCaWlmNGFNSkJWQmZDVktkbzJrSzB3a2d4eVM2dW43Q3lqc0tfYXE2NmNrdE40Zm1PQm56S3Q3VXdfdlRvZVc5YjlMTmJOQWwzNlJfM3Uz?oc=5",
-      "fonte": "CPG Click Petróleo e Gás",
-      "publicado_em": "2026-12-13T14:21:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -522,39 +555,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre após colidir contra caminhão estacionado em Nova Bandeirantes - Notícia Exata",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVhrNHZLcUVzbVE3QzFpdDZoZTdnSFpfTkpGdjR4d0V0MzBMSjlGV2REaWx3S3p6TzIzQnVsMjBydElIVnN3SC1mclpfR2tQUEg4ZUkyQ2prMzV4UkoxXzhuYzFqZHhrcVE0bDlZbHNuR0xFTFYwcVk5OS1fOGI3NklmVUczMHl6R2M0SlowakNSd0kxZUpSbUlfMnZtUmdpeDFGdlptUmlaMHU3dUZCallIOHZzTEdO?oc=5",
-      "fonte": "Notícia Exata",
-      "publicado_em": "2026-12-13T07:23:52-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
-      "titulo": "Brigada Comunitária combate incêndio em trator em propriedade rural na BR-369 - Jandaia Online",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUJpRjJiaWJuOHc1VHpqVTV5dm5PeV9hRmFnZndhQjVwZ002RndBcE9jNEg5blRnVG5aNVFKeUVnSnM3WUpMQjdENWVLd2I4U2owYk13X3A3RVBQRThPcFJGVER5QTlta1plM2wtUUtuOUlJdjFxcGt3S21MNDlaVEg1T2dEeFVEeHFndEZCOTRmWl9aSWdkNnRwZTY1SGJlOGlHNU4xUU1nLWs?oc=5",
-      "fonte": "Jandaia Online",
-      "publicado_em": "2026-12-13T07:21:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "Motorista morre carbonizado após bater na traseira de caminhão parado na BR-153 no Paraná - Radar BO",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3FIUFRrMW9UeEJiREdLUHllQlkwbzBIcEtnZXlMVWQ5SDVkZnRKc3ItelJyUHU2VUNKRWFrbXlMUjRVX2FQS1Q2bWgzRDVhVmY0Rkt4b1VKT2Nsd0NJWnRHYS1kVFB1VVFWYVp6ODNnNVU0OVJyY0VHQ0xsbTJhRkw2QzNCclFBTzdrOWdBbTlsRGh3N3ZMa1YxLVdHQnBjV3l4SFBQNzItdDNJSElKQVFBdw?oc=5",
-      "fonte": "Radar BO",
-      "publicado_em": "2026-12-13T07:16:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
