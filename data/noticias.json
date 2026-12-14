@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-13T22:01:41.970930-03:00",
+  "atualizado_em": "2026-12-13T22:40:18.793727-03:00",
   "estatisticas": {
-    "critico": 17,
+    "critico": 18,
     "alto": 15,
-    "medio": 5,
-    "baixo": 13
+    "medio": 7,
+    "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Guarda Municipal de Americana lamenta morte de servidor em acidente na Rodovia dos Bandeirantes - Jornal Americanense",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPem1wVkFJMnRfYWg2Z19TSVVGanVUbUJwMGdBWHhzeVlnV3lEUF9vQTZsOWt6TkUzZzczcUNZekthT0FSejRMTUt0ajVxNTNMaF95bGdLdFNwMlRpc3BRV1NBdGhURXBvMlRlYmtaODBCUXc3U0xXTUp5SXpNbjVwU1gzZUo2X1NtV1o1Rjh6YWpLSE5TcUhJbmx4YWRVUTlPRU1weUhPeml0WWpFdXU3M2NndkFVMGxDQnVLS01BNG5hRjg2dmE1R1RDSXZaLUVuaEQxZQ?oc=5",
+      "fonte": "Jornal Americanense",
+      "publicado_em": "2026-12-13T22:34:54-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
+      "titulo": "Trecho da BR-277 terá bloqueio total na madrugada desta segunda-feira - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObG80UHVnMFpzREdpRUt6X0hBZ0hwbU9LQnJTc1N4QU5lUk1EVHBoNWhXZTlkUmhrOXdtSWVTQjEyd3luektzaWI2SmFjWFdNSXc4Vnk0OW1kcTZrYUdRbTNiZ202UW1oOWc1S0dQcWgwVGRIbFFwN21uZU5wTzYwdkVNcklMdHFvS3Jta1dJamNjbXM3S2pFcUQ0eEVLOWpQUDBWV001OWzSAbABQVVfeXFMTkxxOHRxd0R6cXBqMW8xUEcxSEdvUTZyM05KRFZIMUd2bFJBcDFEV3E0TnVzejNKTklGRXZwcWhMRnlfV2d3di0yeGZoNUJMeXBRSVVjNE9OQWh1SWFnaGktOEp6MjF5dUZZMlllUHNVVy11bEljWGdCZGd3WS03VGZxOXJ4cDRHSnpKR3hRb0lSZDFCM2FCXzR2NkJFcldxZi1jSWhhZUt3dFY0b1ctZjc?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-13T21:38:57-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "A manhã deste domingo (13) deve ser de muita atenção para os motoristas que passam pela BR-116, em Canoas. Um simulado de acidente de grande proporção bloqueia a pista no sentido interior-capital desde às 9 horas. O trânsito deve ser liberado apen - Instagram",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10X0UybkthMDdQQUFnajFxYW1FT2wzSExKU1J0V2FlOWwzTmNZTE8zNFlTcFhBcHpwRklRbmY2UTJTNlRBS0J0WDAzcU5zbU5lQ3VQNEhB?oc=5",
@@ -206,23 +228,23 @@
       ]
     },
     {
-      "titulo": "Vídeo: carro bate no meio-fio e duas pessoas ficam feridas no bairro Bandeirantes, em Sete Lagoas - Tecle Mídia",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRE9ZMkRhNEpocHpjeHhTM3NhX1NYaWhjaVZuV2JTNWhNSzN2eWFyS2ZfWVhDNnhnSjBDSGw1U05TRHAxcU4zNy1udHZqMVFqSHNXYm9wVWd4X2NSR0trV1l5MmxscHZ2UFNpeWFSQnJOR2xLRnJINWxyZkJ1My12YUV3UmZWNmhRRnhydTBqd2RGQjYtVU9ja005OFpzSGFSbE1POUJ3YTdEX3d0ZzNqYUNBNWctT2JieHhleTlLbC1wYVlWREg3SWpR?oc=5",
-      "fonte": "Tecle Mídia",
-      "publicado_em": "2026-12-13T14:20:06-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
       "titulo": "Carreta carregada de peixe tomba na Fernão Dias, em Carmo da Cachoeira; pista é liberada após interdição - G1",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb3N0VjQ3RTV6dHI4YjJUMG9zSHg1S1M1RUdicU95NHE0bXJ3Ukc3bXIxRTJhdDd1WkNnS3Q1X1Y4RWFxMG5oLXFiaHFFWFZ2NkZFT05Qd0pwcFBvYkN6dUNaMnd1Qm1wYW4yS0ZKWEFpcnZ6TDJkUVZZaVpON05YNjVEUzBzWm9UR1p0bFhhT1ZBTjJXMGVjbHdVa2czVDFrZkRCQ1J6TlVTQWUteTYycWxTLXpTV1NOdDV2bm5VTjJabjI5OElmRVB6cUszNFHSAd4BQVVfeXFMT1l1NDI0b09HV3dfLXZGN3I0YXdkbndIVDN6ZGhkN01LYU5iQU1jNkpQMHBFNkVQMXY1dHl2R0tXaGFnSFNuQWxDWjZzMTYzSEJ5OXcwMlRhVFRPNExhR2hLbmtkZ3BwNExLdFJEU0x5YXlBdEZPVnlJTEdwNVM2eVVHaGNKWHNia1RVUlBYTEFYRWMyRndHblo5VS1BZzItZ1dwcHNJVmFGTTJIMEw5dlRKTDBNcVNPOE1wX3BKczVaVGVfa2tfZ2hIb3JOUTducEZwb3NlZXVSa0x1S0x3?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-13T14:02:47-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "PRF apreende 13 quilos de drogas em carro de aplicativo na BR-381, em Igarapé - Real Publicação",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLWNFel9BMXptWDdGa2FtMGduZnY1Q0IteWloZTZ6VlZMTEl5eHl0bTlOMDhzS05aX3VmWWh5RXB6RnBoaUp4ejRQcWxFLXNIelNZYmdnaXNOUjhBWkg2cHRoVHB5WFBmc1dtNEY2dHNSOE9LOVZOVUNvdDZFcTRVYjg3WWlwakszQk0yTUVTN191LTdD?oc=5",
+      "fonte": "Real Publicação",
+      "publicado_em": "2026-12-13T13:59:15-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-381"
       ]
@@ -294,17 +316,6 @@
       ]
     },
     {
-      "titulo": "Acidente com ônibus na Serra das Araras deixa uma morta e 48 feridos; pista da BR-116 foi bloqueada para resgate e perícia. - Repórter Maceió",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPajFGcURMZHBHTlplQnZtR0Q0bVJKXzd3cDhhSUVoM3Z1Vk1mZDNqdmM4ZHV4M3k5RE5fQkx1YzVKSkl2M1RVR25BN0s4ZTF2ZGNiYXpMNkYtQzJ1ZklTUnk0Tmt5dmtnencxWUlITmc2YmRScVlRRFZ3WU9JX3F3a3A3ZkFqb0g1ZE9PM3Q2c0tGekZjeHVLSW1COFJybG8xNEdnVUNKNlBGM3NwLUxVSGhWc293T0QxanRtSmlrc3JJYU5hZklZNURCdnZDZVRQUTlUX1dXN2hxcjc3NVZKQUl4Z1hxeTQ?oc=5",
-      "fonte": "Repórter Maceió",
-      "publicado_em": "2026-12-13T11:25:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Motociclista perde a vida após colidir em guard-rail na Rodovia Anhanguera em Valinhos - Comando Notícia",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOUtlS1REVUR0SHNnNGN3LVpLTkpDTnNmRFNfUEJBX1RKSkRwSndVV2pwZkdHUXFqb3l3aTFxSE1pN0EyN0lzSkhsSTNBSHdqWU5XLVlaM2VzekZxOVZybnpTTmxmbzdtLXZXUDVwdUlRUzNwUk1UTHNhTWVJdVhIVk1EVHJNUlBtamFSdlczWXpzN3hGTVJORDUzdWJVSWpQLU8xVk04c2JCc0NzTEl3R1JOeWUxWnZZ?oc=5",
       "fonte": "Comando Notícia",
@@ -316,6 +327,17 @@
       ]
     },
     {
+      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-13T11:15:49-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Pneu estoura, ônibus derruba poste de Wi-Fi e causa acidente com moto na rodovia Anhanguera - Mobilidade Sampa",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ19Velh3TURSdzBNdDYzNTJnTXpfdmlDT2JSQzBBY3lQdjVDcDdIcHZXLXdVdXo4QXNIbHFydTBJOHRpOHFPZDFkdVJlZ1ZYOGFUdEk5X0dCTlRIMko2aFdfWVJ4eXVrcnNDNXN5WWRHbnBmdHE5VW1LdGxjYnNETXZjeDJadVU0N0Z3ZjVBeHpNSUxkNkVNOWczQmZVNDJtaEx1eA?oc=5",
       "fonte": "Mobilidade Sampa",
@@ -324,17 +346,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "PRF atropelado na BR-277 permanece internado em estado gravíssimo - Band News FM Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa2xkQy1DaTlrVGVXNEI4emhZM3BuVDVzem9MeXhjZWprb0tIbVV3WXB2dUlKSldGNTdGem5kYjJiTzFCNzNCazR1RFNfTElRX3JxXzFuOHVEclFDOXA5dF9nZnNZanRGMmF6akk0RjV0Nl9iMXExUFF5YnB1U0dkc2sycjRpRTNzN2Z5S3ZNUzlScUpNNUxYQzNUcVBYQQ?oc=5",
-      "fonte": "Band News FM Curitiba",
-      "publicado_em": "2026-12-13T10:56:10-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -379,6 +390,28 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-381 terá 107 obras entre Caeté e Governador Valadares nesta semana; saiba mais - DeFato Online",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNXE1b1ktbUlKajQwenRzVUZPLXhDektkNVJXNTBFbEZfTGpwbDB3NndSaWJfS3ZTd1Bfd2Jfbm02V1VoS3BBX05nbW84WHBEc2F1c3ZFVTAyVHZPNnZyRDlvQnU0TV9pdjdJNXFjM2RpN2MwVE5rTGI3TElseEQ1VUFvX29ST3BJQ2d4Y25vazlHaTdGWVdLVGlOUzQzMF8xb0RNSndQZlp4OGxhbXc?oc=5",
+      "fonte": "DeFato Online",
+      "publicado_em": "2026-12-13T10:02:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Queda de árvore bloqueia os dois sentidos da BR-381 em Sabará - BH 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHdJbXdxQkRJcWU5dTBFUFoxSnhlb2tWR29MYTkzRWlyVENkVGd0cmhxSjRhek9PbzRkY1JoekdwVmpfV2lmcklZdnVRZUpUeWJIeFl3S2xEa05aR3pPRC1yVXJZRXVWdzdjZ0pLT25wLUVxYkJYM2RQMDZrMVBLalhTQ3dJek5FTnIzRUZEaEkwMExfV09Jb1JKdG15SEFuUGc?oc=5",
+      "fonte": "BH 24 Horas",
+      "publicado_em": "2026-12-13T09:40:20-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -485,17 +518,6 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBROHJMQnhUaVJYR3NfUVV6YTQ0SFFNY041TFR4ZWd6clpocXBBaUZNRV9wREotTXR6eTZGcE5ZeWV3WGJJYUtHUWY3NDhkMVJ6ZEFPY1Z2bk9POVNBendhRmU1T1dJUUJpMFhnYWVUTHk?oc=5",
       "fonte": "Folha de Curitiba",
       "publicado_em": "2026-12-13T06:46:04-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motorista de 57 anos é flagrado embriagado após fazer zigue-zague na BR-277, em Cascavel - Radar BO",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYzVXN0FQM29qX0xuNXJPdkdteS15blh2Mlllc21YQm9SV3F0TFlDVkU3UzJiZkpVaWQwSV9ocDJEV25OcjZiNGxWRnNUQ3Y2MERTQUdfTkNVWERDdm1UdThPRGdTZ25UelJlUmZUcktxOVBXN0JLYXpMaHRjdHBnMHp3QkNqZFpjV21ZTDZOUnV3UVZBdTlDQkcwNWRHdVRkbkVwVWZMV1NadTcwVU5VUw?oc=5",
-      "fonte": "Radar BO",
-      "publicado_em": "2026-12-13T06:46:00-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
