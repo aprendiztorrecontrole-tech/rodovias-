@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-15T06:02:33.216338-03:00",
+  "atualizado_em": "2026-12-15T06:06:28.263562-03:00",
   "estatisticas": {
-    "critico": 35,
-    "alto": 15,
+    "critico": 36,
+    "alto": 13,
     "medio": 9,
     "baixo": 20
   },
@@ -27,17 +27,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Trânsito ao vivo Rodovia Anhanguera, km 36 – Cajamar/SP - Destaque Regional",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQUtmeDFDWVlweFVoZHptWFQ2TW1qbG13QXpaZ3RjbURET21jQUF0Z0h0cGFvMHdEdFVfMWNJZ29wYzJRLWtPSnJ6VWIwNWh4VXo3dVF4YXJRM2VaVUlqTGM0dGVNUkVqWFlJenVpTHhScnpGTWZXYlMtUzE5bXJjWnE4TWlCXzJmNm5CeQ?oc=5",
-      "fonte": "Destaque Regional",
-      "publicado_em": "2026-12-14T22:20:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
       ]
     },
     {
@@ -184,6 +173,17 @@
       ]
     },
     {
+      "titulo": "Jovem de 21 anos de Borda da Mata morre em acidente de moto na Fernão Dias, em Camanducaia. - www.pousoalegre24horas.com.br",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaUVDV0FQbTVyQmMxRDJ4YV8yMWVoMkJJaEFxOERrRWV3M1ZhTnVNUDZiaG1GYndPalFrZjFlcWJ6NVNjVzA2RXhfQmtlTnlTZW1YT2RHdHQ5aXo5SVFQcjBkQzRfQmZHTGlEenNTX0RaTGozdkx3WUxkUlNyY2sxN1J3anhoMzU1cWhOYmhJcG9xa2FmcHdGaG5SS1REb3p2YW4yelpxdy1HbU1ubXh5ckxGcVQ0UElKdkNLS1lybHVTQXotZTRmLW5fVzgwWV9L?oc=5",
+      "fonte": "www.pousoalegre24horas.com.br",
+      "publicado_em": "2026-12-14T17:01:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Colisão entre moto e carro deixa ferido e causa fila na rodovia dos Bandeirantes - Mobilidade Sampa",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRndhejc4QklpRWxidDBNMUVwRERvdU1HS25TQVNUZENUdGdoYkJ1X2xHekpaUmJ1MUdwajhobGxXcnFsWlRCLWxEalE3dVhoSkJwUkZtUWZPamh4N2lhb0VlTDJjX2twZlRYY3N6X21QMXllcDc4c2d5U2k3ZHVHSmxpOUpNLVZXVmxHbEdDYkNEcEdRM0E?oc=5",
       "fonte": "Mobilidade Sampa",
@@ -316,17 +316,6 @@
       ]
     },
     {
-      "titulo": "Motociclista de aplicativo fica gravemente ferido em colisão na BR-153, em Rio Preto - Diário da Região",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPemJVNXFjRy1sREhBNXc3YVdIQmJRTHRBZ3BYbnh3TXI5OHdvUWpibHJ1dFJQd0t6VmZWM1gyNXZYZFJHYmZ3bmJxVkJoeUdrOEhkY1d1OGx5ZVlmVDFKOFNBUnVVVmszUTFNajdIWEhXai1aQ1BySTMxRmE5Qi1HdzV2Qi0ydF82eHkxRnVlenQ0cUhpRWhGczBMYUhLQnV5eHk0UEwzYjAyWElqUi14akx6MWx6SVQwb0FIeQ?oc=5",
-      "fonte": "Diário da Região",
-      "publicado_em": "2026-12-14T15:08:01-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Engavetamento entre cinco carros causa fila na rodovia Anhanguera em Sumaré - Mobilidade Sampa",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNanM4M0dJRTBSaU1FX0NkTW9Zc1pKOW5aWXY5aWpIeUNXTm1MU0RtaWMyMHUwOVFDWkVOS3l1NHY1X00tVlJvQ1p4cklNVGctUXktcndvc2RXTnI1SndNR0U2OTY1TTE0UjFXT1FrWmhQa1hCbkpTYUoxdUVqeVdJOFR4SlRIRERVMF9NRXdySzhyVUZLcEQw?oc=5",
       "fonte": "Mobilidade Sampa",
@@ -335,6 +324,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "EPR Iguaçu inicia construção de unidade da PRF na BR-277 em Laranjeiras do Sul - SOT",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd1ZuU0dZMFZzR1BKVnBIamowS3A5QUgwcEllSEtJMkJiQU5ha29JYWQwQVV4ZG9ncWJtTUVBbVFEOHd2WUpzSVlOSWJuMHJSYzlWS2JTX3ZRREtYSVB4dndZbkxMdjdReWNYT2xycEtXMmpIdDBhcVBHX2pVMDg0RUVScjBwc2dZcG1melE1V2F1bGJ6YWRBdFVJWWxWcXdITVg3ZEhCVzlRUmtJbzZXcg?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-14T15:02:26-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -382,8 +382,8 @@
       ]
     },
     {
-      "titulo": "Recuperação de pavimento na rodovia Fernão Dias (BR-381) altera tráfego em trechos de Minas Gerais - Motiva Rodovias",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSFVOaDkxWkI5Z0RuamFIaXdUalFXLXB2bU84QVppdlVZNXpyaW1lWUFXSjBMNjVTcjNTTnh2X01fc0I1RnBJcWhmaGI2R2hCSTg1NlplSkF1V1Q4dUZucnBtbUc2MXJyX0ZUUTE1RFgwUTFVa1RtaTdoYkVVOGZMVnRqbS0wNndwd3pVVTVTSC1ZUGh3RVpJRl80QVBwRkpfeWxab19MSGUwTlRLM044YS1Relk3d3ZUV0Nz?oc=5",
+      "titulo": "Recuperação de pavimento na rodovia Fernão Dias (BR-381) altera tráfego em trechos do Estado de São Paulo - Motiva Rodovias",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSlYtRGF2aGVxQmZJbTN6OF9JVEdISDhZVzM5MHAxajVGX08yWkhLc0QyUVhTcUFwdmhqeWx3UzVfMFFkRmpNbFFSdnM0YUZITTNDZmZ1X3RmbjA0QXhLWDk0RVV1V3BIMm9Mb2FJWjJkLUh2UVJaU1ltcGE4WHhYdnM2dnBsaG1DUXJGRGFqMm16MmN5RHp1T2daVUlUODhMRjJRdjRIQTJHX2VvX1lYZTRpcUhzaHJYbGlhMA?oc=5",
       "fonte": "Motiva Rodovias",
       "publicado_em": "2026-12-14T13:36:05-03:00",
       "resumo": "",
@@ -423,17 +423,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Mulher morre em acidente envolvendo moto e caminhão na Fernão Dias em Camanducaia-MG. - Rádio Difusora Ouro Fino",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2V3VlN2ZTFaVEd0cG8zNThGUVJ2MmEzVUY0bDNjc19lRGUxNnRoSFN6Sll4eVZ3YjRHdXU0OUNEM3JPMEZPZnJmT25rWFd5V01SNnVTanVDSTB0T3NfbEdoejlnNkd1TnZyamJkYU41RENENWFXUXF5azFKM3FVYnRyay11clIxSlFMY2YwclNHc0lab1VIZEtBSWNDQVlTOVVOTGpXa2RkVDBzSHo5YkZTcjh0MjdkNGJuN3JpaW8xV0U0NG5TeG5n?oc=5",
-      "fonte": "Rádio Difusora Ouro Fino",
-      "publicado_em": "2026-12-14T12:28:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -544,6 +533,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Motociclista de 21 anos morre durante colisão lateral com carreta na Fernão Dias - Portal da Cidade - Pouso Alegre / MG",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDAzd3drQ09uRkFKTkVpZllEU25DeUt2Z2hPM2tEU3daYzduUlMtMHVwQVgtMElBYzM1U2E1YVVtbnRmLXJZdU56TENxaWpZbXc2dlRGbDNSN0JtSUtxR3lNaGxVWnk3RVNBbFFvV0kya1FlOThxZDRzaC1XMEhKTGNQQjZEb2FKSEVHN1MyLUxuZEZYZEpZeHcxMmF3WnA4SWlVYUNMR19wTjNBUlQ4RjBvUU9UbFJMc1g1Wnh2bkhwRktqRFUxQTg0UTEzMGZrcG9GbjRoaWR2UQ?oc=5",
+      "fonte": "Portal da Cidade - Pouso Alegre / MG",
+      "publicado_em": "2026-12-14T11:14:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -800,17 +800,6 @@
       ]
     },
     {
-      "titulo": "Acidente grave na BR-153 em Uruaçu mata casal de 26 anos na madrugada - Diário Goianiense",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmpEdmlFS2wzMXNQN3BMeXAxSkQzWGx5SlE5YXpOalZpdWVtTXd5OXB4XzZ6Q1NJdEU4dkVPVG80NWJTQ2ZzRUpRZmJpY1hMemRtekcwcUJCZm8yeGFrczZvTFVZeWVSZUFURFlid2g3bXF6ZVlTc0ROOTluUFBaY25DTlA1MlhTSXl4R29WV3VQcUstMTV5SlctZW5SS0kxdV9IMnRJTnh6Y3dxa0RSbGcwaw?oc=5",
-      "fonte": "Diário Goianiense",
-      "publicado_em": "2026-12-14T08:33:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Casal morre em acidente de moto na BR-153, em Uruaçu - CBN Goiânia",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOalcxTUY1RGlsV3BmT3NqZ0N0Y1BUbWpLRkU0UXVlZ3RTcUVFR0p3NFNIVnpMaGZ3aHV5eWVLX25PTi1xaXBVNERkdDVuZklaT0tQSERRWTlBcDhBcVVDTlJYWXpOaEt5b3M2aWpQWHpyZ0hVTzJ2U2Z3VU9IUV9TZC1ZampkWXdpS3dhOE14cUYxcXlVR3lEV21fYk95VU5VUUt4cmdR?oc=5",
       "fonte": "CBN Goiânia",
@@ -855,14 +844,14 @@
       ]
     },
     {
-      "titulo": "Ônibus de excursão que levava crianças tomba na Dutra no RJ; acidente deixa um morto - Midiamax",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQazlCRC1oY2pReHpXMDQtNjF1dldzTlZCWmI3YjJTNXpMNFZ4TmVtY0FUcEpNRUJ2dkJTdzdjTTdaYWhDLU95eENzQlFuMkRRX3dKOGpZMUlPZTZpSGdHRzBSVlRHc2RkcFBTMmVBRXd0Rlg3WWFGeXhrM25HT2tvX1c0QVJwaGN5TUZMX3BpUENnTzgyaUNlVzN3c2xIZDRhWUVFMjcxNA?oc=5",
-      "fonte": "Midiamax",
-      "publicado_em": "2026-12-14T07:56:00-03:00",
+      "titulo": "Morre policial rodoviário federal atropelado durante fiscalização na BR-277, no Paraná - CRN1.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRDR6VDl2THhzV0FrNVIzOGhJWmp5ZFRBeGYzYTcxX2FGZlUwSi1UQlZPcjhYM2RISFpUNTZYWm5hRFdXc2ltVEZkNDhHVG1GSXhzS0FiZElnelZTWW9tNEg0Rk1GQWVXNVFVaDJIMW9WRUtNczNMY0oyRDI1Y3dqSlQxM2RrVlVuaHloUG44eVJYZWFqWC1NTEdRbG9kNFRpQjJLQVFScDdaVTF2eWcyT0VEbw?oc=5",
+      "fonte": "CRN1.com",
+      "publicado_em": "2026-12-14T07:19:52-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
-        "BR-116"
+        "BR-277"
       ]
     },
     {
