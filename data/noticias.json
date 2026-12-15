@@ -1,23 +1,12 @@
 {
-  "atualizado_em": "2026-12-15T02:12:28.827224-03:00",
+  "atualizado_em": "2026-12-15T02:26:06.208427-03:00",
   "estatisticas": {
-    "critico": 34,
-    "alto": 16,
-    "medio": 10,
+    "critico": 33,
+    "alto": 15,
+    "medio": 9,
     "baixo": 18
   },
   "itens": [
-    {
-      "titulo": "Rodovia de MG que liga Itabira à BR-381 opera em ‘Pare e Siga’ por obras; veja trecho - O Tempo",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObnpKazhSeDZnRzBLSkR0UXdfNFIyaWREMGhpOEgtekZYTHFmVHAxX1FpWXRXSTZFMzVFYzQ5TGNzdHM1VFBMWm1CX3FDSEdFX1Jlc2ZRdnFHZHNObU54WWNWRkNndTNkMkkwdmVFcVZXbEoyU2llMzJ5OUZmYktiZ1RoM0IydktyNmZZYU1IVmxzUmM4VjZtakxOeEpUT1BIQmJyYnc1aEl2TDR0UkVRSnQyYlZGNV9seTFKUVdfN2tTc2U5UWc?oc=5",
-      "fonte": "O Tempo",
-      "publicado_em": "2026-12-14T23:26:18-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
     {
       "titulo": "Acidente na BR 101 deixa um morto e cinco feridos em Iconha - A Gazeta",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
@@ -49,6 +38,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Aparecida de Goiânia abre licitação de R$ 41,8 milhões para erguer viadutos na BR-153 - Jornal Metropolitan",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iV3Y3Z1dmYVZIVXJFbVR5MHJfaGJwUGZ1bUZiZ09yTktCZnh6MS0xaGVhOG9VbldfSzRCVHA0bGFoamsyWFhmajlNTlE4VWItcm5zYUthNHpEeFpOUGhwbGJlTW5VYVhGZVp6aGxyaUdDbFQ4NTdFblJ3?oc=5",
+      "fonte": "Jornal Metropolitan",
+      "publicado_em": "2026-12-14T21:25:35-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -93,6 +93,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Aparecida prevê gastar R$ 41,8 milhões em dois viadutos na BR-153, mas obras ainda não têm data de entrega - Mais Goiás",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMUpkMHJNLTBzWHpnZno3TzlJV1ptN0hpUm01eHUwbVphRzJtMlN0RFpDQUxmSlBRc0h4blV3cHFuOEZTU2VnMWhUQkVZNDV3bTh4ZnZybDI5am5ubkhpajA3UTIxRmg2Wmk0RExSWE9LWXhrTXFFMXlhYU9FbDZLVTE2bnBBS0VWZjR5dmJraW5PUG4wYnRsYkFvRmt5Q2dXdV95Yzhlb3RwY1NsVjdwN3FWQXY1VnpXSjFPSTFER2laVFJNN0xQdGN3TVZxZ1pWUUV4WTdJQlRRMUhMZFVDaE95alh1SWROTk9sN0V4QmhFUzN5?oc=5",
+      "fonte": "Mais Goiás",
+      "publicado_em": "2026-12-14T19:59:54-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -170,6 +181,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Jovem de 21 anos de Borda da Mata morre em acidente de moto na Fernão Dias, em Camanducaia. - www.pousoalegre24horas.com.br",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaUVDV0FQbTVyQmMxRDJ4YV8yMWVoMkJJaEFxOERrRWV3M1ZhTnVNUDZiaG1GYndPalFrZjFlcWJ6NVNjVzA2RXhfQmtlTnlTZW1YT2RHdHQ5aXo5SVFQcjBkQzRfQmZHTGlEenNTX0RaTGozdkx3WUxkUlNyY2sxN1J3anhoMzU1cWhOYmhJcG9xa2FmcHdGaG5SS1REb3p2YW4yelpxdy1HbU1ubXh5ckxGcVQ0UElKdkNLS1lybHVTQXotZTRmLW5fVzgwWV9L?oc=5",
+      "fonte": "www.pousoalegre24horas.com.br",
+      "publicado_em": "2026-12-14T17:01:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -294,17 +316,6 @@
       ]
     },
     {
-      "titulo": "Motociclista de aplicativo fica gravemente ferido em colisão na BR-153, em Rio Preto - Diário da Região",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPemJVNXFjRy1sREhBNXc3YVdIQmJRTHRBZ3BYbnh3TXI5OHdvUWpibHJ1dFJQd0t6VmZWM1gyNXZYZFJHYmZ3bmJxVkJoeUdrOEhkY1d1OGx5ZVlmVDFKOFNBUnVVVmszUTFNajdIWEhXai1aQ1BySTMxRmE5Qi1HdzV2Qi0ydF82eHkxRnVlenQ0cUhpRWhGczBMYUhLQnV5eHk0UEwzYjAyWElqUi14akx6MWx6SVQwb0FIeQ?oc=5",
-      "fonte": "Diário da Região",
-      "publicado_em": "2026-12-14T15:08:01-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Engavetamento entre cinco carros causa fila na rodovia Anhanguera em Sumaré - Mobilidade Sampa",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNanM4M0dJRTBSaU1FX0NkTW9Zc1pKOW5aWXY5aWpIeUNXTm1MU0RtaWMyMHUwOVFDWkVOS3l1NHY1X00tVlJvQ1p4cklNVGctUXktcndvc2RXTnI1SndNR0U2OTY1TTE0UjFXT1FrWmhQa1hCbkpTYUoxdUVqeVdJOFR4SlRIRERVMF9NRXdySzhyVUZLcEQw?oc=5",
       "fonte": "Mobilidade Sampa",
@@ -404,17 +415,6 @@
       ]
     },
     {
-      "titulo": "Mulher morre em acidente envolvendo moto e caminhão na Fernão Dias em Camanducaia-MG. - Rádio Difusora Ouro Fino",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2V3VlN2ZTFaVEd0cG8zNThGUVJ2MmEzVUY0bDNjc19lRGUxNnRoSFN6Sll4eVZ3YjRHdXU0OUNEM3JPMEZPZnJmT25rWFd5V01SNnVTanVDSTB0T3NfbEdoejlnNkd1TnZyamJkYU41RENENWFXUXF5azFKM3FVYnRyay11clIxSlFMY2YwclNHc0lab1VIZEtBSWNDQVlTOVVOTGpXa2RkVDBzSHo5YkZTcjh0MjdkNGJuN3JpaW8xV0U0NG5TeG5n?oc=5",
-      "fonte": "Rádio Difusora Ouro Fino",
-      "publicado_em": "2026-12-14T12:28:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Servidor da Guarda Municipal de Americana morre após acidente na Rodovia dos Bandeirantes - Porto Ferreira Hoje",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbk0tSThmejUybFNDN2FuY284Z0tLZDY4RW8wMUlJNXBNaUZFbUhMWmdzM1FPMnU2VjNHSFl0S1RnRTU4cTc4SkN5ekRmUHMtdmY4blNZQnpEdC1NNXZiQ3hhZHdIMDJKQ2pQOVIwa1pGbHpzZWZrcDUxUl9MamZnU2FJNEdOcC1sLXVxaGpzb0pLeFlJT3RBTUQ0N010Z3JFZGtDbmlSelItTVVWU0JZamhLZWtMd0RSY05ITFM3dXVHYWhGZTJwaGRFNndsczhJdWE1YmQtako1T1Q5YzRJ?oc=5",
       "fonte": "Porto Ferreira Hoje",
@@ -478,17 +478,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Motorista morre após caminhão-cegonha carregado de carros tombar na BR-101 em Rio Largo - O Alagoano",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRERmY29WX0NNTHFrdmd5aGl1Q0RaMmpkQWRHekNFNktSdmlpNUdGb0tCUlRpdVAwWnRFc0FRQmR0X21hM19PRlFRSHk5VmxaUUF1MFFKTDhETTlPU0h5d0RFR2liMzBDWExuTFJCVXFnRjVzXzIyV01Ia0EtZ0s2cmp0WjlsY1MtcDZpUk41THpJWUhkanVVb2xTMWNYdUJyOTk5aFZ4UkJCNm9iVEZYSHZac0ozSndra0kxNFRDQ1VvdEVUcjNpMXhSY2hQS2xTZ0N1aA?oc=5",
-      "fonte": "O Alagoano",
-      "publicado_em": "2026-12-14T11:38:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -764,28 +753,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "EPR realiza obras em rodovias da região nesta segunda-feira; BR-153 terá Pare e Siga - PortalJNN",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRmVnVDY1alFLYlRSajlqYXVkcElrSnlmYldEUU9nUW1YeHVXdDBwLXpEQzIxbXBXWHpFSEVZNkxxZm91SkxKUTZKbkoyN2RsV0tteXFfSVBPRFhjcUlmYk5IU1E1NDZKTVd3YVdjZFpzcFpaZVZ2M056SklWUFRWZnNyRG9mUGc1WTdUaU1JTEtyM2hQUVZtWHkxNlFaeTBONW84Q3BVUzlQemRYSWYwTG03cm9hTXl2?oc=5",
-      "fonte": "PortalJNN",
-      "publicado_em": "2026-12-14T08:36:52-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Família sai ilesa após carro atravessar canteiro central e capotar na BR-376 em Ponta Grossa - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdGFOOVBUV2ZVeVFWbHZxaGtMdk9zZklBVDZkVFpMcUZRWWc1dTUxLXRmMFI3MDVuaGc1WXpockNIbnZROWQ0NmhZQ1hlUGV4VUFGY1MydGFGX3p0dEVoY2V0MzBNYkVjNTNKMk1yX3lFTDgzalFpOC1ZYm1UM1JEVnIwcWlIMS14bEQ1d3JXLUpWRG5xNHNrNy03RWtrZFYtWk04WTlPbld6eTY5OWR1VWZ2N2xJTUphS0E?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-14T08:35:50-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
