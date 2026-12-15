@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15T04:17:12.463654-03:00",
+  "atualizado_em": "2026-12-15T04:20:05.656222-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -290,24 +290,6 @@
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
-      "cidade": "Cubatão",
-      "uf": "SP",
-      "temp": 26.5,
-      "sensacao": 31.5,
-      "umidade": 85,
-      "chuva_mm": 0.0,
-      "vento_kmh": 5.9,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 34.8,
-      "min": 26.4,
-      "prob_chuva": 79,
-      "chuva_prevista_mm": 7.9,
-      "vento_max": 6.6,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
-    },
-    {
       "cidade": "Jacareí",
       "uf": "SP",
       "temp": 23.2,
@@ -359,6 +341,24 @@
       "prob_chuva": 8,
       "chuva_prevista_mm": 0.0,
       "vento_max": 19.2,
+      "alerta": null
+    },
+    {
+      "cidade": "Esteio",
+      "uf": "RS",
+      "temp": 20.8,
+      "sensacao": 23.5,
+      "umidade": 97,
+      "chuva_mm": 0.0,
+      "vento_kmh": 9.2,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 28.5,
+      "min": 20.8,
+      "prob_chuva": 26,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 15.9,
       "alerta": null
     },
     {
