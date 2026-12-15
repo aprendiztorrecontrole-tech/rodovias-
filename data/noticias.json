@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-15T00:43:59.277364-03:00",
+  "atualizado_em": "2026-12-15T00:58:58.015860-03:00",
   "estatisticas": {
     "critico": 34,
-    "alto": 15,
-    "medio": 9,
+    "alto": 16,
+    "medio": 8,
     "baixo": 19
   },
   "itens": [
@@ -27,17 +27,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Motorista de 42 anos morre após carro bater na traseira de caminhão na BR-277, no Litoral do Paraná - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWHRQTnNVOFo0bkJIekFpNTRSb0JwZVlPUWFUUmxKWTFjWXRxTHFRUmFxUWUzam9QNkhBTVhRSUYyVmZ0Vm54aHRhcjVCWWRrendhbUpMeHQxTDBiVmxrTDcwVjRsTE9YOW5DSnFfTWdRRlJTNHdRa1hlcE5mV2lZelJhbFhabjIzbVhBTFZ0d0VMZHhaTlhUV0NBb2l6REY5Z1hRY05uRW9Fa2p5SDVkTHJQT1owSUhxb1lvUjN2cDlxdV9peGYxS1BWTE02SVnSAdQBQVVfeXFMTndRdFhvMWhsVlRxYWF4OXFCZkZ4THFkU2doV0FNeURtUTJRN0k0UWZBT2RKWklCNzFlaU5pOS1BMV85M3kxby1mM296azlPMXRhcDM4c3dBQ1pldVVEYnhVaVJYZWM5V1VwZTg4S3VRZjJGN1lqSUROT0psOTRCVWNkZjQwUnJVYThyVXY1TTNqRVpDb3hnTFNBVndRODVic3gxNzExWWU4SGhCWXJueDQ5cTZ0OEhfY1RVbHpLS3pRQ1hLV19MZk8tbVNmdlB6LXc0c0Y?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-14T22:16:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -382,6 +371,17 @@
       ]
     },
     {
+      "titulo": "Taxista fica gravemente ferido em colisão entre carro e caminhão na BR-116 - Diário de Caratinga",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblNyUFdrQzZ2MzlvZ2xkQkRqRXgzNlNRZ1VzZU80M2Y3UkQ2cWlMR0NZaFczdmMyY1h2VVk2S3R4amFnUzZ6V2U4UjZrX1pPN0lWQmhEbU5sQWg5MXprODBqUC1LUWtnU3JlRXcxekhYX3Z4cDhPUGc5VG92N0k4dV9EM2hvM0dydWJIaVdaNktKSi1qUHhPMnQ4X2xXdDJTQ3hUZmFBVWVCdVA0NGRGbUlNSTMyT1U?oc=5",
+      "fonte": "Diário de Caratinga",
+      "publicado_em": "2026-12-14T13:44:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Recuperação de pavimento na rodovia Fernão Dias (BR-381) altera tráfego em trechos de Minas Gerais - Motiva Rodovias",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSFVOaDkxWkI5Z0RuamFIaXdUalFXLXB2bU84QVppdlVZNXpyaW1lWUFXSjBMNjVTcjNTTnh2X01fc0I1RnBJcWhmaGI2R2hCSTg1NlplSkF1V1Q4dUZucnBtbUc2MXJyX0ZUUTE1RFgwUTFVa1RtaTdoYkVVOGZMVnRqbS0wNndwd3pVVTVTSC1ZUGh3RVpJRl80QVBwRkpfeWxab19MSGUwTlRLM044YS1Relk3d3ZUV0Nz?oc=5",
       "fonte": "Motiva Rodovias",
@@ -410,17 +410,6 @@
       "publicado_em": "2026-12-14T13:10:00-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Com helicópteros, nove ambulâncias e 300 pessoas, Canoas realiza simulado de acidente na BR-116 - Seguinte",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQkRadzFzbmxzQnFuU1hxbmhrVlk0V2E1d1A4ZXFud1lNLXhDQTZuZUtCLXY2N3o3TTdzR1ByTm05aUNnaUlyWUw2ODM5bTdrUWNyZmpuVC0tWUxwLS0td3VCR1M2X3FSUTI3VVBlbTl4S25HUkpobTBzaEJsQk0xLUxvdWlUOHBQbnBJeTFPUGdlR2dSZWRwc2Yzc3Rmdw?oc=5",
-      "fonte": "Seguinte",
-      "publicado_em": "2026-12-14T12:35:25-03:00",
-      "resumo": "",
-      "severidade": "medio",
       "eixos": [
         "BR-116"
       ]
@@ -852,6 +841,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "PRF manifesta repúdio após policial rodoviário ser atropelado durante fiscalização na BR-277, em Paranaguá - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWUZFOUtXTXlpZDk5b2g4NmhIRHFtV294b2NNeDNwYXVrWFY4aU14OHN0aVEzNG95S0tjWnQyVkIyUWlkd0VDeXF1WjR2M2ZqeVM4MW4zd2hNOXBiTDhta01ObG41RGQyUlFBVFdRMlVIb1JoTTV3VkVYZjNCY2F0aHhjdTc2amZGSXlCdGdiekVYUWZQNDlpXzZMMHJlVlBrczNQYktmQUxoZGFyRWQ0OWd2OXVpNnFzYXBYRDk0d3REcDBXVzNya19NY3V4a1ZVaWVxbWNIZUZTZnEzM2tVODlB?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-14T05:09:36-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     }
   ]
