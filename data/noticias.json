@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-15T03:56:06.979559-03:00",
+  "atualizado_em": "2026-12-15T04:01:02.437648-03:00",
   "estatisticas": {
-    "critico": 30,
+    "critico": 35,
     "alto": 16,
-    "medio": 9,
+    "medio": 10,
     "baixo": 20
   },
   "itens": [
+    {
+      "titulo": "Três morrem em acidente na BR-153 em Ponte Serrada em Santa Catarina - G1",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNU3ZDN2ZYYmppYmVCRDNEM0hzbDhfajFtSVJUZ29mbW1neTRBTHl6SkxteU1jemVhUVRBWXJxbVotNjdfQmIzWGRRWVFPOXVYY0JJTXV1a19XeUlwbGplRUo3bS1HZF9VelZoVXJzVjI4M1ZHSVQxbWEtQ3Z4d0lyRjVEcmtRaEdyYzdPRF83UkVYeVpzU2dpbklMb3dBUFl5VlhaLUU4d1JnZllnQ1VQYUltRXlNbi1wYnJ0bjNzWlQ0cy1sOHNURzZkb3pxZWs3Z2R3SHJSMmNIel9PS2J4N1pLQ1dqNVdWeDRtTUxVbXRMMkk4cm05MVExVGpMcFA1cXVTR004UU5LaHBaeWYyX2dHOFpHYmVVMmpqTGYzVjRUTUFBZlhxMtIBtwJBVV95cUxQZ05BNDhLTkkwX1dkdFpKLVUzTFRLYlhLbXYwcW5lX0hPbzFHQm5nU0E5MHRPZWR3MUZ3UTltUWFuQlJyS25GNHVqbDlSeGZ1MHVIdC1QdzlzRzNpOWtsMzBYVW5jWWY1cHpwOWFIcmsxU2VmanA0UmJSTXYzdkMzMHdSaGFhLUZWVE9BWl91NXU3RzVCaHBWcnJNbGlXV0NVaHN5RnA2T1ZWbFpEN3pwZ3l1eXF6X1hXWXJDQ01RaWtZZFFMOTFGc2cwa2s5ZktxVjFUMTkxZ3hiNlpkaGpJbzVQTGllX0hBYXhuSG50eE5TOG5jQjdoZGJqT2xPM2pTNE9tcTZncjVvNnFkZUJtREZNTG1MbmZvR2c1RU1VNkFPb2l6QjFIb1RRckRrQ3h0bE12b3pHZw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-15T01:53:54-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR 101 deixa um morto e cinco feridos em Iconha - A Gazeta",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
+      "fonte": "A Gazeta",
+      "publicado_em": "2026-12-14T22:48:29-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
+      ]
+    },
     {
       "titulo": "Trânsito ao vivo Rodovia Anhanguera, km 36 – Cajamar/SP - Destaque Regional",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQUtmeDFDWVlweFVoZHptWFQ2TW1qbG13QXpaZ3RjbURET21jQUF0Z0h0cGFvMHdEdFVfMWNJZ29wYzJRLWtPSnJ6VWIwNWh4VXo3dVF4YXJRM2VaVUlqTGM0dGVNUkVqWFlJenVpTHhScnpGTWZXYlMtUzE5bXJjWnE4TWlCXzJmNm5CeQ?oc=5",
@@ -27,17 +49,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Aparecida de Goiânia abre licitação de R$ 41,8 milhões para erguer viadutos na BR-153 - Jornal Metropolitan",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iV3Y3Z1dmYVZIVXJFbVR5MHJfaGJwUGZ1bUZiZ09yTktCZnh6MS0xaGVhOG9VbldfSzRCVHA0bGFoamsyWFhmajlNTlE4VWItcm5zYUthNHpEeFpOUGhwbGJlTW5VYVhGZVp6aGxyaUdDbFQ4NTdFblJ3?oc=5",
-      "fonte": "Jornal Metropolitan",
-      "publicado_em": "2026-12-14T21:25:35-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -93,6 +104,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "PRF morto atropelado na BR-277 recebe homenagens em Cascavel - Tarobá",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0psYkpnQkZjY0JLOWp6YjBIZzgyS1B1b0FjZnVHc243V1NrV3lwVVNKQzFEUXJMem9WeWlzc3RxT3FZZHFTc2tUQUY4SDJqeHRiWGJFY0lrVjZ4SHNRSHNHUU5iTThudF84U01RWjFHbzZacXM4MlF6VE5ZbkFGRWxWNjRod2hjLXoxdmhQVE01SU9OelJ1QmlPS3daUDg?oc=5",
+      "fonte": "Tarobá",
+      "publicado_em": "2026-12-14T19:45:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -159,6 +181,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Jovem de 21 anos de Borda da Mata morre em acidente de moto na Fernão Dias, em Camanducaia. - www.pousoalegre24horas.com.br",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaUVDV0FQbTVyQmMxRDJ4YV8yMWVoMkJJaEFxOERrRWV3M1ZhTnVNUDZiaG1GYndPalFrZjFlcWJ6NVNjVzA2RXhfQmtlTnlTZW1YT2RHdHQ5aXo5SVFQcjBkQzRfQmZHTGlEenNTX0RaTGozdkx3WUxkUlNyY2sxN1J3anhoMzU1cWhOYmhJcG9xa2FmcHdGaG5SS1REb3p2YW4yelpxdy1HbU1ubXh5ckxGcVQ0UElKdkNLS1lybHVTQXotZTRmLW5fVzgwWV9L?oc=5",
+      "fonte": "www.pousoalegre24horas.com.br",
+      "publicado_em": "2026-12-14T17:01:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -250,10 +283,10 @@
       ]
     },
     {
-      "titulo": "Mulher morre em colisão frontal entre carro e carreta na BR-381, em São Gonçalo do Rio Abaixo - MaisVip",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVDlpSlJTQTF0RTlSd3V5M0JZUWxqUGsyc2p6dWhlQl9rWlhwZjBtQ3k1MlBXTmUxZ1lsVnBuTnh6Tk83TEFQeE9tWmpiVFBRc01LTElPVW5DRGI2LUg1WERBN3hobGE1d2w0NFNOdTM1dEZBQXo3RjR5TkNiS2NoelhpNmx5clJnMU5TWjNObzY0YWI2dFRham04cGRqYlMtMHNsN2xlWFhSRzU4WWptZ3NLNVp1dHR1WlJOOVI4REJWNEhKZnFMVjlYT2hSQQ?oc=5",
-      "fonte": "MaisVip",
-      "publicado_em": "2026-12-14T15:53:16-03:00",
+      "titulo": "Moradora de Ipatinga morre em acidente na BR-381 - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTU5XTlVsb3RxVU5iUWZZSTBQNWFySkc2SmEzZm5TOEFJRTluMDJUY2E1dkZzZWR6RjVySzZnWHdKeXprczV3U18xVDBXT1lGamRpdUdmUExxQy01UzJKcngxckhfUDhORndDUmlZdlZuQnVBMEM5VUcydHFtbzJFZndsMDhEbWxGeFVlZVhwUVI?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-14T15:54:48-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -416,17 +449,6 @@
       ]
     },
     {
-      "titulo": "Mulher morre em acidente envolvendo moto e caminhão na Fernão Dias em Camanducaia-MG. - Rádio Difusora Ouro Fino",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2V3VlN2ZTFaVEd0cG8zNThGUVJ2MmEzVUY0bDNjc19lRGUxNnRoSFN6Sll4eVZ3YjRHdXU0OUNEM3JPMEZPZnJmT25rWFd5V01SNnVTanVDSTB0T3NfbEdoejlnNkd1TnZyamJkYU41RENENWFXUXF5azFKM3FVYnRyay11clIxSlFMY2YwclNHc0lab1VIZEtBSWNDQVlTOVVOTGpXa2RkVDBzSHo5YkZTcjh0MjdkNGJuN3JpaW8xV0U0NG5TeG5n?oc=5",
-      "fonte": "Rádio Difusora Ouro Fino",
-      "publicado_em": "2026-12-14T12:28:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Servidor da Guarda Municipal de Americana morre após acidente na Rodovia dos Bandeirantes - Porto Ferreira Hoje",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbk0tSThmejUybFNDN2FuY284Z0tLZDY4RW8wMUlJNXBNaUZFbUhMWmdzM1FPMnU2VjNHSFl0S1RnRTU4cTc4SkN5ekRmUHMtdmY4blNZQnpEdC1NNXZiQ3hhZHdIMDJKQ2pQOVIwa1pGbHpzZWZrcDUxUl9MamZnU2FJNEdOcC1sLXVxaGpzb0pLeFlJT3RBTUQ0N010Z3JFZGtDbmlSelItTVVWU0JZamhLZWtMd0RSY05ITFM3dXVHYWhGZTJwaGRFNndsczhJdWE1YmQtako1T1Q5YzRJ?oc=5",
       "fonte": "Porto Ferreira Hoje",
@@ -446,6 +468,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Batida entre carro e caminhão deixa um morto na BR-381 - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWEVpQjZWVk9VbzFieURMRFBHbVkxRnUxSjE5VzZjXzV2cEhfQm5fVWpoNVZEWTRqNHJFOUNCWWhXaVlvZThMYlNiRm5uXzZjYnhFRC1FQUpLSmFjNldCOThoei05MXo1NmtSa0hva1VaSVN0b0VuUGJ0cGpBMVl6d1JDTC1Hc0twUm9YWXFlQVRWWjQ0TzRJTVNTTElXWjVtOGd6OWpWUdIBrAFBVV95cUxOVU5yanlRVHRGN3JjWmZvSG9zS2xOaEFjcVVfN3RNUzZfTVhkSHpfOXY2MnNhUFpGQXZNdURJMWFhSDNpQ3dEdzhXT1lqNERRV0ZOU0Nrc3FJU1Y4Zk5GMFJZdmFUTUthQ19kdkFubUM0X1lhM0xwME5USl9oWVc0OGtEdlVNakgtTVYwUl9QWWVnVV9vUHNEZElOZTZiYWNXUFUtcnlmekZMTzlJ?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-14T12:03:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -486,6 +519,17 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbVV6UFBoeE9uUG1IeXdKSXNlREpJN2dyeU5iR1d6bFFqYmlQWVRrOHR2eWhiZHFVVld0VUFTanAzTFBaRmxfbWJNbXJoeVdlRlF2UnpjNjg1Wnk2UGI4UFZmeHNtaDVwbWFIVENWanNwaHBqNkRLTW82a3VCWUw2SC1rRVgtaHl4UlhMZDREVkRLV3hrLVVz0gGcAUFVX3lxTFBFVXJVVm1YWm5kTzdpRUNycEdXbURqZ2pyamJhQ2VMZTFabUxFVzAzTDhyTjc0VmthRkZ0ejI0YmN4UGFIWkNjRi1Hb1cxR2NmS1RfVHZ6R25qbEJJT09UdVhLcFdVai0wLWlPV2V2VUMyU28yQ3NvY1VRWmFobWpUWHZXV2Jmcy1sTVhDTGplQWdkRUZBQVBfbUUzSw?oc=5",
       "fonte": "Rede Moinho 24",
       "publicado_em": "2026-12-14T11:47:23-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Uma pessoa morre após colisão frontal entre carro e carreta na BR-381, em São Gonçalo - DeFato Online",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNXgxRzdUZjdCcFF6UFlPNVM3V1ZyZ2VTOWVHSldoR1FzWGVPdEFZalZHT2IxWF9VUldQd19NMDh2Ry1CMk1jNEtTWjRwOXJQYXNILXRPWlp5YTdDdUgzNVdZakp2czRCSG1qc1BNbFM5NjBvMlUycmc4amgzaEVLVzlfVF9nWmZ4ZVJoOXNabEZydXhxV241NmlRd0NpN3RaaGFXYi1zRnRZRjFxVEF6SUNRaw?oc=5",
+      "fonte": "DeFato Online",
+      "publicado_em": "2026-12-14T11:37:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -743,6 +787,28 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "EPR realiza obras em rodovias da região nesta segunda-feira; BR-153 terá Pare e Siga - PortalJNN",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRmVnVDY1alFLYlRSajlqYXVkcElrSnlmYldEUU9nUW1YeHVXdDBwLXpEQzIxbXBXWHpFSEVZNkxxZm91SkxKUTZKbkoyN2RsV0tteXFfSVBPRFhjcUlmYk5IU1E1NDZKTVd3YVdjZFpzcFpaZVZ2M056SklWUFRWZnNyRG9mUGc1WTdUaU1JTEtyM2hQUVZtWHkxNlFaeTBONW84Q3BVUzlQemRYSWYwTG03cm9hTXl2?oc=5",
+      "fonte": "PortalJNN",
+      "publicado_em": "2026-12-14T08:36:52-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Família sai ilesa após carro atravessar canteiro central e capotar na BR-376 em Ponta Grossa - MZ Notícia",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdGFOOVBUV2ZVeVFWbHZxaGtMdk9zZklBVDZkVFpMcUZRWWc1dTUxLXRmMFI3MDVuaGc1WXpockNIbnZROWQ0NmhZQ1hlUGV4VUFGY1MydGFGX3p0dEVoY2V0MzBNYkVjNTNKMk1yX3lFTDgzalFpOC1ZYm1UM1JEVnIwcWlIMS14bEQ1d3JXLUpWRG5xNHNrNy03RWtrZFYtWk04WTlPbld6eTY5OWR1VWZ2N2xJTUphS0E?oc=5",
+      "fonte": "MZ Notícia",
+      "publicado_em": "2026-12-14T08:35:50-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
