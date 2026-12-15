@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-14T22:47:12.653167-03:00",
+  "atualizado_em": "2026-12-14T23:00:55.886462-03:00",
   "estatisticas": {
-    "critico": 34,
+    "critico": 33,
     "alto": 15,
     "medio": 8,
-    "baixo": 19
+    "baixo": 20
   },
   "itens": [
     {
@@ -173,17 +173,6 @@
       ]
     },
     {
-      "titulo": "Jovem de 21 anos de Borda da Mata morre em acidente de moto na Fernão Dias, em Camanducaia. - www.pousoalegre24horas.com.br",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaUVDV0FQbTVyQmMxRDJ4YV8yMWVoMkJJaEFxOERrRWV3M1ZhTnVNUDZiaG1GYndPalFrZjFlcWJ6NVNjVzA2RXhfQmtlTnlTZW1YT2RHdHQ5aXo5SVFQcjBkQzRfQmZHTGlEenNTX0RaTGozdkx3WUxkUlNyY2sxN1J3anhoMzU1cWhOYmhJcG9xa2FmcHdGaG5SS1REb3p2YW4yelpxdy1HbU1ubXh5ckxGcVQ0UElKdkNLS1lybHVTQXotZTRmLW5fVzgwWV9L?oc=5",
-      "fonte": "www.pousoalegre24horas.com.br",
-      "publicado_em": "2026-12-14T17:01:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Colisão entre moto e carro deixa ferido e causa fila na rodovia dos Bandeirantes - Mobilidade Sampa",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRndhejc4QklpRWxidDBNMUVwRERvdU1HS25TQVNUZENUdGdoYkJ1X2xHekpaUmJ1MUdwajhobGxXcnFsWlRCLWxEalE3dVhoSkJwUkZtUWZPamh4N2lhb0VlTDJjX2twZlRYY3N6X21QMXllcDc4c2d5U2k3ZHVHSmxpOUpNLVZXVmxHbEdDYkNEcEdRM0E?oc=5",
       "fonte": "Mobilidade Sampa",
@@ -247,6 +236,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Nova unidade da PRF será construída na BR-277, em Laranjeiras do Sul - Catve",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0pHTlVQU1c0Z1o4SlJIMEI1eVM1LXZzNEthWm1RZmZ6UHBpdmxqVGItMWJ3eXk5aF94V2s3RDM5YzNTb01lVnlvOWlWZnc1RFk0alJvZXZPRy1OQXA3WXdyNGhnekdZMzNXZnBKTDlxX2Rwbk01aFNjRGJfQXlqS0lkN1NISExSaV9QOXpLelJ1QVdnaDlFNlJucUpxQU13czB4NQ?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-14T16:25:31-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -360,6 +360,17 @@
       ]
     },
     {
+      "titulo": "Motociclista morre após bater contra caminhão estacionado em Nova Bandeirantes - notícia infoco",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONm1IbkNzZklqdVNNaFc4b1BwVE9yVzJSX3FWVVZVNzdTT01wcEZPcEdPRThLd1dyQ1U0NXlIZVhpT1ZTM3JBS1d4a0Vad3haaHdGN2RGUzMtMVBxLVBiRGZUVG9KOVI1ZUY0NEE3YlpVNDdnOWdPY0lHYlF6ZzZtanBrSklrejJnYWljSjVoUUxpOFhOWXBoai1uajRkZ0VTcU5La0psNGg5OTNzYm1WUUNLTkZyQzZyYzVnaEJMRUJLeE0?oc=5",
+      "fonte": "notícia infoco",
+      "publicado_em": "2026-12-14T14:16:12-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
       "titulo": "Recuperação de pavimento na rodovia Fernão Dias (BR-381) altera tráfego em trechos de Minas Gerais - Motiva Rodovias",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSFVOaDkxWkI5Z0RuamFIaXdUalFXLXB2bU84QVppdlVZNXpyaW1lWUFXSjBMNjVTcjNTTnh2X01fc0I1RnBJcWhmaGI2R2hCSTg1NlplSkF1V1Q4dUZucnBtbUc2MXJyX0ZUUTE1RFgwUTFVa1RtaTdoYkVVOGZMVnRqbS0wNndwd3pVVTVTSC1ZUGh3RVpJRl80QVBwRkpfeWxab19MSGUwTlRLM044YS1Relk3d3ZUV0Nz?oc=5",
       "fonte": "Motiva Rodovias",
@@ -390,6 +401,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Mulher morre em acidente envolvendo moto e caminhão na Fernão Dias em Camanducaia-MG. - Rádio Difusora Ouro Fino",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2V3VlN2ZTFaVEd0cG8zNThGUVJ2MmEzVUY0bDNjc19lRGUxNnRoSFN6Sll4eVZ3YjRHdXU0OUNEM3JPMEZPZnJmT25rWFd5V01SNnVTanVDSTB0T3NfbEdoejlnNkd1TnZyamJkYU41RENENWFXUXF5azFKM3FVYnRyay11clIxSlFMY2YwclNHc0lab1VIZEtBSWNDQVlTOVVOTGpXa2RkVDBzSHo5YkZTcjh0MjdkNGJuN3JpaW8xV0U0NG5TeG5n?oc=5",
+      "fonte": "Rádio Difusora Ouro Fino",
+      "publicado_em": "2026-12-14T12:28:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -445,17 +467,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Motorista morre após caminhão-cegonha carregado de carros tombar na BR-101 em Rio Largo - O Alagoano",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRERmY29WX0NNTHFrdmd5aGl1Q0RaMmpkQWRHekNFNktSdmlpNUdGb0tCUlRpdVAwWnRFc0FRQmR0X21hM19PRlFRSHk5VmxaUUF1MFFKTDhETTlPU0h5d0RFR2liMzBDWExuTFJCVXFnRjVzXzIyV01Ia0EtZ0s2cmp0WjlsY1MtcDZpUk41THpJWUhkanVVb2xTMWNYdUJyOTk5aFZ4UkJCNm9iVEZYSHZac0ozSndra0kxNFRDQ1VvdEVUcjNpMXhSY2hQS2xTZ0N1aA?oc=5",
-      "fonte": "O Alagoano",
-      "publicado_em": "2026-12-14T11:38:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -555,17 +566,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Jovem de 21 anos morre após acidente entre duas motos e caminhão na BR-277, em Céu Azul - SOT",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFZjTzVkNmlDeVVaVjZwMDIwM2Rsbi15S052SXdzU2FLSFdDZjBnY2plVlNGSHUzcm5lTDFXMEJ2YXRSRHRycGEtX3p6RnpCT2otT09kTGJCd0JUTFAyR0RBbWYtc2JwNnVabE1lNGVqZlZ0Qm9uM2EzdEhuQUF3Vm1aV0lJNnp0b0Z6OUR2a0J5eDZ5ZXVNZzJPZTRaZGV0NktFWGxleTBOZ3FnYVFuN01LcldfdVk3VUFJ?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-14T10:20:32-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
