@@ -1,34 +1,12 @@
 {
-  "atualizado_em": "2026-12-15T07:50:33.345663-03:00",
+  "atualizado_em": "2026-12-15T07:51:15.864324-03:00",
   "estatisticas": {
-    "critico": 35,
-    "alto": 12,
-    "medio": 8,
-    "baixo": 20
+    "critico": 33,
+    "alto": 14,
+    "medio": 7,
+    "baixo": 18
   },
   "itens": [
-    {
-      "titulo": "REGIÃO: MOTORISTA MORRE EM GRAVE ACIDENTE NA RODOVIA ANHANGUERA EM SALES OLIVEIRA (SP) - guairainforma.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUnVhY0trLTBjUUJYbG9KZmlMN1dMUDdHYlU4WktOeVlMYkg3cW1meWpkdld6MDdsR2ZZWE52TjdTc0VXdE95RHBpRWFza3ZaT1dwaWc5NjBKN1UtV0QwYjdJTEtCZnFvUllsLVp2RUdyRGcyZVdTNHdQNVFpc0dtVzd3bnBTdjNHSWlxaWNVQTZJRFBfZ2tVOWJjWUI2MkF6RkRRQnM2dTNmVDRIaTZiVUZhNTFVaVlCNm51a0dzWWtFQQ?oc=5",
-      "fonte": "guairainforma.com.br",
-      "publicado_em": "2026-12-15T07:17:57-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Caminhão sai da pista e cai em canaleta na BR-277 em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZEVQLWh2OWVJWGFLZUVDa01zUzVYaHR5eENQMjh5UG1hbG1hSDVTMHBnZWxDd0dqaGRCY2FqZWRXWGhlcTBwZG95ek5DcU1DSkdnTVpnTTRYbHh4d2pydENjQU5MOVFSS05TWkhhUjRhMmpwRV9fSVI0VjNURjBLbjJtWTBtOWRKSGJhd1ZxSV9YekJJUGxKSThpLVY?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-15T04:15:48-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
     {
       "titulo": "Três morrem em acidente na BR-153 em Ponte Serrada em Santa Catarina - G1",
       "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNU3ZDN2ZYYmppYmVCRDNEM0hzbDhfajFtSVJUZ29mbW1neTRBTHl6SkxteU1jemVhUVRBWXJxbVotNjdfQmIzWGRRWVFPOXVYY0JJTXV1a19XeUlwbGplRUo3bS1HZF9VelZoVXJzVjI4M1ZHSVQxbWEtQ3Z4d0lyRjVEcmtRaEdyYzdPRF83UkVYeVpzU2dpbklMb3dBUFl5VlhaLUU4d1JnZllnQ1VQYUltRXlNbi1wYnJ0bjNzWlQ0cy1sOHNURzZkb3pxZWs3Z2R3SHJSMmNIel9PS2J4N1pLQ1dqNVdWeDRtTUxVbXRMMkk4cm05MVExVGpMcFA1cXVTR004UU5LaHBaeWYyX2dHOFpHYmVVMmpqTGYzVjRUTUFBZlhxMtIBtwJBVV95cUxQZ05BNDhLTkkwX1dkdFpKLVUzTFRLYlhLbXYwcW5lX0hPbzFHQm5nU0E5MHRPZWR3MUZ3UTltUWFuQlJyS25GNHVqbDlSeGZ1MHVIdC1QdzlzRzNpOWtsMzBYVW5jWWY1cHpwOWFIcmsxU2VmanA0UmJSTXYzdkMzMHdSaGFhLUZWVE9BWl91NXU3RzVCaHBWcnJNbGlXV0NVaHN5RnA2T1ZWbFpEN3pwZ3l1eXF6X1hXWXJDQ01RaWtZZFFMOTFGc2cwa2s5ZktxVjFUMTkxZ3hiNlpkaGpJbzVQTGllX0hBYXhuSG50eE5TOG5jQjdoZGJqT2xPM2pTNE9tcTZncjVvNnFkZUJtREZNTG1MbmZvR2c1RU1VNkFPb2l6QjFIb1RRckRrQ3h0bE12b3pHZw?oc=5",
@@ -52,14 +30,14 @@
       ]
     },
     {
-      "titulo": "Motorista de 42 anos morre após carro bater na traseira de caminhão na BR-277, no Litoral do Paraná - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWHRQTnNVOFo0bkJIekFpNTRSb0JwZVlPUWFUUmxKWTFjWXRxTHFRUmFxUWUzam9QNkhBTVhRSUYyVmZ0Vm54aHRhcjVCWWRrendhbUpMeHQxTDBiVmxrTDcwVjRsTE9YOW5DSnFfTWdRRlJTNHdRa1hlcE5mV2lZelJhbFhabjIzbVhBTFZ0d0VMZHhaTlhUV0NBb2l6REY5Z1hRY05uRW9Fa2p5SDVkTHJQT1owSUhxb1lvUjN2cDlxdV9peGYxS1BWTE02SVnSAdQBQVVfeXFMTndRdFhvMWhsVlRxYWF4OXFCZkZ4THFkU2doV0FNeURtUTJRN0k0UWZBT2RKWklCNzFlaU5pOS1BMV85M3kxby1mM296azlPMXRhcDM4c3dBQ1pldVVEYnhVaVJYZWM5V1VwZTg4S3VRZjJGN1lqSUROT0psOTRCVWNkZjQwUnJVYThyVXY1TTNqRVpDb3hnTFNBVndRODVic3gxNzExWWU4SGhCWXJueDQ5cTZ0OEhfY1RVbHpLS3pRQ1hLV19MZk8tbVNmdlB6LXc0c0Y?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-14T22:16:00-03:00",
+      "titulo": "Trânsito ao vivo Rodovia Anhanguera, km 36 – Cajamar/SP - Destaque Regional",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQUtmeDFDWVlweFVoZHptWFQ2TW1qbG13QXpaZ3RjbURET21jQUF0Z0h0cGFvMHdEdFVfMWNJZ29wYzJRLWtPSnJ6VWIwNWh4VXo3dVF4YXJRM2VaVUlqTGM0dGVNUkVqWFlJenVpTHhScnpGTWZXYlMtUzE5bXJjWnE4TWlCXzJmNm5CeQ?oc=5",
+      "fonte": "Destaque Regional",
+      "publicado_em": "2026-12-14T22:20:00-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "BR-277"
+        "SP-330"
       ]
     },
     {
@@ -71,17 +49,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Aparecida de Goiânia abre licitação de R$ 41,8 milhões para erguer viadutos na BR-153 - Jornal Metropolitan",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iV3Y3Z1dmYVZIVXJFbVR5MHJfaGJwUGZ1bUZiZ09yTktCZnh6MS0xaGVhOG9VbldfSzRCVHA0bGFoamsyWFhmajlNTlE4VWItcm5zYUthNHpEeFpOUGhwbGJlTW5VYVhGZVp6aGxyaUdDbFQ4NTdFblJ3?oc=5",
-      "fonte": "Jornal Metropolitan",
-      "publicado_em": "2026-12-14T21:25:35-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -217,6 +184,17 @@
       ]
     },
     {
+      "titulo": "Jovem de 21 anos de Borda da Mata morre em acidente de moto na Fernão Dias, em Camanducaia. - www.pousoalegre24horas.com.br",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaUVDV0FQbTVyQmMxRDJ4YV8yMWVoMkJJaEFxOERrRWV3M1ZhTnVNUDZiaG1GYndPalFrZjFlcWJ6NVNjVzA2RXhfQmtlTnlTZW1YT2RHdHQ5aXo5SVFQcjBkQzRfQmZHTGlEenNTX0RaTGozdkx3WUxkUlNyY2sxN1J3anhoMzU1cWhOYmhJcG9xa2FmcHdGaG5SS1REb3p2YW4yelpxdy1HbU1ubXh5ckxGcVQ0UElKdkNLS1lybHVTQXotZTRmLW5fVzgwWV9L?oc=5",
+      "fonte": "www.pousoalegre24horas.com.br",
+      "publicado_em": "2026-12-14T17:01:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Colisão entre moto e carro deixa ferido e causa fila na rodovia dos Bandeirantes - Mobilidade Sampa",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRndhejc4QklpRWxidDBNMUVwRERvdU1HS25TQVNUZENUdGdoYkJ1X2xHekpaUmJ1MUdwajhobGxXcnFsWlRCLWxEalE3dVhoSkJwUkZtUWZPamh4N2lhb0VlTDJjX2twZlRYY3N6X21QMXllcDc4c2d5U2k3ZHVHSmxpOUpNLVZXVmxHbEdDYkNEcEdRM0E?oc=5",
       "fonte": "Mobilidade Sampa",
@@ -283,6 +261,17 @@
       ]
     },
     {
+      "titulo": "Nova unidade da PRF será construída na BR-277, em Laranjeiras do Sul - Catve",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0pHTlVQU1c0Z1o4SlJIMEI1eVM1LXZzNEthWm1RZmZ6UHBpdmxqVGItMWJ3eXk5aF94V2s3RDM5YzNTb01lVnlvOWlWZnc1RFk0alJvZXZPRy1OQXA3WXdyNGhnekdZMzNXZnBKTDlxX2Rwbk01aFNjRGJfQXlqS0lkN1NISExSaV9QOXpLelJ1QVdnaDlFNlJucUpxQU13czB4NQ?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-14T16:25:31-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Jovem de Borda da Mata que morreu em acidente na Fernão Dias é identificada - Portal da Cidade - Pouso Alegre / MG",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUTh4dUdOZ3ZGZVJzemFFa1BHeEtmWi1HLWZtMTlXSDROLVJ2bmh4S2VOcEZmNk4zTXhNNFpBSmMtVE15aDFKSjZ4S0NMOS1lQmR6ZnVmUTloLXJJeHR0RGZ3YXl6aGtScUo3cnlhTmRQSnBxMmQwZXVvY3dwU0lodEJ5c0NxMEVlQzJvNGxjSS1HM2VoTzlBZXB1Z0ktWFZoYzREYjVtQUgzdU04SFNRZ25GQXFYR1lTV0phRWdEWXdGLU9yeHVIbWlYTTg1OVdi?oc=5",
       "fonte": "Portal da Cidade - Pouso Alegre / MG",
@@ -335,6 +324,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Motociclista de aplicativo fica gravemente ferido em colisão na BR-153, em Rio Preto - Diário da Região",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPemJVNXFjRy1sREhBNXc3YVdIQmJRTHRBZ3BYbnh3TXI5OHdvUWpibHJ1dFJQd0t6VmZWM1gyNXZYZFJHYmZ3bmJxVkJoeUdrOEhkY1d1OGx5ZVlmVDFKOFNBUnVVVmszUTFNajdIWEhXai1aQ1BySTMxRmE5Qi1HdzV2Qi0ydF82eHkxRnVlenQ0cUhpRWhGczBMYUhLQnV5eHk0UEwzYjAyWElqUi14akx6MWx6SVQwb0FIeQ?oc=5",
+      "fonte": "Diário da Região",
+      "publicado_em": "2026-12-14T15:08:01-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -437,17 +437,6 @@
       ]
     },
     {
-      "titulo": "Mulher morre em acidente envolvendo moto e caminhão na Fernão Dias em Camanducaia-MG. - Rádio Difusora Ouro Fino",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2V3VlN2ZTFaVEd0cG8zNThGUVJ2MmEzVUY0bDNjc19lRGUxNnRoSFN6Sll4eVZ3YjRHdXU0OUNEM3JPMEZPZnJmT25rWFd5V01SNnVTanVDSTB0T3NfbEdoejlnNkd1TnZyamJkYU41RENENWFXUXF5azFKM3FVYnRyay11clIxSlFMY2YwclNHc0lab1VIZEtBSWNDQVlTOVVOTGpXa2RkVDBzSHo5YkZTcjh0MjdkNGJuN3JpaW8xV0U0NG5TeG5n?oc=5",
-      "fonte": "Rádio Difusora Ouro Fino",
-      "publicado_em": "2026-12-14T12:28:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Servidor da Guarda Municipal de Americana morre após acidente na Rodovia dos Bandeirantes - Porto Ferreira Hoje",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbk0tSThmejUybFNDN2FuY284Z0tLZDY4RW8wMUlJNXBNaUZFbUhMWmdzM1FPMnU2VjNHSFl0S1RnRTU4cTc4SkN5ekRmUHMtdmY4blNZQnpEdC1NNXZiQ3hhZHdIMDJKQ2pQOVIwa1pGbHpzZWZrcDUxUl9MamZnU2FJNEdOcC1sLXVxaGpzb0pLeFlJT3RBTUQ0N010Z3JFZGtDbmlSelItTVVWU0JZamhLZWtMd0RSY05ITFM3dXVHYWhGZTJwaGRFNndsczhJdWE1YmQtako1T1Q5YzRJ?oc=5",
       "fonte": "Porto Ferreira Hoje",
@@ -456,17 +445,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Capotamento de Honda Fit deixa uma vítima fatal na rodovia Anhanguera em Sumaré - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQXZTZEduOGJRTW9zZi04MHQ2blNfR0J2aUFXUUM2SzY2TXV0SlhSbHpLbFh0NDlLWG8xekdDTU9QQXBSYXFPMG8tWk9oOG1zWXhMeTQzcWh0RmRobDF0bktsUUZUaFdRdVFOYjFCREo2MERuZEMxUXo0R1BrNDdHQUxfRUxtLWNLbkFVdWRJVi1GMUtRY3VneGMzNHBlM0xjb3c?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-14T12:19:07-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
       ]
     },
     {
@@ -536,14 +514,14 @@
       ]
     },
     {
-      "titulo": "Sampi Campinas: Engavetamento com cinco carros provoca filas na Anhanguera - sampi.net.br",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUVKS2FGTmNvYU9Wd1hFcThTekRseTk5RUhuNFQ0ZlZSQUlHUjJ4Y2VTNTdqS01wYnFjZkxlTWxreEtoRG4tRHpoTTNSTmFxSUFlRFhxeDhKT1BBWFdmd2pzVzc4dl9CWG1vWTEtVWtacExNN25HUlVlNmVOQXFkcndSNWkzQ2RIanlDNzVldFBUTnJlSUtSNnNBX0pvUVp0aGNHZjBkZzFHN2xRbXlOS3gtaks0UF84MjFfWXVkUQ?oc=5",
-      "fonte": "sampi.net.br",
-      "publicado_em": "2026-12-14T11:31:38-03:00",
+      "titulo": "Jovem de 21 anos morre após acidente envolvendo duas motos e caminhão na BR-277, em Céu Azul - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT2ZQdENNYmJYYVBwMlVlUDMtOUF2THBzSnMzYzNIUGFPMm5iYWpOeDd0b1BrZ3p4SGhVdkRhTk9qZGlQcW1jdHVLcC02WmU0bzlZbnBQcEdxZm4xcmJIa1ZmLXRZVlJhTGc3aWo2eWJwMzhPZVd0b0EtbWtSbDU0RnpfVUsxcWFEMU9OekRFTldkZmdfLTFTMFhxUnlhcHNrTHhPVDBPYWZKOXdVVjJnSk95QlYxdF9NdXVyUTRSc2Z2SnNmaHlXMmJzTGtNb0E?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-14T11:34:30-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "critico",
       "eixos": [
-        "SP-330"
+        "BR-277"
       ]
     },
     {
@@ -566,17 +544,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Engavetamento entre 5 veículos causa lentidão na Anhanguera - ACidade ON",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSXdKNEdYc0tGV2h4T2NuT2thZ0laM1BIV2F1N3F3ekFzQVdfUlAzR3RNSzNDaXVFSl9jaUNZODA0UVl5dTdaRjB0c290NGk5Vkk1dWxUVXBxMTN1NHF1SzQyWkg1YV9xcHh6WVlhdVU4M3hQWmJUcEc1cnVDRFI3emJKTmJKZXBLQi1wb3FndTdYb1dYOW9IYjl1TnhuZlB1REVvcFdLcVBEVUFyWFp4bEVoc9IBuAFBVV95cUxOWGVEWEtJamhTaHp1N1Qzb2k5TnhMU0JoM1RKaHZlTnJCd1lzWXhYbDZBUzRVTnFRMER1OGU5dmNQcXNQMFFNdXRvazFaaThpb3V0NFpFMzlVR1BaZU9mbHJTNG1kbExEWkt2NUd0WjZDVm45Ym9YWkRwbU4xTXRBemxjOXl0eDFkTTVXOHJ1NEhqZXk2emRDTi14aDkxVW10eGIxVWVFMlladVIwSGlROHY3M01EWng2?oc=5",
-      "fonte": "ACidade ON",
-      "publicado_em": "2026-12-14T11:00:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "SP-330"
       ]
     },
     {
@@ -701,17 +668,6 @@
       ]
     },
     {
-      "titulo": "GCN: Carreta tomba e interdita alça da Anhanguera por quase 16 horas - sampi.net.br",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV1hWbVVCS0NaM0xEaDNIdHlwU1g2aHpuNklmV3hqaEZQdGc4eHpoTURmd3dfY2RUZVlubzBpTzFQd3dOMXdtTFpBVGJVbXR0T19Jb1ZpVHBKbkp3cHdOYl9WSTJtSFNTaWw1YnBTWVFvWElfU0ZibGxYTkFlNTBKeHlqOF9STHN3VDFJLW9Cbmd4UDZvY1h1REdzUks5bXcwdHE5akxUMldTY0ZJdWNhUmloVWdjY2VfYmhfLVF3c3V0ZFdyYlJKbVdXdnM?oc=5",
-      "fonte": "sampi.net.br",
-      "publicado_em": "2026-12-14T09:49:01-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
       "titulo": "Acidente entre carro e caminhão deixa uma pessoa morta na BR-381, em São Gonçalo do Rio Abaixo - Impactto News",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeW5PNTJLN3d4QkdvMWlzRi03am00RDkxOXFOekN5WGh5bjF5enZLZ01NQ1lqakNBdjhKVWZUazFFVW1rZE1HX0Q4X050M2VldlpKakVJa0pfYjJXY2JucmVNekRGWGs1X3dzQmVBc2dVRmltMkJrcFBtLU1WSzBqOFR2amdiUk01SEdYR003blJtZzdlODU0YXFwbGdRU3JQMmMzUzZCbE5vV1ZhNDB5YlZmcHdUdTRGQ01HWlMzVEtkNTdvd2NhOXg3NC1NNHFZUEVz?oc=5",
       "fonte": "Impactto News",
@@ -786,6 +742,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente grave na BR-153 em Uruaçu mata casal de 26 anos na madrugada - Diário Goianiense",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmpEdmlFS2wzMXNQN3BMeXAxSkQzWGx5SlE5YXpOalZpdWVtTXd5OXB4XzZ6Q1NJdEU4dkVPVG80NWJTQ2ZzRUpRZmJpY1hMemRtekcwcUJCZm8yeGFrczZvTFVZeWVSZUFURFlid2g3bXF6ZVlTc0ROOTluUFBaY25DTlA1MlhTSXl4R29WV3VQcUstMTV5SlctZW5SS0kxdV9IMnRJTnh6Y3dxa0RSbGcwaw?oc=5",
+      "fonte": "Diário Goianiense",
+      "publicado_em": "2026-12-14T08:33:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
