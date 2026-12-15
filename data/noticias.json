@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-15T19:39:49.918679-03:00",
+  "atualizado_em": "2026-12-15T19:49:51.089542-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 11,
+    "critico": 22,
+    "alto": 10,
     "medio": 9,
-    "baixo": 16
+    "baixo": 17
   },
   "itens": [
     {
@@ -47,17 +47,6 @@
       "publicado_em": "2026-12-15T18:00:17-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Vídeo mostra acidente entre van e dois caminhões na BR-153, em Japira - Band",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYkx0UThTc2JsSGJIWk5UT2dBOVBlU280TVZnUEhsSnhLNkt1bUVsUGVaaHVUakthOUwyeWROOWFYMm1BUG1yd1BudWhvbm05bVFNUlZWeW5Lelg3UU9xaFNCajRKdU5ncUplQ1RqNldJbUtIWjJfT2hiSkZlX0pIaXdNVnluMURzS2dqVDRleXg3RFpVQlFtN2VVMVRTbDVxMXFNTVBDcw?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-15T17:52:04-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-153"
       ]
@@ -111,6 +100,17 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNEpYblplTUstVWhXa1dTaFNpX3pmREotenJHZDhZbDhTSTJ2YWRpeW9HTEs4RTNHNHVuZHM1RGo0U3JZM1R0M1FOdXpCajZyRGlXMjFUWWJzNGYyS0lJX1liUUNldTAxWVJ3OFBJajVZenFiMDNYZEpYOXJKSElRcjh2QTU4TUR5VWRQNmRSV2FnSGJ5NWh4b3V6NkI1M2hKUkN1aC0wMjF5b2E4WDVacUlpSEdIV2xiOEE3aFFyTHh3NDJPT2xvQlZSZVdUd0U?oc=5",
       "fonte": "Rádio Rural",
       "publicado_em": "2026-12-15T16:23:11-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Grave acidente na BR-153: capotamento de carreta deixa criança morta na ponte de Barra Seca - Rádio Rural",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdTk1NWIyd19YMXJhYm44UTh6SURIWDhJTWp6RUVDbGRHdTJ3eDF0SDdDUUFGNHBoUkdEbEpuRmxnQkhWb3EzdzBhbWJYVWZxRm5MQkhkOGswT1Q4T3piY3hYQ3JKSUw2cTRhSlBMQjY1SE4zNUwwNzJZWF8xLWpGX01NS21EbEdJZnhkYnZQM0dWZEo1R3dXZHVhd0JyckhFLVZ1TVpGXzRDaF9GTWljd0RqaEt3WTJEbUVkcGFHN2JRUlo2RFF3eFp5eHg1b2tG?oc=5",
+      "fonte": "Rádio Rural",
+      "publicado_em": "2026-12-15T16:17:57-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -206,17 +206,6 @@
       ]
     },
     {
-      "titulo": "Motorista de van morre em acidente envolvendo dois caminhões na BR-153 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnI4RzRjNTJfSnRaSWNLcVdIVWdqMV9wbjVPeXhwR3NPeUxvQVExUlJKX2pOTFB0ay1ad1FXWS1DZk9iY2lZc0ZYT2F1OE91dlNJUVlPTlhtS0Yxa3lTX2poanEtNzlLTzVIMDVMbHRxTGRFVGVHVVRoek05YnMyQTlpeFB6YzFEVEpTZUY0UUVJUE9ZWjVIZzVDeHp3Mk1NZURnUXU1X1M?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-15T14:34:32-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Caminhão sai da pista e cai em canaleta na BR-277 em Cascavel - Rádio Difusora do Paraná",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTmVTQ1hQQTVpVXY1MHhheDc5NlgwZklZVE5SOFJwSml3dXBSRFY3eWduR3c4MVF5TGhEb2ZRdEgyR1l0c1p2R3p2WkZQVThhNlhnT1FsblRYN3pod1RpaGFReDJSVEVCM2lEdHBPSHl5akpfTFE1Smd4SEtHVk9ocHI1NW9aRkxjT0YwVXF6S3k?oc=5",
       "fonte": "Rádio Difusora do Paraná",
@@ -248,6 +237,17 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Lei dá nome de Raul Randon a trecho da BR-116 - PÁGINA DE POLÍCIA",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOekJiLWVjakt1ZWlOdy1WS3NwRVMxcGxSVGVkS1ZCWWVEUmFnYk1OeVUzNTFKTUNHSWw4SUREVFlobjNoazh1Z2h6UmN4Y3F5MTc1Z1ItZmI5SFZZSGRQMzhIUEVKZlF5MW9tbDhMVlUwem84dFRUdUV4YkxEd1JNU3FmZ1NJSEh0dlVBSC1LakF2c25BeTZwSzkzOA?oc=5",
+      "fonte": "PÁGINA DE POLÍCIA",
+      "publicado_em": "2026-12-15T14:02:08-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -339,17 +339,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre duas carretas e um caminhão deixa um morto na BR-116 em Leopoldina - RCWTV - Notícias de Juiz de Fora e Região",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVDM3c0NaRlp1bVQ2R3B0SVdwN21SNmViOThfSDBQVHZRem5EU21IOWFwWXdyVnpJR3FYcHlTZGZVOW5MZHdYR1lrT3pYU0llVmdxQlJjeWZWdHhSYUtmT3ZHRGhHZ29ZdjJtVjk3M2JTeGhKUzBwd0pmUFdVV0ZVeXdXVDJ3Rm5nbmZwUTRNTW5rQTVUenJYZGtTOUx0cHk3ZWFSZVphT2wwZWVhaWdROWF5LW5Od2_SAbcBQVVfeXFMUFQzN3NDWkZadW1UNkdwdElXcDdtUjZlYjk4X0gwUFR2UXpuRFNtSDlhcFl3clZ6SUdxWHB5U2RmVTluTGR3WEdZa096WFNJZVZncUJSY3lmVnR4UmFLZk92R0RoR2dvWXYybVY5NzNiU3hoSlMwcHdKZlBXVVdGVXl3V1Qyd0ZuZ25mcFE0TU1ua0E1VHpyWGRrUzlMdHB5N2VhUmVaYU9sMGVlYWlnUTlheS1uTndv?oc=5",
-      "fonte": "RCWTV - Notícias de Juiz de Fora e Região",
-      "publicado_em": "2026-12-15T10:22:48-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Vídeo mostra motociclista e garupa caindo na BR-153 após batida contra caminhonete no interior de SP - G1",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaTlyZGt2eGhxYXNZOGxrX3dWclh5R193SFJtSDI4VGVUWE1lT1NPSjFCQm05OVpYZVpQaExIZzNTM2tPUS1oNkRTQjdkeURoaDdydk5nalNsOXF0TGp3TXZ1Z0JMTDNLN2Zld29uU2ZrQk9CREItc3hIaXd1ekZyYUN2dnN3ZGxWWmVQNHppR3hvUmwwQTU1cnh1em0zTEZ6d2lOLXpWTFRBNk1mTzRDVG00YXZXM1hkazhjeTBCTXY5amdCYkItemN1MVBqUVNNVE03ZzI0SG9qSS1JNE9qdXpmU3A0UlXSAfYBQVVfeXFMTmZyLU9aX3JVZHRjMUwybHB0SmpfLVZweU9rUUg4RDgxZVFkMUx6VEV5S3BJbUZyUVVLWVJWbm9kRkhsaDEyWHpTaGZfcVhOempNXzRndlg0UnBJS3FTX1J3NnlGWVhLcjFqYTUwX050NXFZdDc5aTlveU1sZ3JianViaEFFb04tTDkxRUljX1RBTk5tU1FTV0RiRFFPZHIxcE1TdmRJT01BTTBsdzg3LUgwRjhIVTVoWE5tUU84ZnhtbjZHUExZVHRnMmZUQXRUUjExTldtWUlDa0VzZFNoRUV6Rk5JdThyd0lnbGxxeDVHVE4zZXRn?oc=5",
       "fonte": "G1",
@@ -383,6 +372,17 @@
       ]
     },
     {
+      "titulo": "Grave acidente entre dois caminhões e van deixa um morto na BR-153 em Japira - Portal da Cidade - Jacarezinho / PR",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZmFhMzl0eHRNRE5ZSjdNSWc2dWZtV2dGSnhCanN5QllhWFJiQTBWUFRTQ2l5UG94UDNyQTVDMERKSXJFM0loUE81cUpFdTRiamFMa3FQU3QwbDdfTkk5TnRfZmstaE9EMUNlWTVzRmFNa1ZVMXJsUVBwdjBFVm5FSXlrTWJ3dl9GZFRVeTFISnVSZHpKSXVtLUdFSldTSEFMNnJyZjVidnRNbE1UOXlVOVd3eDZscG13Q1JTb1huUmZnTzhPRG9xNXVrbnpYSklHRWd1cA?oc=5",
+      "fonte": "Portal da Cidade - Jacarezinho / PR",
+      "publicado_em": "2026-12-15T09:59:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Condutor de 36 anos é preso com motocicleta clonada na BR-381, em Ipatinga - Vale 24 Horas",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGZ3bXZvVWN3aHp3UlhVak10S0sxWnlfTnlVY2Zmbk9TNUJKbGtuUTMtSlpOdTNQNzBtLXZtcjVrT1RSSWZjZEJybmNjWHJrMnRPSC1YQUpFWmdvbXlCM1p5ZWItakJIMFpfN1RxOW85NF9hYVRKZ1A4UVo1UHlseHlidkVjVFJYNjZNTkFnRnFYQzRsbHhDMzhHSzEwVldqaVpsSGZmWXBoYVNPMm1JUGhacw?oc=5",
       "fonte": "Vale 24 Horas",
@@ -413,17 +413,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "PRF terá nova unidade operacional na BR-277, em Laranjeiras do Sul - Gazeta do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSnV1cWt5NzI0bnRTWk10RXhCRmFoZ1NtOFdTRV9tLXhTaUpTeXplQ29XRjVRWFVxd2FrT2pKdnpOdlN3eENzbjlleVJnYkhrWDRMcF9TWDNwc2g5QUp6SGNBR2VlM2tGT0N2ODlHejRFUF9KTU5iWXpLeEZUM1hsRFBEVWtxbE82RzNyTHFYR2lYSHJBejlIVVlNWDRGZ1d6UnFoeUh3?oc=5",
-      "fonte": "Gazeta do Paraná",
-      "publicado_em": "2026-12-15T09:45:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -625,6 +614,17 @@
       ]
     },
     {
+      "titulo": "Câmera da CATVE flagra saída de pista na BR-277 em Cascavel - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JT1VkbGxnNkdKZ285cWlGdGVSU2FnLXd4d2ktM091RnNnSlVmZWZZVDAxX040VkpjWENaY21McjNrczIxdTNoSzFfUQ?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-15T04:47:09-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Com som alto e cantando pneu, motorista desafia a PRF na BR-153, em José Bonifácio - Tanabi Noticias",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaE1rSDVXRk1pY014N2ctOTVCVktFdGhLT3ZsMHNfUnJpUmJ4ZjB1TGhVZFJBeWJUMDBOY2hnWXplMjhHMERLV25aMllKWTRMaXdPTVZkcVBiSnMtNmxMRVpNemg5enhGUG4xTHpsUEFIOVg5R3p4RlpqVFV1RWhlQXBfejE0U1duT01wYkk0WEFKNW5WVWgwMWU4OC1lb2hoX1RxQ0hjYWpvQUNwakM0aHBWNlpzMW1wcEtzXzJ1a2o?oc=5",
       "fonte": "Tanabi Noticias",
@@ -644,17 +644,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carro bate na traseira de caminhão e motorista morre na BR-277, em Morretes - JB Litoral",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWU1LVJpeXNER1B0MlQtT2NuTW9UMnVOOEphVmxNWGpjNmFKRHRrWHIzVE5zM3FrUUZHZG1PSlVxX19TdHlWWlRCb2oySTRYY202Y05DTGIyeVBoWHNDWFh1MEJvQ0ctOUJKMnhEZ3NtcE9yVV9qTl85R1JmUFQ0U2Y3OHU1OW9mZ2Y1alRZbHhmb0twREpQZHAtVUdXZUdwNXJOVUJyUktmN0dH?oc=5",
-      "fonte": "JB Litoral",
-      "publicado_em": "2026-12-14T22:07:58-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
