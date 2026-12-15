@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-15T15:48:10.990854-03:00",
+  "atualizado_em": "2026-12-15T15:58:40.289612-03:00",
   "estatisticas": {
-    "critico": 26,
-    "alto": 14,
+    "critico": 28,
+    "alto": 13,
     "medio": 7,
-    "baixo": 21
+    "baixo": 23
   },
   "itens": [
     {
@@ -97,6 +97,17 @@
       ]
     },
     {
+      "titulo": "Rodovia Fernão Dias tem trecho totalmente liberado após conclusão de obra em Camanducaia - Jornal Estância de Atibaia",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0VLLVBiODVWeWtrY0NqSVpHWEw5TUg1OWtCMFFYTXhQOFpIX1pxUXJQYXBCczdnZmZMVWlsOTh3alJhaWZQdjg0VTN6Mnc1T2QwQ3JtTTVZYTVpc2NKU0t3dzRzUU96b2FRcmRtb0U0dW1pNkV1TFo3Z2NUQXgxcGowamNxYmYySEFtbU9Eb25NUnJBUWhLUVBqb0p0YTEyT1NxTkNnRGo5blItQlF5b0FrQVZIUk1qT0I2NlF4QXhSbWRtX3dj?oc=5",
+      "fonte": "Jornal Estância de Atibaia",
+      "publicado_em": "2026-12-15T13:49:41-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Acidente entre dois caminhões e van deixa uma pessoa morta na BR-153 - G1",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaTlOZklPWmlEb0RZb2VvWDFvM0tUaWxpQkFuVVpkaVVIWTBuMkJjdWlKaDc3SnRCUjlXWjdiOWI1LXZyOUNuRWw4N0d2eFZwcmVRYVAtem1zRWRrUDNIVjR6S0lfYmR0anFqejB2RzZsd0dkWjVHeWxKaDRSVWRqdm9BN29PaXdtUVRrcUs4RmpTYzdYeGRSQS03OFJBbUhNY0hNOWR1Z041UlBESGlHbGctUDhjS0VRZ3ZZSC1Na0hlbU9fRTd2c2pkLXUzUWZvQ0FmVXhiZ3BWcWZuQ1drRmE2dk14dExlYTRKMTFnVW5EQdIBgAJBVV95cUxOTVp4TlB4UVRKdW1DWmhuS2p4SEUzNnpWNUF1U1BqRHRLcV9mYVd2UHFNckxSVG5kZ3lzeEJvdHl1UVAwTzJVdHdhV0pXNkxVUnpGQnhoam01UklPd1NHOC1MZzBRNi1wbnU5ZW83TnBudDF4dW93MjJzVDg1WHFrMUNlV2dNUDdLaUczWGVhX0FpazFGYmpwdEJOQTkzVHM1b18wYjg2SmwyWHFyNlAtcFJRdC1XanJwbEZqMXU1MnJfQmRScFQ3NG9iZmx4bEhYcHBGMEdsc1ZPY0VROWp4REVMb0tfNGRxX3NyS1RWQjduaU9EdnRMLXVybUttbTNC?oc=5",
       "fonte": "G1",
@@ -127,6 +138,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Tragédia na BR-153: colisão envolvendo três veículos mata uma pessoa em Japira - Tribuna do Vale",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVHFORllYQXE2TTFEbURrRUsxYm1wX2huTjkyN2N1UjFaMnBENzRfQklpb1VLdUFWRTZNbjFHVXdmSFNpRXNrTzZGQmVGVXBmc1JiS1dmSXE3WWNIWjFIVElrX0R5b1llSWxUQWdKeldLNnRuUUxPTVlEQjFlczF0SzVjU28wbDBGaVFIM3J1ZnF0UDduSkdhY0NUYTdrNDN3SkFlYnhNUlVuT1Z0bGdLd2ZVNjJ1U0g0N2c?oc=5",
+      "fonte": "Tribuna do Vale",
+      "publicado_em": "2026-12-15T11:56:17-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -196,17 +218,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre duas carretas e um caminhão deixa um morto na BR-116 em Leopoldina - RCWTV - Notícias de Juiz de Fora e Região",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVDM3c0NaRlp1bVQ2R3B0SVdwN21SNmViOThfSDBQVHZRem5EU21IOWFwWXdyVnpJR3FYcHlTZGZVOW5MZHdYR1lrT3pYU0llVmdxQlJjeWZWdHhSYUtmT3ZHRGhHZ29ZdjJtVjk3M2JTeGhKUzBwd0pmUFdVV0ZVeXdXVDJ3Rm5nbmZwUTRNTW5rQTVUenJYZGtTOUx0cHk3ZWFSZVphT2wwZWVhaWdROWF5LW5Od2_SAbcBQVVfeXFMUFQzN3NDWkZadW1UNkdwdElXcDdtUjZlYjk4X0gwUFR2UXpuRFNtSDlhcFl3clZ6SUdxWHB5U2RmVTluTGR3WEdZa096WFNJZVZncUJSY3lmVnR4UmFLZk92R0RoR2dvWXYybVY5NzNiU3hoSlMwcHdKZlBXVVdGVXl3V1Qyd0ZuZ25mcFE0TU1ua0E1VHpyWGRrUzlMdHB5N2VhUmVaYU9sMGVlYWlnUTlheS1uTndv?oc=5",
-      "fonte": "RCWTV - Notícias de Juiz de Fora e Região",
-      "publicado_em": "2026-12-15T10:22:48-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Vídeo mostra motociclista e garupa caindo na BR-153 após batida contra caminhonete no interior de SP - G1",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaTlyZGt2eGhxYXNZOGxrX3dWclh5R193SFJtSDI4VGVUWE1lT1NPSjFCQm05OVpYZVpQaExIZzNTM2tPUS1oNkRTQjdkeURoaDdydk5nalNsOXF0TGp3TXZ1Z0JMTDNLN2Zld29uU2ZrQk9CREItc3hIaXd1ekZyYUN2dnN3ZGxWWmVQNHppR3hvUmwwQTU1cnh1em0zTEZ6d2lOLXpWTFRBNk1mTzRDVG00YXZXM1hkazhjeTBCTXY5amdCYkItemN1MVBqUVNNVE03ZzI0SG9qSS1JNE9qdXpmU3A0UlXSAfYBQVVfeXFMTmZyLU9aX3JVZHRjMUwybHB0SmpfLVZweU9rUUg4RDgxZVFkMUx6VEV5S3BJbUZyUVVLWVJWbm9kRkhsaDEyWHpTaGZfcVhOempNXzRndlg0UnBJS3FTX1J3NnlGWVhLcjFqYTUwX050NXFZdDc5aTlveU1sZ3JianViaEFFb04tTDkxRUljX1RBTk5tU1FTV0RiRFFPZHIxcE1TdmRJT01BTTBsdzg3LUgwRjhIVTVoWE5tUU84ZnhtbjZHUExZVHRnMmZUQXRUUjExTldtWUlDa0VzZFNoRUV6Rk5JdThyd0lnbGxxeDVHVE4zZXRn?oc=5",
       "fonte": "G1",
@@ -246,6 +257,28 @@
       "publicado_em": "2026-12-15T10:01:18-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Colisão entre dois caminhões e uma van deixa uma pessoa morta na BR-153, em Japira - SOT",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS3JabV85c1VRT0VYNW5jUklnUThoTEpiYlRnb01RcGZXenV2Z2ZqRXdwRW1NNVp1TUhCb1BnRUZvRU5vZkw0RldtcUJNbTltTDdZQ0pEY3BKc1Q3TXdwYjljNnRxNF9IeXRSZEtkVDhnMUc5YUdkOGVCY0NOenhNVnhNdGY0a0xXNURFVGJtNWF1NGpGTmhETlBOM21fajlaQnJxNXlLZmhHYkMxMGctY2tCVVM?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-15T09:59:27-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Grave acidente entre dois caminhões e van deixa um morto na BR-153 em Japira - Portal da Cidade - Jacarezinho / PR",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZmFhMzl0eHRNRE5ZSjdNSWc2dWZtV2dGSnhCanN5QllhWFJiQTBWUFRTQ2l5UG94UDNyQTVDMERKSXJFM0loUE81cUpFdTRiamFMa3FQU3QwbDdfTkk5TnRfZmstaE9EMUNlWTVzRmFNa1ZVMXJsUVBwdjBFVm5FSXlrTWJ3dl9GZFRVeTFISnVSZHpKSXVtLUdFSldTSEFMNnJyZjVidnRNbE1UOXlVOVd3eDZscG13Q1JTb1huUmZnTzhPRG9xNXVrbnpYSklHRWd1cA?oc=5",
+      "fonte": "Portal da Cidade - Jacarezinho / PR",
+      "publicado_em": "2026-12-15T09:59:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-153"
       ]
@@ -372,17 +405,6 @@
       ]
     },
     {
-      "titulo": "OVALE: Motociclista sofre traumas e fraturas em acidente na Dutra em SJC - sampi.net.br",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVnQwQ0UzWUNHclZqNUlZV3c2NFhyYmhrX2lLTjBuSVZNRFFMZXAwQm91WmVETVp4eTNKWU5mQl9MNEFrY3lqUHFYQVpyUlNoUnowaTV5NzVtQy0xcDg1WWlCcWpsWlpDcVROXzRPdHVSZzJ2NTBET0dHdjhMTW4wbjlCMW5GUmhseG0tQm96YVItd0ZEZURkQlNnbngtWVE1WF9ySkdwbUFRVEt2a1JVSnJNVFF4dlpQMFdyNGhhNjlxQ0tlZ2V4ZGx4Z211dw?oc=5",
-      "fonte": "sampi.net.br",
-      "publicado_em": "2026-12-15T08:18:59-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Pedestre morre após ser atropelado por caminhão na Rodovia Anhanguera em Limeira - Rápido no Ar",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOW5Cc1RTbko0bm9IbW1MQ1RablNpX1FwTVozZEdVbm16ZUwzMHpUVXA3QUI3d0d3M201Q3o3MTZKaUNVV3hnTnpKT19pT1pCVjV2WkpvSEtGLXlHbHRyX0c3aXBPYXo5RUtSdm9DdGZXOU95THJyMVFCOGxMNjVocjhBVmhyNjdxUDJja2h0NTVHd1VId05YejYyZWNRYVFTQjZjOEVlU1JWdEnSAbABQVVfeXFMT1EzbkowMExUQUk4NDA2WWVGSjMwb3lfYXNlc3lEek52cVRfMVVEaTctdU0xLWE3OTVkbGxKV3A5d0JUTDNqeU83N0tWbFJUT2hEdWtxLW1lX05mdUdiU1RhUndmYUVvLWlXam5WVVktMlZ1eTFaT2VTdndGQkRyeHJhLU1UUkJYeEgzMWc3TnZCRkNVRkJpalhvaGFvZkh4d0hjZDhRd1FWSDlwaFU5UUg?oc=5",
       "fonte": "Rápido no Ar",
@@ -471,6 +493,29 @@
       ]
     },
     {
+      "titulo": "BR-324 E BR-116 SERÃO LEILOADAS COM R$ 14,3 BI EM INVESTIMENTOS - Bahia Econômica",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaEgwWllNUW5CS3l4TDZBeVFLUmh5MTFQZFFuOHBVb0pvZGFIOGZ2RkVNWmN4UTNmbHJNdkJOT0IydEhzU3hBTW9VUmNIX1h2eUdCWmZwZ0pER0d0dHBIdjdxcmE5RUVRYjc4QTlHRlFMMGhJUFpuckxEdnhZX2FZSVNkc2h6bkR2bUFnUE00a1UtNWJGOHkzNkNkcmlONzNTUlNSUWZkb1FBVHJTWG9pUg?oc=5",
+      "fonte": "Bahia Econômica",
+      "publicado_em": "2026-12-15T06:13:45-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-324",
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Câmera da CATVE flagra saída de pista na BR-277 em Cascavel - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JT1VkbGxnNkdKZ285cWlGdGVSU2FnLXd4d2ktM091RnNnSlVmZWZZVDAxX040VkpjWENaY21McjNrczIxdTNoSzFfUQ?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-15T04:47:09-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Com som alto e cantando pneu, motorista desafia a PRF na BR-153, em José Bonifácio - Tanabi Noticias",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaE1rSDVXRk1pY014N2ctOTVCVktFdGhLT3ZsMHNfUnJpUmJ4ZjB1TGhVZFJBeWJUMDBOY2hnWXplMjhHMERLV25aMllKWTRMaXdPTVZkcVBiSnMtNmxMRVpNemg5enhGUG4xTHpsUEFIOVg5R3p4RlpqVFV1RWhlQXBfejE0U1duT01wYkk0WEFKNW5WVWgwMWU4OC1lb2hoX1RxQ0hjYWpvQUNwakM0aHBWNlpzMW1wcEtzXzJ1a2o?oc=5",
       "fonte": "Tanabi Noticias",
@@ -523,17 +568,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Aparecida de Goiânia abre licitação de R$ 41,8 milhões para erguer viadutos na BR-153 - Jornal Metropolitan",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iV3Y3Z1dmYVZIVXJFbVR5MHJfaGJwUGZ1bUZiZ09yTktCZnh6MS0xaGVhOG9VbldfSzRCVHA0bGFoamsyWFhmajlNTlE4VWItcm5zYUthNHpEeFpOUGhwbGJlTW5VYVhGZVp6aGxyaUdDbFQ4NTdFblJ3?oc=5",
-      "fonte": "Jornal Metropolitan",
-      "publicado_em": "2026-12-14T21:25:35-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
