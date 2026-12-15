@@ -1,12 +1,45 @@
 {
-  "atualizado_em": "2026-12-15T17:16:53.904000-03:00",
+  "atualizado_em": "2026-12-15T17:42:05.781269-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 14,
-    "medio": 7,
-    "baixo": 19
+    "critico": 27,
+    "alto": 13,
+    "medio": 9,
+    "baixo": 18
   },
   "itens": [
+    {
+      "titulo": "Simulado de acidente mobiliza helicóptero na BR-101 em Criciúma - TN Sul",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU09IbElSam5KRjhfSHZnSWxlVmF5TWl3T1oyX2c4eFdheFU5N2dlQi1jcHFSLThvdEV4bFdZd3phalNNOEpwV1hDOTJJWHJTcm9EMlh1NWlzdHFWWHJlcTBGQWxvX0Jodzg0cERoQ1A2dWRDNTVIS3M3ejBXaENId1pjd1g?oc=5",
+      "fonte": "TN Sul",
+      "publicado_em": "2026-12-15T17:30:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
+      "titulo": "Criança de oito anos morre em acidente com carreta na BR-153 em Concórdia - Michel Teixeira Notícias",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1JOREJZb1Q0cEdpUnBvTTRaMGtRNFR1MGYwcXBETlNMN2ZadWJvY1JXd3ZFaDVGN2VYQ1NQTi1tS3FNbjB2LWVKblFPaXF1SWtzTG9Xd3MxQ0ZWbXc3amJuOGF5QUZIbDlqa0tySHpUYmZHYzBlVGdhWDg4dXhGMXI4Snl6YkFqSS00MW95bG5KamlYcXZJeExiZThWLXo5aXFqWjhGOUZWWEYy?oc=5",
+      "fonte": "Michel Teixeira Notícias",
+      "publicado_em": "2026-12-15T17:25:46-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Rio-Santos e Via Dutra terão obras e interdições até sábado - A Voz da Cidade",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWHdFRFVHSnFzZ0g3azYyN1AxTlRYdkljaWJFblpwZUVLa0JKX3F5VzdNaTZJZi15dzZTY3VWZWx2alMtZGRuZUFlVmszYl9kckl4M1BBXzdlVVFMWWJGNU45VV93YkdjT0xZQ2dMdW93T1k3OVR5ano5eWF2ajlWUVZBNTBqdEVjVXRUVFRkV2o4dw?oc=5",
+      "fonte": "A Voz da Cidade",
+      "publicado_em": "2026-12-15T17:07:04-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Grave acidente na BR-153: capotamento de carreta deixa vítima fatal na ponte de Barra Seca - Rádio Rural",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNEpYblplTUstVWhXa1dTaFNpX3pmREotenJHZDhZbDhTSTJ2YWRpeW9HTEs4RTNHNHVuZHM1RGo0U3JZM1R0M1FOdXpCajZyRGlXMjFUWWJzNGYyS0lJX1liUUNldTAxWVJ3OFBJajVZenFiMDNYZEpYOXJKSElRcjh2QTU4TUR5VWRQNmRSV2FnSGJ5NWh4b3V6NkI1M2hKUkN1aC0wMjF5b2E4WDVacUlpSEdIV2xiOEE3aFFyTHh3NDJPT2xvQlZSZVdUd0U?oc=5",
@@ -107,6 +140,17 @@
       ]
     },
     {
+      "titulo": "Motorista de van morre em acidente envolvendo dois caminhões na BR-153 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnI4RzRjNTJfSnRaSWNLcVdIVWdqMV9wbjVPeXhwR3NPeUxvQVExUlJKX2pOTFB0ay1ad1FXWS1DZk9iY2lZc0ZYT2F1OE91dlNJUVlPTlhtS0Yxa3lTX2poanEtNzlLTzVIMDVMbHRxTGRFVGVHVVRoek05YnMyQTlpeFB6YzFEVEpTZUY0UUVJUE9ZWjVIZzVDeHp3Mk1NZURnUXU1X1M?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-15T14:34:32-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Caminhão sai da pista e cai em canaleta na BR-277 em Cascavel - Rádio Difusora do Paraná",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTmVTQ1hQQTVpVXY1MHhheDc5NlgwZklZVE5SOFJwSml3dXBSRFY3eWduR3c4MVF5TGhEb2ZRdEgyR1l0c1p2R3p2WkZQVThhNlhnT1FsblRYN3pod1RpaGFReDJSVEVCM2lEdHBPSHl5akpfTFE1Smd4SEtHVk9ocHI1NW9aRkxjT0YwVXF6S3k?oc=5",
       "fonte": "Rádio Difusora do Paraná",
@@ -152,14 +196,14 @@
       ]
     },
     {
-      "titulo": "Acidente entre dois caminhões e van deixa uma pessoa morta na BR-153 - G1",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaTlOZklPWmlEb0RZb2VvWDFvM0tUaWxpQkFuVVpkaVVIWTBuMkJjdWlKaDc3SnRCUjlXWjdiOWI1LXZyOUNuRWw4N0d2eFZwcmVRYVAtem1zRWRrUDNIVjR6S0lfYmR0anFqejB2RzZsd0dkWjVHeWxKaDRSVWRqdm9BN29PaXdtUVRrcUs4RmpTYzdYeGRSQS03OFJBbUhNY0hNOWR1Z041UlBESGlHbGctUDhjS0VRZ3ZZSC1Na0hlbU9fRTd2c2pkLXUzUWZvQ0FmVXhiZ3BWcWZuQ1drRmE2dk14dExlYTRKMTFnVW5EQdIBgAJBVV95cUxOTVp4TlB4UVRKdW1DWmhuS2p4SEUzNnpWNUF1U1BqRHRLcV9mYVd2UHFNckxSVG5kZ3lzeEJvdHl1UVAwTzJVdHdhV0pXNkxVUnpGQnhoam01UklPd1NHOC1MZzBRNi1wbnU5ZW83TnBudDF4dW93MjJzVDg1WHFrMUNlV2dNUDdLaUczWGVhX0FpazFGYmpwdEJOQTkzVHM1b18wYjg2SmwyWHFyNlAtcFJRdC1XanJwbEZqMXU1MnJfQmRScFQ3NG9iZmx4bEhYcHBGMEdsc1ZPY0VROWp4REVMb0tfNGRxX3NyS1RWQjduaU9EdnRMLXVybUttbTNC?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-15T13:25:20-03:00",
+      "titulo": "Estudante de 21 anos morre atropelada por caminhão após cair na pista contrária na BR-277 - Tá No Site",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUjBwUE9nQm9JZXdKRTd5LXZPTVpvQVhKc1ZTeVdCWUpZQk14NjJDNFdCcDhXQ0wyaUNTSl9XYTBtLW1vYk5MQnlHeHhMRVEzMFNHbXEzcjYwTFJRRlk3c3JzT3JDUXlqd1NSNnpGSkcyVklyeDFHU2s5V0E0b0Vxbmd6aEZ1eU5zTGxJdldxN1ZrWi11N0JWazFXTm5SMlZFQTg4TndiNFFFYjZFbXZWUmotYnczWmZFVzlheTJ3NHFTeFluaGxnbW5yNExsazlp?oc=5",
+      "fonte": "Tá No Site",
+      "publicado_em": "2026-12-15T13:06:39-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
-        "BR-153"
+        "BR-277"
       ]
     },
     {
@@ -259,17 +303,6 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Acidente entre duas carretas e um caminhão deixa um morto na BR-116 em Leopoldina - RCWTV - Notícias de Juiz de Fora e Região",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVDM3c0NaRlp1bVQ2R3B0SVdwN21SNmViOThfSDBQVHZRem5EU21IOWFwWXdyVnpJR3FYcHlTZGZVOW5MZHdYR1lrT3pYU0llVmdxQlJjeWZWdHhSYUtmT3ZHRGhHZ29ZdjJtVjk3M2JTeGhKUzBwd0pmUFdVV0ZVeXdXVDJ3Rm5nbmZwUTRNTW5rQTVUenJYZGtTOUx0cHk3ZWFSZVphT2wwZWVhaWdROWF5LW5Od2_SAbcBQVVfeXFMUFQzN3NDWkZadW1UNkdwdElXcDdtUjZlYjk4X0gwUFR2UXpuRFNtSDlhcFl3clZ6SUdxWHB5U2RmVTluTGR3WEdZa096WFNJZVZncUJSY3lmVnR4UmFLZk92R0RoR2dvWXYybVY5NzNiU3hoSlMwcHdKZlBXVVdGVXl3V1Qyd0ZuZ25mcFE0TU1ua0E1VHpyWGRrUzlMdHB5N2VhUmVaYU9sMGVlYWlnUTlheS1uTndv?oc=5",
-      "fonte": "RCWTV - Notícias de Juiz de Fora e Região",
-      "publicado_em": "2026-12-15T10:22:48-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -570,6 +603,17 @@
       ]
     },
     {
+      "titulo": "Policial morre atropelado por motociclista bêbado durante blitz contra embriaguez na BR-277 - Canoinhas Online",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMzFtdVE3dHVEQkY5S012S2poTXZyd1NMa3M1SHNEdGRvM2tRbzdNNU91M1VXVEJWZS1Wa1o0eXducEQ4WnBSek1RdmlFelpKVUZSNjNfOGVoVFVZRHFYcFVSMU9qVFctWEhWdExiLWFLNXNlbjJ4V3NYeW1OT25neEk5Z3FCdlBiTTkxV0ZubzBmYWpNZmR4OE5HaW9xOUU?oc=5",
+      "fonte": "Canoinhas Online",
+      "publicado_em": "2026-12-14T22:30:40-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motorista de 42 anos morre após carro bater na traseira de caminhão na BR-277, no Litoral do Paraná - Banda B",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWHRQTnNVOFo0bkJIekFpNTRSb0JwZVlPUWFUUmxKWTFjWXRxTHFRUmFxUWUzam9QNkhBTVhRSUYyVmZ0Vm54aHRhcjVCWWRrendhbUpMeHQxTDBiVmxrTDcwVjRsTE9YOW5DSnFfTWdRRlJTNHdRa1hlcE5mV2lZelJhbFhabjIzbVhBTFZ0d0VMZHhaTlhUV0NBb2l6REY5Z1hRY05uRW9Fa2p5SDVkTHJQT1owSUhxb1lvUjN2cDlxdV9peGYxS1BWTE02SVnSAdQBQVVfeXFMTndRdFhvMWhsVlRxYWF4OXFCZkZ4THFkU2doV0FNeURtUTJRN0k0UWZBT2RKWklCNzFlaU5pOS1BMV85M3kxby1mM296azlPMXRhcDM4c3dBQ1pldVVEYnhVaVJYZWM5V1VwZTg4S3VRZjJGN1lqSUROT0psOTRCVWNkZjQwUnJVYThyVXY1TTNqRVpDb3hnTFNBVndRODVic3gxNzExWWU4SGhCWXJueDQ5cTZ0OEhfY1RVbHpLS3pRQ1hLV19MZk8tbVNmdlB6LXc0c0Y?oc=5",
       "fonte": "Banda B",
@@ -622,6 +666,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Aparecida prevê gastar R$ 41,8 milhões em dois viadutos na BR-153, mas obras ainda não têm data de entrega - Mais Goiás",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMUpkMHJNLTBzWHpnZno3TzlJV1ptN0hpUm01eHUwbVphRzJtMlN0RFpDQUxmSlBRc0h4blV3cHFuOEZTU2VnMWhUQkVZNDV3bTh4ZnZybDI5am5ubkhpajA3UTIxRmg2Wmk0RExSWE9LWXhrTXFFMXlhYU9FbDZLVTE2bnBBS0VWZjR5dmJraW5PUG4wYnRsYkFvRmt5Q2dXdV95Yzhlb3RwY1NsVjdwN3FWQXY1VnpXSjFPSTFER2laVFJNN0xQdGN3TVZxZ1pWUUV4WTdJQlRRMUhMZFVDaE95alh1SWROTk9sN0V4QmhFUzN5?oc=5",
+      "fonte": "Mais Goiás",
+      "publicado_em": "2026-12-14T19:59:54-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -688,28 +743,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "\"O quadro é delicado\", diz irmão de jovem atropelada após parar para ajudar motociclistas na BR-116 - abc+",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN25BOERraUczRzFWOGo1MXA3VWFpdkp6blpnQk9EUkNFYjczUXhSbEppcldPblJRN1JnMkMyblVzbXR3ckJkaTNySHZWRkhWcU5KUjEwdDhiQXc1LVloallRM0dwVEptU1FDVDlXdC1vM0Z6ejk1MmZJUWtPTDNUd0FCM1hEb3hXcTAtSGxVZ1owT25vN0wydFpLRVg5TF85MGJzWmszNFR3bEtpR3g4Wld5OE9BU2k1cVZLdmVYWm1BZTNMcngw?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-14T18:19:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Fernão Dias terá obras de recuperação do pavimento em trechos de Guarulhos e Atibaia - Click Guarulhos",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU2laTEwyYjRLY2x2aGpMTmZhRS1mMGd3NnFCNnhDemhZRXFyeHJDSUVFUHNJb2RvcXBQS2sxb0J5RUFJS3BvVURzcEJHU3pNRlJ3ajRPTktxeW1ndlIwZDJOOVcwWkNWRURKeHpESUliczVlZHNQVGt0SGdLcXJXa3FLMmYyTGhKZ2NPZ1Q2OFB0cC0xekJERDJ1ZkxwSFk4TXh5bUlUMVV0bktlRWZDcnBSSm1UQWN2dEZVYWZuaWZjem9BMHlSRnNR?oc=5",
-      "fonte": "Click Guarulhos",
-      "publicado_em": "2026-12-14T18:03:04-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
