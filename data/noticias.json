@@ -1,23 +1,12 @@
 {
-  "atualizado_em": "2026-12-15T11:19:17.847300-03:00",
+  "atualizado_em": "2026-12-15T11:32:29.217741-03:00",
   "estatisticas": {
-    "critico": 35,
+    "critico": 32,
     "alto": 9,
-    "medio": 6,
-    "baixo": 18
+    "medio": 7,
+    "baixo": 21
   },
   "itens": [
-    {
-      "titulo": "BR-101 terá faixa interditada para reparo emergencial nesta terça-feira em Porto Belo; veja trecho - Portal Menina",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVlZUUFlxUlY3UTVjR2xYWVdXMFZIOGxaTHNja0ZEREk4VTNDRER5Ry14ckd0Yy1lVEJiRXZzRThyamJtTUI2WWlrSkkwTkxGdVNRTlF2M2dhRkxTUGdScHdfaVh3bTQyY1FxQmo2ajdmRHVtbXFjc2JTZUdBdU5IQTV1SXExSWhaVkpvMEVEdDBvZzVWQjdZcW9EQlhUc1piMlROT05lRWJMSXQ3dzE0d1NPZkhjU1dHQnRjNkFoRF85WnlL?oc=5",
-      "fonte": "Portal Menina",
-      "publicado_em": "2026-12-15T10:46:39-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
-      ]
-    },
     {
       "titulo": "Acidente envolvendo carro e defensa metálica é registrado na PR-151 - Mídia Sudoeste",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS0dFTTdQbDZYcUFaZnBtN002dVM3MC1rbGluNmhjMllhVjVuZnpBN2VUV2w1SlgtRmlKcXU0TXlpZWtaY1hmaUJWNURVUUF2b2NTWXdvVG4yeFpYWWRuX3RmU3JEa0V0UXZOY25GWXNDUDZ1X09RX3l3ejUwTXotMVN6MndNcGxzM2U4LTk1emRkVU9pdVQ2NUpCOXRpQnNUYmt4dDJUOGQ2LUE?oc=5",
@@ -63,6 +52,17 @@
       ]
     },
     {
+      "titulo": "Câmera registra acidente entre moto e caminhonete na BR-153 em Rio Preto, SP - G1",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQzVMMUNYVTd2cmlTRGpFNHlRaG9JSHhScTRaUXZMbjV3bHZ0YnJrRU1wUmpPVnJDUHI4Q0ZjS0lfWmtzVGRYQ2VTYktMclE3STR2cGVONWFYa2JjWXNzVC1qVUtLQXozRmh3RlhndmRhY3RVWFZiXy1DMGFRSllHbkZNZW5nWkpyajBReWtNdlBuVTlGZTlwOWNUY1E2WWlCS3BSOXFHNjNzbFlSa1MzNzhhNkZkTmhVQkszNTBMOF9FUHQ3WWlkVTNDaDRDY3oxS0RN0gHiAUFVX3lxTE5Md251RE8tbW56LVdObkJ5OUdrc2h4Wmp5MmRZcUxldTdNNkR0djlmdl9xd3BCWGFzS1VNb21jTFh6S3lsVjc2aDBUX3ByN1NuM2VvQWFhY09LbGU1TlByVWxCNjBOTWNtMnZSUzBpYTdycUF0SF9vblFxU3RMRC1qM3dtVnJTa05kZ09zUDFVbGhYVklTcEFOTzdWOW50by12TTlYR05NaVFZTW5wTEJwaUxmeW1rTC1lenB2SHQ2OWZ1Y2xqdWpSeHI2RTNZN1YwRHM3bkM4bGdiOVd2bjhoenc?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-15T10:01:18-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Colisão entre dois caminhões e uma van deixa uma pessoa morta na BR-153, em Japira - SOT",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS3JabV85c1VRT0VYNW5jUklnUThoTEpiYlRnb01RcGZXenV2Z2ZqRXdwRW1NNVp1TUhCb1BnRUZvRU5vZkw0RldtcUJNbTltTDdZQ0pEY3BKc1Q3TXdwYjljNnRxNF9IeXRSZEtkVDhnMUc5YUdkOGVCY0NOenhNVnhNdGY0a0xXNURFVGJtNWF1NGpGTmhETlBOM21fajlaQnJxNXlLZmhHYkMxMGctY2tCVVM?oc=5",
       "fonte": "SOT",
@@ -85,6 +85,17 @@
       ]
     },
     {
+      "titulo": "PRF terá nova unidade operacional na BR-277, em Laranjeiras do Sul - Gazeta do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSnV1cWt5NzI0bnRTWk10RXhCRmFoZ1NtOFdTRV9tLXhTaUpTeXplQ29XRjVRWFVxd2FrT2pKdnpOdlN3eENzbjlleVJnYkhrWDRMcF9TWDNwc2g5QUp6SGNBR2VlM2tGT0N2ODlHejRFUF9KTU5iWXpLeEZUM1hsRFBEVWtxbE82RzNyTHFYR2lYSHJBejlIVVlNWDRGZ1d6UnFoeUh3?oc=5",
+      "fonte": "Gazeta do Paraná",
+      "publicado_em": "2026-12-15T09:45:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Simulado de atendimento a acidente com produto perigoso é realizado na BR-101, em Criciúma - Portal Engeplus",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeDdzUTJ6Y013dDhfbWpvLVMyMjNfMGpmZWFMcHBFX1NaVTAyV2oxdEJBbS1HVHo1VTluUE00eXJKOXprVkt0aG5zVllUdV9JNWdfc3VUaldHaWZWZWVSOVZyTUxBRmFZTmVta0ZvRFExVHhZSm1tVW90LW93ZDlUTG9ENDFYODBCYTFyVmNBMUk2cUtCRTU2ODRVdkUzdmdUNWxxQkRTbnVzT2YtSGc?oc=5",
       "fonte": "Portal Engeplus",
@@ -93,17 +104,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Acidente com dois caminhões e van de carga deixa um morto na BR-153 em Japira - Tá No Site",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeXlHaF93c1NvaHBxbUFfcnVyak1TSUtXay1mYWVvaDNENVBJbFJRekxkMEU3Y0hoNERsRW9iUlBkWEVfUmU0Q2xoTzdJWWY3bDZRVURRQnp2RUQ0b3g2Y3NpaVpKc0hNX1Vnc0JCcDJYQmFTUGRMTXJOdmJWNG9sWk5hcExhcjg2MTVKQWVMQURHRHNNb290MVdtYmlRNGg0LXRya0IwNWRmR3hCbk5QNjlWNTlqZFdNUGZsdXBSbzA?oc=5",
-      "fonte": "Tá No Site",
-      "publicado_em": "2026-12-15T09:39:29-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -151,6 +151,17 @@
       ]
     },
     {
+      "titulo": "Queda de árvores atinge veículos e bloqueia trechos da BR-476 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaTRLdjI2bTlHenZHNmpBWFBfcC1EMzVfdFM3N2FONW9zOE4tS3dLUFJDQkx6UzlKTDUyazJzS0xLeEhPY1BWdXp6bU9uUWlqbUhZTXE4WkdwSTJ3cjdVRU81dzRlVkNHRkE0VVZYNzJBUWFtTVJnNkNxNTFsRGViNVVUd1lnRnl3ampWQlJsdDRoeldmYy0wUFBlRjhudjVINEN0LVFLc3lvaTZlT3hVRTlxekFXeTJuanZFR3haX2JtZFkxTmh3V3VSVzZUT1A50gHfAUFVX3lxTE1zaWREQkhrdnpoX2FWOS1Da0E5bFVwdDFGNE1fSGlOeUpodzhIVHIwT3U2b3U2UmhBU3pyR25qRGVmZ0ZFRDg2c3ZZMXo5eWVOMkY0NG1GZHVUN1V6a0VLb3BldzJIRnJXV2F3VEVmemlWV0E5S2V1S2xOMk4zVUVMWHhlLURraGM4dGM0eTJxX1g2ZHR2VXpFcFlSQmQycXNqOWg3ZmZ4Tl9aZFgwUDVFSlQteXRzaUNCMFFZUmpiLUlOWDJ6dkZHVnlNeEM1cWM3azJUQ2NjMEtzMTc4SWs?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-15T08:54:08-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-476"
+      ]
+    },
+    {
       "titulo": "Motorista morre em acidente na BR-277 em colisão com caminhão - Band News FM Curitiba",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSkQtM1Z1Sk9Va1M5SmRNdEd6QzEtZFpSMkdub2h5dUk5YzZJRXhpakNkQmlBSkdORmJodVFZX0otSVRuWGhXLUFVS1lUdHpxdVY2LXNKNFd0ZnlHUGVwRjlPalJoaC1yb2xVeXRjYkFNMlBsczhfVjAtUFZ1MllJNVdrdmtVanhta09PSnp1eVZGSEYycDdKeg?oc=5",
       "fonte": "Band News FM Curitiba",
@@ -159,6 +170,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Mulher morre em colisão envolvendo três veículos na BR-381 - drd.com.br",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbG0xWjNUQ0hUazhwV0NzZm90cnBWTm9fN0UyUWlveXNjTnd3QUQ0bDdJNHpFOUJxa19ldHlOanRieEVteUh6SDFiLTNkTE9nd19QbFJWdFc0ZWRrYU1sNHRtb1VnWUhwS19lVmNneWVqWW91NnpSRXkxMUJGUVlXYy1QLXQ?oc=5",
+      "fonte": "drd.com.br",
+      "publicado_em": "2026-12-15T08:32:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -280,6 +302,28 @@
       "severidade": "critico",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Com som alto e cantando pneu, motorista desafia a PRF na BR-153, em José Bonifácio - Tanabi Noticias",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaE1rSDVXRk1pY014N2ctOTVCVktFdGhLT3ZsMHNfUnJpUmJ4ZjB1TGhVZFJBeWJUMDBOY2hnWXplMjhHMERLV25aMllKWTRMaXdPTVZkcVBiSnMtNmxMRVpNemg5enhGUG4xTHpsUEFIOVg5R3p4RlpqVFV1RWhlQXBfejE0U1duT01wYkk0WEFKNW5WVWgwMWU4OC1lb2hoX1RxQ0hjYWpvQUNwakM0aHBWNlpzMW1wcEtzXzJ1a2o?oc=5",
+      "fonte": "Tanabi Noticias",
+      "publicado_em": "2026-12-15T03:54:09-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Rodovia de MG que liga Itabira à BR-381 opera em ‘Pare e Siga’ por obras; veja trecho - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObnpKazhSeDZnRzBLSkR0UXdfNFIyaWREMGhpOEgtekZYTHFmVHAxX1FpWXRXSTZFMzVFYzQ5TGNzdHM1VFBMWm1CX3FDSEdFX1Jlc2ZRdnFHZHNObU54WWNWRkNndTNkMkkwdmVFcVZXbEoyU2llMzJ5OUZmYktiZ1RoM0IydktyNmZZYU1IVmxzUmM4VjZtakxOeEpUT1BIQmJyYnc1aEl2TDR0UkVRSnQyYlZGNV9seTFKUVdfN2tTc2U5UWc?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-14T23:26:18-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -547,6 +591,39 @@
       ]
     },
     {
+      "titulo": "Mulher morre em colisão frontal entre carro e carreta na BR-381, em São Gonçalo do Rio Abaixo - MaisVip",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVDlpSlJTQTF0RTlSd3V5M0JZUWxqUGsyc2p6dWhlQl9rWlhwZjBtQ3k1MlBXTmUxZ1lsVnBuTnh6Tk83TEFQeE9tWmpiVFBRc01LTElPVW5DRGI2LUg1WERBN3hobGE1d2w0NFNOdTM1dEZBQXo3RjR5TkNiS2NoelhpNmx5clJnMU5TWjNObzY0YWI2dFRham04cGRqYlMtMHNsN2xlWFhSRzU4WWptZ3NLNVp1dHR1WlJOOVI4REJWNEhKZnFMVjlYT2hSQQ?oc=5",
+      "fonte": "MaisVip",
+      "publicado_em": "2026-12-14T15:53:16-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Batida entre carro e caminhão deixa um morto na BR-381 - Patos em Destaque",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fQm5ucU1ENkk4WDNtQTlqREJ3cjU2SmhKVk9lU1BKZE1tU3lVUDVUYnp3bzl2R1ZEaEJ4aldWdkh0NnBoQWxWd0tKTHNHclhDdG1BT0pmYngyQkpLOVFQZWxCcw?oc=5",
+      "fonte": "Patos em Destaque",
+      "publicado_em": "2026-12-14T15:36:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Moradora de Ipatinga é a vítima fatal do acidente que interditou a BR-381 nesta segunda (14) - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQekJ5MERLcl93dDEyc0pJZkdUWXJXSUtQQXM1V0xBczltVlg0NEcxQXBBUUJxWi10QjFGSVJ1WUZ6UExQS21JMS0yNGF0bUhoYnJSTnVKZDBRT3hTMTBrc01sRHdOOFUtci1CWmluOU8tSUM1WDZFcDJodm9NUFh3alRZS09TNEE4S3l3WmpNVjNYdDFBSFNoVHdMTVdmQS1zc3JkdzJqbDl2QU5oZkRFOVkwYWQ3UFZwQWVqZm9PLTY?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-14T15:21:12-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Motiva Costeira realiza simulado de acidente com produto perigoso na BR-101 - Jornal - Folha Popular",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2dNcEpELVFSS0RUZEsyeUxOWTlHUmJPMGVpcU8yNU5BS3hndlRvajhjUEFoVHB0TXBqMG1RQ1BlamRsWFlfcjB3NDYzUEhvSW5oejJOVEoyQ25WdGNadldaWThMRDBQcXJhNzNKNDA2WmZLWDZNNmpsYW1xSnMxcXh6aXcyREw1eXdfOElaNWt0enBSbTFYdlpQN3lnSzVjTlR3Y2pxd0F2SE5DU2RUOFVSZWZWSnJxaGl6R182ZkU?oc=5",
       "fonte": "Jornal - Folha Popular",
@@ -580,14 +657,15 @@
       ]
     },
     {
-      "titulo": "EPR Iguaçu inicia construção de unidade da PRF na BR-277 em Laranjeiras do Sul - SOT",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd1ZuU0dZMFZzR1BKVnBIamowS3A5QUgwcEllSEtJMkJiQU5ha29JYWQwQVV4ZG9ncWJtTUVBbVFEOHd2WUpzSVlOSWJuMHJSYzlWS2JTX3ZRREtYSVB4dndZbkxMdjdReWNYT2xycEtXMmpIdDBhcVBHX2pVMDg0RUVScjBwc2dZcG1melE1V2F1bGJ6YWRBdFVJWWxWcXdITVg3ZEhCVzlRUmtJbzZXcg?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-14T15:02:26-03:00",
+      "titulo": "BR-324 E BR-116 SERÃO LEILOADAS COM R$ 14,3 BI EM INVESTIMENTOS - Bahia Econômica",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaEgwWllNUW5CS3l4TDZBeVFLUmh5MTFQZFFuOHBVb0pvZGFIOGZ2RkVNWmN4UTNmbHJNdkJOT0IydEhzU3hBTW9VUmNIX1h2eUdCWmZwZ0pER0d0dHBIdjdxcmE5RUVRYjc4QTlHRlFMMGhJUFpuckxEdnhZX2FZSVNkc2h6bkR2bUFnUE00a1UtNWJGOHkzNkNkcmlONzNTUlNSUWZkb1FBVHJTWG9pUg?oc=5",
+      "fonte": "Bahia Econômica",
+      "publicado_em": "2026-12-14T15:04:12-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
-        "BR-277"
+        "BR-324",
+        "BR-116"
       ]
     },
     {
@@ -621,6 +699,28 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Mulher morre presa às ferragens após batida entre carro e caminhão na BR-381 - Vale 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMGFTMEYzZnBYWW1HZk41WVlOX3BlOXludUNsd1BtZmJVWl9pLUFHWWZfTUZjZ3Fjel9XQnFnOGNOWmhHd0ZXbHMxMXE1eDhTazlzQ21BTUNEeE4yc2lmTUVfRDNzMnVzUjJqRGtqT1pkN1J6Y3l2UmFYR3JWLXJrOXNWNkUwSTVQSmpocnNFN0RUUXljWTRuekRqLTFoakhERURWMDRNd3A0Q203UHRvWkFEaFVUU1k?oc=5",
+      "fonte": "Vale 24 Horas",
+      "publicado_em": "2026-12-14T13:43:37-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Recuperação de pavimento na rodovia Fernão Dias (BR-381) altera tráfego em trechos de Minas Gerais - Motiva Rodovias",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSFVOaDkxWkI5Z0RuamFIaXdUalFXLXB2bU84QVppdlVZNXpyaW1lWUFXSjBMNjVTcjNTTnh2X01fc0I1RnBJcWhmaGI2R2hCSTg1NlplSkF1V1Q4dUZucnBtbUc2MXJyX0ZUUTE1RFgwUTFVa1RtaTdoYkVVOGZMVnRqbS0wNndwd3pVVTVTSC1ZUGh3RVpJRl80QVBwRkpfeWxab19MSGUwTlRLM044YS1Relk3d3ZUV0Nz?oc=5",
+      "fonte": "Motiva Rodovias",
+      "publicado_em": "2026-12-14T13:36:05-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -665,94 +765,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Servidor da Guarda Municipal de Americana morre após acidente na Rodovia dos Bandeirantes - Porto Ferreira Hoje",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbk0tSThmejUybFNDN2FuY284Z0tLZDY4RW8wMUlJNXBNaUZFbUhMWmdzM1FPMnU2VjNHSFl0S1RnRTU4cTc4SkN5ekRmUHMtdmY4blNZQnpEdC1NNXZiQ3hhZHdIMDJKQ2pQOVIwa1pGbHpzZWZrcDUxUl9MamZnU2FJNEdOcC1sLXVxaGpzb0pLeFlJT3RBTUQ0N010Z3JFZGtDbmlSelItTVVWU0JZamhLZWtMd0RSY05ITFM3dXVHYWhGZTJwaGRFNndsczhJdWE1YmQtako1T1Q5YzRJ?oc=5",
-      "fonte": "Porto Ferreira Hoje",
-      "publicado_em": "2026-12-14T12:20:31-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
-      "titulo": "Capotamento de Honda Fit deixa uma vítima fatal na rodovia Anhanguera em Sumaré - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQXZTZEduOGJRTW9zZi04MHQ2blNfR0J2aUFXUUM2SzY2TXV0SlhSbHpLbFh0NDlLWG8xekdDTU9QQXBSYXFPMG8tWk9oOG1zWXhMeTQzcWh0RmRobDF0bktsUUZUaFdRdVFOYjFCREo2MERuZEMxUXo0R1BrNDdHQUxfRUxtLWNLbkFVdWRJVi1GMUtRY3VneGMzNHBlM0xjb3c?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-14T12:19:07-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Colisão entre carro e caminhão na BR-116 deixa uma pessoa morta e três feridas em estado grave - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ3FEdkJYNnhMYzZUZjNXMndZTHRSa1oxN3p5SXFFbnJ1YW1GMkhxWFM2R3J0akFobzh1WHJLVVl4NVMwT1Y3TEg4VDBONHdZOGt4M1VwaklhWHhEYmhpUjZ3azJxbjRILXpBc09WTDViUzZPc2xqa0x0YnlRcmlwTmtkODA0YXNTN3FNSktHbGdXYlVxaWtWZ2RxbnV2cjFxVExPcFpCVk4zZEZyNUlxallTRjlaX2Zqa0RRR0I2NGRPRVh0MWpFR2xydw?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-12-14T11:59:33-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Morre Anderson Kremer, policial atropelado por motociclista na BR-277, em Paranaguá - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeFVZazBuRDRTWnRWZ3BEYjBDaTN4SEg2c0JGTHpPOTZiUTZ1NGtJMUlTWHFtbFkzVmR1TWlaTTZfMjdFRExsRkNtVlNUSFNWOXNxQXRJNGViN3liZkVaMmJVOWo3bDRFUjdveG9ibHJ0VUlSWVZud1hQZlJnbjBiR2FGMHhmVEh3OU9zVC0tZTNPdnJ3NnZVa1UxWGRzX0t1QS13WjBHSzVGQktHdnRQSUxqZ3dsam03amc?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-12-14T11:59:28-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Jovem de 21 anos que morreu na Fernão Dias é identificada - Terra do Mandu",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnk2UkJMa3JsMWptVVQydzNlY3d2Wk1rUEpNcnBvU3l1bzcwTGE4cjY0VWFxNWlFRVhGQm1ONW1tb2VrMXBKVWtKZUg1VFFnZ1hzM3B3M01mWkNYZ0VrQjF3MHZjRlJ1WUFqa3lqdmdlX0I2TlRRbGNlRE5VMkZpeTB6UFl4MGpfOVFmLTAyQ01vMlF5d1lDcEh2d3dHbU1kVGpNLWdMMlgxNkU?oc=5",
-      "fonte": "Terra do Mandu",
-      "publicado_em": "2026-12-14T11:53:51-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Mulher de 21 anos morre em acidente de moto na Fernão Dias - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbVV6UFBoeE9uUG1IeXdKSXNlREpJN2dyeU5iR1d6bFFqYmlQWVRrOHR2eWhiZHFVVld0VUFTanAzTFBaRmxfbWJNbXJoeVdlRlF2UnpjNjg1Wnk2UGI4UFZmeHNtaDVwbWFIVENWanNwaHBqNkRLTW82a3VCWUw2SC1rRVgtaHl4UlhMZDREVkRLV3hrLVVz0gGcAUFVX3lxTFBFVXJVVm1YWm5kTzdpRUNycEdXbURqZ2pyamJhQ2VMZTFabUxFVzAzTDhyTjc0VmthRkZ0ejI0YmN4UGFIWkNjRi1Hb1cxR2NmS1RfVHZ6R25qbEJJT09UdVhLcFdVai0wLWlPV2V2VUMyU28yQ3NvY1VRWmFobWpUWHZXV2Jmcy1sTVhDTGplQWdkRUZBQVBfbUUzSw?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-14T11:47:23-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Jovem de 21 anos morre após acidente envolvendo duas motos e caminhão na BR-277, em Céu Azul - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT2ZQdENNYmJYYVBwMlVlUDMtOUF2THBzSnMzYzNIUGFPMm5iYWpOeDd0b1BrZ3p4SGhVdkRhTk9qZGlQcW1jdHVLcC02WmU0bzlZbnBQcEdxZm4xcmJIa1ZmLXRZVlJhTGc3aWo2eWJwMzhPZVd0b0EtbWtSbDU0RnpfVUsxcWFEMU9OekRFTldkZmdfLTFTMFhxUnlhcHNrTHhPVDBPYWZKOXdVVjJnSk95QlYxdF9NdXVyUTRSc2Z2SnNmaHlXMmJzTGtNb0E?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-14T11:34:30-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Sampi Campinas: Engavetamento com cinco carros provoca filas na Anhanguera - sampi.net.br",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUVKS2FGTmNvYU9Wd1hFcThTekRseTk5RUhuNFQ0ZlZSQUlHUjJ4Y2VTNTdqS01wYnFjZkxlTWxreEtoRG4tRHpoTTNSTmFxSUFlRFhxeDhKT1BBWFdmd2pzVzc4dl9CWG1vWTEtVWtacExNN25HUlVlNmVOQXFkcndSNWkzQ2RIanlDNzVldFBUTnJlSUtSNnNBX0pvUVp0aGNHZjBkZzFHN2xRbXlOS3gtaks0UF84MjFfWXVkUQ?oc=5",
-      "fonte": "sampi.net.br",
-      "publicado_em": "2026-12-14T11:31:38-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
       ]
     }
   ]
