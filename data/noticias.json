@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-15T06:06:28.263562-03:00",
+  "atualizado_em": "2026-12-15T06:27:59.055532-03:00",
   "estatisticas": {
-    "critico": 36,
-    "alto": 13,
+    "critico": 34,
+    "alto": 15,
     "medio": 9,
-    "baixo": 20
+    "baixo": 19
   },
   "itens": [
     {
@@ -30,6 +30,17 @@
       ]
     },
     {
+      "titulo": "Trânsito ao vivo Rodovia Anhanguera, km 36 – Cajamar/SP - Destaque Regional",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQUtmeDFDWVlweFVoZHptWFQ2TW1qbG13QXpaZ3RjbURET21jQUF0Z0h0cGFvMHdEdFVfMWNJZ29wYzJRLWtPSnJ6VWIwNWh4VXo3dVF4YXJRM2VaVUlqTGM0dGVNUkVqWFlJenVpTHhScnpGTWZXYlMtUzE5bXJjWnE4TWlCXzJmNm5CeQ?oc=5",
+      "fonte": "Destaque Regional",
+      "publicado_em": "2026-12-14T22:20:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
       "titulo": "Carro bate na traseira de caminhão e motorista morre na BR-277, em Morretes - JB Litoral",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWU1LVJpeXNER1B0MlQtT2NuTW9UMnVOOEphVmxNWGpjNmFKRHRrWHIzVE5zM3FrUUZHZG1PSlVxX19TdHlWWlRCb2oySTRYY202Y05DTGIyeVBoWHNDWFh1MEJvQ0ctOUJKMnhEZ3NtcE9yVV9qTl85R1JmUFQ0U2Y3OHU1OW9mZ2Y1alRZbHhmb0twREpQZHAtVUdXZUdwNXJOVUJyUktmN0dH?oc=5",
       "fonte": "JB Litoral",
@@ -38,17 +49,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Aparecida de Goiânia abre licitação de R$ 41,8 milhões para erguer viadutos na BR-153 - Jornal Metropolitan",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iV3Y3Z1dmYVZIVXJFbVR5MHJfaGJwUGZ1bUZiZ09yTktCZnh6MS0xaGVhOG9VbldfSzRCVHA0bGFoamsyWFhmajlNTlE4VWItcm5zYUthNHpEeFpOUGhwbGJlTW5VYVhGZVp6aGxyaUdDbFQ4NTdFblJ3?oc=5",
-      "fonte": "Jornal Metropolitan",
-      "publicado_em": "2026-12-14T21:25:35-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -250,17 +250,6 @@
       ]
     },
     {
-      "titulo": "Nova unidade da PRF será construída na BR-277, em Laranjeiras do Sul - Catve",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0pHTlVQU1c0Z1o4SlJIMEI1eVM1LXZzNEthWm1RZmZ6UHBpdmxqVGItMWJ3eXk5aF94V2s3RDM5YzNTb01lVnlvOWlWZnc1RFk0alJvZXZPRy1OQXA3WXdyNGhnekdZMzNXZnBKTDlxX2Rwbk01aFNjRGJfQXlqS0lkN1NISExSaV9QOXpLelJ1QVdnaDlFNlJucUpxQU13czB4NQ?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-14T16:25:31-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Jovem de Borda da Mata que morreu em acidente na Fernão Dias é identificada - Portal da Cidade - Pouso Alegre / MG",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUTh4dUdOZ3ZGZVJzemFFa1BHeEtmWi1HLWZtMTlXSDROLVJ2bmh4S2VOcEZmNk4zTXhNNFpBSmMtVE15aDFKSjZ4S0NMOS1lQmR6ZnVmUTloLXJJeHR0RGZ3YXl6aGtScUo3cnlhTmRQSnBxMmQwZXVvY3dwU0lodEJ5c0NxMEVlQzJvNGxjSS1HM2VoTzlBZXB1Z0ktWFZoYzREYjVtQUgzdU04SFNRZ25GQXFYR1lTV0phRWdEWXdGLU9yeHVIbWlYTTg1OVdi?oc=5",
       "fonte": "Portal da Cidade - Pouso Alegre / MG",
@@ -283,10 +272,10 @@
       ]
     },
     {
-      "titulo": "Moradora de Ipatinga morre em acidente na BR-381 - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTU5XTlVsb3RxVU5iUWZZSTBQNWFySkc2SmEzZm5TOEFJRTluMDJUY2E1dkZzZWR6RjVySzZnWHdKeXprczV3U18xVDBXT1lGamRpdUdmUExxQy01UzJKcngxckhfUDhORndDUmlZdlZuQnVBMEM5VUcydHFtbzJFZndsMDhEbWxGeFVlZVhwUVI?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-14T15:54:48-03:00",
+      "titulo": "Mulher morre em colisão frontal entre carro e carreta na BR-381, em São Gonçalo do Rio Abaixo - MaisVip",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVDlpSlJTQTF0RTlSd3V5M0JZUWxqUGsyc2p6dWhlQl9rWlhwZjBtQ3k1MlBXTmUxZ1lsVnBuTnh6Tk83TEFQeE9tWmpiVFBRc01LTElPVW5DRGI2LUg1WERBN3hobGE1d2w0NFNOdTM1dEZBQXo3RjR5TkNiS2NoelhpNmx5clJnMU5TWjNObzY0YWI2dFRham04cGRqYlMtMHNsN2xlWFhSRzU4WWptZ3NLNVp1dHR1WlJOOVI4REJWNEhKZnFMVjlYT2hSQQ?oc=5",
+      "fonte": "MaisVip",
+      "publicado_em": "2026-12-14T15:53:16-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -313,6 +302,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Motociclista de aplicativo fica gravemente ferido em colisão na BR-153, em Rio Preto - Diário da Região",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPemJVNXFjRy1sREhBNXc3YVdIQmJRTHRBZ3BYbnh3TXI5OHdvUWpibHJ1dFJQd0t6VmZWM1gyNXZYZFJHYmZ3bmJxVkJoeUdrOEhkY1d1OGx5ZVlmVDFKOFNBUnVVVmszUTFNajdIWEhXai1aQ1BySTMxRmE5Qi1HdzV2Qi0ydF82eHkxRnVlenQ0cUhpRWhGczBMYUhLQnV5eHk0UEwzYjAyWElqUi14akx6MWx6SVQwb0FIeQ?oc=5",
+      "fonte": "Diário da Região",
+      "publicado_em": "2026-12-14T15:08:01-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -448,17 +448,6 @@
       ]
     },
     {
-      "titulo": "Batida entre carro e caminhão deixa um morto na BR-381 - Estado de Minas",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWEVpQjZWVk9VbzFieURMRFBHbVkxRnUxSjE5VzZjXzV2cEhfQm5fVWpoNVZEWTRqNHJFOUNCWWhXaVlvZThMYlNiRm5uXzZjYnhFRC1FQUpLSmFjNldCOThoei05MXo1NmtSa0hva1VaSVN0b0VuUGJ0cGpBMVl6d1JDTC1Hc0twUm9YWXFlQVRWWjQ0TzRJTVNTTElXWjVtOGd6OWpWUdIBrAFBVV95cUxOVU5yanlRVHRGN3JjWmZvSG9zS2xOaEFjcVVfN3RNUzZfTVhkSHpfOXY2MnNhUFpGQXZNdURJMWFhSDNpQ3dEdzhXT1lqNERRV0ZOU0Nrc3FJU1Y4Zk5GMFJZdmFUTUthQ19kdkFubUM0X1lhM0xwME5USl9oWVc0OGtEdlVNakgtTVYwUl9QWWVnVV9vUHNEZElOZTZiYWNXUFUtcnlmekZMTzlJ?oc=5",
-      "fonte": "Estado de Minas",
-      "publicado_em": "2026-12-14T12:03:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Colisão entre carro e caminhão na BR-116 deixa uma pessoa morta e três feridas em estado grave - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ3FEdkJYNnhMYzZUZjNXMndZTHRSa1oxN3p5SXFFbnJ1YW1GMkhxWFM2R3J0akFobzh1WHJLVVl4NVMwT1Y3TEg4VDBONHdZOGt4M1VwaklhWHhEYmhpUjZ3azJxbjRILXpBc09WTDViUzZPc2xqa0x0YnlRcmlwTmtkODA0YXNTN3FNSktHbGdXYlVxaWtWZ2RxbnV2cjFxVExPcFpCVk4zZEZyNUlxallTRjlaX2Zqa0RRR0I2NGRPRVh0MWpFR2xydw?oc=5",
       "fonte": "CBN Curitiba",
@@ -503,17 +492,6 @@
       ]
     },
     {
-      "titulo": "Uma pessoa morre após colisão frontal entre carro e carreta na BR-381, em São Gonçalo - DeFato Online",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNXgxRzdUZjdCcFF6UFlPNVM3V1ZyZ2VTOWVHSldoR1FzWGVPdEFZalZHT2IxWF9VUldQd19NMDh2Ry1CMk1jNEtTWjRwOXJQYXNILXRPWlp5YTdDdUgzNVdZakp2czRCSG1qc1BNbFM5NjBvMlUycmc4amgzaEVLVzlfVF9nWmZ4ZVJoOXNabEZydXhxV241NmlRd0NpN3RaaGFXYi1zRnRZRjFxVEF6SUNRaw?oc=5",
-      "fonte": "DeFato Online",
-      "publicado_em": "2026-12-14T11:37:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Jovem de 21 anos morre após acidente envolvendo duas motos e caminhão na BR-277, em Céu Azul - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT2ZQdENNYmJYYVBwMlVlUDMtOUF2THBzSnMzYzNIUGFPMm5iYWpOeDd0b1BrZ3p4SGhVdkRhTk9qZGlQcW1jdHVLcC02WmU0bzlZbnBQcEdxZm4xcmJIa1ZmLXRZVlJhTGc3aWo2eWJwMzhPZVd0b0EtbWtSbDU0RnpfVUsxcWFEMU9OekRFTldkZmdfLTFTMFhxUnlhcHNrTHhPVDBPYWZKOXdVVjJnSk95QlYxdF9NdXVyUTRSc2Z2SnNmaHlXMmJzTGtNb0E?oc=5",
       "fonte": "Marechal News",
@@ -533,17 +511,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Motociclista de 21 anos morre durante colisão lateral com carreta na Fernão Dias - Portal da Cidade - Pouso Alegre / MG",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDAzd3drQ09uRkFKTkVpZllEU25DeUt2Z2hPM2tEU3daYzduUlMtMHVwQVgtMElBYzM1U2E1YVVtbnRmLXJZdU56TENxaWpZbXc2dlRGbDNSN0JtSUtxR3lNaGxVWnk3RVNBbFFvV0kya1FlOThxZDRzaC1XMEhKTGNQQjZEb2FKSEVHN1MyLUxuZEZYZEpZeHcxMmF3WnA4SWlVYUNMR19wTjNBUlQ4RjBvUU9UbFJMc1g1Wnh2bkhwRktqRFUxQTg0UTEzMGZrcG9GbjRoaWR2UQ?oc=5",
-      "fonte": "Portal da Cidade - Pouso Alegre / MG",
-      "publicado_em": "2026-12-14T11:14:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -800,6 +767,17 @@
       ]
     },
     {
+      "titulo": "Acidente grave na BR-153 em Uruaçu mata casal de 26 anos na madrugada - Diário Goianiense",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmpEdmlFS2wzMXNQN3BMeXAxSkQzWGx5SlE5YXpOalZpdWVtTXd5OXB4XzZ6Q1NJdEU4dkVPVG80NWJTQ2ZzRUpRZmJpY1hMemRtekcwcUJCZm8yeGFrczZvTFVZeWVSZUFURFlid2g3bXF6ZVlTc0ROOTluUFBaY25DTlA1MlhTSXl4R29WV3VQcUstMTV5SlctZW5SS0kxdV9IMnRJTnh6Y3dxa0RSbGcwaw?oc=5",
+      "fonte": "Diário Goianiense",
+      "publicado_em": "2026-12-14T08:33:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Casal morre em acidente de moto na BR-153, em Uruaçu - CBN Goiânia",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOalcxTUY1RGlsV3BmT3NqZ0N0Y1BUbWpLRkU0UXVlZ3RTcUVFR0p3NFNIVnpMaGZ3aHV5eWVLX25PTi1xaXBVNERkdDVuZklaT0tQSERRWTlBcDhBcVVDTlJYWXpOaEt5b3M2aWpQWHpyZ0hVTzJ2U2Z3VU9IUV9TZC1ZampkWXdpS3dhOE14cUYxcXlVR3lEV21fYk95VU5VUUt4cmdR?oc=5",
       "fonte": "CBN Goiânia",
@@ -841,6 +819,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Ônibus de excursão que levava crianças tomba na Dutra no RJ; acidente deixa um morto - Midiamax",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQazlCRC1oY2pReHpXMDQtNjF1dldzTlZCWmI3YjJTNXpMNFZ4TmVtY0FUcEpNRUJ2dkJTdzdjTTdaYWhDLU95eENzQlFuMkRRX3dKOGpZMUlPZTZpSGdHRzBSVlRHc2RkcFBTMmVBRXd0Rlg3WWFGeXhrM25HT2tvX1c0QVJwaGN5TUZMX3BpUENnTzgyaUNlVzN3c2xIZDRhWUVFMjcxNA?oc=5",
+      "fonte": "Midiamax",
+      "publicado_em": "2026-12-14T07:56:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
