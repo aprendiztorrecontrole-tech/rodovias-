@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-15T17:48:43.980578-03:00",
+  "atualizado_em": "2026-12-15T18:16:42.087088-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 16,
-    "medio": 7,
+    "critico": 23,
+    "alto": 15,
+    "medio": 9,
     "baixo": 19
   },
   "itens": [
+    {
+      "titulo": "Carro com família bate em defensa metálica na PR-151, em Jaguariaíva, e ninguém se fere - P1 News",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmNSZ2EwUmtJZ0VMTDRXdnhmTk5jd2laVWIteVJNUU13VUdfd3luMDZKMzFHOVFMRTBhelBOVERheEl6X0ZKMlFOUHl4cXdzOG9kSXA0Q3NYbGFHcHhYdzJXN000djkxTGp1VDNvQkdibjYtYXVKUC10UXRpR0VBM0tOLWNST1NLZ3RsSUE5RlBYVEhhTlFpUXFHc2tzbU9MRG53UUMzNXhLMkhZS2J4RWZQcjVuX1Ry?oc=5",
+      "fonte": "P1 News",
+      "publicado_em": "2026-12-15T17:49:29-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
     {
       "titulo": "PRF divulga boletim de acidente fatal na BR-153; imagens de caminhoneiro vão ajudar na perícia - P1 News",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbW91X3gwNWVhSUxpd3RrRUgwZnhvTnc3ODRzLTZqZUV3YTNLLUtqRUg4QmhkUVF2V192V0NFdWJlNl8tdTNwbGVfMTQ0a0lvR29yLTMya09xbUFnTl9xUzEzMG01VDRNQXlDSGdES21HSTRXSGtnNGhaVUItc0c2ZEFXbjZyUFdyeF9jWFBteEZ2SnRGQ051OHdRMVEyTi1hZUloUkxMRS1XOXhXOUtGbm50eTNZS0FqbVI3NHU2VVRkd0k?oc=5",
@@ -47,6 +58,17 @@
       "publicado_em": "2026-12-15T17:23:00-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Rio-Santos e Via Dutra terão obras e interdições até sábado - A Voz da Cidade",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWHdFRFVHSnFzZ0g3azYyN1AxTlRYdkljaWJFblpwZUVLa0JKX3F5VzdNaTZJZi15dzZTY3VWZWx2alMtZGRuZUFlVmszYl9kckl4M1BBXzdlVVFMWWJGNU45VV93YkdjT0xZQ2dMdW93T1k3OVR5ano5eWF2ajlWUVZBNTBqdEVjVXRUVFRkV2o4dw?oc=5",
+      "fonte": "A Voz da Cidade",
+      "publicado_em": "2026-12-15T17:07:04-03:00",
+      "resumo": "",
+      "severidade": "medio",
       "eixos": [
         "BR-116"
       ]
@@ -96,6 +118,17 @@
       ]
     },
     {
+      "titulo": "Motiva conclui obra que gerava congestionamento diário na Fernão Dias - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYjlHeEFaVmdlWFFITk5uZjMtT00xbXdMMnE2bnNHeWg3dnI2WDA5TmJSaHk3WFJJTzlyTkNrbU0xZEducDVzUmN4SzY4bms5MU9HOFl2TGVhWWlRZDRCOUpUQlhOOTdEWGNLWnR5TjNVbnFnOGhCcWdXQ3I0Z2JyYkhRQkFtcXA3Z1dBVG1MaS1XNE55MG9rWVNWMy1rTHpnT216Rm9n?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-15T15:54:49-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Homem fica ferido em acidente na BR-153, em Talismã - G1",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVWl4WEVVU3dGRno3MGlRVi1hVXVMbGNOdERCcjFnSVlvMGV0RjhKZ2ZjOG83NEJzc3lROHpuMkNyemtiV3J6MWwtLTROOWwxSU8xWUVROEtTeGl0YlZ5NjB4RmZhTm82dDZsZVFDZHlYRjdPOGFmbUVOZTNJVllUdXVSSjZERHFoNmNUT3R2WUZMUXBXRG9GREtXTHZrdE5Xb09aeVRXcWp2T004WlRZNkVhSVNsWGh1NnowYTAxckxHaDJYZlHSAdQBQVVfeXFMT2RqX3pobmdMNFhBTXEtMExsYUFiZEdWUWpHaWJvTTVxTWhoRi1RX2tIelhxb2ZpbENVRjFGVmQzNUtfUGxqUmZ0aHp4NTlYOWVmSXd2c0dYeENaQXhNY1loYkZ0NWNtMzZDaFcxdS15WGhRRWNyTnVJckdCUlpnTTFNU0JLSTV6QlBNVUgxelZScmJkOEpaYlEyaWc0VElNMVlOOXZJU2V2U3E1dEQza3FpNDlzWndfR08xWk43UVVzNWNXRDRpSUJWRHo1SHliQ0VqU18?oc=5",
       "fonte": "G1",
@@ -129,17 +162,6 @@
       ]
     },
     {
-      "titulo": "Caminhão tomba na PR-151, próximo a entrada de São João do Triunfo - Portal RDX",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHRadmpvdHBYX3lEM0Y1UnVPemZOd082UWYtazg5OWdFSC1vQldIMkhpa2ZMemRNbnE4ZnUxaHZySUIxbGVVSy0wMlM2SmwwTHJqMWN4Qm5RTmsyTk9vdm1HM3pKVDA4a3Z3UFlsU3htMl9LaXpRTkZBZmw5bHg4bHNwLUgwbXdJWlEtU05TbFVnS1lld25pd2tGRnVJUHc?oc=5",
-      "fonte": "Portal RDX",
-      "publicado_em": "2026-12-15T14:58:49-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Caminhão tomba na PR-151, próximo a entrada de São João do Triunfo - Portal da Cidade - União da Vitória / PR",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR0NyVlE0T05jM0FCVU9iVkdBVVlXRnlialFpSDJIbHdXSWJ3QU4wdlV6bjh1bGNxTDdCeVBfWFRydFRJd2x2X3p0VldERk94N2plRkNQczdlaWRZN18yZmcyQUR4djU1eVhYZkhQblZPcVRuQnpfNW5NNXZ4Z2JnWFdILU9NUEFld2owenV1aFNiRkxxX3hBeFZOQktsV0gySF9ydDBITUFxX3ZBWDFRVFJBd0ljYWpkVkxOY2VhNVBELVFaWGZJ?oc=5",
       "fonte": "Portal da Cidade - União da Vitória / PR",
@@ -159,17 +181,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Caminhão sai da pista e cai em canaleta na BR-277 em Cascavel - Rádio Difusora do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTmVTQ1hQQTVpVXY1MHhheDc5NlgwZklZVE5SOFJwSml3dXBSRFY3eWduR3c4MVF5TGhEb2ZRdEgyR1l0c1p2R3p2WkZQVThhNlhnT1FsblRYN3pod1RpaGFReDJSVEVCM2lEdHBPSHl5akpfTFE1Smd4SEtHVk9ocHI1NW9aRkxjT0YwVXF6S3k?oc=5",
-      "fonte": "Rádio Difusora do Paraná",
-      "publicado_em": "2026-12-15T14:13:14-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -215,6 +226,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Estudante de 21 anos morre atropelada por caminhão após cair na pista contrária na BR-277 - Tá No Site",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUjBwUE9nQm9JZXdKRTd5LXZPTVpvQVhKc1ZTeVdCWUpZQk14NjJDNFdCcDhXQ0wyaUNTSl9XYTBtLW1vYk5MQnlHeHhMRVEzMFNHbXEzcjYwTFJRRlk3c3JzT3JDUXlqd1NSNnpGSkcyVklyeDFHU2s5V0E0b0Vxbmd6aEZ1eU5zTGxJdldxN1ZrWi11N0JWazFXTm5SMlZFQTg4TndiNFFFYjZFbXZWUmotYnczWmZFVzlheTJ3NHFTeFluaGxnbW5yNExsazlp?oc=5",
+      "fonte": "Tá No Site",
+      "publicado_em": "2026-12-15T13:06:39-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -438,6 +460,28 @@
       ]
     },
     {
+      "titulo": "Caminhão tomba na PR-151, próximo a entrada de São João do Triunfo - Portal RDX",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHRadmpvdHBYX3lEM0Y1UnVPemZOd082UWYtazg5OWdFSC1vQldIMkhpa2ZMemRNbnE4ZnUxaHZySUIxbGVVSy0wMlM2SmwwTHJqMWN4Qm5RTmsyTk9vdm1HM3pKVDA4a3Z3UFlsU3htMl9LaXpRTkZBZmw5bHg4bHNwLUgwbXdJWlEtU05TbFVnS1lld25pd2tGRnVJUHc?oc=5",
+      "fonte": "Portal RDX",
+      "publicado_em": "2026-12-15T09:17:54-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Nova unidade da PRF será construída na BR-277 em Laranjeiras do Sul - O Presente",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNV9tSm00Q1RXN1NYMGU4akIzOXpNTVp4TlBpSEVXNkEtWld1dlNrcHdkSjlXUXQwRU5aMGxMTzQ1VzhrYUtYVS1pdUtDeVYzd21qclotQTBHT004UWlhdEhzWmd4di11dkRkU2FtVWw5Vk1za3VhMnRaak45M0JCZVhBY24zTDFZVkY5OE1KMk04LVBBTWhjdU8yMXUxeTlGNFRLWkZ3?oc=5",
+      "fonte": "O Presente",
+      "publicado_em": "2026-12-15T09:12:28-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motociclista sofre fraturas em acidente na Dutra, em São José dos Campos - Costa Norte",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcHpULVJQQ0JDdHNvNXBCT0NrVGR3ek9WQ1ZrdlpSZlVSbnVkN1NlVnNzUE04T0VXTmJ4REllWndnX1UwZ0R4aEh5a0FCUWFnc2Z2VmV4Z2hvVnV1UFp4a3FuYzFvV1RZYzRwenE1SDZNMEFfN3lldG9tNmh2UXh6SHBHR0RnM0FPM3AtbURRX2wxSWJ2dlprODZmYjNmdVBhWkhaMzhZZVJRNndYUnBHanRR0gG3AUFVX3lxTFBWZ0NBbFdwNHFPRWxCd2Z6OE5ZSFJPRjFGRGVCUlN5amR1WFNEQkNhMEllV20yTjhHaWpaM0htWkExd1M5N0JzNUllSTJ6QkVSTGJwZDNmRHpEaFZDaGphdXVXNzVnZEY2SmNxRTN6NVppenJOQmhaYVFaMFltN1V4OGxLck1tNVVWMGYzejJZc0ZpYlZjOUlSUjVmU0huLUMwTGxHaWwzc2xuRmotWlRUdzB1UFk2Yw?oc=5",
       "fonte": "Costa Norte",
@@ -603,28 +647,6 @@
       ]
     },
     {
-      "titulo": "Policial morre atropelado por motociclista bêbado durante blitz contra embriaguez na BR-277 - Canoinhas Online",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMzFtdVE3dHVEQkY5S012S2poTXZyd1NMa3M1SHNEdGRvM2tRbzdNNU91M1VXVEJWZS1Wa1o0eXducEQ4WnBSek1RdmlFelpKVUZSNjNfOGVoVFVZRHFYcFVSMU9qVFctWEhWdExiLWFLNXNlbjJ4V3NYeW1OT25neEk5Z3FCdlBiTTkxV0ZubzBmYWpNZmR4OE5HaW9xOUU?oc=5",
-      "fonte": "Canoinhas Online",
-      "publicado_em": "2026-12-14T22:30:40-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motorista de 42 anos morre após carro bater na traseira de caminhão na BR-277, no Litoral do Paraná - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWHRQTnNVOFo0bkJIekFpNTRSb0JwZVlPUWFUUmxKWTFjWXRxTHFRUmFxUWUzam9QNkhBTVhRSUYyVmZ0Vm54aHRhcjVCWWRrendhbUpMeHQxTDBiVmxrTDcwVjRsTE9YOW5DSnFfTWdRRlJTNHdRa1hlcE5mV2lZelJhbFhabjIzbVhBTFZ0d0VMZHhaTlhUV0NBb2l6REY5Z1hRY05uRW9Fa2p5SDVkTHJQT1owSUhxb1lvUjN2cDlxdV9peGYxS1BWTE02SVnSAdQBQVVfeXFMTndRdFhvMWhsVlRxYWF4OXFCZkZ4THFkU2doV0FNeURtUTJRN0k0UWZBT2RKWklCNzFlaU5pOS1BMV85M3kxby1mM296azlPMXRhcDM4c3dBQ1pldVVEYnhVaVJYZWM5V1VwZTg4S3VRZjJGN1lqSUROT0psOTRCVWNkZjQwUnJVYThyVXY1TTNqRVpDb3hnTFNBVndRODVic3gxNzExWWU4SGhCWXJueDQ5cTZ0OEhfY1RVbHpLS3pRQ1hLV19MZk8tbVNmdlB6LXc0c0Y?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-14T22:16:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Carro bate na traseira de caminhão e motorista morre na BR-277, em Morretes - JB Litoral",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWU1LVJpeXNER1B0MlQtT2NuTW9UMnVOOEphVmxNWGpjNmFKRHRrWHIzVE5zM3FrUUZHZG1PSlVxX19TdHlWWlRCb2oySTRYY202Y05DTGIyeVBoWHNDWFh1MEJvQ0ctOUJKMnhEZ3NtcE9yVV9qTl85R1JmUFQ0U2Y3OHU1OW9mZ2Y1alRZbHhmb0twREpQZHAtVUdXZUdwNXJOVUJyUktmN0dH?oc=5",
       "fonte": "JB Litoral",
@@ -710,28 +732,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "New Fiesta fica destruído após pegar fogo na BR-369, em Cascavel - CGN",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRy1LVTYwMnV2Um1MVVFKUDl0a1lzVGJpUFpGbjA4ZUFnbFpud21xemYxYndJNHh6alZ0cjVRT1ZiVzVEMEZPNG5iWmt5b0RQTmtKaEpPajBZN2pxSTdheHZLOUxOeDNaZE1sY3VCQTlxdVQ5NG92X3c4Mzh4b1RRemppZE9hR201ZnlkelBUVUc3LVF2dzh4SGRrakRJR1E?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-14T19:30:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "Acidente entre caminhões complica trânsito na Fernão Dias, em Estiva - Terra do Mandu",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSGc0NjY5V3V0V3BBOWwzeGIyblpab0NXYUF6OXZJMmtyYzl2NFBXTHB0aHltcU1salZCWnhKSzNqbTJYWkJFM0hrNG45bWREM1BRRkNjdER4NmdLZGxTVnZ4REpqc0dPamRuWHhwU04wR05XclpFRFEzeld2N0F2Qnk5UjVXTU9JXzVMbWFJUnN2WmR3WmZEcmRwalVXM3o4THM4RTNrMkVId3ZPRElrTUNxMmZqVGJa?oc=5",
-      "fonte": "Terra do Mandu",
-      "publicado_em": "2026-12-14T19:09:34-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
