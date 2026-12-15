@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-15T02:10:05.278240-03:00",
+  "atualizado_em": "2026-12-15T02:12:28.827224-03:00",
   "estatisticas": {
-    "critico": 33,
-    "alto": 15,
-    "medio": 9,
+    "critico": 34,
+    "alto": 16,
+    "medio": 10,
     "baixo": 18
   },
   "itens": [
+    {
+      "titulo": "Rodovia de MG que liga Itabira à BR-381 opera em ‘Pare e Siga’ por obras; veja trecho - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObnpKazhSeDZnRzBLSkR0UXdfNFIyaWREMGhpOEgtekZYTHFmVHAxX1FpWXRXSTZFMzVFYzQ5TGNzdHM1VFBMWm1CX3FDSEdFX1Jlc2ZRdnFHZHNObU54WWNWRkNndTNkMkkwdmVFcVZXbEoyU2llMzJ5OUZmYktiZ1RoM0IydktyNmZZYU1IVmxzUmM4VjZtakxOeEpUT1BIQmJyYnc1aEl2TDR0UkVRSnQyYlZGNV9seTFKUVdfN2tTc2U5UWc?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-14T23:26:18-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Acidente na BR 101 deixa um morto e cinco feridos em Iconha - A Gazeta",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
@@ -19,6 +30,17 @@
       ]
     },
     {
+      "titulo": "Trânsito ao vivo Rodovia Anhanguera, km 36 – Cajamar/SP - Destaque Regional",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQUtmeDFDWVlweFVoZHptWFQ2TW1qbG13QXpaZ3RjbURET21jQUF0Z0h0cGFvMHdEdFVfMWNJZ29wYzJRLWtPSnJ6VWIwNWh4VXo3dVF4YXJRM2VaVUlqTGM0dGVNUkVqWFlJenVpTHhScnpGTWZXYlMtUzE5bXJjWnE4TWlCXzJmNm5CeQ?oc=5",
+      "fonte": "Destaque Regional",
+      "publicado_em": "2026-12-14T22:20:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
       "titulo": "Carro bate na traseira de caminhão e motorista morre na BR-277, em Morretes - JB Litoral",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWU1LVJpeXNER1B0MlQtT2NuTW9UMnVOOEphVmxNWGpjNmFKRHRrWHIzVE5zM3FrUUZHZG1PSlVxX19TdHlWWlRCb2oySTRYY202Y05DTGIyeVBoWHNDWFh1MEJvQ0ctOUJKMnhEZ3NtcE9yVV9qTl85R1JmUFQ0U2Y3OHU1OW9mZ2Y1alRZbHhmb0twREpQZHAtVUdXZUdwNXJOVUJyUktmN0dH?oc=5",
       "fonte": "JB Litoral",
@@ -27,17 +49,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Aparecida de Goiânia abre licitação de R$ 41,8 milhões para erguer viadutos na BR-153 - Jornal Metropolitan",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iV3Y3Z1dmYVZIVXJFbVR5MHJfaGJwUGZ1bUZiZ09yTktCZnh6MS0xaGVhOG9VbldfSzRCVHA0bGFoamsyWFhmajlNTlE4VWItcm5zYUthNHpEeFpOUGhwbGJlTW5VYVhGZVp6aGxyaUdDbFQ4NTdFblJ3?oc=5",
-      "fonte": "Jornal Metropolitan",
-      "publicado_em": "2026-12-14T21:25:35-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -82,17 +93,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Aparecida prevê gastar R$ 41,8 milhões em dois viadutos na BR-153, mas obras ainda não têm data de entrega - Mais Goiás",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMUpkMHJNLTBzWHpnZno3TzlJV1ptN0hpUm01eHUwbVphRzJtMlN0RFpDQUxmSlBRc0h4blV3cHFuOEZTU2VnMWhUQkVZNDV3bTh4ZnZybDI5am5ubkhpajA3UTIxRmg2Wmk0RExSWE9LWXhrTXFFMXlhYU9FbDZLVTE2bnBBS0VWZjR5dmJraW5PUG4wYnRsYkFvRmt5Q2dXdV95Yzhlb3RwY1NsVjdwN3FWQXY1VnpXSjFPSTFER2laVFJNN0xQdGN3TVZxZ1pWUUV4WTdJQlRRMUhMZFVDaE95alh1SWROTk9sN0V4QmhFUzN5?oc=5",
-      "fonte": "Mais Goiás",
-      "publicado_em": "2026-12-14T19:59:54-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -294,6 +294,17 @@
       ]
     },
     {
+      "titulo": "Motociclista de aplicativo fica gravemente ferido em colisão na BR-153, em Rio Preto - Diário da Região",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPemJVNXFjRy1sREhBNXc3YVdIQmJRTHRBZ3BYbnh3TXI5OHdvUWpibHJ1dFJQd0t6VmZWM1gyNXZYZFJHYmZ3bmJxVkJoeUdrOEhkY1d1OGx5ZVlmVDFKOFNBUnVVVmszUTFNajdIWEhXai1aQ1BySTMxRmE5Qi1HdzV2Qi0ydF82eHkxRnVlenQ0cUhpRWhGczBMYUhLQnV5eHk0UEwzYjAyWElqUi14akx6MWx6SVQwb0FIeQ?oc=5",
+      "fonte": "Diário da Região",
+      "publicado_em": "2026-12-14T15:08:01-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Engavetamento entre cinco carros causa fila na rodovia Anhanguera em Sumaré - Mobilidade Sampa",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNanM4M0dJRTBSaU1FX0NkTW9Zc1pKOW5aWXY5aWpIeUNXTm1MU0RtaWMyMHUwOVFDWkVOS3l1NHY1X00tVlJvQ1p4cklNVGctUXktcndvc2RXTnI1SndNR0U2OTY1TTE0UjFXT1FrWmhQa1hCbkpTYUoxdUVqeVdJOFR4SlRIRERVMF9NRXdySzhyVUZLcEQw?oc=5",
       "fonte": "Mobilidade Sampa",
@@ -470,6 +481,17 @@
       ]
     },
     {
+      "titulo": "Motorista morre após caminhão-cegonha carregado de carros tombar na BR-101 em Rio Largo - O Alagoano",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRERmY29WX0NNTHFrdmd5aGl1Q0RaMmpkQWRHekNFNktSdmlpNUdGb0tCUlRpdVAwWnRFc0FRQmR0X21hM19PRlFRSHk5VmxaUUF1MFFKTDhETTlPU0h5d0RFR2liMzBDWExuTFJCVXFnRjVzXzIyV01Ia0EtZ0s2cmp0WjlsY1MtcDZpUk41THpJWUhkanVVb2xTMWNYdUJyOTk5aFZ4UkJCNm9iVEZYSHZac0ozSndra0kxNFRDQ1VvdEVUcjNpMXhSY2hQS2xTZ0N1aA?oc=5",
+      "fonte": "O Alagoano",
+      "publicado_em": "2026-12-14T11:38:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "Jovem de 21 anos morre após acidente envolvendo duas motos e caminhão na BR-277, em Céu Azul - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT2ZQdENNYmJYYVBwMlVlUDMtOUF2THBzSnMzYzNIUGFPMm5iYWpOeDd0b1BrZ3p4SGhVdkRhTk9qZGlQcW1jdHVLcC02WmU0bzlZbnBQcEdxZm4xcmJIa1ZmLXRZVlJhTGc3aWo2eWJwMzhPZVd0b0EtbWtSbDU0RnpfVUsxcWFEMU9OekRFTldkZmdfLTFTMFhxUnlhcHNrTHhPVDBPYWZKOXdVVjJnSk95QlYxdF9NdXVyUTRSc2Z2SnNmaHlXMmJzTGtNb0E?oc=5",
       "fonte": "Marechal News",
@@ -577,6 +599,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Jovem de 21 anos morre após acidente entre duas motos e caminhão na BR-277, em Céu Azul - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdFZjTzVkNmlDeVVaVjZwMDIwM2Rsbi15S052SXdzU2FLSFdDZjBnY2plVlNGSHUzcm5lTDFXMEJ2YXRSRHRycGEtX3p6RnpCT2otT09kTGJCd0JUTFAyR0RBbWYtc2JwNnVabE1lNGVqZlZ0Qm9uM2EzdEhuQUF3Vm1aV0lJNnp0b0Z6OUR2a0J5eDZ5ZXVNZzJPZTRaZGV0NktFWGxleTBOZ3FnYVFuN01LcldfdVk3VUFJ?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-14T10:20:32-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -734,6 +767,17 @@
       ]
     },
     {
+      "titulo": "EPR realiza obras em rodovias da região nesta segunda-feira; BR-153 terá Pare e Siga - PortalJNN",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRmVnVDY1alFLYlRSajlqYXVkcElrSnlmYldEUU9nUW1YeHVXdDBwLXpEQzIxbXBXWHpFSEVZNkxxZm91SkxKUTZKbkoyN2RsV0tteXFfSVBPRFhjcUlmYk5IU1E1NDZKTVd3YVdjZFpzcFpaZVZ2M056SklWUFRWZnNyRG9mUGc1WTdUaU1JTEtyM2hQUVZtWHkxNlFaeTBONW84Q3BVUzlQemRYSWYwTG03cm9hTXl2?oc=5",
+      "fonte": "PortalJNN",
+      "publicado_em": "2026-12-14T08:36:52-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Família sai ilesa após carro atravessar canteiro central e capotar na BR-376 em Ponta Grossa - MZ Notícia",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdGFOOVBUV2ZVeVFWbHZxaGtMdk9zZklBVDZkVFpMcUZRWWc1dTUxLXRmMFI3MDVuaGc1WXpockNIbnZROWQ0NmhZQ1hlUGV4VUFGY1MydGFGX3p0dEVoY2V0MzBNYkVjNTNKMk1yX3lFTDgzalFpOC1ZYm1UM1JEVnIwcWlIMS14bEQ1d3JXLUpWRG5xNHNrNy03RWtrZFYtWk04WTlPbld6eTY5OWR1VWZ2N2xJTUphS0E?oc=5",
       "fonte": "MZ Notícia",
@@ -797,17 +841,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Morre policial rodoviário federal atropelado durante fiscalização na BR-277, no Paraná - CRN1.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRDR6VDl2THhzV0FrNVIzOGhJWmp5ZFRBeGYzYTcxX2FGZlUwSi1UQlZPcjhYM2RISFpUNTZYWm5hRFdXc2ltVEZkNDhHVG1GSXhzS0FiZElnelZTWW9tNEg0Rk1GQWVXNVFVaDJIMW9WRUtNczNMY0oyRDI1Y3dqSlQxM2RrVlVuaHloUG44eVJYZWFqWC1NTEdRbG9kNFRpQjJLQVFScDdaVTF2eWcyT0VEbw?oc=5",
-      "fonte": "CRN1.com",
-      "publicado_em": "2026-12-14T07:19:52-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
