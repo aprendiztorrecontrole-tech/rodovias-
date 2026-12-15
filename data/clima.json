@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15T18:17:18.200279-03:00",
+  "atualizado_em": "2026-12-15T18:25:44.231345-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -236,6 +236,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Piracicaba",
+      "uf": "SP",
+      "temp": 25.8,
+      "sensacao": 30.4,
+      "umidade": 87,
+      "chuva_mm": 0.0,
+      "vento_kmh": 7.4,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 30.0,
+      "min": 21.3,
+      "prob_chuva": 90,
+      "chuva_prevista_mm": 15.1,
+      "vento_max": 12.7,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Paulínia",
       "uf": "SP",
       "temp": 24.7,
@@ -378,24 +396,6 @@
       "chuva_prevista_mm": 13.8,
       "vento_max": 12.7,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Betim",
-      "uf": "MG",
-      "temp": 24.0,
-      "sensacao": 28.3,
-      "umidade": 93,
-      "chuva_mm": 0.03,
-      "vento_kmh": 7.5,
-      "codigo": 51,
-      "condicao": "Chuvisco fraco",
-      "icone": "🌦️",
-      "max": 31.8,
-      "min": 19.9,
-      "prob_chuva": 39,
-      "chuva_prevista_mm": 4.0,
-      "vento_max": 11.8,
-      "alerta": null
     }
   ]
 }

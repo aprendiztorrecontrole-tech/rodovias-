@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-15T18:16:42.087088-03:00",
+  "atualizado_em": "2026-12-15T18:25:08.233730-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 15,
-    "medio": 9,
-    "baixo": 19
+    "critico": 22,
+    "alto": 14,
+    "medio": 8,
+    "baixo": 17
   },
   "itens": [
     {
@@ -115,28 +115,6 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Motiva conclui obra que gerava congestionamento diário na Fernão Dias - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYjlHeEFaVmdlWFFITk5uZjMtT00xbXdMMnE2bnNHeWg3dnI2WDA5TmJSaHk3WFJJTzlyTkNrbU0xZEducDVzUmN4SzY4bms5MU9HOFl2TGVhWWlRZDRCOUpUQlhOOTdEWGNLWnR5TjNVbnFnOGhCcWdXQ3I0Z2JyYkhRQkFtcXA3Z1dBVG1MaS1XNE55MG9rWVNWMy1rTHpnT216Rm9n?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-15T15:54:49-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Homem fica ferido em acidente na BR-153, em Talismã - G1",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVWl4WEVVU3dGRno3MGlRVi1hVXVMbGNOdERCcjFnSVlvMGV0RjhKZ2ZjOG83NEJzc3lROHpuMkNyemtiV3J6MWwtLTROOWwxSU8xWUVROEtTeGl0YlZ5NjB4RmZhTm82dDZsZVFDZHlYRjdPOGFmbUVOZTNJVllUdXVSSjZERHFoNmNUT3R2WUZMUXBXRG9GREtXTHZrdE5Xb09aeVRXcWp2T004WlRZNkVhSVNsWGh1NnowYTAxckxHaDJYZlHSAdQBQVVfeXFMT2RqX3pobmdMNFhBTXEtMExsYUFiZEdWUWpHaWJvTTVxTWhoRi1RX2tIelhxb2ZpbENVRjFGVmQzNUtfUGxqUmZ0aHp4NTlYOWVmSXd2c0dYeENaQXhNY1loYkZ0NWNtMzZDaFcxdS15WGhRRWNyTnVJckdCUlpnTTFNU0JLSTV6QlBNVUgxelZScmJkOEpaYlEyaWc0VElNMVlOOXZJU2V2U3E1dEQza3FpNDlzWndfR08xWk43UVVzNWNXRDRpSUJWRHo1SHliQ0VqU18?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-15T15:23:14-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -537,6 +515,17 @@
       ]
     },
     {
+      "titulo": "OVALE: Motociclista sofre traumas e fraturas em acidente na Dutra em SJC - sampi.net.br",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVnQwQ0UzWUNHclZqNUlZV3c2NFhyYmhrX2lLTjBuSVZNRFFMZXAwQm91WmVETVp4eTNKWU5mQl9MNEFrY3lqUHFYQVpyUlNoUnowaTV5NzVtQy0xcDg1WWlCcWpsWlpDcVROXzRPdHVSZzJ2NTBET0dHdjhMTW4wbjlCMW5GUmhseG0tQm96YVItd0ZEZURkQlNnbngtWVE1WF9ySkdwbUFRVEt2a1JVSnJNVFF4dlpQMFdyNGhhNjlxQ0tlZ2V4ZGx4Z211dw?oc=5",
+      "fonte": "sampi.net.br",
+      "publicado_em": "2026-12-15T08:18:59-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Pedestre morre após ser atropelado por caminhão na Rodovia Anhanguera em Limeira - Rápido no Ar",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOW5Cc1RTbko0bm9IbW1MQ1RablNpX1FwTVozZEdVbm16ZUwzMHpUVXA3QUI3d0d3M201Q3o3MTZKaUNVV3hnTnpKT19pT1pCVjV2WkpvSEtGLXlHbHRyX0c3aXBPYXo5RUtSdm9DdGZXOU95THJyMVFCOGxMNjVocjhBVmhyNjdxUDJja2h0NTVHd1VId05YejYyZWNRYVFTQjZjOEVlU1JWdEnSAbABQVVfeXFMT1EzbkowMExUQUk4NDA2WWVGSjMwb3lfYXNlc3lEek52cVRfMVVEaTctdU0xLWE3OTVkbGxKV3A5d0JUTDNqeU83N0tWbFJUT2hEdWtxLW1lX05mdUdiU1RhUndmYUVvLWlXam5WVVktMlZ1eTFaT2VTdndGQkRyeHJhLU1UUkJYeEgzMWc3TnZCRkNVRkJpalhvaGFvZkh4d0hjZDhRd1FWSDlwaFU5UUg?oc=5",
       "fonte": "Rápido no Ar",
@@ -614,17 +603,6 @@
       ]
     },
     {
-      "titulo": "Moradora de Ipatinga vítima de acidente na BR-381 será sepultada em Governador Valadares - Portal Diário do Aço",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZE5SWFlhWVR2dmVPTG80VTBnRzJNSDRGRzExZTdJRmhiZnFpOWQ3YVpKYV9oc2xmc2dWQ0dmNlpCa2U4dHZxSUxKTzNsa3ExbVNhV1IyVWxIZ1RoeEl0OEdjcTh0Y2ltbGVNajhMeEVUWTREeGkxTDFJOXF1blpHZjE3VzNpb2RwS2VxaHAtN081a2pZbE4zTW1IWjR0SmpBMmFPdmRFTzRmVEhzWjVNdjJWVWhqUVBYQmJTTVFwVmc1XzZsdmZmbF9nalpUYW8?oc=5",
-      "fonte": "Portal Diário do Aço",
-      "publicado_em": "2026-12-15T06:33:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Com som alto e cantando pneu, motorista desafia a PRF na BR-153, em José Bonifácio - Tanabi Noticias",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaE1rSDVXRk1pY014N2ctOTVCVktFdGhLT3ZsMHNfUnJpUmJ4ZjB1TGhVZFJBeWJUMDBOY2hnWXplMjhHMERLV25aMllKWTRMaXdPTVZkcVBiSnMtNmxMRVpNemg5enhGUG4xTHpsUEFIOVg5R3p4RlpqVFV1RWhlQXBfejE0U1duT01wYkk0WEFKNW5WVWgwMWU4OC1lb2hoX1RxQ0hjYWpvQUNwakM0aHBWNlpzMW1wcEtzXzJ1a2o?oc=5",
       "fonte": "Tanabi Noticias",
@@ -644,6 +622,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Policial morre atropelado por motociclista bêbado durante blitz contra embriaguez na BR-277 - Canoinhas Online",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMzFtdVE3dHVEQkY5S012S2poTXZyd1NMa3M1SHNEdGRvM2tRbzdNNU91M1VXVEJWZS1Wa1o0eXducEQ4WnBSek1RdmlFelpKVUZSNjNfOGVoVFVZRHFYcFVSMU9qVFctWEhWdExiLWFLNXNlbjJ4V3NYeW1OT25neEk5Z3FCdlBiTTkxV0ZubzBmYWpNZmR4OE5HaW9xOUU?oc=5",
+      "fonte": "Canoinhas Online",
+      "publicado_em": "2026-12-14T22:30:40-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -684,50 +673,6 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdEdVaGwxRHRTcjAzTWR0Q1Bldkt1T2taYkdqTWV2RFBjcnprOFBCR3Q0YUR4cHJ2dkpVXzFHTFMwcDJlZlN5QUw5MTA1X0Z3ZFJqVXBybTVhWF9RUGN0M0tBeWpwU3p0eUNOOUF0UUxhQTdGQ1hyckdXSnhad093Nm5UQXFIWXNpcE5ma1ZXMXoybW0wTU1FVlIyMUpROXVmeldrVllMQQ?oc=5",
       "fonte": "Portal Salvador FM",
       "publicado_em": "2026-12-14T20:04:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Caminhoneiro evita atropelamento após motociclista cair na BR-369 em Arapongas - TNOnline - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdmxGa28xSEEyRlFaTmdGQjFQSHZoeFFaWHVMb2pzVGMzbFZHTU9nTUF1emQwZnliSnA4Z0tVWklMYkVlZFNjaHJhVlVWTXpfaDk1UVpIN0FHU240alpTLUsxbGtMQkZFaExQYnhRUmJDZVJULXFwRHFUTGs2YjY4c3hpakpfMjI3ZmVMQ0xCeV9EdmtQOWkxZXBybWJtY2tsSGhrTDBRWUhCb3FsZ2k3bkJLLVhnZFp5eDhDczVGbTZYUG9GV3YtOXpRak9lUdIB2AFBVV95cUxPTG9xMHgzazVPQWt4clBzRDNHMDNGd0RfU1kyRFFsZFZrYU9zbmttVG9LVmh1S1FvMUVGYi1LMG5tRWc3X2laODltY3VvbE1FaXFtVXRkeWprRlN0N1RJTE9hOWxxYTN5cEFJd2gySHF3N3RWbUFfNG1ycTU4OHZSdTMweHFRNUtVMjRPSjlobU5nRVFURTh4QVUwdFhEQnlrd1A2enQ0S2EzTFFVZm41R1dKOG1EbDQ5Wms3SFZPTmlVYjlyQWlYdG5hWFljWURnT1NKbFdLam4?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-14T20:00:04-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "Vídeo flagra New Fiesta completamente em chamas na BR-369, em Cascavel - CGN",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLXB1ODZNXzVXYTQ5cmZUWVVJamdBVElpUW5QRGJMX3FucEZiWkw3YTlNTFBfSVUxUzVXb0o4TTRmelZTX1VLOExhemNiQWY4N2NTZzA2UGZzeExFUGlPSEZjNm52eEUydzNDb0ZYeGo2QmNndkFQbmwweHVBb1phbEJQWXZsUnc5ZWRzSDFUOW1HMy1jU01OWlZJcTkxR0lVaXhJUUFySQ?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-14T19:45:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "PRF morto atropelado na BR-277 recebe homenagens em Cascavel - Tarobá",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0psYkpnQkZjY0JLOWp6YjBIZzgyS1B1b0FjZnVHc243V1NrV3lwVVNKQzFEUXJMem9WeWlzc3RxT3FZZHFTc2tUQUY4SDJqeHRiWGJFY0lrVjZ4SHNRSHNHUU5iTThudF84U01RWjFHbzZacXM4MlF6VE5ZbkFGRWxWNjRod2hjLXoxdmhQVE01SU9OelJ1QmlPS3daUDg?oc=5",
-      "fonte": "Tarobá",
-      "publicado_em": "2026-12-14T19:45:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Placa com erro de grafia chama atenção na BR-116, em Camaquã - Rádio Acústica FM",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ1I5LXVrNjh4UWRURDR4OUQ2ZnNhN2ViVzkxWTRKbTJHeVNLbFVsOWMyZzR2NXByVXpaMFhNUTNLeUt4bUV3cDA3MFVBR1ZMWE1pZFNVZFhSTXRNM1JsUzNGRHVvM1l4NmpCVGMwSVYwVHRPcGVaRVg3VVc5TWFXd2pJeEp4ZG9sdUdXZmg0SQ?oc=5",
-      "fonte": "Rádio Acústica FM",
-      "publicado_em": "2026-12-14T19:41:27-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
