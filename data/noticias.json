@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-15T17:08:00.560442-03:00",
+  "atualizado_em": "2026-12-15T17:16:53.904000-03:00",
   "estatisticas": {
-    "critico": 25,
-    "alto": 15,
-    "medio": 8,
-    "baixo": 20
+    "critico": 24,
+    "alto": 14,
+    "medio": 7,
+    "baixo": 19
   },
   "itens": [
     {
@@ -25,17 +25,6 @@
       "publicado_em": "2026-12-15T16:13:54-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Nova ponte sobre o Rio Doce é entregue em obra da BR-116 em Minas - Canal Rural",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTmRTN1BVbEhINkRZNnpkU1B1N1FvUk1NLUdQM3VtT1d5TE1BRV9hb293dGdBN2xjcHBfZGlvNml6Vm9TREtSWW9aaFRtOUc4M05oeUNaQnc1ZzRsTER4cWpxYjJDQlZybFpEOFFBRmVDcTJZSGJ0dmFiY1pSOGloS0xmcWg3WkhzT2xQakpnUlZSY3JuUm55aUh1UW80VnMzTUVRU2NzeXQ?oc=5",
-      "fonte": "Canal Rural",
-      "publicado_em": "2026-12-15T16:08:25-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -160,6 +149,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente entre dois caminhões e van deixa uma pessoa morta na BR-153 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaTlOZklPWmlEb0RZb2VvWDFvM0tUaWxpQkFuVVpkaVVIWTBuMkJjdWlKaDc3SnRCUjlXWjdiOWI1LXZyOUNuRWw4N0d2eFZwcmVRYVAtem1zRWRrUDNIVjR6S0lfYmR0anFqejB2RzZsd0dkWjVHeWxKaDRSVWRqdm9BN29PaXdtUVRrcUs4RmpTYzdYeGRSQS03OFJBbUhNY0hNOWR1Z041UlBESGlHbGctUDhjS0VRZ3ZZSC1Na0hlbU9fRTd2c2pkLXUzUWZvQ0FmVXhiZ3BWcWZuQ1drRmE2dk14dExlYTRKMTFnVW5EQdIBgAJBVV95cUxOTVp4TlB4UVRKdW1DWmhuS2p4SEUzNnpWNUF1U1BqRHRLcV9mYVd2UHFNckxSVG5kZ3lzeEJvdHl1UVAwTzJVdHdhV0pXNkxVUnpGQnhoam01UklPd1NHOC1MZzBRNi1wbnU5ZW83TnBudDF4dW93MjJzVDg1WHFrMUNlV2dNUDdLaUczWGVhX0FpazFGYmpwdEJOQTkzVHM1b18wYjg2SmwyWHFyNlAtcFJRdC1XanJwbEZqMXU1MnJfQmRScFQ3NG9iZmx4bEhYcHBGMEdsc1ZPY0VROWp4REVMb0tfNGRxX3NyS1RWQjduaU9EdnRMLXVybUttbTNC?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-15T13:25:20-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -345,28 +345,6 @@
       "publicado_em": "2026-12-15T09:55:29-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente envolvendo dois caminhões e uma van deixa uma pessoa morta na BR-153 - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ3JrXzB2UWprSzNQaVZhSnMwamdPQWRJZUtJcTdLR0k1V05uVUd5ZFA0Qjc4Y3l6U18xOEJfcFptdzVfeTR0QUh4bFR6SWNHTnowUGZaVUR3UzBSTzBDVkx1dFhSbF8xYXB1ZW9hSnJlNks3RDl2X2J5bUJEaXB5Y3pOSm0xNHRmazZadGM2b2tSZm0zYlpoclJYSVZnRDF5ZkY0Q1VGSHdDZE93WE85Zm1neE9ZZVBsSHV0dQ?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-15T09:51:53-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "PRF terá nova unidade operacional na BR-277, em Laranjeiras do Sul - Gazeta do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSnV1cWt5NzI0bnRTWk10RXhCRmFoZ1NtOFdTRV9tLXhTaUpTeXplQ29XRjVRWFVxd2FrT2pKdnpOdlN3eENzbjlleVJnYkhrWDRMcF9TWDNwc2g5QUp6SGNBR2VlM2tGT0N2ODlHejRFUF9KTU5iWXpLeEZUM1hsRFBEVWtxbE82RzNyTHFYR2lYSHJBejlIVVlNWDRGZ1d6UnFoeUh3?oc=5",
-      "fonte": "Gazeta do Paraná",
-      "publicado_em": "2026-12-15T09:45:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-277"
       ]
@@ -559,6 +537,17 @@
       ]
     },
     {
+      "titulo": "Câmera da CATVE flagra saída de pista na BR-277 em Cascavel - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JT1VkbGxnNkdKZ285cWlGdGVSU2FnLXd4d2ktM091RnNnSlVmZWZZVDAxX040VkpjWENaY21McjNrczIxdTNoSzFfUQ?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-15T04:47:09-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Com som alto e cantando pneu, motorista desafia a PRF na BR-153, em José Bonifácio - Tanabi Noticias",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaE1rSDVXRk1pY014N2ctOTVCVktFdGhLT3ZsMHNfUnJpUmJ4ZjB1TGhVZFJBeWJUMDBOY2hnWXplMjhHMERLV25aMllKWTRMaXdPTVZkcVBiSnMtNmxMRVpNemg5enhGUG4xTHpsUEFIOVg5R3p4RlpqVFV1RWhlQXBfejE0U1duT01wYkk0WEFKNW5WVWgwMWU4OC1lb2hoX1RxQ0hjYWpvQUNwakM0aHBWNlpzMW1wcEtzXzJ1a2o?oc=5",
       "fonte": "Tanabi Noticias",
@@ -581,17 +570,6 @@
       ]
     },
     {
-      "titulo": "Policial morre atropelado por motociclista bêbado durante blitz contra embriaguez na BR-277 - Canoinhas Online",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMzFtdVE3dHVEQkY5S012S2poTXZyd1NMa3M1SHNEdGRvM2tRbzdNNU91M1VXVEJWZS1Wa1o0eXducEQ4WnBSek1RdmlFelpKVUZSNjNfOGVoVFVZRHFYcFVSMU9qVFctWEhWdExiLWFLNXNlbjJ4V3NYeW1OT25neEk5Z3FCdlBiTTkxV0ZubzBmYWpNZmR4OE5HaW9xOUU?oc=5",
-      "fonte": "Canoinhas Online",
-      "publicado_em": "2026-12-14T22:30:40-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Motorista de 42 anos morre após carro bater na traseira de caminhão na BR-277, no Litoral do Paraná - Banda B",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWHRQTnNVOFo0bkJIekFpNTRSb0JwZVlPUWFUUmxKWTFjWXRxTHFRUmFxUWUzam9QNkhBTVhRSUYyVmZ0Vm54aHRhcjVCWWRrendhbUpMeHQxTDBiVmxrTDcwVjRsTE9YOW5DSnFfTWdRRlJTNHdRa1hlcE5mV2lZelJhbFhabjIzbVhBTFZ0d0VMZHhaTlhUV0NBb2l6REY5Z1hRY05uRW9Fa2p5SDVkTHJQT1owSUhxb1lvUjN2cDlxdV9peGYxS1BWTE02SVnSAdQBQVVfeXFMTndRdFhvMWhsVlRxYWF4OXFCZkZ4THFkU2doV0FNeURtUTJRN0k0UWZBT2RKWklCNzFlaU5pOS1BMV85M3kxby1mM296azlPMXRhcDM4c3dBQ1pldVVEYnhVaVJYZWM5V1VwZTg4S3VRZjJGN1lqSUROT0psOTRCVWNkZjQwUnJVYThyVXY1TTNqRVpDb3hnTFNBVndRODVic3gxNzExWWU4SGhCWXJueDQ5cTZ0OEhfY1RVbHpLS3pRQ1hLV19MZk8tbVNmdlB6LXc0c0Y?oc=5",
       "fonte": "Banda B",
@@ -611,17 +589,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Aparecida prevê investir R$ 41,8 milhões em viadutos para integrar bairros separados pela BR-153 - Diario de Aparecida",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOHRjdXpwQVh4UnpGdHQ0M0xUc3FxVzJxdDVVcWY2Tk5lekZkZkpBR2JYRENhcTlwcTNZRmZKY09NV1I5dGRxLVJSeHBGT2d4VERLTzNxOEg3OGgtRHBWX0k2OUJiSjdIQkFtR0lqY0YtX19xZzBBT0RoNGdRWjdabHhBTUNxdUw4M1NuSkhtRkdrZmVZaEk4dmxnd0t3YWg1SGtjMmxsY0Jva2Z2Qzdra1dyNFJHNXZ6ZmxNRUJOV1h2WndCTnRrNjJQT0JTTEY1WENnaWYwRXVWX00?oc=5",
-      "fonte": "Diario de Aparecida",
-      "publicado_em": "2026-12-14T20:55:41-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -655,17 +622,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Aparecida prevê gastar R$ 41,8 milhões em dois viadutos na BR-153, mas obras ainda não têm data de entrega - Mais Goiás",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMUpkMHJNLTBzWHpnZno3TzlJV1ptN0hpUm01eHUwbVphRzJtMlN0RFpDQUxmSlBRc0h4blV3cHFuOEZTU2VnMWhUQkVZNDV3bTh4ZnZybDI5am5ubkhpajA3UTIxRmg2Wmk0RExSWE9LWXhrTXFFMXlhYU9FbDZLVTE2bnBBS0VWZjR5dmJraW5PUG4wYnRsYkFvRmt5Q2dXdV95Yzhlb3RwY1NsVjdwN3FWQXY1VnpXSjFPSTFER2laVFJNN0xQdGN3TVZxZ1pWUUV4WTdJQlRRMUhMZFVDaE95alh1SWROTk9sN0V4QmhFUzN5?oc=5",
-      "fonte": "Mais Goiás",
-      "publicado_em": "2026-12-14T19:59:54-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
