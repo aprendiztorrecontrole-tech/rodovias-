@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-16T11:19:39.224225-03:00",
+  "atualizado_em": "2026-12-16T11:25:55.275112-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 13,
+    "critico": 26,
+    "alto": 11,
     "medio": 7,
-    "baixo": 27
+    "baixo": 25
   },
   "itens": [
     {
@@ -27,17 +27,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "PRF apreende revólver e prende dois homens na BR-277, em Santa Terezinha de Itaipu - CGN",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkg3cnNLcUQtS0MzZVdscG90Mmp0VDlsTnFBSklPUXZVa0FHREtTcXgyYmlXVjhPTlduRGEwYVR4WnBzRHRtMjQyLVJYTUlUVUJTTDJSaVFYRF9DZWNZZE5Sd081WEp5TWFyU2prMU8tV3dtak9jZUtibG05ZExmVUU3MzRKR2NFQU5ISi1yZjdZYVI4VDhqWmtadnp4Q2tCa1h3QzdpQXVocVhYOHQ4aEVITzg5YlE?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-16T11:04:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -239,17 +228,6 @@
       ]
     },
     {
-      "titulo": "Vídeo: câmera de caminhão registra acidente que matou motorista de van na BR-153 - GMC Online",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejViOTFBZlhDQmNRWWNablpBVTAzUldUWDMwR0tKWTBfMHpLQ244QzEzOXNkQ01BS0c4ZkZsNFh1MXdVQ01vU1pTQzZBcmhJSFNlb3p1WGxncEFEX09rWXk4MHdIb1R3SmhvbmdraDVMQ0dWNWR0VWVLeTFzRUNVenc3d05YdDI1NzBKY2FhOTQ0cUpxRWNteFZuWUU2eHA5YXM2SXBSVU1WbjFzeHhTUmJYcXgzMVZPdUxUOEFR0gHDAUFVX3lxTFA3MGgwdDZfTG9ickdoTEM0YWM5VnlCVVU5eU00RDdMSFlVdDJrWC02OHBCdGRfazV0dVNLTUNLMVdMOGVaT2JFNGwxWmlQVzJ4RzRfRzNZRk05UFl4NVJ4cFdPNjQxVXF0R29xc1pxN3RjeTYxN0ZiY1VCRzBoclBLOFJlVXJSQ0hSOGt1c3BNMlpOd2o3S285MXRETW4zZzZSZTlPRm9UM3pFeWRVSUd3SG1CTU5JbmVULU9oT2UxYTRaRQ?oc=5",
-      "fonte": "GMC Online",
-      "publicado_em": "2026-12-16T08:31:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Motociclista morre após atingir traseira de carreta na Anhanguera, em Americana - O Liberal",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSGRodi1WS1JNV1YzcEFzYk0waVBPLXVtdWFYTVdjaTlwR1hRUy1CdzI0NmNuQmVDNzdWVEpLeFV4U0ZnZHZaN0VqTjRKeEdOZmJJbkkzSXlUTDdneFdWNG1iNkJSY3M5cFVTa1BCQm9HYnlSNEIydjNkeVdVZUlla2tnT2FVYnFtdjY4MmV1cHV1a19PQkFidTREcG5LZkxhcXB3OUg0MTZIeS1zRVJQOXBXRjhDYzVWOGFZ?oc=5",
       "fonte": "O Liberal",
@@ -294,14 +272,14 @@
       ]
     },
     {
-      "titulo": "Morador de São José dos Pinhais morre em grave acidente na BR-277, no Litoral - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYV92NGpxSUVCazA1UC1NM2Q3OGhmOWtFX3gtWWJuTzl6SnVJSTZodmdaelVLOE9MZld2XzB2NnlWeVEwV2xYdk83R3V0Uy03Q1VCX2p3YXFzTHhXaWlrLTB5TFJtN1dic1lXNVNhSmtvYnNLZG1xbWVoRGdWSnh2dUhtaHc3dC1NSFhUOFkzTEk3Mk1Vc0RYVjFIam42ZU9wcEtaRHZ4alFlQzQ4QUU0SmhWNUZBN0RhX3fSAboBQVVfeXFMTWFfdjRqcUlFQmswNVAtTTNkNzhoZjlrRV94LVlibk85ekp1SUk2aHZnWnpVSzhPTGZXdl8wdjZ5VnlRMFdsWHZPN0d1dFMtN0NVQl9qd2Fxc0x4V2lpay0weUxSbTdXYnNZVzVTYUprb2JzS2RtcW1laERnVkp4dnVIbWh3N3QtTUhYVDhZM0xJNzJNVXNEWFYxSGpuNmVPcHBLWkR2eGpRZUM0OEFFNEpoVjVGQTdEYV93?oc=5",
+      "titulo": "Motorista de 59 anos morre após ser ejetado de caminhão na BR-116, em Campina Grande do Sul - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcHRmUmtLcjRYeXRXRjIzWHh0RzVKS1JQbzY0eTlDWENhS01JeDZTcTZJME9FN05Id1RWd3E1Nk9TZ3N4THpfQjc3X3FrQTV2cHJjVGRNNGlmQ2UyT0s4RjFrMl9oLUxVdTFqZ2xGdk1LaS1sNktIZ1FiaVVlekNjZmY0UE5qcktRcnNKR21nVEZlQnhZUjVfRXF6WDJicnRCUlQ3SjZMNGdlRE9nREg5eWJiNlZOQloxZDBpV1pmYUNmS1BW0gHKAUFVX3lxTE5SM0FtNEpPZ0FUVmpBY0hHT2Q4ejNCZ25xdjJqNmV2Mk9WX1JEb2pxWGxmVm9VWDJ1VUtxR253SUxhUnpKYWZSemtDTUt2cjY1TWJ4eVIzSGhSRUVaWFN0VEtnOWlXeFU0My1LQi0tcmFOM2ZZNmFrZGg5TFBvZ2I3eHl3c09KYUI1N1B2YUhmV1FnRms4azJneExDOFdmMUhoRjhWOVAtV2oyMHdfaW05MF9jck90dndxelJsVGk1ekE0TzlSUGFOWEE?oc=5",
       "fonte": "Banda B",
-      "publicado_em": "2026-12-16T06:40:52-03:00",
+      "publicado_em": "2026-12-16T07:13:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
-        "BR-277"
+        "BR-116"
       ]
     },
     {
@@ -504,6 +482,17 @@
       ]
     },
     {
+      "titulo": "Motorista de van morre em acidente envolvendo dois caminhões na BR-153, no Paraná - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnIwbDNjNy1XS1RJZF9sSXE0X1ZRYms2WnNXbndnVzM0UVVReE9GMDJvd1VsR2M3N2tKYnBIbExrWXN4bU14WklMY2VWSVFGaVhVbDlNVVJzVmV2VkwyYVVHZDlUc2ZOSXJxTXBpZTJIelp2MXpJcW41c2JkYkpDc2laNVA4bWRIZEk1blVfVmlTbW9uaVdpMXN1N29RSlFJRzFpNVY5Q0RUNnM5UVJlRXlvZw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-15T18:00:17-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Polícia Rodoviária Federal atende sinistro envolvendo dois caminhões e uma van que resultou em uma morte na BR-153, em Japira (PR) - Paraná Urgente",
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZ0liUmR6bHhLOXZtLWg0ZXVTbEpxZ2hPY0J2QmVyUXpDUXQwRmdLZ1pKMnExUlNhNk8yWkZzZ3BSNl9YVkpoNlhidE4ya3VxTjdXc3Zxa0tEMnR6eXRYS2pBMURHR2luMktMUDgyZXJGd2hGUTlhdFFVbXFjWUd1N05KaTQyMGZMQnNud216dUVnSDlsLVZmdDc5ZVp6R0w4cUVYVUFyX1Baa1B5VjAtYUkyLWhObGtsLXd6NUhYZzFELXZLVVNFNlJmbDc5WDZYaktYYW15RV9iMUtFaXdjSmlwcTc1SHRuSm5xZ3Y5aWdMcjNtZEFCT1Y4MWM?oc=5",
       "fonte": "Paraná Urgente",
@@ -534,17 +523,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "PRF divulga boletim de acidente fatal na BR-153; imagens de caminhoneiro vão ajudar na perícia - P1 News",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbW91X3gwNWVhSUxpd3RrRUgwZnhvTnc3ODRzLTZqZUV3YTNLLUtqRUg4QmhkUVF2V192V0NFdWJlNl8tdTNwbGVfMTQ0a0lvR29yLTMya09xbUFnTl9xUzEzMG01VDRNQXlDSGdES21HSTRXSGtnNGhaVUItc0c2ZEFXbjZyUFdyeF9jWFBteEZ2SnRGQ051OHdRMVEyTi1hZUloUkxMRS1XOXhXOUtGbm50eTNZS0FqbVI3NHU2VVRkd0k?oc=5",
-      "fonte": "P1 News",
-      "publicado_em": "2026-12-15T17:34:12-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -702,6 +680,17 @@
       ]
     },
     {
+      "titulo": "Motorista de van morre em acidente envolvendo dois caminhões na BR-153 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzQWNGOHY2YjhhZkJQMmdRamdtNDNrSzJXeTRfNU1neUNUTHl1X0k0Q0hXQkdoTDFaNVJta3FlZGJ6ZmhQYmdkT1J3Zw?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-15T14:34:32-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "MG-434 opera em Pare e Siga em trecho que liga a BR-381 a Itabira por 30 dias - BHAZ",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHFISzQtMVpta3JWX0NpQjU5dWRUTXY5dG9qa3oycWswcGswOWpkUjdtM1FpUGd6b3hFbVJJMkhYelBCLWVXRjJOdU0yb2ZtSlFGb0F3ZzZuWmZvSHJWa3B3SlppQnBoLUQteVpoX29MTEJySGVqMGVEek9xRDNiV1Rtcm1GeGoxdnItNHpFS0RoMnJ2WDN2R0NYR1NVazNOV0dhNkJTREl2a3hkcUJ4ampTUkdmOHdFUFRZUA?oc=5",
       "fonte": "BHAZ",
@@ -777,17 +766,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "PRF terá nova unidade operacional na BR-277, em Laranjeiras do Sul - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVEx5QnE4cl9vTFlxRmJjSkNjZmpxdmhaVlFYTXNsRTBuRUdqWTRzMi12OGxNODFLVUpQcUNNWGxaTjVmUmJ5bTFkSWQ3ajRCMlRobFBIUGxyMUpvR2xEZkZpa3Z6S21QZGozWDhXY2VUanRfS0VmdmtiN0ZObjJobjZDQmdsdWVQYkl4UDhWNmNTVmFZREhpcjdaWnczX2doWW1pbXcwUGRUbk1oSEwxdlJweE94QQ?oc=5",
-      "fonte": "RRMAIS",
-      "publicado_em": "2026-12-15T11:22:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
