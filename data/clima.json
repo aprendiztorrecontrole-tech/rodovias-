@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T07:31:45.352753-03:00",
+  "atualizado_em": "2026-12-16T07:32:55.420805-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -218,24 +218,6 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "São José dos Campos",
-      "uf": "SP",
-      "temp": 22.7,
-      "sensacao": 26.6,
-      "umidade": 89,
-      "chuva_mm": 0.0,
-      "vento_kmh": 2.1,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 27.9,
-      "min": 21.0,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 23.4,
-      "vento_max": 13.5,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Piracicaba",
       "uf": "SP",
       "temp": 24.7,
@@ -395,6 +377,24 @@
       "prob_chuva": 80,
       "chuva_prevista_mm": 6.9,
       "vento_max": 17.9,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
+      "cidade": "Betim",
+      "uf": "MG",
+      "temp": 25.7,
+      "sensacao": 29.7,
+      "umidade": 74,
+      "chuva_mm": 0.0,
+      "vento_kmh": 1.6,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 32.4,
+      "min": 21.0,
+      "prob_chuva": 78,
+      "chuva_prevista_mm": 4.3,
+      "vento_max": 13.7,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     }
   ]
