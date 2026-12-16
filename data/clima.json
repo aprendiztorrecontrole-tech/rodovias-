@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T14:06:09.971586-03:00",
+  "atualizado_em": "2026-12-16T14:15:04.228234-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -308,6 +308,24 @@
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
     },
     {
+      "cidade": "Jacareí",
+      "uf": "SP",
+      "temp": 26.9,
+      "sensacao": 29.5,
+      "umidade": 77,
+      "chuva_mm": 0.43,
+      "vento_kmh": 19.5,
+      "codigo": 95,
+      "condicao": "Tempestade",
+      "icone": "⛈️",
+      "max": 29.0,
+      "min": 21.4,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 19.8,
+      "vento_max": 19.5,
+      "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
+    },
+    {
       "cidade": "Guararema",
       "uf": "SP",
       "temp": 26.9,
@@ -344,31 +362,13 @@
       "alerta": null
     },
     {
-      "cidade": "Esteio",
-      "uf": "RS",
-      "temp": 29.6,
-      "sensacao": 32.1,
-      "umidade": 43,
-      "chuva_mm": 0.0,
-      "vento_kmh": 10.2,
-      "codigo": 1,
-      "condicao": "Predominantemente limpo",
-      "icone": "🌤️",
-      "max": 29.7,
-      "min": 19.5,
-      "prob_chuva": 22,
-      "chuva_prevista_mm": 0.2,
-      "vento_max": 15.2,
-      "alerta": null
-    },
-    {
       "cidade": "Itajaí",
       "uf": "SC",
-      "temp": 25.6,
-      "sensacao": 27.4,
+      "temp": 25.4,
+      "sensacao": 27.1,
       "umidade": 75,
       "chuva_mm": 0.03,
-      "vento_kmh": 17.2,
+      "vento_kmh": 16.8,
       "codigo": 51,
       "condicao": "Chuvisco fraco",
       "icone": "🌦️",
@@ -382,11 +382,11 @@
     {
       "cidade": "Betim",
       "uf": "MG",
-      "temp": 32.0,
-      "sensacao": 36.0,
-      "umidade": 49,
+      "temp": 31.9,
+      "sensacao": 35.4,
+      "umidade": 48,
       "chuva_mm": 0.0,
-      "vento_kmh": 11.5,
+      "vento_kmh": 11.8,
       "codigo": 3,
       "condicao": "Encoberto",
       "icone": "☁️",
