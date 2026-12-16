@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:57:13.046396-03:00",
+  "atualizado_em": "2026-12-16T18:58:18.586615-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -272,24 +272,6 @@
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
     },
     {
-      "cidade": "Conchal",
-      "uf": "SP",
-      "temp": 23.2,
-      "sensacao": 28.0,
-      "umidade": 98,
-      "chuva_mm": 0.28,
-      "vento_kmh": 4.2,
-      "codigo": 55,
-      "condicao": "Chuvisco forte",
-      "icone": "🌧️",
-      "max": 29.4,
-      "min": 21.7,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 30.9,
-      "vento_max": 15.5,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Cubatão",
       "uf": "SP",
       "temp": 23.9,
@@ -323,6 +305,24 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 41.3,
       "vento_max": 16.7,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Guararema",
+      "uf": "SP",
+      "temp": 22.0,
+      "sensacao": 25.9,
+      "umidade": 97,
+      "chuva_mm": 0.63,
+      "vento_kmh": 5.7,
+      "codigo": 81,
+      "condicao": "Pancadas de chuva",
+      "icone": "🌧️",
+      "max": 27.5,
+      "min": 20.5,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 49.1,
+      "vento_max": 14.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
