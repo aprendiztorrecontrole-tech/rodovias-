@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-16T05:32:26.244487-03:00",
+  "atualizado_em": "2026-12-16T05:37:39.558445-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 13,
+    "critico": 27,
+    "alto": 11,
     "medio": 13,
-    "baixo": 20
+    "baixo": 19
   },
   "itens": [
     {
@@ -49,6 +49,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Menino de 8 anos morre após carreta dirigida pelo pai sair da pista e tombar na BR-153 - Canoinhas Online",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWWtiTzBJNTJHbUVWcmcwVTN2R3hMZWg4QzBZUDVpNHlOdGk1OGFmZ05aNFJqQ3ZyRjBfTVJXRkZ0RUprdlRHNGFBWU4ySTU5ZGpOZkpFdmoxdEpESi1pM2gyRXZuUUNHek1idmg2WHlhTVVsNDU4SWU0WVJiZk96YXJkRlI?oc=5",
+      "fonte": "Canoinhas Online",
+      "publicado_em": "2026-12-15T21:56:56-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -185,6 +196,17 @@
       ]
     },
     {
+      "titulo": "Criança morre após carreta carregada com arroz tombar na BR-153 em SC - ND Mais",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMThobmRwR21MRk9pWXN3RHQ5ZWQxNVBaRHVnR3FZM0E4MkkwV0xnc0d6RnlwWHc4aW95R25JcmpGWTM4TGF3cXdNTG1lYmZOVVdNMEp2Si1kTldydDdkcElZVjlGZC1DZU00T1JIU2NSRmY3OC1vbW4zVXJnN29Va2RiNklCQk1wY1VWV0gxb3JnNUhZQkhOY0hiRmhodzVkOWJJRGJWTDVfUWs?oc=5",
+      "fonte": "ND Mais",
+      "publicado_em": "2026-12-15T18:39:16-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Obras na MG-434 alteram trânsito entre a BR-381 e Itabira por 30 dias - Por Dentro de Minas",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUDdQQ2oydG9kM2xySkdsRXJvR2xJZXZXWkhMNXFSeGltYm9PRnEtbW1FbVVkQmF2UktSNGx1V29fQXctUlg4cl9XMHlvSW9pM1gzc042VXN5T3lQRExrbHowSlo0OENTSVdPdzhWRE5TM056NFlCSFdwOU9NcVhBcXI4UlFIZFpTWENVaXpBOXNFMi1lOGRqNDVsbURheC1rRFRzM21KX0lzTkZUd0kwOUlabEg5TkJMSGx2S2UxYjl4T0Ew?oc=5",
       "fonte": "Por Dentro de Minas",
@@ -214,6 +236,17 @@
       "publicado_em": "2026-12-15T18:03:00-03:00",
       "resumo": "",
       "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motorista de van morre em acidente envolvendo dois caminhões na BR-153, no Paraná - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnIwbDNjNy1XS1RJZF9sSXE0X1ZRYms2WnNXbndnVzM0UVVReE9GMDJvd1VsR2M3N2tKYnBIbExrWXN4bU14WklMY2VWSVFGaVhVbDlNVVJzVmV2VkwyYVVHZDlUc2ZOSXJxTXBpZTJIelp2MXpJcW41c2JkYkpDc2laNVA4bWRIZEk1blVfVmlTbW9uaVdpMXN1N29RSlFJRzFpNVY5Q0RUNnM5UVJlRXlvZw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-15T18:00:17-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-153"
       ]
@@ -359,17 +392,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Homem fica ferido em acidente na BR-153, em Talismã - G1",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVWl4WEVVU3dGRno3MGlRVi1hVXVMbGNOdERCcjFnSVlvMGV0RjhKZ2ZjOG83NEJzc3lROHpuMkNyemtiV3J6MWwtLTROOWwxSU8xWUVROEtTeGl0YlZ5NjB4RmZhTm82dDZsZVFDZHlYRjdPOGFmbUVOZTNJVllUdXVSSjZERHFoNmNUT3R2WUZMUXBXRG9GREtXTHZrdE5Xb09aeVRXcWp2T004WlRZNkVhSVNsWGh1NnowYTAxckxHaDJYZlHSAdQBQVVfeXFMT2RqX3pobmdMNFhBTXEtMExsYUFiZEdWUWpHaWJvTTVxTWhoRi1RX2tIelhxb2ZpbENVRjFGVmQzNUtfUGxqUmZ0aHp4NTlYOWVmSXd2c0dYeENaQXhNY1loYkZ0NWNtMzZDaFcxdS15WGhRRWNyTnVJckdCUlpnTTFNU0JLSTV6QlBNVUgxelZScmJkOEpaYlEyaWc0VElNMVlOOXZJU2V2U3E1dEQza3FpNDlzWndfR08xWk43UVVzNWNXRDRpSUJWRHo1SHliQ0VqU18?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-15T15:23:14-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -572,17 +594,6 @@
       ]
     },
     {
-      "titulo": "Câmera registra acidente entre moto e caminhonete na BR-153 em Rio Preto, SP - G1",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQzVMMUNYVTd2cmlTRGpFNHlRaG9JSHhScTRaUXZMbjV3bHZ0YnJrRU1wUmpPVnJDUHI4Q0ZjS0lfWmtzVGRYQ2VTYktMclE3STR2cGVONWFYa2JjWXNzVC1qVUtLQXozRmh3RlhndmRhY3RVWFZiXy1DMGFRSllHbkZNZW5nWkpyajBReWtNdlBuVTlGZTlwOWNUY1E2WWlCS3BSOXFHNjNzbFlSa1MzNzhhNkZkTmhVQkszNTBMOF9FUHQ3WWlkVTNDaDRDY3oxS0RN0gHiAUFVX3lxTE5Md251RE8tbW56LVdObkJ5OUdrc2h4Wmp5MmRZcUxldTdNNkR0djlmdl9xd3BCWGFzS1VNb21jTFh6S3lsVjc2aDBUX3ByN1NuM2VvQWFhY09LbGU1TlByVWxCNjBOTWNtMnZSUzBpYTdycUF0SF9vblFxU3RMRC1qM3dtVnJTa05kZ09zUDFVbGhYVklTcEFOTzdWOW50by12TTlYR05NaVFZTW5wTEJwaUxmeW1rTC1lenB2SHQ2OWZ1Y2xqdWpSeHI2RTNZN1YwRHM3bkM4bGdiOVd2bjhoenc?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-15T10:01:18-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Condutor de 36 anos é preso com motocicleta clonada na BR-381, em Ipatinga - Vale 24 Horas",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGZ3bXZvVWN3aHp3UlhVak10S0sxWnlfTnlVY2Zmbk9TNUJKbGtuUTMtSlpOdTNQNzBtLXZtcjVrT1RSSWZjZEJybmNjWHJrMnRPSC1YQUpFWmdvbXlCM1p5ZWItakJIMFpfN1RxOW85NF9hYVRKZ1A4UVo1UHlseHlidkVjVFJYNjZNTkFnRnFYQzRsbHhDMzhHSzEwVldqaVpsSGZmWXBoYVNPMm1JUGhacw?oc=5",
       "fonte": "Vale 24 Horas",
@@ -616,17 +627,6 @@
       ]
     },
     {
-      "titulo": "Acidente com dois caminhões e van de carga deixa um morto na BR-153 em Japira - Tá No Site",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeXlHaF93c1NvaHBxbUFfcnVyak1TSUtXay1mYWVvaDNENVBJbFJRekxkMEU3Y0hoNERsRW9iUlBkWEVfUmU0Q2xoTzdJWWY3bDZRVURRQnp2RUQ0b3g2Y3NpaVpKc0hNX1Vnc0JCcDJYQmFTUGRMTXJOdmJWNG9sWk5hcExhcjg2MTVKQWVMQURHRHNNb290MVdtYmlRNGg0LXRya0IwNWRmR3hCbk5QNjlWNTlqZFdNUGZsdXBSbzA?oc=5",
-      "fonte": "Tá No Site",
-      "publicado_em": "2026-12-15T09:39:29-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Motorista morre atropelado por caminhão após capotamento na Anhanguera na região - Portal Pop Mundi",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ2tzMjM1cWhLaUFDRUlkR1QzWnJzY1BGUDZlcTlZY1Eyb3N0RHd3X1hUbzQyU1M3M0RvalJmdHJwV1d3Y2gwVzR2Ry1xTl81WTFqanBFaXpRWmlMbUZweGNnZVRJemtBU1hmNjAtT1lSN1lOY2lJWXM2OUFyRUs3RWxZLVVBOTI1REJSak4xWEstWlRHNlpsNFUwZnJhUWo0dXQ4RDFHZXQ2d2tOb05nMFd3RQ?oc=5",
       "fonte": "Portal Pop Mundi",
@@ -646,17 +646,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Caminhão tomba na PR-151, próximo a entrada de São João do Triunfo - Portal RDX",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHRadmpvdHBYX3lEM0Y1UnVPemZOd082UWYtazg5OWdFSC1vQldIMkhpa2ZMemRNbnE4ZnUxaHZySUIxbGVVSy0wMlM2SmwwTHJqMWN4Qm5RTmsyTk9vdm1HM3pKVDA4a3Z3UFlsU3htMl9LaXpRTkZBZmw5bHg4bHNwLUgwbXdJWlEtU05TbFVnS1lld25pd2tGRnVJUHc?oc=5",
-      "fonte": "Portal RDX",
-      "publicado_em": "2026-12-15T09:17:54-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
@@ -778,6 +767,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Passageiro fica preso às ferragens após colisão entre caminhões na BR-101, em Jaguaruna - Hora Hiper",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZUZJeVdublRrbTdYTXdCdTdZR3hjS2JtZDdyZTRZTGFlWUtVNERzc2dRNmxpTkxXcGpSZHRMb1B6UVpxU21ndlhCY0NTaXpQeFNqSWJoZGliQWJGOS1PTDkwaUJjTEEzOEJRTG1lSlJ5YnlEcy1hNWZvLUR3OTk4WVc1Y3JkSHBzRTVvSXlacDZ5TVNtMFhHVTNPd0tadEV2aUd5YmYzdUpPRXZYMGhVUkJEUHE2VW9BUExJWFVwMnVIRGprY3NJ?oc=5",
+      "fonte": "Hora Hiper",
+      "publicado_em": "2026-12-15T07:46:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
       ]
     }
   ]
