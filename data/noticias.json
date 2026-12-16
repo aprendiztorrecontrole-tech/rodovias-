@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-16T12:41:24.103021-03:00",
+  "atualizado_em": "2026-12-16T12:49:01.371304-03:00",
   "estatisticas": {
-    "critico": 26,
-    "alto": 11,
+    "critico": 27,
+    "alto": 10,
     "medio": 7,
-    "baixo": 28
+    "baixo": 29
   },
   "itens": [
     {
@@ -27,6 +27,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Novo posto reforça policiamento na PR-423 - G1",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnFQcHFBaHhCdFNybXJJSkJMRlB2TVVQVng1NEl1VGNhQWlpUU94Mno5THZkVVotemlGWlBOR2RKdWFPdngzSFhQOUFLRmRmbTZkbVJQUTlKM2p4eWtYRjVYNnRBOVJyOGk3bUs2ai03SGFXVUhmOHMteDVMcTA3d3VHbEJIMVVvc2Z0TEQxUkRVOWZLd1dreWNSSGtQaldubU5USXg5ZUxZUkpJSFFVSlI2TDVRcTjSAcYBQVVfeXFMTnhNajlwT1RFUTFHRWhST1NETURlei1TWE5EZlkxMUNkMjhDSDhnVENXcHYxUUllWGFxemg2and1NUlBa1B2Mjg1UkJLTDNmNE56Z2pyQzRLcXZXbnA5S0RLY1ZJTlN1M0RBY3hoODh3OG9EYVFfQXpGUUFJUjlOTkpVeEVaampVcEJBZjR0U2VQME93V1lXdUJueGlRUHNWUl9ObjlzU1BsOVBKZWl0VmdxNk5UNVFwWXZ0RGtaR3BFRmxmNk13?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-16T12:15:24-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-423"
       ]
     },
     {
@@ -537,17 +548,6 @@
       ]
     },
     {
-      "titulo": "Criança morre após carreta carregada com arroz tombar na BR-153 em SC - ND Mais",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMThobmRwR21MRk9pWXN3RHQ5ZWQxNVBaRHVnR3FZM0E4MkkwV0xnc0d6RnlwWHc4aW95R25JcmpGWTM4TGF3cXdNTG1lYmZOVVdNMEp2Si1kTldydDdkcElZVjlGZC1DZU00T1JIU2NSRmY3OC1vbW4zVXJnN29Va2RiNklCQk1wY1VWV0gxb3JnNUhZQkhOY0hiRmhodzVkOWJJRGJWTDVfUWs?oc=5",
-      "fonte": "ND Mais",
-      "publicado_em": "2026-12-15T18:39:16-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Trânsito: acidentes \"travam\" Anhanguera e Edgard Máximo Zambotto em Cajamar - Destaque Regional",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ29uaEJWMDJJZkkwcVltaDVyLWg2Wmg5VDk1Q0ZZV0IxWWxTRGlVWEhiU1JjLWJKTGJrNlFCMkhpQmROZmZnelFMeW9mb0NMUU44RUhFU2lBcjBHOVNqcUItZEFVZmx2OFBXdk1KTVF1UU5SVWdiQ09DM2dpeVhfVnc1eW9rMjlGa2E4SDYxYmtsTUtLcG11UHBLNEtNNW9QdHpCY2Q5bnI?oc=5",
       "fonte": "Destaque Regional",
@@ -633,6 +633,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Criança de oito anos morre em acidente com carreta na BR-153 em Concórdia - Michel Teixeira Notícias",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1JOREJZb1Q0cEdpUnBvTTRaMGtRNFR1MGYwcXBETlNMN2ZadWJvY1JXd3ZFaDVGN2VYQ1NQTi1tS3FNbjB2LWVKblFPaXF1SWtzTG9Xd3MxQ0ZWbXc3amJuOGF5QUZIbDlqa0tySHpUYmZHYzBlVGdhWDg4dXhGMXI4Snl6YkFqSS00MW95bG5KamlYcXZJeExiZThWLXo5aXFqWjhGOUZWWEYy?oc=5",
+      "fonte": "Michel Teixeira Notícias",
+      "publicado_em": "2026-12-15T17:25:46-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -735,17 +746,6 @@
       ]
     },
     {
-      "titulo": "Nova Ponte do São Raimundo é inaugurada na BR-116, em Governador Valadares - G1",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONmx5TzVYc2hQYVNHN0llS010MDRtOXdXM215bjRzaEk5NjZBbDlyaVhSZnZjN3VFVnZ5Mm5wQk1rZTJwS1c3amU0UGxEZ1ZwMERVUVdxa0p6TTd0TVdTRHZGbFN1dWJMWFRwcWZtbWowNnNOcmpGR0U4cVBPbUhMVlJrSnotR2xoeVpaV3V1OGRjT0hvUnpFWmlfMDNsT1g0dElxZVdudUhlQVhoNlVWeDlDMjBZbmxfV19PY0poajk0MjBWTGFlU2lmY9IB2gFBVV95cUxOUGtaWVk4SVRNNG1Deld2LW5hMjhPTFlHUExXaTA0T2R3OXF0bENHWktwdjNCT2FMcFdrc0dIenNUYzRLcFhFTDJxbEhXRGx2bWt3Wmd2eWdLNl8tcnNyQXc0cXZhUnFnUjRjSGllek5KSnI1TGhDR0JycHBFX29aMUVjaGV6Ri1uZkFKSnB6UXFjeTBGWkcxeU44cURUWUlPU2EzMktaVUNXOTVzZWN1LUpOVXBfZUM3SlJhYlBlYUk0RXZSR0RObGw4Vm1lVGk3aHJDZEZZeGNnQQ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-15T15:05:13-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Caminhão tomba na PR-151, próximo a entrada de São João do Triunfo - Portal da Cidade - União da Vitória / PR",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR0NyVlE0T05jM0FCVU9iVkdBVVlXRnlialFpSDJIbHdXSWJ3QU4wdlV6bjh1bGNxTDdCeVBfWFRydFRJd2x2X3p0VldERk94N2plRkNQczdlaWRZN18yZmcyQUR4djU1eVhYZkhQblZPcVRuQnpfNW5NNXZ4Z2JnWFdILU9NUEFld2owenV1aFNiRkxxX3hBeFZOQktsV0gySF9ydDBITUFxX3ZBWDFRVFJBd0ljYWpkVkxOY2VhNVBELVFaWGZJ?oc=5",
       "fonte": "Portal da Cidade - União da Vitória / PR",
@@ -754,6 +754,17 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Motorista de van morre em acidente envolvendo dois caminhões na BR-153 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzQWNGOHY2YjhhZkJQMmdRamdtNDNrSzJXeTRfNU1neUNUTHl1X0k0Q0hXQkdoTDFaNVJta3FlZGJ6ZmhQYmdkT1J3Zw?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-15T14:34:32-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
