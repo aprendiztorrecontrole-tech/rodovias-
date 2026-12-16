@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:48:02.747103-03:00",
+  "atualizado_em": "2026-12-16T18:57:13.046396-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -218,6 +218,24 @@
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
+      "cidade": "São José dos Campos",
+      "uf": "SP",
+      "temp": 22.8,
+      "sensacao": 27.3,
+      "umidade": 97,
+      "chuva_mm": 0.78,
+      "vento_kmh": 4.6,
+      "codigo": 81,
+      "condicao": "Pancadas de chuva",
+      "icone": "🌧️",
+      "max": 27.5,
+      "min": 21.3,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 23.0,
+      "vento_max": 19.0,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Piracicaba",
       "uf": "SP",
       "temp": 23.2,
@@ -305,24 +323,6 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 41.3,
       "vento_max": 16.7,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Guararema",
-      "uf": "SP",
-      "temp": 22.0,
-      "sensacao": 25.9,
-      "umidade": 97,
-      "chuva_mm": 0.63,
-      "vento_kmh": 5.7,
-      "codigo": 81,
-      "condicao": "Pancadas de chuva",
-      "icone": "🌧️",
-      "max": 27.5,
-      "min": 20.5,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 49.1,
-      "vento_max": 14.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
