@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T05:38:16.178496-03:00",
+  "atualizado_em": "2026-12-16T05:41:57.961996-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -254,24 +254,6 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Paulínia",
-      "uf": "SP",
-      "temp": 22.0,
-      "sensacao": 24.9,
-      "umidade": 96,
-      "chuva_mm": 0.1,
-      "vento_kmh": 10.5,
-      "codigo": 51,
-      "condicao": "Chuvisco fraco",
-      "icone": "🌦️",
-      "max": 25.9,
-      "min": 21.2,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 31.0,
-      "vento_max": 11.8,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Conchal",
       "uf": "SP",
       "temp": 21.8,
@@ -395,6 +377,24 @@
       "prob_chuva": 80,
       "chuva_prevista_mm": 6.9,
       "vento_max": 17.9,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
+      "cidade": "Betim",
+      "uf": "MG",
+      "temp": 21.4,
+      "sensacao": 24.8,
+      "umidade": 90,
+      "chuva_mm": 0.0,
+      "vento_kmh": 2.3,
+      "codigo": 1,
+      "condicao": "Predominantemente limpo",
+      "icone": "🌤️",
+      "max": 32.5,
+      "min": 21.1,
+      "prob_chuva": 78,
+      "chuva_prevista_mm": 4.3,
+      "vento_max": 13.7,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     }
   ]
