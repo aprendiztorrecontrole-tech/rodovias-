@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-16T07:24:30.756595-03:00",
+  "atualizado_em": "2026-12-16T07:27:44.048953-03:00",
   "estatisticas": {
     "critico": 25,
-    "alto": 11,
-    "medio": 12,
-    "baixo": 20
+    "alto": 8,
+    "medio": 11,
+    "baixo": 23
   },
   "itens": [
     {
@@ -71,6 +71,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Menino de 8 anos morre após carreta dirigida pelo pai sair da pista e tombar na BR-153 - Canoinhas Online",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWWtiTzBJNTJHbUVWcmcwVTN2R3hMZWg4QzBZUDVpNHlOdGk1OGFmZ05aNFJqQ3ZyRjBfTVJXRkZ0RUprdlRHNGFBWU4ySTU5ZGpOZkpFdmoxdEpESi1pM2gyRXZuUUNHek1idmg2WHlhTVVsNDU4SWU0WVJiZk96YXJkRlI?oc=5",
+      "fonte": "Canoinhas Online",
+      "publicado_em": "2026-12-15T21:56:56-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -163,6 +174,17 @@
       ]
     },
     {
+      "titulo": "Caminhão sai da pista e cai em canaleta na BR-277 em Cascavel - Rádio Difusora do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTmVTQ1hQQTVpVXY1MHhheDc5NlgwZklZVE5SOFJwSml3dXBSRFY3eWduR3c4MVF5TGhEb2ZRdEgyR1l0c1p2R3p2WkZQVThhNlhnT1FsblRYN3pod1RpaGFReDJSVEVCM2lEdHBPSHl5akpfTFE1Smd4SEtHVk9ocHI1NW9aRkxjT0YwVXF6S3k?oc=5",
+      "fonte": "Rádio Difusora do Paraná",
+      "publicado_em": "2026-12-15T20:19:02-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motorista morto na BR-153 em Japira tinha 63 anos e era de Santo Antônio da Platina - Tá No Site",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa2NjUGZoS0JYN3R3M2YwRGZqWTN4LTJXWklZZ1ZpQUlMcVpkb3dTczVCakNNemxoWG5QVFZ5UXZnaVBEUVpJNk4ybGJiUEp3OUJ3eEt4c1pmRGdSaW5YM0NrWGN5RFRPQkJTRlc4OFJBWU5kSzFXd3pjX2xmMWRxa2diZDNpMnM5MjJQYUdCZ01xZTBTNDZNblBpc0xleTllZ1pfZDJoS3B3NUlaN3BtajhXRXhMYjhPejY4WnBQVHliS1JyLTRHaQ?oc=5",
       "fonte": "Tá No Site",
@@ -185,10 +207,32 @@
       ]
     },
     {
+      "titulo": "Com entrega de mais cinco quilômetros, duplicação da BR-116, no Sul do RS, está 92% concluída - Rádio Solaris",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc3Rpa2daSzd3QnBwSGJwSDd0WE1OR3kwMXcwWFEtbkNaNldvdHVzWS04TVdXQzR2dmNQVjZjNHk5ek9NT2lmMjcybWx6U1ZMYkxwUUdOMWdjUDgyUUVacEtDdk1zV0I2THlvQVk1UGY0Nzh5Z1FwcWQzX2Yycl9hd0t6VG1GNmVKcEY5WXpPM21abFcxZ2ZNaVA5OXhTdENDdFRibFFXTk03dXNocm93d0NMaXBFZkY1YXc?oc=5",
+      "fonte": "Rádio Solaris",
+      "publicado_em": "2026-12-15T19:37:01-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Criança morre após carreta conduzida pelo pai tombar com as rodas para cima na BR-153 em SC - G1",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd0VIOFNPSlJseUpjV2JrNUR5MFNQR2dHOFFtWExVOWEtWlJDWGt2SDZXREhiUERnMEh3R3BfM2lkSExHQWdpajZIZWYzR3lNOGdXT2Uxa0ljN3dGNlRJRllDNEx5QjJlQmprbHVsY2xJRTdIMUVzaFYwTVFSZ0ZmanR4RG0za25oVFZ4bS1pRnZaY1RhVE1aUWR0UEU3UUJ6Zm1SbXhCM1B0eFJwLVJ0clZSTHFIVGxsSXfSAcgBQVVfeXFMT3RIRVAxbXEzeTZRMlhkN1JsMDFJLWU4VWtvaWtCRkxNaG56MkRWLUlOSXFjWVpSenpzSWxXUU1RTnctTU5IaHlqYWNOQk45S1dWMzhVQXVxZkNIWWMwcnBESXlHelVpZVBROF9DS0RVZFBYeTVqZDRZOUVMUU53Tks4NVVKS0NnNGpENFYtU1JTTkhxVGVOV2JvLUk2Sm16WGRVYWJSU3h6R2JBWHhZcmlJYTJ0TXpfeE42cU14VFJacnBoXzgydzk?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-15T19:36:51-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Criança morre após carreta carregada com arroz tombar na BR-153 em SC - ND Mais",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMThobmRwR21MRk9pWXN3RHQ5ZWQxNVBaRHVnR3FZM0E4MkkwV0xnc0d6RnlwWHc4aW95R25JcmpGWTM4TGF3cXdNTG1lYmZOVVdNMEp2Si1kTldydDdkcElZVjlGZC1DZU00T1JIU2NSRmY3OC1vbW4zVXJnN29Va2RiNklCQk1wY1VWV0gxb3JnNUhZQkhOY0hiRmhodzVkOWJJRGJWTDVfUWs?oc=5",
+      "fonte": "ND Mais",
+      "publicado_em": "2026-12-15T18:39:16-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -230,6 +274,17 @@
       ]
     },
     {
+      "titulo": "Motorista de van morre em acidente envolvendo dois caminhões na BR-153, no Paraná - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnIwbDNjNy1XS1RJZF9sSXE0X1ZRYms2WnNXbndnVzM0UVVReE9GMDJvd1VsR2M3N2tKYnBIbExrWXN4bU14WklMY2VWSVFGaVhVbDlNVVJzVmV2VkwyYVVHZDlUc2ZOSXJxTXBpZTJIelp2MXpJcW41c2JkYkpDc2laNVA4bWRIZEk1blVfVmlTbW9uaVdpMXN1N29RSlFJRzFpNVY5Q0RUNnM5UVJlRXlvZw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-15T18:00:17-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Carro com família bate em defensa metálica na PR-151, em Jaguariaíva, e ninguém se fere - P1 News",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmNSZ2EwUmtJZ0VMTDRXdnhmTk5jd2laVWIteVJNUU13VUdfd3luMDZKMzFHOVFMRTBhelBOVERheEl6X0ZKMlFOUHl4cXdzOG9kSXA0Q3NYbGFHcHhYdzJXN000djkxTGp1VDNvQkdibjYtYXVKUC10UXRpR0VBM0tOLWNST1NLZ3RsSUE5RlBYVEhhTlFpUXFHc2tzbU9MRG53UUMzNXhLMkhZS2J4RWZQcjVuX1Ry?oc=5",
       "fonte": "P1 News",
@@ -260,17 +315,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Criança de oito anos morre em acidente com carreta na BR-153 em Concórdia - Michel Teixeira Notícias",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1JOREJZb1Q0cEdpUnBvTTRaMGtRNFR1MGYwcXBETlNMN2ZadWJvY1JXd3ZFaDVGN2VYQ1NQTi1tS3FNbjB2LWVKblFPaXF1SWtzTG9Xd3MxQ0ZWbXc3amJuOGF5QUZIbDlqa0tySHpUYmZHYzBlVGdhWDg4dXhGMXI4Snl6YkFqSS00MW95bG5KamlYcXZJeExiZThWLXo5aXFqWjhGOUZWWEYy?oc=5",
-      "fonte": "Michel Teixeira Notícias",
-      "publicado_em": "2026-12-15T17:25:46-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -370,17 +414,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Homem fica ferido em acidente na BR-153, em Talismã - G1",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVWl4WEVVU3dGRno3MGlRVi1hVXVMbGNOdERCcjFnSVlvMGV0RjhKZ2ZjOG83NEJzc3lROHpuMkNyemtiV3J6MWwtLTROOWwxSU8xWUVROEtTeGl0YlZ5NjB4RmZhTm82dDZsZVFDZHlYRjdPOGFmbUVOZTNJVllUdXVSSjZERHFoNmNUT3R2WUZMUXBXRG9GREtXTHZrdE5Xb09aeVRXcWp2T004WlRZNkVhSVNsWGh1NnowYTAxckxHaDJYZlHSAdQBQVVfeXFMT2RqX3pobmdMNFhBTXEtMExsYUFiZEdWUWpHaWJvTTVxTWhoRi1RX2tIelhxb2ZpbENVRjFGVmQzNUtfUGxqUmZ0aHp4NTlYOWVmSXd2c0dYeENaQXhNY1loYkZ0NWNtMzZDaFcxdS15WGhRRWNyTnVJckdCUlpnTTFNU0JLSTV6QlBNVUgxelZScmJkOEpaYlEyaWc0VElNMVlOOXZJU2V2U3E1dEQza3FpNDlzWndfR08xWk43UVVzNWNXRDRpSUJWRHo1SHliQ0VqU18?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-15T15:23:14-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -605,6 +638,17 @@
       ]
     },
     {
+      "titulo": "PRF terá nova unidade operacional na BR-277, em Laranjeiras do Sul - Gazeta do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSnV1cWt5NzI0bnRTWk10RXhCRmFoZ1NtOFdTRV9tLXhTaUpTeXplQ29XRjVRWFVxd2FrT2pKdnpOdlN3eENzbjlleVJnYkhrWDRMcF9TWDNwc2g5QUp6SGNBR2VlM2tGT0N2ODlHejRFUF9KTU5iWXpLeEZUM1hsRFBEVWtxbE82RzNyTHFYR2lYSHJBejlIVVlNWDRGZ1d6UnFoeUh3?oc=5",
+      "fonte": "Gazeta do Paraná",
+      "publicado_em": "2026-12-15T09:45:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Simulado de atendimento a acidente com produto perigoso é realizado na BR-101, em Criciúma - Portal Engeplus",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeDdzUTJ6Y013dDhfbWpvLVMyMjNfMGpmZWFMcHBFX1NaVTAyV2oxdEJBbS1HVHo1VTluUE00eXJKOXprVkt0aG5zVllUdV9JNWdfc3VUaldHaWZWZWVSOVZyTUxBRmFZTmVta0ZvRFExVHhZSm1tVW90LW93ZDlUTG9ENDFYODBCYTFyVmNBMUk2cUtCRTU2ODRVdkUzdmdUNWxxQkRTbnVzT2YtSGc?oc=5",
       "fonte": "Portal Engeplus",
@@ -613,17 +657,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Acidente com dois caminhões e van de carga deixa um morto na BR-153 em Japira - Tá No Site",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeXlHaF93c1NvaHBxbUFfcnVyak1TSUtXay1mYWVvaDNENVBJbFJRekxkMEU3Y0hoNERsRW9iUlBkWEVfUmU0Q2xoTzdJWWY3bDZRVURRQnp2RUQ0b3g2Y3NpaVpKc0hNX1Vnc0JCcDJYQmFTUGRMTXJOdmJWNG9sWk5hcExhcjg2MTVKQWVMQURHRHNNb290MVdtYmlRNGg0LXRya0IwNWRmR3hCbk5QNjlWNTlqZFdNUGZsdXBSbzA?oc=5",
-      "fonte": "Tá No Site",
-      "publicado_em": "2026-12-15T09:39:29-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -649,25 +682,14 @@
       ]
     },
     {
-      "titulo": "Grave acidente entre dois caminhões e uma van deixa uma pessoa morta na BR-153, em Japira - PortalJNN",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcXZZWlJ1TmVPMWR4WmR2S0ZQTGF1MGpCbktNZjJPUzVvN3FmTkFBZWhFOGpoTXQxOXR0VUpaSVhiQzJWektobmw3NU1fV2FadTNudHAwQnZFdXNvMjEzQXk3aGxqajU4TEVTQzNoZVQzcnQzaXR3ZGZnLTZYU2p1TjkybmlfQ3BpMDVXVXN5YXdpSmxLS3k5Y2U3S2NwOGZmQmY5eE81UXpLRGlTZDd4TGpn?oc=5",
-      "fonte": "PortalJNN",
-      "publicado_em": "2026-12-15T09:13:49-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Nova unidade da PRF será construída na BR-277 em Laranjeiras do Sul - O Presente",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNV9tSm00Q1RXN1NYMGU4akIzOXpNTVp4TlBpSEVXNkEtWld1dlNrcHdkSjlXUXQwRU5aMGxMTzQ1VzhrYUtYVS1pdUtDeVYzd21qclotQTBHT004UWlhdEhzWmd4di11dkRkU2FtVWw5Vk1za3VhMnRaak45M0JCZVhBY24zTDFZVkY5OE1KMk04LVBBTWhjdU8yMXUxeTlGNFRLWkZ3?oc=5",
-      "fonte": "O Presente",
-      "publicado_em": "2026-12-15T09:12:28-03:00",
+      "titulo": "Caminhão tomba na PR-151, próximo a entrada de São João do Triunfo - Portal RDX",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHRadmpvdHBYX3lEM0Y1UnVPemZOd082UWYtazg5OWdFSC1vQldIMkhpa2ZMemRNbnE4ZnUxaHZySUIxbGVVSy0wMlM2SmwwTHJqMWN4Qm5RTmsyTk9vdm1HM3pKVDA4a3Z3UFlsU3htMl9LaXpRTkZBZmw5bHg4bHNwLUgwbXdJWlEtU05TbFVnS1lld25pd2tGRnVJUHc?oc=5",
+      "fonte": "Portal RDX",
+      "publicado_em": "2026-12-15T09:17:54-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
-        "BR-277"
+        "PR-151"
       ]
     },
     {
@@ -679,17 +701,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Motociclista sofre fraturas em acidente na Dutra, em São José dos Campos - Costa Norte",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcHpULVJQQ0JDdHNvNXBCT0NrVGR3ek9WQ1ZrdlpSZlVSbnVkN1NlVnNzUE04T0VXTmJ4REllWndnX1UwZ0R4aEh5a0FCUWFnc2Z2VmV4Z2hvVnV1UFp4a3FuYzFvV1RZYzRwenE1SDZNMEFfN3lldG9tNmh2UXh6SHBHR0RnM0FPM3AtbURRX2wxSWJ2dlprODZmYjNmdVBhWkhaMzhZZVJRNndYUnBHanRR0gG3AUFVX3lxTFBWZ0NBbFdwNHFPRWxCd2Z6OE5ZSFJPRjFGRGVCUlN5amR1WFNEQkNhMEllV20yTjhHaWpaM0htWkExd1M5N0JzNUllSTJ6QkVSTGJwZDNmRHpEaFZDaGphdXVXNzVnZEY2SmNxRTN6NVppenJOQmhaYVFaMFltN1V4OGxLck1tNVVWMGYzejJZc0ZpYlZjOUlSUjVmU0huLUMwTGxHaWwzc2xuRmotWlRUdzB1UFk2Yw?oc=5",
-      "fonte": "Costa Norte",
-      "publicado_em": "2026-12-15T09:04:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -734,28 +745,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Pedestre morre após ser atropelado por caminhão na Rodovia Anhanguera em Limeira - Rápido no Ar",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOW5Cc1RTbko0bm9IbW1MQ1RablNpX1FwTVozZEdVbm16ZUwzMHpUVXA3QUI3d0d3M201Q3o3MTZKaUNVV3hnTnpKT19pT1pCVjV2WkpvSEtGLXlHbHRyX0c3aXBPYXo5RUtSdm9DdGZXOU95THJyMVFCOGxMNjVocjhBVmhyNjdxUDJja2h0NTVHd1VId05YejYyZWNRYVFTQjZjOEVlU1JWdEnSAbABQVVfeXFMT1EzbkowMExUQUk4NDA2WWVGSjMwb3lfYXNlc3lEek52cVRfMVVEaTctdU0xLWE3OTVkbGxKV3A5d0JUTDNqeU83N0tWbFJUT2hEdWtxLW1lX05mdUdiU1RhUndmYUVvLWlXam5WVVktMlZ1eTFaT2VTdndGQkRyeHJhLU1UUkJYeEgzMWc3TnZCRkNVRkJpalhvaGFvZkh4d0hjZDhRd1FWSDlwaFU5UUg?oc=5",
-      "fonte": "Rápido no Ar",
-      "publicado_em": "2026-12-15T08:01:38-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Saída de pista é registrada nas obras do novo viaduto da BR-277 - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeFVLcElpNDUyZ2lsOC1xa0tmZGM0S1lBNlBlcnZuZWsxMWxjZUgxOUhCUzRVQzBBZVU4UmxpT3JkckdtT252WFpoaG9kTXREbzdwVjRHNlpSY0FFTHhyV2hvOS1ZajRuVVBhb3pEZFZqVGVBWVZnMnIyQ0E3X3pSVjlRb2swOEE1R3Z6N1JnR2YyU1pnejgtT0xwS1VmcE41X3dWZzJOMFJkQQ?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-15T08:01:21-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
