@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-16T08:53:20.840145-03:00",
+  "atualizado_em": "2026-12-16T09:00:31.913807-03:00",
   "estatisticas": {
-    "critico": 27,
+    "critico": 26,
     "alto": 10,
     "medio": 10,
     "baixo": 23
@@ -60,28 +60,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Motorista de 59 anos morre após ser ejetado de caminhão na BR-116, em Campina Grande do Sul - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcHRmUmtLcjRYeXRXRjIzWHh0RzVKS1JQbzY0eTlDWENhS01JeDZTcTZJME9FN05Id1RWd3E1Nk9TZ3N4THpfQjc3X3FrQTV2cHJjVGRNNGlmQ2UyT0s4RjFrMl9oLUxVdTFqZ2xGdk1LaS1sNktIZ1FiaVVlekNjZmY0UE5qcktRcnNKR21nVEZlQnhZUjVfRXF6WDJicnRCUlQ3SjZMNGdlRE9nREg5eWJiNlZOQloxZDBpV1pmYUNmS1BW0gHKAUFVX3lxTE5SM0FtNEpPZ0FUVmpBY0hHT2Q4ejNCZ25xdjJqNmV2Mk9WX1JEb2pxWGxmVm9VWDJ1VUtxR253SUxhUnpKYWZSemtDTUt2cjY1TWJ4eVIzSGhSRUVaWFN0VEtnOWlXeFU0My1LQi0tcmFOM2ZZNmFrZGg5TFBvZ2I3eHl3c09KYUI1N1B2YUhmV1FnRms4azJneExDOFdmMUhoRjhWOVAtV2oyMHdfaW05MF9jck90dndxelJsVGk1ekE0TzlSUGFOWEE?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-16T07:13:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Morador de São José dos Pinhais morre em grave acidente na BR-277, no Litoral - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX3AwZjlCTmIwSHY2Q0tZLWpkdVRPNjFVemtiaFlPMndFYkxIdnJJWE9TcWRoNE5SeGp1b0ZSbjlHbzZBTkMyd1V4eHpmU0c1cnlQZEs2RDdDaTFYMXlKb1NYaXVkdWdnVzd2RF9CTkJ6VTU4TzJ2Zk9iTHQyQkN2WDJrQU9IQ1p1RExvSHFiVFI5YnBPazlKZnRJZUpqbVZfV3poYk9zM0dqaGhWbUx4dm5OamnSAboBQVVfeXFMTWFfdjRqcUlFQmswNVAtTTNkNzhoZjlrRV94LVlibk85ekp1SUk2aHZnWnpVSzhPTGZXdl8wdjZ5VnlRMFdsWHZPN0d1dFMtN0NVQl9qd2Fxc0x4V2lpay0weUxSbTdXYnNZVzVTYUprb2JzS2RtcW1laERnVkp4dnVIbWh3N3QtTUhYVDhZM0xJNzJNVXNEWFYxSGpuNmVPcHBLWkR2eGpRZUM0OEFFNEpoVjVGQTdEYV93?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-16T06:40:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -306,17 +284,6 @@
       ]
     },
     {
-      "titulo": "Criança morre após carreta carregada com arroz tombar na BR-153 em SC - ND Mais",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMThobmRwR21MRk9pWXN3RHQ5ZWQxNVBaRHVnR3FZM0E4MkkwV0xnc0d6RnlwWHc4aW95R25JcmpGWTM4TGF3cXdNTG1lYmZOVVdNMEp2Si1kTldydDdkcElZVjlGZC1DZU00T1JIU2NSRmY3OC1vbW4zVXJnN29Va2RiNklCQk1wY1VWV0gxb3JnNUhZQkhOY0hiRmhodzVkOWJJRGJWTDVfUWs?oc=5",
-      "fonte": "ND Mais",
-      "publicado_em": "2026-12-15T18:39:16-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Obras na MG-434 alteram trânsito entre a BR-381 e Itabira por 30 dias - Por Dentro de Minas",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUDdQQ2oydG9kM2xySkdsRXJvR2xJZXZXWkhMNXFSeGltYm9PRnEtbW1FbVVkQmF2UktSNGx1V29fQXctUlg4cl9XMHlvSW9pM1gzc042VXN5T3lQRExrbHowSlo0OENTSVdPdzhWRE5TM056NFlCSFdwOU9NcVhBcXI4UlFIZFpTWENVaXpBOXNFMi1lOGRqNDVsbURheC1rRFRzM21KX0lzTkZUd0kwOUlabEg5TkJMSGx2S2UxYjl4T0Ew?oc=5",
       "fonte": "Por Dentro de Minas",
@@ -346,17 +313,6 @@
       "publicado_em": "2026-12-15T18:03:00-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motorista de van morre em acidente envolvendo dois caminhões na BR-153, no Paraná - SOT",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnIwbDNjNy1XS1RJZF9sSXE0X1ZRYms2WnNXbndnVzM0UVVReE9GMDJvd1VsR2M3N2tKYnBIbExrWXN4bU14WklMY2VWSVFGaVhVbDlNVVJzVmV2VkwyYVVHZDlUc2ZOSXJxTXBpZTJIelp2MXpJcW41c2JkYkpDc2laNVA4bWRIZEk1blVfVmlTbW9uaVdpMXN1N29RSlFJRzFpNVY5Q0RUNnM5UVJlRXlvZw?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-15T18:00:17-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-153"
       ]
@@ -403,6 +359,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Criança de oito anos morre em acidente com carreta na BR-153 em Concórdia - Michel Teixeira Notícias",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1JOREJZb1Q0cEdpUnBvTTRaMGtRNFR1MGYwcXBETlNMN2ZadWJvY1JXd3ZFaDVGN2VYQ1NQTi1tS3FNbjB2LWVKblFPaXF1SWtzTG9Xd3MxQ0ZWbXc3amJuOGF5QUZIbDlqa0tySHpUYmZHYzBlVGdhWDg4dXhGMXI4Snl6YkFqSS00MW95bG5KamlYcXZJeExiZThWLXo5aXFqWjhGOUZWWEYy?oc=5",
+      "fonte": "Michel Teixeira Notícias",
+      "publicado_em": "2026-12-15T17:25:46-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -715,6 +682,17 @@
       ]
     },
     {
+      "titulo": "Colisão entre dois caminhões e uma van deixa uma pessoa morta na BR-153, em Japira - SOT",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS3JabV85c1VRT0VYNW5jUklnUThoTEpiYlRnb01RcGZXenV2Z2ZqRXdwRW1NNVp1TUhCb1BnRUZvRU5vZkw0RldtcUJNbTltTDdZQ0pEY3BKc1Q3TXdwYjljNnRxNF9IeXRSZEtkVDhnMUc5YUdkOGVCY0NOenhNVnhNdGY0a0xXNURFVGJtNWF1NGpGTmhETlBOM21fajlaQnJxNXlLZmhHYkMxMGctY2tCVVM?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-15T09:59:27-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Condutor de 36 anos é preso com motocicleta clonada na BR-381, em Ipatinga - Vale 24 Horas",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGZ3bXZvVWN3aHp3UlhVak10S0sxWnlfTnlVY2Zmbk9TNUJKbGtuUTMtSlpOdTNQNzBtLXZtcjVrT1RSSWZjZEJybmNjWHJrMnRPSC1YQUpFWmdvbXlCM1p5ZWItakJIMFpfN1RxOW85NF9hYVRKZ1A4UVo1UHlseHlidkVjVFJYNjZNTkFnRnFYQzRsbHhDMzhHSzEwVldqaVpsSGZmWXBoYVNPMm1JUGhacw?oc=5",
       "fonte": "Vale 24 Horas",
@@ -778,6 +756,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Colisão traseira na BR-277 deixa motorista de utilitário morto em Morretes - Litorânea",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOVJ3Z1hVSXVDanlGTmpZcE1GOFdvUDBpM01abzQybVQzRmc1T3htZFFkYzU1SVNZSlBJVkw1bVN3NU9yeDJSV29fU1JPZ01hblFFQmFfSGdBNXpqNVE0aUxqTFZmYmp4bmFld3B1X2NObl9meFNBdTctUGZLa1BWejhnZTNRc0lqVEtEYldCN0RjZ3VrZ25Ybk5XNnE?oc=5",
+      "fonte": "Litorânea",
+      "publicado_em": "2026-12-15T09:24:23-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     }
   ]
