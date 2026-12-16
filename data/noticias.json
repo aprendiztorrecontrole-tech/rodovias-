@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-16T15:56:29.003395-03:00",
+  "atualizado_em": "2026-12-16T15:57:50.024464-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 13,
+    "critico": 26,
+    "alto": 12,
     "medio": 7,
-    "baixo": 26
+    "baixo": 25
   },
   "itens": [
     {
@@ -16,17 +16,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Caminhão carregado com tomates tomba e deixa três pessoas feridas na Dutra, em Cachoeira Paulista - G1",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeU9RU1RYN2ZTRmkwUWdjMlJ3LWkwOFlVTEllVnBZWkc0bThJaEhPN0dFMnpQcUdXZkN5MU13UzNnMkFnYVR6OW5ILVNnVjNjeFlTTnBHVU1RY0ZOTG9pVnpLWXVwUl8wNWx3YWF3U2NCUWljbzkyRnQyR05ld0ZKNmVJSVVNUTRLRXRBLXM2QTlzQ0hSaTRaU0dKcjNaVUEwVFNrby1zNGk4UEN3VVNxSEVNNHN4eExRaldHNDdPcGRHdzN2clljUkNURHFhZlp3R2tTdUF0eFQ2VFlCcHN0V25pZ09ILWZsNEZhbzdBall5STVEVE1GMUFSYzHSAYsCQVVfeXFMTUJxWms2ZUR5M05Pb1VYU1BaTDNfZnRLR2g5SExqdklEOW1EUkdXbVoxVEoyYUJFeXBCNk9WNVlaaTJzcHJtZTgyRWhIY2tiY0xYMm45NHJZelR1OEJEbXhfUnkwdFByZEcwZFZjMUdkeGRtcGdxME5VWW80bVRJWVZmc1VIVm1MamlIMTNqNERObGZial9HMm40YXZZNnlVb01tQWNVcTh0eGttUVVoSERvWmotRmR5U0JfVTdaamljMU8yb1FsX05KWUt4WnhEamJueldvMGNkOGtubDRGQ0RXTkNzSnpZMzdWdHZYRWRvQUxoOS1idUV0OWlNVHp3dk43aEg2aTd1Tmd3?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-16T15:40:01-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -60,17 +49,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "S10 e Fiesta se envolvem em colisão na marginal na BR-277, no Bairro XIV de Novembro - CGN",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOEh1dFZDNzhjaXp4YXdBQi1CN3JoRWp4eWhMTFU2U2JCcVZjblBRcmxCTmZ2MGNsSkt6ZkdwQnNZQThMM1lTWWhLV1BMOEIzSVFjd0tjaTlQcllTc3FfWm51X1l3U2FUcERnZ0hOb28wMk5hM1h0V3dydUNRVnBRWmE3UWN4RkstVG1FS2Q4a2xkRmpxU3J3Q2NLZkxoSkkzMThPLVNYUzlGYXRmUzFjR2tB?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-16T15:01:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -603,6 +581,28 @@
       ]
     },
     {
+      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de terça-feira, 15 de dezembro de 2026 - Lance Goias",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFl6NHZlUnpoVXMyNXg4X1FSRW03d0lYMkFtOE1Sc2Q3MURFbjNoMnlka2g0Rl9pYXJpQTk5dFM3eC04UlVuVUE0Q21Bc0VTOUJDcHZ6ZnM0MGd1N08zd0JLYkZ5a3RhNFV2YmZ5OTZLZzRrWmExMVdxdFRNZEZqYnhkZm9CQUJBVElzbHBKbExnR0tkRDlwSjNYaFRXTklDTlI3TmpHX1h1Qk9TYVVwdA?oc=5",
+      "fonte": "Lance Goias",
+      "publicado_em": "2026-12-15T20:10:52-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
+      "titulo": "Motorista morto na BR-153 em Japira tinha 63 anos e era de Santo Antônio da Platina - Tá No Site",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa2NjUGZoS0JYN3R3M2YwRGZqWTN4LTJXWklZZ1ZpQUlMcVpkb3dTczVCakNNemxoWG5QVFZ5UXZnaVBEUVpJNk4ybGJiUEp3OUJ3eEt4c1pmRGdSaW5YM0NrWGN5RFRPQkJTRlc4OFJBWU5kSzFXd3pjX2xmMWRxa2diZDNpMnM5MjJQYUdCZ01xZTBTNDZNblBpc0xleTllZ1pfZDJoS3B3NUlaN3BtajhXRXhMYjhPejY4WnBQVHliS1JyLTRHaQ?oc=5",
+      "fonte": "Tá No Site",
+      "publicado_em": "2026-12-15T20:07:38-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Fernão Dias terá obras em Atibaia e região até sexta-feira (18); confira os trechos - Jornal Estância de Atibaia",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLUc5Wk5NYWo5YWkzeWp1UGdsSkJHZ29ickJkLXo1VUhXV3BRWDJGMTZ3UkpVNUF4MkRrWEJmWmNsNHZXZExWMGlIb3J2U21laDd1Tl9zQWZpSWZ6cXdQVVZyZFZEbTNCTGtrV1Y4azRjTHRza0VONUt5cnZQQnRmVEMyVkMxcTdQWkdsYldJWVhOakNtZjZOWUlIZ09iVHB3WjhvOUZQbkNIVUwtMTg1Q1ZuWV9HaVMwUzRoTg?oc=5",
       "fonte": "Jornal Estância de Atibaia",
@@ -611,17 +611,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "PRF recupera caminhonete com registro de apropriação indébita na Dutra, em Itatiaia - Gazeta Sul fluminense",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSWVob2p1cVRvRk5EeVVOOEJhWlVEdm1aaGJpQUFwMUd6blZnWkFfZl9oU2VXNjR1VThZN3hvR3hUSzVDYzlDYmZKNWtQRDg3dDM0QUZMMWpxNHVWbTVaR0FsZ3FhdzRJbUhhRXc2MW0tZG0yOHhQZUJSVF9rMTBtRUNYS2pXRkJuLUVWRXJmY2JOM29paVo3X0hZRmc0WlEzVWNGUFVIOVo3ZTRrSk92Xw?oc=5",
-      "fonte": "Gazeta Sul fluminense",
-      "publicado_em": "2026-12-15T19:44:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -664,6 +653,17 @@
       "publicado_em": "2026-12-15T18:03:00-03:00",
       "resumo": "",
       "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motorista de van morre em acidente envolvendo dois caminhões na BR-153, no Paraná - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnIwbDNjNy1XS1RJZF9sSXE0X1ZRYms2WnNXbndnVzM0UVVReE9GMDJvd1VsR2M3N2tKYnBIbExrWXN4bU14WklMY2VWSVFGaVhVbDlNVVJzVmV2VkwyYVVHZDlUc2ZOSXJxTXBpZTJIelp2MXpJcW41c2JkYkpDc2laNVA4bWRIZEk1blVfVmlTbW9uaVdpMXN1N29RSlFJRzFpNVY5Q0RUNnM5UVJlRXlvZw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-15T18:00:17-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-153"
       ]
