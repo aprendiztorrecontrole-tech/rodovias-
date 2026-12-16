@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-16T11:59:20.163568-03:00",
+  "atualizado_em": "2026-12-16T12:09:12.861041-03:00",
   "estatisticas": {
-    "critico": 24,
+    "critico": 25,
     "alto": 12,
     "medio": 7,
-    "baixo": 29
+    "baixo": 28
   },
   "itens": [
     {
@@ -60,17 +60,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "PRF apreende revólver e prende dois homens na BR-277, em Santa Terezinha de Itaipu - CGN",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkg3cnNLcUQtS0MzZVdscG90Mmp0VDlsTnFBSklPUXZVa0FHREtTcXgyYmlXVjhPTlduRGEwYVR4WnBzRHRtMjQyLVJYTUlUVUJTTDJSaVFYRF9DZWNZZE5Sd081WEp5TWFyU2prMU8tV3dtak9jZUtibG05ZExmVUU3MzRKR2NFQU5ISi1yZjdZYVI4VDhqWmtadnp4Q2tCa1h3QzdpQXVocVhYOHQ4aEVITzg5YlE?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-16T11:04:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -799,6 +788,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motorista é arremessado do carro após capotamento e morre atropelado na Rodovia Anhanguera, em Sales Oliveira - VerdadeOn",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWlgzc3pKel9VeEJuOHVsd05KMFdZOGdZZ1AzN0JNeVpmelV4dlF4dWZaYkNWLVd2c0R4bk9sdEpBTGRxMnRySU85eGREem9hYm9pSkNDQ09iS3UyT1cyLTgzWUNfWWtfS0c5WnN6b3ZRODIwMk91SjZZUDNGWW5sQXk0NXZsVHRRTzJVWGkwVUNueWtfNEV0SnpvcHhWcU4xWi1uNlJUTDIwOHBvczdFY256TkhDbUhLWnhock04c3F0aDhsTWplMVF6WFVBZ1VnQmZORjdsSl9TSWwyT2w3MFFBNm1DZms?oc=5",
+      "fonte": "VerdadeOn",
+      "publicado_em": "2026-12-15T12:14:15-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
       ]
     }
   ]
