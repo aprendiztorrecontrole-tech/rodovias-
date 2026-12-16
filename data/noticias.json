@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-16T08:20:32.292434-03:00",
+  "atualizado_em": "2026-12-16T08:23:52.067584-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 9,
-    "medio": 11,
-    "baixo": 24
+    "critico": 26,
+    "alto": 10,
+    "medio": 10,
+    "baixo": 25
   },
   "itens": [
     {
@@ -27,6 +27,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Criança de nove anos morre após tombamento de carreta na BR-153, em Co... - Portal Tri Notícias",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWHp2SkhISVhYU3ZRQjlCOGZ0eFlSMkhtMElNa21ubmZ6MUFxc0ktclJEcUFLUDRGQ3NGYTdTTzM3ODRJV0piYTlpZG1JSXFsY1EwYnRxeWtlS1lILWI0dHhaTTdnMkZ3bHI0ZFhHZm5aMWVBakhXanRoV2JjQ29Qd0dCS1ZhdEVJOHZEWUpnVDFIam5waUs3YXNBQ1lLOGRyU3NyV3dSTDlSaGlNU0tmdXllSTBpQzhiSms4Mg?oc=5",
+      "fonte": "Portal Tri Notícias",
+      "publicado_em": "2026-12-16T07:43:21-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -307,17 +318,6 @@
       ]
     },
     {
-      "titulo": "Vídeo mostra acidente entre van e dois caminhões na BR-153, em Japira - Band",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYkx0UThTc2JsSGJIWk5UT2dBOVBlU280TVZnUEhsSnhLNkt1bUVsUGVaaHVUakthOUwyeWROOWFYMm1BUG1yd1BudWhvbm05bVFNUlZWeW5Lelg3UU9xaFNCajRKdU5ncUplQ1RqNldJbUtIWjJfT2hiSkZlX0pIaXdNVnluMURzS2dqVDRleXg3RFpVQlFtN2VVMVRTbDVxMXFNTVBDcw?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-15T17:52:04-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Carro com família bate em defensa metálica na PR-151, em Jaguariaíva, e ninguém se fere - P1 News",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmNSZ2EwUmtJZ0VMTDRXdnhmTk5jd2laVWIteVJNUU13VUdfd3luMDZKMzFHOVFMRTBhelBOVERheEl6X0ZKMlFOUHl4cXdzOG9kSXA0Q3NYbGFHcHhYdzJXN000djkxTGp1VDNvQkdibjYtYXVKUC10UXRpR0VBM0tOLWNST1NLZ3RsSUE5RlBYVEhhTlFpUXFHc2tzbU9MRG53UUMzNXhLMkhZS2J4RWZQcjVuX1Ry?oc=5",
       "fonte": "P1 News",
@@ -362,17 +362,6 @@
       ]
     },
     {
-      "titulo": "Rio-Santos e Via Dutra terão obras e interdições até sábado - A Voz da Cidade",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWHdFRFVHSnFzZ0g3azYyN1AxTlRYdkljaWJFblpwZUVLa0JKX3F5VzdNaTZJZi15dzZTY3VWZWx2alMtZGRuZUFlVmszYl9kckl4M1BBXzdlVVFMWWJGNU45VV93YkdjT0xZQ2dMdW93T1k3OVR5ano5eWF2ajlWUVZBNTBqdEVjVXRUVFRkV2o4dw?oc=5",
-      "fonte": "A Voz da Cidade",
-      "publicado_em": "2026-12-15T17:07:04-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Via Dutra tem acidente em Santa Isabel e tráfego intenso nos dois sentidos nesta terça-feira (15) - Costa Norte",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONGtaSjNKOEYyTWZ0UXJqS2d0TTVuSkRTdDdaZllmeEtLR0lLSnBsaGRNT2VJcnUydHpPdkk4SkhiZS1FRVNsdnNLa0pmTWJ2cVVjOWtNYkZSS0twZzhmNkR3ckhRTmJQRWVicWZBWnFjci1sNkptcUhHNkhqekVUWE01X3Rib3liSjNpVTlhdVVWVzBDcjVaQXpRZTdfdF93MTJMMkNRbEFDRFhQNkNfc1pWYTF6Zm9UOFlOd0ZDVDluNmFaWmFaUzJSMEc0cVZiWUo5LW9VM1pWT2VzZ01ERk1B0gHnAUFVX3lxTE5URHVMTkJ2WXpmV25rNEc3d2NVS2ZfQ09vTkpYc19FXzVDR0l2MXdGZnBGcmZFRW02Q2h3bjVMNnp3RHVGMlo3Z0M2aDdjV1lkTm9KSGVTU3ZmMFNuNWJFSTB5T3ZfSDgwZktnQlo1MVRCYW5VQTI2X3cyLUx4bUhvNkkzSWctTEwzUl9zQzdILXQ4cFN2cEtFd1dPUl9ZNUkwcm0xUXRGejdnaXNBTk11WUpvbFVVd2lpN0Zucy1BM1g0YlpBaHZGdWtMSHdTYnlUNDVVWDI4SXF1ZnhzTEZFYnE4NlROOA?oc=5",
       "fonte": "Costa Norte",
@@ -401,6 +390,17 @@
       "publicado_em": "2026-12-15T16:50:59-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Acidente grave em ponte na BR-153, entre Irani e Concórdia - Éder Luiz",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcDcwQ0lraGd2RDFJSklabDJtV1l2RG9JZlprb3Zqd1o3ZE9LV1U2eFlHbWFSUURRZW1WTm1UU1hCSDkxUHR5X1lkV3Q4Um91QXJDZVZYc3VMYUdnVnd1LWVnVTExLUVPeVpnc05VTGh0STF3WjNuYktnV2x2UGZGRDRyT1lIa3JjWXBtNDRiWkxLODlh0gGaAUFVX3lxTFB0RzJGZGxLLUFBaFFfeFNJbV9qNko4VmZlSTFrQ3BpcldjamZ6T2tJNDBlUkpCTnRESC1pVVJ5ZDhCUXBSeE5MOXlFRnhwcjR4eXFfSjBzMmt3RjB2NFBwV1VyQkZHcGlrbS1TM1pBbk1iNkoxVjh0UVgxWmFUTnFibE15SVZfZ2daOXBsenhkXzBRaXZZVC1RSUE?oc=5",
+      "fonte": "Éder Luiz",
+      "publicado_em": "2026-12-15T16:39:31-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-153"
       ]
@@ -491,17 +491,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Motorista de van morre em acidente envolvendo dois caminhões na BR-153 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnI4RzRjNTJfSnRaSWNLcVdIVWdqMV9wbjVPeXhwR3NPeUxvQVExUlJKX2pOTFB0ay1ad1FXWS1DZk9iY2lZc0ZYT2F1OE91dlNJUVlPTlhtS0Yxa3lTX2poanEtNzlLTzVIMDVMbHRxTGRFVGVHVVRoek05YnMyQTlpeFB6YzFEVEpTZUY0UUVJUE9ZWjVIZzVDeHp3Mk1NZURnUXU1X1M?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-15T14:34:32-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -616,6 +605,28 @@
       ]
     },
     {
+      "titulo": "Acidente entre duas carretas e um caminhão deixa um morto na BR-116 em Leopoldina - RCWTV - Notícias de Juiz de Fora e Região",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVDM3c0NaRlp1bVQ2R3B0SVdwN21SNmViOThfSDBQVHZRem5EU21IOWFwWXdyVnpJR3FYcHlTZGZVOW5MZHdYR1lrT3pYU0llVmdxQlJjeWZWdHhSYUtmT3ZHRGhHZ29ZdjJtVjk3M2JTeGhKUzBwd0pmUFdVV0ZVeXdXVDJ3Rm5nbmZwUTRNTW5rQTVUenJYZGtTOUx0cHk3ZWFSZVphT2wwZWVhaWdROWF5LW5Od2_SAbcBQVVfeXFMUFQzN3NDWkZadW1UNkdwdElXcDdtUjZlYjk4X0gwUFR2UXpuRFNtSDlhcFl3clZ6SUdxWHB5U2RmVTluTGR3WEdZa096WFNJZVZncUJSY3lmVnR4UmFLZk92R0RoR2dvWXYybVY5NzNiU3hoSlMwcHdKZlBXVVdGVXl3V1Qyd0ZuZ25mcFE0TU1ua0E1VHpyWGRrUzlMdHB5N2VhUmVaYU9sMGVlYWlnUTlheS1uTndv?oc=5",
+      "fonte": "RCWTV - Notícias de Juiz de Fora e Região",
+      "publicado_em": "2026-12-15T10:22:48-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Vídeo mostra motociclista e garupa caindo na BR-153 após batida contra caminhonete no interior de SP - G1",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaTlyZGt2eGhxYXNZOGxrX3dWclh5R193SFJtSDI4VGVUWE1lT1NPSjFCQm05OVpYZVpQaExIZzNTM2tPUS1oNkRTQjdkeURoaDdydk5nalNsOXF0TGp3TXZ1Z0JMTDNLN2Zld29uU2ZrQk9CREItc3hIaXd1ekZyYUN2dnN3ZGxWWmVQNHppR3hvUmwwQTU1cnh1em0zTEZ6d2lOLXpWTFRBNk1mTzRDVG00YXZXM1hkazhjeTBCTXY5amdCYkItemN1MVBqUVNNVE03ZzI0SG9qSS1JNE9qdXpmU3A0UlXSAfYBQVVfeXFMTmZyLU9aX3JVZHRjMUwybHB0SmpfLVZweU9rUUg4RDgxZVFkMUx6VEV5S3BJbUZyUVVLWVJWbm9kRkhsaDEyWHpTaGZfcVhOempNXzRndlg0UnBJS3FTX1J3NnlGWVhLcjFqYTUwX050NXFZdDc5aTlveU1sZ3JianViaEFFb04tTDkxRUljX1RBTk5tU1FTV0RiRFFPZHIxcE1TdmRJT01BTTBsdzg3LUgwRjhIVTVoWE5tUU84ZnhtbjZHUExZVHRnMmZUQXRUUjExTldtWUlDa0VzZFNoRUV6Rk5JdThyd0lnbGxxeDVHVE4zZXRn?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-15T10:17:29-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Motorista morre após colidir contra a traseira de um caminhão na BR-277, em Morretes - TVCI",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRmlvc09QTzUwRTF4NTZYelV6YmZ5by1xWFFjSHUtZmVNbmhldktnZ1lHc0lnNVJ2akpqYXZEaTQ3bXJMYUtjLWh6eTlVbVdsMUkyS0MtVHJuY0ZfR1g2NjB6cUk0N1lsd3MwMWZTQUFTRE5fZ0tLdmdIYTlkcTZmdUVyeTU4MERqMGp1R2tKejJPNjNyam1kdmN0SUlTSnVYVmdobmhVbFB0dVY5VFNISzRKVEZXUQ?oc=5",
       "fonte": "TVCI",
@@ -682,6 +693,17 @@
       ]
     },
     {
+      "titulo": "Acidente com dois caminhões e van de carga deixa um morto na BR-153 em Japira - Tá No Site",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeXlHaF93c1NvaHBxbUFfcnVyak1TSUtXay1mYWVvaDNENVBJbFJRekxkMEU3Y0hoNERsRW9iUlBkWEVfUmU0Q2xoTzdJWWY3bDZRVURRQnp2RUQ0b3g2Y3NpaVpKc0hNX1Vnc0JCcDJYQmFTUGRMTXJOdmJWNG9sWk5hcExhcjg2MTVKQWVMQURHRHNNb290MVdtYmlRNGg0LXRya0IwNWRmR3hCbk5QNjlWNTlqZFdNUGZsdXBSbzA?oc=5",
+      "fonte": "Tá No Site",
+      "publicado_em": "2026-12-15T09:39:29-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Motorista morre atropelado por caminhão após capotamento na Anhanguera na região - Portal Pop Mundi",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ2tzMjM1cWhLaUFDRUlkR1QzWnJzY1BGUDZlcTlZY1Eyb3N0RHd3X1hUbzQyU1M3M0RvalJmdHJwV1d3Y2gwVzR2Ry1xTl81WTFqanBFaXpRWmlMbUZweGNnZVRJemtBU1hmNjAtT1lSN1lOY2lJWXM2OUFyRUs3RWxZLVVBOTI1REJSak4xWEstWlRHNlpsNFUwZnJhUWo0dXQ4RDFHZXQ2d2tOb05nMFd3RQ?oc=5",
       "fonte": "Portal Pop Mundi",
@@ -723,6 +745,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Motociclista sofre fraturas em acidente na Dutra, em São José dos Campos - Costa Norte",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcHpULVJQQ0JDdHNvNXBCT0NrVGR3ek9WQ1ZrdlpSZlVSbnVkN1NlVnNzUE04T0VXTmJ4REllWndnX1UwZ0R4aEh5a0FCUWFnc2Z2VmV4Z2hvVnV1UFp4a3FuYzFvV1RZYzRwenE1SDZNMEFfN3lldG9tNmh2UXh6SHBHR0RnM0FPM3AtbURRX2wxSWJ2dlprODZmYjNmdVBhWkhaMzhZZVJRNndYUnBHanRR0gG3AUFVX3lxTFBWZ0NBbFdwNHFPRWxCd2Z6OE5ZSFJPRjFGRGVCUlN5amR1WFNEQkNhMEllV20yTjhHaWpaM0htWkExd1M5N0JzNUllSTJ6QkVSTGJwZDNmRHpEaFZDaGphdXVXNzVnZEY2SmNxRTN6NVppenJOQmhaYVFaMFltN1V4OGxLck1tNVVWMGYzejJZc0ZpYlZjOUlSUjVmU0huLUMwTGxHaWwzc2xuRmotWlRUdzB1UFk2Yw?oc=5",
+      "fonte": "Costa Norte",
+      "publicado_em": "2026-12-15T09:04:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
