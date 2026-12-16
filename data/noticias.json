@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-16T18:15:58.774390-03:00",
+  "atualizado_em": "2026-12-16T18:18:47.444160-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 12,
+    "critico": 21,
+    "alto": 13,
     "medio": 8,
-    "baixo": 26
+    "baixo": 28
   },
   "itens": [
     {
@@ -129,6 +129,17 @@
       ]
     },
     {
+      "titulo": "Caminhão carregado com tomates bate em barreira na Dutra e deixa três feridos em Cachoeira Paulista - MEON",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMHBNTVROWmpjSmpZUlJRa0dDb0w4d0Z1R1luUXI4cjBvNW9BdEx4Q0RPQTNmemc1WG1zUlpIRVpVbl81aXBYck0waFNaZUtRbEVBUzRqelNfM2VabTVFNWNyVkZveUpraXN1c0VkR1NpSm1lWGVhcTVwWHJQWVprb1JzaXR0Wll3dERBVDRaOWNCSGpscldoTlhpMkRiOFhFaGRlYThYdDR1VE9ZdElGdlRzZTdGcHduRkg4OXNKbzJfNGJCNC11bDhHVXhqYWd2cWVhVXpER1ZqWGZxeE95VkpzdDM2Q3lFLWtKSTJwZVZkeVRUbkpHY1VZbkhVNDFsTGloaGRXVGllUGdQTEhBY1NqU2tJOFE?oc=5",
+      "fonte": "MEON",
+      "publicado_em": "2026-12-16T16:38:09-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Etapa de recuperação da ponte na PR-411 é finalizada, entre Morretes e Antonina - Estradas",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3pJbUFGdnRJTWhnS0ZuNTZIcmNCRHBveG5fOXNfeTNJQ3hCNFdRa3VscDBFRE1TaXJDTGJBQXNXakdha2JSb183T3Y2Qm9WZllTUjRTTGRMM1lacnFOYm13UksxZk5SVkptRFd2QmRpdlEzWFhSbkh0NGhzeXZPUHJWNVowMl9PZDdEVEVZaTYtaXlLZlJMbVJzRzk4Y2VyeFlqNGVB?oc=5",
       "fonte": "Estradas",
@@ -146,6 +157,17 @@
       "publicado_em": "2026-12-16T16:15:37-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Homem é preso com anabolizantes e medicamentos para emagrecer na BR-277 - Portal Alto Piquiri",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM1Z2dWtJb0J2M0Vtb0E5STZOZC1HMWhGbkhRc1loUVl3cy1RX2s3NmhnQXJ0Q1NWVG5QOEE0X043VnJZbUhwMFplYzBWRXhUTDQzdGR0NGFxTXIxTFlBcGhidkZDZWk1amZqVWktY0N4LUxjY1Q3a3kzOEdjMGZ0WjR4SVR4ZWEweGR0c1NHRnp2blo2aTYxeWpKcG92MnNuZ1k3enpjZWVRU00tenNqVmNaLW9OV0NlUFR2Rk5ITQ?oc=5",
+      "fonte": "Portal Alto Piquiri",
+      "publicado_em": "2026-12-16T16:13:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-277"
       ]
@@ -225,17 +247,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-153 em Japira: motorista de van de 63 anos entra na contramão, bate em dois caminhões e morre no local - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9USW5hSVhTSGN5bG1XRlhtRUlhcHZSWTRYVV9LVllVRTBTTTBuNkNYb3dNcUpUb3V1N2djSmZ6a0MzRkJSY211X1FIdF92X1VnSGJ6MU44RmVua1BWTEVMNVFzRkZDVHJZVGZGZjlkN3d1bjdLeWQw?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-16T13:45:41-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -327,17 +338,6 @@
       ]
     },
     {
-      "titulo": "Motorista de 59 anos morre após caminhão sair da BR-116 em Campina Grande do Sul - União Metropolitana Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTHVnT3hvLVkxNGQ5NWNQekpyZ3IxbEZjZ3Ztc2hxeU1pWEdZaFBSWGRTN1ZhTGExaWdOcGVxYVktcGVsaFlOOWNWeW5OLXlPZ3VUYkFscDdDMHdpLURTekdjZzVGNHV2U1piYXdtQzNHOTFRTldBaFl2bUlwUGJFLVVRdlhiNEl0aU5nWW9MMzVJZUR3WUtYTzNLTmtTUEdWVzFudlRLVURKcERhUS1aQnU4UnZkdw?oc=5",
-      "fonte": "União Metropolitana Curitiba",
-      "publicado_em": "2026-12-16T12:02:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Motiva Costeira realizará içamento de vigas de passarela na BR-101 Sul, em Laguna, nesta quinta (17) - Motiva Rodovias",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb1l3QzlBd1pULW9COE5TbUc3V0tta3E2OFN4ald2OWl5aVJRbDB3TXR2ZHdBTlJ6TkdfblYzZDVFZmV4b1R2cDB1TW9sV0ZDQ2tXendMN05Mbjk0R2xqeHV4WGdsc3BRV0F3MTNPWnc0OUpneFFYZ0VFamVlTm41dzdnVjR6VkhwV0dzN2lLQUxqQzJsMDRJU25IMDBwQkprRjhuc0NoVDl0YjRPMDhacXNyWndyeHFQZDFzdWs5bTItbUgyZFVz?oc=5",
       "fonte": "Motiva Rodovias",
@@ -401,17 +401,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Caminhão com 42 bovinos tomba na BR-376 e deixa motorista ferido em Ortigueira - Rádio Paiquerê FM 98.9",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVGIyTGxaQ0cycEVsbWhETFFsb21UWXVCM20xUWJmQVpMamJKSG9mRlNmNU5KRGxBR3d6U0ZGWVhVcExQYl92V2hMczBLQm9ldUdibVFiS2R5QjVzWFBrdzlqc2YzWVZ4aXpIaTIxSVN0RHRmeWg1QkJMbjIzV1BGS08xQjY1RVFhX2lIZnMyVmZleDNUSUNaeDZkUE8xRFZJUXBtS2ZIZm0?oc=5",
-      "fonte": "Rádio Paiquerê FM 98.9",
-      "publicado_em": "2026-12-16T11:05:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -511,6 +500,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Grave acidente provocado por motorista que fugiu do local deixa uma pessoa ferida na BR-116 - abc+",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQamNEMDBNQjhFUGdGT3BZVDJCY1FDQlpGYzg4Tm1tQzJQcDQ2T3N3WjV4bk5QWXdRLW5aZXdkamRSRGtjNnk3MFloTDJXWF94YUFDcWFrZWliM3hocE1kZk5ubVFSRWFuRkVvc05seHNlZ2ZfcmNoLU9kNEtXeFh2OHk1YkJfYVZLREFuTXE3a3pwQ2lFY1dibngwOWJwbUoza200aDVoTkx3YWFCTlFBdkZ3U2RaemFYN0hGUkxFa2MzZlpLN0l0R3ZCdzVKcUNuTk1JZTY3eVBHMzJ5aDBValEyM1k3eVBLNkxKZVBBd1cxaS1tU1RiVGx2akVXTzhhVFg5MHpIMA?oc=5",
+      "fonte": "abc+",
+      "publicado_em": "2026-12-16T09:07:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -721,6 +721,17 @@
       "eixos": [
         "BR-476",
         "BR-487"
+      ]
+    },
+    {
+      "titulo": "Caminhão sai da pista e cai em canaleta na BR-277 em Cascavel - Rádio Difusora do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTmVTQ1hQQTVpVXY1MHhheDc5NlgwZklZVE5SOFJwSml3dXBSRFY3eWduR3c4MVF5TGhEb2ZRdEgyR1l0c1p2R3p2WkZQVThhNlhnT1FsblRYN3pod1RpaGFReDJSVEVCM2lEdHBPSHl5akpfTFE1Smd4SEtHVk9ocHI1NW9aRkxjT0YwVXF6S3k?oc=5",
+      "fonte": "Rádio Difusora do Paraná",
+      "publicado_em": "2026-12-15T20:19:02-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {

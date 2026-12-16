@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T18:16:36.989470-03:00",
+  "atualizado_em": "2026-12-16T18:19:24.304870-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -326,6 +326,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Guararema",
+      "uf": "SP",
+      "temp": 22.6,
+      "sensacao": 26.4,
+      "umidade": 94,
+      "chuva_mm": 0.63,
+      "vento_kmh": 6.4,
+      "codigo": 81,
+      "condicao": "Pancadas de chuva",
+      "icone": "🌧️",
+      "max": 27.5,
+      "min": 20.5,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 49.1,
+      "vento_max": 14.2,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Candiota",
       "uf": "RS",
       "temp": 27.1,
@@ -378,24 +396,6 @@
       "chuva_prevista_mm": 3.6,
       "vento_max": 17.9,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Betim",
-      "uf": "MG",
-      "temp": 25.8,
-      "sensacao": 29.5,
-      "umidade": 75,
-      "chuva_mm": 0.18,
-      "vento_kmh": 5.1,
-      "codigo": 53,
-      "condicao": "Chuvisco",
-      "icone": "🌦️",
-      "max": 31.9,
-      "min": 20.8,
-      "prob_chuva": 55,
-      "chuva_prevista_mm": 8.1,
-      "vento_max": 13.5,
-      "alerta": null
     }
   ]
 }
