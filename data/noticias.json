@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-15T22:16:47.946252-03:00",
+  "atualizado_em": "2026-12-15T22:19:26.639515-03:00",
   "estatisticas": {
     "critico": 27,
-    "alto": 13,
+    "alto": 11,
     "medio": 10,
     "baixo": 20
   },
@@ -36,17 +36,6 @@
       "publicado_em": "2026-12-15T21:39:36-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Vídeo - Acidente na BR-381, em São Gonçalo do Rio Abaixo, deixa uma pessoa morta e três feridos - Itabira Online",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYVA4dExuWDVpREFGMktib0RNcE8xM1RDbnhQak1Cc2o3UVl2bkVSMmxwR3ZtUTRvRDdzQmo3MWdHOTlIUmZ3NUxkUmZ4TGp3d1pkakVld2p1R0VaRm12ckdyWDZ0M2FWcGdtdFhfSFJBeEEzM1VHckV3ajRCY1c0b25lV2ZOd1hha2NqWWk4bWpUOW9wT21zZDJSbURmMThzcVpCTk5kWkRnRTA2ZkcwT2d1VDFEeC1NcThVZkoweHFGb3F4dDg5YTFZQWc?oc=5",
-      "fonte": "Itabira Online",
-      "publicado_em": "2026-12-15T21:21:34-03:00",
-      "resumo": "Acidente na BR-381, em São Gonçalo do Rio Abaixo, deixa uma pessoa morta e três feridos",
-      "severidade": "alto",
       "eixos": [
         "BR-381"
       ]
@@ -152,6 +141,17 @@
       ]
     },
     {
+      "titulo": "Com entrega de mais cinco quilômetros, duplicação da BR-116, no Sul do RS, está 92% concluída - Rádio Solaris",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc3Rpa2daSzd3QnBwSGJwSDd0WE1OR3kwMXcwWFEtbkNaNldvdHVzWS04TVdXQzR2dmNQVjZjNHk5ek9NT2lmMjcybWx6U1ZMYkxwUUdOMWdjUDgyUUVacEtDdk1zV0I2THlvQVk1UGY0Nzh5Z1FwcWQzX2Yycl9hd0t6VG1GNmVKcEY5WXpPM21abFcxZ2ZNaVA5OXhTdENDdFRibFFXTk03dXNocm93d0NMaXBFZkY1YXc?oc=5",
+      "fonte": "Rádio Solaris",
+      "publicado_em": "2026-12-15T18:59:37-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Criança morre após carreta carregada com arroz tombar na BR-153 em SC - ND Mais",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMThobmRwR21MRk9pWXN3RHQ5ZWQxNVBaRHVnR3FZM0E4MkkwV0xnc0d6RnlwWHc4aW95R25JcmpGWTM4TGF3cXdNTG1lYmZOVVdNMEp2Si1kTldydDdkcElZVjlGZC1DZU00T1JIU2NSRmY3OC1vbW4zVXJnN29Va2RiNklCQk1wY1VWV0gxb3JnNUhZQkhOY0hiRmhodzVkOWJJRGJWTDVfUWs?oc=5",
       "fonte": "ND Mais",
@@ -160,18 +160,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Obras na MG-434 alteram trânsito entre a BR-381 e Itabira por 30 dias - Por Dentro de Minas",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUDdQQ2oydG9kM2xySkdsRXJvR2xJZXZXWkhMNXFSeGltYm9PRnEtbW1FbVVkQmF2UktSNGx1V29fQXctUlg4cl9XMHlvSW9pM1gzc042VXN5T3lQRExrbHowSlo0OENTSVdPdzhWRE5TM056NFlCSFdwOU9NcVhBcXI4UlFIZFpTWENVaXpBOXNFMi1lOGRqNDVsbURheC1rRFRzM21KX0lzTkZUd0kwOUlabEg5TkJMSGx2S2UxYjl4T0Ew?oc=5",
-      "fonte": "Por Dentro de Minas",
-      "publicado_em": "2026-12-15T18:39:13-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "MG-434",
-        "BR-381"
       ]
     },
     {
@@ -274,6 +262,17 @@
       ]
     },
     {
+      "titulo": "Rio-Santos e Via Dutra terão obras e interdições até sábado - A Voz da Cidade",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWHdFRFVHSnFzZ0g3azYyN1AxTlRYdkljaWJFblpwZUVLa0JKX3F5VzdNaTZJZi15dzZTY3VWZWx2alMtZGRuZUFlVmszYl9kckl4M1BBXzdlVVFMWWJGNU45VV93YkdjT0xZQ2dMdW93T1k3OVR5ano5eWF2ajlWUVZBNTBqdEVjVXRUVFRkV2o4dw?oc=5",
+      "fonte": "A Voz da Cidade",
+      "publicado_em": "2026-12-15T17:07:04-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Via Dutra tem acidente em Santa Isabel e tráfego intenso nos dois sentidos nesta terça-feira (15) - Costa Norte",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONGtaSjNKOEYyTWZ0UXJqS2d0TTVuSkRTdDdaZllmeEtLR0lLSnBsaGRNT2VJcnUydHpPdkk4SkhiZS1FRVNsdnNLa0pmTWJ2cVVjOWtNYkZSS0twZzhmNkR3ckhRTmJQRWVicWZBWnFjci1sNkptcUhHNkhqekVUWE01X3Rib3liSjNpVTlhdVVWVzBDcjVaQXpRZTdfdF93MTJMMkNRbEFDRFhQNkNfc1pWYTF6Zm9UOFlOd0ZDVDluNmFaWmFaUzJSMEc0cVZiWUo5LW9VM1pWT2VzZ01ERk1B0gHnAUFVX3lxTE5URHVMTkJ2WXpmV25rNEc3d2NVS2ZfQ09vTkpYc19FXzVDR0l2MXdGZnBGcmZFRW02Q2h3bjVMNnp3RHVGMlo3Z0M2aDdjV1lkTm9KSGVTU3ZmMFNuNWJFSTB5T3ZfSDgwZktnQlo1MVRCYW5VQTI2X3cyLUx4bUhvNkkzSWctTEwzUl9zQzdILXQ4cFN2cEtFd1dPUl9ZNUkwcm0xUXRGejdnaXNBTk11WUpvbFVVd2lpN0Zucy1BM1g0YlpBaHZGdWtMSHdTYnlUNDVVWDI4SXF1ZnhzTEZFYnE4NlROOA?oc=5",
       "fonte": "Costa Norte",
@@ -324,17 +323,6 @@
       "publicado_em": "2026-12-15T16:13:54-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Nova ponte sobre o Rio Doce é entregue em obra da BR-116 em Minas - Canal Rural",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTmRTN1BVbEhINkRZNnpkU1B1N1FvUk1NLUdQM3VtT1d5TE1BRV9hb293dGdBN2xjcHBfZGlvNml6Vm9TREtSWW9aaFRtOUc4M05oeUNaQnc1ZzRsTER4cWpxYjJDQlZybFpEOFFBRmVDcTJZSGJ0dmFiY1pSOGloS0xmcWg3WkhzT2xQakpnUlZSY3JuUm55aUh1UW80VnMzTUVRU2NzeXQ?oc=5",
-      "fonte": "Canal Rural",
-      "publicado_em": "2026-12-15T16:08:25-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -583,17 +571,6 @@
       ]
     },
     {
-      "titulo": "PRF terá nova unidade operacional na BR-277, em Laranjeiras do Sul - Gazeta do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSnV1cWt5NzI0bnRTWk10RXhCRmFoZ1NtOFdTRV9tLXhTaUpTeXplQ29XRjVRWFVxd2FrT2pKdnpOdlN3eENzbjlleVJnYkhrWDRMcF9TWDNwc2g5QUp6SGNBR2VlM2tGT0N2ODlHejRFUF9KTU5iWXpLeEZUM1hsRFBEVWtxbE82RzNyTHFYR2lYSHJBejlIVVlNWDRGZ1d6UnFoeUh3?oc=5",
-      "fonte": "Gazeta do Paraná",
-      "publicado_em": "2026-12-15T09:45:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Simulado de atendimento a acidente com produto perigoso é realizado na BR-101, em Criciúma - Portal Engeplus",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeDdzUTJ6Y013dDhfbWpvLVMyMjNfMGpmZWFMcHBFX1NaVTAyV2oxdEJBbS1HVHo1VTluUE00eXJKOXprVkt0aG5zVllUdV9JNWdfc3VUaldHaWZWZWVSOVZyTUxBRmFZTmVta0ZvRFExVHhZSm1tVW90LW93ZDlUTG9ENDFYODBCYTFyVmNBMUk2cUtCRTU2ODRVdkUzdmdUNWxxQkRTbnVzT2YtSGc?oc=5",
       "fonte": "Portal Engeplus",
@@ -737,17 +714,6 @@
       ]
     },
     {
-      "titulo": "Taxista fica gravemente ferido em colisão entre carro e caminhão na BR-116 - Diário de Caratinga",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm0xWmlIZDh1SFcwdWRLcEtZdU1raWQ2MEo5elhFUURFcDUtWnd0UC12ZUxmeTdmZHE1blB0Q0s0LVdrWU9NRmpuRXBmTl8zeFA3OUVaaGV5WjNIT1Q3SFZQRkhEcDY2NTVZM1MyVWNramxILTJ5LVNhV2pXZmM2VHowbnlmS1d1UzU5TUdKcHFKeVc5VWJsUTcxanpFR1F4aC1nY3ktRGlBSlpQTzc1Y0RVTDgxX3FKbVE?oc=5",
-      "fonte": "Diário de Caratinga",
-      "publicado_em": "2026-12-15T07:52:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "JJ: Atenção motorista: Anhanguera interditada sentido Capital - sampi.net.br",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjg0LTFFT1JBcWJVNGctUDlOekdLOGtPLVo4TG9BNHdVamxyQ3R2dVpiMVF6Qmx2WUVTZmZHNEZkcWFDNGl0UmlodTk2Vk9oVm5WcHktcmh3RG5LaDM5a1FRc0htRG1iYVc1ZUUwWU5Bb19ja1d4ZGF5eWFId0txdV9TT1R1bXVnQ1RkSjBmSnN1WFh5RnRtQ0NYTFdKWWEzeGZ2aEJ0QkRIQnRHOU5JemhsQnpFUzM2QkE?oc=5",
       "fonte": "sampi.net.br",
@@ -778,6 +744,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "REGIÃO: MOTORISTA MORRE EM GRAVE ACIDENTE NA RODOVIA ANHANGUERA EM SALES OLIVEIRA (SP) - Guaíra Informa",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUnVhY0trLTBjUUJYbG9KZmlMN1dMUDdHYlU4WktOeVlMYkg3cW1meWpkdld6MDdsR2ZZWE52TjdTc0VXdE95RHBpRWFza3ZaT1dwaWc5NjBKN1UtV0QwYjdJTEtCZnFvUllsLVp2RUdyRGcyZVdTNHdQNVFpc0dtVzd3bnBTdjNHSWlxaWNVQTZJRFBfZ2tVOWJjWUI2MkF6RkRRQnM2dTNmVDRIaTZiVUZhNTFVaVlCNm51a0dzWWtFQQ?oc=5",
+      "fonte": "Guaíra Informa",
+      "publicado_em": "2026-12-15T07:17:57-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
       ]
     }
   ]
