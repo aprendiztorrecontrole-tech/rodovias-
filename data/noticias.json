@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-16T15:22:54.527190-03:00",
+  "atualizado_em": "2026-12-16T15:33:58.222539-03:00",
   "estatisticas": {
-    "critico": 25,
-    "alto": 11,
+    "critico": 23,
+    "alto": 13,
     "medio": 8,
     "baixo": 24
   },
   "itens": [
+    {
+      "titulo": "Acidente entre carro e carreta deixa quatro mortos, incluindo duas crianças, na BR-153 no Tocantins - Araguaína Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWF92R3ltSldENEhYVmZDb3RrQ3dXOVJrNGFtTTJ2cmhkUl9Vejg4N0gwZF9acTl2Z09HR2l4U1hzbjJlbXZRdGp0d2VXN3Fpc2lnVWxPc3NHZ1J3TVIxaTJueXlRSk93aXdWLUljdXlnSTItX0VqTnRrUWVTMmtMZlRFV1dkT2t4NXY4TnlJaS02SkJiajBzY1JUSHlrSlVBeG1SMF9aNnEwczI4dFQ4LWtzR1k4YlpmaFl5MVpUMTFEenp0NFhoU181SkhIb2JIYjd5Wm45NFlHUFRa?oc=5",
+      "fonte": "Araguaína Notícias",
+      "publicado_em": "2026-12-16T15:06:50-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "BR-381 volta a ter duas pistas em trecho de MG após obras de contenção. Veja onde - O Tempo",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeWhMZnAyLXpEeF9EakN4aGVoZWxZQU90VjlBV2dPS2Y1Mi16RnhuanM0cTJjQXBZdVU0aWpRTTI1dlVZbzhxdG55dHMyYTlnYXpkOE04dld5T1BWSzNSYVpSMHEzMWZVTGkwcGRkTVVPYnpDUG1zN1lhQ3J2VWc2NmdGQlVXTklWLUhnOVI5UjVLUUd4TmpHakYyZEJyS0FxS2RCS3U2ckhkNk51VEZURDluWUQ0WGhUU1dXQkZWV2g3UWs?oc=5",
@@ -16,6 +27,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "S10 e Fiesta se envolvem em colisão na marginal na BR-277, no Bairro XIV de Novembro - CGN",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOEh1dFZDNzhjaXp4YXdBQi1CN3JoRWp4eWhMTFU2U2JCcVZjblBRcmxCTmZ2MGNsSkt6ZkdwQnNZQThMM1lTWWhLV1BMOEIzSVFjd0tjaTlQcllTc3FfWm51X1l3U2FUcERnZ0hOb28wMk5hM1h0V3dydUNRVnBRWmE3UWN4RkstVG1FS2Q4a2xkRmpxU3J3Q2NLZkxoSkkzMThPLVNYUzlGYXRmUzFjR2tB?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-16T15:01:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -115,17 +137,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Motorista de 59 anos morre após caminhão sair da BR-116 em Campina Grande do Sul - União Metropolitana Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTHVnT3hvLVkxNGQ5NWNQekpyZ3IxbEZjZ3Ztc2hxeU1pWEdZaFBSWGRTN1ZhTGExaWdOcGVxYVktcGVsaFlOOWNWeW5OLXlPZ3VUYkFscDdDMHdpLURTekdjZzVGNHV2U1piYXdtQzNHOTFRTldBaFl2bUlwUGJFLVVRdlhiNEl0aU5nWW9MMzVJZUR3WUtYTzNLTmtTUEdWVzFudlRLVURKcERhUS1aQnU4UnZkdw?oc=5",
-      "fonte": "União Metropolitana Curitiba",
-      "publicado_em": "2026-12-16T12:02:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -291,17 +302,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Criança morre após carreta dirigida pelo pai tombar na BR-153, no Oeste de SC - Jornal da Fronteira",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pR00zQnp5UU1FS2otVkpMT3ktSmQtRXdSVDEyZ096VEV5LU5YVnJ6XzdIMU9SMDYwU2VxY1ZvNktyY2ZIUG81NG5MSGgzY19aeUNXdlZQLWdST0dRVl8wS3BEVVcwX0dhQUJNNGFfaXM5QXFmM0E?oc=5",
-      "fonte": "Jornal da Fronteira",
-      "publicado_em": "2026-12-16T09:18:53-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -570,6 +570,17 @@
       ]
     },
     {
+      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de terça-feira, 15 de dezembro de 2026 - Lance Goias",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFl6NHZlUnpoVXMyNXg4X1FSRW03d0lYMkFtOE1Sc2Q3MURFbjNoMnlka2g0Rl9pYXJpQTk5dFM3eC04UlVuVUE0Q21Bc0VTOUJDcHZ6ZnM0MGd1N08zd0JLYkZ5a3RhNFV2YmZ5OTZLZzRrWmExMVdxdFRNZEZqYnhkZm9CQUJBVElzbHBKbExnR0tkRDlwSjNYaFRXTklDTlI3TmpHX1h1Qk9TYVVwdA?oc=5",
+      "fonte": "Lance Goias",
+      "publicado_em": "2026-12-15T20:10:52-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
       "titulo": "Fernão Dias terá obras em Atibaia e região até sexta-feira (18); confira os trechos - Jornal Estância de Atibaia",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLUc5Wk5NYWo5YWkzeWp1UGdsSkJHZ29ickJkLXo1VUhXV3BRWDJGMTZ3UkpVNUF4MkRrWEJmWmNsNHZXZExWMGlIb3J2U21laDd1Tl9zQWZpSWZ6cXdQVVZyZFZEbTNCTGtrV1Y4azRjTHRza0VONUt5cnZQQnRmVEMyVkMxcTdQWkdsYldJWVhOakNtZjZOWUlIZ09iVHB3WjhvOUZQbkNIVUwtMTg1Q1ZuWV9HaVMwUzRoTg?oc=5",
       "fonte": "Jornal Estância de Atibaia",
@@ -611,28 +622,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "VÍDEO: Batida entre van e dois caminhões mata motorista na BR-153 em Japira - Bonde",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdGUyT0JoMWZtQXpIa2JPUF96MXhwWjdWSzB6TTFteUlRSHpnOFpyWGZ6YkNvcUhSRWV6WThlcVdVaVM5SFhFMGxzSVJPZEhRNjJLeGRobXFHajZzczNOamxiOWxTQ2VUV1l0Y25ZNXYwV3RJaTYwMkx2cXROR0N6SmcyOXg3dldHNzB6SWZ5LWt6YnN6RmlfbTRmNHF2dVQ1LUQ5Ni1NZXpSb0lSVVc0U2hlUExzcnhV?oc=5",
-      "fonte": "Bonde",
-      "publicado_em": "2026-12-15T18:03:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motorista de van morre em acidente envolvendo dois caminhões na BR-153, no Paraná - SOT",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnIwbDNjNy1XS1RJZF9sSXE0X1ZRYms2WnNXbndnVzM0UVVReE9GMDJvd1VsR2M3N2tKYnBIbExrWXN4bU14WklMY2VWSVFGaVhVbDlNVVJzVmV2VkwyYVVHZDlUc2ZOSXJxTXBpZTJIelp2MXpJcW41c2JkYkpDc2laNVA4bWRIZEk1blVfVmlTbW9uaVdpMXN1N29RSlFJRzFpNVY5Q0RUNnM5UVJlRXlvZw?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-15T18:00:17-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -710,6 +699,17 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Acidente grave em ponte na BR-153, entre Irani e Concórdia - Éder Luiz",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcDcwQ0lraGd2RDFJSklabDJtV1l2RG9JZlprb3Zqd1o3ZE9LV1U2eFlHbWFSUURRZW1WTm1UU1hCSDkxUHR5X1lkV3Q4Um91QXJDZVZYc3VMYUdnVnd1LWVnVTExLUVPeVpnc05VTGh0STF3WjNuYktnV2x2UGZGRDRyT1lIa3JjWXBtNDRiWkxLODlh0gGaAUFVX3lxTFB0RzJGZGxLLUFBaFFfeFNJbV9qNko4VmZlSTFrQ3BpcldjamZ6T2tJNDBlUkpCTnRESC1pVVJ5ZDhCUXBSeE5MOXlFRnhwcjR4eXFfSjBzMmt3RjB2NFBwV1VyQkZHcGlrbS1TM1pBbk1iNkoxVjh0UVgxWmFUTnFibE15SVZfZ2daOXBsenhkXzBRaXZZVC1RSUE?oc=5",
+      "fonte": "Éder Luiz",
+      "publicado_em": "2026-12-15T16:39:31-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
