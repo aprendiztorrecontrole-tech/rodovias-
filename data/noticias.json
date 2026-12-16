@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-16T13:02:28.857400-03:00",
+  "atualizado_em": "2026-12-16T13:06:45.863533-03:00",
   "estatisticas": {
-    "critico": 27,
-    "alto": 9,
-    "medio": 5,
-    "baixo": 22
+    "critico": 24,
+    "alto": 11,
+    "medio": 7,
+    "baixo": 31
   },
   "itens": [
     {
@@ -12,6 +12,17 @@
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nRU1JRzFCX2J2RUdrWFJreEs0UXZic2xjUmJ0MmpYc1dYTE12ekxLWFB4aEtkTGZ2Y21iVi1SY25mV1NCYl85eHFvcTdTbWNvZXBBakdwT1pnWjZYR1o1OXoxOA?oc=5",
       "fonte": "Patos em Destaque",
       "publicado_em": "2026-12-16T12:54:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "ANTT realiza auditoria na BR-381 em trecho entre Caeté e Valadares - drd.com.br",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM3BqWk9lSV91WWFERFV6YjFvbVh6N2Y0VTVSdkhpblNhdWpBNmJxaFB1OFkxMFVtR29JX3ZmSEF6V21LdVlYUWJhVTg1OWFpRUV5Z2EySlQ2NWZTZ2NGcFpHNHFCclZsYkZJYkNqdHdUY3NXM2tJeG5fQVExVnhOWGVpZ21GeUswSzVaN29zOA?oc=5",
+      "fonte": "drd.com.br",
+      "publicado_em": "2026-12-16T12:33:30-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -41,6 +52,17 @@
       ]
     },
     {
+      "titulo": "Caminhão pega fogo na BR-376, sentido Curitiba; ocorrência não deixa vítimas - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2lSTERFWmNEdlJveWo4SURXRWh6MlZTSnRseUU5clhvb01HaC1hYzBZT25TcWtjMFRCZk9OOEw5Rm91RTFBVlgzbXdmbThWMU1aRVlaN1NlLVhWbTlTMUlQd09lZ1IzWXZSd0xLWmhPOVA0RnQ3dHBKd2Rxb2p4UTUzMWZ3aGZKMk1VLWphdWlSdGZxcmNQbTZScU1mbVRiZDdpY1N4LUlmY19keWVGdQ?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-16T12:09:17-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Adolescente de 15 anos morre em grave acidente entre carro e carreta na BR-381, em São Gonçalo do Rio Abaixo - DeFato Online",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSUNHOUtGQVZ1UWxoTTl4TmZEb0liVk9CYnEzYWNVdFhSS2xZTUJKSWZOUzdMV2xOQXlpX2hJZnlsRG1tckd4Y2ZudDNQS3FkbmFWUHlaenhWRjNhSldVd1FvZlM0TE9KY0NUVlE3WG1oTjBsbW9KbldTcDJodHlOX1draVhYOGRueWpQeXM2c3RCUTVERWxibUlaRVZDQ09rZW42amt2WU43T1pLNFBPQnB5Mm5CUEhkN1dRSkdFX1hnSmlPdUxXNktmN3ItYW9fOUE?oc=5",
       "fonte": "DeFato Online",
@@ -52,14 +74,14 @@
       ]
     },
     {
-      "titulo": "Motorista de 59 anos morre após caminhão sair da BR-116 em Campina Grande do Sul - União Metropolitana Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTHVnT3hvLVkxNGQ5NWNQekpyZ3IxbEZjZ3Ztc2hxeU1pWEdZaFBSWGRTN1ZhTGExaWdOcGVxYVktcGVsaFlOOWNWeW5OLXlPZ3VUYkFscDdDMHdpLURTekdjZzVGNHV2U1piYXdtQzNHOTFRTldBaFl2bUlwUGJFLVVRdlhiNEl0aU5nWW9MMzVJZUR3WUtYTzNLTmtTUEdWVzFudlRLVURKcERhUS1aQnU4UnZkdw?oc=5",
-      "fonte": "União Metropolitana Curitiba",
-      "publicado_em": "2026-12-16T12:02:00-03:00",
+      "titulo": "ORTIGUEIRA – Caminhão com 42 bovinos tomba na BR-376 - blog do berimbau",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbjVzeUxfQ2Ztdkh1T0pUc25Rc0QwZEp3azVHcXRVdmtqZGk3YTlxVmZfTlFEZHY1dGw3eThkTFZQY2FEVkFMRFVoSlphUFp3S1dOZDF2aTd1RHNsUTRlejluakE4VmJNV2FUWGZGS0UxamJZNi1WQmNkWUUycE9IWWJXc1A?oc=5",
+      "fonte": "blog do berimbau",
+      "publicado_em": "2026-12-16T11:50:50-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "BR-116"
+        "BR-376"
       ]
     },
     {
@@ -129,6 +151,28 @@
       ]
     },
     {
+      "titulo": "ANTT vistoria a BR-381 e libera mais um quilômetro de pista duplicada em Minas Gerais - www.bra1.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNk9GalFoMnJicXFRYkltSjVFbGpGSnFBeGtRQW81eEpEc24wWWVEcHZVNVFZdERUbWRLMzJuM1BvSllFX25BcXppaWFRZU56NEEtdXhvQlkwN0o0UXlPWVo4cHRoLXFiY1dNUXlLM3hQc1M4bk40MURJRjhGSnlVamZNSEZzWFpTTXFqTlVvLTczNWJ6N1RKRzlOTmFENjNqemk5eGFIVzdXYk9aMVF2NmZJZWxOYkpWSnRaenRXRjB1T28?oc=5",
+      "fonte": "www.bra1.com.br",
+      "publicado_em": "2026-12-16T10:44:31-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "BR-376/PR terá pesagem de caminhões em alta velocidade em dois pontos - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOU9ENy1aLXFoLW5aYkwyRlNMeWNWdUZURy01eFhpVnBSX2xYYU1DdmlNT1VWOEZHR2dmME51MnJYRHlOa2YzNng4WEIzMGhReXlRX0IzYW1XMk9hUXIwYUpGMXl2MHpKeWJSd3RoRHI3cmNFZW51VGxEdDUzaTdndWhrd0sxMkI4WkZ4YkJvRGNUTmc2Q2dzcUx3?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-16T10:41:42-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Idoso de 82 anos fica ferido após ser atropelado em via de acesso ao Setor Industrial de Nova Bandeirantes - notícia infoco",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNlpfTWN5UGpLOXdadVJPazVHNWVxUXRYQ2ZYWFpjdVpqSFRGdnR0RWtFbzlsbVJiLTFydXpKeUdFMWFYcnNMMmtlTnRVMTJyM0hTcnU0aVZ2ci10ckpxdVl1U0RsbGR4bEhpQW9aWnNqUmRJTFZkMnI0VWxpZFZHeVB3ZVRuYm0zQWNBMWQ2VERHVFBfR2JkQV9WY2E0Y3QxZXRQTDdkM0xiY0M0YmtNUWxpS1VSVWotdDNMWGVRdUNzckRkcEw3SXVzcTYwS1AwX2I0SDJnYVBvQnd5QjZPNHBVcDZ5LXpt?oc=5",
       "fonte": "notícia infoco",
@@ -192,6 +236,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Adolescente morre em colisão entre veículo da Saúde de Pocrane e carreta na BR-381 - BH 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWpxRHo2TlA2U3hESDBWdVFrOEZFTWV5cTA2NjJxMHZrSTJzY0x3OG9nd1NndlhMaFl1bHc4Ui1LeHA4Nmh0bE10LUNuX1ZUV1VEWFBiblA5Yktwd2x0eGpwYVdJNEh2YkM4MXU3aTM2Y3NYVkU2S1QtX2VtVnpxRXFBZlc4WWk3UllmblkxeHBMOHVGSXpMNXRDenhrbWMtRlJwTWxuZkRhN2QwdFByc3ZhaFREd01ycFE2cVZB?oc=5",
+      "fonte": "BH 24 Horas",
+      "publicado_em": "2026-12-16T09:29:58-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -338,17 +393,6 @@
       ]
     },
     {
-      "titulo": "Adolescente morre em colisão com carro da Saúde na BR-381 - Diário do Estado",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNzgwZ0ZPd3Vua2JfUkRKbFAyRTZBaUJNa0djQTZvZ1dsQURCWjVzeUJOOXVvOUdUS3k4dlIxeElCRl9MbEtFMnJHR3VOR20wZ2NSbFlLRmdXWFVyY0I4bENGd25KcnhzUEJ0c0JGajdBbVAtM2RZR2hZTjJZNTBHRVo2c3ZoNDIxVHNTR01BUXlnZzhX?oc=5",
-      "fonte": "Diário do Estado",
-      "publicado_em": "2026-12-16T06:00:43-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Jovem morre em acidente na BR-381 com veículo da prefeitura de Pocrane - Portal Caparaó",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHdhTFI0Mm5HdDlRMks1WXFFdmFMVzVFMFdQQ1lpMHA0RDZrOGhlS1hNeGJSREhMdmxLa0F4ejJNdlVsWWFHaWl1RnJZX21IcXVZaS0zTXVKWkZELWlYZndfdnotWkUwak5qTndxbFJwR1ItdFcxS1JnekdyNU1vQnFIZVNwYkZ0YzdpU1dreVF4UjRtVTdJWjhYa1VWTGFPNmVRaEFuMnljQmVp?oc=5",
       "fonte": "Portal Caparaó",
@@ -404,17 +448,6 @@
       ]
     },
     {
-      "titulo": "Morador de Pocrane morre em acidente com veículo da Secretaria de Saúde na BR-381, em São Gonçalo do Rio Abaixo - As Notícias Online",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYkpDS2FUYjJYMzlXaElBZGJ0YlFBMDByMWljWFE1b05FcENObktMVlFUb1BYMV85RGpFQ1FzbzJuN0NzR1RTdTJMLVZRN1ZvaklNVHBDbkZGQWZjVy1FWldBSnZWN0tBYWF6TC1BM3YtUXpRLWVENHJvdGNJVWttSzBXVDBlNlY2ZXlwS25nZ1FIM1IzV05lYmhhMkthdlF6ZDNGY0VsYXEwYXhlbURkZFFyOUdWbjhPWTF5NnpRR0RMdEJGM2ZDRV95T0Z6c3hsX2RUOVg1WlR3ZFNjZTA3Y1J2eXYxbXNCbnc?oc=5",
-      "fonte": "As Notícias Online",
-      "publicado_em": "2026-12-15T21:57:44-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Motorista foge após atingir motociclista na PR-151, em Carambeí - MZ Notícia",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTjRvSERrSjhjOVY1NVM0LWxNSGNjVW5tY2IxLVRKUk5jeGhaOGtqMVBubXUzR2JsVXhoYWE3dUxlekg0UGNMc2dYMmYxQlpiYXZlanlvalMwMF8wdHBlVGFiY3dwb01uR1ZIeUFrMW9FdGNHM1NtZ0NvTE9HTF9waWVaaUpxWDVYUGdrQ2RGWTVzUQ?oc=5",
       "fonte": "MZ Notícia",
@@ -423,17 +456,6 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Vídeo - Acidente na BR-381, em São Gonçalo do Rio Abaixo, deixa uma pessoa morta e três feridos - Itabira Online",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYVA4dExuWDVpREFGMktib0RNcE8xM1RDbnhQak1Cc2o3UVl2bkVSMmxwR3ZtUTRvRDdzQmo3MWdHOTlIUmZ3NUxkUmZ4TGp3d1pkakVld2p1R0VaRm12ckdyWDZ0M2FWcGdtdFhfSFJBeEEzM1VHckV3ajRCY1c0b25lV2ZOd1hha2NqWWk4bWpUOW9wT21zZDJSbURmMThzcVpCTk5kWkRnRTA2ZkcwT2d1VDFEeC1NcThVZkoweHFGb3F4dDg5YTFZQWc?oc=5",
-      "fonte": "Itabira Online",
-      "publicado_em": "2026-12-15T21:21:34-03:00",
-      "resumo": "Acidente na BR-381, em São Gonçalo do Rio Abaixo, deixa uma pessoa morta e três feridos",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -467,6 +489,18 @@
       "severidade": "baixo",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "DNIT alerta para interdições na BR-476 e na BR-487, no Paraná, devido às fortes chuvas na região - www.gov.br",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQaGVpd0pqUGNhbThfMlhsWm5SMXBDR3RaNE52RnV6bFB5czZVVS1rbjJQWDVpTHQzNXFYdXFaOFhSbDVWMFJCWFFLcjdKbXBoRk5DYVN6SFZZYko5ejZ5TUV3dXNObWhGbENqNXZJcjJRNkNiYzZ1OURDeGU0MExHc005Z3htTHl2SXhQU2FLdEJYcEZTdzM1WE1pSUxMNm8wN1hQdGw0LXpXUkQzLTMyQW1oUlAyM2ktMWJ6N0NjdFFCTF81YXExUmxNTDZWTl9lc25mak9vdThjaVl1MGZXY2V6Vkp0ZldSakRJemNGamRRVktSdjhOLS00MWFQNHIyaVlv?oc=5",
+      "fonte": "www.gov.br",
+      "publicado_em": "2026-12-15T20:22:20-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-476",
+        "BR-487"
       ]
     },
     {
@@ -536,6 +570,17 @@
       ]
     },
     {
+      "titulo": "Criança morre após carreta carregada com arroz tombar na BR-153 em SC - ND Mais",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMThobmRwR21MRk9pWXN3RHQ5ZWQxNVBaRHVnR3FZM0E4MkkwV0xnc0d6RnlwWHc4aW95R25JcmpGWTM4TGF3cXdNTG1lYmZOVVdNMEp2Si1kTldydDdkcElZVjlGZC1DZU00T1JIU2NSRmY3OC1vbW4zVXJnN29Va2RiNklCQk1wY1VWV0gxb3JnNUhZQkhOY0hiRmhodzVkOWJJRGJWTDVfUWs?oc=5",
+      "fonte": "ND Mais",
+      "publicado_em": "2026-12-15T18:39:16-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Trânsito: acidentes \"travam\" Anhanguera e Edgard Máximo Zambotto em Cajamar - Destaque Regional",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ29uaEJWMDJJZkkwcVltaDVyLWg2Wmg5VDk1Q0ZZV0IxWWxTRGlVWEhiU1JjLWJKTGJrNlFCMkhpQmROZmZnelFMeW9mb0NMUU44RUhFU2lBcjBHOVNqcUItZEFVZmx2OFBXdk1KTVF1UU5SVWdiQ09DM2dpeVhfVnc1eW9rMjlGa2E4SDYxYmtsTUtLcG11UHBLNEtNNW9QdHpCY2Q5bnI?oc=5",
       "fonte": "Destaque Regional",
@@ -558,6 +603,17 @@
       ]
     },
     {
+      "titulo": "Motorista de van morre em acidente envolvendo dois caminhões na BR-153, no Paraná - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnIwbDNjNy1XS1RJZF9sSXE0X1ZRYms2WnNXbndnVzM0UVVReE9GMDJvd1VsR2M3N2tKYnBIbExrWXN4bU14WklMY2VWSVFGaVhVbDlNVVJzVmV2VkwyYVVHZDlUc2ZOSXJxTXBpZTJIelp2MXpJcW41c2JkYkpDc2laNVA4bWRIZEk1blVfVmlTbW9uaVdpMXN1N29RSlFJRzFpNVY5Q0RUNnM5UVJlRXlvZw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-15T18:00:17-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Polícia Rodoviária Federal atende sinistro envolvendo dois caminhões e uma van que resultou em uma morte na BR-153, em Japira (PR) - Paraná Urgente",
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZ0liUmR6bHhLOXZtLWg0ZXVTbEpxZ2hPY0J2QmVyUXpDUXQwRmdLZ1pKMnExUlNhNk8yWkZzZ3BSNl9YVkpoNlhidE4ya3VxTjdXc3Zxa0tEMnR6eXRYS2pBMURHR2luMktMUDgyZXJGd2hGUTlhdFFVbXFjWUd1N05KaTQyMGZMQnNud216dUVnSDlsLVZmdDc5ZVp6R0w4cUVYVUFyX1Baa1B5VjAtYUkyLWhObGtsLXd6NUhYZzFELXZLVVNFNlJmbDc5WDZYaktYYW15RV9iMUtFaXdjSmlwcTc1SHRuSm5xZ3Y5aWdMcjNtZEFCT1Y4MWM?oc=5",
       "fonte": "Paraná Urgente",
@@ -566,6 +622,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Carro com família bate em defensa metálica na PR-151, em Jaguariaíva, e ninguém se fere - P1 News",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmNSZ2EwUmtJZ0VMTDRXdnhmTk5jd2laVWIteVJNUU13VUdfd3luMDZKMzFHOVFMRTBhelBOVERheEl6X0ZKMlFOUHl4cXdzOG9kSXA0Q3NYbGFHcHhYdzJXN000djkxTGp1VDNvQkdibjYtYXVKUC10UXRpR0VBM0tOLWNST1NLZ3RsSUE5RlBYVEhhTlFpUXFHc2tzbU9MRG53UUMzNXhLMkhZS2J4RWZQcjVuX1Ry?oc=5",
+      "fonte": "P1 News",
+      "publicado_em": "2026-12-15T17:49:29-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -580,6 +647,17 @@
       ]
     },
     {
+      "titulo": "PRF divulga boletim de acidente fatal na BR-153; imagens de caminhoneiro vão ajudar na perícia - P1 News",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbW91X3gwNWVhSUxpd3RrRUgwZnhvTnc3ODRzLTZqZUV3YTNLLUtqRUg4QmhkUVF2V192V0NFdWJlNl8tdTNwbGVfMTQ0a0lvR29yLTMya09xbUFnTl9xUzEzMG01VDRNQXlDSGdES21HSTRXSGtnNGhaVUItc0c2ZEFXbjZyUFdyeF9jWFBteEZ2SnRGQ051OHdRMVEyTi1hZUloUkxMRS1XOXhXOUtGbm50eTNZS0FqbVI3NHU2VVRkd0k?oc=5",
+      "fonte": "P1 News",
+      "publicado_em": "2026-12-15T17:34:12-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Simulado de acidente mobiliza helicóptero na BR-101 em Criciúma - TN Sul",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU09IbElSam5KRjhfSHZnSWxlVmF5TWl3T1oyX2c4eFdheFU5N2dlQi1jcHFSLThvdEV4bFdZd3phalNNOEpwV1hDOTJJWHJTcm9EMlh1NWlzdHFWWHJlcTBGQWxvX0Jodzg0cERoQ1A2dWRDNTVIS3M3ejBXaENId1pjd1g?oc=5",
       "fonte": "TN Sul",
@@ -588,17 +666,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Criança de oito anos morre em acidente com carreta na BR-153 em Concórdia - Michel Teixeira Notícias",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1JOREJZb1Q0cEdpUnBvTTRaMGtRNFR1MGYwcXBETlNMN2ZadWJvY1JXd3ZFaDVGN2VYQ1NQTi1tS3FNbjB2LWVKblFPaXF1SWtzTG9Xd3MxQ0ZWbXc3amJuOGF5QUZIbDlqa0tySHpUYmZHYzBlVGdhWDg4dXhGMXI4Snl6YkFqSS00MW95bG5KamlYcXZJeExiZThWLXo5aXFqWjhGOUZWWEYy?oc=5",
-      "fonte": "Michel Teixeira Notícias",
-      "publicado_em": "2026-12-15T17:25:46-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -613,14 +680,14 @@
       ]
     },
     {
-      "titulo": "Criança de 9 anos morre e pai fica gravemente ferido em tombamento de carreta na BR-153 - Oeste Mais",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVDB5TzNYdTZ1bnJXOVpnSGwyWHdEZWI5c3diVXpCcU02TVBVZldGRlRHODlmVnJJQTNfS2tweWJPTVQtSWJSXzNOOU14SmEzX2VjNGl2bmFkZXJvY000d1dLcFpaMkgtQVRRdlkzYS11b3A3TWVYT3pEOU1xSXVWdnYxLXRTd1hSbW9OdmhxaVpGQ3NtTEJYdDBqSQ?oc=5",
-      "fonte": "Oeste Mais",
-      "publicado_em": "2026-12-15T16:50:59-03:00",
+      "titulo": "Acidente deixa mulher ferida na PR-151 em Jaguariaíva - Folha Extra",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc0U5OE5vSDFPbkRHRVdGNVhId3R6TmpPYjg1RFMxMVVHUHNvQmVySVFUaUs4c0lmUVNPclB4Vjc1YXRrV1AtWGRvR1BFVndIQ1d5R0FvQVZCaVNaZ0xzYnhmZTJrN0FlUjY1YkI0aVZ6b3RHV1ctSXBkdE5IMWU5dnFmQi1HeXlhVVNRY1AydThlUVU1?oc=5",
+      "fonte": "Folha Extra",
+      "publicado_em": "2026-12-15T17:03:51-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
       "eixos": [
-        "BR-153"
+        "PR-151"
       ]
     },
     {
@@ -657,6 +724,17 @@
       ]
     },
     {
+      "titulo": "Mulher fica ferida após carro atingir defensa metálica na PR-151, em Jaguariaíva - P1 News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOME1DQ0FZLTlzOFN0RlBURnBhbVhyUktJRXFpU2wxN2Fyb0VCNTdhNFRHNzNXVlNCc1NfNGc0dGRpc291YVUwcnhBVGd3Y2xnRFhVYnZkd0JpYi0tbUF1c0dIQlhSZV9scjVQX2NlbTljRk1NUlo5RGpJRXE2dlN4YjhfeFJUR1FtQXcwX2ZnUVJSUko5RUF3UHNLdG9zSlBNMVROeXE1bG1HYWJKZGMyTg?oc=5",
+      "fonte": "P1 News",
+      "publicado_em": "2026-12-15T16:01:08-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Motiva conclui obra que gerava congestionamento diário na Fernão Dias - Rede Moinho 24",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYjlHeEFaVmdlWFFITk5uZjMtT00xbXdMMnE2bnNHeWg3dnI2WDA5TmJSaHk3WFJJTzlyTkNrbU0xZEducDVzUmN4SzY4bms5MU9HOFl2TGVhWWlRZDRCOUpUQlhOOTdEWGNLWnR5TjNVbnFnOGhCcWdXQ3I0Z2JyYkhRQkFtcXA3Z1dBVG1MaS1XNE55MG9rWVNWMy1rTHpnT216Rm9n?oc=5",
       "fonte": "Rede Moinho 24",
@@ -679,6 +757,51 @@
       ]
     },
     {
+      "titulo": "Nova Ponte do São Raimundo é inaugurada na BR-116, em Governador Valadares - G1",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONmx5TzVYc2hQYVNHN0llS010MDRtOXdXM215bjRzaEk5NjZBbDlyaVhSZnZjN3VFVnZ5Mm5wQk1rZTJwS1c3amU0UGxEZ1ZwMERVUVdxa0p6TTd0TVdTRHZGbFN1dWJMWFRwcWZtbWowNnNOcmpGR0U4cVBPbUhMVlJrSnotR2xoeVpaV3V1OGRjT0hvUnpFWmlfMDNsT1g0dElxZVdudUhlQVhoNlVWeDlDMjBZbmxfV19PY0poajk0MjBWTGFlU2lmY9IB2gFBVV95cUxOUGtaWVk4SVRNNG1Deld2LW5hMjhPTFlHUExXaTA0T2R3OXF0bENHWktwdjNCT2FMcFdrc0dIenNUYzRLcFhFTDJxbEhXRGx2bWt3Wmd2eWdLNl8tcnNyQXc0cXZhUnFnUjRjSGllek5KSnI1TGhDR0JycHBFX29aMUVjaGV6Ri1uZkFKSnB6UXFjeTBGWkcxeU44cURUWUlPU2EzMktaVUNXOTVzZWN1LUpOVXBfZUM3SlJhYlBlYUk0RXZSR0RObGw4Vm1lVGk3aHJDZEZZeGNnQQ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-15T15:05:13-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Caminhão tomba na PR-151, próximo a entrada de São João do Triunfo - Portal da Cidade - União da Vitória / PR",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR0NyVlE0T05jM0FCVU9iVkdBVVlXRnlialFpSDJIbHdXSWJ3QU4wdlV6bjh1bGNxTDdCeVBfWFRydFRJd2x2X3p0VldERk94N2plRkNQczdlaWRZN18yZmcyQUR4djU1eVhYZkhQblZPcVRuQnpfNW5NNXZ4Z2JnWFdILU9NUEFld2owenV1aFNiRkxxX3hBeFZOQktsV0gySF9ydDBITUFxX3ZBWDFRVFJBd0ljYWpkVkxOY2VhNVBELVFaWGZJ?oc=5",
+      "fonte": "Portal da Cidade - União da Vitória / PR",
+      "publicado_em": "2026-12-15T14:36:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "MG-434 opera em Pare e Siga em trecho que liga a BR-381 a Itabira por 30 dias - BHAZ",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHFISzQtMVpta3JWX0NpQjU5dWRUTXY5dG9qa3oycWswcGswOWpkUjdtM1FpUGd6b3hFbVJJMkhYelBCLWVXRjJOdU0yb2ZtSlFGb0F3ZzZuWmZvSHJWa3B3SlppQnBoLUQteVpoX29MTEJySGVqMGVEek9xRDNiV1Rtcm1GeGoxdnItNHpFS0RoMnJ2WDN2R0NYR1NVazNOV0dhNkJTREl2a3hkcUJ4ampTUkdmOHdFUFRZUA?oc=5",
+      "fonte": "BHAZ",
+      "publicado_em": "2026-12-15T14:13:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "MG-434",
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carro bate contra defensa metálica na PR-151 e mulher fica ferida - Mídia Sudoeste",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFFoaGVOdF9zcWhja0ZyZ0IzN0pPSGt6a2pQeDZYQTNpM2ZWdDBINHVRSmxBOFdYMG1BTGY4LUc4cHRTMU1wMnRtSXVWWFdjdmlVb25makstSVRSVzNJdXdEcFJkSnJ6NmtvMU1mTGFGTWNjT1BkX3RxQUlJU0RuX3lXN1hrRjQycWhyd2t2RlRReGNpMFJ4N1pQU1dPWXBoM0xMaGJ5Yw?oc=5",
+      "fonte": "Mídia Sudoeste",
+      "publicado_em": "2026-12-15T14:05:11-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Rodovia Fernão Dias tem trecho totalmente liberado após conclusão de obra em Camanducaia - Jornal Estância de Atibaia",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0VLLVBiODVWeWtrY0NqSVpHWEw5TUg1OWtCMFFYTXhQOFpIX1pxUXJQYXBCczdnZmZMVWlsOTh3alJhaWZQdjg0VTN6Mnc1T2QwQ3JtTTVZYTVpc2NKU0t3dzRzUU96b2FRcmRtb0U0dW1pNkV1TFo3Z2NUQXgxcGowamNxYmYySEFtbU9Eb25NUnJBUWhLUVBqb0p0YTEyT1NxTkNnRGo5blItQlF5b0FrQVZIUk1qT0I2NlF4QXhSbWRtX3dj?oc=5",
       "fonte": "Jornal Estância de Atibaia",
@@ -687,17 +810,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Estudante de 21 anos morre atropelada por caminhão após cair na pista contrária na BR-277 - Tá No Site",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUjBwUE9nQm9JZXdKRTd5LXZPTVpvQVhKc1ZTeVdCWUpZQk14NjJDNFdCcDhXQ0wyaUNTSl9XYTBtLW1vYk5MQnlHeHhMRVEzMFNHbXEzcjYwTFJRRlk3c3JzT3JDUXlqd1NSNnpGSkcyVklyeDFHU2s5V0E0b0Vxbmd6aEZ1eU5zTGxJdldxN1ZrWi11N0JWazFXTm5SMlZFQTg4TndiNFFFYjZFbXZWUmotYnczWmZFVzlheTJ3NHFTeFluaGxnbW5yNExsazlp?oc=5",
-      "fonte": "Tá No Site",
-      "publicado_em": "2026-12-15T13:06:39-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
