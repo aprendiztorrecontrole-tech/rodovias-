@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-16T16:40:05.573301-03:00",
+  "atualizado_em": "2026-12-16T16:40:39.937521-03:00",
   "estatisticas": {
     "critico": 23,
-    "alto": 12,
+    "alto": 13,
     "medio": 8,
     "baixo": 23
   },
@@ -14,6 +14,17 @@
       "publicado_em": "2026-12-16T16:15:37-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Homem é preso com anabolizantes e medicamentos para emagrecer na BR-277 - Portal Alto Piquiri",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM1Z2dWtJb0J2M0Vtb0E5STZOZC1HMWhGbkhRc1loUVl3cy1RX2s3NmhnQXJ0Q1NWVG5QOEE0X043VnJZbUhwMFplYzBWRXhUTDQzdGR0NGFxTXIxTFlBcGhidkZDZWk1amZqVWktY0N4LUxjY1Q3a3kzOEdjMGZ0WjR4SVR4ZWEweGR0c1NHRnp2blo2aTYxeWpKcG92MnNuZ1k3enpjZWVRU00tenNqVmNaLW9OV0NlUFR2Rk5ITQ?oc=5",
+      "fonte": "Portal Alto Piquiri",
+      "publicado_em": "2026-12-16T16:13:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-277"
       ]
@@ -52,17 +63,6 @@
       ]
     },
     {
-      "titulo": "Colisão entre veículo de passeio e carreta deixa quatro mortos na BR-153, no Tocantins - www.tribunadopovoto.com.br",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa2hYWVpZYVVqdXJUVmJ5MmpETS1sbi1wWmNkeXZhMF96WTlLM2dFaGU4UEhqUnlQajU0S2M3SjhFS3FSZlU4dHJDQ2JPS2MwemNJZjZ5alRKOFFIUURGXzd1TS1jS0cySmxYMk1OVTR5VGY3QlJxRXJjZHc1eDZNWEVGYWVfalprOV9tUkxYUS1DX2VPQl8tUWRDaWdJQTFvaVFDZG1Ua2ttYzBzVHZxMDR0cG1nV2thTGdnckxBOS1Db3U3Z2QtbHM1a0VXMXRv?oc=5",
-      "fonte": "www.tribunadopovoto.com.br",
-      "publicado_em": "2026-12-16T15:43:05-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Ponte da PR-411 entre Morretes e Antonina é liberada após primeira etapa de recuperação - Agora Litoral",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV2RtWWVuYmVTZXdDbnUySHhNc29USkV4Ml9FaXFFMWRXSWZUa2ZudV9XQUxoQUdzU3NGS3UzckRvdTNaMzFzLXhveml5QkZ3bzZMaGVBOUI4Q0pYUUh4VEZ0SVBkcGdhdWkxbGZBRmN3YjF0RVFGXy02M2l2UldvTUVTUFQ3YW9vQ2RiUWZSRk1MUXlBVEQyN0Z2RWlvSGRsSVgxcHJEUkw5UFVKR1ZGWFBPbTFsRllwSGxSU3VaUlNLVVQzQnc?oc=5",
       "fonte": "Agora Litoral",
@@ -74,14 +74,36 @@
       ]
     },
     {
+      "titulo": "Acidente entre carro e carreta deixa quatro mortos, incluindo duas crianças, na BR-153 no Tocantins - Araguaína Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWF92R3ltSldENEhYVmZDb3RrQ3dXOVJrNGFtTTJ2cmhkUl9Vejg4N0gwZF9acTl2Z09HR2l4U1hzbjJlbXZRdGp0d2VXN3Fpc2lnVWxPc3NHZ1J3TVIxaTJueXlRSk93aXdWLUljdXlnSTItX0VqTnRrUWVTMmtMZlRFV1dkT2t4NXY4TnlJaS02SkJiajBzY1JUSHlrSlVBeG1SMF9aNnEwczI4dFQ4LWtzR1k4YlpmaFl5MVpUMTFEenp0NFhoU181SkhIb2JIYjd5Wm45NFlHUFRa?oc=5",
+      "fonte": "Araguaína Notícias",
+      "publicado_em": "2026-12-16T15:06:50-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "BR-381 volta a ter duas pistas em trecho de MG após obras de contenção. Veja onde - O Tempo",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeWhMZnAyLXpEeF9EakN4aGVoZWxZQU90VjlBV2dPS2Y1Mi16RnhuanM0cTJjQXBZdVU0aWpRTTI1dlVZbzhxdG55dHMyYTlnYXpkOE04dld5T1BWSzNSYVpSMHEzMWZVTGkwcGRkTVVPYnpDUG1zN1lhQ3J2VWc2NmdGQlVXTklWLUhnOVI5UjVLUUd4TmpHakYyZEJyS0FxS2RCS3U2ckhkNk51VEZURDluWUQ0WGhUU1dXQkZWV2g3UWs?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdlVlNWUxZ0o4ZjlmT0U5SlRTd2p0dmpHMjFrbkVsUEJZeFl6aXctZHBsZ1ZhRDhBOUYyVDZtakV4eXR6bzVGWl9TZVdRTnduUXRjS1RzdEtsMlFzMU1MekFlWUpiSnFZQlE4WnBFWm9vMG9fLUpJZzgwR3c1VXJkZ0taTFJ3bTNUNXI5RXFkNFRNeFc2bDRyYlhQbEItbzZsT3dGdVEtaWtlUTl5SDVoV0owUlZtWjhBR05BSXdkQmdSNEg3UFpnSk90US0xc2I3TVViNWFRelAzVlVtVzlWQ2RVRnFXc2hnTmZXRWFxN2JFR0hodkxnRGNWNnZOVU41cDZsUjZFWnUtSWs?oc=5",
       "fonte": "O Tempo",
       "publicado_em": "2026-12-16T15:03:48-03:00",
       "resumo": "",
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "S10 e Fiesta se envolvem em colisão na marginal na BR-277, no Bairro XIV de Novembro - CGN",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOEh1dFZDNzhjaXp4YXdBQi1CN3JoRWp4eWhMTFU2U2JCcVZjblBRcmxCTmZ2MGNsSkt6ZkdwQnNZQThMM1lTWWhLV1BMOEIzSVFjd0tjaTlQcllTc3FfWm51X1l3U2FUcERnZ0hOb28wMk5hM1h0V3dydUNRVnBRWmE3UWN4RkstVG1FS2Q4a2xkRmpxU3J3Q2NLZkxoSkkzMThPLVNYUzlGYXRmUzFjR2tB?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-16T15:01:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -225,17 +247,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Menino de 8 anos morre após carreta com placas de Passo Fundo arregada de arroz tombar na BR-153, em Concórdia - Terra",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQbTZSVXpLUzhuVjN0RjN0TGhFUjY3WTFJY24wUFFmN0Q3ZDJrVkYybnA1U28tQXVXMkNiLW5sZ3hXdWpzWDF0STcxVTlOVEtmbnlaN2JKdXhPa19nZUZ3S1E4Z0d5VGc1bVFqMTkzakJyOWoyTGFuZWtndWpaOHkyNWVxQkFxckg0eFJNNzNPU19DdkhoelExMG5oNmFZaXpadzVqRURCa2VhblQxMTlGdkE0TzFzUWJQNWJlVEd4TEFucHROSko1dkRCTjk1OWZZa0RvVXdEeUtzUXJWaS0wbkh0c1FUVlhZeGs3bFJsMnVPZzNKZkh4UW0tWldBblZfNHV0S3JQWXVpSnZ4eExyUmpEdXc5MnRjNm5RbWJXZG43UQ?oc=5",
-      "fonte": "Terra",
-      "publicado_em": "2026-12-16T11:16:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -647,6 +658,17 @@
       ]
     },
     {
+      "titulo": "Criança morre após carreta carregada com arroz tombar na BR-153 em SC - ND Mais",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMThobmRwR21MRk9pWXN3RHQ5ZWQxNVBaRHVnR3FZM0E4MkkwV0xnc0d6RnlwWHc4aW95R25JcmpGWTM4TGF3cXdNTG1lYmZOVVdNMEp2Si1kTldydDdkcElZVjlGZC1DZU00T1JIU2NSRmY3OC1vbW4zVXJnN29Va2RiNklCQk1wY1VWV0gxb3JnNUhZQkhOY0hiRmhodzVkOWJJRGJWTDVfUWs?oc=5",
+      "fonte": "ND Mais",
+      "publicado_em": "2026-12-15T18:39:16-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Trânsito: acidentes \"travam\" Anhanguera e Edgard Máximo Zambotto em Cajamar - Destaque Regional",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ29uaEJWMDJJZkkwcVltaDVyLWg2Wmg5VDk1Q0ZZV0IxWWxTRGlVWEhiU1JjLWJKTGJrNlFCMkhpQmROZmZnelFMeW9mb0NMUU44RUhFU2lBcjBHOVNqcUItZEFVZmx2OFBXdk1KTVF1UU5SVWdiQ09DM2dpeVhfVnc1eW9rMjlGa2E4SDYxYmtsTUtLcG11UHBLNEtNNW9QdHpCY2Q5bnI?oc=5",
       "fonte": "Destaque Regional",
@@ -655,17 +677,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "VÍDEO: Batida entre van e dois caminhões mata motorista na BR-153 em Japira - Bonde",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdGUyT0JoMWZtQXpIa2JPUF96MXhwWjdWSzB6TTFteUlRSHpnOFpyWGZ6YkNvcUhSRWV6WThlcVdVaVM5SFhFMGxzSVJPZEhRNjJLeGRobXFHajZzczNOamxiOWxTQ2VUV1l0Y25ZNXYwV3RJaTYwMkx2cXROR0N6SmcyOXg3dldHNzB6SWZ5LWt6YnN6RmlfbTRmNHF2dVQ1LUQ5Ni1NZXpSb0lSVVc0U2hlUExzcnhV?oc=5",
-      "fonte": "Bonde",
-      "publicado_em": "2026-12-15T18:03:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
