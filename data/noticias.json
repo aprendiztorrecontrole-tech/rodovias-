@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-16T03:02:23.858057-03:00",
+  "atualizado_em": "2026-12-16T03:27:03.895689-03:00",
   "estatisticas": {
-    "critico": 28,
-    "alto": 11,
-    "medio": 10,
-    "baixo": 22
+    "critico": 26,
+    "alto": 10,
+    "medio": 11,
+    "baixo": 21
   },
   "itens": [
     {
@@ -74,17 +74,6 @@
       ]
     },
     {
-      "titulo": "Vídeo - Acidente na BR-381, em São Gonçalo do Rio Abaixo, deixa uma pessoa morta e três feridos - Itabira Online",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYVA4dExuWDVpREFGMktib0RNcE8xM1RDbnhQak1Cc2o3UVl2bkVSMmxwR3ZtUTRvRDdzQmo3MWdHOTlIUmZ3NUxkUmZ4TGp3d1pkakVld2p1R0VaRm12ckdyWDZ0M2FWcGdtdFhfSFJBeEEzM1VHckV3ajRCY1c0b25lV2ZOd1hha2NqWWk4bWpUOW9wT21zZDJSbURmMThzcVpCTk5kWkRnRTA2ZkcwT2d1VDFEeC1NcThVZkoweHFGb3F4dDg5YTFZQWc?oc=5",
-      "fonte": "Itabira Online",
-      "publicado_em": "2026-12-15T21:21:34-03:00",
-      "resumo": "Acidente na BR-381, em São Gonçalo do Rio Abaixo, deixa uma pessoa morta e três feridos",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Motorista foge após atingir motociclista na PR-151, em Carambeí - aRede - aRede",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZXN5UW9ZVFdjZFRSV0Z3ZFVmc0lJMGV1dFVoRE1BNGxYd2JJdTBqekNVblNNWlBWUmxaTDVOOV83cktlam9YeEpPZVVUWUoteFFOSW91eXhUU1VqdHFjaUxHV29RdDBOMVFlZi1Xd0JSWVRaU0cweDRfdzB0NllLVGFQSGRCbDBEZmwyZGszQzE4Si1BbTAtUEIyQUNuazFjNUpRN9IBrAFBVV95cUxPNlVxUnRYbnpjVmdBbm1IT0RoUEdmX1lKN0pPMFJreXFKM09RdjVvdnZLbk1rT1VTS2dmX0VqTENYUGpDTEEtSTNhLUpMZURoclpkcDRwaWd3UFN2X0NFNmZvLVIySE5XQ1VsdFlrVTNBSEZ4QzhDaC10Q1c2RmV6N0wzQklHUlRUbnFjQ0U4R2hjNHVoV056RmxYbERrNFFMSjZkRzRNT1dadDNN?oc=5",
       "fonte": "aRede",
@@ -138,6 +127,17 @@
       "eixos": [
         "BR-476",
         "BR-487"
+      ]
+    },
+    {
+      "titulo": "Caminhão sai da pista e cai em canaleta na BR-277 em Cascavel - Rádio Difusora do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTmVTQ1hQQTVpVXY1MHhheDc5NlgwZklZVE5SOFJwSml3dXBSRFY3eWduR3c4MVF5TGhEb2ZRdEgyR1l0c1p2R3p2WkZQVThhNlhnT1FsblRYN3pod1RpaGFReDJSVEVCM2lEdHBPSHl5akpfTFE1Smd4SEtHVk9ocHI1NW9aRkxjT0YwVXF6S3k?oc=5",
+      "fonte": "Rádio Difusora do Paraná",
+      "publicado_em": "2026-12-15T20:19:02-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -285,6 +285,17 @@
       ]
     },
     {
+      "titulo": "Rio-Santos e Via Dutra terão obras e interdições até sábado - A Voz da Cidade",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWHdFRFVHSnFzZ0g3azYyN1AxTlRYdkljaWJFblpwZUVLa0JKX3F5VzdNaTZJZi15dzZTY3VWZWx2alMtZGRuZUFlVmszYl9kckl4M1BBXzdlVVFMWWJGNU45VV93YkdjT0xZQ2dMdW93T1k3OVR5ano5eWF2ajlWUVZBNTBqdEVjVXRUVFRkV2o4dw?oc=5",
+      "fonte": "A Voz da Cidade",
+      "publicado_em": "2026-12-15T17:07:04-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Via Dutra tem acidente em Santa Isabel e tráfego intenso nos dois sentidos nesta terça-feira (15) - Costa Norte",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONGtaSjNKOEYyTWZ0UXJqS2d0TTVuSkRTdDdaZllmeEtLR0lLSnBsaGRNT2VJcnUydHpPdkk4SkhiZS1FRVNsdnNLa0pmTWJ2cVVjOWtNYkZSS0twZzhmNkR3ckhRTmJQRWVicWZBWnFjci1sNkptcUhHNkhqekVUWE01X3Rib3liSjNpVTlhdVVWVzBDcjVaQXpRZTdfdF93MTJMMkNRbEFDRFhQNkNfc1pWYTF6Zm9UOFlOd0ZDVDluNmFaWmFaUzJSMEc0cVZiWUo5LW9VM1pWT2VzZ01ERk1B0gHnAUFVX3lxTE5URHVMTkJ2WXpmV25rNEc3d2NVS2ZfQ09vTkpYc19FXzVDR0l2MXdGZnBGcmZFRW02Q2h3bjVMNnp3RHVGMlo3Z0M2aDdjV1lkTm9KSGVTU3ZmMFNuNWJFSTB5T3ZfSDgwZktnQlo1MVRCYW5VQTI2X3cyLUx4bUhvNkkzSWctTEwzUl9zQzdILXQ4cFN2cEtFd1dPUl9ZNUkwcm0xUXRGejdnaXNBTk11WUpvbFVVd2lpN0Zucy1BM1g0YlpBaHZGdWtMSHdTYnlUNDVVWDI4SXF1ZnhzTEZFYnE4NlROOA?oc=5",
       "fonte": "Costa Norte",
@@ -426,17 +437,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Estudante de 21 anos morre atropelada por caminhão após cair na pista contrária na BR-277 - Tá No Site",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUjBwUE9nQm9JZXdKRTd5LXZPTVpvQVhKc1ZTeVdCWUpZQk14NjJDNFdCcDhXQ0wyaUNTSl9XYTBtLW1vYk5MQnlHeHhMRVEzMFNHbXEzcjYwTFJRRlk3c3JzT3JDUXlqd1NSNnpGSkcyVklyeDFHU2s5V0E0b0Vxbmd6aEZ1eU5zTGxJdldxN1ZrWi11N0JWazFXTm5SMlZFQTg4TndiNFFFYjZFbXZWUmotYnczWmZFVzlheTJ3NHFTeFluaGxnbW5yNExsazlp?oc=5",
-      "fonte": "Tá No Site",
-      "publicado_em": "2026-12-15T13:06:39-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -605,17 +605,6 @@
       ]
     },
     {
-      "titulo": "Acidente com dois caminhões e van de carga deixa um morto na BR-153 em Japira - Tá No Site",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeXlHaF93c1NvaHBxbUFfcnVyak1TSUtXay1mYWVvaDNENVBJbFJRekxkMEU3Y0hoNERsRW9iUlBkWEVfUmU0Q2xoTzdJWWY3bDZRVURRQnp2RUQ0b3g2Y3NpaVpKc0hNX1Vnc0JCcDJYQmFTUGRMTXJOdmJWNG9sWk5hcExhcjg2MTVKQWVMQURHRHNNb290MVdtYmlRNGg0LXRya0IwNWRmR3hCbk5QNjlWNTlqZFdNUGZsdXBSbzA?oc=5",
-      "fonte": "Tá No Site",
-      "publicado_em": "2026-12-15T09:39:29-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Motorista morre atropelado por caminhão após capotamento na Anhanguera na região - Portal Pop Mundi",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ2tzMjM1cWhLaUFDRUlkR1QzWnJzY1BGUDZlcTlZY1Eyb3N0RHd3X1hUbzQyU1M3M0RvalJmdHJwV1d3Y2gwVzR2Ry1xTl81WTFqanBFaXpRWmlMbUZweGNnZVRJemtBU1hmNjAtT1lSN1lOY2lJWXM2OUFyRUs3RWxZLVVBOTI1REJSak4xWEstWlRHNlpsNFUwZnJhUWo0dXQ4RDFHZXQ2d2tOb05nMFd3RQ?oc=5",
       "fonte": "Portal Pop Mundi",
@@ -638,17 +627,6 @@
       ]
     },
     {
-      "titulo": "Caminhão tomba na PR-151, próximo a entrada de São João do Triunfo - Portal RDX",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHRadmpvdHBYX3lEM0Y1UnVPemZOd082UWYtazg5OWdFSC1vQldIMkhpa2ZMemRNbnE4ZnUxaHZySUIxbGVVSy0wMlM2SmwwTHJqMWN4Qm5RTmsyTk9vdm1HM3pKVDA4a3Z3UFlsU3htMl9LaXpRTkZBZmw5bHg4bHNwLUgwbXdJWlEtU05TbFVnS1lld25pd2tGRnVJUHc?oc=5",
-      "fonte": "Portal RDX",
-      "publicado_em": "2026-12-15T09:17:54-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Nova unidade da PRF será construída na BR-277 em Laranjeiras do Sul - O Presente",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNV9tSm00Q1RXN1NYMGU4akIzOXpNTVp4TlBpSEVXNkEtWld1dlNrcHdkSjlXUXQwRU5aMGxMTzQ1VzhrYUtYVS1pdUtDeVYzd21qclotQTBHT004UWlhdEhzWmd4di11dkRkU2FtVWw5Vk1za3VhMnRaak45M0JCZVhBY24zTDFZVkY5OE1KMk04LVBBTWhjdU8yMXUxeTlGNFRLWkZ3?oc=5",
       "fonte": "O Presente",
@@ -668,17 +646,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "LS: PRF vai ganhar nova unidade na BR-277 - Radio Campo Aberto FM",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeWg2QzdpYzJfN2ZHQ2Y0bk15d0ZzU3JjbHFoM3Bacl8wVGdWSlJJTE1FTXdHQlNhOUJxUmloeVc3VFgtUV91ajB5eDQ0U3VFNWtaeEtrNGFPNl9iZzY4M3dWckp3WHhPRDRfY3pmWThFYm5US0JmNFFvTmVrRUsxOGwtM1JSMzNfLVE?oc=5",
-      "fonte": "Radio Campo Aberto FM",
-      "publicado_em": "2026-12-15T09:03:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
