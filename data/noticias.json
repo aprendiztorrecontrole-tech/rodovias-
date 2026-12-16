@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-16T20:31:50.345176-03:00",
+  "atualizado_em": "2026-12-16T20:36:45.212253-03:00",
   "estatisticas": {
-    "critico": 20,
-    "alto": 13,
-    "medio": 9,
+    "critico": 19,
+    "alto": 14,
+    "medio": 7,
     "baixo": 27
   },
   "itens": [
@@ -38,6 +38,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Motociclista sofre fratura na perna após colisão com carro na marginal da BR-369, em Cascavel - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZFNVRHNEbEZTS0FLM0NiZHhLMDhCS0RweFdJc1RKN3R4RHJNdEtnOEM2bDVfaktuSkhRVThYNDFDdmpSRzlhNmNDUEpVZ0I0dE5aQ0x2UFFmYWVzQ1Z1NTNhVHMxTG5wZGhRaVFTZU8zNHFWMHFULThQWFI1M3FXNXg0Zk9NZXFIQ2FDTXcwcFl1WC1OdDFJT1FjckJJcDNqUkh5bmtraXNkdmthQ3gwSzJVTEVvWmJRVXFyaHZ3dWc?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-16T18:54:10-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -96,17 +107,6 @@
       ]
     },
     {
-      "titulo": "PRF Kremer: vídeo mostra fiscalização antes de atropelamento na BR-277 - Band",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYVc3U2s2cDZob1U4SS1iQlhWSmtZT05oeFBSVmdCMlNfa29wNjlTVHN0WEhFTkxrMENXV1dyZUlHZDliR19oQlhNTDNrYVZZZFYzem55UFM2anJLLTdTa0hVbUFrZ0VWbVI1S1RKVml6Z1RFMHZURS1JaWRJbGo0S2piZXBPb19nQVpBVFVJamxEUXZlajlaU1RLbkZ3SGRoMlMxVGRYQnY?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-16T17:32:06-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Beto Preto alerta no plenário da Câmara sobre condições precárias da Rodovia do Café - Paraná Portal",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMnUtaFY4OE1SR2Q3WTlibzMzdFRfS0lTNkNFYmktZ0Nja0lnN0tEdUlaSmlCOERWVmhWYTdzWWJYaUF4UFNoUXVrcjdBdUQ2R25pSVRqcUlpQ1RDa3ZLTFJ1SXFhVE9rd3E0QWdPdXBXUzI4XzlPWVdJLWRWR1psU2t1cUc4OF9zUnZKWXBOSGRsTENuelZLcFNwY1NJMzhiYlZzU0ZVRXFtSXdFTjFDODdMM0xteGo4c0VUSVQ3U18?oc=5",
       "fonte": "Paraná Portal",
@@ -137,17 +137,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Diretoria da ANTT fiscaliza obras e serviços na BR-381 - Portal ABC do ABC",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdzVVdGFwVHVpR0NDWkU5cE45OW5tN3h1bG9hSV9QczhqRy03Q005czV2UEdsc2ZoYmlpQjdrLU10LTNpSEdYTnJ2RkpCVlN5bzBVSXZQdTJXQ0dMbDUyVmFacnFNUGdRV2U2WGZuaVFvRUhxUlJrXzdjNGExbTd0SA?oc=5",
-      "fonte": "Portal ABC do ABC",
-      "publicado_em": "2026-12-16T16:59:16-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -305,17 +294,6 @@
       ]
     },
     {
-      "titulo": "Rodovia Presidente Dutra tem pontos de tráfego intenso e obras nesta quarta (16) - Costa Norte",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVWd4SE94Q2RGck0wbUhNTGJJZThQQ3NOeDJXUGlSR29zdGljdkktcEZ6MzJ5S0xLYnR3OUs5RU5rQVJqbnFTR04xSzBpNUM4SC1XSHZCb0t2V3ptSUdndTFyWW9vMWNuaU42QW9aRjNlU1dBRlJaSFJpSU55UHVTMFBMUE5kZUtZWklkbU52Snl0TjhQV2lqTnVnOFB2VjR1dXN5WkhZRlF0MTlPclZ0cDhoZkVjNFBDVDU2UHN1eEp6SXljeGVLdm1nc9IB0AFBVV95cUxPT0JsdDFQMk9uQ3hnUmJwWHdPMzg3SmM2N0ctZDh2QjFBeTh4dHRXSms4UlVSSFh2VFhxcXhSLVVkQXY2bFQ3UHYtUTdsYW5pV0lRVnlfaDlRRmJlNmNpeXYwUVJxODBpNW92a2hEaWU3YlYyZXRxUk1sb0dLWDI0RWpjQ01RbGI5S21VSEthMXRYWUluS0ZhUDVkSlEwTml0N21JQU5NQjlTQTlmYTVhQV84MDJYTnRSdU5GNlVEUXRveGF6aFowQThhZnJBdF94?oc=5",
-      "fonte": "Costa Norte",
-      "publicado_em": "2026-12-16T13:43:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Motociclista que atropelou e matou PRF na BR-277 volta a ser preso no Paraná - G1",
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQXVmWko4V2E3RGJpaXJUQkM4ZF8ydEtjbjBsbmkxaDBkVXlsV1JpUGkwMVEtTFdTUWRxUk04NXljT0lkdW13eXR1Q0FrZmY1VFhma2tpdG41QzhTZDRjY05wTUxnbElvNHJUMjJDQmpKWjh1NTUxRXFZbXY2TFo1SFA3cm1FSm9hWDZUa2hJSmIxbU80eHdVVzZyRThSN0dpSDdwZERfQ2VpSzJsSnFjTlFjbWIwZkl5VnlCX2cyZF8xM1JRM1RQdkVYbXBxZnE4SmVmcG12QUs2TFZ5VEI3UjB2a1dhZkd5eU5PbERBU1E2Rms3QUJrMjBFOEPSAYsCQVVfeXFMTm16ZEJic2RURmhNNVhmT2d1N0xodC02Y280VHQxQVFxeUR5LURhLU8wNElaTFVfdTd3VVczZzdRZFdUY3V0NHh6VXp2LW5fYXFBRXprLTJ6S1dmUm1STHVlalhjTFdHYl93dEw3RV9IX1NkZTEyMDFyU3pqcFJqMlhtb0ZRU1I4MXUyM3JiaGFJUGJwRzRHSzBFcVdMM0NCaEhUcXE1akpqdHhBYWt6bF9BQ1RMeGFhM3VTY1FSLVlvSldMY2twb2dBVDBqVXZtUUpVNmZiS29Yc1g5MXJXeS12MGNCcmhHNXVKV1VTSTdjOVhZZ3ZYajA0UDNORDI2ejVoWDRhQ2dVM1RJ?oc=5",
       "fonte": "G1",
@@ -390,6 +368,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Adolescente de 15 anos morre em grave acidente entre carro e carreta na BR-381, em São Gonçalo do Rio Abaixo - DeFato Online",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSUNHOUtGQVZ1UWxoTTl4TmZEb0liVk9CYnEzYWNVdFhSS2xZTUJKSWZOUzdMV2xOQXlpX2hJZnlsRG1tckd4Y2ZudDNQS3FkbmFWUHlaenhWRjNhSldVd1FvZlM0TE9KY0NUVlE3WG1oTjBsbW9KbldTcDJodHlOX1draVhYOGRueWpQeXM2c3RCUTVERWxibUlaRVZDQ09rZW42amt2WU43T1pLNFBPQnB5Mm5CUEhkN1dRSkdFX1hnSmlPdUxXNktmN3ItYW9fOUE?oc=5",
+      "fonte": "DeFato Online",
+      "publicado_em": "2026-12-16T12:09:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -668,6 +657,17 @@
       ]
     },
     {
+      "titulo": "BR-381: carreta bate em carro, fere três e mata adolescente em MG - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGhpcTFRdEswZm12YUhTM1JvTDYzc29TUHVLY3A5WjBEbFl5LTZQVVZWc3d3Z25tZHFPREdhczVOZjVzbEFVYkJFUnd5ellDUktDMzctemYyeWZxZlA0MmN4LVloaTlKMGF6cGhscnpIM2huYkFfbEFuY2s1NDlIRElKNDAxdldvQVktTUE5R19nMF9NYTBkZ0cxUWZPUGdBc2RHM19jUk5RODFjNW1mdl9qb9IBuAFBVV95cUxPd2FYUVdOTW1NMXJIZ3pJOWJndU9mcFdoM2tRRWtMQTdJZ2E2T243RzR6QTNIN1lPWUZMZ21HSjlEalBDMlNPRFg3YkxBTlAteVQ0dXBVSmhKclBia3I1eFpXR181X1JqWGJiczhOMWtVUjdndXRWeHRvVHlHUV8zM0EtODB2dzlTODBEXzZiUkV2MmlJMVk3MTlyOVgtak1EdWJWMU9lbzk3R19XdUdQZ3YySDdMUkho?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-16T06:27:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Cronograma semanal de obras na Fernão Dias, no Estado de São Paulo - Motiva Rodovias",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRWE2OGlDMklmNXRLSTkzRXR6QTF0RThkMWpMcDhWdzRoOG9FZkJhY0VuWDZBUDZDM0R6bmRLaTkwLXdDNnRvblNaMm1VcnJtMk5LeFQwUGZ2Qk9yOUlLMDU0RjF5UmNTMDFDWWcta29aV3FKdXRublNzUjRWc1VIQ0JoMTlzQ3hQbmJMWDMwVTRSUGpYeGpMWGdyamVfS2lVY0hjeEVicGNmUDJvRHlrbnhMT2hEbVZ5cXZ6UQ?oc=5",
       "fonte": "Motiva Rodovias",
@@ -742,28 +742,6 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "PRF atualiza informações sobre acidente com vítima fatal na BR-153, em Concórdia - Éder Luiz",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcWxONjlyTmNRRmpBZzdFODZvVHZaa2ZCc0xoVk9qbHB6b3ZJTExpRW95UTcwSERuX3lEZGJUQW5SOV90VWFSSGN6b2RYX2l6R3dLQjRFYmtVUXp3bzItcDJ2NVFVUnBLOTFPdVJrRWg4M3VzQlFFQXhvSS1CSFVzZjVWM0tmN2RjZDB3dlhSS1p4dDFySHFnT1ExVVZhV3FKblhhMkxpRmUtMFdzcWF2RWF30gG3AUFVX3lxTE9hVW44NFo1LWJ5d2NHd0tOeU9wRFU2WkRYM1p3dzB5WDVaMXY3R0o4MEpoQmFJcDhBSU5qSThkc05WYlhmdlF4Njdycy1LN1lxcXRqMnRkVlNhdzJHcUt2bGVnbUVfOU82UUtqY3Q1eGVTMzZscnJzNm9Yai1XLVg3SXdzRWhYSERYbHgwdVFwMEw5UUtnYzR2TWpUMDVpMEhxbDUyaHJGMGdyU2hsVnNBUzg1Rm1NUQ?oc=5",
-      "fonte": "Éder Luiz",
-      "publicado_em": "2026-12-15T20:53:42-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Polícia Civil cumpre dois mandados de prisão em Bandeirantes - Rádio Cabiuna FM",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUF9SV0RBYTBwS3hYdUpIVUNaZnR3UVppeXhSeE84TG9qMFhZZ2w5dUx4X3RwTWpvNmRGZGRBOFhCQVZTUFBUS2xUZGhWQ0J1Z3I2N1R1dFpRSU4yZ2g5ZmFuZmRmOUVPSjBFR1hqTUI5T3BUZkVuZExNR00xQ2I4SVhPVmtBUm95Nzk3YWhmSnR1MC13ZTE4V3UxTDBtd01SMm9WQw?oc=5",
-      "fonte": "Rádio Cabiuna FM",
-      "publicado_em": "2026-12-15T20:46:45-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-348"
       ]
     }
   ]
