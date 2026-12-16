@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-16T04:50:43.459458-03:00",
+  "atualizado_em": "2026-12-16T04:58:14.600334-03:00",
   "estatisticas": {
     "critico": 25,
     "alto": 13,
     "medio": 13,
-    "baixo": 21
+    "baixo": 19
   },
   "itens": [
     {
@@ -27,17 +27,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Criança de 9 anos morre e pai fica gravemente ferido em tombamento de carreta na BR-153 - Oeste Mais",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVDB5TzNYdTZ1bnJXOVpnSGwyWHdEZWI5c3diVXpCcU02TVBVZldGRlRHODlmVnJJQTNfS2tweWJPTVQtSWJSXzNOOU14SmEzX2VjNGl2bmFkZXJvY000d1dLcFpaMkgtQVRRdlkzYS11b3A3TWVYT3pEOU1xSXVWdnYxLXRTd1hSbW9OdmhxaVpGQ3NtTEJYdDBqSQ?oc=5",
-      "fonte": "Oeste Mais",
-      "publicado_em": "2026-12-15T22:48:05-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -152,6 +141,17 @@
       ]
     },
     {
+      "titulo": "Caminhão sai da pista e cai em canaleta na BR-277 em Cascavel - Rádio Difusora do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTmVTQ1hQQTVpVXY1MHhheDc5NlgwZklZVE5SOFJwSml3dXBSRFY3eWduR3c4MVF5TGhEb2ZRdEgyR1l0c1p2R3p2WkZQVThhNlhnT1FsblRYN3pod1RpaGFReDJSVEVCM2lEdHBPSHl5akpfTFE1Smd4SEtHVk9ocHI1NW9aRkxjT0YwVXF6S3k?oc=5",
+      "fonte": "Rádio Difusora do Paraná",
+      "publicado_em": "2026-12-15T20:19:02-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motorista morto na BR-153 em Japira tinha 63 anos e era de Santo Antônio da Platina - Tá No Site",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa2NjUGZoS0JYN3R3M2YwRGZqWTN4LTJXWklZZ1ZpQUlMcVpkb3dTczVCakNNemxoWG5QVFZ5UXZnaVBEUVpJNk4ybGJiUEp3OUJ3eEt4c1pmRGdSaW5YM0NrWGN5RFRPQkJTRlc4OFJBWU5kSzFXd3pjX2xmMWRxa2diZDNpMnM5MjJQYUdCZ01xZTBTNDZNblBpc0xleTllZ1pfZDJoS3B3NUlaN3BtajhXRXhMYjhPejY4WnBQVHliS1JyLTRHaQ?oc=5",
       "fonte": "Tá No Site",
@@ -171,17 +171,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Com entrega de mais cinco quilômetros, duplicação da BR-116, no Sul do RS, está 92% concluída - Rádio Solaris",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc3Rpa2daSzd3QnBwSGJwSDd0WE1OR3kwMXcwWFEtbkNaNldvdHVzWS04TVdXQzR2dmNQVjZjNHk5ek9NT2lmMjcybWx6U1ZMYkxwUUdOMWdjUDgyUUVacEtDdk1zV0I2THlvQVk1UGY0Nzh5Z1FwcWQzX2Yycl9hd0t6VG1GNmVKcEY5WXpPM21abFcxZ2ZNaVA5OXhTdENDdFRibFFXTk03dXNocm93d0NMaXBFZkY1YXc?oc=5",
-      "fonte": "Rádio Solaris",
-      "publicado_em": "2026-12-15T19:37:01-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -315,6 +304,17 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Criança de 9 anos morre e pai fica gravemente ferido em tombamento de carreta na BR-153 - Oeste Mais",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVDB5TzNYdTZ1bnJXOVpnSGwyWHdEZWI5c3diVXpCcU02TVBVZldGRlRHODlmVnJJQTNfS2tweWJPTVQtSWJSXzNOOU14SmEzX2VjNGl2bmFkZXJvY000d1dLcFpaMkgtQVRRdlkzYS11b3A3TWVYT3pEOU1xSXVWdnYxLXRTd1hSbW9OdmhxaVpGQ3NtTEJYdDBqSQ?oc=5",
+      "fonte": "Oeste Mais",
+      "publicado_em": "2026-12-15T16:50:59-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -649,17 +649,6 @@
       ]
     },
     {
-      "titulo": "Caminhão tomba na PR-151, próximo a entrada de São João do Triunfo - Portal RDX",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHRadmpvdHBYX3lEM0Y1UnVPemZOd082UWYtazg5OWdFSC1vQldIMkhpa2ZMemRNbnE4ZnUxaHZySUIxbGVVSy0wMlM2SmwwTHJqMWN4Qm5RTmsyTk9vdm1HM3pKVDA4a3Z3UFlsU3htMl9LaXpRTkZBZmw5bHg4bHNwLUgwbXdJWlEtU05TbFVnS1lld25pd2tGRnVJUHc?oc=5",
-      "fonte": "Portal RDX",
-      "publicado_em": "2026-12-15T09:17:54-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Nova unidade da PRF será construída na BR-277 em Laranjeiras do Sul - O Presente",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNV9tSm00Q1RXN1NYMGU4akIzOXpNTVp4TlBpSEVXNkEtWld1dlNrcHdkSjlXUXQwRU5aMGxMTzQ1VzhrYUtYVS1pdUtDeVYzd21qclotQTBHT004UWlhdEhzWmd4di11dkRkU2FtVWw5Vk1za3VhMnRaak45M0JCZVhBY24zTDFZVkY5OE1KMk04LVBBTWhjdU8yMXUxeTlGNFRLWkZ3?oc=5",
       "fonte": "O Presente",
@@ -679,17 +668,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "LS: PRF vai ganhar nova unidade na BR-277 - Radio Campo Aberto FM",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeWg2QzdpYzJfN2ZHQ2Y0bk15d0ZzU3JjbHFoM3Bacl8wVGdWSlJJTE1FTXdHQlNhOUJxUmloeVc3VFgtUV91ajB5eDQ0U3VFNWtaeEtrNGFPNl9iZzY4M3dWckp3WHhPRDRfY3pmWThFYm5US0JmNFFvTmVrRUsxOGwtM1JSMzNfLVE?oc=5",
-      "fonte": "Radio Campo Aberto FM",
-      "publicado_em": "2026-12-15T09:03:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
