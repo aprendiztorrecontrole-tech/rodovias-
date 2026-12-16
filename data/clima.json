@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T03:55:48.156145-03:00",
+  "atualizado_em": "2026-12-16T03:58:15.830659-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -164,6 +164,24 @@
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
+      "cidade": "Paulo Frontin",
+      "uf": "PR",
+      "temp": 19.0,
+      "sensacao": 22.0,
+      "umidade": 99,
+      "chuva_mm": 0.13,
+      "vento_kmh": 1.9,
+      "codigo": 53,
+      "condicao": "Chuvisco",
+      "icone": "🌦️",
+      "max": 27.5,
+      "min": 18.9,
+      "prob_chuva": 77,
+      "chuva_prevista_mm": 4.2,
+      "vento_max": 15.0,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
       "cidade": "São Mateus do Sul",
       "uf": "PR",
       "temp": 18.9,
@@ -305,6 +323,24 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 29.0,
       "vento_max": 14.5,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Guararema",
+      "uf": "SP",
+      "temp": 21.7,
+      "sensacao": 26.1,
+      "umidade": 99,
+      "chuva_mm": 0.0,
+      "vento_kmh": 1.6,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 28.5,
+      "min": 21.3,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 24.5,
+      "vento_max": 14.8,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
