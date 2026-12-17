@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T12:04:38.599175-03:00",
+  "atualizado_em": "2026-12-17T12:15:27.360471-03:00",
   "estatisticas": {
-    "critico": 23,
+    "critico": 22,
     "alto": 25,
-    "medio": 5,
-    "baixo": 28
+    "medio": 4,
+    "baixo": 29
   },
   "itens": [
     {
@@ -27,6 +27,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carreta tomba e provoca fila de oito quilômetros na BR-277, entre Ponta Grossa e Curitiba - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUlJRZndUclpxQnF4XzVVNFJwMHJRaFpoQWNXV055OE1oNm5qMW9tTjYtcUlhY3VhSF95Q2NyTERGemI5cUg2V1llREt0N3BhR2F3VHZDOEVnajdVT2JXYVQxRHVsOVlCbHRSZVctYkRvSkhlQWxaLUdjRFAwVUEwSnBSeER4YXN5MHV6cVdVWXRyVXpPaE9qQ3dGY0JuS0E1N3VGREpMRkJpMFZsRVBfenRid1Z3SnI1b2l5SVJNVHhwdmduT1HSAc4BQVVfeXFMTWJPVlJQSml1NmFZRXBSVFVWXzJpNnhaVmZ1SEFEa1UtcUdBbkhkUXVKNlJ5aGlIQm5zdjhnSXJpYzdxM1l2LW9lT2d4NGZlWnBmRnhVVmM3Rl9kcHhUMFNYanZhcnd5NllQTGJMWDgzUXpJSXVuMEx4T0lIb00yRmFUX1dLWnR2TFF5aEhyOWRfc1hwLWJObS1vbktiMlYyaUJfLVlNaThSbXNxTXFvNTdwMjJhTDh5b1RaLXZ6NngwQUs1a1d2NzlTRjM2eFE?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-17T11:19:19-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -61,17 +72,6 @@
       "eixos": [
         "BR-153",
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal entre carro e carreta deixa cinco feridos e bloqueia Fernão Dias - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk1BTnpZTC1ySzU5UE1jUy1GT2V1LUs2SEhFbnJYbnY2ZWloaHRVUlc1c0dQUWJsZ2w0RVB4VDlYandCeUpQdEtkbUtobmVReDRxRFZsc1NpWXFqc2I5cVV6WmJCcGVnS0RrUnVycUJNSkgyUGthVlBXc2w3cmtjZUM2ZEpXOXpORFVIMGgwUG9rZno5M0k5UmI4aU05LVk4cmlMckpqRERteWJ6bjVQVjkxMVnSAboBQVVfeXFMTW9kbGNOaTV0b3p2VTFOVkpwbkt5d2g2SDdUYk9OM0laX1owZ09UZFdQdWdJc25mSlpSdE85WDVNUVNCQlA3NXFGMHFCLVJlbkJHaG1HZ3pNQVctakZwdk1BNU90aHA3bENiNVh3YXZxWWItcGtMRl9aRlQxc2FIME9IMEk5ZUlEWmd1WkoxSFNGdmllMXU2WkEtRUsyVGxCeHpoTTZ0RXdORnZjUWZCbFR1eFRETXVONWt3?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-17T10:25:15-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -149,6 +149,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Batida com vazamento de combustível interdita BR-116 há 14 horas - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUd0UzdibmVuZkZEUENFU1otOGVNQmlUemtDeWxqRG5yek5TUk5UWDgtN1FlOEVXSXk0YldBRkxuOXRmUU44WWZYZWxIeG5nT1J2WWIzTEp4dDgwOS11VWFSVWIzN214LXRNRE85VjJhWE9ndEhrVDkzY0gtamo5Y1VMcmdOQ1FmUXZzaFYyQzh2QW9nM2JWMXBlaWpIMHhtWmd6OG1jV3hfYzBYXzVkTGJMc0jSAboBQVVfeXFMUDFSVExrV1g4c2lfUUxTb2ViV212Y0xBMTR6aEtpUHc4Q1hMbzFSaUwzU0dOWnZRV3p4Q2VaclVVdUd3Y1JpbkZ5d0lPWnJSYXZWMjJPV05ETzRwSFlIanhxdHZpcVVrZUtnT3pZdEpwR1JfTE5rUnVyTkJ1Z2VvV2ExSzFJUHFlY0JHMlczQWF5U0NHaVBhLUQ3UHVMV19DeHhjTlNWTWhHNk1xYVlkOGVhSWdQMXhZQ2xR?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-17T09:16:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -307,6 +318,17 @@
       ]
     },
     {
+      "titulo": "BPRv realiza grande apreensão de medicamentos na BR-277 em Santa Tereza do Oeste - Coluna do Meio",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRi0xY1ZHc21ucHlyZmthMmdzLWl4by1Icnc1Rm1ORGZlQUVILW55T3FFdFBEbFEtVWZKeTNzbmV6cnFyWEk4Q0xSOWZCUHVzZDc3ZjFXV2wwQXZfZlZmalk3dnVQNWM4SmUzcmZVX1gzaC1ISWItM2IxVEt0LWl3SXNPZDNKazlnRHJDVVZJM3lIM3BTbmlReWxTYU53bkVDS05WdE5MSTlJNjMxR2hUbHktQWRZaHJWMzdSTA?oc=5",
+      "fonte": "Coluna do Meio",
+      "publicado_em": "2026-12-17T08:23:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Últimas imagens do PRF Kremer durante fiscalização na BR-277 - Coluna do Meio",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzhYYnp5U2ZvbTRHODlycE9fQUtBV2ZrTkVZV2ppV3lheDRlUmdJaXdJMzltVTNyQTRtajNLbFFaWXZwenE3X3BKbjFzNW1EODBDQjBuR3VrY0xPTUI4WHltVTY4RUpNZXREMVZfckhNVWhYMTRHbVg2Z2VzRU85d3puTjdUUW9mdW5lR1dpQ2VBOTl6OWZoOW01NXo0T0w4SWc?oc=5",
       "fonte": "Coluna do Meio",
@@ -370,6 +392,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "BR-116: acidente entre van e caminhão com combustível interdita a rodovia em MG - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0hIV3Q1TEpYRUxFVHI5aE8xMzczNnZ0amRVSmZZT1dzc3JRM1hWRmFwR2RHMDF4WDh0QnlIdjhUQUdrbHctWEJvVUdndzBfc0tVWEktYVQ2YkJ4QXRMcEdxdnZGUk1ER2tKTjJqMG05UHRja1haYVZpYUE4NkRkdU5VcFlTUVdBdkFaYTNfRERTR0ZIWjUwczZlWDdkaTU0bVRXeGFlUGcxYU1DdHUtNHNpckg?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-17T07:30:34-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -447,17 +480,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Acidente com caminhão-tanque interdita BR-116 e provoca filas de até 10 km em Teófilo Otoni - Diário Tribuna",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rekRUZ0V3TkxoaVpxX3VSSUh3TEJhX0JDOWU1NTliMWowTmMtZm1jR3FsZ2pMUjZydFJ6eW9QYVo4eXBjNzRMU3V5ZHQxUdIBU0FVX3lxTE03UElMQkxNaTNORERfTVpCV3ozZUxiMWJfUXV2M1pFWXdzZ29EYXFVTjBoa3pQMngtQkRZcHlXUUk3WjBDaEJKcWNYZVVISVpnd0ZZ?oc=5",
-      "fonte": "Diário Tribuna",
-      "publicado_em": "2026-12-17T05:27:10-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -590,17 +612,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Tarde de obras e engarrafamento na BR-116 em São Leopoldo - abc+",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdEMtMUxlVl9fVW1QSkJyWnVxX2FKdnQyVjcyeVd1b1BSOVdhRnZSQjBlUExicXM1dTJiSjRNZHYxR3JDMkNKUkhDdm5va0pRSmpxSlB6azVxbUJBUmg0ZE5OUzVEckZaTjFWb2FDUXJSVl9YUVZMdHFaWkxtanpKd1g1R0d4dXg0azFHQ2JrdHJVelZLdlduaDZ2OTRTREk?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-16T17:33:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -874,28 +885,6 @@
       "publicado_em": "2026-12-16T12:32:28-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Caminhão pega fogo na BR-376, sentido Curitiba; ocorrência não deixa vítimas - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2lSTERFWmNEdlJveWo4SURXRWh6MlZTSnRseUU5clhvb01HaC1hYzBZT25TcWtjMFRCZk9OOEw5Rm91RTFBVlgzbXdmbThWMU1aRVlaN1NlLVhWbTlTMUlQd09lZ1IzWXZSd0xLWmhPOVA0RnQ3dHBKd2Rxb2p4UTUzMWZ3aGZKMk1VLWphdWlSdGZxcmNQbTZScU1mbVRiZDdpY1N4LUlmY19keWVGdQ?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-12-16T12:09:17-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Adolescente de 15 anos morre em grave acidente entre carro e carreta na BR-381, em São Gonçalo do Rio Abaixo - DeFato Online",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSUNHOUtGQVZ1UWxoTTl4TmZEb0liVk9CYnEzYWNVdFhSS2xZTUJKSWZOUzdMV2xOQXlpX2hJZnlsRG1tckd4Y2ZudDNQS3FkbmFWUHlaenhWRjNhSldVd1FvZlM0TE9KY0NUVlE3WG1oTjBsbW9KbldTcDJodHlOX1draVhYOGRueWpQeXM2c3RCUTVERWxibUlaRVZDQ09rZW42amt2WU43T1pLNFBPQnB5Mm5CUEhkN1dRSkdFX1hnSmlPdUxXNktmN3ItYW9fOUE?oc=5",
-      "fonte": "DeFato Online",
-      "publicado_em": "2026-12-16T12:09:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-381"
       ]
