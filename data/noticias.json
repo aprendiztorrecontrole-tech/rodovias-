@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-17T02:47:31.749145-03:00",
+  "atualizado_em": "2026-12-17T03:12:38.002984-03:00",
   "estatisticas": {
-    "critico": 19,
-    "alto": 15,
+    "critico": 21,
+    "alto": 14,
     "medio": 8,
-    "baixo": 24
+    "baixo": 22
   },
   "itens": [
+    {
+      "titulo": "Acidente grave envolve carreta, caminhonete e carro e deixa trânsito em Pare e Siga na BR-381 - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2lKNE8wVFE4bmdYTy1KcTN3ZFc5N2plTkduek1fQjBJQnpIczhBQ0dlODhzMVBZMC1ITmg5cmw3REJQRE1xUjAtY2FuUU9QU2ZYZW14UUVJNmdPZGhrZDFDb3kxbzBSQ1VVUDdZTEZfZlJ6QmpSRFpPVzVRek9Ja3dlX25qendZTDg2ejF6b2ptU3ZnRzI5ejdUWThSUzlnUy1ncDdSUV9LYW0xbHg4V0NOUl9yVFdXQ05TcWh3T3hvMms?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-17T01:09:58-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Moradora de Ipatinga é a vítima fatal do acidente que interditou a BR-381 nesta segunda (14) - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQekJ5MERLcl93dDEyc0pJZkdUWXJXSUtQQXM1V0xBczltVlg0NEcxQXBBUUJxWi10QjFGSVJ1WUZ6UExQS21JMS0yNGF0bUhoYnJSTnVKZDBRT3hTMTBrc01sRHdOOFUtci1CWmluOU8tSUM1WDZFcDJodm9NUFh3alRZS09TNEE4S3l3WmpNVjNYdDFBSFNoVHdMTVdmQS1zc3JkdzJqbDl2QU5oZkRFOVkwYWQ3UFZwQWVqZm9PLTY?oc=5",
@@ -63,6 +74,17 @@
       ]
     },
     {
+      "titulo": "Incêndio em caminhão e acidentes causam bloqueios e 20 km de fila na rodovia Régis Bittencourt - Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUjIxTTZ1a0EwcUx4clZ1bzZmQ2lQc2tqOVozV2piUEp4SDJWZkhOZUJTdXF3WlQ4UHVlNXVUaXR3dEp5d3FzSXIyLXI5dl9ycXVzQmVKUE5ZTFE3cUtiZnRWUGdrbDNUM19DcVZsYVg1N2NneHhZczMxU0FLSk9IZEs3ZzhwZkhkazJuUF9BbU90S0pHYVZwVE9RTV91eEE?oc=5",
+      "fonte": "Mobilidade Sampa",
+      "publicado_em": "2026-12-16T19:00:59-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Motociclista sofre fratura na perna após colisão com carro na marginal da BR-369, em Cascavel - SOT",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZFNVRHNEbEZTS0FLM0NiZHhLMDhCS0RweFdJc1RKN3R4RHJNdEtnOEM2bDVfaktuSkhRVThYNDFDdmpSRzlhNmNDUEpVZ0I0dE5aQ0x2UFFmYWVzQ1Z1NTNhVHMxTG5wZGhRaVFTZU8zNHFWMHFULThQWFI1M3FXNXg0Zk9NZXFIQ2FDTXcwcFl1WC1OdDFJT1FjckJJcDNqUkh5bmtraXNkdmthQ3gwSzJVTEVvWmJRVXFyaHZ3dWc?oc=5",
       "fonte": "SOT",
@@ -82,6 +104,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Carreta tomba na BR-376 e provoca fila de 3 km em Ponta Grossa - BNT - Boca no Trombone",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Bd0paaDBLejBWWVRtRkFNdHNEZUdmUEwzT2pFaURoYzAxckNfLVdXMEp0V3ZaQnBuTC1UWlpzTUstQllZZWFwMXV2dTZiSGtnRWE3bGE3R0syYkZfZmpVSmFTeUppYlM5cXYzYy1lSXBKUQ?oc=5",
+      "fonte": "BNT - Boca no Trombone",
+      "publicado_em": "2026-12-16T17:47:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -239,17 +272,6 @@
       ]
     },
     {
-      "titulo": "Caminhão carregado com tomates bate em barreira na Dutra e deixa três feridos em Cachoeira Paulista - MEON",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMHBNTVROWmpjSmpZUlJRa0dDb0w4d0Z1R1luUXI4cjBvNW9BdEx4Q0RPQTNmemc1WG1zUlpIRVpVbl81aXBYck0waFNaZUtRbEVBUzRqelNfM2VabTVFNWNyVkZveUpraXN1c0VkR1NpSm1lWGVhcTVwWHJQWVprb1JzaXR0Wll3dERBVDRaOWNCSGpscldoTlhpMkRiOFhFaGRlYThYdDR1VE9ZdElGdlRzZTdGcHduRkg4OXNKbzJfNGJCNC11bDhHVXhqYWd2cWVhVXpER1ZqWGZxeE95VkpzdDM2Q3lFLWtKSTJwZVZkeVRUbkpHY1VZbkhVNDFsTGloaGRXVGllUGdQTEhBY1NqU2tJOFE?oc=5",
-      "fonte": "MEON",
-      "publicado_em": "2026-12-16T16:38:09-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Etapa de recuperação da ponte na PR-411 é finalizada, entre Morretes e Antonina - Estradas",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3pJbUFGdnRJTWhnS0ZuNTZIcmNCRHBveG5fOXNfeTNJQ3hCNFdRa3VscDBFRE1TaXJDTGJBQXNXakdha2JSb183T3Y2Qm9WZllTUjRTTGRMM1lacnFOYm13UksxZk5SVkptRFd2QmRpdlEzWFhSbkh0NGhzeXZPUHJWNVowMl9PZDdEVEVZaTYtaXlLZlJMbVJzRzk4Y2VyeFlqNGVB?oc=5",
       "fonte": "Estradas",
@@ -313,6 +335,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-411"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro e carreta deixa quatro mortos, incluindo duas crianças, na BR-153 no Tocantins - Araguaína Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWF92R3ltSldENEhYVmZDb3RrQ3dXOVJrNGFtTTJ2cmhkUl9Vejg4N0gwZF9acTl2Z09HR2l4U1hzbjJlbXZRdGp0d2VXN3Fpc2lnVWxPc3NHZ1J3TVIxaTJueXlRSk93aXdWLUljdXlnSTItX0VqTnRrUWVTMmtMZlRFV1dkT2t4NXY4TnlJaS02SkJiajBzY1JUSHlrSlVBeG1SMF9aNnEwczI4dFQ4LWtzR1k4YlpmaFl5MVpUMTFEenp0NFhoU181SkhIb2JIYjd5Wm45NFlHUFRa?oc=5",
+      "fonte": "Araguaína Notícias",
+      "publicado_em": "2026-12-16T15:06:50-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -470,34 +503,12 @@
       ]
     },
     {
-      "titulo": "Caminhão com 42 bovinos tomba na BR-376 e deixa motorista ferido em Ortigueira - Rádio Paiquerê FM 98.9",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVGIyTGxaQ0cycEVsbWhETFFsb21UWXVCM20xUWJmQVpMamJKSG9mRlNmNU5KRGxBR3d6U0ZGWVhVcExQYl92V2hMczBLQm9ldUdibVFiS2R5QjVzWFBrdzlqc2YzWVZ4aXpIaTIxSVN0RHRmeWg1QkJMbjIzV1BGS08xQjY1RVFhX2lIZnMyVmZleDNUSUNaeDZkUE8xRFZJUXBtS2ZIZm0?oc=5",
-      "fonte": "Rádio Paiquerê FM 98.9",
-      "publicado_em": "2026-12-16T11:05:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Fernão Dias é totalmente liberada em Camanducaia após conclusão de obras em talude - Portal da Cidade - Pouso Alegre / MG",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa1ZIMTItTlMyZUJuaGhsNVYzampfOEljY1RyXzNuTnFYSm5sbjlqa2M0UjNOTzZxN2hidEtCWGEycWxqREl5cFJqaDliYWcyNTdjNzVJZGtrb2p1bXV5el9uZG1JMG1TWWxhZEFMMHJrWDJrc0NiU0xhRTFkMUpSZ0VHSUtCMm5VNm5KR19PRUp2SDNVb0RjbG9TUFlaUldENGRfY0JCUXZSOGh3N0I1MTVLOHIybTIzMEZKUHFtZmNxRVFmNmROOVloMGViY3FxaXF3VW5YUUItUQ?oc=5",
       "fonte": "Portal da Cidade - Pouso Alegre / MG",
       "publicado_em": "2026-12-16T10:54:00-03:00",
       "resumo": "",
       "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "ANTT vistoria a BR-381 e libera mais um quilômetro de pista duplicada em Minas Gerais - bra1.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNk9GalFoMnJicXFRYkltSjVFbGpGSnFBeGtRQW81eEpEc24wWWVEcHZVNVFZdERUbWRLMzJuM1BvSllFX25BcXppaWFRZU56NEEtdXhvQlkwN0o0UXlPWVo4cHRoLXFiY1dNUXlLM3hQc1M4bk40MURJRjhGSnlVamZNSEZzWFpTTXFqTlVvLTczNWJ6N1RKRzlOTmFENjNqemk5eGFIVzdXYk9aMVF2NmZJZWxOYkpWSnRaenRXRjB1T28?oc=5",
-      "fonte": "bra1.com.br",
-      "publicado_em": "2026-12-16T10:44:31-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-381"
       ]
@@ -555,17 +566,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Colisão na BR-376 deixa frente de Volkswagen Polo destruída; ocorrência não teve vítimas - SOT",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWlRbnRGcFRORGVUbW4taXd0Zk5EWlhyR3RkT3l5QUhCYVFKSUNHS01rY1hvU0RSeVNHX24wYzNiTnVVLTJBakJPTWxlOTVmZW9ncFJtU3ZBeXpXMTAyZFZXZGpyWHRtR0lmb2piNExTRWVfY1RCdVV3MDF1cDJpVFNVN3dEUktadEp0UERuN2duaC03a213MWdKUG04MmxWdllnNVVkQzJ5Y0RnQXZXaXgzNXM1UnVDTklfUw?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-16T09:45:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -641,17 +641,6 @@
       "publicado_em": "2026-12-16T08:42:00-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Vídeo: câmera de caminhão registra acidente que matou motorista de van na BR-153 - GMC Online",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejViOTFBZlhDQmNRWWNablpBVTAzUldUWDMwR0tKWTBfMHpLQ244QzEzOXNkQ01BS0c4ZkZsNFh1MXdVQ01vU1pTQzZBcmhJSFNlb3p1WGxncEFEX09rWXk4MHdIb1R3SmhvbmdraDVMQ0dWNWR0VWVLeTFzRUNVenc3d05YdDI1NzBKY2FhOTQ0cUpxRWNteFZuWUU2eHA5YXM2SXBSVU1WbjFzeHhTUmJYcXgzMVZPdUxUOEFR0gHDAUFVX3lxTFA3MGgwdDZfTG9ickdoTEM0YWM5VnlCVVU5eU00RDdMSFlVdDJrWC02OHBCdGRfazV0dVNLTUNLMVdMOGVaT2JFNGwxWmlQVzJ4RzRfRzNZRk05UFl4NVJ4cFdPNjQxVXF0R29xc1pxN3RjeTYxN0ZiY1VCRzBoclBLOFJlVXJSQ0hSOGt1c3BNMlpOd2o3S285MXRETW4zZzZSZTlPRm9UM3pFeWRVSUd3SG1CTU5JbmVULU9oT2UxYTRaRQ?oc=5",
-      "fonte": "GMC Online",
-      "publicado_em": "2026-12-16T08:31:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-153"
       ]
