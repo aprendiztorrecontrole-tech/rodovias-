@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T19:28:24.485511-03:00",
+  "atualizado_em": "2026-12-17T19:38:31.320115-03:00",
   "estatisticas": {
-    "critico": 22,
-    "alto": 36,
+    "critico": 20,
+    "alto": 35,
     "medio": 3,
-    "baixo": 22
+    "baixo": 23
   },
   "itens": [
     {
@@ -316,17 +316,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre carreta e carro deixa cinco feridos na BR-381, em Perdões; vítimas foram trazidas para Lavras - Jornal de Lavras",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wWDgzbHE0V2NkUlY3b3dEdUJoNGplRDdpMEZWTUtBSFdsb2p4TUdrUldKcmNYcEoxczFxLUk0bWdwakxHaklYOEwxdHlvdDJ1WGVQYko1T3NUVVFPSTJrTVFTMVZiRHFQWUpjcmhn?oc=5",
-      "fonte": "Jornal de Lavras",
-      "publicado_em": "2026-12-17T12:55:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Acidente com caminhão-tanque interdita trecho da BR-116 por 16 horas em MG - G1",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS243bnJzR0lmNkF6SVJHMVVnaEJobmJUMWNIWGl6NDB2dlVWc1VxUHpBOHlhVkwxWXVWOWp1cEhBUm11TGE4Mkpub1hrVW1ORklDQjM5cWl6Mk1wZld6d1ZfU1Nqd2dUWjFWei1MNUJjNVU1Z092dWJuclZKNFNRY0xQMFJBTkZhdDZuOUpQNVMzLUhlVVh1cVNOZkFQcjkzb0ktTkRlWEVqQVRBZVNmUVBIRGVZS0pDRUtnU2RHMXo1QVFNSnA4aXVsSXbSAdsBQVVfeXFMUEJJWE5xb21idFJibjlWYnBpeFA2MEhWdGpob21qMGxHVzlkblA4X2xhRHZUdVIxNzFHc3Fvc3JxbkVyeUthbUdfUEtxQ3owM3A4RlhmQzRVdmJRXzBHODJobVlweGpSeUxrYVpfOU9fVGJicGYwZ2lBUHpBMENoN2tLRnB4c21pZjhUMGVQaWNNSDg2RDRyTExMX1lRY3d6TVIweDdWdGZqR0o5amtyYnJhQ0p1SEdBM01aaXRucGFkWUM1Mk5hZkpEeFpNZi1nNm5HT2NwMHFoWVln?oc=5",
       "fonte": "G1",
@@ -390,6 +379,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Batida entre carreta e carro interdita a BR-381 em Perdões, no Sul de Minas - Vale 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM09tVEVERHJPYTVIRjJHbE9TWnpsOHFnN3ZBcU5iUFBwSXNOSE14QW5UU2tvMGJKQk9ONXRiblhIcG1DV1VCQldZa256VTR0Z2ZjMXNSd1RNTmNvQjBJc2lVeVBLUDBrQ2swdXo5NGlxRlhWLXJ0LS1EaWppYzlMX010MEZvZGdfNVhjSXFaYmFIekowMUluRUFhSmo3QTJ2dXg3YUNnVmx1NXZxSExtWXlXUmg?oc=5",
+      "fonte": "Vale 24 Horas",
+      "publicado_em": "2026-12-17T12:16:18-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -769,12 +769,12 @@
       ]
     },
     {
-      "titulo": "Duas pessoas morrem após colisão entre motocicleta e caminhão na BR-116, em Arroio Grande - GZH",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOMVZsOUlmMGVjdHpsSjl5aHNXZXFRX1dhRVBMNVRTOEZEc3FfSjFqdnRkLXNQcVdGeFB5VTljMHVzQ0o1Y3JVc1lCY3lKVkVqckw1b280bHBZUUFuRnFQYmVFU2J4VmR0RWx5dHhmcHlmUV9KeWd4WVJueWlZeEh0bWhJM2xPSlhMRHdOVTYxQmYxcThxUjBOTHM4M0NjZjZLX2lmTnI5cXRvU0p1Qzk4Q1Y0Sm1rN09iOWdIdVVwd3BIdWNpTWZCcHBybVFWTm1wRGFhZFlsaHlxdUYyem5oUUMzNnJHR05WRTlZWXpKRnFBVHVOa1ljREtKT2x6T0dZd3c1QXZXQmdRdGxkaWtMR2wyWQ?oc=5",
-      "fonte": "GZH",
-      "publicado_em": "2026-12-17T07:31:50-03:00",
+      "titulo": "BR-116: acidente entre van e caminhão com combustível interdita a rodovia em MG - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0hIV3Q1TEpYRUxFVHI5aE8xMzczNnZ0amRVSmZZT1dzc3JRM1hWRmFwR2RHMDF4WDh0QnlIdjhUQUdrbHctWEJvVUdndzBfc0tVWEktYVQ2YkJ4QXRMcEdxdnZGUk1ER2tKTjJqMG05UHRja1haYVZpYUE4NkRkdU5VcFlTUVdBdkFaYTNfRERTR0ZIWjUwczZlWDdkaTU0bVRXeGFlUGcxYU1DdHUtNHNpckg?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-17T07:30:34-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -898,28 +898,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-153 mata duas mulheres e duas crianças no Tocantins - Daqui",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWl3VnNvX1JyYU9fR1ZIbHFnT1kxaXlLd3ZmV05DLXlnTGJsOUNhWWgyRGhzZEViX0tCYUl4ZDU0VmFxVDktZnV1YTMzYzhidDF0UEZDSEc4VUk5RU11NTNEbmFkcmw3QTVLQUhrZURDUFVQZ2FUdmVfMF9DTXdfajVhUmJ6VkVSN29VRXczWmRjVEhNaFdpNzBkaDJ2Q2U2NmhoU0gyakZwVU1fV3I2R1J3?oc=5",
-      "fonte": "Daqui",
-      "publicado_em": "2026-12-16T20:15:36-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Vídeo fiscalização PRF BR-277: PRF divulga imagens da blitz 19 minutos antes do atropelamento que matou Anderson Kremer em Paranaguá - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSkUzbmpOR3FoNGVXQXV4S2I5RXZJRUsxeXpIYXlEaEgtUGZ3b1d0YlBySDlVV0Q0WVQ0SWc3QkVVM2pJZnJCaE5idUVoNy0wcUlyQnY2el9TN2Jzd2dxMEE4QV9weTNsNUJfTDBRaVdYY3hST2h3LWhzVTNEODZ4NENSQQ?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-16T20:02:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
