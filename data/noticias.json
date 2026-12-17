@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-17T08:52:12.055340-03:00",
+  "atualizado_em": "2026-12-17T08:56:20.630261-03:00",
   "estatisticas": {
-    "critico": 22,
+    "critico": 24,
     "alto": 18,
-    "medio": 6,
-    "baixo": 26
+    "medio": 5,
+    "baixo": 25
   },
   "itens": [
+    {
+      "titulo": "Acidente grave na Rodovia Anhanguera, em São Paulo, deixa um morto e vários feridos - R7",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2ZldmlSZlVxVmFIMFRUbDktRk1WeUZaR2RsOVFLS3p3SUlTbXlBTXJCbEJ0QUhzcmJ3eTZ6X3hpU0JVTWhSbXR6eEVtSF80cy1aZkM1cDBSV05iU1FuV0QyLVEyeHVFVzFyVjF0SEhpUVBOTS1rbUNPM1ZsYkU4N2dLQzdFZ0VBbkdkMDVLUlBFODB3OWZhUDR0N1M4R2VjR1hmSUgwTmxZanpWX0s2ZVYyaDRrY0lxVk9uMGFjVnBiaVVKNEFQTHBCaWRsRDZCbHVIZTV3?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-12-17T08:44:01-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
+      ]
+    },
     {
       "titulo": "Engavetamento entre dois caminhões, uma carreta e um carro na rodovia Anhanguera deixa um morto e 5 feridos após colisão - Gazeta de São Paulo",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaktENXIxNUhPZVc1ZFZJZE9JME5Wd1REOEt3UlA0VDF6LW9YNlk4MUdVTjV0d2FwaklIWWRaUmZxQXBwM1BKSU0xWTJhSHdfTEdSLVhKMkZvNjV0MnpVVHlsdUl1NE9fYVQtUmpWUDdtZU5Ra1RBSUY0c294V3RualItZ0dJYUlRcGlzNFpON3RXdml3SXlmOWFuVjhzajJiVUFXaTM0eU91RVlYM3VDczUzQnZ2M3pyWjlrMGJKdXM4YVp5azROYTJPZ1luZnZ0MkNsM2dic2EtbFdjUWFnRFZSVXdPU2REMUZzczRlVzVJYTZHVkJ6QkJTeFFsTkw3NmR3SDRueVE?oc=5",
@@ -192,17 +203,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-16T22:55:46-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -635,6 +635,17 @@
       ]
     },
     {
+      "titulo": "Adolescente de 15 anos morre em grave acidente entre carro e carreta na BR-381, em São Gonçalo do Rio Abaixo - DeFato Online",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSUNHOUtGQVZ1UWxoTTl4TmZEb0liVk9CYnEzYWNVdFhSS2xZTUJKSWZOUzdMV2xOQXlpX2hJZnlsRG1tckd4Y2ZudDNQS3FkbmFWUHlaenhWRjNhSldVd1FvZlM0TE9KY0NUVlE3WG1oTjBsbW9KbldTcDJodHlOX1draVhYOGRueWpQeXM2c3RCUTVERWxibUlaRVZDQ09rZW42amt2WU43T1pLNFBPQnB5Mm5CUEhkN1dRSkdFX1hnSmlPdUxXNktmN3ItYW9fOUE?oc=5",
+      "fonte": "DeFato Online",
+      "publicado_em": "2026-12-16T12:09:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Últimas imagens do PRF Kremer durante fiscalização na BR-277 - Governo Federal",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT21IaUVpcGlxUHlqNmdJQ001MVFCa1hFc3RobVhEUzRQaVZPQktBUkZ3ekxRTDRMM0NaY0xWdmg2VzBqVURpMHlSZVhDR0dKREoxUGpqZ0lVd1RqOUg5OHdLUVlCd24wWHNKUXVDVV82U21Xblo2ZExSbDh5XzdSTQ?oc=5",
       "fonte": "Governo Federal",
@@ -685,17 +696,6 @@
       "publicado_em": "2026-12-16T10:54:00-03:00",
       "resumo": "",
       "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "ANTT vistoria a BR-381 e libera mais um quilômetro de pista duplicada em Minas Gerais - bra1.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNk9GalFoMnJicXFRYkltSjVFbGpGSnFBeGtRQW81eEpEc24wWWVEcHZVNVFZdERUbWRLMzJuM1BvSllFX25BcXppaWFRZU56NEEtdXhvQlkwN0o0UXlPWVo4cHRoLXFiY1dNUXlLM3hQc1M4bk40MURJRjhGSnlVamZNSEZzWFpTTXFqTlVvLTczNWJ6N1RKRzlOTmFENjNqemk5eGFIVzdXYk9aMVF2NmZJZWxOYkpWSnRaenRXRjB1T28?oc=5",
-      "fonte": "bra1.com.br",
-      "publicado_em": "2026-12-16T10:44:31-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-381"
       ]
