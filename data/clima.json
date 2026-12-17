@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T01:04:11.585701-03:00",
+  "atualizado_em": "2026-12-17T01:11:49.115838-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -290,24 +290,6 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Cubatão",
-      "uf": "SP",
-      "temp": 23.5,
-      "sensacao": 28.7,
-      "umidade": 96,
-      "chuva_mm": 0.08,
-      "vento_kmh": 1.5,
-      "codigo": 51,
-      "condicao": "Chuvisco fraco",
-      "icone": "🌦️",
-      "max": 26.9,
-      "min": 22.4,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 18.8,
-      "vento_max": 11.1,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Jacareí",
       "uf": "SP",
       "temp": 21.9,
@@ -323,6 +305,24 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 24.7,
       "vento_max": 13.9,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Guararema",
+      "uf": "SP",
+      "temp": 20.6,
+      "sensacao": 24.0,
+      "umidade": 98,
+      "chuva_mm": 0.28,
+      "vento_kmh": 3.8,
+      "codigo": 55,
+      "condicao": "Chuvisco forte",
+      "icone": "🌧️",
+      "max": 24.1,
+      "min": 17.4,
+      "prob_chuva": 98,
+      "chuva_prevista_mm": 26.3,
+      "vento_max": 13.4,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
