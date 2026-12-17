@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T19:50:07.115824-03:00",
+  "atualizado_em": "2026-12-17T20:00:12.448715-03:00",
   "estatisticas": {
     "critico": 21,
-    "alto": 36,
+    "alto": 35,
     "medio": 4,
-    "baixo": 21
+    "baixo": 22
   },
   "itens": [
     {
@@ -162,6 +162,17 @@
       ]
     },
     {
+      "titulo": "PRF apreende cerca de 20 kg de haxixe durante fiscalização na BR-101 Sul - diaadiaes.com.br",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnhFRnFQZXlUbmR2ODVoT3lzT1ZnaWlVTmxwMmpGOTdjRzhLQjNYNzFfdkw3ZDRZenozSHNOZmxMcC1HdTdGOEhfemRYNDhpNHZNY3ptSXcySzFuM192MWR3V2pNUEl0blVoV0NlY19yRk5qNzdONnc1NTBocEpwUlE5MVZmZDAyd1pvM05landoVUlHbnNNZUNqX0p4elk?oc=5",
+      "fonte": "diaadiaes.com.br",
+      "publicado_em": "2026-12-17T14:47:23-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "Colisão lateral entre caminhões deixa uma pessoa levemente ferida na Anhanguera, em Ituverava - VerdadeOn",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcndwWEVsU3VNRjlILW5HVjhBbFhnemE1dlZIV1RIcWtpM2Z3SzVuLW9Vb2RONE5xLXBNejNwLTRnVmwwOE5ZenlHd0UtWW9RY24xYXF2Q0kxSGNlMU5MSHVudXVhbGdtRlk3YS1SRk9PNDdBNFhNNTlzZzlsVjhXMURKNF84anJsRlRjSkNwMXRBV3hDbEZUOVBBNklBemRueGMzNkxmV3pHcGhXYUVUM3BPZDlRSnJkWko1b29FOU1tcVFvWHU0MERFUmJLcEVBdEE?oc=5",
       "fonte": "VerdadeOn",
@@ -192,17 +203,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Colisão entre carreta e carro deixa quatro feridos e bloqueia a BR-381, em Perdões - BH 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSnZhZXYtLVBvOG54OV9nTHlBdGtUb1ZQSnBFTFFEWXZKUDFsZmtTTmIyT25HOW9YWEJ5dGVhY1hXd05RQ1VZLWFIdmpXWVNIcGc4WG1DVGplT3pVMDdSRC1fcDJ0aktPWmlmUGtxb2pnZVI3OXMwWmZDZUgwaGQ0ZXBkTEZybmlPa1lPaHB6YmJoVDJ0QW9hZXE2UnR0a0hWSUdZWDZNZndNOEgzQ21BN2dDU0JUdkM2ckt5Vg?oc=5",
-      "fonte": "BH 24 Horas",
-      "publicado_em": "2026-12-17T14:05:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -349,17 +349,6 @@
       ]
     },
     {
-      "titulo": "Dois acidentes envolvendo caminhões provocam lentidão na Fernão Dias, em Lavras e Perdões - Lavras24Horas",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQm1WdnhhVWpmY0piNm1KaUdMdThTSG1BRl9JY1JnNzdLampYQldEZ2hEeVVwdG5OQjZZTHBzUlV1LWV4Tk1Fb0kxbXpfclIyendqN1F1aEZGVkJ4QzFOdVFMWnpoMXBSZE1mTnRhZFQtZ05KVUliRzZXUFZNTFVoSFE0dzJJMFNPTmZ6b2NvSURpYlVXeXlhLVFUcU9Ja1QxRXJabUFlS2tHNmZKcjhXSFVka1FzeVA0SjNRZi03UkhhRVU?oc=5",
-      "fonte": "Lavras24Horas",
-      "publicado_em": "2026-12-17T12:43:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Aparecida abre licitação para dois viadutos na BR-153 que devem desafogar o trânsito na Grande Goiânia - Jornal Opção",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNX1BaaVZtaGI5QldRTE9EUkx2M1AyWVpMRGRsM2Z2aGVFSGF1eVl5QU15alJMOFRFbzZoaGxaMF9aTzBRb1J3NXUzclo5dlEzcUE3T2Y0U21keVpGNjVvYmJFRmtjdk5xemZ6ZlgyLXBsY09VeS1ZUXNBSEt1amc4bkt2WXdpUEktQ1p5Z21QYTI2NUFWV2U2eEJZOVpab215SE5LMzJxYXZDQ1o1eTlPdE1NNTVhdkllM05Hd25vMEQ2LWpnT25zLTRKaWloRURQTkZYbzY2X21WYkxJanFrUlc0NWpVTDZMWVBPZExPTQ?oc=5",
       "fonte": "Jornal Opção",
@@ -401,6 +390,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Batida entre carreta e carro interdita a BR-381 em Perdões, no Sul de Minas - Vale 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM09tVEVERHJPYTVIRjJHbE9TWnpsOHFnN3ZBcU5iUFBwSXNOSE14QW5UU2tvMGJKQk9ONXRiblhIcG1DV1VCQldZa256VTR0Z2ZjMXNSd1RNTmNvQjBJc2lVeVBLUDBrQ2swdXo5NGlxRlhWLXJ0LS1EaWppYzlMX010MEZvZGdfNVhjSXFaYmFIekowMUluRUFhSmo3QTJ2dXg3YUNnVmx1NXZxSExtWXlXUmg?oc=5",
+      "fonte": "Vale 24 Horas",
+      "publicado_em": "2026-12-17T12:16:18-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -791,12 +791,12 @@
       ]
     },
     {
-      "titulo": "BR-116: acidente entre van e caminhão com combustível interdita a rodovia em MG - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0hIV3Q1TEpYRUxFVHI5aE8xMzczNnZ0amRVSmZZT1dzc3JRM1hWRmFwR2RHMDF4WDh0QnlIdjhUQUdrbHctWEJvVUdndzBfc0tVWEktYVQ2YkJ4QXRMcEdxdnZGUk1ER2tKTjJqMG05UHRja1haYVZpYUE4NkRkdU5VcFlTUVdBdkFaYTNfRERTR0ZIWjUwczZlWDdkaTU0bVRXeGFlUGcxYU1DdHUtNHNpckg?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-17T07:30:34-03:00",
+      "titulo": "Duas pessoas morrem após colisão entre motocicleta e caminhão na BR-116, em Arroio Grande - GZH",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOMVZsOUlmMGVjdHpsSjl5aHNXZXFRX1dhRVBMNVRTOEZEc3FfSjFqdnRkLXNQcVdGeFB5VTljMHVzQ0o1Y3JVc1lCY3lKVkVqckw1b280bHBZUUFuRnFQYmVFU2J4VmR0RWx5dHhmcHlmUV9KeWd4WVJueWlZeEh0bWhJM2xPSlhMRHdOVTYxQmYxcThxUjBOTHM4M0NjZjZLX2lmTnI5cXRvU0p1Qzk4Q1Y0Sm1rN09iOWdIdVVwd3BIdWNpTWZCcHBybVFWTm1wRGFhZFlsaHlxdUYyem5oUUMzNnJHR05WRTlZWXpKRnFBVHVOa1ljREtKT2x6T0dZd3c1QXZXQmdRdGxkaWtMR2wyWQ?oc=5",
+      "fonte": "GZH",
+      "publicado_em": "2026-12-17T07:31:50-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
