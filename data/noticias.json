@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-16T23:38:35.572469-03:00",
+  "atualizado_em": "2026-12-16T23:39:25.261948-03:00",
   "estatisticas": {
-    "critico": 18,
+    "critico": 19,
     "alto": 14,
     "medio": 9,
-    "baixo": 28
+    "baixo": 24
   },
   "itens": [
     {
@@ -27,39 +27,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Veículo tomba após pane mecânica na BR-277, entre Cascavel e Santa Tereza do Oeste - Portal 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdnJWVXdTMkJMNFFNNnhYeDZPUWNMdXNGZXd4dzduMEgzMW9wMDBUa2J0SExPZzc5UzBLUlJILXg4cF9lZUJqT3E3dnhkRWJrWjdRQWZoZTZlWEx1emxEMTFKUzBlRlVlTk13TGZ3MVo3MDFGVGstU2UySG5lSFZrUDB2QV9aV1RyaENUSHVGUmFuZTNfVWpZZm93M0FsNUhEUzNQcEFETUlRaVJWUG52aXI2R0NuYTFMY1kzTU05SFRTRjVCYkplRmxXQlpvbFFOQXFN?oc=5",
-      "fonte": "Portal 24 Horas",
-      "publicado_em": "2026-12-16T20:56:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Caminhonete capota na BR-277 após falha mecânica no Paraná - Tarobá",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRzZLS2dOZnk2dFc5bkQ0T193bXBPek5nbjNkWXhZb3JtLXFpRUZaX2REdXpoTUFxLWt2RUhMd2tkM0NfbFRrOUl0Yy15YTN4ZHlheWcwNjZPZDh1YmFSODZYUVVwNGZnNkRhZUt0dWFOeDNWZVdicnI5NWkzTHNOeWNTdkxOUmNuY3hpNzhiVU9nTzVHNTJVU1pKeGo?oc=5",
-      "fonte": "Tarobá",
-      "publicado_em": "2026-12-16T20:40:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Câmera flagra momento em que veículo tomba na BR-277 após falha mecânica em Cascavel - CGN",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObGg3TkhodGpsazRZdkIyclBjcmFaVk1YQmtrYk42eExwa2huLWZSTllyLWxlcVVBVGZKdVptRHVtbF9wUDlLR0VzdDJBM2NhSVhlalZCalh0Ymxld0NxS1kxaVFtZmRqTFRUMk1qQ3V4MkU1MzFhWTB1WHBObGRUT0Vla3ZvcTRiX1dlOWpzajJsMmlVNXhVNG5kMWhBVmVQNks5NDR1TW1TTy1sQW5NMkdIaHNNWS1qcExr?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-16T19:34:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -195,6 +162,17 @@
       ]
     },
     {
+      "titulo": "BR-376 acaba de ser liberada após tombamento de carreta com 42 bovinos em Ortigueira - Portal Nova Santa Rosa",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbHhZQ2hsS0YzZzN2ZkRqZGdQOWZ0czJNNVFzVGVqRjJhOUJyeTlFWmZ2bk5pcVJBaTZhTkp5WTZXcFg4bXN5Rld1Yno1MllEZTlxZXBweEpvdm9vTTBoakVIc1dRbVRrTG5CbTJFaFVKVWtpdmZpWXZISlhhTzRCRThiVnNnR1MxNk54akx1NFFlY1hTOXdvQWdnSzdndTlseGJtT25DTjc1YzVPRkVlMVR1cmFwdktKQUtTMDhvdnFWdnVudXc?oc=5",
+      "fonte": "Portal Nova Santa Rosa",
+      "publicado_em": "2026-12-16T17:15:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "ANTT autoriza EPR Litoral Pioneiro a iniciar implantação de pedágio eletrônico Free Flow na BR-153, no Paraná - Diário do Transporte",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVF9HWlphUkRPTFMwU29oMTJnZXFzc0QtczhReDZJRTQ4N1QtVVByNU5Qdi02UWd4VVFMRllZcHpFZThDOFlWVjcxOVAyNTlNNU9aZmZFeXNEMWE2QWRxUzB6Q1FwV1hmODB5SmM4TFRILTZEVkl0aEVnUDZIZEZvLXhGbzdqY2VfUEVuc0tFNGNaTnNhRGpFZnMwR3Fzamg1ck9lNTVON3lsTWhhTU1HN1BqZVBuYU0zRGU5Z1pTUndBVWhnTDBaYm8zSjZHRDJKejlFRWRCZG44RDVBR1gwaUZUTHVGVG5KWGfSAe8BQVVfeXFMT0VYT2EzUmloTG5MLVhoenduUW5JMVZQYmpmOXFXMDRlWEpUVFRqby1ZbThhejBiYXV4TjBPbDhpV0J5aGFMZGpBb3IzNVhGZzBlaElNUGJ0cXFKcXFRSW9RR29VMGlWTm4wYTJ5ZkpySHlHNy1yTHBYb1BjREJXYkVCTnV5ZG84bWpfektyZXpBY1M3TzhTRl9IV0dsOFd1WF9ORG9aT1NuNk9ldHJzLUlEajBTdk9yQmk3SlBLRWp3LTQ5OXAtU3B2aGN5TTVBUDc3LVRHaUpCakdmc3RqWmlkcEtlWU9ZUy1WV2NUWXc?oc=5",
       "fonte": "Diário do Transporte",
@@ -272,6 +250,17 @@
       ]
     },
     {
+      "titulo": "Últimas imagens do PRF Kremer durante fiscalização na BR-277 - Governo Federal",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT21IaUVpcGlxUHlqNmdJQ001MVFCa1hFc3RobVhEUzRQaVZPQktBUkZ3ekxRTDRMM0NaY0xWdmg2VzBqVURpMHlSZVhDR0dKREoxUGpqZ0lVd1RqOUg5OHdLUVlCd24wWHNKUXVDVV82U21Xblo2ZExSbDh5XzdSTQ?oc=5",
+      "fonte": "Governo Federal",
+      "publicado_em": "2026-12-16T16:24:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Duas mulheres e duas crianças morrem após colisão frontal entre carro e carreta na BR-153, em Presidente Kennedy - Jornal Opção Tocantins - Notícias do Tocantins",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaEg5ampJY2QyM0hoV2dyR0Jtd2YxZkh3TFdKQkIyZTExZDlIT2hVSGJLNklQVGJBR0kzOGZZWTRoWmlIb2N3Vl8zczVHYzBLbjV5cE5yZ09ldUdYbVYwT2dFcFUtYnZ5bzBwaWxrWTBLR3psMG42Ym05WHh5WXppTHBqV3lLTkh4OGZUSVh2VEprd2tOdE1pSm5vLXNmRVZxMkFKVWtoT3A4dnVWY05fYmlRNWJUQTQ5aU9JZ2hhclNRTTVJQTJSMjNjTTlfdFZrTDQ4aGFPeUFYVmprc3JMRnVobUZPU0REejlHOWRPQy1xVklfX3plSg?oc=5",
       "fonte": "Jornal Opção Tocantins - Notícias do Tocantins",
@@ -280,17 +269,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Vídeo mostra momento em que caminhão tomba na BR-277 em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3pwYmV2Y0ZHblhUWWN3U3lmcS12RWtndGQ3MTVSSEV6TDZ6SGVvYUlMSElHLTBrakVhR2NPU1hFYldSUGQxUFh4eTZTOTRvQjFLQmh6d2xselhieW80TzlsNFRtSWkwbnhNU3A3UU1oRzhEWEV3bVprNGd3c003WWZqYWtHRTIxS2s0YlZDaHNYQ2F1ZGpacW5aOWpPbGxj?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-16T16:20:19-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -470,17 +448,6 @@
       ]
     },
     {
-      "titulo": "Últimas imagens do PRF Kremer durante fiscalização na BR-277 - Governo Federal",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT21IaUVpcGlxUHlqNmdJQ001MVFCa1hFc3RobVhEUzRQaVZPQktBUkZ3ekxRTDRMM0NaY0xWdmg2VzBqVURpMHlSZVhDR0dKREoxUGpqZ0lVd1RqOUg5OHdLUVlCd24wWHNKUXVDVV82U21Xblo2ZExSbDh5XzdSTQ?oc=5",
-      "fonte": "Governo Federal",
-      "publicado_em": "2026-12-16T11:24:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -500,6 +467,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Menino de 8 anos morre após carreta com placas de Passo Fundo arregada de arroz tombar na BR-153, em Concórdia - Terra",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQbTZSVXpLUzhuVjN0RjN0TGhFUjY3WTFJY24wUFFmN0Q3ZDJrVkYybnA1U28tQXVXMkNiLW5sZ3hXdWpzWDF0STcxVTlOVEtmbnlaN2JKdXhPa19nZUZ3S1E4Z0d5VGc1bVFqMTkzakJyOWoyTGFuZWtndWpaOHkyNWVxQkFxckg0eFJNNzNPU19DdkhoelExMG5oNmFZaXpadzVqRURCa2VhblQxMTlGdkE0TzFzUWJQNWJlVEd4TEFucHROSko1dkRCTjk1OWZZa0RvVXdEeUtzUXJWaS0wbkh0c1FUVlhZeGs3bFJsMnVPZzNKZkh4UW0tWldBblZfNHV0S3JQWXVpSnZ4eExyUmpEdXc5MnRjNm5RbWJXZG43UQ?oc=5",
+      "fonte": "Terra",
+      "publicado_em": "2026-12-16T11:16:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -580,6 +558,17 @@
       ]
     },
     {
+      "titulo": "Vítima de acidente na BR-153, em Concórdia, é identificada - Éder Luiz",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFQwczFZZ2h4WjhpTF9EOTNoZ0d5SWNTNmNVOEo3MWhFelEzWDR5SmhtUWNiaTZDb1ctX1g1VWZ3OUVyY0lqLTFJci1kcFRWRHhqN0R1blJBSE5Ia2pfbE9BQW04b0J1S2VnSlFWTjBOaXRPYWlmUHdEZTdVenp5UmhOQ2RHQWM4V19DMGRGb3JIUFHSAZgBQVVfeXFMT2dHU2lscFdoLW0wQ3FXcUZ6aDZtZ0JSdW5yMFprQkYxaGpPWHZuNDN3elMwQVlYS1M4LVhDQTlsM1RTM0RzOGRZOWVFNjQ2YzVBZjdOSURSZlQ3MEVMc0l2QXdJamp1S3hNZjlSR2dxcGlYMmpUV1VxcS1vT3F6b0tBbk9Kd0x3U0tTNWVlOUl5bGhpUW1VNk0?oc=5",
+      "fonte": "Éder Luiz",
+      "publicado_em": "2026-12-16T09:58:20-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Saiba o que muda no trânsito com a liberação da nova Ponte do São Raimundo, na BR-116, em Valadares - Rádio Mundo Melhor 97,7FM e 93,5FM",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTTNUWEo1NkFHU0pDUUp5STJULXdMOFVUZjNqT1FYcGw5WnRwaEZEYTlpMHhCU0FYQlNiN3VWRURKQ3hWWnA2TmRBT3FUQ0JNTnRjM2pXUDNFaXFOeWRnTDlrVGU0SVp6Z1FiRzV2cFh6QmgyZ0U2cnktVzFfMEhBYkZxenJ2TXFMQkdlTERoZXdmNDhyV3hqTE55VUV3TTcxODNyRGRnLUVXZlZ6bDhacmVpRWNtTHh6cEtERzA2dzEzTXVFNWlKVF9B?oc=5",
       "fonte": "Rádio Mundo Melhor 97,7FM e 93,5FM",
@@ -588,17 +577,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Colisão na BR-376 deixa frente de Volkswagen Polo destruída; ocorrência não teve vítimas - SOT",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWlRbnRGcFRORGVUbW4taXd0Zk5EWlhyR3RkT3l5QUhCYVFKSUNHS01rY1hvU0RSeVNHX24wYzNiTnVVLTJBakJPTWxlOTVmZW9ncFJtU3ZBeXpXMTAyZFZXZGpyWHRtR0lmb2piNExTRWVfY1RCdVV3MDF1cDJpVFNVN3dEUktadEp0UERuN2duaC03a213MWdKUG04MmxWdllnNVVkQzJ5Y0RnQXZXaXgzNXM1UnVDTklfUw?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-16T09:45:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -621,17 +599,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Criança morre após carreta dirigida pelo pai tombar na BR-153, no Oeste de SC - Jornal da Fronteira",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pR00zQnp5UU1FS2otVkpMT3ktSmQtRXdSVDEyZ096VEV5LU5YVnJ6XzdIMU9SMDYwU2VxY1ZvNktyY2ZIUG81NG5MSGgzY19aeUNXdlZQLWdST0dRVl8wS3BEVVcwX0dhQUJNNGFfaXM5QXFmM0E?oc=5",
-      "fonte": "Jornal da Fronteira",
-      "publicado_em": "2026-12-16T09:18:53-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -679,17 +646,6 @@
       ]
     },
     {
-      "titulo": "Vídeo: câmera de caminhão registra acidente que matou motorista de van na BR-153 - GMC Online",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejViOTFBZlhDQmNRWWNablpBVTAzUldUWDMwR0tKWTBfMHpLQ244QzEzOXNkQ01BS0c4ZkZsNFh1MXdVQ01vU1pTQzZBcmhJSFNlb3p1WGxncEFEX09rWXk4MHdIb1R3SmhvbmdraDVMQ0dWNWR0VWVLeTFzRUNVenc3d05YdDI1NzBKY2FhOTQ0cUpxRWNteFZuWUU2eHA5YXM2SXBSVU1WbjFzeHhTUmJYcXgzMVZPdUxUOEFR0gHDAUFVX3lxTFA3MGgwdDZfTG9ickdoTEM0YWM5VnlCVVU5eU00RDdMSFlVdDJrWC02OHBCdGRfazV0dVNLTUNLMVdMOGVaT2JFNGwxWmlQVzJ4RzRfRzNZRk05UFl4NVJ4cFdPNjQxVXF0R29xc1pxN3RjeTYxN0ZiY1VCRzBoclBLOFJlVXJSQ0hSOGt1c3BNMlpOd2o3S285MXRETW4zZzZSZTlPRm9UM3pFeWRVSUd3SG1CTU5JbmVULU9oT2UxYTRaRQ?oc=5",
-      "fonte": "GMC Online",
-      "publicado_em": "2026-12-16T08:31:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Motociclista morre após atingir traseira de carreta na Anhanguera, em Americana - O Liberal",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSGRodi1WS1JNV1YzcEFzYk0waVBPLXVtdWFYTVdjaTlwR1hRUy1CdzI0NmNuQmVDNzdWVEpLeFV4U0ZnZHZaN0VqTjRKeEdOZmJJbkkzSXlUTDdneFdWNG1iNkJSY3M5cFVTa1BCQm9HYnlSNEIydjNkeVdVZUlla2tnT2FVYnFtdjY4MmV1cHV1a19PQkFidTREcG5LZkxhcXB3OUg0MTZIeS1zRVJQOXBXRjhDYzVWOGFZ?oc=5",
       "fonte": "O Liberal",
@@ -709,6 +665,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Criança de nove anos morre após tombamento de carreta na BR-153, em Co... - Portal Tri Notícias",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWHp2SkhISVhYU3ZRQjlCOGZ0eFlSMkhtMElNa21ubmZ6MUFxc0ktclJEcUFLUDRGQ3NGYTdTTzM3ODRJV0piYTlpZG1JSXFsY1EwYnRxeWtlS1lILWI0dHhaTTdnMkZ3bHI0ZFhHZm5aMWVBakhXanRoV2JjQ29Qd0dCS1ZhdEVJOHZEWUpnVDFIam5waUs3YXNBQ1lLOGRyU3NyV3dSTDlSaGlNU0tmdXllSTBpQzhiSms4Mg?oc=5",
+      "fonte": "Portal Tri Notícias",
+      "publicado_em": "2026-12-16T07:43:21-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
