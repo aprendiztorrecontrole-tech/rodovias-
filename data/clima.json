@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T20:31:41.725070-03:00",
+  "atualizado_em": "2026-12-17T20:42:08.224135-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -182,6 +182,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "São Mateus do Sul",
+      "uf": "PR",
+      "temp": 20.6,
+      "sensacao": 22.6,
+      "umidade": 92,
+      "chuva_mm": 0.03,
+      "vento_kmh": 10.6,
+      "codigo": 51,
+      "condicao": "Chuvisco fraco",
+      "icone": "🌦️",
+      "max": 28.1,
+      "min": 18.1,
+      "prob_chuva": 78,
+      "chuva_prevista_mm": 1.3,
+      "vento_max": 13.1,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
       "cidade": "Porecatu",
       "uf": "PR",
       "temp": 24.9,
@@ -305,24 +323,6 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 6.7,
       "vento_max": 11.8,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Guararema",
-      "uf": "SP",
-      "temp": 19.4,
-      "sensacao": 20.9,
-      "umidade": 89,
-      "chuva_mm": 0.0,
-      "vento_kmh": 7.9,
-      "codigo": 2,
-      "condicao": "Parcialmente nublado",
-      "icone": "⛅",
-      "max": 24.1,
-      "min": 18.2,
-      "prob_chuva": 98,
-      "chuva_prevista_mm": 13.5,
-      "vento_max": 10.4,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
