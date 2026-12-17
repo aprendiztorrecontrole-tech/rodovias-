@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-16T22:01:39.874472-03:00",
+  "atualizado_em": "2026-12-16T22:03:37.779541-03:00",
   "estatisticas": {
-    "critico": 21,
-    "alto": 13,
-    "medio": 8,
-    "baixo": 25
+    "critico": 17,
+    "alto": 16,
+    "medio": 9,
+    "baixo": 24
   },
   "itens": [
     {
@@ -16,6 +16,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Câmera flagra momento em que veículo tomba na BR-277 após falha mecânica em Cascavel - CGN",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObGg3TkhodGpsazRZdkIyclBjcmFaVk1YQmtrYk42eExwa2huLWZSTllyLWxlcVVBVGZKdVptRHVtbF9wUDlLR0VzdDJBM2NhSVhlalZCalh0Ymxld0NxS1kxaVFtZmRqTFRUMk1qQ3V4MkU1MzFhWTB1WHBObGRUT0Vla3ZvcTRiX1dlOWpzajJsMmlVNXhVNG5kMWhBVmVQNks5NDR1TW1TTy1sQW5NMkdIaHNNWS1qcExr?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-16T19:34:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -38,6 +49,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Motociclista sofre fratura na perna após colisão com carro na marginal da BR-369, em Cascavel - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZFNVRHNEbEZTS0FLM0NiZHhLMDhCS0RweFdJc1RKN3R4RHJNdEtnOEM2bDVfaktuSkhRVThYNDFDdmpSRzlhNmNDUEpVZ0I0dE5aQ0x2UFFmYWVzQ1Z1NTNhVHMxTG5wZGhRaVFTZU8zNHFWMHFULThQWFI1M3FXNXg0Zk9NZXFIQ2FDTXcwcFl1WC1OdDFJT1FjckJJcDNqUkh5bmtraXNkdmthQ3gwSzJVTEVvWmJRVXFyaHZ3dWc?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-16T18:54:10-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -148,17 +170,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carreta carregada de eucalipto pega fogo e interdita BR 101 em São Mateus - A Gazeta",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
-      "fonte": "A Gazeta",
-      "publicado_em": "2026-12-16T16:56:46-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -294,17 +305,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre carro e carreta deixa quatro mortos, incluindo duas crianças, na BR-153 no Tocantins - Araguaína Notícias",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWF92R3ltSldENEhYVmZDb3RrQ3dXOVJrNGFtTTJ2cmhkUl9Vejg4N0gwZF9acTl2Z09HR2l4U1hzbjJlbXZRdGp0d2VXN3Fpc2lnVWxPc3NHZ1J3TVIxaTJueXlRSk93aXdWLUljdXlnSTItX0VqTnRrUWVTMmtMZlRFV1dkT2t4NXY4TnlJaS02SkJiajBzY1JUSHlrSlVBeG1SMF9aNnEwczI4dFQ4LWtzR1k4YlpmaFl5MVpUMTFEenp0NFhoU181SkhIb2JIYjd5Wm45NFlHUFRa?oc=5",
-      "fonte": "Araguaína Notícias",
-      "publicado_em": "2026-12-16T15:06:50-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "BR-381 volta a ter duas pistas em trecho de MG após obras de contenção. Veja onde - O Tempo",
       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdlVlNWUxZ0o4ZjlmT0U5SlRTd2p0dmpHMjFrbkVsUEJZeFl6aXctZHBsZ1ZhRDhBOUYyVDZtakV4eXR6bzVGWl9TZVdRTnduUXRjS1RzdEtsMlFzMU1MekFlWUpiSnFZQlE4WnBFWm9vMG9fLUpJZzgwR3c1VXJkZ0taTFJ3bTNUNXI5RXFkNFRNeFc2bDRyYlhQbEItbzZsT3dGdVEtaWtlUTl5SDVoV0owUlZtWjhBR05BSXdkQmdSNEg3UFpnSk90US0xc2I3TVViNWFRelAzVlVtVzlWQ2RVRnFXc2hnTmZXRWFxN2JFR0hodkxnRGNWNnZOVU41cDZsUjZFWnUtSWs?oc=5",
       "fonte": "O Tempo",
@@ -324,6 +324,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Rodovia Presidente Dutra tem pontos de tráfego intenso e obras nesta quarta (16) - Costa Norte",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVWd4SE94Q2RGck0wbUhNTGJJZThQQ3NOeDJXUGlSR29zdGljdkktcEZ6MzJ5S0xLYnR3OUs5RU5rQVJqbnFTR04xSzBpNUM4SC1XSHZCb0t2V3ptSUdndTFyWW9vMWNuaU42QW9aRjNlU1dBRlJaSFJpSU55UHVTMFBMUE5kZUtZWklkbU52Snl0TjhQV2lqTnVnOFB2VjR1dXN5WkhZRlF0MTlPclZ0cDhoZkVjNFBDVDU2UHN1eEp6SXljeGVLdm1nc9IB0AFBVV95cUxPT0JsdDFQMk9uQ3hnUmJwWHdPMzg3SmM2N0ctZDh2QjFBeTh4dHRXSms4UlVSSFh2VFhxcXhSLVVkQXY2bFQ3UHYtUTdsYW5pV0lRVnlfaDlRRmJlNmNpeXYwUVJxODBpNW92a2hEaWU3YlYyZXRxUk1sb0dLWDI0RWpjQ01RbGI5S21VSEthMXRYWUluS0ZhUDVkSlEwTml0N21JQU5NQjlTQTlmYTVhQV84MDJYTnRSdU5GNlVEUXRveGF6aFowQThhZnJBdF94?oc=5",
+      "fonte": "Costa Norte",
+      "publicado_em": "2026-12-16T13:43:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -412,17 +423,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Adolescente de 15 anos morre em grave acidente entre carro e carreta na BR-381, em São Gonçalo do Rio Abaixo - DeFato Online",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSUNHOUtGQVZ1UWxoTTl4TmZEb0liVk9CYnEzYWNVdFhSS2xZTUJKSWZOUzdMV2xOQXlpX2hJZnlsRG1tckd4Y2ZudDNQS3FkbmFWUHlaenhWRjNhSldVd1FvZlM0TE9KY0NUVlE3WG1oTjBsbW9KbldTcDJodHlOX1draVhYOGRueWpQeXM2c3RCUTVERWxibUlaRVZDQ09rZW42amt2WU43T1pLNFBPQnB5Mm5CUEhkN1dRSkdFX1hnSmlPdUxXNktmN3ItYW9fOUE?oc=5",
-      "fonte": "DeFato Online",
-      "publicado_em": "2026-12-16T12:09:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -558,6 +558,17 @@
       ]
     },
     {
+      "titulo": "Colisão na BR-376 deixa frente de Volkswagen Polo destruída; ocorrência não teve vítimas - SOT",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWlRbnRGcFRORGVUbW4taXd0Zk5EWlhyR3RkT3l5QUhCYVFKSUNHS01rY1hvU0RSeVNHX24wYzNiTnVVLTJBakJPTWxlOTVmZW9ncFJtU3ZBeXpXMTAyZFZXZGpyWHRtR0lmb2piNExTRWVfY1RCdVV3MDF1cDJpVFNVN3dEUktadEp0UERuN2duaC03a213MWdKUG04MmxWdllnNVVkQzJ5Y0RnQXZXaXgzNXM1UnVDTklfUw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-16T09:45:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Acidente entre dois caminhões e uma van deixa um morto na BR-153; assista - Paiquerê",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVhzN0VPcUVoeC1KYlBKRmNrZWZuc2ZTSWg2aWlwTU1pWEJ3OWVRV3V6MDdkR3BzMUNJYVBXYXRDQzFNc25WZkN1d1FuRHJnR1hfalNaa20xRE12WDhzWW5lNVdfMlNuNFdZbkNsd2RTb1hWdkY5X1JCWk52QVlMTmhQMEtoQ3hiWGxmdUN5aFhycXNCODZFcTBDMUtFYVkwX05PSG5hQTRvWlZyclRSdE1R?oc=5",
       "fonte": "Paiquerê",
@@ -635,6 +646,17 @@
       ]
     },
     {
+      "titulo": "Vídeo: câmera de caminhão registra acidente que matou motorista de van na BR-153 - GMC Online",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejViOTFBZlhDQmNRWWNablpBVTAzUldUWDMwR0tKWTBfMHpLQ244QzEzOXNkQ01BS0c4ZkZsNFh1MXdVQ01vU1pTQzZBcmhJSFNlb3p1WGxncEFEX09rWXk4MHdIb1R3SmhvbmdraDVMQ0dWNWR0VWVLeTFzRUNVenc3d05YdDI1NzBKY2FhOTQ0cUpxRWNteFZuWUU2eHA5YXM2SXBSVU1WbjFzeHhTUmJYcXgzMVZPdUxUOEFR0gHDAUFVX3lxTFA3MGgwdDZfTG9ickdoTEM0YWM5VnlCVVU5eU00RDdMSFlVdDJrWC02OHBCdGRfazV0dVNLTUNLMVdMOGVaT2JFNGwxWmlQVzJ4RzRfRzNZRk05UFl4NVJ4cFdPNjQxVXF0R29xc1pxN3RjeTYxN0ZiY1VCRzBoclBLOFJlVXJSQ0hSOGt1c3BNMlpOd2o3S285MXRETW4zZzZSZTlPRm9UM3pFeWRVSUd3SG1CTU5JbmVULU9oT2UxYTRaRQ?oc=5",
+      "fonte": "GMC Online",
+      "publicado_em": "2026-12-16T08:31:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Motociclista morre após atingir traseira de carreta na Anhanguera, em Americana - O Liberal",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSGRodi1WS1JNV1YzcEFzYk0waVBPLXVtdWFYTVdjaTlwR1hRUy1CdzI0NmNuQmVDNzdWVEpLeFV4U0ZnZHZaN0VqTjRKeEdOZmJJbkkzSXlUTDdneFdWNG1iNkJSY3M5cFVTa1BCQm9HYnlSNEIydjNkeVdVZUlla2tnT2FVYnFtdjY4MmV1cHV1a19PQkFidTREcG5LZkxhcXB3OUg0MTZIeS1zRVJQOXBXRjhDYzVWOGFZ?oc=5",
       "fonte": "O Liberal",
@@ -657,17 +679,6 @@
       ]
     },
     {
-      "titulo": "Criança de nove anos morre após tombamento de carreta na BR-153, em Co... - Portal Tri Notícias",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWHp2SkhISVhYU3ZRQjlCOGZ0eFlSMkhtMElNa21ubmZ6MUFxc0ktclJEcUFLUDRGQ3NGYTdTTzM3ODRJV0piYTlpZG1JSXFsY1EwYnRxeWtlS1lILWI0dHhaTTdnMkZ3bHI0ZFhHZm5aMWVBakhXanRoV2JjQ29Qd0dCS1ZhdEVJOHZEWUpnVDFIam5waUs3YXNBQ1lLOGRyU3NyV3dSTDlSaGlNU0tmdXllSTBpQzhiSms4Mg?oc=5",
-      "fonte": "Portal Tri Notícias",
-      "publicado_em": "2026-12-16T07:43:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Idoso fica gravemente ferido após ser atropelado em Nova Bandeirantes - Notícia Exata",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLWNNaE1MUnBjUlhMeE05bG5YLUtGYjFOWWJJQ2UtYjZDV28tU29lbnh2ajNJNGJoODdIdFZiWVJnZC1yckl4VVVEV0s3R1RXRUVIVnNqYXJIOXBac3h0cDhXSmpXNXZrcjZudFZPRHRXbEdhX0VpQlFidDRwalhGcjlRZ0k0Zy1EellRaTY5S1RlRmVTaGs0YVNNWkFxNnU5V3JxM2puVDB1Zw?oc=5",
       "fonte": "Notícia Exata",
@@ -676,39 +687,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Motorista de 59 anos morre após ser ejetado de caminhão na BR-116, em Campina Grande do Sul - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcHRmUmtLcjRYeXRXRjIzWHh0RzVKS1JQbzY0eTlDWENhS01JeDZTcTZJME9FN05Id1RWd3E1Nk9TZ3N4THpfQjc3X3FrQTV2cHJjVGRNNGlmQ2UyT0s4RjFrMl9oLUxVdTFqZ2xGdk1LaS1sNktIZ1FiaVVlekNjZmY0UE5qcktRcnNKR21nVEZlQnhZUjVfRXF6WDJicnRCUlQ3SjZMNGdlRE9nREg5eWJiNlZOQloxZDBpV1pmYUNmS1BW0gHKAUFVX3lxTE5SM0FtNEpPZ0FUVmpBY0hHT2Q4ejNCZ25xdjJqNmV2Mk9WX1JEb2pxWGxmVm9VWDJ1VUtxR253SUxhUnpKYWZSemtDTUt2cjY1TWJ4eVIzSGhSRUVaWFN0VEtnOWlXeFU0My1LQi0tcmFOM2ZZNmFrZGg5TFBvZ2I3eHl3c09KYUI1N1B2YUhmV1FnRms4azJneExDOFdmMUhoRjhWOVAtV2oyMHdfaW05MF9jck90dndxelJsVGk1ekE0TzlSUGFOWEE?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-16T07:13:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Morador de São José dos Pinhais morre em grave acidente na BR-277, no Litoral - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYV92NGpxSUVCazA1UC1NM2Q3OGhmOWtFX3gtWWJuTzl6SnVJSTZodmdaelVLOE9MZld2XzB2NnlWeVEwV2xYdk83R3V0Uy03Q1VCX2p3YXFzTHhXaWlrLTB5TFJtN1dic1lXNVNhSmtvYnNLZG1xbWVoRGdWSnh2dUhtaHc3dC1NSFhUOFkzTEk3Mk1Vc0RYVjFIam42ZU9wcEtaRHZ4alFlQzQ4QUU0SmhWNUZBN0RhX3fSAboBQVVfeXFMTWFfdjRqcUlFQmswNVAtTTNkNzhoZjlrRV94LVlibk85ekp1SUk2aHZnWnpVSzhPTGZXdl8wdjZ5VnlRMFdsWHZPN0d1dFMtN0NVQl9qd2Fxc0x4V2lpay0weUxSbTdXYnNZVzVTYUprb2JzS2RtcW1laERnVkp4dnVIbWh3N3QtTUhYVDhZM0xJNzJNVXNEWFYxSGpuNmVPcHBLWkR2eGpRZUM0OEFFNEpoVjVGQTdEYV93?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-16T06:40:52-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "BR-381: carreta bate em carro, fere três e mata adolescente em MG - Estado de Minas",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGhpcTFRdEswZm12YUhTM1JvTDYzc29TUHVLY3A5WjBEbFl5LTZQVVZWc3d3Z25tZHFPREdhczVOZjVzbEFVYkJFUnd5ellDUktDMzctemYyeWZxZlA0MmN4LVloaTlKMGF6cGhscnpIM2huYkFfbEFuY2s1NDlIRElKNDAxdldvQVktTUE5R19nMF9NYTBkZ0cxUWZPUGdBc2RHM19jUk5RODFjNW1mdl9qb9IBuAFBVV95cUxPd2FYUVdOTW1NMXJIZ3pJOWJndU9mcFdoM2tRRWtMQTdJZ2E2T243RzR6QTNIN1lPWUZMZ21HSjlEalBDMlNPRFg3YkxBTlAteVQ0dXBVSmhKclBia3I1eFpXR181X1JqWGJiczhOMWtVUjdndXRWeHRvVHlHUV8zM0EtODB2dzlTODBEXzZiUkV2MmlJMVk3MTlyOVgtak1EdWJWMU9lbzk3R19XdUdQZ3YySDdMUkho?oc=5",
-      "fonte": "Estado de Minas",
-      "publicado_em": "2026-12-16T06:27:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -742,6 +720,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Adolescente morre após carro de Secretaria de Saúde de cidade mineira colidir com carreta na BR-381 - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNejgxWGdLek4zOTJZSkdnN1Y3SGJqOVFCSW5oLS1BVmxOWGs1emJVNGlJNlhoQ2YxNGVNV09pd0psV2RhOElIZHk2TkZJZGl5VmdUUEozU2NJRUZKb0ZxWGdLS3BPaVRUYk1ZZE13UTRzdDdRVkFFcUhpRHRfXzdVbjNjR19Ta2V3SGIza2ZxdzkxbElBZGhOWlplRURfcFlkdDNMQVhqN2xPalM5RS05RVA5dUl3ZmpwTXNaMW9Qd1dXMHJIWkUzWWtSUnJxd29kMkhGd2dOX1FzdThw?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-15T22:35:50-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     }
   ]
