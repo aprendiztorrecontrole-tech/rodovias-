@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-17T09:37:11.471640-03:00",
+  "atualizado_em": "2026-12-17T09:40:33.961981-03:00",
   "estatisticas": {
     "critico": 21,
-    "alto": 24,
-    "medio": 5,
-    "baixo": 27
+    "alto": 23,
+    "medio": 4,
+    "baixo": 29
   },
   "itens": [
+    {
+      "titulo": "Engavetamento deixa um morto e cinco feridos, interdita Anhanguera e provoca 15 km de congestionamento na Grande SP - Comando Notícia",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaDV4cnlhdWV2bC1xWWliOTdzeGNVaEliZjA1U2F3UmFPUjY3ZER2QVktMGg2ZXkwRk8yUXZZQWJyNURqUWszVVBUa0pUcWhzLXhHSXowd2g2QkV0YU1oaThtZGgzbHlfeEVrVDh4dFVuWVBPUEFod2dRNDhhTXI5NktJRVk0TGYxYzZrZ3k3dnR3QmJfXzVPOVRHeVFqYXEzb1pva2hZUE9RSk5RbGlDRTJ0YURQVGxPajMzVW9xd0c4MTU5R2JoMHBPQ3dpV2xlQlgyS0FER1BDT3g4YkE?oc=5",
+      "fonte": "Comando Notícia",
+      "publicado_em": "2026-12-17T09:36:15-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
+      "titulo": "VÍDEO: batida entre carreta e carro interdita a BR-381 no Sul de Minas - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdXN5TDM0WldUSDVPVjZnUm5xZ2lka2U1bnVnNWZQS1pSNUN5ZFBaZDAxQmRWWDZKRnZxUUVlWjhiNTFOemdjUUkwM09HcWZLbm1BRFBSYkk4enl6NVV3NXdHc2FxekJmcUtSYmM0VHJHQ2FvZThYZDl1OHVZcGVhSDNJSkJuWUd0bjhTQWtfLWZvbE01ZnAzeF9LSWFJQ1dmb1FueWJVY1NMQzFrZG1aUS1OaXI?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-17T09:32:34-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Última foto de casal morto na BR-277 mostra momentos antes da tragédia - Band",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVE4YjZBQnY0RkxkMWJETk83d1NnQjRsR0VlRkF3V2tLTTVQSVV0Q2ZQQVJnTjZCTG12OWh4UGdzVW0wM05xbzhQazVHWnozVmV0VjJaTG5WelhjbUF1ckZXUFlkMU5xaFBHNGQ3QTFld1liRlQ1aFpTQXdHbXNGcVpVSmpMVnNSUmY2R0VTRHpEUDFMYW00QW1IRE90OFZNenYxWWQ2WXVZZw?oc=5",
@@ -130,6 +152,17 @@
       ]
     },
     {
+      "titulo": "BPRv realiza grande apreensão de medicamentos na BR-277 em Santa Tereza do Oeste - Coluna do Meio",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRi0xY1ZHc21ucHlyZmthMmdzLWl4by1Icnc1Rm1ORGZlQUVILW55T3FFdFBEbFEtVWZKeTNzbmV6cnFyWEk4Q0xSOWZCUHVzZDc3ZjFXV2wwQXZfZlZmalk3dnVQNWM4SmUzcmZVX1gzaC1ISWItM2IxVEt0LWl3SXNPZDNKazlnRHJDVVZJM3lIM3BTbmlReWxTYU53bkVDS05WdE5MSTlJNjMxR2hUbHktQWRZaHJWMzdSTA?oc=5",
+      "fonte": "Coluna do Meio",
+      "publicado_em": "2026-12-17T08:23:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Acidente com caminhões deixa um morto e bloqueia rodovia Anhanguera, em SP - UOL Notícias",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNWJGVHJxUU9IRFpvMGdSeWFYdGh4NVEwTkRIb05TdVc2LUpUTHd4ZDF0Uy10VGhRV3Zya0NwazVfNG9adjRCRElWTXRDTF9UUGdnS0daaGxBOHp3dVZQMFZDS2xNcVN3VXVZVUdIeTFjMy1aV3dTUnl2enFOWFNmQkV5NzBldk9QM0NjclZQeGstUmswTFViWQ?oc=5",
       "fonte": "UOL Notícias",
@@ -185,17 +218,6 @@
       ]
     },
     {
-      "titulo": "LONDRINA –Dois homens fogem após capotamento e abandonam passageiras feridas na BR-369 - blog do berimbau",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOThYVlhqRER6bDl0TGpBRjVDV2JhdG4zbU1neU9aQWFnVDc3MG5BQ1RtSHliWTFmZHkzMzkyMVM1VHVlQkdxOTVVS3RKRHhoZWRudzdMTlFkN0lyMjIyVUo5Q0ZRVUtFdDRmYmZ6TlJjeml6WG8zT2dxSGM4WGljeVU5dUZlM2VTNnd5TldLQUhSSjktcHR3cU4wc3o5YXpsajhiZ09vMl9ZYjJOdEUwV2FHbw?oc=5",
-      "fonte": "blog do berimbau",
-      "publicado_em": "2026-12-17T07:46:45-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "Homens fogem e abandonam jovens de 15 e 18 anos feridas após capotamento na BR-369, no Paraná - Portal Nosso Dia",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2g5N3Rib1lJS25tRDdnbzQzbDBCQlpwbHhWd3VNNzYzc1pVM3VfMjRBRDRDelZnUFFtZWlBSVNOeTVCbW1abnlOM0FGbE9GOEZGM3N5eUF1c3Y4M25QV1BJU08waVlMNXBwSGtlakswOXRmRVp2c21HOEJLME1zX1M1ZTNkenNZWk5JT3lQaTRQQkdwemFiQkJVVl9jNzBMelhKUTBxSEtWeGhGVGI2X1VvMm0tU1Az?oc=5",
       "fonte": "Portal Nosso Dia",
@@ -204,17 +226,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Acidente entre van e carreta com combustível interdita BR-116 em MG - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0hIV3Q1TEpYRUxFVHI5aE8xMzczNnZ0amRVSmZZT1dzc3JRM1hWRmFwR2RHMDF4WDh0QnlIdjhUQUdrbHctWEJvVUdndzBfc0tVWEktYVQ2YkJ4QXRMcEdxdnZGUk1ER2tKTjJqMG05UHRja1haYVZpYUE4NkRkdU5VcFlTUVdBdkFaYTNfRERTR0ZIWjUwczZlWDdkaTU0bVRXeGFlUGcxYU1DdHUtNHNpckg?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-17T07:30:34-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -633,17 +644,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-411"
-      ]
-    },
-    {
-      "titulo": "BR-381 volta a ter duas pistas em trecho de MG após obras de contenção. Veja onde - O Tempo",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdlVlNWUxZ0o4ZjlmT0U5SlRTd2p0dmpHMjFrbkVsUEJZeFl6aXctZHBsZ1ZhRDhBOUYyVDZtakV4eXR6bzVGWl9TZVdRTnduUXRjS1RzdEtsMlFzMU1MekFlWUpiSnFZQlE4WnBFWm9vMG9fLUpJZzgwR3c1VXJkZ0taTFJ3bTNUNXI5RXFkNFRNeFc2bDRyYlhQbEItbzZsT3dGdVEtaWtlUTl5SDVoV0owUlZtWjhBR05BSXdkQmdSNEg3UFpnSk90US0xc2I3TVViNWFRelAzVlVtVzlWQ2RVRnFXc2hnTmZXRWFxN2JFR0hodkxnRGNWNnZOVU41cDZsUjZFWnUtSWs?oc=5",
-      "fonte": "O Tempo",
-      "publicado_em": "2026-12-16T15:03:48-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
