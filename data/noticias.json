@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T02:02:21.180932-03:00",
+  "atualizado_em": "2026-12-17T02:29:58.353908-03:00",
   "estatisticas": {
     "critico": 21,
     "alto": 15,
-    "medio": 7,
-    "baixo": 25
+    "medio": 8,
+    "baixo": 23
   },
   "itens": [
     {
@@ -118,17 +118,6 @@
       ]
     },
     {
-      "titulo": "Motociclista perde o controle e cai na BR-116, em Caxias do Sul - Leouve",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNXU2RUhkZWstOWxWTzhKM3NCeFUyYy1mMHRTMHV5TzF0d0xYMlBDOVJZTDZUc2RVb01mbFNqWVZhZGVWaUx2TDlsbmdSa0djZktKUHJyZkZkQ2FDdDVzOWp6YlJ1MVhKS0M3aFdLdERvcXA2QU53S2dfU3llTlF6dl9uVF9ndXA4Z1d2UUc3ZXJrU3hYbFBqZnZtWDJxWE1HOGROMV85WHhZMzQ?oc=5",
-      "fonte": "Leouve",
-      "publicado_em": "2026-12-16T17:33:59-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Motiva realiza ação na Fernão Dias para alertar motoristas sobre os riscos do excesso de velocidade - Jornal Estância de Atibaia",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSmhSbFBPSTlLSFE3Ymw3LVFLMXVRbVdENFN1d2lsMHk3NW9Rdjh6b3JIa1U1b214OEQ3Z3RlT0x3aVZSZXRDMUtPNWxGaGs3UkU3QzRILTFGOEZTTmk2bEdvS3huUUVHeTlSZWlLd3hlYU44Y0JNeHBPbi1uQnBzZjFKQ0hsU254YUVrLUY4T2dfWXFXeWxkd3JNZmpNNDd2UGpOcm44SmwyRlQ3SkNfQXR2NlU1VTN6MGpBOUJRSXhGRWxnWFZKb1pVenhxQkhIX0JEVzVn?oc=5",
       "fonte": "Jornal Estância de Atibaia",
@@ -137,6 +126,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Tarde de obras e engarrafamento na BR-116 em São Leopoldo - abc+",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdEMtMUxlVl9fVW1QSkJyWnVxX2FKdnQyVjcyeVd1b1BSOVdhRnZSQjBlUExicXM1dTJiSjRNZHYxR3JDMkNKUkhDdm5va0pRSmpxSlB6azVxbUJBUmg0ZE5OUzVEckZaTjFWb2FDUXJSVl9YUVZMdHFaWkxtanpKd1g1R0d4dXg0azFHQ2JrdHJVelZLdlduaDZ2OTRTREk?oc=5",
+      "fonte": "abc+",
+      "publicado_em": "2026-12-16T17:33:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -316,6 +316,17 @@
       ]
     },
     {
+      "titulo": "Acidente entre carro e carreta deixa quatro mortos, incluindo duas crianças, na BR-153 no Tocantins - Araguaína Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWF92R3ltSldENEhYVmZDb3RrQ3dXOVJrNGFtTTJ2cmhkUl9Vejg4N0gwZF9acTl2Z09HR2l4U1hzbjJlbXZRdGp0d2VXN3Fpc2lnVWxPc3NHZ1J3TVIxaTJueXlRSk93aXdWLUljdXlnSTItX0VqTnRrUWVTMmtMZlRFV1dkT2t4NXY4TnlJaS02SkJiajBzY1JUSHlrSlVBeG1SMF9aNnEwczI4dFQ4LWtzR1k4YlpmaFl5MVpUMTFEenp0NFhoU181SkhIb2JIYjd5Wm45NFlHUFRa?oc=5",
+      "fonte": "Araguaína Notícias",
+      "publicado_em": "2026-12-16T15:06:50-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "BR-381 volta a ter duas pistas em trecho de MG após obras de contenção. Veja onde - O Tempo",
       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdlVlNWUxZ0o4ZjlmT0U5SlRTd2p0dmpHMjFrbkVsUEJZeFl6aXctZHBsZ1ZhRDhBOUYyVDZtakV4eXR6bzVGWl9TZVdRTnduUXRjS1RzdEtsMlFzMU1MekFlWUpiSnFZQlE4WnBFWm9vMG9fLUpJZzgwR3c1VXJkZ0taTFJ3bTNUNXI5RXFkNFRNeFc2bDRyYlhQbEItbzZsT3dGdVEtaWtlUTl5SDVoV0owUlZtWjhBR05BSXdkQmdSNEg3UFpnSk90US0xc2I3TVViNWFRelAzVlVtVzlWQ2RVRnFXc2hnTmZXRWFxN2JFR0hodkxnRGNWNnZOVU41cDZsUjZFWnUtSWs?oc=5",
       "fonte": "O Tempo",
@@ -382,17 +393,6 @@
       ]
     },
     {
-      "titulo": "Caminhão apresenta pane dentro de túnel e bloqueia totalmente a BR-101 em SC - ClicRDC",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQTNKcHRpNVF1UDM2NnptMVdVRjBRaXF2US11dTBGekhER0dZQWZKeWpJMTkwelhrVUVYaG9sZ2VWTFJSWkg1WEw1Q1FjRWlidzNYVTlvdng1bmVuVndiZ3MyS1BxejFfS3czb3ZicXVtaXZaNXVSTEZGSXBERmtHUERReWNSNlE0STc4c0VQRUJBbWw2bllQc1lmTm5hSHRiRXRPR3k4aENqUEJ6ZWc?oc=5",
-      "fonte": "ClicRDC",
-      "publicado_em": "2026-12-16T12:48:54-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
       "titulo": "ANTT realiza auditoria na BR-381 em trecho entre Caeté e Valadares - drd.com.br",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM3BqWk9lSV91WWFERFV6YjFvbVh6N2Y0VTVSdkhpblNhdWpBNmJxaFB1OFkxMFVtR29JX3ZmSEF6V21LdVlYUWJhVTg1OWFpRUV5Z2EySlQ2NWZTZ2NGcFpHNHFCclZsYkZJYkNqdHdUY3NXM2tJeG5fQVExVnhOWGVpZ21GeUswSzVaN29zOA?oc=5",
       "fonte": "drd.com.br",
@@ -408,17 +408,6 @@
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUjI0ODJLM1NVLTVHRU5pZEhjTzkxemNUcGdnTUNhV2Q4c2ZNYmtTRy0xV0tILWt3LVBYSDZDSV9lcU9ndTdfMU9tUFRQWmlNTUpCR1hmZER5NkpqWjlrZ3hWS2JVYV9JSUJBRjFVNnpZQThVa0dld2VYVi04MmJPQUdVOGVVVGN4RC0wbHJ5VGNhMmpva3o2TjJibGY0eVpVaTFJNXlSbk1rSXFfZWdmTmNuMk5DU1NMemxxTHhiVmp2bmYwbTh3U1FIbw?oc=5",
       "fonte": "abc+",
       "publicado_em": "2026-12-16T12:32:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente: Engavetamento Envolvendo Três Veículos é Registrado na BR-116 em Leopoldina - Cerqueiras Online",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWnYwS2VyeVBLOUVWU3hydXFvSWY5dHdZcHZMX0pIeUUwTFVqcE9lZVBERWEyQmx1QmFxV0QtazY3SUdmaHhzUWlwSVdqY1IwaTFSbi1ZTnl3U1JTWi14Wk4yLURXWlMxanVLaG9iSnFkeDk5dkc2anNCSXZYUWs3ZlRrTGMzMVk4RXdRRGhaTkR2RDJTaF90MmpuOEJaNnd4d2VVVVR2RTluY1ZvRkV6Tl9fR0JvZDl4VTZGZnI5MllaeG5vNmtRUA?oc=5",
-      "fonte": "Cerqueiras Online",
-      "publicado_em": "2026-12-16T12:21:00-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -452,17 +441,6 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTHVnT3hvLVkxNGQ5NWNQekpyZ3IxbEZjZ3Ztc2hxeU1pWEdZaFBSWGRTN1ZhTGExaWdOcGVxYVktcGVsaFlOOWNWeW5OLXlPZ3VUYkFscDdDMHdpLURTekdjZzVGNHV2U1piYXdtQzNHOTFRTldBaFl2bUlwUGJFLVVRdlhiNEl0aU5nWW9MMzVJZUR3WUtYTzNLTmtTUEdWVzFudlRLVURKcERhUS1aQnU4UnZkdw?oc=5",
       "fonte": "União Metropolitana Curitiba",
       "publicado_em": "2026-12-16T12:02:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motorista morre ao ser ejetado de caminhão em acidente na BR-116 - Massa.com.br",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5OGN4bmhUMndkZXExbWJRWWVYVG81bDNDNlo2d3lyUFRBZFBJRTJEMUJYZkVnRDFKQ094YUNNTjZDbFFFZjdUX0dCS2RLLXdTeDZjTzU5S1UzUEViVHFWZXllREVOeXJsams5dzRyMkw?oc=5",
-      "fonte": "Massa.com.br",
-      "publicado_em": "2026-12-16T11:52:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -569,6 +547,28 @@
       ]
     },
     {
+      "titulo": "Vítima de acidente na BR-153, em Concórdia, é identificada - Éder Luiz",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFQwczFZZ2h4WjhpTF9EOTNoZ0d5SWNTNmNVOEo3MWhFelEzWDR5SmhtUWNiaTZDb1ctX1g1VWZ3OUVyY0lqLTFJci1kcFRWRHhqN0R1blJBSE5Ia2pfbE9BQW04b0J1S2VnSlFWTjBOaXRPYWlmUHdEZTdVenp5UmhOQ2RHQWM4V19DMGRGb3JIUFHSAZgBQVVfeXFMT2dHU2lscFdoLW0wQ3FXcUZ6aDZtZ0JSdW5yMFprQkYxaGpPWHZuNDN3elMwQVlYS1M4LVhDQTlsM1RTM0RzOGRZOWVFNjQ2YzVBZjdOSURSZlQ3MEVMc0l2QXdJamp1S3hNZjlSR2dxcGlYMmpUV1VxcS1vT3F6b0tBbk9Kd0x3U0tTNWVlOUl5bGhpUW1VNk0?oc=5",
+      "fonte": "Éder Luiz",
+      "publicado_em": "2026-12-16T09:58:20-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Saiba o que muda no trânsito com a liberação da nova Ponte do São Raimundo, na BR-116, em Valadares - Rádio Mundo Melhor 97,7FM e 93,5FM",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTTNUWEo1NkFHU0pDUUp5STJULXdMOFVUZjNqT1FYcGw5WnRwaEZEYTlpMHhCU0FYQlNiN3VWRURKQ3hWWnA2TmRBT3FUQ0JNTnRjM2pXUDNFaXFOeWRnTDlrVGU0SVp6Z1FiRzV2cFh6QmgyZ0U2cnktVzFfMEhBYkZxenJ2TXFMQkdlTERoZXdmNDhyV3hqTE55VUV3TTcxODNyRGRnLUVXZlZ6bDhacmVpRWNtTHh6cEtERzA2dzEzTXVFNWlKVF9B?oc=5",
+      "fonte": "Rádio Mundo Melhor 97,7FM e 93,5FM",
+      "publicado_em": "2026-12-16T09:57:01-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Colisão na BR-376 deixa frente de Volkswagen Polo destruída; ocorrência não teve vítimas - SOT",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWlRbnRGcFRORGVUbW4taXd0Zk5EWlhyR3RkT3l5QUhCYVFKSUNHS01rY1hvU0RSeVNHX24wYzNiTnVVLTJBakJPTWxlOTVmZW9ncFJtU3ZBeXpXMTAyZFZXZGpyWHRtR0lmb2piNExTRWVfY1RCdVV3MDF1cDJpVFNVN3dEUktadEp0UERuN2duaC03a213MWdKUG04MmxWdllnNVVkQzJ5Y0RnQXZXaXgzNXM1UnVDTklfUw?oc=5",
       "fonte": "SOT",
@@ -632,17 +632,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Grave acidente provocado por motorista que fugiu do local deixa uma pessoa ferida na BR-116 - abc+",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQamNEMDBNQjhFUGdGT3BZVDJCY1FDQlpGYzg4Tm1tQzJQcDQ2T3N3WjV4bk5QWXdRLW5aZXdkamRSRGtjNnk3MFloTDJXWF94YUFDcWFrZWliM3hocE1kZk5ubVFSRWFuRkVvc05seHNlZ2ZfcmNoLU9kNEtXeFh2OHk1YkJfYVZLREFuTXE3a3pwQ2lFY1dibngwOWJwbUoza200aDVoTkx3YWFCTlFBdkZ3U2RaemFYN0hGUkxFa2MzZlpLN0l0R3ZCdzVKcUNuTk1JZTY3eVBHMzJ5aDBValEyM1k3eVBLNkxKZVBBd1cxaS1tU1RiVGx2akVXTzhhVFg5MHpIMA?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-16T09:07:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
