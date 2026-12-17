@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T16:59:04.965255-03:00",
+  "atualizado_em": "2026-12-17T16:59:39.305284-03:00",
   "estatisticas": {
-    "critico": 27,
-    "alto": 36,
+    "critico": 26,
+    "alto": 35,
     "medio": 3,
-    "baixo": 20
+    "baixo": 21
   },
   "itens": [
     {
@@ -223,6 +223,17 @@
       "publicado_em": "2026-12-17T13:09:58-03:00",
       "resumo": "",
       "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Carreta carregada de milho tomba e interdita totalmente a BR-277 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVzlIUDJiX1V6alZoc0xFemhncDJwTkJVLVQyQ0NRVTlISXJiRXdBcUZKaXFZbGt1Wk5POENFemZyRm9tV0lyQnBuRDl5RXdnSVBLZG14ZkhWRGEwTmhJRmlKVDBrRGpFelozOUtDMjFKRExrQmlSVEtsdTJuTVFKVmJranlobHZPYy13Tm96RVdCSUc4TWNXcFV0UV93Rm9DQzhOM1Q1OVhNeS1FOHM5TkxKMy16SlpHU1hBRDNTeXh1eWc4ZWgtcGo2Q0pNckdwOV93TTVR0gHkAUFVX3lxTE1iMVlERlpmcF9yOXctSllKbnp0ckZfY2U0Z1lHdHpJdEdZb05yVl9lamYwQ1lwZnhZczk1c1RSWE1UMWhGS3c0VW5qUXlVcUZMeTVNV2FieklKazg4SjFodUNYOHpTeEpDSVQyN0lUUlN3RDlVLUx2RkRZRks4N0EzemtQYnhLNFJZU1pXMDEtaG96SXRqWUdRdzM2NlhPRGFlcUIwLUtEUDk1QXktRThNN3RjejdscTJrZHRGSTNJU2FFbmNTejJfVkhiM0w5Q3V5b0ZaSGg3cFZKLUJrZjRHeGNCbg?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-17T13:06:37-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-277"
       ]
@@ -460,17 +471,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento deixa um morto e cinco feridos, interdita Anhanguera e provoca 15 km de congestionamento na Grande SP - Comando Notícia",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaDV4cnlhdWV2bC1xWWliOTdzeGNVaEliZjA1U2F3UmFPUjY3ZER2QVktMGg2ZXkwRk8yUXZZQWJyNURqUWszVVBUa0pUcWhzLXhHSXowd2g2QkV0YU1oaThtZGgzbHlfeEVrVDh4dFVuWVBPUEFod2dRNDhhTXI5NktJRVk0TGYxYzZrZ3k3dnR3QmJfXzVPOVRHeVFqYXEzb1pva2hZUE9RSk5RbGlDRTJ0YURQVGxPajMzVW9xd0c4MTU5R2JoMHBPQ3dpV2xlQlgyS0FER1BDT3g4YkE?oc=5",
-      "fonte": "Comando Notícia",
-      "publicado_em": "2026-12-17T09:36:15-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
       "titulo": "VÍDEO: batida entre carreta e carro interdita a BR-381 no Sul de Minas - O Tempo",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdXN5TDM0WldUSDVPVjZnUm5xZ2lka2U1bnVnNWZQS1pSNUN5ZFBaZDAxQmRWWDZKRnZxUUVlWjhiNTFOemdjUUkwM09HcWZLbm1BRFBSYkk4enl6NVV3NXdHc2FxekJmcUtSYmM0VHJHQ2FvZThYZDl1OHVZcGVhSDNJSkJuWUd0bjhTQWtfLWZvbE01ZnAzeF9LSWFJQ1dmb1FueWJVY1NMQzFrZG1aUS1OaXI?oc=5",
       "fonte": "O Tempo",
@@ -623,6 +623,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "BPRv realiza grande apreensão de medicamentos na BR-277 em Santa Tereza do Oeste - Coluna do Meio",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRi0xY1ZHc21ucHlyZmthMmdzLWl4by1Icnc1Rm1ORGZlQUVILW55T3FFdFBEbFEtVWZKeTNzbmV6cnFyWEk4Q0xSOWZCUHVzZDc3ZjFXV2wwQXZfZlZmalk3dnVQNWM4SmUzcmZVX1gzaC1ISWItM2IxVEt0LWl3SXNPZDNKazlnRHJDVVZJM3lIM3BTbmlReWxTYU53bkVDS05WdE5MSTlJNjMxR2hUbHktQWRZaHJWMzdSTA?oc=5",
+      "fonte": "Coluna do Meio",
+      "publicado_em": "2026-12-17T08:23:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -813,17 +824,6 @@
       ]
     },
     {
-      "titulo": "Caminhão com 42 bois tomba na BR-376 em Ortigueira e motorista fica ferido - Tem Londrina",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ2tEOVpGMTFlMkR6VzNpdWJUczlJU20wR05SQkF6Z2Q2Vm0teWJKc21JSEMza2g0bkRWZWRwT09zOC1mNG1nWFBfazduTVJOVmdqY3pwelVLaVpvYmxwYVNRVE5qSmxTUlZjSnpKSGlwOGl0NGhra0VyMEk5OHFnV0NvNjk1cksyeWx1X01pX0ExOVp3ZEFWTE9CbUZXMTk4eHBIaVdhcXRXNWgxYkFHSzV3?oc=5",
-      "fonte": "Tem Londrina",
-      "publicado_em": "2026-12-16T21:30:31-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-153 mata duas mulheres e duas crianças no Tocantins - Daqui",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWl3VnNvX1JyYU9fR1ZIbHFnT1kxaXlLd3ZmV05DLXlnTGJsOUNhWWgyRGhzZEViX0tCYUl4ZDU0VmFxVDktZnV1YTMzYzhidDF0UEZDSEc4VUk5RU11NTNEbmFkcmw3QTVLQUhrZURDUFVQZ2FUdmVfMF9DTXdfajVhUmJ6VkVSN29VRXczWmRjVEhNaFdpNzBkaDJ2Q2U2NmhoU0gyakZwVU1fV3I2R1J3?oc=5",
       "fonte": "Daqui",
@@ -942,17 +942,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Vídeo mostra acidente entre van e dois caminhões na BR-153. Confira as imagens - Acre Agora - Acre Agora",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ3o0b3VNbFpRM0NWd0ZRQzFxYVJIVkxiZlZKeGhFTlMtRVJvU2RiMVRsX1dKYWgzZmZCU1RmalA0bTZmMVllVG9GZy1QV0ZxZlU4V2JCVGE1cnZ2X2lNWHo5aEhxWENYNzJfSDYtTUNzNlRaaWZaWThGUWF1WTdMTGQyWnJIcnhCZ1E5OFRiVG42ZzUxc3J0WndvYXNrdktKX3d5T3B2ekFNR0Y2bkVNStIBuAFBVV95cUxNU2RhWGtYeDhPaUp1RVBhY3ZsSWEySVpNbXJCUW5ZUTF2cTNxM3F5MGtHaXVzVVg0U1M1Nlk3YnVlTkVRYXdkT1U0cVcwZDZFczBDNEdzQlcyWXp4RTBZQ2FlUjZtb3YtSVp4V1Nrd2tsSURnOEp1am9XTUhUMGozakZFekxjYkMxVm1uNzctdll2UHB5X2NLLXRfUk5YOFFHUUZheXlnTlZ6X2xMREg4TWc0cXd1ZzFD?oc=5",
-      "fonte": "Acre Agora",
-      "publicado_em": "2026-12-16T17:21:40-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
