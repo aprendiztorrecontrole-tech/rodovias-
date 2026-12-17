@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T08:56:20.630261-03:00",
+  "atualizado_em": "2026-12-17T09:05:07.952155-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 18,
-    "medio": 5,
-    "baixo": 25
+    "critico": 22,
+    "alto": 17,
+    "medio": 4,
+    "baixo": 26
   },
   "itens": [
     {
@@ -38,17 +38,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "BR-381: acidente entre carreta e carro deixa cinco feridos e interdita pista em MG - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT2pyTVZVenNSZU1wNERBTi1WVmlSWE9SY2dJTnV3MVNyb2poUHdSQ1N0SUM2Q3FzLTY0SmRnamFGNzI0M1ZtSV9oYVlGOXdmY2hDbngyWjE4aUhyMFRGQzhXRThIamhNMHhRUXFXTHJVSU1SR3pqT0lTTmR1Q0dqaDVscHBFd3MycFM3NWY5aV9YUElYSVRqc3NRaTdZOGZLQ3owNThic0VTeWpqY1hxTmtJdmR0UEpBeElFTjkzS0wzMWhYODlV?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-17T08:28:59-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -100,17 +89,6 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHRDVGpZNkZTYlRoQXk0UnRlNC00VEt3VVBMTXFFNVlzbWpNb2t5U2l1Qk05NXVyczNxSDA2NWxOQ29pOFY0VXRpUWVGWWViT2xWWXhuaVd5ZGlsV3ZObnItcm5seHBzWHYyTl9lQWZkc2VYNTA3V2d5VUwwc0xxV1JTOVpXbVpJUWdvbHFNS3NGblEw?oc=5",
       "fonte": "Canal 38",
       "publicado_em": "2026-12-17T07:54:22-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "LONDRINA –Dois homens fogem após capotamento e abandonam passageiras feridas na BR-369 - blog do berimbau",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOThYVlhqRER6bDl0TGpBRjVDV2JhdG4zbU1neU9aQWFnVDc3MG5BQ1RtSHliWTFmZHkzMzkyMVM1VHVlQkdxOTVVS3RKRHhoZWRudzdMTlFkN0lyMjIyVUo5Q0ZRVUtFdDRmYmZ6TlJjeml6WG8zT2dxSGM4WGljeVU5dUZlM2VTNnd5TldLQUhSSjktcHR3cU4wc3o5YXpsajhiZ09vMl9ZYjJOdEUwV2FHbw?oc=5",
-      "fonte": "blog do berimbau",
-      "publicado_em": "2026-12-17T07:46:45-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -203,6 +181,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-16T22:55:46-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -316,17 +305,6 @@
       ]
     },
     {
-      "titulo": "Motiva realiza ação na Fernão Dias para alertar motoristas sobre os riscos do excesso de velocidade - Jornal Estância de Atibaia",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSmhSbFBPSTlLSFE3Ymw3LVFLMXVRbVdENFN1d2lsMHk3NW9Rdjh6b3JIa1U1b214OEQ3Z3RlT0x3aVZSZXRDMUtPNWxGaGs3UkU3QzRILTFGOEZTTmk2bEdvS3huUUVHeTlSZWlLd3hlYU44Y0JNeHBPbi1uQnBzZjFKQ0hsU254YUVrLUY4T2dfWXFXeWxkd3JNZmpNNDd2UGpOcm44SmwyRlQ3SkNfQXR2NlU1VTN6MGpBOUJRSXhGRWxnWFZKb1pVenhxQkhIX0JEVzVn?oc=5",
-      "fonte": "Jornal Estância de Atibaia",
-      "publicado_em": "2026-12-16T17:33:49-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Tarde de obras e engarrafamento na BR-116 em São Leopoldo - abc+",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdEMtMUxlVl9fVW1QSkJyWnVxX2FKdnQyVjcyeVd1b1BSOVdhRnZSQjBlUExicXM1dTJiSjRNZHYxR3JDMkNKUkhDdm5va0pRSmpxSlB6azVxbUJBUmg0ZE5OUzVEckZaTjFWb2FDUXJSVl9YUVZMdHFaWkxtanpKd1g1R0d4dXg0azFHQ2JrdHJVelZLdlduaDZ2OTRTREk?oc=5",
       "fonte": "abc+",
@@ -437,14 +415,14 @@
       ]
     },
     {
-      "titulo": "Fernão Dias terá obras e interdições entre Pouso Alegre e Cambuí até sexta-feira (18); veja outros trechos. - www.pousoalegre24horas.com.br",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT0hwNGtxYVBlNXZMTkJzdGhtV2pIdWRDdFdoVDE4NENwRl9TbFBlQzBPN0M0LThnWW1wd2tyRzFGZm8zWFdkbzA2cFJjUy16M0JING9YSDV5X09zc2pXX2FhcUVPcXo2a0ptVzZlbDNIUUVFSDNMVjJkSVNOX2FKRnRRaUtkV1ZsR2dmeTdWQnVxWVg2QWJ4Uld0aV91RWIwWG93ZmpvS010SE8zTEpXdThtRlZTbUcwNW1JX3lENl9qNzlpbFluTm8tN0xzaGF2WWg3Qkd0Tk1ZTGRsNnZnVG0yNA?oc=5",
-      "fonte": "www.pousoalegre24horas.com.br",
-      "publicado_em": "2026-12-16T16:42:00-03:00",
+      "titulo": "Caminhão carregado com tomates bate em barreira na Dutra e deixa três feridos em Cachoeira Paulista - MEON",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMHBNTVROWmpjSmpZUlJRa0dDb0w4d0Z1R1luUXI4cjBvNW9BdEx4Q0RPQTNmemc1WG1zUlpIRVpVbl81aXBYck0waFNaZUtRbEVBUzRqelNfM2VabTVFNWNyVkZveUpraXN1c0VkR1NpSm1lWGVhcTVwWHJQWVprb1JzaXR0Wll3dERBVDRaOWNCSGpscldoTlhpMkRiOFhFaGRlYThYdDR1VE9ZdElGdlRzZTdGcHduRkg4OXNKbzJfNGJCNC11bDhHVXhqYWd2cWVhVXpER1ZqWGZxeE95VkpzdDM2Q3lFLWtKSTJwZVZkeVRUbkpHY1VZbkhVNDFsTGloaGRXVGllUGdQTEhBY1NqU2tJOFE?oc=5",
+      "fonte": "MEON",
+      "publicado_em": "2026-12-16T16:38:09-03:00",
       "resumo": "",
-      "severidade": "medio",
+      "severidade": "baixo",
       "eixos": [
-        "BR-381"
+        "BR-116"
       ]
     },
     {
@@ -635,17 +613,6 @@
       ]
     },
     {
-      "titulo": "Adolescente de 15 anos morre em grave acidente entre carro e carreta na BR-381, em São Gonçalo do Rio Abaixo - DeFato Online",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSUNHOUtGQVZ1UWxoTTl4TmZEb0liVk9CYnEzYWNVdFhSS2xZTUJKSWZOUzdMV2xOQXlpX2hJZnlsRG1tckd4Y2ZudDNQS3FkbmFWUHlaenhWRjNhSldVd1FvZlM0TE9KY0NUVlE3WG1oTjBsbW9KbldTcDJodHlOX1draVhYOGRueWpQeXM2c3RCUTVERWxibUlaRVZDQ09rZW42amt2WU43T1pLNFBPQnB5Mm5CUEhkN1dRSkdFX1hnSmlPdUxXNktmN3ItYW9fOUE?oc=5",
-      "fonte": "DeFato Online",
-      "publicado_em": "2026-12-16T12:09:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Últimas imagens do PRF Kremer durante fiscalização na BR-277 - Governo Federal",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT21IaUVpcGlxUHlqNmdJQ001MVFCa1hFc3RobVhEUzRQaVZPQktBUkZ3ekxRTDRMM0NaY0xWdmg2VzBqVURpMHlSZVhDR0dKREoxUGpqZ0lVd1RqOUg5OHdLUVlCd24wWHNKUXVDVV82U21Xblo2ZExSbDh5XzdSTQ?oc=5",
       "fonte": "Governo Federal",
@@ -690,12 +657,12 @@
       ]
     },
     {
-      "titulo": "Fernão Dias é totalmente liberada em Camanducaia após conclusão de obras em talude - Portal da Cidade - Pouso Alegre / MG",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa1ZIMTItTlMyZUJuaGhsNVYzampfOEljY1RyXzNuTnFYSm5sbjlqa2M0UjNOTzZxN2hidEtCWGEycWxqREl5cFJqaDliYWcyNTdjNzVJZGtrb2p1bXV5el9uZG1JMG1TWWxhZEFMMHJrWDJrc0NiU0xhRTFkMUpSZ0VHSUtCMm5VNm5KR19PRUp2SDNVb0RjbG9TUFlaUldENGRfY0JCUXZSOGh3N0I1MTVLOHIybTIzMEZKUHFtZmNxRVFmNmROOVloMGViY3FxaXF3VW5YUUItUQ?oc=5",
-      "fonte": "Portal da Cidade - Pouso Alegre / MG",
-      "publicado_em": "2026-12-16T10:54:00-03:00",
+      "titulo": "ANTT vistoria a BR-381 e libera mais um quilômetro de pista duplicada em Minas Gerais - bra1.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNk9GalFoMnJicXFRYkltSjVFbGpGSnFBeGtRQW81eEpEc24wWWVEcHZVNVFZdERUbWRLMzJuM1BvSllFX25BcXppaWFRZU56NEEtdXhvQlkwN0o0UXlPWVo4cHRoLXFiY1dNUXlLM3hQc1M4bk40MURJRjhGSnlVamZNSEZzWFpTTXFqTlVvLTczNWJ6N1RKRzlOTmFENjNqemk5eGFIVzdXYk9aMVF2NmZJZWxOYkpWSnRaenRXRjB1T28?oc=5",
+      "fonte": "bra1.com.br",
+      "publicado_em": "2026-12-16T10:44:31-03:00",
       "resumo": "",
-      "severidade": "medio",
+      "severidade": "baixo",
       "eixos": [
         "BR-381"
       ]
