@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T07:54:01.783748-03:00",
+  "atualizado_em": "2026-12-17T07:59:17.369163-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -14,7 +14,7 @@
       "icone": "⛅",
       "max": 27.0,
       "min": 17.8,
-      "prob_chuva": 87,
+      "prob_chuva": 88,
       "chuva_prevista_mm": 2.7,
       "vento_max": 15.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -32,7 +32,7 @@
       "icone": "🌦️",
       "max": 26.1,
       "min": 17.3,
-      "prob_chuva": 95,
+      "prob_chuva": 93,
       "chuva_prevista_mm": 3.8,
       "vento_max": 11.4,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -50,7 +50,7 @@
       "icone": "⛅",
       "max": 27.1,
       "min": 21.3,
-      "prob_chuva": 98,
+      "prob_chuva": 100,
       "chuva_prevista_mm": 2.0,
       "vento_max": 16.8,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -68,10 +68,10 @@
       "icone": "☁️",
       "max": 26.6,
       "min": 17.3,
-      "prob_chuva": 84,
+      "prob_chuva": 95,
       "chuva_prevista_mm": 2.8,
       "vento_max": 13.4,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Contenda",
@@ -86,7 +86,7 @@
       "icone": "☁️",
       "max": 26.6,
       "min": 17.3,
-      "prob_chuva": 76,
+      "prob_chuva": 75,
       "chuva_prevista_mm": 2.0,
       "vento_max": 14.8,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
@@ -104,7 +104,7 @@
       "icone": "🌤️",
       "max": 26.4,
       "min": 17.2,
-      "prob_chuva": 87,
+      "prob_chuva": 88,
       "chuva_prevista_mm": 2.9,
       "vento_max": 13.1,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -122,10 +122,10 @@
       "icone": "☁️",
       "max": 27.1,
       "min": 16.6,
-      "prob_chuva": 81,
+      "prob_chuva": 86,
       "chuva_prevista_mm": 1.7,
       "vento_max": 14.1,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Quitandinha",
@@ -140,7 +140,7 @@
       "icone": "⛅",
       "max": 27.6,
       "min": 18.1,
-      "prob_chuva": 76,
+      "prob_chuva": 75,
       "chuva_prevista_mm": 1.0,
       "vento_max": 14.0,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
@@ -158,10 +158,10 @@
       "icone": "⛅",
       "max": 27.3,
       "min": 18.1,
-      "prob_chuva": 76,
+      "prob_chuva": 90,
       "chuva_prevista_mm": 4.7,
       "vento_max": 14.2,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Paulo Frontin",
@@ -176,7 +176,7 @@
       "icone": "⛅",
       "max": 26.6,
       "min": 18.1,
-      "prob_chuva": 94,
+      "prob_chuva": 100,
       "chuva_prevista_mm": 4.1,
       "vento_max": 13.5,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -194,10 +194,10 @@
       "icone": "☁️",
       "max": 28.0,
       "min": 18.6,
-      "prob_chuva": 73,
+      "prob_chuva": 88,
       "chuva_prevista_mm": 1.6,
       "vento_max": 13.1,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Porecatu",
@@ -212,10 +212,10 @@
       "icone": "☁️",
       "max": 28.5,
       "min": 21.7,
-      "prob_chuva": 50,
+      "prob_chuva": 88,
       "chuva_prevista_mm": 1.8,
       "vento_max": 14.3,
-      "alerta": null
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "São José dos Campos",
@@ -248,7 +248,7 @@
       "icone": "⛈️",
       "max": 27.6,
       "min": 20.5,
-      "prob_chuva": 91,
+      "prob_chuva": 96,
       "chuva_prevista_mm": 21.3,
       "vento_max": 11.5,
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
@@ -266,7 +266,7 @@
       "icone": "🌦️",
       "max": 26.5,
       "min": 21.1,
-      "prob_chuva": 96,
+      "prob_chuva": 90,
       "chuva_prevista_mm": 11.0,
       "vento_max": 11.5,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -284,7 +284,7 @@
       "icone": "🌦️",
       "max": 28.5,
       "min": 20.9,
-      "prob_chuva": 96,
+      "prob_chuva": 100,
       "chuva_prevista_mm": 16.2,
       "vento_max": 14.3,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -338,7 +338,7 @@
       "icone": "🌦️",
       "max": 23.1,
       "min": 18.4,
-      "prob_chuva": 98,
+      "prob_chuva": 96,
       "chuva_prevista_mm": 8.5,
       "vento_max": 10.4,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -356,7 +356,7 @@
       "icone": "🌤️",
       "max": 31.3,
       "min": 18.7,
-      "prob_chuva": 8,
+      "prob_chuva": 16,
       "chuva_prevista_mm": 0.0,
       "vento_max": 16.5,
       "alerta": null
@@ -380,22 +380,22 @@
       "alerta": null
     },
     {
-      "cidade": "Itajaí",
-      "uf": "SC",
-      "temp": 23.9,
-      "sensacao": 26.8,
-      "umidade": 76,
+      "cidade": "Betim",
+      "uf": "MG",
+      "temp": 23.7,
+      "sensacao": 28.0,
+      "umidade": 88,
       "chuva_mm": 0.0,
-      "vento_kmh": 4.3,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 27.3,
-      "min": 19.0,
-      "prob_chuva": 29,
-      "chuva_prevista_mm": 0.1,
-      "vento_max": 15.3,
-      "alerta": null
+      "vento_kmh": 2.3,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 27.9,
+      "min": 20.4,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 3.8,
+      "vento_max": 10.8,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     }
   ]
 }

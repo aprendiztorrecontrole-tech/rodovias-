@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-17T07:53:25.635455-03:00",
+  "atualizado_em": "2026-12-17T07:58:40.625113-03:00",
   "estatisticas": {
     "critico": 20,
-    "alto": 18,
+    "alto": 19,
     "medio": 6,
     "baixo": 24
   },
   "itens": [
+    {
+      "titulo": "PRF atende capotamento com fuga de ocupantes na BR-369, em Londrina - Canal 38",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHRDVGpZNkZTYlRoQXk0UnRlNC00VEt3VVBMTXFFNVlzbWpNb2t5U2l1Qk05NXVyczNxSDA2NWxOQ29pOFY0VXRpUWVGWWViT2xWWXhuaVd5ZGlsV3ZObnItcm5seHBzWHYyTl9lQWZkc2VYNTA3V2d5VUwwc0xxV1JTOVpXbVpJUWdvbHFNS3NGblEw?oc=5",
+      "fonte": "Canal 38",
+      "publicado_em": "2026-12-17T07:54:22-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
     {
       "titulo": "LONDRINA –Dois homens fogem após capotamento e abandonam passageiras feridas na BR-369 - blog do berimbau",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOThYVlhqRER6bDl0TGpBRjVDV2JhdG4zbU1neU9aQWFnVDc3MG5BQ1RtSHliWTFmZHkzMzkyMVM1VHVlQkdxOTVVS3RKRHhoZWRudzdMTlFkN0lyMjIyVUo5Q0ZRVUtFdDRmYmZ6TlJjeml6WG8zT2dxSGM4WGljeVU5dUZlM2VTNnd5TldLQUhSSjktcHR3cU4wc3o5YXpsajhiZ09vMl9ZYjJOdEUwV2FHbw?oc=5",
@@ -27,6 +38,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Acidente entre van e carreta com combustível interdita BR-116 em MG - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0hIV3Q1TEpYRUxFVHI5aE8xMzczNnZ0amRVSmZZT1dzc3JRM1hWRmFwR2RHMDF4WDh0QnlIdjhUQUdrbHctWEJvVUdndzBfc0tVWEktYVQ2YkJ4QXRMcEdxdnZGUk1ER2tKTjJqMG05UHRja1haYVZpYUE4NkRkdU5VcFlTUVdBdkFaYTNfRERTR0ZIWjUwczZlWDdkaTU0bVRXeGFlUGcxYU1DdHUtNHNpckg?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-17T07:30:34-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -349,6 +371,17 @@
       ]
     },
     {
+      "titulo": "Idoso de 82 anos fica ferido após ser atropelado em via de acesso ao Setor Industrial de Nova Bandeirantes - notícia infoco",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNlpfTWN5UGpLOXdadVJPazVHNWVxUXRYQ2ZYWFpjdVpqSFRGdnR0RWtFbzlsbVJiLTFydXpKeUdFMWFYcnNMMmtlTnRVMTJyM0hTcnU0aVZ2ci10ckpxdVl1U0RsbGR4bEhpQW9aWnNqUmRJTFZkMnI0VWxpZFZHeVB3ZVRuYm0zQWNBMWQ2VERHVFBfR2JkQV9WY2E0Y3QxZXRQTDdkM0xiY0M0YmtNUWxpS1VSVWotdDNMWGVRdUNzckRkcEw3SXVzcTYwS1AwX2I0SDJnYVBvQnd5QjZPNHBVcDZ5LXpt?oc=5",
+      "fonte": "notícia infoco",
+      "publicado_em": "2026-12-16T15:56:06-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
       "titulo": "Acidente na BR-153 mata duas mulheres e duas crianças no Tocantins - Jornal do Tocantins",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcF9GTHFha1BWa1dhemtVbTU3QjNBNEpmekZibHhqR01ob2Y2dnNyU2ZjVEtwd3ZRRmlreC04RXUwUVFyS3VidnRaT1pibF96REt4Mnh2NmFCUWhQMllQR0NJelI4Y3hPczJLUUVtaXJtSDdsSDM5aXpxcmcxVXNfejBwaXduaTAwTVprdkR2WnB5bm9sa2E4UWpYWkxWWlV5eW94aDIydlZIcmI4bTNUUHlteEdDR05QRzJLTkZB?oc=5",
       "fonte": "Jornal do Tocantins",
@@ -657,17 +690,6 @@
       ]
     },
     {
-      "titulo": "Criança morre após carreta dirigida pelo pai tombar na BR-153, no Oeste de SC - Jornal da Fronteira",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pR00zQnp5UU1FS2otVkpMT3ktSmQtRXdSVDEyZ096VEV5LU5YVnJ6XzdIMU9SMDYwU2VxY1ZvNktyY2ZIUG81NG5MSGgzY19aeUNXdlZQLWdST0dRVl8wS3BEVVcwX0dhQUJNNGFfaXM5QXFmM0E?oc=5",
-      "fonte": "Jornal da Fronteira",
-      "publicado_em": "2026-12-16T09:18:53-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Motociclista choca contra traseira de carreta e morre na Via Anhanguera, em Americana (SP) - Estradas",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWFFYTc5WEFfcHM3RVFwTENqaVlwTm51UHdZSDBFSTJVemNIdXQxN2NiN3YzSzJ6VlhvRUpSeDkxeG9TdDF5N2VVNlVfb0tZZnVzUzZzOXJfaDN3dlZmRTNBMXgzRXQ1cnU4cWdXWkpHMzB0aHJOTjhaTENmcE5aTkpqQk03RVhXNGNwTE9DY05nMmRGUXlscU1ma28wbTF6ZDh4Y0sxLU5VdS11T2ZSQmlR?oc=5",
       "fonte": "Estradas",
@@ -742,17 +764,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Idoso de 82 anos fica ferido após ser atropelado em Nova Bandeirantes - Nativa News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYm1nZ0tjZXJiQmZYbXpZc3JEN2ZuR0Z4R2lZcllPX1JXOTFXSjlWUERWeHMxYjRYVU42dHJkakZIQVN6UzNTWlNEVnZQRW1BalcwRzJZVEFDVWRPbkRneG56c1RCQWdWek5LY290a2NhMFh0RVA3UlF5TUNfeDl2RVlhbzZ2YWM3TWlsSmNJeFhsS1BpSWdBajJQMEQ1TkpmSVpUXzBIdw?oc=5",
-      "fonte": "Nativa News",
-      "publicado_em": "2026-12-16T07:55:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-348"
       ]
     }
   ]
