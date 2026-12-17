@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T18:38:47.577329-03:00",
+  "atualizado_em": "2026-12-17T18:55:29.389583-03:00",
   "estatisticas": {
-    "critico": 22,
+    "critico": 23,
     "alto": 37,
     "medio": 5,
-    "baixo": 22
+    "baixo": 21
   },
   "itens": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "titulo": "Acidente entre três veículos deixa mulher morta e homem ferido na BR-101, na Grande João Pessoa - G1",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOb1dTU2lnQ0M0TkpVeHJ4cVlZRjVMZDNwcDN5TGVqaTNMdzg1c1U2Y3lpUHVSSFBjUUJzX192LWdYUGVfX2RFY0lEY2FKRUVrbHJzeWQtTHlScENFUjFVd2ctT0MydjVrR1pvdnptOTBodUR4SmlDSl9vcXNTdXY1M3ZLcnZfU2R2QWtZX0pNYzdSMUtxTlpXLWFscW9oYy1MRklQSUdhS0Y1MzVrY3lxLTd3QnBfMkM4MWFPMFVJcGZEVGwyaklLN2Q4cnJfRWlJT0t4b2hGNDRNVWFVN3lMOGxNRVIzUdIB9AFBVV95cUxOa094YUZEaGFhYjI2SDVKNktQYnB6RndlYzRTZVNIZ3ozbFVYUmt1UDRJVW5Na2thRFhyMjNoRlBoakpSQV82OFMxTjQwcXdvMm5JWDdNYlJZUzlKcC1UaDk5RFJDV3ZSc193cXlvV1RuUWswcmVPc3ZXdkxGMmJuSzhYdGdpN0treTFyUnRrWWRidnp4dWEtR0ZlWUFWNVo1ak5KbWhvaklDb3hZcDl6S1gxOWVaZ3BPeEFLZ3drNl9DejNTVHR6T3RVdXZWMDBDNGE0bDVhb3h4QWw1eFpJUEJWbGd3Qy1YZV9RcHd0XzlSRDIy?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOb1dTU2lnQ0M0TkpVeHJ4cVlZRjVMZDNwcDN5TGVqaTNMdzg1c1U2Y3lpUHVSSFBjUUJzX192LWdYUGVfX2RFY0lEY2FKRUVrbHJzeWQtTHlScENFUjFVd2ctT0MydjVrR1pvdnptOTBodUR4SmlDSl9vcXNTdXY1M3ZLcnZfU2R2QWtZX0pNYzdSMUtxTlpXLWFscW9oYy1MRklQSUdhS0Y1MzVrY3lxLTd3QnBfMkM4MWFPMFVJcGZEVGwyaklLN2Q4cnJfRWlJT0t4b2hGNDRNVWFVN3lMOGxNRVIzUQ?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-17T18:17:21-03:00",
       "resumo": "",
@@ -681,17 +681,6 @@
       ]
     },
     {
-      "titulo": "Ortigueira – Caminhão carregado com 42 bois tomba na BR-376 e provoca transtornos - Cambira Notícias",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWElJQnl3OEFBZDFycEt4WjVNZ1BOc2w2cHhXUUZETW14djFvQUJiY0YxQnZJWlZKZ3IyWVhrRDNMdG9VeUNOd01TSzF0UG5Qd0p2bUMxME1HZ3pkVnZUc0ZEN0tMX2xpa09HSFh3TXJtZlVDZUpzemtBaVFDV0taWHJxbVhOaWtBNmJEQndIX0ItbUhsd0lDck45LXJxUHlYdUFnUGhrTy05MTMxYjBKVw?oc=5",
-      "fonte": "Cambira Notícias",
-      "publicado_em": "2026-12-17T08:44:05-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Acidente grave na Rodovia Anhanguera, em São Paulo, deixa um morto e vários feridos - R7",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2ZldmlSZlVxVmFIMFRUbDktRk1WeUZaR2RsOVFLS3p3SUlTbXlBTXJCbEJ0QUhzcmJ3eTZ6X3hpU0JVTWhSbXR6eEVtSF80cy1aZkM1cDBSV05iU1FuV0QyLVEyeHVFVzFyVjF0SEhpUVBOTS1rbUNPM1ZsYkU4N2dLQzdFZ0VBbkdkMDVLUlBFODB3OWZhUDR0N1M4R2VjR1hmSUgwTmxZanpWX0s2ZVYyaDRrY0lxVk9uMGFjVnBiaVVKNEFQTHBCaWRsRDZCbHVIZTV3?oc=5",
       "fonte": "R7",
@@ -766,6 +755,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "PRF atende capotamento com fuga de ocupantes na BR-369, em Londrina - Canal 38",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHRDVGpZNkZTYlRoQXk0UnRlNC00VEt3VVBMTXFFNVlzbWpNb2t5U2l1Qk05NXVyczNxSDA2NWxOQ29pOFY0VXRpUWVGWWViT2xWWXhuaVd5ZGlsV3ZObnItcm5seHBzWHYyTl9lQWZkc2VYNTA3V2d5VUwwc0xxV1JTOVpXbVpJUWdvbHFNS3NGblEw?oc=5",
+      "fonte": "Canal 38",
+      "publicado_em": "2026-12-17T07:54:22-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -890,6 +890,17 @@
       ]
     },
     {
+      "titulo": "Acidente na BR-153 mata quatro pessoas - G1",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHlwMGtsbjROWnE5OTdkYzdjTGNhYnppNnlveXlwc21aaXh4TzZGT2FpN3JEWDBFTlo4amROYUg1UzhXRFY2dWc5UjREMDFzaTdDaW1KcVg5SERBaEFDTFhzeXJMVFY0UEVWRHFHYUl0WF9Ic0ZrQ0NyRUlFeEpOTjd5SnNiWVJCMkhGVldWM0k0M1d0QnVtV1BuVXZtSHI4bkpWdDFmM0Vyb3drS1ZxcndrVnRnd9IBxAFBVV95cUxPTTJ0NEE1RjI5MDdhNmcyYndWMkRWQmZtd0d4V3BwWUtoVHU0Uk9DeFZ3YWFvZ3U5R3RTX2NSMGNVV1RsaFpoazdmZm9UbVJ1U3J4X0RUOEwtS2VsLVFQRGFrcG5XU3JJOTJnY3I2VUM1clFwZ2tkQ28zdFNiRnBfeXF5TzhJdDh1ZzAwdlZiOGNiZ0MyazdDbWhlZmRSSVFsZWxTYi1Ock9UX2h0X2VPYmNwU01YRlJEdjQtejRxeC1mWUt6?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-16T21:34:43-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Caminhão com 42 bois tomba na rodovia BR-376 em Ortigueira - Tem Londrina",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3duU0dnd1RIbXl4NnhLZXdLWUpsYjZWTE1TMUhiM0swNXVSU1pPQllvdGVUdjZCdVBvNTZzWkFmSFFkYV9GdnliQlhvVl82UkRzOXprbndlR1FGNDJSRTJJc0lWSEY5X2VWdmZQaV9ldWhFQ2VLVjdkSEYxVk1LXzM3eEZqMWRIS3ByUlNEQUNuN1Y2Sm1LMVpNSlI?oc=5",
       "fonte": "Tem Londrina",
@@ -942,17 +953,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente entre moto e carro fecha faixa da BR-101 em Itajaí e fila chega a Balneário Piçarras - TopElegance",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRU9HVHJBcXVKQ3pHSDJnYnVjTzlxekN6OU1salVmeXZ6UGF4U3hEVkFXTFVZeVo0Ny1ndGhJcW9xNVIxQjF4OVhJS3VpSG50dEtoU2w3VFZRSERLaWdmbllCYTJsVE5ZREVxQ21mWnlKMVNjQUNORDhPY3VJQ1A2UEJRMHFzNWtJMVl4NHJtM0FLdUV1SDVmTG9uTXMxd25GaXAtenEzNGI5RU5PMFJPaHcwdzFDZHRabHE0eTlhMUJ1OHM2VjEzbFRXdnlBZw?oc=5",
-      "fonte": "TopElegance",
-      "publicado_em": "2026-12-16T19:32:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
       ]
     }
   ]
