@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T07:14:31.078782-03:00",
+  "atualizado_em": "2026-12-17T07:15:08.520723-03:00",
   "estatisticas": {
-    "critico": 19,
+    "critico": 17,
     "alto": 18,
     "medio": 6,
-    "baixo": 22
+    "baixo": 25
   },
   "itens": [
     {
@@ -74,6 +74,28 @@
       ]
     },
     {
+      "titulo": "Caminhonete capota na BR-277 após falha mecânica no Paraná - Tarobá",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRzZLS2dOZnk2dFc5bkQ0T193bXBPek5nbjNkWXhZb3JtLXFpRUZaX2REdXpoTUFxLWt2RUhMd2tkM0NfbFRrOUl0Yy15YTN4ZHlheWcwNjZPZDh1YmFSODZYUVVwNGZnNkRhZUt0dWFOeDNWZVdicnI5NWkzTHNOeWNTdkxOUmNuY3hpNzhiVU9nTzVHNTJVU1pKeGo?oc=5",
+      "fonte": "Tarobá",
+      "publicado_em": "2026-12-16T20:40:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Câmera flagra momento em que veículo tomba na BR-277 após falha mecânica em Cascavel - CGN",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObGg3TkhodGpsazRZdkIyclBjcmFaVk1YQmtrYk42eExwa2huLWZSTllyLWxlcVVBVGZKdVptRHVtbF9wUDlLR0VzdDJBM2NhSVhlalZCalh0Ymxld0NxS1kxaVFtZmRqTFRUMk1qQ3V4MkU1MzFhWTB1WHBObGRUT0Vla3ZvcTRiX1dlOWpzajJsMmlVNXhVNG5kMWhBVmVQNks5NDR1TW1TTy1sQW5NMkdIaHNNWS1qcExr?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-16T19:34:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Acidente entre moto e carro fecha faixa da BR-101 em Itajaí e fila chega a Balneário Piçarras - TopElegance",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRU9HVHJBcXVKQ3pHSDJnYnVjTzlxekN6OU1salVmeXZ6UGF4U3hEVkFXTFVZeVo0Ny1ndGhJcW9xNVIxQjF4OVhJS3VpSG50dEtoU2w3VFZRSERLaWdmbllCYTJsVE5ZREVxQ21mWnlKMVNjQUNORDhPY3VJQ1A2UEJRMHFzNWtJMVl4NHJtM0FLdUV1SDVmTG9uTXMxd25GaXAtenEzNGI5RU5PMFJPaHcwdzFDZHRabHE0eTlhMUJ1OHM2VjEzbFRXdnlBZw?oc=5",
       "fonte": "TopElegance",
@@ -82,17 +104,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Incêndio em caminhão e acidentes causam bloqueios e 20 km de fila na rodovia Régis Bittencourt - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUjIxTTZ1a0EwcUx4clZ1bzZmQ2lQc2tqOVozV2piUEp4SDJWZkhOZUJTdXF3WlQ4UHVlNXVUaXR3dEp5d3FzSXIyLXI5dl9ycXVzQmVKUE5ZTFE3cUtiZnRWUGdrbDNUM19DcVZsYVg1N2NneHhZczMxU0FLSk9IZEs3ZzhwZkhkazJuUF9BbU90S0pHYVZwVE9RTV91eEE?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-16T19:00:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -115,6 +126,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Carreta tomba na BR-376 e provoca fila de 3 km em Ponta Grossa - BNT - Boca no Trombone",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Bd0paaDBLejBWWVRtRkFNdHNEZUdmUEwzT2pFaURoYzAxckNfLVdXMEp0V3ZaQnBuTC1UWlpzTUstQllZZWFwMXV2dTZiSGtnRWE3bGE3R0syYkZfZmpVSmFTeUppYlM5cXYzYy1lSXBKUQ?oc=5",
+      "fonte": "BNT - Boca no Trombone",
+      "publicado_em": "2026-12-16T17:47:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -247,17 +269,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Pai e filho saem ilesos após Toyota Bandeirante tombar na BR-277 em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX1BsQlZ3VXZDZ0h4cWpWUzF0MzRhanFUTWJGNHB2VEkzb2ltRUlxclVPcHZ6WDBwOHd2eXpCUXdteWpTb1R0NVhNOXpqQzc4OW5rR1pLQXBZSTV2YldXbEdabGwxMVpIM3E4WW9KX3FRaHMweUh3Y2hBNGVpQ3ptXzZuQ3l6TDd2NUVlODBVTThGT09Sc1pZblM0YXAtamM5ZWpMajBOOG1FZHQxOUh5Wg?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-16T16:44:39-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -459,17 +470,6 @@
       ]
     },
     {
-      "titulo": "Adolescente de 15 anos morre em grave acidente entre carro e carreta na BR-381, em São Gonçalo do Rio Abaixo - DeFato Online",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSUNHOUtGQVZ1UWxoTTl4TmZEb0liVk9CYnEzYWNVdFhSS2xZTUJKSWZOUzdMV2xOQXlpX2hJZnlsRG1tckd4Y2ZudDNQS3FkbmFWUHlaenhWRjNhSldVd1FvZlM0TE9KY0NUVlE3WG1oTjBsbW9KbldTcDJodHlOX1draVhYOGRueWpQeXM2c3RCUTVERWxibUlaRVZDQ09rZW42amt2WU43T1pLNFBPQnB5Mm5CUEhkN1dRSkdFX1hnSmlPdUxXNktmN3ItYW9fOUE?oc=5",
-      "fonte": "DeFato Online",
-      "publicado_em": "2026-12-16T12:09:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Últimas imagens do PRF Kremer durante fiscalização na BR-277 - Governo Federal",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT21IaUVpcGlxUHlqNmdJQ001MVFCa1hFc3RobVhEUzRQaVZPQktBUkZ3ekxRTDRMM0NaY0xWdmg2VzBqVURpMHlSZVhDR0dKREoxUGpqZ0lVd1RqOUg5OHdLUVlCd24wWHNKUXVDVV82U21Xblo2ZExSbDh5XzdSTQ?oc=5",
       "fonte": "Governo Federal",
@@ -520,6 +520,17 @@
       "publicado_em": "2026-12-16T10:54:00-03:00",
       "resumo": "",
       "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "ANTT vistoria a BR-381 e libera mais um quilômetro de pista duplicada em Minas Gerais - bra1.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNk9GalFoMnJicXFRYkltSjVFbGpGSnFBeGtRQW81eEpEc24wWWVEcHZVNVFZdERUbWRLMzJuM1BvSllFX25BcXppaWFRZU56NEEtdXhvQlkwN0o0UXlPWVo4cHRoLXFiY1dNUXlLM3hQc1M4bk40MURJRjhGSnlVamZNSEZzWFpTTXFqTlVvLTczNWJ6N1RKRzlOTmFENjNqemk5eGFIVzdXYk9aMVF2NmZJZWxOYkpWSnRaenRXRjB1T28?oc=5",
+      "fonte": "bra1.com.br",
+      "publicado_em": "2026-12-16T10:44:31-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-381"
       ]
