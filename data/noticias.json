@@ -1,23 +1,12 @@
 {
-  "atualizado_em": "2026-12-17T01:40:04.779161-03:00",
+  "atualizado_em": "2026-12-17T01:42:24.021711-03:00",
   "estatisticas": {
-    "critico": 20,
-    "alto": 14,
-    "medio": 8,
+    "critico": 18,
+    "alto": 15,
+    "medio": 9,
     "baixo": 26
   },
   "itens": [
-    {
-      "titulo": "Moradora de Ipatinga é a vítima fatal do acidente que interditou a BR-381 nesta segunda (14) - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQekJ5MERLcl93dDEyc0pJZkdUWXJXSUtQQXM1V0xBczltVlg0NEcxQXBBUUJxWi10QjFGSVJ1WUZ6UExQS21JMS0yNGF0bUhoYnJSTnVKZDBRT3hTMTBrc01sRHdOOFUtci1CWmluOU8tSUM1WDZFcDJodm9NUFh3alRZS09TNEE4S3l3WmpNVjNYdDFBSFNoVHdMTVdmQS1zc3JkdzJqbDl2QU5oZkRFOVkwYWQ3UFZwQWVqZm9PLTY?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-17T00:10:46-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
     {
       "titulo": "BR-376 acaba de ser liberada após tombamento de carreta com 42 bovinos em Ortigueira - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNblpkUlk3d3BUci1fOFJzek9sNEp0LXV6NXhmWmtKSFF3YU9Qek45VzlEVUREM2g1dFdCcThoWDA0Z2o3ZWRRTnhNTW5MUnVXUEd4WUxrcl9MWlp1V2gyUkpHYWpNdTg2bjRvZG9mQy1yUzRMcWlCWkt3ZGQyZVViZ2FYV3ItMEIwVEt5amluNWF3V2RWNk5uak1wVm1RWmhrc1BFMTh4dW5CT3JyY2FWb2FmY2JZSmloN1d5dXY5Y3RYOTByemc?oc=5",
@@ -38,6 +27,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-153 mata quatro pessoas - G1",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHlwMGtsbjROWnE5OTdkYzdjTGNhYnppNnlveXlwc21aaXh4TzZGT2FpN3JEWDBFTlo4amROYUg1UzhXRFY2dWc5UjREMDFzaTdDaW1KcVg5SERBaEFDTFhzeXJMVFY0UEVWRHFHYUl0WF9Ic0ZrQ0NyRUlFeEpOTjd5SnNiWVJCMkhGVldWM0k0M1d0QnVtV1BuVXZtSHI4bkpWdDFmM0Vyb3drS1ZxcndrVnRnd9IBxAFBVV95cUxPTTJ0NEE1RjI5MDdhNmcyYndWMkRWQmZtd0d4V3BwWUtoVHU0Uk9DeFZ3YWFvZ3U5R3RTX2NSMGNVV1RsaFpoazdmZm9UbVJ1U3J4X0RUOEwtS2VsLVFQRGFrcG5XU3JJOTJnY3I2VUM1clFwZ2tkQ28zdFNiRnBfeXF5TzhJdDh1ZzAwdlZiOGNiZ0MyazdDbWhlZmRSSVFsZWxTYi1Ock9UX2h0X2VPYmNwU01YRlJEdjQtejRxeC1mWUt6?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-16T21:34:43-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -93,17 +93,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Carreta tomba na BR-376 e provoca fila de 3 km em Ponta Grossa - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Bd0paaDBLejBWWVRtRkFNdHNEZUdmUEwzT2pFaURoYzAxckNfLVdXMEp0V3ZaQnBuTC1UWlpzTUstQllZZWFwMXV2dTZiSGtnRWE3bGE3R0syYkZfZmpVSmFTeUppYlM5cXYzYy1lSXBKUQ?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-16T17:47:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -283,17 +272,6 @@
       ]
     },
     {
-      "titulo": "Últimas imagens do PRF Kremer durante fiscalização na BR-277 - Governo Federal",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT21IaUVpcGlxUHlqNmdJQ001MVFCa1hFc3RobVhEUzRQaVZPQktBUkZ3ekxRTDRMM0NaY0xWdmg2VzBqVURpMHlSZVhDR0dKREoxUGpqZ0lVd1RqOUg5OHdLUVlCd24wWHNKUXVDVV82U21Xblo2ZExSbDh5XzdSTQ?oc=5",
-      "fonte": "Governo Federal",
-      "publicado_em": "2026-12-16T16:24:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Duas mulheres e duas crianças morrem após colisão frontal entre carro e carreta na BR-153, em Presidente Kennedy - Jornal Opção Tocantins - Notícias do Tocantins",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaEg5ampJY2QyM0hoV2dyR0Jtd2YxZkh3TFdKQkIyZTExZDlIT2hVSGJLNklQVGJBR0kzOGZZWTRoWmlIb2N3Vl8zczVHYzBLbjV5cE5yZ09ldUdYbVYwT2dFcFUtYnZ5bzBwaWxrWTBLR3psMG42Ym05WHh5WXppTHBqV3lLTkh4OGZUSVh2VEprd2tOdE1pSm5vLXNmRVZxMkFKVWtoT3A4dnVWY05fYmlRNWJUQTQ5aU9JZ2hhclNRTTVJQTJSMjNjTTlfdFZrTDQ4aGFPeUFYVmprc3JMRnVobUZPU0REejlHOWRPQy1xVklfX3plSg?oc=5",
       "fonte": "Jornal Opção Tocantins - Notícias do Tocantins",
@@ -313,6 +291,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "BR-381 ganha Nova pista em Antônio Dias após obras de contenção - Conexão 424",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbGZwWDlGb0RjUURTcTBPbWlKUktRd0JiZ0tpUUI0anBYblBnZ0VIaTJqVmdrUDRFcmlLMzRhUzNyS09iYVhxNDU3SkNMMUF6emE2NTFWc1VMbkpmZWFPZUgzZlRoLWJSaXp3SGFrbVRZYmhqT0llSGxNTmh0bmFRZllqWm5aUmk0Nk1HLW51cGpFelMyZ19pbjk0NFhSbTFVQzJzcEtYU2FEMWM?oc=5",
+      "fonte": "Conexão 424",
+      "publicado_em": "2026-12-16T16:09:14-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -346,17 +335,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-411"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carro e carreta deixa quatro mortos, incluindo duas crianças, na BR-153 no Tocantins - Araguaína Notícias",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWF92R3ltSldENEhYVmZDb3RrQ3dXOVJrNGFtTTJ2cmhkUl9Vejg4N0gwZF9acTl2Z09HR2l4U1hzbjJlbXZRdGp0d2VXN3Fpc2lnVWxPc3NHZ1J3TVIxaTJueXlRSk93aXdWLUljdXlnSTItX0VqTnRrUWVTMmtMZlRFV1dkT2t4NXY4TnlJaS02SkJiajBzY1JUSHlrSlVBeG1SMF9aNnEwczI4dFQ4LWtzR1k4YlpmaFl5MVpUMTFEenp0NFhoU181SkhIb2JIYjd5Wm45NFlHUFRa?oc=5",
-      "fonte": "Araguaína Notícias",
-      "publicado_em": "2026-12-16T15:06:50-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -503,6 +481,17 @@
       ]
     },
     {
+      "titulo": "PRF apreende revólver com cinco munições e prende dois homens na BR-277, em Santa Terezinha de Itaipu - SOT",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOak1nZXR1SnZmZzJGdl95cTZqNWlLdnVhd1lQeWVSY0ZVNXp6NU01cGxxUmlGdWpuSFJGUTZXUVNjNzBpYlViVkw1Rm83MWRWakEwNXBxSnR5LWNVS2htem9ySTBBTG9BWUJ0VDNLN3cwemgtRk1YMTI1eUU3THU1dm8wSlZWcTF1aFdfMHk2REhILWdGMjJmQjhrb1lOQ1pFZWpOVWlaYTJjQlBQOHZ5U0s5aEJ5VjdDSDQxRWYxUjhHaks1N0NzM2luN1Bndw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-16T11:13:25-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motorista foge após provocar sequência de colisões na BR-116 em São Leopoldo - Berlinda News",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ2NZYjhRWGNrZkNDQ1FBaHNERU5YUG5adHpWNlVEWnBFam0tbWRHeHphMWFSYUVBaUcxUlJBaDBad1otSzMyVVRWdlBoZ3JWODB6RWpVMDNyR2c2bUNYY1I1eGdYWVJfem9fQzAzX2lkSUcyWnlrSmNIVldac2tiTkJXWGpHTkFuMWZMWlNNaG1NVnh0eXdRc2ktbDllREZNQk4xNFVnZUpWZw?oc=5",
       "fonte": "Berlinda News",
@@ -599,6 +588,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Colisão na BR-376 deixa frente de Volkswagen Polo destruída; ocorrência não teve vítimas - SOT",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWlRbnRGcFRORGVUbW4taXd0Zk5EWlhyR3RkT3l5QUhCYVFKSUNHS01rY1hvU0RSeVNHX24wYzNiTnVVLTJBakJPTWxlOTVmZW9ncFJtU3ZBeXpXMTAyZFZXZGpyWHRtR0lmb2piNExTRWVfY1RCdVV3MDF1cDJpVFNVN3dEUktadEp0UERuN2duaC03a213MWdKUG04MmxWdllnNVVkQzJ5Y0RnQXZXaXgzNXM1UnVDTklfUw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-16T09:45:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
