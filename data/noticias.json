@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-16T21:58:06.252147-03:00",
+  "atualizado_em": "2026-12-16T22:01:39.874472-03:00",
   "estatisticas": {
-    "critico": 19,
-    "alto": 15,
+    "critico": 21,
+    "alto": 13,
     "medio": 8,
-    "baixo": 24
+    "baixo": 25
   },
   "itens": [
     {
@@ -38,17 +38,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motociclista sofre fratura na perna após colisão com carro na marginal da BR-369, em Cascavel - SOT",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZFNVRHNEbEZTS0FLM0NiZHhLMDhCS0RweFdJc1RKN3R4RHJNdEtnOEM2bDVfaktuSkhRVThYNDFDdmpSRzlhNmNDUEpVZ0I0dE5aQ0x2UFFmYWVzQ1Z1NTNhVHMxTG5wZGhRaVFTZU8zNHFWMHFULThQWFI1M3FXNXg0Zk9NZXFIQ2FDTXcwcFl1WC1OdDFJT1FjckJJcDNqUkh5bmtraXNkdmthQ3gwSzJVTEVvWmJRVXFyaHZ3dWc?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-16T18:54:10-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-369"
       ]
     },
     {
@@ -162,6 +151,17 @@
       ]
     },
     {
+      "titulo": "Carreta carregada de eucalipto pega fogo e interdita BR 101 em São Mateus - A Gazeta",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
+      "fonte": "A Gazeta",
+      "publicado_em": "2026-12-16T16:56:46-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "Vídeo mostra últimas imagens de policial da PRF trabalhando menos de 20 minutos antes de ser atropelado na BR-277 - Portal Nosso Dia",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVzdEWmROaXU1QUViU3JFQllBdWVsSU12NkROdU1fSUlfcVZ1WHBSYTIzUWlPUEdQSlNKV2tCNHJQRGJ3UjNGRmwwZWozVTNrZmFFeVZCdXJhZGJYQzEwcEJSS0tJVXRIS3hSVmxROFYwamQ4X0hpb01uUFVUd1BhOEN5bHI3eUNuZ0FtTUpaQVRuNTRGWXFsQ0JDOUpTcFZtcDB5U3ZSMHRld3JuaExfSFRTM1QtZFRGaVc4VTVZcDRDRzVFYUQtTkZ4YXNiX0pmMnFCeA?oc=5",
       "fonte": "Portal Nosso Dia",
@@ -225,6 +225,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Vídeo mostra momento em que caminhão tomba na BR-277 em Cascavel - Catve",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3pwYmV2Y0ZHblhUWWN3U3lmcS12RWtndGQ3MTVSSEV6TDZ6SGVvYUlMSElHLTBrakVhR2NPU1hFYldSUGQxUFh4eTZTOTRvQjFLQmh6d2xselhieW80TzlsNFRtSWkwbnhNU3A3UU1oRzhEWEV3bVprNGd3c003WWZqYWtHRTIxS2s0YlZDaHNYQ2F1ZGpacW5aOWpPbGxj?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-16T16:20:19-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -624,17 +635,6 @@
       ]
     },
     {
-      "titulo": "Vídeo: câmera de caminhão registra acidente que matou motorista de van na BR-153 - GMC Online",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejViOTFBZlhDQmNRWWNablpBVTAzUldUWDMwR0tKWTBfMHpLQ244QzEzOXNkQ01BS0c4ZkZsNFh1MXdVQ01vU1pTQzZBcmhJSFNlb3p1WGxncEFEX09rWXk4MHdIb1R3SmhvbmdraDVMQ0dWNWR0VWVLeTFzRUNVenc3d05YdDI1NzBKY2FhOTQ0cUpxRWNteFZuWUU2eHA5YXM2SXBSVU1WbjFzeHhTUmJYcXgzMVZPdUxUOEFR0gHDAUFVX3lxTFA3MGgwdDZfTG9ickdoTEM0YWM5VnlCVVU5eU00RDdMSFlVdDJrWC02OHBCdGRfazV0dVNLTUNLMVdMOGVaT2JFNGwxWmlQVzJ4RzRfRzNZRk05UFl4NVJ4cFdPNjQxVXF0R29xc1pxN3RjeTYxN0ZiY1VCRzBoclBLOFJlVXJSQ0hSOGt1c3BNMlpOd2o3S285MXRETW4zZzZSZTlPRm9UM3pFeWRVSUd3SG1CTU5JbmVULU9oT2UxYTRaRQ?oc=5",
-      "fonte": "GMC Online",
-      "publicado_em": "2026-12-16T08:31:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Motociclista morre após atingir traseira de carreta na Anhanguera, em Americana - O Liberal",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSGRodi1WS1JNV1YzcEFzYk0waVBPLXVtdWFYTVdjaTlwR1hRUy1CdzI0NmNuQmVDNzdWVEpLeFV4U0ZnZHZaN0VqTjRKeEdOZmJJbkkzSXlUTDdneFdWNG1iNkJSY3M5cFVTa1BCQm9HYnlSNEIydjNkeVdVZUlla2tnT2FVYnFtdjY4MmV1cHV1a19PQkFidTREcG5LZkxhcXB3OUg0MTZIeS1zRVJQOXBXRjhDYzVWOGFZ?oc=5",
       "fonte": "O Liberal",
@@ -657,6 +657,17 @@
       ]
     },
     {
+      "titulo": "Criança de nove anos morre após tombamento de carreta na BR-153, em Co... - Portal Tri Notícias",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWHp2SkhISVhYU3ZRQjlCOGZ0eFlSMkhtMElNa21ubmZ6MUFxc0ktclJEcUFLUDRGQ3NGYTdTTzM3ODRJV0piYTlpZG1JSXFsY1EwYnRxeWtlS1lILWI0dHhaTTdnMkZ3bHI0ZFhHZm5aMWVBakhXanRoV2JjQ29Qd0dCS1ZhdEVJOHZEWUpnVDFIam5waUs3YXNBQ1lLOGRyU3NyV3dSTDlSaGlNU0tmdXllSTBpQzhiSms4Mg?oc=5",
+      "fonte": "Portal Tri Notícias",
+      "publicado_em": "2026-12-16T07:43:21-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Idoso fica gravemente ferido após ser atropelado em Nova Bandeirantes - Notícia Exata",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLWNNaE1MUnBjUlhMeE05bG5YLUtGYjFOWWJJQ2UtYjZDV28tU29lbnh2ajNJNGJoODdIdFZiWVJnZC1yckl4VVVEV0s3R1RXRUVIVnNqYXJIOXBac3h0cDhXSmpXNXZrcjZudFZPRHRXbEdhX0VpQlFidDRwalhGcjlRZ0k0Zy1EellRaTY5S1RlRmVTaGs0YVNNWkFxNnU5V3JxM2puVDB1Zw?oc=5",
       "fonte": "Notícia Exata",
@@ -676,6 +687,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Morador de São José dos Pinhais morre em grave acidente na BR-277, no Litoral - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYV92NGpxSUVCazA1UC1NM2Q3OGhmOWtFX3gtWWJuTzl6SnVJSTZodmdaelVLOE9MZld2XzB2NnlWeVEwV2xYdk83R3V0Uy03Q1VCX2p3YXFzTHhXaWlrLTB5TFJtN1dic1lXNVNhSmtvYnNLZG1xbWVoRGdWSnh2dUhtaHc3dC1NSFhUOFkzTEk3Mk1Vc0RYVjFIam42ZU9wcEtaRHZ4alFlQzQ4QUU0SmhWNUZBN0RhX3fSAboBQVVfeXFMTWFfdjRqcUlFQmswNVAtTTNkNzhoZjlrRV94LVlibk85ekp1SUk2aHZnWnpVSzhPTGZXdl8wdjZ5VnlRMFdsWHZPN0d1dFMtN0NVQl9qd2Fxc0x4V2lpay0weUxSbTdXYnNZVzVTYUprb2JzS2RtcW1laERnVkp4dnVIbWh3N3QtTUhYVDhZM0xJNzJNVXNEWFYxSGpuNmVPcHBLWkR2eGpRZUM0OEFFNEpoVjVGQTdEYV93?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-16T06:40:52-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -720,17 +742,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Concessionária lança a Operação Verão 2026/2027 na BR-277, em Curitiba - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGlwdjVqM0RQRGZLeGlNZWEzYVZJbFpRaDNPYlRIUGhJUzBSWVVXWjNOM1dYcW9aZTJWb2NrNmxCY3o2cVdsZ25XRHozdE1YQWlaWmpCV0IzcWhXd0hjdEljOXBHN0RYUHN0Qkd0aFRIbG5xNWhLN2ZFUXhQQ1llRFF5X3U1eGJHN2ZDRnF2RnlWRzEtNXhlSlJHb2xidFhkeUdETG1R0gGrAUFVX3lxTE5zNV8zaXVIbGxQUE9FQXRvWVY3ZnlCdlphNXpsaTNubVQxR1hNQTdBRUpEMWlYdUFzTjhlWk5aRDRJNXFiek5wM2tMdUlFNWVQRWkwOXVydktqZDRMSF9YVmNBQ185VENFOHF4VWhuTHhvYW5xbkVVZ2tkbzhRbHVTVDV3bUd0a21YUVVOWVNERUpsQjB2QkFoTzJncGNRM09FdU12Si1abWhONA?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-15T22:00:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
