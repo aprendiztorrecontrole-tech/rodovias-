@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-17T12:15:27.360471-03:00",
+  "atualizado_em": "2026-12-17T12:22:14.206617-03:00",
   "estatisticas": {
-    "critico": 22,
+    "critico": 26,
     "alto": 25,
-    "medio": 4,
-    "baixo": 29
+    "medio": 2,
+    "baixo": 26
   },
   "itens": [
+    {
+      "titulo": "Capotamento na BR-369 em Londrina: dois homens fogem e abandonam passageiras de 18 e 15 anos feridas - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LY3R6Z3A2ak9DZ2ctQnZvLWswbDRpQ2V2YmRYN3MxX3NfXzJzQTU0T01jaDZ6UUhIRkJUQ281SmxDRVp5LTUxWXF1eVdrc2M4bGxteDJQLUJwWFlOYzktMjl4T3cwR00xLWtUWFNPN2Vza1pwUVMyd01yUks?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-17T12:18:03-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
+      "titulo": "Acidente com carreta interdita totalmente a BR-277 em Balsa Nova, no sentido Guarapuava - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMHNHWjk1UXpHcG82LXlGRWxTX2x3ZjZMMkhoQ2lkWERpWHpMazBZOWlEdUtwS1lsaW5QRTJaWHlhcURjOHdzMXZpUjRKUldPMmUtdURTTkQybGg3MWp3YzN2eXB6M1Q3eDc2QzhSNHZSOWRkMFliWS13SUZsR2dOTUI4di1Od01NY1A1d2xTRnlERkdOMWhEbndpUkNhX2lqWDZHZklXLUp5Y0hsMTVJYXJuR0Z6MkRoT0lLLVJUTlg?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-17T12:12:25-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Mortos em acidente entre carreta e carro na BR-153 são identificados - G1",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZzBVcDJsVTlQQUJmbW4xMGNqY3VTZUtZbjN3Rl9UNnM2Tl9sSVB5RXJ0UEtHRHd6ZVFad0VPUi00SUc3ajJldGFZRlAtOWNLLUs4NHlScjNUdDUxM21DWVBDTThnODFEd1hBaHNjb29DeGpkUXYwT2dMSjd2dTdrY0xtUWtfMnQ3WUw2a0hlbGRUS3RKc2ZnQ0tCMlJwV1pYT0RNcUpsWlZLWDFqaGpvWEUwNnBzWjZWeHVUNnhSTFNSeTFVTkHSAdQBQVVfeXFMUDFUN0FueUx1ZkNPYnBCZjRkMWVvTkttZTVTMDN6Z1dtQkFJeG9uamlmODlQenBJTDJlOGtCdEwxOGV1OVVVcDVGbXFhcE1oWXdSZ0ZjRGZLejgxT0RRWDdjRWFXeG9ZdmVTSERtTXdnS0tqNVM2SUFEcG1VaTFOQ251dUZOVTdGOUQ5UHY2cElJSV9NRk41aEE1dm40alZlQUpBVGpORG1kYkU4MW9UcjVxdGdYdGZrSUt1bzZQOGJlUnBwdDZURlF5OGNrNkNkZEZtRkk?oc=5",
@@ -41,17 +63,6 @@
       ]
     },
     {
-      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-17T10:55:46-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Carro capota na BR-369, em Londrina, e dois ocupantes fogem do local - Rádio Paiquerê FM 98.9",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWHhHMzlEUzJwQmY5SG9DaEFsNHllUzVCek5NaE9GYkZRYXFCUml1TWYtbmJBaWVjVGEzRFNXU1d6ZTE0VzgwaEhCX0Zyc3FIamw2YWtQU2ZIQ2Z6T0xPUHA2dkQtbnMzUzNSaHRiazRMRDVOZzg1WlVvN2UwbVdWZUloRERZcFFFelJuVlFLMFdvUVJ6eGRqTw?oc=5",
       "fonte": "Rádio Paiquerê FM 98.9",
@@ -72,6 +83,17 @@
       "eixos": [
         "BR-153",
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal entre carro e carreta deixa cinco feridos e bloqueia Fernão Dias - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk1BTnpZTC1ySzU5UE1jUy1GT2V1LUs2SEhFbnJYbnY2ZWloaHRVUlc1c0dQUWJsZ2w0RVB4VDlYandCeUpQdEtkbUtobmVReDRxRFZsc1NpWXFqc2I5cVV6WmJCcGVnS0RrUnVycUJNSkgyUGthVlBXc2w3cmtjZUM2ZEpXOXpORFVIMGgwUG9rZno5M0k5UmI4aU05LVk4cmlMckpqRERteWJ6bjVQVjkxMVnSAboBQVVfeXFMTW9kbGNOaTV0b3p2VTFOVkpwbkt5d2g2SDdUYk9OM0laX1owZ09UZFdQdWdJc25mSlpSdE85WDVNUVNCQlA3NXFGMHFCLVJlbkJHaG1HZ3pNQVctakZwdk1BNU90aHA3bENiNVh3YXZxWWItcGtMRl9aRlQxc2FIME9IMEk5ZUlEWmd1WkoxSFNGdmllMXU2WkEtRUsyVGxCeHpoTTZ0RXdORnZjUWZCbFR1eFRETXVONWt3?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-17T10:25:15-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -205,17 +227,6 @@
       "eixos": [
         "BR-487",
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "PMPR inaugura nova base rodoviária na PR-423; concessões preveem 12 unidades - POLÍCIA MILITAR DO PARANÁ",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRV9HUEs5bV90X19NRjhfR1JMd1hYSy1idnNHS3NpWGhnR3FySDVfVTJlamdRRm5fbWY4TlVEeFBzaU1ySzVuN2FBbGtha3BTekQ3Tnoyb0s3WkpycFB6eDkwZ0JMSm1kM1N4WlVkS3NjQ2p4NHhwWFJvdTNuTHNrcWxaNnlRZlh6YTE2NHhvRl9nU3BvSnhPeFNJdG9oUzkzenR1bTJGMENXVVNSZFdn?oc=5",
-      "fonte": "POLÍCIA MILITAR DO PARANÁ",
-      "publicado_em": "2026-12-17T09:04:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-423"
       ]
     },
     {
@@ -473,7 +484,7 @@
     },
     {
       "titulo": "Carro capota na BR-369 e dois homens fogem, deixando mulheres feridas no veículo - Catve",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3lXZ0tlVEg2MC1DVWZfbmJkY0xaV0JJWUVLMlJBMkVLTDVCX3h3cXRKTGdBY3NvWjBLYnJ5QTFiemlNRVNZMllEOTJYWE1aQTlpdGU4SE5QWWJ2UXdyQUdlSUFQcThZbG15VXgwelRjZzRwWWNQaE9wNzBsQS1VNHdkN2o5Vnc2SkMyQm1EcVhyZlFXVVRoS2FkaGRFUmdENUxwTlYyc2MyLTBkVzY2OFRYdWo?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TemItTFBUamhKSkJ1Q0R0Qy1EbHUtcjBQaWE3YnFfcVdqMlBxa2dJbUFwVkFLbDZOZGVYWXdIVXpsZjJWZklocU9jaw?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-17T05:40:06-03:00",
       "resumo": "",
@@ -513,17 +524,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-153 mata quatro pessoas - G1",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHlwMGtsbjROWnE5OTdkYzdjTGNhYnppNnlveXlwc21aaXh4TzZGT2FpN3JEWDBFTlo4amROYUg1UzhXRFY2dWc5UjREMDFzaTdDaW1KcVg5SERBaEFDTFhzeXJMVFY0UEVWRHFHYUl0WF9Ic0ZrQ0NyRUlFeEpOTjd5SnNiWVJCMkhGVldWM0k0M1d0QnVtV1BuVXZtSHI4bkpWdDFmM0Vyb3drS1ZxcndrVnRnd9IBxAFBVV95cUxPTTJ0NEE1RjI5MDdhNmcyYndWMkRWQmZtd0d4V3BwWUtoVHU0Uk9DeFZ3YWFvZ3U5R3RTX2NSMGNVV1RsaFpoazdmZm9UbVJ1U3J4X0RUOEwtS2VsLVFQRGFrcG5XU3JJOTJnY3I2VUM1clFwZ2tkQ28zdFNiRnBfeXF5TzhJdDh1ZzAwdlZiOGNiZ0MyazdDbWhlZmRSSVFsZWxTYi1Ock9UX2h0X2VPYmNwU01YRlJEdjQtejRxeC1mWUt6?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-16T21:34:43-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -604,17 +604,6 @@
       ]
     },
     {
-      "titulo": "Motiva realiza ação na Fernão Dias para alertar motoristas sobre os riscos do excesso de velocidade - Jornal Estância de Atibaia",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSmhSbFBPSTlLSFE3Ymw3LVFLMXVRbVdENFN1d2lsMHk3NW9Rdjh6b3JIa1U1b214OEQ3Z3RlT0x3aVZSZXRDMUtPNWxGaGs3UkU3QzRILTFGOEZTTmk2bEdvS3huUUVHeTlSZWlLd3hlYU44Y0JNeHBPbi1uQnBzZjFKQ0hsU254YUVrLUY4T2dfWXFXeWxkd3JNZmpNNDd2UGpOcm44SmwyRlQ3SkNfQXR2NlU1VTN6MGpBOUJRSXhGRWxnWFZKb1pVenhxQkhIX0JEVzVn?oc=5",
-      "fonte": "Jornal Estância de Atibaia",
-      "publicado_em": "2026-12-16T17:33:49-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "PRF Kremer: vídeo mostra fiscalização antes de atropelamento na BR-277 - Band",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYVc3U2s2cDZob1U4SS1iQlhWSmtZT05oeFBSVmdCMlNfa29wNjlTVHN0WEhFTkxrMENXV1dyZUlHZDliR19oQlhNTDNrYVZZZFYzem55UFM2anJLLTdTa0hVbUFrZ0VWbVI1S1RKVml6Z1RFMHZURS1JaWRJbGo0S2piZXBPb19nQVpBVFVJamxEUXZlajlaU1RLbkZ3SGRoMlMxVGRYQnY?oc=5",
       "fonte": "Band",
@@ -670,17 +659,6 @@
       ]
     },
     {
-      "titulo": "Diretoria da ANTT fiscaliza obras e serviços na BR-381 - Portal ABC do ABC",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdzVVdGFwVHVpR0NDWkU5cE45OW5tN3h1bG9hSV9QczhqRy03Q005czV2UEdsc2ZoYmlpQjdrLU10LTNpSEdYTnJ2RkpCVlN5bzBVSXZQdTJXQ0dMbDUyVmFacnFNUGdRV2U2WGZuaVFvRUhxUlJrXzdjNGExbTd0SA?oc=5",
-      "fonte": "Portal ABC do ABC",
-      "publicado_em": "2026-12-16T16:59:16-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Caminhão tomba na Via Dutra e deixa três vítimas - Life Informa",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVJIdUJaS280dnFsNDRLbGQxNEYwdExib2oxazlibzNJRzBpUFZfa2F3RDFVS3puSnJWYlFJSDdFVnA4bTRVcHdGOHVtUUZ3b2gzSXlmajQ3YnBOc1pBbTBUMHVad1AyRGFtcVBtQ0dRSjAtdlE5RGVQSl83RHdvNWp4ZlJScmJab3ZVMWx4UVNZVVlYVWh4Mzh0c2szSXZyc1g2dDZSdGpxZ2JrcWQ4?oc=5",
       "fonte": "Life Informa",
@@ -733,6 +711,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Batida entre carro e carreta deixa adolescente morto e três feridos na BR-381, em São Gonçalo do Rio Abaixo - BH 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTVB6dWtyck9tZnh2NzFhbThtd204TjlGMXZKVUJab0hBWVJVT0VhU3phY3pYRVJQT3RKRHpDUXVqeE05ZUdNTlBqSFdvY1FfejdsUWZtc1hYWllxUTl5ZDZSOWNNNmdkSXh2QjlWRExjNkFYb0Z6dXA0V0VzenUyM0JZMFd1NUVaWW1JU2swZHAtSERZN2J6bFlSS3ZhbzdMeVJDVjAtRGFsdVlqTVgxdjIxVUZvNlZuVS01ZzA3SFgzbXYzZDZPV0lMeE9lOVZCVnVOOGd0YVVWZGxtV0E?oc=5",
+      "fonte": "BH 24 Horas",
+      "publicado_em": "2026-12-16T16:29:29-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -824,6 +813,17 @@
       ]
     },
     {
+      "titulo": "Acidente entre carro e carreta deixa quatro mortos, incluindo duas crianças, na BR-153 no Tocantins - Araguaína Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWF92R3ltSldENEhYVmZDb3RrQ3dXOVJrNGFtTTJ2cmhkUl9Vejg4N0gwZF9acTl2Z09HR2l4U1hzbjJlbXZRdGp0d2VXN3Fpc2lnVWxPc3NHZ1J3TVIxaTJueXlRSk93aXdWLUljdXlnSTItX0VqTnRrUWVTMmtMZlRFV1dkT2t4NXY4TnlJaS02SkJiajBzY1JUSHlrSlVBeG1SMF9aNnEwczI4dFQ4LWtzR1k4YlpmaFl5MVpUMTFEenp0NFhoU181SkhIb2JIYjd5Wm45NFlHUFRa?oc=5",
+      "fonte": "Araguaína Notícias",
+      "publicado_em": "2026-12-16T15:06:50-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Operação retira 420 toneladas de rochas de encosta da BR-277 - Portal BE News",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa0djVkY0TDhNSVMwY1ZfWFhCbkR3OWtRMi1EREtSWGl6bmRHYnFucUdjdG9wa0hDX1NrWS1oZTFNc3lVZXhTZTdFVXRtWHoxSjk0NVB4SGdEQlU3X0tDTWJ1Z19JRDJwTkx1N3FlLVZRWFBoQjJPVy1PZkJSYnpKMlowazJmVmRkYmgzYXc4V093Y1U?oc=5",
       "fonte": "Portal BE News",
@@ -876,17 +876,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "ANTT realiza auditoria na BR-381 em trecho entre Caeté e Valadares - drd.com.br",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM3BqWk9lSV91WWFERFV6YjFvbVh6N2Y0VTVSdkhpblNhdWpBNmJxaFB1OFkxMFVtR29JX3ZmSEF6V21LdVlYUWJhVTg1OWFpRUV5Z2EySlQ2NWZTZ2NGcFpHNHFCclZsYkZJYkNqdHdUY3NXM2tJeG5fQVExVnhOWGVpZ21GeUswSzVaN29zOA?oc=5",
-      "fonte": "drd.com.br",
-      "publicado_em": "2026-12-16T12:32:28-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
