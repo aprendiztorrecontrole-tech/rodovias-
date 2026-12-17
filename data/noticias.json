@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T05:21:30.832668-03:00",
+  "atualizado_em": "2026-12-17T05:25:07.346976-03:00",
   "estatisticas": {
-    "critico": 18,
+    "critico": 20,
     "alto": 17,
     "medio": 6,
-    "baixo": 25
+    "baixo": 24
   },
   "itens": [
     {
@@ -27,17 +27,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-153 mata duas mulheres e duas crianças no Tocantins - Jornal do Tocantins",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcF9GTHFha1BWa1dhemtVbTU3QjNBNEpmekZibHhqR01ob2Y2dnNyU2ZjVEtwd3ZRRmlreC04RXUwUVFyS3VidnRaT1pibF96REt4Mnh2NmFCUWhQMllQR0NJelI4Y3hPczJLUUVtaXJtSDdsSDM5aXpxcmcxVXNfejBwaXduaTAwTVprdkR2WnB5bm9sa2E4UWpYWkxWWlV5eW94aDIydlZIcmI4bTNUUHlteEdDR05QRzJLTkZB?oc=5",
-      "fonte": "Jornal do Tocantins",
-      "publicado_em": "2026-12-16T23:45:45-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -74,39 +63,6 @@
       ]
     },
     {
-      "titulo": "Veículo tomba após pane mecânica na BR-277, entre Cascavel e Santa Tereza do Oeste - Portal 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdnJWVXdTMkJMNFFNNnhYeDZPUWNMdXNGZXd4dzduMEgzMW9wMDBUa2J0SExPZzc5UzBLUlJILXg4cF9lZUJqT3E3dnhkRWJrWjdRQWZoZTZlWEx1emxEMTFKUzBlRlVlTk13TGZ3MVo3MDFGVGstU2UySG5lSFZrUDB2QV9aV1RyaENUSHVGUmFuZTNfVWpZZm93M0FsNUhEUzNQcEFETUlRaVJWUG52aXI2R0NuYTFMY1kzTU05SFRTRjVCYkplRmxXQlpvbFFOQXFN?oc=5",
-      "fonte": "Portal 24 Horas",
-      "publicado_em": "2026-12-16T20:56:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Caminhonete capota na BR-277 após falha mecânica no Paraná - Tarobá",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRzZLS2dOZnk2dFc5bkQ0T193bXBPek5nbjNkWXhZb3JtLXFpRUZaX2REdXpoTUFxLWt2RUhMd2tkM0NfbFRrOUl0Yy15YTN4ZHlheWcwNjZPZDh1YmFSODZYUVVwNGZnNkRhZUt0dWFOeDNWZVdicnI5NWkzTHNOeWNTdkxOUmNuY3hpNzhiVU9nTzVHNTJVU1pKeGo?oc=5",
-      "fonte": "Tarobá",
-      "publicado_em": "2026-12-16T20:40:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Câmera flagra momento em que veículo tomba na BR-277 após falha mecânica em Cascavel - CGN",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObGg3TkhodGpsazRZdkIyclBjcmFaVk1YQmtrYk42eExwa2huLWZSTllyLWxlcVVBVGZKdVptRHVtbF9wUDlLR0VzdDJBM2NhSVhlalZCalh0Ymxld0NxS1kxaVFtZmRqTFRUMk1qQ3V4MkU1MzFhWTB1WHBObGRUT0Vla3ZvcTRiX1dlOWpzajJsMmlVNXhVNG5kMWhBVmVQNks5NDR1TW1TTy1sQW5NMkdIaHNNWS1qcExr?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-16T19:34:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente entre moto e carro fecha faixa da BR-101 em Itajaí e fila chega a Balneário Piçarras - TopElegance",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRU9HVHJBcXVKQ3pHSDJnYnVjTzlxekN6OU1salVmeXZ6UGF4U3hEVkFXTFVZeVo0Ny1ndGhJcW9xNVIxQjF4OVhJS3VpSG50dEtoU2w3VFZRSERLaWdmbllCYTJsVE5ZREVxQ21mWnlKMVNjQUNORDhPY3VJQ1A2UEJRMHFzNWtJMVl4NHJtM0FLdUV1SDVmTG9uTXMxd25GaXAtenEzNGI5RU5PMFJPaHcwdzFDZHRabHE0eTlhMUJ1OHM2VjEzbFRXdnlBZw?oc=5",
       "fonte": "TopElegance",
@@ -115,17 +71,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Incêndio em caminhão e acidentes causam bloqueios e 20 km de fila na rodovia Régis Bittencourt - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUjIxTTZ1a0EwcUx4clZ1bzZmQ2lQc2tqOVozV2piUEp4SDJWZkhOZUJTdXF3WlQ4UHVlNXVUaXR3dEp5d3FzSXIyLXI5dl9ycXVzQmVKUE5ZTFE3cUtiZnRWUGdrbDNUM19DcVZsYVg1N2NneHhZczMxU0FLSk9IZEs3ZzhwZkhkazJuUF9BbU90S0pHYVZwVE9RTV91eEE?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-16T19:00:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -148,17 +93,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Carreta tomba na BR-376 e provoca fila de 3 km em Ponta Grossa - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Bd0paaDBLejBWWVRtRkFNdHNEZUdmUEwzT2pFaURoYzAxckNfLVdXMEp0V3ZaQnBuTC1UWlpzTUstQllZZWFwMXV2dTZiSGtnRWE3bGE3R0syYkZfZmpVSmFTeUppYlM5cXYzYy1lSXBKUQ?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-16T17:47:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -203,6 +137,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "PRF Kremer: vídeo mostra fiscalização antes de atropelamento na BR-277 - Band",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYVc3U2s2cDZob1U4SS1iQlhWSmtZT05oeFBSVmdCMlNfa29wNjlTVHN0WEhFTkxrMENXV1dyZUlHZDliR19oQlhNTDNrYVZZZFYzem55UFM2anJLLTdTa0hVbUFrZ0VWbVI1S1RKVml6Z1RFMHZURS1JaWRJbGo0S2piZXBPb19nQVpBVFVJamxEUXZlajlaU1RLbkZ3SGRoMlMxVGRYQnY?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-16T17:32:06-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -283,6 +228,17 @@
       ]
     },
     {
+      "titulo": "Pai e filho saem ilesos após Toyota Bandeirante tombar na BR-277 em Cascavel - Catve",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX1BsQlZ3VXZDZ0h4cWpWUzF0MzRhanFUTWJGNHB2VEkzb2ltRUlxclVPcHZ6WDBwOHd2eXpCUXdteWpTb1R0NVhNOXpqQzc4OW5rR1pLQXBZSTV2YldXbEdabGwxMVpIM3E4WW9KX3FRaHMweUh3Y2hBNGVpQ3ptXzZuQ3l6TDd2NUVlODBVTThGT09Sc1pZblM0YXAtamM5ZWpMajBOOG1FZHQxOUh5Wg?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-16T16:44:39-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Fernão Dias terá obras e interdições entre Pouso Alegre e Cambuí até sexta-feira (18); veja outros trechos. - www.pousoalegre24horas.com.br",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT0hwNGtxYVBlNXZMTkJzdGhtV2pIdWRDdFdoVDE4NENwRl9TbFBlQzBPN0M0LThnWW1wd2tyRzFGZm8zWFdkbzA2cFJjUy16M0JING9YSDV5X09zc2pXX2FhcUVPcXo2a0ptVzZlbDNIUUVFSDNMVjJkSVNOX2FKRnRRaUtkV1ZsR2dmeTdWQnVxWVg2QWJ4Uld0aV91RWIwWG93ZmpvS010SE8zTEpXdThtRlZTbUcwNW1JX3lENl9qNzlpbFluTm8tN0xzaGF2WWg3Qkd0Tk1ZTGRsNnZnVG0yNA?oc=5",
       "fonte": "www.pousoalegre24horas.com.br",
@@ -291,6 +247,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Caminhão carregado com tomates bate em barreira na Dutra e deixa três feridos em Cachoeira Paulista - MEON",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMHBNTVROWmpjSmpZUlJRa0dDb0w4d0Z1R1luUXI4cjBvNW9BdEx4Q0RPQTNmemc1WG1zUlpIRVpVbl81aXBYck0waFNaZUtRbEVBUzRqelNfM2VabTVFNWNyVkZveUpraXN1c0VkR1NpSm1lWGVhcTVwWHJQWVprb1JzaXR0Wll3dERBVDRaOWNCSGpscldoTlhpMkRiOFhFaGRlYThYdDR1VE9ZdElGdlRzZTdGcHduRkg4OXNKbzJfNGJCNC11bDhHVXhqYWd2cWVhVXpER1ZqWGZxeE95VkpzdDM2Q3lFLWtKSTJwZVZkeVRUbkpHY1VZbkhVNDFsTGloaGRXVGllUGdQTEhBY1NqU2tJOFE?oc=5",
+      "fonte": "MEON",
+      "publicado_em": "2026-12-16T16:38:09-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -327,6 +294,17 @@
       ]
     },
     {
+      "titulo": "Acidente na BR-153 mata duas mulheres e duas crianças no Tocantins - Jornal do Tocantins",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcF9GTHFha1BWa1dhemtVbTU3QjNBNEpmekZibHhqR01ob2Y2dnNyU2ZjVEtwd3ZRRmlreC04RXUwUVFyS3VidnRaT1pibF96REt4Mnh2NmFCUWhQMllQR0NJelI4Y3hPczJLUUVtaXJtSDdsSDM5aXpxcmcxVXNfejBwaXduaTAwTVprdkR2WnB5bm9sa2E4UWpYWkxWWlV5eW94aDIydlZIcmI4bTNUUHlteEdDR05QRzJLTkZB?oc=5",
+      "fonte": "Jornal do Tocantins",
+      "publicado_em": "2026-12-16T15:50:33-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Colisão entre veículo de passeio e carreta deixa quatro mortos na BR-153, no Tocantins - Tribuna do Povo",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa2hYWVpZYVVqdXJUVmJ5MmpETS1sbi1wWmNkeXZhMF96WTlLM2dFaGU4UEhqUnlQajU0S2M3SjhFS3FSZlU4dHJDQ2JPS2MwemNJZjZ5alRKOFFIUURGXzd1TS1jS0cySmxYMk1OVTR5VGY3QlJxRXJjZHc1eDZNWEVGYWVfalprOV9tUkxYUS1DX2VPQl8tUWRDaWdJQTFvaVFDZG1Ua2ttYzBzVHZxMDR0cG1nV2thTGdnckxBOS1Db3U3Z2QtbHM1a0VXMXRv?oc=5",
       "fonte": "Tribuna do Povo",
@@ -346,6 +324,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-411"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro e carreta deixa quatro mortos, incluindo duas crianças, na BR-153 no Tocantins - Araguaína Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWF92R3ltSldENEhYVmZDb3RrQ3dXOVJrNGFtTTJ2cmhkUl9Vejg4N0gwZF9acTl2Z09HR2l4U1hzbjJlbXZRdGp0d2VXN3Fpc2lnVWxPc3NHZ1J3TVIxaTJueXlRSk93aXdWLUljdXlnSTItX0VqTnRrUWVTMmtMZlRFV1dkT2t4NXY4TnlJaS02SkJiajBzY1JUSHlrSlVBeG1SMF9aNnEwczI4dFQ4LWtzR1k4YlpmaFl5MVpUMTFEenp0NFhoU181SkhIb2JIYjd5Wm45NFlHUFRa?oc=5",
+      "fonte": "Araguaína Notícias",
+      "publicado_em": "2026-12-16T15:06:50-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -401,6 +390,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Homem é preso com anabolizantes e medicamentos para emagrecer na BR-277, em Santa Tereza do Oeste - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTUxTZkVUeWpkejhSLS11SEpEU3EtVU8xd3EtbEpWV09hTi1iQTNDNHRGaUxPOGFwd2lQT1B0Y2RuaDJURG9RWXY3R1VwdUlLanhwMlNzWUw5WWpnSnRyemVUUkd0V1RGZ0c0YmpwS3FpaEJuSUVlQWU1V25DQ0pFM2h1WkVONG5EbG1JYTBfT2JVV0lhZm91ZG5qUi0tdTg1S0lFS3hIUDhvWElPRzZsMVBqUmJnN1VJakFkS2JVZHRqenE4TDJiVA?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-16T12:53:29-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -731,6 +731,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Morador de São José dos Pinhais morre em grave acidente na BR-277, no Litoral - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYV92NGpxSUVCazA1UC1NM2Q3OGhmOWtFX3gtWWJuTzl6SnVJSTZodmdaelVLOE9MZld2XzB2NnlWeVEwV2xYdk83R3V0Uy03Q1VCX2p3YXFzTHhXaWlrLTB5TFJtN1dic1lXNVNhSmtvYnNLZG1xbWVoRGdWSnh2dUhtaHc3dC1NSFhUOFkzTEk3Mk1Vc0RYVjFIam42ZU9wcEtaRHZ4alFlQzQ4QUU0SmhWNUZBN0RhX3fSAboBQVVfeXFMTWFfdjRqcUlFQmswNVAtTTNkNzhoZjlrRV94LVlibk85ekp1SUk2aHZnWnpVSzhPTGZXdl8wdjZ5VnlRMFdsWHZPN0d1dFMtN0NVQl9qd2Fxc0x4V2lpay0weUxSbTdXYnNZVzVTYUprb2JzS2RtcW1laERnVkp4dnVIbWh3N3QtTUhYVDhZM0xJNzJNVXNEWFYxSGpuNmVPcHBLWkR2eGpRZUM0OEFFNEpoVjVGQTdEYV93?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-16T06:40:52-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     }
   ]
