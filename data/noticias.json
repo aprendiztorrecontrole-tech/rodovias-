@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T09:55:46.247315-03:00",
+  "atualizado_em": "2026-12-17T10:03:23.470776-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 21,
+    "critico": 25,
+    "alto": 22,
     "medio": 4,
-    "baixo": 27
+    "baixo": 28
   },
   "itens": [
     {
@@ -262,14 +262,25 @@
       ]
     },
     {
-      "titulo": "Acidente entre dois caminhões e van deixa quatro vítimas e interdita Rodovia Anhanguera na Grande SP - G1",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZkpscW1GS2NXMTJTVVVrT2VFZU16RG1PMVFVc2ZHWnd6eUc1T1RDQUJBd3lMWlMzVlBFeVF5WWJUNU5nalBWNWJnLVJjQnlVaklkM010WVd5ZXhWRUVra2o4MUFrUHZNMUJVd1lsM3ZQcE5yckc1SmU3aDJyeWg4VmxtZDdnSzBfeUJCVmZqZVRPcmd1bXVQQjVPR0xvbk1BUm1hR1VnVi1FU0oxYWFDT1dXaWYtUHdvNFlnT0hSYllTXzE1N2tvMVZNYlAtdzhuaURRenBZbjlEVVdIcEliSFpHTVdrZTZhX3o3QnptRTHSAf8BQVVfeXFMTUNYTWROWm1FdGFZclVsRDRWNEM1VUVzR21XLWYyOXV0Zl9Xd3d5VjNFaTFrd3B1UW13YVg2OVNOOFJsT3BudzJGZkJBYVZ1ejBScE9QYjREdmJPdnUxSHhMeTV3LXN1RlYyWUl6Q0lhRVJ6R2Ytd1ZUMjRkWndRTVpza01IdmJuZWk3bGVoNm04NGNzR3hhNk55VkpJNVJGbmRkV3JsY1N3SGpNTWZvU1JNcTF4RVh5bDZFYmQyRDRuSXhfRGFzLXV6TDMtajJaTDlUV3RHWnRMQi1pR0pJVGppZUJrT21peVZOS3VKalVHZDJMbWt2bnd1ajZfR2tV?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-17T07:28:57-03:00",
+      "titulo": "Duas pessoas morrem após colisão entre motocicleta e caminhão na BR-116, em Arroio Grande - GZH",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOMVZsOUlmMGVjdHpsSjl5aHNXZXFRX1dhRVBMNVRTOEZEc3FfSjFqdnRkLXNQcVdGeFB5VTljMHVzQ0o1Y3JVc1lCY3lKVkVqckw1b280bHBZUUFuRnFQYmVFU2J4VmR0RWx5dHhmcHlmUV9KeWd4WVJueWlZeEh0bWhJM2xPSlhMRHdOVTYxQmYxcThxUjBOTHM4M0NjZjZLX2lmTnI5cXRvU0p1Qzk4Q1Y0Sm1rN09iOWdIdVVwd3BIdWNpTWZCcHBybVFWTm1wRGFhZFlsaHlxdUYyem5oUUMzNnJHR05WRTlZWXpKRnFBVHVOa1ljREtKT2x6T0dZd3c1QXZXQmdRdGxkaWtMR2wyWQ?oc=5",
+      "fonte": "GZH",
+      "publicado_em": "2026-12-17T07:26:38-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Tombamento de caminhão é registrado na BR-101, em Joaquim Gomes - Já é Notícia",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0lBVG4tLV84NXBfaGFLak1BdFBGVmFicXotRFhKNG0xdGd6T1AwR0RIaF8zWll5NHU1ODItUlVDV3ZXZGtXQnVmanBLR1JNWlRvQjJDVzQ2bkdRdDlMcGdKRTU1eFRuci1qRUNGNE8ydWxXeDhtZl85OXNnRFYwTUNqSU1SMTl3QjV6UmFUZC1xaWgyMHFNWXUzT0RVRnNRTmNzS2pEUzc2SmdVM2oxTm9pVUwwWUJlZ1pr?oc=5",
+      "fonte": "Já é Notícia",
+      "publicado_em": "2026-12-17T07:07:00-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
-        "SP-330"
+        "BR-101"
       ]
     },
     {
@@ -361,6 +372,17 @@
       ]
     },
     {
+      "titulo": "Acidente na BR-153 mata quatro pessoas - G1",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHlwMGtsbjROWnE5OTdkYzdjTGNhYnppNnlveXlwc21aaXh4TzZGT2FpN3JEWDBFTlo4amROYUg1UzhXRFY2dWc5UjREMDFzaTdDaW1KcVg5SERBaEFDTFhzeXJMVFY0UEVWRHFHYUl0WF9Ic0ZrQ0NyRUlFeEpOTjd5SnNiWVJCMkhGVldWM0k0M1d0QnVtV1BuVXZtSHI4bkpWdDFmM0Vyb3drS1ZxcndrVnRnd9IBxAFBVV95cUxPTTJ0NEE1RjI5MDdhNmcyYndWMkRWQmZtd0d4V3BwWUtoVHU0Uk9DeFZ3YWFvZ3U5R3RTX2NSMGNVV1RsaFpoazdmZm9UbVJ1U3J4X0RUOEwtS2VsLVFQRGFrcG5XU3JJOTJnY3I2VUM1clFwZ2tkQ28zdFNiRnBfeXF5TzhJdDh1ZzAwdlZiOGNiZ0MyazdDbWhlZmRSSVFsZWxTYi1Ock9UX2h0X2VPYmNwU01YRlJEdjQtejRxeC1mWUt6?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-16T21:34:43-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Caminhão com 42 bois tomba na rodovia BR-376 em Ortigueira - Tem Londrina",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3duU0dnd1RIbXl4NnhLZXdLWUpsYjZWTE1TMUhiM0swNXVSU1pPQllvdGVUdjZCdVBvNTZzWkFmSFFkYV9GdnliQlhvVl82UkRzOXprbndlR1FGNDJSRTJJc0lWSEY5X2VWdmZQaV9ldWhFQ2VLVjdkSEYxVk1LXzM3eEZqMWRIS3ByUlNEQUNuN1Y2Sm1LMVpNSlI?oc=5",
       "fonte": "Tem Londrina",
@@ -369,6 +391,28 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Caminhonete capota na BR-277 após falha mecânica no Paraná - Tarobá",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRzZLS2dOZnk2dFc5bkQ0T193bXBPek5nbjNkWXhZb3JtLXFpRUZaX2REdXpoTUFxLWt2RUhMd2tkM0NfbFRrOUl0Yy15YTN4ZHlheWcwNjZPZDh1YmFSODZYUVVwNGZnNkRhZUt0dWFOeDNWZVdicnI5NWkzTHNOeWNTdkxOUmNuY3hpNzhiVU9nTzVHNTJVU1pKeGo?oc=5",
+      "fonte": "Tarobá",
+      "publicado_em": "2026-12-16T20:40:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Câmera flagra momento em que veículo tomba na BR-277 após falha mecânica em Cascavel - CGN",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObGg3TkhodGpsazRZdkIyclBjcmFaVk1YQmtrYk42eExwa2huLWZSTllyLWxlcVVBVGZKdVptRHVtbF9wUDlLR0VzdDJBM2NhSVhlalZCalh0Ymxld0NxS1kxaVFtZmRqTFRUMk1qQ3V4MkU1MzFhWTB1WHBObGRUT0Vla3ZvcTRiX1dlOWpzajJsMmlVNXhVNG5kMWhBVmVQNks5NDR1TW1TTy1sQW5NMkdIaHNNWS1qcExr?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-16T19:34:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -424,6 +468,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Alagamento causa lentidão e atrasa ônibus na Rodovia Anhanguera em Jordanésia - Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQTJZSGRBV0VERDQ2Y2F6QnBlWjVNRzY2ZkRXVUpBaXFteXR1V3ZFcVhGRG1BX0JHdGFON0psZnVQQXhNR29PX3FmMUVJVG5xNlVFUF9IM1hyV3dfRFc1aU9hd0JmcFNGMDZ0NHNCcWhyejBCN09QTDhkTDlKS2w0eDlSYk9yRTdUc2pScVdJQTM3N2VPUzZ5Ym5R?oc=5",
+      "fonte": "Mobilidade Sampa",
+      "publicado_em": "2026-12-16T17:46:15-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -647,17 +702,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre carro e carreta deixa quatro mortos, incluindo duas crianças, na BR-153 no Tocantins - Araguaína Notícias",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWF92R3ltSldENEhYVmZDb3RrQ3dXOVJrNGFtTTJ2cmhkUl9Vejg4N0gwZF9acTl2Z09HR2l4U1hzbjJlbXZRdGp0d2VXN3Fpc2lnVWxPc3NHZ1J3TVIxaTJueXlRSk93aXdWLUljdXlnSTItX0VqTnRrUWVTMmtMZlRFV1dkT2t4NXY4TnlJaS02SkJiajBzY1JUSHlrSlVBeG1SMF9aNnEwczI4dFQ4LWtzR1k4YlpmaFl5MVpUMTFEenp0NFhoU181SkhIb2JIYjd5Wm45NFlHUFRa?oc=5",
-      "fonte": "Araguaína Notícias",
-      "publicado_em": "2026-12-16T15:06:50-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Operação retira 420 toneladas de rochas de encosta da BR-277 - Portal BE News",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa0djVkY0TDhNSVMwY1ZfWFhCbkR3OWtRMi1EREtSWGl6bmRHYnFucUdjdG9wa0hDX1NrWS1oZTFNc3lVZXhTZTdFVXRtWHoxSjk0NVB4SGdEQlU3X0tDTWJ1Z19JRDJwTkx1N3FlLVZRWFBoQjJPVy1PZkJSYnpKMlowazJmVmRkYmgzYXc4V093Y1U?oc=5",
       "fonte": "Portal BE News",
@@ -699,17 +743,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Homem é preso com anabolizantes e medicamentos para emagrecer na BR-277, em Santa Tereza do Oeste - SOT",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTUxTZkVUeWpkejhSLS11SEpEU3EtVU8xd3EtbEpWV09hTi1iQTNDNHRGaUxPOGFwd2lQT1B0Y2RuaDJURG9RWXY3R1VwdUlLanhwMlNzWUw5WWpnSnRyemVUUkd0V1RGZ0c0YmpwS3FpaEJuSUVlQWU1V25DQ0pFM2h1WkVONG5EbG1JYTBfT2JVV0lhZm91ZG5qUi0tdTg1S0lFS3hIUDhvWElPRzZsMVBqUmJnN1VJakFkS2JVZHRqenE4TDJiVA?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-16T12:53:29-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -790,6 +823,17 @@
       ]
     },
     {
+      "titulo": "Menino de 8 anos morre após carreta com placas de Passo Fundo arregada de arroz tombar na BR-153, em Concórdia - Terra",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQbTZSVXpLUzhuVjN0RjN0TGhFUjY3WTFJY24wUFFmN0Q3ZDJrVkYybnA1U28tQXVXMkNiLW5sZ3hXdWpzWDF0STcxVTlOVEtmbnlaN2JKdXhPa19nZUZ3S1E4Z0d5VGc1bVFqMTkzakJyOWoyTGFuZWtndWpaOHkyNWVxQkFxckg0eFJNNzNPU19DdkhoelExMG5oNmFZaXpadzVqRURCa2VhblQxMTlGdkE0TzFzUWJQNWJlVEd4TEFucHROSko1dkRCTjk1OWZZa0RvVXdEeUtzUXJWaS0wbkh0c1FUVlhZeGs3bFJsMnVPZzNKZkh4UW0tWldBblZfNHV0S3JQWXVpSnZ4eExyUmpEdXc5MnRjNm5RbWJXZG43UQ?oc=5",
+      "fonte": "Terra",
+      "publicado_em": "2026-12-16T11:16:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Motorista foge após provocar sequência de colisões na BR-116 em São Leopoldo - Berlinda News",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ2NZYjhRWGNrZkNDQ1FBaHNERU5YUG5adHpWNlVEWnBFam0tbWRHeHphMWFSYUVBaUcxUlJBaDBad1otSzMyVVRWdlBoZ3JWODB6RWpVMDNyR2c2bUNYY1I1eGdYWVJfem9fQzAzX2lkSUcyWnlrSmNIVldac2tiTkJXWGpHTkFuMWZMWlNNaG1NVnh0eXdRc2ktbDllREZNQk4xNFVnZUpWZw?oc=5",
       "fonte": "Berlinda News",
@@ -831,17 +875,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "​EPR Litoral Pioneiro realiza operação especial com desvio na BR-153 em Jacarezinho - Portal da Cidade - Jacarezinho / PR",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWC1aRC1scHFMaS1EY3Q3RkNqVWpVMDRwNWc3LURuV2ZJeWpsNWQxY2VGU19zbVVwdzFzaUt5SW1TVGFCS0ttQWNNSlVZQjBnVHlzMHpvbDRlWXFDdG1zeFlFSTBMNzlmX1Jld3AtVUtxUUZNS1pxa1NjdlRQZTFicUpmQ1JSakpvS3FBNnNHMzRRRFRINWRZWXRaZmFiOVBETGN5VF9sbDZuSzg0TEVhUmk0bHVwbF9VZWc5N1NiTHZFSzhFQThjVDhfRzNZZVliR05OTktJWXdYZw?oc=5",
-      "fonte": "Portal da Cidade - Jacarezinho / PR",
-      "publicado_em": "2026-12-16T10:09:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
