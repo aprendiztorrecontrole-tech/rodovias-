@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T11:18:18.422369-03:00",
+  "atualizado_em": "2026-12-17T11:29:26.092342-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -269,24 +269,6 @@
       "prob_chuva": 90,
       "chuva_prevista_mm": 9.3,
       "vento_max": 14.1,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Conchal",
-      "uf": "SP",
-      "temp": 24.3,
-      "sensacao": 28.7,
-      "umidade": 85,
-      "chuva_mm": 0.03,
-      "vento_kmh": 1.8,
-      "codigo": 51,
-      "condicao": "Chuvisco fraco",
-      "icone": "🌦️",
-      "max": 27.3,
-      "min": 20.7,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 7.1,
-      "vento_max": 7.1,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
