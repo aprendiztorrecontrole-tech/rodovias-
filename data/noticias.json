@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T13:14:24.273829-03:00",
+  "atualizado_em": "2026-12-17T13:25:20.155623-03:00",
   "estatisticas": {
     "critico": 25,
-    "alto": 27,
+    "alto": 28,
     "medio": 5,
-    "baixo": 24
+    "baixo": 23
   },
   "itens": [
     {
@@ -163,17 +163,6 @@
       ]
     },
     {
-      "titulo": "Dois homens abandonam carro capotado e fogem na BR-369 - Mídia Sudoeste",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeFIyeEZFQmx6dlRLQWtjTzc4WnZUWXd3WkxUNzk2QXNGVXJHNUFORGxkY2pCaUhzeUtFbnVJNHhpLVNWeWlYUDNEcGR2NVFHM3o2LTlQZlZfbnBVTmJ1U0VRc0JEQ3dHWHgxQTJoRDUyMS1abTFxTi1aTDJOWHo1MDNtWlBGZnFRaXBvUEd1bUdoMjFEbWF2ZQ?oc=5",
-      "fonte": "Mídia Sudoeste",
-      "publicado_em": "2026-12-17T10:20:05-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "Acidente na Anhanguera mata um e fere cinco em Cajamar - Zatum",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTNhVVVrczVfUzRxQjNCc3lsb1AzTzdQcVpZMUNLYnZhVWF1VVZUZ2g5TjNIbUJFSlRBX3B3NDNETk5YRXU1MGhNQ2JqbmlpcTFNRWctTjZDWXE0WGcxYThZSDRRc1p2ZjBCbHRXVGo4N0xpWmRaU200VVJsaWV3WUM0WDFjSS01dTRxOHFNV2RobFFiNWtrQw?oc=5",
       "fonte": "Zatum",
@@ -207,17 +196,6 @@
       ]
     },
     {
-      "titulo": "Acidente grave entre duas carretas na BR-116 interrompe tráfego em Governador Valadares - Vale 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZWw3aF9FakFrY0h0eTB6aGdKSHFLMXlDaHBLbFNWc3k5Q21fdlQ5eEZteTFKMjk5NzFEcDkxR0dBaEQ1TWNFTlpmR0YxbUdVSm4tVW1CdEhjQmxFNnV6RDlBZ1pZOFNsbUVnMHFRYjlSS0R4alp2TndNUkx1NkhOME9EY2Zqd0FNaWVjNEpqQmI1ZGx5a0tfaHhWUlNqNGJ3enhqRHY3cmwybk13VGpDLXRSWl9YZlg5c3FnbXUzU21TN0VJMGc?oc=5",
-      "fonte": "Vale 24 Horas",
-      "publicado_em": "2026-12-17T09:36:52-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Engavetamento deixa um morto e cinco feridos, interdita Anhanguera e provoca 15 km de congestionamento na Grande SP - Comando Notícia",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaDV4cnlhdWV2bC1xWWliOTdzeGNVaEliZjA1U2F3UmFPUjY3ZER2QVktMGg2ZXkwRk8yUXZZQWJyNURqUWszVVBUa0pUcWhzLXhHSXowd2g2QkV0YU1oaThtZGgzbHlfeEVrVDh4dFVuWVBPUEFod2dRNDhhTXI5NktJRVk0TGYxYzZrZ3k3dnR3QmJfXzVPOVRHeVFqYXEzb1pva2hZUE9RSk5RbGlDRTJ0YURQVGxPajMzVW9xd0c4MTU5R2JoMHBPQ3dpV2xlQlgyS0FER1BDT3g4YkE?oc=5",
       "fonte": "Comando Notícia",
@@ -237,6 +215,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Batida com vazamento de combustível interdita BR-116 há 14 horas - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUd0UzdibmVuZkZEUENFU1otOGVNQmlUemtDeWxqRG5yek5TUk5UWDgtN1FlOEVXSXk0YldBRkxuOXRmUU44WWZYZWxIeG5nT1J2WWIzTEp4dDgwOS11VWFSVWIzN214LXRNRE85VjJhWE9ndEhrVDkzY0gtamo5Y1VMcmdOQ1FmUXZzaFYyQzh2QW9nM2JWMXBlaWpIMHhtWmd6OG1jV3hfYzBYXzVkTGJMc0jSAboBQVVfeXFMUDFSVExrV1g4c2lfUUxTb2ViV212Y0xBMTR6aEtpUHc4Q1hMbzFSaUwzU0dOWnZRV3p4Q2VaclVVdUd3Y1JpbkZ5d0lPWnJSYXZWMjJPV05ETzRwSFlIanhxdHZpcVVrZUtnT3pZdEpwR1JfTE5rUnVyTkJ1Z2VvV2ExSzFJUHFlY0JHMlczQWF5U0NHaVBhLUQ3UHVMV19DeHhjTlNWTWhHNk1xYVlkOGVhSWdQMXhZQ2xR?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-17T09:16:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -351,6 +340,17 @@
       ]
     },
     {
+      "titulo": "Acidente com caminhões de tijolos interdita Via Anhanguera em São Paulo - band.com.br",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcnV2a0l1UUJMbjNJdC1RM0V3enJLdmd0WUl2TjNNdmlkQmVZcTBnOVk5dk8yVzZmNERFa1JxdkhvWWFEY1htU2cwOHhISi1jNWRjZ0ZHWUJnWWRGNWROY1pCTXdHME9lWVdPVkVsZkJIRWNtTmpUY2RidXNGZDhaV19GeWdxdkR5cGR1dkJKeHRuUHNtU3JlRlpBSHNqM2pqXzZSUzVsR0RPWm1BVTlmYQ?oc=5",
+      "fonte": "band.com.br",
+      "publicado_em": "2026-12-17T08:42:07-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
       "titulo": "Jovem e adolescente ficam feridas em capotamento na BR-369 em Londrina - TNOnline",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMU1qX1FMekU4UmRUZWtrWHA1UHUtSllDR1duMFdHZGtXMmc2Vm1GNXZWaU15SlRrR2lxMldrRW8wVkFINE5obUduNnRUbTVnZ05sMjRkbVl6a2pVVDVVcnN0ZXNmbXRKY3NIZzcyektzeTlsdFkyUWtIc083akhuaXJBOEJBakRJUlFJeVh6ZXpwQTliMkhrUDl2eEZFMlBKQ3pZODl2MnlhT3pNZkplM0R6cEtmeUlZOU1IMVRJONIBygFBVV95cUxQYldOQm5QYTRpY2pRc1JkOG9RWl9QMktYNm12THllY3l4NF9ZdlVmWmV0S2NlSFV6dTB2WGZ3RENQTkpIR0M0RjRnVTdUR1owNXRXb3NSVWZMemNLbmxMbmFTMWEwRHZ2LWF1LXhZYVBzMFNlZlI3UGVOSHBtQ3VkX0RpUzFnZDY4ZFNTdFlnTUk3TTdTVDMzZmtxaHQ1RUU3UmtaOWtIUTIxbXEwLTFfMHg2ZVNCZ1V0bmpuVzFFMEJFbThJMUpPVXBR?oc=5",
       "fonte": "TNOnline",
@@ -428,17 +428,6 @@
       ]
     },
     {
-      "titulo": "Carro capota na BR-369 e dois homens abandonam passageiras - Tarobá",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNczBLejgwUFNHSjBpOFJya1dlWGtReS1GTlpOZGdSNlprUnREX21lTkJuWlRtaFc3SUhuNzg5Q2ZTZ0NWOU9GV1VfSGhHdTJEV3hyOUd0TDZOb2VDOHJwbzFrdkQxMmFRYmQyZUtmWGt2NTBESkxSTnZIelF6eVZKLUlvcE5MNmJHUXZWNjQ5emxZNC1TMEVxbU51Tzk?oc=5",
-      "fonte": "Tarobá",
-      "publicado_em": "2026-12-17T08:00:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "PRF atende capotamento com fuga de ocupantes na BR-369, em Londrina - Canal 38",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHRDVGpZNkZTYlRoQXk0UnRlNC00VEt3VVBMTXFFNVlzbWpNb2t5U2l1Qk05NXVyczNxSDA2NWxOQ29pOFY0VXRpUWVGWWViT2xWWXhuaVd5ZGlsV3ZObnItcm5seHBzWHYyTl9lQWZkc2VYNTA3V2d5VUwwc0xxV1JTOVpXbVpJUWdvbHFNS3NGblEw?oc=5",
       "fonte": "Canal 38",
@@ -447,6 +436,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "BR-116: acidente entre van e caminhão com combustível interdita a rodovia em MG - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0hIV3Q1TEpYRUxFVHI5aE8xMzczNnZ0amRVSmZZT1dzc3JRM1hWRmFwR2RHMDF4WDh0QnlIdjhUQUdrbHctWEJvVUdndzBfc0tVWEktYVQ2YkJ4QXRMcEdxdnZGUk1ER2tKTjJqMG05UHRja1haYVZpYUE4NkRkdU5VcFlTUVdBdkFaYTNfRERTR0ZIWjUwczZlWDdkaTU0bVRXeGFlUGcxYU1DdHUtNHNpckg?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-17T07:30:34-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -780,6 +780,17 @@
       ]
     },
     {
+      "titulo": "Caminhão carregado com tomates bate em barreira na Dutra e deixa três feridos em Cachoeira Paulista - MEON",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMHBNTVROWmpjSmpZUlJRa0dDb0w4d0Z1R1luUXI4cjBvNW9BdEx4Q0RPQTNmemc1WG1zUlpIRVpVbl81aXBYck0waFNaZUtRbEVBUzRqelNfM2VabTVFNWNyVkZveUpraXN1c0VkR1NpSm1lWGVhcTVwWHJQWVprb1JzaXR0Wll3dERBVDRaOWNCSGpscldoTlhpMkRiOFhFaGRlYThYdDR1VE9ZdElGdlRzZTdGcHduRkg4OXNKbzJfNGJCNC11bDhHVXhqYWd2cWVhVXpER1ZqWGZxeE95VkpzdDM2Q3lFLWtKSTJwZVZkeVRUbkpHY1VZbkhVNDFsTGloaGRXVGllUGdQTEhBY1NqU2tJOFE?oc=5",
+      "fonte": "MEON",
+      "publicado_em": "2026-12-16T16:38:09-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Etapa de recuperação da ponte na PR-411 é finalizada, entre Morretes e Antonina - Estradas",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3pJbUFGdnRJTWhnS0ZuNTZIcmNCRHBveG5fOXNfeTNJQ3hCNFdRa3VscDBFRE1TaXJDTGJBQXNXakdha2JSb183T3Y2Qm9WZllTUjRTTGRMM1lacnFOYm13UksxZk5SVkptRFd2QmRpdlEzWFhSbkh0NGhzeXZPUHJWNVowMl9PZDdEVEVZaTYtaXlLZlJMbVJzRzk4Y2VyeFlqNGVB?oc=5",
       "fonte": "Estradas",
@@ -865,17 +876,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-153 em Japira: motorista de van de 63 anos entra na contramão, bate em dois caminhões e morre no local - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9USW5hSVhTSGN5bG1XRlhtRUlhcHZSWTRYVV9LVllVRTBTTTBuNkNYb3dNcUpUb3V1N2djSmZ6a0MzRkJSY211X1FIdF92X1VnSGJ6MU44RmVua1BWTEVMNVFzRkZDVHJZVGZGZjlkN3d1bjdLeWQw?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-16T13:45:41-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
