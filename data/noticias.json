@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-17T12:57:41.572387-03:00",
+  "atualizado_em": "2026-12-17T13:07:03.449211-03:00",
   "estatisticas": {
     "critico": 25,
-    "alto": 23,
-    "medio": 6,
+    "alto": 25,
+    "medio": 5,
     "baixo": 24
   },
   "itens": [
+    {
+      "titulo": "Acidente entre carreta e carro deixa cinco feridos na BR-381, em Perdões; vítimas foram trazidas para Lavras - Jornal de Lavras",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wWDgzbHE0V2NkUlY3b3dEdUJoNGplRDdpMEZWTUtBSFdsb2p4TUdrUldKcmNYcEoxczFxLUk0bWdwakxHaklYOEwxdHlvdDJ1WGVQYko1T3NUVVFPSTJrTVFTMVZiRHFQWUpjcmhn?oc=5",
+      "fonte": "Jornal de Lavras",
+      "publicado_em": "2026-12-17T12:55:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente com caminhão-tanque interdita trecho da BR-116 por 16 horas em MG - G1",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS243bnJzR0lmNkF6SVJHMVVnaEJobmJUMWNIWGl6NDB2dlVWc1VxUHpBOHlhVkwxWXVWOWp1cEhBUm11TGE4Mkpub1hrVW1ORklDQjM5cWl6Mk1wZld6d1ZfU1Nqd2dUWjFWei1MNUJjNVU1Z092dWJuclZKNFNRY0xQMFJBTkZhdDZuOUpQNVMzLUhlVVh1cVNOZkFQcjkzb0ktTkRlWEVqQVRBZVNmUVBIRGVZS0pDRUtnU2RHMXo1QVFNSnA4aXVsSXbSAdsBQVVfeXFMUEJJWE5xb21idFJibjlWYnBpeFA2MEhWdGpob21qMGxHVzlkblA4X2xhRHZUdVIxNzFHc3Fvc3JxbkVyeUthbUdfUEtxQ3owM3A4RlhmQzRVdmJRXzBHODJobVlweGpSeUxrYVpfOU9fVGJicGYwZ2lBUHpBMENoN2tLRnB4c21pZjhUMGVQaWNNSDg2RDRyTExMX1lRY3d6TVIweDdWdGZqR0o5amtyYnJhQ0p1SEdBM01aaXRucGFkWUM1Mk5hZkpEeFpNZi1nNm5HT2NwMHFoWVln?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-17T12:54:26-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Quatro vítimas de acidente na BR-153 são identificadas no TO - Jornal do Tocantins",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbF9RNF9JaV9GQUNhSG9WTHZLY2h4MmdBcG9aZkJ6T25vZWZ2S2xTajhjNmVxTXNlaW9qa2dDM2JROUVyNEprblJkZktEQ0ZZblI3RV9EWmlacDlBaEZKV01uS1Vpc04wci1lckNoMGdaS3J6N3NPdG4xYjAwV1N1ck5jR3dvYW1OOFJpX2JucW5KcURWUjE4UTJPWWd5cUk3S3V1Rmp4NnVJOTJmQmNMWUpIMjVEQQ?oc=5",
@@ -119,6 +141,17 @@
       ]
     },
     {
+      "titulo": "Dois homens abandonam carro capotado e fogem na BR-369 - Mídia Sudoeste",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeFIyeEZFQmx6dlRLQWtjTzc4WnZUWXd3WkxUNzk2QXNGVXJHNUFORGxkY2pCaUhzeUtFbnVJNHhpLVNWeWlYUDNEcGR2NVFHM3o2LTlQZlZfbnBVTmJ1U0VRc0JEQ3dHWHgxQTJoRDUyMS1abTFxTi1aTDJOWHo1MDNtWlBGZnFRaXBvUEd1bUdoMjFEbWF2ZQ?oc=5",
+      "fonte": "Mídia Sudoeste",
+      "publicado_em": "2026-12-17T10:20:05-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "Acidente na Anhanguera mata um e fere cinco em Cajamar - Zatum",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTNhVVVrczVfUzRxQjNCc3lsb1AzTzdQcVpZMUNLYnZhVWF1VVZUZ2g5TjNIbUJFSlRBX3B3NDNETk5YRXU1MGhNQ2JqbmlpcTFNRWctTjZDWXE0WGcxYThZSDRRc1p2ZjBCbHRXVGo4N0xpWmRaU200VVJsaWV3WUM0WDFjSS01dTRxOHFNV2RobFFiNWtrQw?oc=5",
       "fonte": "Zatum",
@@ -149,17 +182,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Acidente grave entre duas carretas na BR-116 interrompe tráfego em Governador Valadares - Vale 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZWw3aF9FakFrY0h0eTB6aGdKSHFLMXlDaHBLbFNWc3k5Q21fdlQ5eEZteTFKMjk5NzFEcDkxR0dBaEQ1TWNFTlpmR0YxbUdVSm4tVW1CdEhjQmxFNnV6RDlBZ1pZOFNsbUVnMHFRYjlSS0R4alp2TndNUkx1NkhOME9EY2Zqd0FNaWVjNEpqQmI1ZGx5a0tfaHhWUlNqNGJ3enhqRHY3cmwybk13VGpDLXRSWl9YZlg5c3FnbXUzU21TN0VJMGc?oc=5",
-      "fonte": "Vale 24 Horas",
-      "publicado_em": "2026-12-17T09:36:52-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -213,17 +235,6 @@
       "publicado_em": "2026-12-17T09:11:26-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Vazamento de gasolina mantém BR-116 interditada após acidente - O Tempo",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLUJERTNXVEVTNTR5ZHNBY3JGZW1nWnJacEY1bFhwX2RYSFV5NnJYNm5TeUg0cUM1enk4MVQwTkt1aGlzMTFrTVhIcjJCazVRLTBKMDRENzB5VEd3RFMyTG1uR3NZaFJobWp4NHFtR01LOTJLeFY5TUI0allfOENrcS0yeE9laFBQWDVWc2RUcER6ckZ0SW5MaFo4c0M5c01xblJrOU16OTFxQUsxVWpERlBqOHRnY2c1U3lEc2F0TkVQcWRJQ2lSeUhZeUZIRl9kOFEzbnlXdHk4cFNNdV8xRktkbDgwdzJCa2doV0VyaVExZw?oc=5",
-      "fonte": "O Tempo",
-      "publicado_em": "2026-12-17T09:05:41-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -340,17 +351,6 @@
       ]
     },
     {
-      "titulo": "BPRv realiza grande apreensão de medicamentos na BR-277 em Santa Tereza do Oeste - Coluna do Meio",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRi0xY1ZHc21ucHlyZmthMmdzLWl4by1Icnc1Rm1ORGZlQUVILW55T3FFdFBEbFEtVWZKeTNzbmV6cnFyWEk4Q0xSOWZCUHVzZDc3ZjFXV2wwQXZfZlZmalk3dnVQNWM4SmUzcmZVX1gzaC1ISWItM2IxVEt0LWl3SXNPZDNKazlnRHJDVVZJM3lIM3BTbmlReWxTYU53bkVDS05WdE5MSTlJNjMxR2hUbHktQWRZaHJWMzdSTA?oc=5",
-      "fonte": "Coluna do Meio",
-      "publicado_em": "2026-12-17T08:23:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Últimas imagens do PRF Kremer durante fiscalização na BR-277 - Coluna do Meio",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzhYYnp5U2ZvbTRHODlycE9fQUtBV2ZrTkVZV2ppV3lheDRlUmdJaXdJMzltVTNyQTRtajNLbFFaWXZwenE3X3BKbjFzNW1EODBDQjBuR3VrY0xPTUI4WHltVTY4RUpNZXREMVZfckhNVWhYMTRHbVg2Z2VzRU85d3puTjdUUW9mdW5lR1dpQ2VBOTl6OWZoOW01NXo0T0w4SWc?oc=5",
       "fonte": "Coluna do Meio",
@@ -392,6 +392,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Carro capota na BR-369 e dois homens abandonam passageiras - Tarobá",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNczBLejgwUFNHSjBpOFJya1dlWGtReS1GTlpOZGdSNlprUnREX21lTkJuWlRtaFc3SUhuNzg5Q2ZTZ0NWOU9GV1VfSGhHdTJEV3hyOUd0TDZOb2VDOHJwbzFrdkQxMmFRYmQyZUtmWGt2NTBESkxSTnZIelF6eVZKLUlvcE5MNmJHUXZWNjQ5emxZNC1TMEVxbU51Tzk?oc=5",
+      "fonte": "Tarobá",
+      "publicado_em": "2026-12-17T08:00:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -439,17 +450,6 @@
       ]
     },
     {
-      "titulo": "Diretoria da ANTT fiscaliza obras e serviços na BR-381 - As Notícias Online",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdl9PUUk5NWh1Nzd1aWJaTTl0b1B4cXhCVlVocHFva1pOTGl2V2lBRjNVUDFzRXYtU1dOUWpuek1qZFhzMDVVUE80R1F3bFFQcnNLOERxT1U2bUxBZnNvbGhJbmtJVXZyZE04eDFjOXhPMDVXblVyU1lGY1dYUWJCcXFjUVBpUGxhX3BELTBCREo5c3B6SDBwcEw0S3RLb2M?oc=5",
-      "fonte": "As Notícias Online",
-      "publicado_em": "2026-12-17T07:25:38-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Tombamento de caminhão é registrado na BR-101, em Joaquim Gomes - Já é Notícia",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0lBVG4tLV84NXBfaGFLak1BdFBGVmFicXotRFhKNG0xdGd6T1AwR0RIaF8zWll5NHU1ODItUlVDV3ZXZGtXQnVmanBLR1JNWlRvQjJDVzQ2bkdRdDlMcGdKRTU1eFRuci1qRUNGNE8ydWxXeDhtZl85OXNnRFYwTUNqSU1SMTl3QjV6UmFUZC1xaWgyMHFNWXUzT0RVRnNRTmNzS2pEUzc2SmdVM2oxTm9pVUwwWUJlZ1pr?oc=5",
       "fonte": "Já é Notícia",
@@ -458,6 +458,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Colisão entre moto e caminhão deixa dois mortos na BR-116 em Arroio Grande - A Hora do Sul",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDVUODE5Mksyd1JybndjMmg3WkFramJtNU9uT1p4X1JPY0EwWVRyQW9CS1hkS2JCLVo5SUtTRDBIN1lGMlR4MWl0S3l1cTEtQ25xTV9NSk41Njk3NE9pYnp3YUhrbklOLXZueGRsRXItbmNqZmNma1hxS2pSRlBqRF9UQTFiZ3g0MTRYZnBpMUlybzMzUE4yM2ZGd3NkMnBRdmhSX0VPNDZiWFU3ZW1qZmxtTDJjUzVoUXRuUXVVaw?oc=5",
+      "fonte": "A Hora do Sul",
+      "publicado_em": "2026-12-17T06:58:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -502,6 +513,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Acidente com caminhão-tanque interdita BR-116 e provoca filas de até 10 km em Teófilo Otoni - Diário Tribuna",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rekRUZ0V3TkxoaVpxX3VSSUh3TEJhX0JDOWU1NTliMWowTmMtZm1jR3FsZ2pMUjZydFJ6eW9QYVo4eXBjNzRMU3V5ZHQxUdIBU0FVX3lxTE03UElMQkxNaTNORERfTVpCV3ozZUxiMWJfUXV2M1pFWXdzZ29EYXFVTjBoa3pQMngtQkRZcHlXUUk3WjBDaEJKcWNYZVVISVpnd0ZZ?oc=5",
+      "fonte": "Diário Tribuna",
+      "publicado_em": "2026-12-17T05:27:10-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -612,17 +634,6 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Motiva realiza ação na Fernão Dias para alertar motoristas sobre os riscos do excesso de velocidade - Jornal Estância de Atibaia",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSmhSbFBPSTlLSFE3Ymw3LVFLMXVRbVdENFN1d2lsMHk3NW9Rdjh6b3JIa1U1b214OEQ3Z3RlT0x3aVZSZXRDMUtPNWxGaGs3UkU3QzRILTFGOEZTTmk2bEdvS3huUUVHeTlSZWlLd3hlYU44Y0JNeHBPbi1uQnBzZjFKQ0hsU254YUVrLUY4T2dfWXFXeWxkd3JNZmpNNDd2UGpOcm44SmwyRlQ3SkNfQXR2NlU1VTN6MGpBOUJRSXhGRWxnWFZKb1pVenhxQkhIX0JEVzVn?oc=5",
-      "fonte": "Jornal Estância de Atibaia",
-      "publicado_em": "2026-12-16T17:33:49-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
