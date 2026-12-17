@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T10:43:03.054228-03:00",
+  "atualizado_em": "2026-12-17T10:50:26.707600-03:00",
   "estatisticas": {
-    "critico": 22,
-    "alto": 23,
+    "critico": 23,
+    "alto": 21,
     "medio": 4,
-    "baixo": 30
+    "baixo": 28
   },
   "itens": [
     {
@@ -61,17 +61,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Batida com vazamento de combustível interdita BR-116 há 14 horas - Estado de Minas",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUd0UzdibmVuZkZEUENFU1otOGVNQmlUemtDeWxqRG5yek5TUk5UWDgtN1FlOEVXSXk0YldBRkxuOXRmUU44WWZYZWxIeG5nT1J2WWIzTEp4dDgwOS11VWFSVWIzN214LXRNRE85VjJhWE9ndEhrVDkzY0gtamo5Y1VMcmdOQ1FmUXZzaFYyQzh2QW9nM2JWMXBlaWpIMHhtWmd6OG1jV3hfYzBYXzVkTGJMc0jSAboBQVVfeXFMUDFSVExrV1g4c2lfUUxTb2ViV212Y0xBMTR6aEtpUHc4Q1hMbzFSaUwzU0dOWnZRV3p4Q2VaclVVdUd3Y1JpbkZ5d0lPWnJSYXZWMjJPV05ETzRwSFlIanhxdHZpcVVrZUtnT3pZdEpwR1JfTE5rUnVyTkJ1Z2VvV2ExSzFJUHFlY0JHMlczQWF5U0NHaVBhLUQ3UHVMV19DeHhjTlNWTWhHNk1xYVlkOGVhSWdQMXhZQ2xR?oc=5",
-      "fonte": "Estado de Minas",
-      "publicado_em": "2026-12-17T09:16:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -241,6 +230,17 @@
       ]
     },
     {
+      "titulo": "Gravíssimo acidente com mortes interdita Anhanguera em Cajamar - Destaque Regional",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVgwYk9BR1J5SnB6RURJM1BLZWNiaU1VQXlyclBISG1Eam5sOVMxSXRqMkkxSUg3SzlYT3hLZFFLR2VHb0ZYNktwNWU3dEd3OGdqb0lJcENkYlYwRFduWTNWS19zdm5rVjk3R1A1MTNqejNSNHJJT2VkUzZmd0JUbmJEbUYyV3A0eGdNclc0eVJ1ckQwdjRHRXdRQQ?oc=5",
+      "fonte": "Destaque Regional",
+      "publicado_em": "2026-12-17T08:06:43-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
       "titulo": "Dois homens fogem após capotamento e deixam jovens feridas na BR-369, em Londrina - Portal 24 Horas",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNczczZF9RTDZjWkVDR1NnWUJYQzFLTl9iX0U4amVBQm1VUkU1ckpFTmEyc2NpZzRtYmJ0QW9RREQweDlHMXNkOHFNaGhwejJxM09qRE0yanVXNDN0OHVleDVfT0FnT01IMGFQSFBORTdseVVHQ3lEUURMZE1RWW9fX0E3UVlDX3ZRdjJheWdGa05ja0RKc0lZemYzZ3FTQWFPLTE4d2xyOTRrbXp1dnFCYUhmTTB4NVV0RjBYbU1VX0tUa3kxYUItajNxeXFhV0R3VF9kczNVNDZ2eHpVMVE?oc=5",
       "fonte": "Portal 24 Horas",
@@ -274,25 +274,14 @@
       ]
     },
     {
-      "titulo": "LONDRINA –Dois homens fogem após capotamento e abandonam passageiras feridas na BR-369 - blog do berimbau",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOThYVlhqRER6bDl0TGpBRjVDV2JhdG4zbU1neU9aQWFnVDc3MG5BQ1RtSHliWTFmZHkzMzkyMVM1VHVlQkdxOTVVS3RKRHhoZWRudzdMTlFkN0lyMjIyVUo5Q0ZRVUtFdDRmYmZ6TlJjeml6WG8zT2dxSGM4WGljeVU5dUZlM2VTNnd5TldLQUhSSjktcHR3cU4wc3o5YXpsajhiZ09vMl9ZYjJOdEUwV2FHbw?oc=5",
-      "fonte": "blog do berimbau",
-      "publicado_em": "2026-12-17T07:46:45-03:00",
+      "titulo": "Homens fogem e abandonam jovens de 15 e 18 anos feridas após capotamento na BR-369, no Paraná - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2g5N3Rib1lJS25tRDdnbzQzbDBCQlpwbHhWd3VNNzYzc1pVM3VfMjRBRDRDelZnUFFtZWlBSVNOeTVCbW1abnlOM0FGbE9GOEZGM3N5eUF1c3Y4M25QV1BJU08waVlMNXBwSGtlakswOXRmRVp2c21HOEJLME1zX1M1ZTNkenNZWk5JT3lQaTRQQkdwemFiQkJVVl9jNzBMelhKUTBxSEtWeGhGVGI2X1VvMm0tU1Az?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-17T07:41:31-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Acidente entre van e carreta com combustível interdita BR-116 em MG - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0hIV3Q1TEpYRUxFVHI5aE8xMzczNnZ0amRVSmZZT1dzc3JRM1hWRmFwR2RHMDF4WDh0QnlIdjhUQUdrbHctWEJvVUdndzBfc0tVWEktYVQ2YkJ4QXRMcEdxdnZGUk1ER2tKTjJqMG05UHRja1haYVZpYUE4NkRkdU5VcFlTUVdBdkFaYTNfRERTR0ZIWjUwczZlWDdkaTU0bVRXeGFlUGcxYU1DdHUtNHNpckg?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-17T07:30:34-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -395,17 +384,6 @@
       ]
     },
     {
-      "titulo": "Acidente na BR-153 mata quatro pessoas - G1",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHlwMGtsbjROWnE5OTdkYzdjTGNhYnppNnlveXlwc21aaXh4TzZGT2FpN3JEWDBFTlo4amROYUg1UzhXRFY2dWc5UjREMDFzaTdDaW1KcVg5SERBaEFDTFhzeXJMVFY0UEVWRHFHYUl0WF9Ic0ZrQ0NyRUlFeEpOTjd5SnNiWVJCMkhGVldWM0k0M1d0QnVtV1BuVXZtSHI4bkpWdDFmM0Vyb3drS1ZxcndrVnRnd9IBxAFBVV95cUxPTTJ0NEE1RjI5MDdhNmcyYndWMkRWQmZtd0d4V3BwWUtoVHU0Uk9DeFZ3YWFvZ3U5R3RTX2NSMGNVV1RsaFpoazdmZm9UbVJ1U3J4X0RUOEwtS2VsLVFQRGFrcG5XU3JJOTJnY3I2VUM1clFwZ2tkQ28zdFNiRnBfeXF5TzhJdDh1ZzAwdlZiOGNiZ0MyazdDbWhlZmRSSVFsZWxTYi1Ock9UX2h0X2VPYmNwU01YRlJEdjQtejRxeC1mWUt6?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-16T21:34:43-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Caminhão com 42 bois tomba na rodovia BR-376 em Ortigueira - Tem Londrina",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3duU0dnd1RIbXl4NnhLZXdLWUpsYjZWTE1TMUhiM0swNXVSU1pPQllvdGVUdjZCdVBvNTZzWkFmSFFkYV9GdnliQlhvVl82UkRzOXprbndlR1FGNDJSRTJJc0lWSEY5X2VWdmZQaV9ldWhFQ2VLVjdkSEYxVk1LXzM3eEZqMWRIS3ByUlNEQUNuN1Y2Sm1LMVpNSlI?oc=5",
       "fonte": "Tem Londrina",
@@ -502,6 +480,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "PRF Kremer: vídeo mostra fiscalização antes de atropelamento na BR-277 - Band",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYVc3U2s2cDZob1U4SS1iQlhWSmtZT05oeFBSVmdCMlNfa29wNjlTVHN0WEhFTkxrMENXV1dyZUlHZDliR19oQlhNTDNrYVZZZFYzem55UFM2anJLLTdTa0hVbUFrZ0VWbVI1S1RKVml6Z1RFMHZURS1JaWRJbGo0S2piZXBPb19nQVpBVFVJamxEUXZlajlaU1RLbkZ3SGRoMlMxVGRYQnY?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-16T17:32:06-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -648,17 +637,6 @@
       ]
     },
     {
-      "titulo": "Idoso de 82 anos fica ferido após ser atropelado em via de acesso ao Setor Industrial de Nova Bandeirantes - notícia infoco",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNlpfTWN5UGpLOXdadVJPazVHNWVxUXRYQ2ZYWFpjdVpqSFRGdnR0RWtFbzlsbVJiLTFydXpKeUdFMWFYcnNMMmtlTnRVMTJyM0hTcnU0aVZ2ci10ckpxdVl1U0RsbGR4bEhpQW9aWnNqUmRJTFZkMnI0VWxpZFZHeVB3ZVRuYm0zQWNBMWQ2VERHVFBfR2JkQV9WY2E0Y3QxZXRQTDdkM0xiY0M0YmtNUWxpS1VSVWotdDNMWGVRdUNzckRkcEw3SXVzcTYwS1AwX2I0SDJnYVBvQnd5QjZPNHBVcDZ5LXpt?oc=5",
-      "fonte": "notícia infoco",
-      "publicado_em": "2026-12-16T15:56:06-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-153 mata duas mulheres e duas crianças no Tocantins - Jornal do Tocantins",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcF9GTHFha1BWa1dhemtVbTU3QjNBNEpmekZibHhqR01ob2Y2dnNyU2ZjVEtwd3ZRRmlreC04RXUwUVFyS3VidnRaT1pibF96REt4Mnh2NmFCUWhQMllQR0NJelI4Y3hPczJLUUVtaXJtSDdsSDM5aXpxcmcxVXNfejBwaXduaTAwTVprdkR2WnB5bm9sa2E4UWpYWkxWWlV5eW94aDIydlZIcmI4bTNUUHlteEdDR05QRzJLTkZB?oc=5",
       "fonte": "Jornal do Tocantins",
@@ -700,6 +678,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-411"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro e carreta deixa quatro mortos, incluindo duas crianças, na BR-153 no Tocantins - Araguaína Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWF92R3ltSldENEhYVmZDb3RrQ3dXOVJrNGFtTTJ2cmhkUl9Vejg4N0gwZF9acTl2Z09HR2l4U1hzbjJlbXZRdGp0d2VXN3Fpc2lnVWxPc3NHZ1J3TVIxaTJueXlRSk93aXdWLUljdXlnSTItX0VqTnRrUWVTMmtMZlRFV1dkT2t4NXY4TnlJaS02SkJiajBzY1JUSHlrSlVBeG1SMF9aNnEwczI4dFQ4LWtzR1k4YlpmaFl5MVpUMTFEenp0NFhoU181SkhIb2JIYjd5Wm45NFlHUFRa?oc=5",
+      "fonte": "Araguaína Notícias",
+      "publicado_em": "2026-12-16T15:06:50-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -832,28 +821,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Menino de 8 anos morre após carreta com placas de Passo Fundo arregada de arroz tombar na BR-153, em Concórdia - Terra",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQbTZSVXpLUzhuVjN0RjN0TGhFUjY3WTFJY24wUFFmN0Q3ZDJrVkYybnA1U28tQXVXMkNiLW5sZ3hXdWpzWDF0STcxVTlOVEtmbnlaN2JKdXhPa19nZUZ3S1E4Z0d5VGc1bVFqMTkzakJyOWoyTGFuZWtndWpaOHkyNWVxQkFxckg0eFJNNzNPU19DdkhoelExMG5oNmFZaXpadzVqRURCa2VhblQxMTlGdkE0TzFzUWJQNWJlVEd4TEFucHROSko1dkRCTjk1OWZZa0RvVXdEeUtzUXJWaS0wbkh0c1FUVlhZeGs3bFJsMnVPZzNKZkh4UW0tWldBblZfNHV0S3JQWXVpSnZ4eExyUmpEdXc5MnRjNm5RbWJXZG43UQ?oc=5",
-      "fonte": "Terra",
-      "publicado_em": "2026-12-16T11:16:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "PRF apreende revólver com cinco munições e prende dois homens na BR-277, em Santa Terezinha de Itaipu - SOT",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOak1nZXR1SnZmZzJGdl95cTZqNWlLdnVhd1lQeWVSY0ZVNXp6NU01cGxxUmlGdWpuSFJGUTZXUVNjNzBpYlViVkw1Rm83MWRWakEwNXBxSnR5LWNVS2htem9ySTBBTG9BWUJ0VDNLN3cwemgtRk1YMTI1eUU3THU1dm8wSlZWcTF1aFdfMHk2REhILWdGMjJmQjhrb1lOQ1pFZWpOVWlaYTJjQlBQOHZ5U0s5aEJ5VjdDSDQxRWYxUjhHaks1N0NzM2luN1Bndw?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-16T11:13:25-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
