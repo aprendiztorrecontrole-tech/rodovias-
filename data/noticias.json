@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T10:41:08.470100-03:00",
+  "atualizado_em": "2026-12-17T10:43:03.054228-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 21,
+    "critico": 22,
+    "alto": 23,
     "medio": 4,
-    "baixo": 28
+    "baixo": 30
   },
   "itens": [
     {
@@ -395,6 +395,17 @@
       ]
     },
     {
+      "titulo": "Acidente na BR-153 mata quatro pessoas - G1",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWHlwMGtsbjROWnE5OTdkYzdjTGNhYnppNnlveXlwc21aaXh4TzZGT2FpN3JEWDBFTlo4amROYUg1UzhXRFY2dWc5UjREMDFzaTdDaW1KcVg5SERBaEFDTFhzeXJMVFY0UEVWRHFHYUl0WF9Ic0ZrQ0NyRUlFeEpOTjd5SnNiWVJCMkhGVldWM0k0M1d0QnVtV1BuVXZtSHI4bkpWdDFmM0Vyb3drS1ZxcndrVnRnd9IBxAFBVV95cUxPTTJ0NEE1RjI5MDdhNmcyYndWMkRWQmZtd0d4V3BwWUtoVHU0Uk9DeFZ3YWFvZ3U5R3RTX2NSMGNVV1RsaFpoazdmZm9UbVJ1U3J4X0RUOEwtS2VsLVFQRGFrcG5XU3JJOTJnY3I2VUM1clFwZ2tkQ28zdFNiRnBfeXF5TzhJdDh1ZzAwdlZiOGNiZ0MyazdDbWhlZmRSSVFsZWxTYi1Ock9UX2h0X2VPYmNwU01YRlJEdjQtejRxeC1mWUt6?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-16T21:34:43-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Caminhão com 42 bois tomba na rodovia BR-376 em Ortigueira - Tem Londrina",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3duU0dnd1RIbXl4NnhLZXdLWUpsYjZWTE1TMUhiM0swNXVSU1pPQllvdGVUdjZCdVBvNTZzWkFmSFFkYV9GdnliQlhvVl82UkRzOXprbndlR1FGNDJSRTJJc0lWSEY5X2VWdmZQaV9ldWhFQ2VLVjdkSEYxVk1LXzM3eEZqMWRIS3ByUlNEQUNuN1Y2Sm1LMVpNSlI?oc=5",
       "fonte": "Tem Londrina",
@@ -439,6 +450,17 @@
       ]
     },
     {
+      "titulo": "Vídeo mostra últimas imagens do PRF Kremer em fiscalização sinalizada na BR-277 antes de ser atropelado - Umuarama News",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeU9Oc0ZUaE5WYzFJRTRHVmZ0aFd0M3I1VmpJenRLMlBFZl8wSjBGQTFybmxpY3JJd2lVS1ljY0hxVHdDaFB5Mm43Q01Bd0FnbmpyWHhjMlBLMDZmTElGT29QdjI5STVTQzF3UXZhXzBld3FsdmlUUGtmUTFYamZuMms4cjNZeXVCWFJYcHZkWjNNdHctT05ZWUNhUG1tSEh1N3I0RVA2VTV0WmhpZk15NG5UaG93UmpyMEFlY2c1TnNZNm8ydzdvYzlZM0x0Q3RxRmVNMmpwbllXSUpYWTU2VE83RQ?oc=5",
+      "fonte": "Umuarama News",
+      "publicado_em": "2026-12-16T18:29:08-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Carreta tomba na BR-376 e provoca fila de 3 km em Ponta Grossa - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Bd0paaDBLejBWWVRtRkFNdHNEZUdmUEwzT2pFaURoYzAxckNfLVdXMEp0V3ZaQnBuTC1UWlpzTUstQllZZWFwMXV2dTZiSGtnRWE3bGE3R0syYkZfZmpVSmFTeUppYlM5cXYzYy1lSXBKUQ?oc=5",
       "fonte": "BNT - Boca no Trombone",
@@ -480,17 +502,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "PRF Kremer: vídeo mostra fiscalização antes de atropelamento na BR-277 - Band",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYVc3U2s2cDZob1U4SS1iQlhWSmtZT05oeFBSVmdCMlNfa29wNjlTVHN0WEhFTkxrMENXV1dyZUlHZDliR19oQlhNTDNrYVZZZFYzem55UFM2anJLLTdTa0hVbUFrZ0VWbVI1S1RKVml6Z1RFMHZURS1JaWRJbGo0S2piZXBPb19nQVpBVFVJamxEUXZlajlaU1RLbkZ3SGRoMlMxVGRYQnY?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-16T17:32:06-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -560,6 +571,17 @@
       ]
     },
     {
+      "titulo": "Vídeo mostra últimas imagens de policial da PRF trabalhando menos de 20 minutos antes de ser atropelado na BR-277 - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVzdEWmROaXU1QUViU3JFQllBdWVsSU12NkROdU1fSUlfcVZ1WHBSYTIzUWlPUEdQSlNKV2tCNHJQRGJ3UjNGRmwwZWozVTNrZmFFeVZCdXJhZGJYQzEwcEJSS0tJVXRIS3hSVmxROFYwamQ4X0hpb01uUFVUd1BhOEN5bHI3eUNuZ0FtTUpaQVRuNTRGWXFsQ0JDOUpTcFZtcDB5U3ZSMHRld3JuaExfSFRTM1QtZFRGaVc4VTVZcDRDRzVFYUQtTkZ4YXNiX0pmMnFCeA?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-16T16:49:51-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motorista fica ferido após carro invadir contramão e bater em caminhão na BR-116 - G1",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPalNWaUpFQ2FMUXB0WllJbExwRmNRS2VCZjNOaFZsc0pIS3FOOGV5UlJMWkRkU2phakVnYmh0S21JaU9HTV81eG9FRFVab1QwZE40ZHA4TXNOQXRsWjZ4Z2JkVDcweG10djNBNmpiOHZCX2dQTmljbzFVU0E5SzF4T3hhQ0hxSElUQmVZT29kN3BBd3QxZVBQQ3o2aWt4VldJdW0yaFR5dVh3STFUVUFxZC0zNDY5czlhdTJhb2JMUjY5bXR2V1ZmNWV5SlNoZ1I0dWJrSGF2TnJfZ9IB6AFBVV95cUxNanNtd1JmS3N1ZTlVeF80LXpFVms4RzdJcXo3anZnOS1PdTRXbDMxWnVkVVF2NDk2X3lpOFdSREFuMUhNMF8tS1ZGMndLb1EycUlVczVXVVlQcDNQVktXRjFYUHVlWG54SklieS10VnppeDF5Nl9tTDc1eWRkUHVVSXFfczdjejNzX1hZTjNEZ0R6QXF5UzdoS3lHc1JGYzM1RFptdGFVRUxDT0twSW5OZi1BaXV6MHd1eDhrb004cnByaXZRZVRjazY1U3NrTUZiY1BiOGlWSDFEemotRzJHdlZHUjRSMWpU?oc=5",
       "fonte": "G1",
@@ -626,6 +648,17 @@
       ]
     },
     {
+      "titulo": "Idoso de 82 anos fica ferido após ser atropelado em via de acesso ao Setor Industrial de Nova Bandeirantes - notícia infoco",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNlpfTWN5UGpLOXdadVJPazVHNWVxUXRYQ2ZYWFpjdVpqSFRGdnR0RWtFbzlsbVJiLTFydXpKeUdFMWFYcnNMMmtlTnRVMTJyM0hTcnU0aVZ2ci10ckpxdVl1U0RsbGR4bEhpQW9aWnNqUmRJTFZkMnI0VWxpZFZHeVB3ZVRuYm0zQWNBMWQ2VERHVFBfR2JkQV9WY2E0Y3QxZXRQTDdkM0xiY0M0YmtNUWxpS1VSVWotdDNMWGVRdUNzckRkcEw3SXVzcTYwS1AwX2I0SDJnYVBvQnd5QjZPNHBVcDZ5LXpt?oc=5",
+      "fonte": "notícia infoco",
+      "publicado_em": "2026-12-16T15:56:06-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
       "titulo": "Acidente na BR-153 mata duas mulheres e duas crianças no Tocantins - Jornal do Tocantins",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcF9GTHFha1BWa1dhemtVbTU3QjNBNEpmekZibHhqR01ob2Y2dnNyU2ZjVEtwd3ZRRmlreC04RXUwUVFyS3VidnRaT1pibF96REt4Mnh2NmFCUWhQMllQR0NJelI4Y3hPczJLUUVtaXJtSDdsSDM5aXpxcmcxVXNfejBwaXduaTAwTVprdkR2WnB5bm9sa2E4UWpYWkxWWlV5eW94aDIydlZIcmI4bTNUUHlteEdDR05QRzJLTkZB?oc=5",
       "fonte": "Jornal do Tocantins",
@@ -667,17 +700,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-411"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carro e carreta deixa quatro mortos, incluindo duas crianças, na BR-153 no Tocantins - Araguaína Notícias",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWF92R3ltSldENEhYVmZDb3RrQ3dXOVJrNGFtTTJ2cmhkUl9Vejg4N0gwZF9acTl2Z09HR2l4U1hzbjJlbXZRdGp0d2VXN3Fpc2lnVWxPc3NHZ1J3TVIxaTJueXlRSk93aXdWLUljdXlnSTItX0VqTnRrUWVTMmtMZlRFV1dkT2t4NXY4TnlJaS02SkJiajBzY1JUSHlrSlVBeG1SMF9aNnEwczI4dFQ4LWtzR1k4YlpmaFl5MVpUMTFEenp0NFhoU181SkhIb2JIYjd5Wm45NFlHUFRa?oc=5",
-      "fonte": "Araguaína Notícias",
-      "publicado_em": "2026-12-16T15:06:50-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -813,6 +835,28 @@
       ]
     },
     {
+      "titulo": "Menino de 8 anos morre após carreta com placas de Passo Fundo arregada de arroz tombar na BR-153, em Concórdia - Terra",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQbTZSVXpLUzhuVjN0RjN0TGhFUjY3WTFJY24wUFFmN0Q3ZDJrVkYybnA1U28tQXVXMkNiLW5sZ3hXdWpzWDF0STcxVTlOVEtmbnlaN2JKdXhPa19nZUZ3S1E4Z0d5VGc1bVFqMTkzakJyOWoyTGFuZWtndWpaOHkyNWVxQkFxckg0eFJNNzNPU19DdkhoelExMG5oNmFZaXpadzVqRURCa2VhblQxMTlGdkE0TzFzUWJQNWJlVEd4TEFucHROSko1dkRCTjk1OWZZa0RvVXdEeUtzUXJWaS0wbkh0c1FUVlhZeGs3bFJsMnVPZzNKZkh4UW0tWldBblZfNHV0S3JQWXVpSnZ4eExyUmpEdXc5MnRjNm5RbWJXZG43UQ?oc=5",
+      "fonte": "Terra",
+      "publicado_em": "2026-12-16T11:16:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "PRF apreende revólver com cinco munições e prende dois homens na BR-277, em Santa Terezinha de Itaipu - SOT",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOak1nZXR1SnZmZzJGdl95cTZqNWlLdnVhd1lQeWVSY0ZVNXp6NU01cGxxUmlGdWpuSFJGUTZXUVNjNzBpYlViVkw1Rm83MWRWakEwNXBxSnR5LWNVS2htem9ySTBBTG9BWUJ0VDNLN3cwemgtRk1YMTI1eUU3THU1dm8wSlZWcTF1aFdfMHk2REhILWdGMjJmQjhrb1lOQ1pFZWpOVWlaYTJjQlBQOHZ5U0s5aEJ5VjdDSDQxRWYxUjhHaks1N0NzM2luN1Bndw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-16T11:13:25-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motorista foge após provocar sequência de colisões na BR-116 em São Leopoldo - Berlinda News",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ2NZYjhRWGNrZkNDQ1FBaHNERU5YUG5adHpWNlVEWnBFam0tbWRHeHphMWFSYUVBaUcxUlJBaDBad1otSzMyVVRWdlBoZ3JWODB6RWpVMDNyR2c2bUNYY1I1eGdYWVJfem9fQzAzX2lkSUcyWnlrSmNIVldac2tiTkJXWGpHTkFuMWZMWlNNaG1NVnh0eXdRc2ktbDllREZNQk4xNFVnZUpWZw?oc=5",
       "fonte": "Berlinda News",
@@ -828,17 +872,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVGIyTGxaQ0cycEVsbWhETFFsb21UWXVCM20xUWJmQVpMamJKSG9mRlNmNU5KRGxBR3d6U0ZGWVhVcExQYl92V2hMczBLQm9ldUdibVFiS2R5QjVzWFBrdzlqc2YzWVZ4aXpIaTIxSVN0RHRmeWg1QkJMbjIzV1BGS08xQjY1RVFhX2lIZnMyVmZleDNUSUNaeDZkUE8xRFZJUXBtS2ZIZm0?oc=5",
       "fonte": "Rádio Paiquerê FM 98.9",
       "publicado_em": "2026-12-16T11:05:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "BR-376/PR terá pesagem de caminhões em alta velocidade em dois pontos - Estradas",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOU9ENy1aLXFoLW5aYkwyRlNMeWNWdUZURy01eFhpVnBSX2xYYU1DdmlNT1VWOEZHR2dmME51MnJYRHlOa2YzNng4WEIzMGhReXlRX0IzYW1XMk9hUXIwYUpGMXl2MHpKeWJSd3RoRHI3cmNFZW51VGxEdDUzaTdndWhrd0sxMkI4WkZ4YkJvRGNUTmc2Q2dzcUx3?oc=5",
-      "fonte": "Estradas",
-      "publicado_em": "2026-12-16T10:41:42-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
