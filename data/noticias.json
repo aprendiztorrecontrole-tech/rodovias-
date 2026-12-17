@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-16T22:56:30.830087-03:00",
+  "atualizado_em": "2026-12-16T23:17:58.320383-03:00",
   "estatisticas": {
-    "critico": 18,
-    "alto": 14,
+    "critico": 16,
+    "alto": 15,
     "medio": 9,
-    "baixo": 27
+    "baixo": 29
   },
   "itens": [
     {
@@ -16,6 +16,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Veículo tomba após pane mecânica na BR-277, entre Cascavel e Santa Tereza do Oeste - Portal 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdnJWVXdTMkJMNFFNNnhYeDZPUWNMdXNGZXd4dzduMEgzMW9wMDBUa2J0SExPZzc5UzBLUlJILXg4cF9lZUJqT3E3dnhkRWJrWjdRQWZoZTZlWEx1emxEMTFKUzBlRlVlTk13TGZ3MVo3MDFGVGstU2UySG5lSFZrUDB2QV9aV1RyaENUSHVGUmFuZTNfVWpZZm93M0FsNUhEUzNQcEFETUlRaVJWUG52aXI2R0NuYTFMY1kzTU05SFRTRjVCYkplRmxXQlpvbFFOQXFN?oc=5",
+      "fonte": "Portal 24 Horas",
+      "publicado_em": "2026-12-16T20:56:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -137,17 +148,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "PRF Kremer: vídeo mostra fiscalização antes de atropelamento na BR-277 - Band",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYVc3U2s2cDZob1U4SS1iQlhWSmtZT05oeFBSVmdCMlNfa29wNjlTVHN0WEhFTkxrMENXV1dyZUlHZDliR19oQlhNTDNrYVZZZFYzem55UFM2anJLLTdTa0hVbUFrZ0VWbVI1S1RKVml6Z1RFMHZURS1JaWRJbGo0S2piZXBPb19nQVpBVFVJamxEUXZlajlaU1RLbkZ3SGRoMlMxVGRYQnY?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-16T17:32:06-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -283,17 +283,6 @@
       ]
     },
     {
-      "titulo": "Idoso de 82 anos fica ferido após ser atropelado em via de acesso ao Setor Industrial de Nova Bandeirantes - notícia infoco",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNlpfTWN5UGpLOXdadVJPazVHNWVxUXRYQ2ZYWFpjdVpqSFRGdnR0RWtFbzlsbVJiLTFydXpKeUdFMWFYcnNMMmtlTnRVMTJyM0hTcnU0aVZ2ci10ckpxdVl1U0RsbGR4bEhpQW9aWnNqUmRJTFZkMnI0VWxpZFZHeVB3ZVRuYm0zQWNBMWQ2VERHVFBfR2JkQV9WY2E0Y3QxZXRQTDdkM0xiY0M0YmtNUWxpS1VSVWotdDNMWGVRdUNzckRkcEw3SXVzcTYwS1AwX2I0SDJnYVBvQnd5QjZPNHBVcDZ5LXpt?oc=5",
-      "fonte": "notícia infoco",
-      "publicado_em": "2026-12-16T15:56:06-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-153 mata duas mulheres e duas crianças no Tocantins - Jornal do Tocantins",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcF9GTHFha1BWa1dhemtVbTU3QjNBNEpmekZibHhqR01ob2Y2dnNyU2ZjVEtwd3ZRRmlreC04RXUwUVFyS3VidnRaT1pibF96REt4Mnh2NmFCUWhQMllQR0NJelI4Y3hPczJLUUVtaXJtSDdsSDM5aXpxcmcxVXNfejBwaXduaTAwTVprdkR2WnB5bm9sa2E4UWpYWkxWWlV5eW94aDIydlZIcmI4bTNUUHlteEdDR05QRzJLTkZB?oc=5",
       "fonte": "Jornal do Tocantins",
@@ -316,6 +305,17 @@
       ]
     },
     {
+      "titulo": "Caminhão carregado com tomates tomba e deixa três pessoas feridas na Dutra, em Cachoeira Paulista - G1",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeU9RU1RYN2ZTRmkwUWdjMlJ3LWkwOFlVTEllVnBZWkc0bThJaEhPN0dFMnpQcUdXZkN5MU13UzNnMkFnYVR6OW5ILVNnVjNjeFlTTnBHVU1RY0ZOTG9pVnpLWXVwUl8wNWx3YWF3U2NCUWljbzkyRnQyR05ld0ZKNmVJSVVNUTRLRXRBLXM2QTlzQ0hSaTRaU0dKcjNaVUEwVFNrby1zNGk4UEN3VVNxSEVNNHN4eExRaldHNDdPcGRHdzN2clljUkNURHFhZlp3R2tTdUF0eFQ2VFlCcHN0V25pZ09ILWZsNEZhbzdBall5STVEVE1GMUFSYzHSAYsCQVVfeXFMTUJxWms2ZUR5M05Pb1VYU1BaTDNfZnRLR2g5SExqdklEOW1EUkdXbVoxVEoyYUJFeXBCNk9WNVlaaTJzcHJtZTgyRWhIY2tiY0xYMm45NHJZelR1OEJEbXhfUnkwdFByZEcwZFZjMUdkeGRtcGdxME5VWW80bVRJWVZmc1VIVm1MamlIMTNqNERObGZial9HMm40YXZZNnlVb01tQWNVcTh0eGttUVVoSERvWmotRmR5U0JfVTdaamljMU8yb1FsX05KWUt4WnhEamJueldvMGNkOGtubDRGQ0RXTkNzSnpZMzdWdHZYRWRvQUxoOS1idUV0OWlNVHp3dk43aEg2aTd1Tmd3?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-16T15:40:01-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Ponte da PR-411 entre Morretes e Antonina é liberada após primeira etapa de recuperação - Agora Litoral",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV2RtWWVuYmVTZXdDbnUySHhNc29USkV4Ml9FaXFFMWRXSWZUa2ZudV9XQUxoQUdzU3NGS3UzckRvdTNaMzFzLXhveml5QkZ3bzZMaGVBOUI4Q0pYUUh4VEZ0SVBkcGdhdWkxbGZBRmN3YjF0RVFGXy02M2l2UldvTUVTUFQ3YW9vQ2RiUWZSRk1MUXlBVEQyN0Z2RWlvSGRsSVgxcHJEUkw5UFVKR1ZGWFBPbTFsRllwSGxSU3VaUlNLVVQzQnc?oc=5",
       "fonte": "Agora Litoral",
@@ -324,6 +324,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-411"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro e carreta deixa quatro mortos, incluindo duas crianças, na BR-153 no Tocantins - Araguaína Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWF92R3ltSldENEhYVmZDb3RrQ3dXOVJrNGFtTTJ2cmhkUl9Vejg4N0gwZF9acTl2Z09HR2l4U1hzbjJlbXZRdGp0d2VXN3Fpc2lnVWxPc3NHZ1J3TVIxaTJueXlRSk93aXdWLUljdXlnSTItX0VqTnRrUWVTMmtMZlRFV1dkT2t4NXY4TnlJaS02SkJiajBzY1JUSHlrSlVBeG1SMF9aNnEwczI4dFQ4LWtzR1k4YlpmaFl5MVpUMTFEenp0NFhoU181SkhIb2JIYjd5Wm45NFlHUFRa?oc=5",
+      "fonte": "Araguaína Notícias",
+      "publicado_em": "2026-12-16T15:06:50-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -426,17 +437,6 @@
       ]
     },
     {
-      "titulo": "Novo posto reforça policiamento na PR-423 - G1",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYnFQcHFBaHhCdFNybXJJSkJMRlB2TVVQVng1NEl1VGNhQWlpUU94Mno5THZkVVotemlGWlBOR2RKdWFPdngzSFhQOUFLRmRmbTZkbVJQUTlKM2p4eWtYRjVYNnRBOVJyOGk3bUs2ai03SGFXVUhmOHMteDVMcTA3d3VHbEJIMVVvc2Z0TEQxUkRVOWZLd1dreWNSSGtQaldubU5USXg5ZUxZUkpJSFFVSlI2TDVRcTjSAcYBQVVfeXFMTnhNajlwT1RFUTFHRWhST1NETURlei1TWE5EZlkxMUNkMjhDSDhnVENXcHYxUUllWGFxemg2and1NUlBa1B2Mjg1UkJLTDNmNE56Z2pyQzRLcXZXbnA5S0RLY1ZJTlN1M0RBY3hoODh3OG9EYVFfQXpGUUFJUjlOTkpVeEVaampVcEJBZjR0U2VQME93V1lXdUJueGlRUHNWUl9ObjlzU1BsOVBKZWl0VmdxNk5UNVFwWXZ0RGtaR3BFRmxmNk13?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-16T12:15:24-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-423"
-      ]
-    },
-    {
       "titulo": "Caminhão pega fogo na BR-376, sentido Curitiba; ocorrência não deixa vítimas - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2lSTERFWmNEdlJveWo4SURXRWh6MlZTSnRseUU5clhvb01HaC1hYzBZT25TcWtjMFRCZk9OOEw5Rm91RTFBVlgzbXdmbThWMU1aRVlaN1NlLVhWbTlTMUlQd09lZ1IzWXZSd0xLWmhPOVA0RnQ3dHBKd2Rxb2p4UTUzMWZ3aGZKMk1VLWphdWlSdGZxcmNQbTZScU1mbVRiZDdpY1N4LUlmY19keWVGdQ?oc=5",
       "fonte": "CBN Curitiba",
@@ -500,6 +500,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "PRF apreende revólver com cinco munições e prende dois homens na BR-277, em Santa Terezinha de Itaipu - SOT",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOak1nZXR1SnZmZzJGdl95cTZqNWlLdnVhd1lQeWVSY0ZVNXp6NU01cGxxUmlGdWpuSFJGUTZXUVNjNzBpYlViVkw1Rm83MWRWakEwNXBxSnR5LWNVS2htem9ySTBBTG9BWUJ0VDNLN3cwemgtRk1YMTI1eUU3THU1dm8wSlZWcTF1aFdfMHk2REhILWdGMjJmQjhrb1lOQ1pFZWpOVWlaYTJjQlBQOHZ5U0s5aEJ5VjdDSDQxRWYxUjhHaks1N0NzM2luN1Bndw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-16T11:13:25-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -580,6 +591,17 @@
       ]
     },
     {
+      "titulo": "Vítima de acidente na BR-153, em Concórdia, é identificada - Éder Luiz",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFQwczFZZ2h4WjhpTF9EOTNoZ0d5SWNTNmNVOEo3MWhFelEzWDR5SmhtUWNiaTZDb1ctX1g1VWZ3OUVyY0lqLTFJci1kcFRWRHhqN0R1blJBSE5Ia2pfbE9BQW04b0J1S2VnSlFWTjBOaXRPYWlmUHdEZTdVenp5UmhOQ2RHQWM4V19DMGRGb3JIUFHSAZgBQVVfeXFMT2dHU2lscFdoLW0wQ3FXcUZ6aDZtZ0JSdW5yMFprQkYxaGpPWHZuNDN3elMwQVlYS1M4LVhDQTlsM1RTM0RzOGRZOWVFNjQ2YzVBZjdOSURSZlQ3MEVMc0l2QXdJamp1S3hNZjlSR2dxcGlYMmpUV1VxcS1vT3F6b0tBbk9Kd0x3U0tTNWVlOUl5bGhpUW1VNk0?oc=5",
+      "fonte": "Éder Luiz",
+      "publicado_em": "2026-12-16T09:58:20-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Saiba o que muda no trânsito com a liberação da nova Ponte do São Raimundo, na BR-116, em Valadares - Rádio Mundo Melhor 97,7FM e 93,5FM",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTTNUWEo1NkFHU0pDUUp5STJULXdMOFVUZjNqT1FYcGw5WnRwaEZEYTlpMHhCU0FYQlNiN3VWRURKQ3hWWnA2TmRBT3FUQ0JNTnRjM2pXUDNFaXFOeWRnTDlrVGU0SVp6Z1FiRzV2cFh6QmgyZ0U2cnktVzFfMEhBYkZxenJ2TXFMQkdlTERoZXdmNDhyV3hqTE55VUV3TTcxODNyRGRnLUVXZlZ6bDhacmVpRWNtTHh6cEtERzA2dzEzTXVFNWlKVF9B?oc=5",
       "fonte": "Rádio Mundo Melhor 97,7FM e 93,5FM",
@@ -588,6 +610,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Colisão na BR-376 deixa frente de Volkswagen Polo destruída; ocorrência não teve vítimas - SOT",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWlRbnRGcFRORGVUbW4taXd0Zk5EWlhyR3RkT3l5QUhCYVFKSUNHS01rY1hvU0RSeVNHX24wYzNiTnVVLTJBakJPTWxlOTVmZW9ncFJtU3ZBeXpXMTAyZFZXZGpyWHRtR0lmb2piNExTRWVfY1RCdVV3MDF1cDJpVFNVN3dEUktadEp0UERuN2duaC03a213MWdKUG04MmxWdllnNVVkQzJ5Y0RnQXZXaXgzNXM1UnVDTklfUw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-16T09:45:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -610,17 +643,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Criança morre após carreta dirigida pelo pai tombar na BR-153, no Oeste de SC - Jornal da Fronteira",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pR00zQnp5UU1FS2otVkpMT3ktSmQtRXdSVDEyZ096VEV5LU5YVnJ6XzdIMU9SMDYwU2VxY1ZvNktyY2ZIUG81NG5MSGgzY19aeUNXdlZQLWdST0dRVl8wS3BEVVcwX0dhQUJNNGFfaXM5QXFmM0E?oc=5",
-      "fonte": "Jornal da Fronteira",
-      "publicado_em": "2026-12-16T09:18:53-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -712,14 +734,14 @@
       ]
     },
     {
-      "titulo": "Motorista de 59 anos morre após ser ejetado de caminhão na BR-116, em Campina Grande do Sul - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcHRmUmtLcjRYeXRXRjIzWHh0RzVKS1JQbzY0eTlDWENhS01JeDZTcTZJME9FN05Id1RWd3E1Nk9TZ3N4THpfQjc3X3FrQTV2cHJjVGRNNGlmQ2UyT0s4RjFrMl9oLUxVdTFqZ2xGdk1LaS1sNktIZ1FiaVVlekNjZmY0UE5qcktRcnNKR21nVEZlQnhZUjVfRXF6WDJicnRCUlQ3SjZMNGdlRE9nREg5eWJiNlZOQloxZDBpV1pmYUNmS1BW0gHKAUFVX3lxTE5SM0FtNEpPZ0FUVmpBY0hHT2Q4ejNCZ25xdjJqNmV2Mk9WX1JEb2pxWGxmVm9VWDJ1VUtxR253SUxhUnpKYWZSemtDTUt2cjY1TWJ4eVIzSGhSRUVaWFN0VEtnOWlXeFU0My1LQi0tcmFOM2ZZNmFrZGg5TFBvZ2I3eHl3c09KYUI1N1B2YUhmV1FnRms4azJneExDOFdmMUhoRjhWOVAtV2oyMHdfaW05MF9jck90dndxelJsVGk1ekE0TzlSUGFOWEE?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-16T07:13:00-03:00",
+      "titulo": "BR-381: carreta bate em carro, fere três e mata adolescente em MG - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGhpcTFRdEswZm12YUhTM1JvTDYzc29TUHVLY3A5WjBEbFl5LTZQVVZWc3d3Z25tZHFPREdhczVOZjVzbEFVYkJFUnd5ellDUktDMzctemYyeWZxZlA0MmN4LVloaTlKMGF6cGhscnpIM2huYkFfbEFuY2s1NDlIRElKNDAxdldvQVktTUE5R19nMF9NYTBkZ0cxUWZPUGdBc2RHM19jUk5RODFjNW1mdl9qb9IBuAFBVV95cUxPd2FYUVdOTW1NMXJIZ3pJOWJndU9mcFdoM2tRRWtMQTdJZ2E2T243RzR6QTNIN1lPWUZMZ21HSjlEalBDMlNPRFg3YkxBTlAteVQ0dXBVSmhKclBia3I1eFpXR181X1JqWGJiczhOMWtVUjdndXRWeHRvVHlHUV8zM0EtODB2dzlTODBEXzZiUkV2MmlJMVk3MTlyOVgtak1EdWJWMU9lbzk3R19XdUdQZ3YySDdMUkho?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-16T06:27:00-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "BR-116"
+        "BR-381"
       ]
     },
     {
@@ -742,17 +764,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Alagamento e acidente com moto afetam a Rodovia Dutra nesta terça - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmxXVVRiZ3pxMnBncTlGRFNSOTRIb0FFd21ubWt1TlJfcG40enltOFZuanpYWE9iTk9zaXNzbHp4VjJpc3U5YzFnZkVnUk5wbHZXQWZSWHZRU0hhem00R2RCMG5HckxTaU1lWW81cmNaOTdlQ1hZNXg4bkR2NzdCTFNUS1o1NGY3R2VWa0hlQXlSMGk5OFlBVThR?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-15T23:02:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
