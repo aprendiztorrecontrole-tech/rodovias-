@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-17T11:48:58.955770-03:00",
+  "atualizado_em": "2026-12-17T12:04:38.599175-03:00",
   "estatisticas": {
-    "critico": 22,
-    "alto": 22,
+    "critico": 23,
+    "alto": 25,
     "medio": 5,
-    "baixo": 29
+    "baixo": 28
   },
   "itens": [
+    {
+      "titulo": "Mortos em acidente entre carreta e carro na BR-153 são identificados - G1",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZzBVcDJsVTlQQUJmbW4xMGNqY3VTZUtZbjN3Rl9UNnM2Tl9sSVB5RXJ0UEtHRHd6ZVFad0VPUi00SUc3ajJldGFZRlAtOWNLLUs4NHlScjNUdDUxM21DWVBDTThnODFEd1hBaHNjb29DeGpkUXYwT2dMSjd2dTdrY0xtUWtfMnQ3WUw2a0hlbGRUS3RKc2ZnQ0tCMlJwV1pYT0RNcUpsWlZLWDFqaGpvWEUwNnBzWjZWeHVUNnhSTFNSeTFVTkHSAdQBQVVfeXFMUDFUN0FueUx1ZkNPYnBCZjRkMWVvTkttZTVTMDN6Z1dtQkFJeG9uamlmODlQenBJTDJlOGtCdEwxOGV1OVVVcDVGbXFhcE1oWXdSZ0ZjRGZLejgxT0RRWDdjRWFXeG9ZdmVTSERtTXdnS0tqNVM2SUFEcG1VaTFOQ251dUZOVTdGOUQ5UHY2cElJSV9NRk41aEE1dm40alZlQUpBVGpORG1kYkU4MW9UcjVxdGdYdGZrSUt1bzZQOGJlUnBwdDZURlF5OGNrNkNkZEZtRkk?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-17T11:57:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Acidente entre carro e carreta deixa cinco feridos na Rodovia Fernão Dias, em Perdões - Por Dentro de Minas",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUkJyVWRaaFM3RzRBTGZFemFjSXVfTE1HRkdjQmJTc0tnTEFZTjQ3R3hwOXF6WFFHa2JzYV9jeFcwTWVOMm9hOGI0TmZBNHplSzBRWU5ySWRiX1J4V3I3VEdoNzVJZjJwUWZUQ1JUelg1UHdWbkFzbmVSb1R3b003b3QxUGpEdlpvMW9WNnFHLXFid0N6aEEwWjVzWHdIeE1TbFd0TTFicG9VRUtOWWU1OGUxVEFaSHBtaGRHZFdCN2hIWWJsVU1CNmk1cWZRX2k5ME0xZWF0U0I?oc=5",
@@ -14,6 +25,17 @@
       "publicado_em": "2026-12-17T11:43:00-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-17T10:55:46-03:00",
+      "resumo": "",
+      "severidade": "medio",
       "eixos": [
         "BR-381"
       ]
@@ -39,6 +61,17 @@
       "eixos": [
         "BR-153",
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal entre carro e carreta deixa cinco feridos e bloqueia Fernão Dias - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk1BTnpZTC1ySzU5UE1jUy1GT2V1LUs2SEhFbnJYbnY2ZWloaHRVUlc1c0dQUWJsZ2w0RVB4VDlYandCeUpQdEtkbUtobmVReDRxRFZsc1NpWXFqc2I5cVV6WmJCcGVnS0RrUnVycUJNSkgyUGthVlBXc2w3cmtjZUM2ZEpXOXpORFVIMGgwUG9rZno5M0k5UmI4aU05LVk4cmlMckpqRERteWJ6bjVQVjkxMVnSAboBQVVfeXFMTW9kbGNOaTV0b3p2VTFOVkpwbkt5d2g2SDdUYk9OM0laX1owZ09UZFdQdWdJc25mSlpSdE85WDVNUVNCQlA3NXFGMHFCLVJlbkJHaG1HZ3pNQVctakZwdk1BNU90aHA3bENiNVh3YXZxWWItcGtMRl9aRlQxc2FIME9IMEk5ZUlEWmd1WkoxSFNGdmllMXU2WkEtRUsyVGxCeHpoTTZ0RXdORnZjUWZCbFR1eFRETXVONWt3?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-17T10:25:15-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -86,6 +119,17 @@
       ]
     },
     {
+      "titulo": "Acidente grave entre duas carretas na BR-116 interrompe tráfego em Governador Valadares - Vale 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZWw3aF9FakFrY0h0eTB6aGdKSHFLMXlDaHBLbFNWc3k5Q21fdlQ5eEZteTFKMjk5NzFEcDkxR0dBaEQ1TWNFTlpmR0YxbUdVSm4tVW1CdEhjQmxFNnV6RDlBZ1pZOFNsbUVnMHFRYjlSS0R4alp2TndNUkx1NkhOME9EY2Zqd0FNaWVjNEpqQmI1ZGx5a0tfaHhWUlNqNGJ3enhqRHY3cmwybk13VGpDLXRSWl9YZlg5c3FnbXUzU21TN0VJMGc?oc=5",
+      "fonte": "Vale 24 Horas",
+      "publicado_em": "2026-12-17T09:36:52-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Engavetamento deixa um morto e cinco feridos, interdita Anhanguera e provoca 15 km de congestionamento na Grande SP - Comando Notícia",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaDV4cnlhdWV2bC1xWWliOTdzeGNVaEliZjA1U2F3UmFPUjY3ZER2QVktMGg2ZXkwRk8yUXZZQWJyNURqUWszVVBUa0pUcWhzLXhHSXowd2g2QkV0YU1oaThtZGgzbHlfeEVrVDh4dFVuWVBPUEFod2dRNDhhTXI5NktJRVk0TGYxYzZrZ3k3dnR3QmJfXzVPOVRHeVFqYXEzb1pva2hZUE9RSk5RbGlDRTJ0YURQVGxPajMzVW9xd0c4MTU5R2JoMHBPQ3dpV2xlQlgyS0FER1BDT3g4YkE?oc=5",
       "fonte": "Comando Notícia",
@@ -105,17 +149,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Batida com vazamento de combustível interdita BR-116 há 14 horas - Estado de Minas",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUd0UzdibmVuZkZEUENFU1otOGVNQmlUemtDeWxqRG5yek5TUk5UWDgtN1FlOEVXSXk0YldBRkxuOXRmUU44WWZYZWxIeG5nT1J2WWIzTEp4dDgwOS11VWFSVWIzN214LXRNRE85VjJhWE9ndEhrVDkzY0gtamo5Y1VMcmdOQ1FmUXZzaFYyQzh2QW9nM2JWMXBlaWpIMHhtWmd6OG1jV3hfYzBYXzVkTGJMc0jSAboBQVVfeXFMUDFSVExrV1g4c2lfUUxTb2ViV212Y0xBMTR6aEtpUHc4Q1hMbzFSaUwzU0dOWnZRV3p4Q2VaclVVdUd3Y1JpbkZ5d0lPWnJSYXZWMjJPV05ETzRwSFlIanhxdHZpcVVrZUtnT3pZdEpwR1JfTE5rUnVyTkJ1Z2VvV2ExSzFJUHFlY0JHMlczQWF5U0NHaVBhLUQ3UHVMV19DeHhjTlNWTWhHNk1xYVlkOGVhSWdQMXhZQ2xR?oc=5",
-      "fonte": "Estado de Minas",
-      "publicado_em": "2026-12-17T09:16:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -161,6 +194,17 @@
       "eixos": [
         "BR-487",
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "PMPR inaugura nova base rodoviária na PR-423; concessões preveem 12 unidades - POLÍCIA MILITAR DO PARANÁ",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRV9HUEs5bV90X19NRjhfR1JMd1hYSy1idnNHS3NpWGhnR3FySDVfVTJlamdRRm5fbWY4TlVEeFBzaU1ySzVuN2FBbGtha3BTekQ3Tnoyb0s3WkpycFB6eDkwZ0JMSm1kM1N4WlVkS3NjQ2p4NHhwWFJvdTNuTHNrcWxaNnlRZlh6YTE2NHhvRl9nU3BvSnhPeFNJdG9oUzkzenR1bTJGMENXVVNSZFdn?oc=5",
+      "fonte": "POLÍCIA MILITAR DO PARANÁ",
+      "publicado_em": "2026-12-17T09:04:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-423"
       ]
     },
     {
@@ -230,6 +274,17 @@
       ]
     },
     {
+      "titulo": "Acidente com caminhões de tijolos interdita Via Anhanguera em São Paulo - band.com.br",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcnV2a0l1UUJMbjNJdC1RM0V3enJLdmd0WUl2TjNNdmlkQmVZcTBnOVk5dk8yVzZmNERFa1JxdkhvWWFEY1htU2cwOHhISi1jNWRjZ0ZHWUJnWWRGNWROY1pCTXdHME9lWVdPVkVsZkJIRWNtTmpUY2RidXNGZDhaV19GeWdxdkR5cGR1dkJKeHRuUHNtU3JlRlpBSHNqM2pqXzZSUzVsR0RPWm1BVTlmYQ?oc=5",
+      "fonte": "band.com.br",
+      "publicado_em": "2026-12-17T08:42:07-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
       "titulo": "Jovem e adolescente ficam feridas em capotamento na BR-369 em Londrina - TNOnline",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMU1qX1FMekU4UmRUZWtrWHA1UHUtSllDR1duMFdHZGtXMmc2Vm1GNXZWaU15SlRrR2lxMldrRW8wVkFINE5obUduNnRUbTVnZ05sMjRkbVl6a2pVVDVVcnN0ZXNmbXRKY3NIZzcyektzeTlsdFkyUWtIc083akhuaXJBOEJBakRJUlFJeVh6ZXpwQTliMkhrUDl2eEZFMlBKQ3pZODl2MnlhT3pNZkplM0R6cEtmeUlZOU1IMVRJONIBygFBVV95cUxQYldOQm5QYTRpY2pRc1JkOG9RWl9QMktYNm12THllY3l4NF9ZdlVmWmV0S2NlSFV6dTB2WGZ3RENQTkpIR0M0RjRnVTdUR1owNXRXb3NSVWZMemNLbmxMbmFTMWEwRHZ2LWF1LXhZYVBzMFNlZlI3UGVOSHBtQ3VkX0RpUzFnZDY4ZFNTdFlnTUk3TTdTVDMzZmtxaHQ1RUU3UmtaOWtIUTIxbXEwLTFfMHg2ZVNCZ1V0bmpuVzFFMEJFbThJMUpPVXBR?oc=5",
       "fonte": "TNOnline",
@@ -249,17 +304,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "BPRv realiza grande apreensão de medicamentos na BR-277 em Santa Tereza do Oeste - Coluna do Meio",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRi0xY1ZHc21ucHlyZmthMmdzLWl4by1Icnc1Rm1ORGZlQUVILW55T3FFdFBEbFEtVWZKeTNzbmV6cnFyWEk4Q0xSOWZCUHVzZDc3ZjFXV2wwQXZfZlZmalk3dnVQNWM4SmUzcmZVX1gzaC1ISWItM2IxVEt0LWl3SXNPZDNKazlnRHJDVVZJM3lIM3BTbmlReWxTYU53bkVDS05WdE5MSTlJNjMxR2hUbHktQWRZaHJWMzdSTA?oc=5",
-      "fonte": "Coluna do Meio",
-      "publicado_em": "2026-12-17T08:23:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -329,17 +373,6 @@
       ]
     },
     {
-      "titulo": "BR-116: acidente entre van e caminhão com combustível interdita a rodovia em MG - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0hIV3Q1TEpYRUxFVHI5aE8xMzczNnZ0amRVSmZZT1dzc3JRM1hWRmFwR2RHMDF4WDh0QnlIdjhUQUdrbHctWEJvVUdndzBfc0tVWEktYVQ2YkJ4QXRMcEdxdnZGUk1ER2tKTjJqMG05UHRja1haYVZpYUE4NkRkdU5VcFlTUVdBdkFaYTNfRERTR0ZIWjUwczZlWDdkaTU0bVRXeGFlUGcxYU1DdHUtNHNpckg?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-17T07:30:34-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Engavetamento deixa um morto e cinco feridos e provoca 16 km de congestionamento na Rodovia Anhanguera, na Grande SP - G1",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZkpscW1GS2NXMTJTVVVrT2VFZU16RG1PMVFVc2ZHWnd6eUc1T1RDQUJBd3lMWlMzVlBFeVF5WWJUNU5nalBWNWJnLVJjQnlVaklkM010WVd5ZXhWRUVra2o4MUFrUHZNMUJVd1lsM3ZQcE5yckc1SmU3aDJyeWg4VmxtZDdnSzBfeUJCVmZqZVRPcmd1bXVQQjVPR0xvbk1BUm1hR1VnVi1FU0oxYWFDT1dXaWYtUHdvNFlnT0hSYllTXzE1N2tvMVZNYlAtdzhuaURRenBZbjlEVVdIcEliSFpHTVdrZTZhX3o3QnptRTHSAf8BQVVfeXFMTUNYTWROWm1FdGFZclVsRDRWNEM1VUVzR21XLWYyOXV0Zl9Xd3d5VjNFaTFrd3B1UW13YVg2OVNOOFJsT3BudzJGZkJBYVZ1ejBScE9QYjREdmJPdnUxSHhMeTV3LXN1RlYyWUl6Q0lhRVJ6R2Ytd1ZUMjRkWndRTVpza01IdmJuZWk3bGVoNm04NGNzR3hhNk55VkpJNVJGbmRkV3JsY1N3SGpNTWZvU1JNcTF4RVh5bDZFYmQyRDRuSXhfRGFzLXV6TDMtajJaTDlUV3RHWnRMQi1pR0pJVGppZUJrT21peVZOS3VKalVHZDJMbWt2bnd1ajZfR2tV?oc=5",
       "fonte": "G1",
@@ -359,6 +392,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Tombamento de caminhão é registrado na BR-101, em Joaquim Gomes - Já é Notícia",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0lBVG4tLV84NXBfaGFLak1BdFBGVmFicXotRFhKNG0xdGd6T1AwR0RIaF8zWll5NHU1ODItUlVDV3ZXZGtXQnVmanBLR1JNWlRvQjJDVzQ2bkdRdDlMcGdKRTU1eFRuci1qRUNGNE8ydWxXeDhtZl85OXNnRFYwTUNqSU1SMTl3QjV6UmFUZC1xaWgyMHFNWXUzT0RVRnNRTmNzS2pEUzc2SmdVM2oxTm9pVUwwWUJlZ1pr?oc=5",
+      "fonte": "Já é Notícia",
+      "publicado_em": "2026-12-17T07:07:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
@@ -406,6 +450,17 @@
       ]
     },
     {
+      "titulo": "Acidente com caminhão-tanque interdita BR-116 e provoca filas de até 10 km em Teófilo Otoni - Diário Tribuna",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rekRUZ0V3TkxoaVpxX3VSSUh3TEJhX0JDOWU1NTliMWowTmMtZm1jR3FsZ2pMUjZydFJ6eW9QYVo4eXBjNzRMU3V5ZHQxUdIBU0FVX3lxTE03UElMQkxNaTNORERfTVpCV3ozZUxiMWJfUXV2M1pFWXdzZ29EYXFVTjBoa3pQMngtQkRZcHlXUUk3WjBDaEJKcWNYZVVISVpnd0ZZ?oc=5",
+      "fonte": "Diário Tribuna",
+      "publicado_em": "2026-12-17T05:27:10-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente grave envolve carreta, caminhonete e carro e deixa trânsito em Pare e Siga na BR-381 - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2lKNE8wVFE4bmdYTy1KcTN3ZFc5N2plTkduek1fQjBJQnpIczhBQ0dlODhzMVBZMC1ITmg5cmw3REJQRE1xUjAtY2FuUU9QU2ZYZW14UUVJNmdPZGhrZDFDb3kxbzBSQ1VVUDdZTEZfZlJ6QmpSRFpPVzVRek9Ja3dlX25qendZTDg2ejF6b2ptU3ZnRzI5ejdUWThSUzlnUy1ncDdSUV9LYW0xbHg4V0NOUl9yVFdXQ05TcWh3T3hvMms?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -436,17 +491,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-16T22:55:46-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -810,17 +854,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Homem é preso com anabolizantes e medicamentos para emagrecer na BR-277, em Santa Tereza do Oeste - SOT",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTUxTZkVUeWpkejhSLS11SEpEU3EtVU8xd3EtbEpWV09hTi1iQTNDNHRGaUxPOGFwd2lQT1B0Y2RuaDJURG9RWXY3R1VwdUlLanhwMlNzWUw5WWpnSnRyemVUUkd0V1RGZ0c0YmpwS3FpaEJuSUVlQWU1V25DQ0pFM2h1WkVONG5EbG1JYTBfT2JVV0lhZm91ZG5qUi0tdTg1S0lFS3hIUDhvWElPRzZsMVBqUmJnN1VJakFkS2JVZHRqenE4TDJiVA?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-16T12:53:29-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
