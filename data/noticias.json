@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T02:29:58.353908-03:00",
+  "atualizado_em": "2026-12-17T02:47:31.749145-03:00",
   "estatisticas": {
-    "critico": 21,
+    "critico": 19,
     "alto": 15,
     "medio": 8,
-    "baixo": 23
+    "baixo": 24
   },
   "itens": [
     {
@@ -60,17 +60,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Incêndio em caminhão e acidentes causam bloqueios e 20 km de fila na rodovia Régis Bittencourt - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUjIxTTZ1a0EwcUx4clZ1bzZmQ2lQc2tqOVozV2piUEp4SDJWZkhOZUJTdXF3WlQ4UHVlNXVUaXR3dEp5d3FzSXIyLXI5dl9ycXVzQmVKUE5ZTFE3cUtiZnRWUGdrbDNUM19DcVZsYVg1N2NneHhZczMxU0FLSk9IZEs3ZzhwZkhkazJuUF9BbU90S0pHYVZwVE9RTV91eEE?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-16T19:00:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -250,6 +239,17 @@
       ]
     },
     {
+      "titulo": "Caminhão carregado com tomates bate em barreira na Dutra e deixa três feridos em Cachoeira Paulista - MEON",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMHBNTVROWmpjSmpZUlJRa0dDb0w4d0Z1R1luUXI4cjBvNW9BdEx4Q0RPQTNmemc1WG1zUlpIRVpVbl81aXBYck0waFNaZUtRbEVBUzRqelNfM2VabTVFNWNyVkZveUpraXN1c0VkR1NpSm1lWGVhcTVwWHJQWVprb1JzaXR0Wll3dERBVDRaOWNCSGpscldoTlhpMkRiOFhFaGRlYThYdDR1VE9ZdElGdlRzZTdGcHduRkg4OXNKbzJfNGJCNC11bDhHVXhqYWd2cWVhVXpER1ZqWGZxeE95VkpzdDM2Q3lFLWtKSTJwZVZkeVRUbkpHY1VZbkhVNDFsTGloaGRXVGllUGdQTEhBY1NqU2tJOFE?oc=5",
+      "fonte": "MEON",
+      "publicado_em": "2026-12-16T16:38:09-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Etapa de recuperação da ponte na PR-411 é finalizada, entre Morretes e Antonina - Estradas",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX3pJbUFGdnRJTWhnS0ZuNTZIcmNCRHBveG5fOXNfeTNJQ3hCNFdRa3VscDBFRE1TaXJDTGJBQXNXakdha2JSb183T3Y2Qm9WZllTUjRTTGRMM1lacnFOYm13UksxZk5SVkptRFd2QmRpdlEzWFhSbkh0NGhzeXZPUHJWNVowMl9PZDdEVEVZaTYtaXlLZlJMbVJzRzk4Y2VyeFlqNGVB?oc=5",
       "fonte": "Estradas",
@@ -313,17 +313,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-411"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carro e carreta deixa quatro mortos, incluindo duas crianças, na BR-153 no Tocantins - Araguaína Notícias",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWF92R3ltSldENEhYVmZDb3RrQ3dXOVJrNGFtTTJ2cmhkUl9Vejg4N0gwZF9acTl2Z09HR2l4U1hzbjJlbXZRdGp0d2VXN3Fpc2lnVWxPc3NHZ1J3TVIxaTJueXlRSk93aXdWLUljdXlnSTItX0VqTnRrUWVTMmtMZlRFV1dkT2t4NXY4TnlJaS02SkJiajBzY1JUSHlrSlVBeG1SMF9aNnEwczI4dFQ4LWtzR1k4YlpmaFl5MVpUMTFEenp0NFhoU181SkhIb2JIYjd5Wm45NFlHUFRa?oc=5",
-      "fonte": "Araguaína Notícias",
-      "publicado_em": "2026-12-16T15:06:50-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
