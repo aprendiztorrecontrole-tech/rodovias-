@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T20:14:15.600165-03:00",
+  "atualizado_em": "2026-12-17T20:17:52.536762-03:00",
   "estatisticas": {
     "critico": 21,
-    "alto": 36,
+    "alto": 35,
     "medio": 5,
-    "baixo": 22
+    "baixo": 23
   },
   "itens": [
     {
@@ -725,17 +725,6 @@
       ]
     },
     {
-      "titulo": "Acidente com caminhões de tijolos interdita Via Anhanguera em São Paulo - band.com.br",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcnV2a0l1UUJMbjNJdC1RM0V3enJLdmd0WUl2TjNNdmlkQmVZcTBnOVk5dk8yVzZmNERFa1JxdkhvWWFEY1htU2cwOHhISi1jNWRjZ0ZHWUJnWWRGNWROY1pCTXdHME9lWVdPVkVsZkJIRWNtTmpUY2RidXNGZDhaV19GeWdxdkR5cGR1dkJKeHRuUHNtU3JlRlpBSHNqM2pqXzZSUzVsR0RPWm1BVTlmYQ?oc=5",
-      "fonte": "band.com.br",
-      "publicado_em": "2026-12-17T08:42:07-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
       "titulo": "Jovem e adolescente ficam feridas em capotamento na BR-369 em Londrina - TNOnline",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMU1qX1FMekU4UmRUZWtrWHA1UHUtSllDR1duMFdHZGtXMmc2Vm1GNXZWaU15SlRrR2lxMldrRW8wVkFINE5obUduNnRUbTVnZ05sMjRkbVl6a2pVVDVVcnN0ZXNmbXRKY3NIZzcyektzeTlsdFkyUWtIc083akhuaXJBOEJBakRJUlFJeVh6ZXpwQTliMkhrUDl2eEZFMlBKQ3pZODl2MnlhT3pNZkplM0R6cEtmeUlZOU1IMVRJONIBygFBVV95cUxQYldOQm5QYTRpY2pRc1JkOG9RWl9QMktYNm12THllY3l4NF9ZdlVmWmV0S2NlSFV6dTB2WGZ3RENQTkpIR0M0RjRnVTdUR1owNXRXb3NSVWZMemNLbmxMbmFTMWEwRHZ2LWF1LXhZYVBzMFNlZlI3UGVOSHBtQ3VkX0RpUzFnZDY4ZFNTdFlnTUk3TTdTVDMzZmtxaHQ1RUU3UmtaOWtIUTIxbXEwLTFfMHg2ZVNCZ1V0bmpuVzFFMEJFbThJMUpPVXBR?oc=5",
       "fonte": "TNOnline",
@@ -780,6 +769,17 @@
       ]
     },
     {
+      "titulo": "Gravíssimo acidente com mortes interdita Anhanguera em Cajamar - Destaque Regional",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVgwYk9BR1J5SnB6RURJM1BLZWNiaU1VQXlyclBISG1Eam5sOVMxSXRqMkkxSUg3SzlYT3hLZFFLR2VHb0ZYNktwNWU3dEd3OGdqb0lJcENkYlYwRFduWTNWS19zdm5rVjk3R1A1MTNqejNSNHJJT2VkUzZmd0JUbmJEbUYyV3A0eGdNclc0eVJ1ckQwdjRHRXdRQQ?oc=5",
+      "fonte": "Destaque Regional",
+      "publicado_em": "2026-12-17T08:06:43-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
       "titulo": "PRF atende capotamento com fuga de ocupantes na BR-369, em Londrina - Canal 38",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHRDVGpZNkZTYlRoQXk0UnRlNC00VEt3VVBMTXFFNVlzbWpNb2t5U2l1Qk05NXVyczNxSDA2NWxOQ29pOFY0VXRpUWVGWWViT2xWWXhuaVd5ZGlsV3ZObnItcm5seHBzWHYyTl9lQWZkc2VYNTA3V2d5VUwwc0xxV1JTOVpXbVpJUWdvbHFNS3NGblEw?oc=5",
       "fonte": "Canal 38",
@@ -799,17 +799,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Duas pessoas morrem após colisão entre motocicleta e caminhão na BR-116, em Arroio Grande - GZH",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOMVZsOUlmMGVjdHpsSjl5aHNXZXFRX1dhRVBMNVRTOEZEc3FfSjFqdnRkLXNQcVdGeFB5VTljMHVzQ0o1Y3JVc1lCY3lKVkVqckw1b280bHBZUUFuRnFQYmVFU2J4VmR0RWx5dHhmcHlmUV9KeWd4WVJueWlZeEh0bWhJM2xPSlhMRHdOVTYxQmYxcThxUjBOTHM4M0NjZjZLX2lmTnI5cXRvU0p1Qzk4Q1Y0Sm1rN09iOWdIdVVwd3BIdWNpTWZCcHBybVFWTm1wRGFhZFlsaHlxdUYyem5oUUMzNnJHR05WRTlZWXpKRnFBVHVOa1ljREtKT2x6T0dZd3c1QXZXQmdRdGxkaWtMR2wyWQ?oc=5",
-      "fonte": "GZH",
-      "publicado_em": "2026-12-17T07:31:50-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -925,6 +914,17 @@
     {
       "titulo": "Caminhão com 42 bois tomba na rodovia BR-376 em Ortigueira - Tem Londrina",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3duU0dnd1RIbXl4NnhLZXdLWUpsYjZWTE1TMUhiM0swNXVSU1pPQllvdGVUdjZCdVBvNTZzWkFmSFFkYV9GdnliQlhvVl82UkRzOXprbndlR1FGNDJSRTJJc0lWSEY5X2VWdmZQaV9ldWhFQ2VLVjdkSEYxVk1LXzM3eEZqMWRIS3ByUlNEQUNuN1Y2Sm1LMVpNSlI?oc=5",
+      "fonte": "Tem Londrina",
+      "publicado_em": "2026-12-16T21:30:31-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Caminhão com mais de 40 bois tomba na BR-376 no município de Ortigueira - Tem Londrina",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmFzZmtUNEU3c2c3YmhDdWt1SlZWanV2NmxLWkdJcE1iRUNGNjJfV244TlFhQ1AxcW0zTmN1VUN5SjYxWEZkUVJQME1UdXctcFVKcmtobFJGTDI1bi1IUEVIcUZRZ3RVN3BBR21ld1B5VFJkMnZUZjJZUFZ0MTZFUWMxN19mMWUxRFhUX0RyNzluR21iUTlxag?oc=5",
       "fonte": "Tem Londrina",
       "publicado_em": "2026-12-16T21:30:31-03:00",
       "resumo": "",
