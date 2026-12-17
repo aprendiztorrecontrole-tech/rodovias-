@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-16T23:17:58.320383-03:00",
+  "atualizado_em": "2026-12-16T23:29:56.869588-03:00",
   "estatisticas": {
-    "critico": 16,
-    "alto": 15,
+    "critico": 18,
+    "alto": 14,
     "medio": 9,
-    "baixo": 29
+    "baixo": 28
   },
   "itens": [
+    {
+      "titulo": "BR-376 acaba de ser liberada após tombamento de carreta com 42 bovinos em Ortigueira - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNblpkUlk3d3BUci1fOFJzek9sNEp0LXV6NXhmWmtKSFF3YU9Qek45VzlEVUREM2g1dFdCcThoWDA0Z2o3ZWRRTnhNTW5MUnVXUEd4WUxrcl9MWlp1V2gyUkpHYWpNdTg2bjRvZG9mQy1yUzRMcWlCWkt3ZGQyZVViZ2FYV3ItMEIwVEt5amluNWF3V2RWNk5uak1wVm1RWmhrc1BFMTh4dW5CT3JyY2FWb2FmY2JZSmloN1d5dXY5Y3RYOTByemc?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-16T23:19:03-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Caminhão com 42 bois tomba na rodovia BR-376 em Ortigueira - Tem Londrina",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3duU0dnd1RIbXl4NnhLZXdLWUpsYjZWTE1TMUhiM0swNXVSU1pPQllvdGVUdjZCdVBvNTZzWkFmSFFkYV9GdnliQlhvVl82UkRzOXprbndlR1FGNDJSRTJJc0lWSEY5X2VWdmZQaV9ldWhFQ2VLVjdkSEYxVk1LXzM3eEZqMWRIS3ByUlNEQUNuN1Y2Sm1LMVpNSlI?oc=5",
@@ -148,6 +159,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "PRF Kremer: vídeo mostra fiscalização antes de atropelamento na BR-277 - Band",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYVc3U2s2cDZob1U4SS1iQlhWSmtZT05oeFBSVmdCMlNfa29wNjlTVHN0WEhFTkxrMENXV1dyZUlHZDliR19oQlhNTDNrYVZZZFYzem55UFM2anJLLTdTa0hVbUFrZ0VWbVI1S1RKVml6Z1RFMHZURS1JaWRJbGo0S2piZXBPb19nQVpBVFVJamxEUXZlajlaU1RLbkZ3SGRoMlMxVGRYQnY?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-16T17:32:06-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -503,17 +525,6 @@
       ]
     },
     {
-      "titulo": "PRF apreende revólver com cinco munições e prende dois homens na BR-277, em Santa Terezinha de Itaipu - SOT",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOak1nZXR1SnZmZzJGdl95cTZqNWlLdnVhd1lQeWVSY0ZVNXp6NU01cGxxUmlGdWpuSFJGUTZXUVNjNzBpYlViVkw1Rm83MWRWakEwNXBxSnR5LWNVS2htem9ySTBBTG9BWUJ0VDNLN3cwemgtRk1YMTI1eUU3THU1dm8wSlZWcTF1aFdfMHk2REhILWdGMjJmQjhrb1lOQ1pFZWpOVWlaYTJjQlBQOHZ5U0s5aEJ5VjdDSDQxRWYxUjhHaks1N0NzM2luN1Bndw?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-16T11:13:25-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Motorista foge após provocar sequência de colisões na BR-116 em São Leopoldo - Berlinda News",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ2NZYjhRWGNrZkNDQ1FBaHNERU5YUG5adHpWNlVEWnBFam0tbWRHeHphMWFSYUVBaUcxUlJBaDBad1otSzMyVVRWdlBoZ3JWODB6RWpVMDNyR2c2bUNYY1I1eGdYWVJfem9fQzAzX2lkSUcyWnlrSmNIVldac2tiTkJXWGpHTkFuMWZMWlNNaG1NVnh0eXdRc2ktbDllREZNQk4xNFVnZUpWZw?oc=5",
       "fonte": "Berlinda News",
@@ -591,17 +602,6 @@
       ]
     },
     {
-      "titulo": "Vítima de acidente na BR-153, em Concórdia, é identificada - Éder Luiz",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFQwczFZZ2h4WjhpTF9EOTNoZ0d5SWNTNmNVOEo3MWhFelEzWDR5SmhtUWNiaTZDb1ctX1g1VWZ3OUVyY0lqLTFJci1kcFRWRHhqN0R1blJBSE5Ia2pfbE9BQW04b0J1S2VnSlFWTjBOaXRPYWlmUHdEZTdVenp5UmhOQ2RHQWM4V19DMGRGb3JIUFHSAZgBQVVfeXFMT2dHU2lscFdoLW0wQ3FXcUZ6aDZtZ0JSdW5yMFprQkYxaGpPWHZuNDN3elMwQVlYS1M4LVhDQTlsM1RTM0RzOGRZOWVFNjQ2YzVBZjdOSURSZlQ3MEVMc0l2QXdJamp1S3hNZjlSR2dxcGlYMmpUV1VxcS1vT3F6b0tBbk9Kd0x3U0tTNWVlOUl5bGhpUW1VNk0?oc=5",
-      "fonte": "Éder Luiz",
-      "publicado_em": "2026-12-16T09:58:20-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Saiba o que muda no trânsito com a liberação da nova Ponte do São Raimundo, na BR-116, em Valadares - Rádio Mundo Melhor 97,7FM e 93,5FM",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTTNUWEo1NkFHU0pDUUp5STJULXdMOFVUZjNqT1FYcGw5WnRwaEZEYTlpMHhCU0FYQlNiN3VWRURKQ3hWWnA2TmRBT3FUQ0JNTnRjM2pXUDNFaXFOeWRnTDlrVGU0SVp6Z1FiRzV2cFh6QmgyZ0U2cnktVzFfMEhBYkZxenJ2TXFMQkdlTERoZXdmNDhyV3hqTE55VUV3TTcxODNyRGRnLUVXZlZ6bDhacmVpRWNtTHh6cEtERzA2dzEzTXVFNWlKVF9B?oc=5",
       "fonte": "Rádio Mundo Melhor 97,7FM e 93,5FM",
@@ -610,17 +610,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Colisão na BR-376 deixa frente de Volkswagen Polo destruída; ocorrência não teve vítimas - SOT",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWlRbnRGcFRORGVUbW4taXd0Zk5EWlhyR3RkT3l5QUhCYVFKSUNHS01rY1hvU0RSeVNHX24wYzNiTnVVLTJBakJPTWxlOTVmZW9ncFJtU3ZBeXpXMTAyZFZXZGpyWHRtR0lmb2piNExTRWVfY1RCdVV3MDF1cDJpVFNVN3dEUktadEp0UERuN2duaC03a213MWdKUG04MmxWdllnNVVkQzJ5Y0RnQXZXaXgzNXM1UnVDTklfUw?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-16T09:45:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -643,6 +632,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Criança morre após carreta dirigida pelo pai tombar na BR-153, no Oeste de SC - Jornal da Fronteira",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pR00zQnp5UU1FS2otVkpMT3ktSmQtRXdSVDEyZ096VEV5LU5YVnJ6XzdIMU9SMDYwU2VxY1ZvNktyY2ZIUG81NG5MSGgzY19aeUNXdlZQLWdST0dRVl8wS3BEVVcwX0dhQUJNNGFfaXM5QXFmM0E?oc=5",
+      "fonte": "Jornal da Fronteira",
+      "publicado_em": "2026-12-16T09:18:53-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
