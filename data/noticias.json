@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T12:44:06.391146-03:00",
+  "atualizado_em": "2026-12-17T12:57:41.572387-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 24,
+    "critico": 25,
+    "alto": 23,
     "medio": 6,
-    "baixo": 27
+    "baixo": 24
   },
   "itens": [
     {
@@ -119,28 +119,6 @@
       ]
     },
     {
-      "titulo": "Colisão frontal entre carro e carreta deixa cinco feridos e bloqueia Fernão Dias - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk1BTnpZTC1ySzU5UE1jUy1GT2V1LUs2SEhFbnJYbnY2ZWloaHRVUlc1c0dQUWJsZ2w0RVB4VDlYandCeUpQdEtkbUtobmVReDRxRFZsc1NpWXFqc2I5cVV6WmJCcGVnS0RrUnVycUJNSkgyUGthVlBXc2w3cmtjZUM2ZEpXOXpORFVIMGgwUG9rZno5M0k5UmI4aU05LVk4cmlMckpqRERteWJ6bjVQVjkxMVnSAboBQVVfeXFMTW9kbGNOaTV0b3p2VTFOVkpwbkt5d2g2SDdUYk9OM0laX1owZ09UZFdQdWdJc25mSlpSdE85WDVNUVNCQlA3NXFGMHFCLVJlbkJHaG1HZ3pNQVctakZwdk1BNU90aHA3bENiNVh3YXZxWWItcGtMRl9aRlQxc2FIME9IMEk5ZUlEWmd1WkoxSFNGdmllMXU2WkEtRUsyVGxCeHpoTTZ0RXdORnZjUWZCbFR1eFRETXVONWt3?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-17T10:25:15-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Dois homens abandonam carro capotado e fogem na BR-369 - Mídia Sudoeste",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeFIyeEZFQmx6dlRLQWtjTzc4WnZUWXd3WkxUNzk2QXNGVXJHNUFORGxkY2pCaUhzeUtFbnVJNHhpLVNWeWlYUDNEcGR2NVFHM3o2LTlQZlZfbnBVTmJ1U0VRc0JEQ3dHWHgxQTJoRDUyMS1abTFxTi1aTDJOWHo1MDNtWlBGZnFRaXBvUEd1bUdoMjFEbWF2ZQ?oc=5",
-      "fonte": "Mídia Sudoeste",
-      "publicado_em": "2026-12-17T10:20:05-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "Acidente na Anhanguera mata um e fere cinco em Cajamar - Zatum",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTNhVVVrczVfUzRxQjNCc3lsb1AzTzdQcVpZMUNLYnZhVWF1VVZUZ2g5TjNIbUJFSlRBX3B3NDNETk5YRXU1MGhNQ2JqbmlpcTFNRWctTjZDWXE0WGcxYThZSDRRc1p2ZjBCbHRXVGo4N0xpWmRaU200VVJsaWV3WUM0WDFjSS01dTRxOHFNV2RobFFiNWtrQw?oc=5",
       "fonte": "Zatum",
@@ -204,6 +182,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Batida com vazamento de combustível interdita BR-116 há 14 horas - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUd0UzdibmVuZkZEUENFU1otOGVNQmlUemtDeWxqRG5yek5TUk5UWDgtN1FlOEVXSXk0YldBRkxuOXRmUU44WWZYZWxIeG5nT1J2WWIzTEp4dDgwOS11VWFSVWIzN214LXRNRE85VjJhWE9ndEhrVDkzY0gtamo5Y1VMcmdOQ1FmUXZzaFYyQzh2QW9nM2JWMXBlaWpIMHhtWmd6OG1jV3hfYzBYXzVkTGJMc0jSAboBQVVfeXFMUDFSVExrV1g4c2lfUUxTb2ViV212Y0xBMTR6aEtpUHc4Q1hMbzFSaUwzU0dOWnZRV3p4Q2VaclVVdUd3Y1JpbkZ5d0lPWnJSYXZWMjJPV05ETzRwSFlIanhxdHZpcVVrZUtnT3pZdEpwR1JfTE5rUnVyTkJ1Z2VvV2ExSzFJUHFlY0JHMlczQWF5U0NHaVBhLUQ3UHVMV19DeHhjTlNWTWhHNk1xYVlkOGVhSWdQMXhZQ2xR?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-17T09:16:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -329,17 +318,6 @@
       ]
     },
     {
-      "titulo": "Acidente com caminhões de tijolos interdita Via Anhanguera em São Paulo - band.com.br",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcnV2a0l1UUJMbjNJdC1RM0V3enJLdmd0WUl2TjNNdmlkQmVZcTBnOVk5dk8yVzZmNERFa1JxdkhvWWFEY1htU2cwOHhISi1jNWRjZ0ZHWUJnWWRGNWROY1pCTXdHME9lWVdPVkVsZkJIRWNtTmpUY2RidXNGZDhaV19GeWdxdkR5cGR1dkJKeHRuUHNtU3JlRlpBSHNqM2pqXzZSUzVsR0RPWm1BVTlmYQ?oc=5",
-      "fonte": "band.com.br",
-      "publicado_em": "2026-12-17T08:42:07-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
       "titulo": "Jovem e adolescente ficam feridas em capotamento na BR-369 em Londrina - TNOnline",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMU1qX1FMekU4UmRUZWtrWHA1UHUtSllDR1duMFdHZGtXMmc2Vm1GNXZWaU15SlRrR2lxMldrRW8wVkFINE5obUduNnRUbTVnZ05sMjRkbVl6a2pVVDVVcnN0ZXNmbXRKY3NIZzcyektzeTlsdFkyUWtIc083akhuaXJBOEJBakRJUlFJeVh6ZXpwQTliMkhrUDl2eEZFMlBKQ3pZODl2MnlhT3pNZkplM0R6cEtmeUlZOU1IMVRJONIBygFBVV95cUxQYldOQm5QYTRpY2pRc1JkOG9RWl9QMktYNm12THllY3l4NF9ZdlVmWmV0S2NlSFV6dTB2WGZ3RENQTkpIR0M0RjRnVTdUR1owNXRXb3NSVWZMemNLbmxMbmFTMWEwRHZ2LWF1LXhZYVBzMFNlZlI3UGVOSHBtQ3VkX0RpUzFnZDY4ZFNTdFlnTUk3TTdTVDMzZmtxaHQ1RUU3UmtaOWtIUTIxbXEwLTFfMHg2ZVNCZ1V0bmpuVzFFMEJFbThJMUpPVXBR?oc=5",
       "fonte": "TNOnline",
@@ -417,17 +395,6 @@
       ]
     },
     {
-      "titulo": "Carro capota na BR-369 e dois homens abandonam passageiras - Tarobá",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNczBLejgwUFNHSjBpOFJya1dlWGtReS1GTlpOZGdSNlprUnREX21lTkJuWlRtaFc3SUhuNzg5Q2ZTZ0NWOU9GV1VfSGhHdTJEV3hyOUd0TDZOb2VDOHJwbzFrdkQxMmFRYmQyZUtmWGt2NTBESkxSTnZIelF6eVZKLUlvcE5MNmJHUXZWNjQ5emxZNC1TMEVxbU51Tzk?oc=5",
-      "fonte": "Tarobá",
-      "publicado_em": "2026-12-17T08:00:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "PRF atende capotamento com fuga de ocupantes na BR-369, em Londrina - Canal 38",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHRDVGpZNkZTYlRoQXk0UnRlNC00VEt3VVBMTXFFNVlzbWpNb2t5U2l1Qk05NXVyczNxSDA2NWxOQ29pOFY0VXRpUWVGWWViT2xWWXhuaVd5ZGlsV3ZObnItcm5seHBzWHYyTl9lQWZkc2VYNTA3V2d5VUwwc0xxV1JTOVpXbVpJUWdvbHFNS3NGblEw?oc=5",
       "fonte": "Canal 38",
@@ -436,6 +403,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "BR-116: acidente entre van e caminhão com combustível interdita a rodovia em MG - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0hIV3Q1TEpYRUxFVHI5aE8xMzczNnZ0amRVSmZZT1dzc3JRM1hWRmFwR2RHMDF4WDh0QnlIdjhUQUdrbHctWEJvVUdndzBfc0tVWEktYVQ2YkJ4QXRMcEdxdnZGUk1ER2tKTjJqMG05UHRja1haYVZpYUE4NkRkdU5VcFlTUVdBdkFaYTNfRERTR0ZIWjUwczZlWDdkaTU0bVRXeGFlUGcxYU1DdHUtNHNpckg?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-17T07:30:34-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -458,6 +436,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Diretoria da ANTT fiscaliza obras e serviços na BR-381 - As Notícias Online",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdl9PUUk5NWh1Nzd1aWJaTTl0b1B4cXhCVlVocHFva1pOTGl2V2lBRjNVUDFzRXYtU1dOUWpuek1qZFhzMDVVUE80R1F3bFFQcnNLOERxT1U2bUxBZnNvbGhJbmtJVXZyZE04eDFjOXhPMDVXblVyU1lGY1dYUWJCcXFjUVBpUGxhX3BELTBCREo5c3B6SDBwcEw0S3RLb2M?oc=5",
+      "fonte": "As Notícias Online",
+      "publicado_em": "2026-12-17T07:25:38-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -506,24 +495,13 @@
     },
     {
       "titulo": "Carro capota na BR-369 e dois homens fogem, deixando mulheres feridas no veículo - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TemItTFBUamhKSkJ1Q0R0Qy1EbHUtcjBQaWE3YnFfcVdqMlBxa2dJbUFwVkFLbDZOZGVYWXdIVXpsZjJWZklocU9jaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3lXZ0tlVEg2MC1DVWZfbmJkY0xaV0JJWUVLMlJBMkVLTDVCX3h3cXRKTGdBY3NvWjBLYnJ5QTFiemlNRVNZMllEOTJYWE1aQTlpdGU4SE5QWWJ2UXdyQUdlSUFQcThZbG15VXgwelRjZzRwWWNQaE9wNzBsQS1VNHdkN2o5Vnc2SkMyQm1EcVhyZlFXVVRoS2FkaGRFUmdENUxwTlYyc2MyLTBkVzY2OFRYdWo?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-17T05:40:06-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Acidente com caminhão-tanque interdita BR-116 e provoca filas de até 10 km em Teófilo Otoni - Diário Tribuna",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rekRUZ0V3TkxoaVpxX3VSSUh3TEJhX0JDOWU1NTliMWowTmMtZm1jR3FsZ2pMUjZydFJ6eW9QYVo4eXBjNzRMU3V5ZHQxUdIBU0FVX3lxTE03UElMQkxNaTNORERfTVpCV3ozZUxiMWJfUXV2M1pFWXdzZ29EYXFVTjBoa3pQMngtQkRZcHlXUUk3WjBDaEJKcWNYZVVISVpnd0ZZ?oc=5",
-      "fonte": "Diário Tribuna",
-      "publicado_em": "2026-12-17T05:27:10-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -645,17 +623,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Tarde de obras e engarrafamento na BR-116 em São Leopoldo - abc+",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdEMtMUxlVl9fVW1QSkJyWnVxX2FKdnQyVjcyeVd1b1BSOVdhRnZSQjBlUExicXM1dTJiSjRNZHYxR3JDMkNKUkhDdm5va0pRSmpxSlB6azVxbUJBUmg0ZE5OUzVEckZaTjFWb2FDUXJSVl9YUVZMdHFaWkxtanpKd1g1R0d4dXg0azFHQ2JrdHJVelZLdlduaDZ2OTRTREk?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-16T17:33:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -868,6 +835,17 @@
       ]
     },
     {
+      "titulo": "Acidente na BR-153 em Japira: motorista de van de 63 anos entra na contramão, bate em dois caminhões e morre no local - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9USW5hSVhTSGN5bG1XRlhtRUlhcHZSWTRYVV9LVllVRTBTTTBuNkNYb3dNcUpUb3V1N2djSmZ6a0MzRkJSY211X1FIdF92X1VnSGJ6MU44RmVua1BWTEVMNVFzRkZDVHJZVGZGZjlkN3d1bjdLeWQw?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-16T13:45:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Motociclista que atropelou e matou PRF na BR-277 volta a ser preso no Paraná - G1",
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQXVmWko4V2E3RGJpaXJUQkM4ZF8ydEtjbjBsbmkxaDBkVXlsV1JpUGkwMVEtTFdTUWRxUk04NXljT0lkdW13eXR1Q0FrZmY1VFhma2tpdG41QzhTZDRjY05wTUxnbElvNHJUMjJDQmpKWjh1NTUxRXFZbXY2TFo1SFA3cm1FSm9hWDZUa2hJSmIxbU80eHdVVzZyRThSN0dpSDdwZERfQ2VpSzJsSnFjTlFjbWIwZkl5VnlCX2cyZF8xM1JRM1RQdkVYbXBxZnE4SmVmcG12QUs2TFZ5VEI3UjB2a1dhZkd5eU5PbERBU1E2Rms3QUJrMjBFOEPSAYsCQVVfeXFMTm16ZEJic2RURmhNNVhmT2d1N0xodC02Y280VHQxQVFxeUR5LURhLU8wNElaTFVfdTd3VVczZzdRZFdUY3V0NHh6VXp2LW5fYXFBRXprLTJ6S1dmUm1STHVlalhjTFdHYl93dEw3RV9IX1NkZTEyMDFyU3pqcFJqMlhtb0ZRU1I4MXUyM3JiaGFJUGJwRzRHSzBFcVdMM0NCaEhUcXE1akpqdHhBYWt6bF9BQ1RMeGFhM3VTY1FSLVlvSldMY2twb2dBVDBqVXZtUUpVNmZiS29Yc1g5MXJXeS12MGNCcmhHNXVKV1VTSTdjOVhZZ3ZYajA0UDNORDI2ejVoWDRhQ2dVM1RJ?oc=5",
       "fonte": "G1",
@@ -887,17 +865,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "BR-381: carreta bate em carro, fere três e mata adolescente em MG - Patos em Destaque",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nRU1JRzFCX2J2RUdrWFJreEs0UXZic2xjUmJ0MmpYc1dYTE12ekxLWFB4aEtkTGZ2Y21iVi1SY25mV1NCYl85eHFvcTdTbWNvZXBBakdwT1pnWjZYR1o1OXoxOA?oc=5",
-      "fonte": "Patos em Destaque",
-      "publicado_em": "2026-12-16T12:54:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
