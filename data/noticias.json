@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-17T15:33:59.181810-03:00",
+  "atualizado_em": "2026-12-17T15:41:41.632497-03:00",
   "estatisticas": {
-    "critico": 26,
-    "alto": 35,
-    "medio": 3,
-    "baixo": 24
+    "critico": 25,
+    "alto": 32,
+    "medio": 4,
+    "baixo": 20
   },
   "itens": [
+    {
+      "titulo": "Inspetor da PRF reencontra funcionária da Lojas Cem que ajudou a salvar em grave acidente na BR-153 - Gazeta do Interior",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLThLcFowMHlMZnBkTG9FM1k0QUl0WHBjZ0FsNW9kTkQ2U0d3Y0U3QnRQR21QNHMzSTZ0dnU3b19PMTBhd0lQdlh1c29BS1lCNEtlRjFKSTd6ZUthbGNPbHNaOXVtV3Q5b0k3R2NiTGpFZmRKbXlJZVl2SGx3N0RRTzZFdkhFMlRGa1hKZHF4LWpmeUZiejVPYkQ4cGJpOU1vNEIxeWNGNXVKMURIenRidUhRUTdXb1lUQmVoamNabEViRXFrSkJsNHVuRU1nNzE0dDBr?oc=5",
+      "fonte": "Gazeta do Interior",
+      "publicado_em": "2026-12-17T15:30:58-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Colisão lateral entre caminhões deixa uma pessoa levemente ferida na Anhanguera, em Ituverava - VerdadeOn",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcndwWEVsU3VNRjlILW5HVjhBbFhnemE1dlZIV1RIcWtpM2Z3SzVuLW9Vb2RONE5xLXBNejNwLTRnVmwwOE5ZenlHd0UtWW9RY24xYXF2Q0kxSGNlMU5MSHVudXVhbGdtRlk3YS1SRk9PNDdBNFhNNTlzZzlsVjhXMURKNF84anJsRlRjSkNwMXRBV3hDbEZUOVBBNklBemRueGMzNkxmV3pHcGhXYUVUM3BPZDlRSnJkWko1b29FOU1tcVFvWHU0MERFUmJLcEVBdEE?oc=5",
@@ -41,17 +52,6 @@
       ]
     },
     {
-      "titulo": "Colisão entre carreta e carro deixa quatro feridos e bloqueia a BR-381, em Perdões - BH 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSnZhZXYtLVBvOG54OV9nTHlBdGtUb1ZQSnBFTFFEWXZKUDFsZmtTTmIyT25HOW9YWEJ5dGVhY1hXd05RQ1VZLWFIdmpXWVNIcGc4WG1DVGplT3pVMDdSRC1fcDJ0aktPWmlmUGtxb2pnZVI3OXMwWmZDZUgwaGQ0ZXBkTEZybmlPa1lPaHB6YmJoVDJ0QW9hZXE2UnR0a0hWSUdZWDZNZndNOEgzQ21BN2dDU0JUdkM2ckt5Vg?oc=5",
-      "fonte": "BH 24 Horas",
-      "publicado_em": "2026-12-17T14:05:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "BR-277: ANTT autoriza teste \"Conexão Litoral\" na Serra do Mar por 24 meses - Jornal Plural",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb1Q3ZENISEhCTURjZjlNYzRiYWtqT0prUkM3TTQwMl9JaUh5NXJ2a1hvcnMySUhYNG03d0dzZTBVVHI0RFpIV3R0d21mdzlYVFZVRkJIWnlvbnNSN19qU09PMlRqNS0yM0R6aFJObjJlUmtQdjRnS3h3ZXQydnJLVjdrVGtfQmUz?oc=5",
       "fonte": "Jornal Plural",
@@ -60,17 +60,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "BR-376 terá pesagem de caminhões em alta velocidade em dois pontos do Paraná - Brasil do Trecho",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRTR2UGNiWXNqOVdIX0hzZlVETnZOQ0lMSmJwbDNoaHBOYzhpa3dXalRabjAwakdFVHl4cEZ0YXBkWHdIUTNHS192bWFYZTRDdUoyRnh1WFgzdTctNlRSVXA3UEZaN21yTjNtWDhSeXp1a1pFMmZGTUl2T0xWR0xQZkdB?oc=5",
-      "fonte": "Brasil do Trecho",
-      "publicado_em": "2026-12-17T14:00:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -93,17 +82,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Tombamento com derramamento de carga provoca fila de 10 quilômetros na BR-376 em Ponta Grossa - Portal Nova Santa Rosa",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUN6NjZ5TThYeDZHRURsUEtGOG5KVFBFYmJvZ216UVFLUUNkVmNoWWlyVE5zLUxadzlEN1U2MHdud0Nac0JadDlHZHVXMy10NnNTM1h2aFJNRVpobUpxVC04OEJfNzlxMzJ2R3Q2U0pGUUtYeXhxbzI1bF9MV0dBVkN6RVdyU20tUkxhT09QYnVfX2tQSHZTcHQyeXZpNHRGdFlhVGt5Rk42VTV4cFpEaUNMUGxjSnR5TXJGNGRLWXE0TVBrdWpHZWJSbDY3c1RtbUE?oc=5",
-      "fonte": "Portal Nova Santa Rosa",
-      "publicado_em": "2026-12-17T13:27:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -148,17 +126,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carreta carregada de milho tomba e interdita totalmente a BR-277 - G1",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVzlIUDJiX1V6alZoc0xFemhncDJwTkJVLVQyQ0NRVTlISXJiRXdBcUZKaXFZbGt1Wk5POENFemZyRm9tV0lyQnBuRDl5RXdnSVBLZG14ZkhWRGEwTmhJRmlKVDBrRGpFelozOUtDMjFKRExrQmlSVEtsdTJuTVFKVmJranlobHZPYy13Tm96RVdCSUc4TWNXcFV0UV93Rm9DQzhOM1Q1OVhNeS1FOHM5TkxKMy16SlpHU1hBRDNTeXh1eWc4ZWgtcGo2Q0pNckdwOV93TTVR0gHkAUFVX3lxTE1iMVlERlpmcF9yOXctSllKbnp0ckZfY2U0Z1lHdHpJdEdZb05yVl9lamYwQ1lwZnhZczk1c1RSWE1UMWhGS3c0VW5qUXlVcUZMeTVNV2FieklKazg4SjFodUNYOHpTeEpDSVQyN0lUUlN3RDlVLUx2RkRZRks4N0EzemtQYnhLNFJZU1pXMDEtaG96SXRqWUdRdzM2NlhPRGFlcUIwLUtEUDk1QXktRThNN3RjejdscTJrZHRGSTNJU2FFbmNTejJfVkhiM0w5Q3V5b0ZaSGg3cFZKLUJrZjRHeGNCbg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-17T13:06:37-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -272,17 +239,6 @@
       ]
     },
     {
-      "titulo": "Polo fica com a frente completamente destruída em acidente na BR-376 entre Ponta Grossa e Curitiba - correio do ar",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUFNNa3RjWVlJYmNKeU5hZWpOOURUdk0wMVVOR1NPVDExLUZCS2RBX3BuVG96NXlWaWw5d2dRSzZ1OHNyRG5jT3I1Q2lRMHIyTHF4V0lCWnRrdmJfWGt6NElFVUlTNzBTMlB1cWNmRTVPVGdZam9ZelZRRHJvWkVDX3FIZ0dsTm9QaDg1LVBwT1NVSkF0SjdLOTBrQWtGZllkbGx6LTM1WnJZZU83RUk5ZWJjRWZjNU5OZ3VDUjF2LThWbEZmLXlwUTNXMmhxY1dQb20wRGplMkQ?oc=5",
-      "fonte": "correio do ar",
-      "publicado_em": "2026-12-17T11:57:46-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Mortos em acidente entre carreta e carro na BR-153 são identificados - G1",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZzBVcDJsVTlQQUJmbW4xMGNqY3VTZUtZbjN3Rl9UNnM2Tl9sSVB5RXJ0UEtHRHd6ZVFad0VPUi00SUc3ajJldGFZRlAtOWNLLUs4NHlScjNUdDUxM21DWVBDTThnODFEd1hBaHNjb29DeGpkUXYwT2dMSjd2dTdrY0xtUWtfMnQ3WUw2a0hlbGRUS3RKc2ZnQ0tCMlJwV1pYT0RNcUpsWlZLWDFqaGpvWEUwNnBzWjZWeHVUNnhSTFNSeTFVTkHSAdQBQVVfeXFMUDFUN0FueUx1ZkNPYnBCZjRkMWVvTkttZTVTMDN6Z1dtQkFJeG9uamlmODlQenBJTDJlOGtCdEwxOGV1OVVVcDVGbXFhcE1oWXdSZ0ZjRGZLejgxT0RRWDdjRWFXeG9ZdmVTSERtTXdnS0tqNVM2SUFEcG1VaTFOQ251dUZOVTdGOUQ5UHY2cElJSV9NRk41aEE1dm40alZlQUpBVGpORG1kYkU4MW9UcjVxdGdYdGZrSUt1bzZQOGJlUnBwdDZURlF5OGNrNkNkZEZtRkk?oc=5",
       "fonte": "G1",
@@ -324,6 +280,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-17T10:55:46-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -427,17 +394,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento deixa um morto e cinco feridos, interdita Anhanguera e provoca 15 km de congestionamento na Grande SP - Comando Notícia",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaDV4cnlhdWV2bC1xWWliOTdzeGNVaEliZjA1U2F3UmFPUjY3ZER2QVktMGg2ZXkwRk8yUXZZQWJyNURqUWszVVBUa0pUcWhzLXhHSXowd2g2QkV0YU1oaThtZGgzbHlfeEVrVDh4dFVuWVBPUEFod2dRNDhhTXI5NktJRVk0TGYxYzZrZ3k3dnR3QmJfXzVPOVRHeVFqYXEzb1pva2hZUE9RSk5RbGlDRTJ0YURQVGxPajMzVW9xd0c4MTU5R2JoMHBPQ3dpV2xlQlgyS0FER1BDT3g4YkE?oc=5",
-      "fonte": "Comando Notícia",
-      "publicado_em": "2026-12-17T09:36:15-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
       "titulo": "VÍDEO: batida entre carreta e carro interdita a BR-381 no Sul de Minas - O Tempo",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdXN5TDM0WldUSDVPVjZnUm5xZ2lka2U1bnVnNWZQS1pSNUN5ZFBaZDAxQmRWWDZKRnZxUUVlWjhiNTFOemdjUUkwM09HcWZLbm1BRFBSYkk4enl6NVV3NXdHc2FxekJmcUtSYmM0VHJHQ2FvZThYZDl1OHVZcGVhSDNJSkJuWUd0bjhTQWtfLWZvbE01ZnAzeF9LSWFJQ1dmb1FueWJVY1NMQzFrZG1aUS1OaXI?oc=5",
       "fonte": "O Tempo",
@@ -446,6 +402,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Perseguição policial termina com tiroteio e suspeito morto na Rodovia Anhanguera, em São Paulo - R7",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNTNka2FmaHZHdVZnUy1mMVhaM2FCVlRjeTlQUDQyTzFpVDNCNk9tOEN4M3l6TFZoblYzNG9namNhV2x5aGYzZVdYUkpET0ZqMS1lVlY1VG1mckd4NlhvdUV3VlptZW9lbVFTUkhRaFA3RXlManIzUWY0YjUxQzJPbWtkel9idDhBSkRzSkNBeGtMREpUVktHMmRJcmN3SHJZc29WcDBWMkpYX2l2Nzg1N1NfdXlQSUtfSmxFRnhsRGd3dVRGZndVWUVfczlCYzNNVnQ3S0J2U0VDbDNnNUlqU2pJVXhWdw?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-12-17T09:27:19-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -527,17 +494,6 @@
       ]
     },
     {
-      "titulo": "Ortigueira – Caminhão carregado com 42 bois tomba na BR-376 e provoca transtornos - Cambira Notícias",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWElJQnl3OEFBZDFycEt4WjVNZ1BOc2w2cHhXUUZETW14djFvQUJiY0YxQnZJWlZKZ3IyWVhrRDNMdG9VeUNOd01TSzF0UG5Qd0p2bUMxME1HZ3pkVnZUc0ZEN0tMX2xpa09HSFh3TXJtZlVDZUpzemtBaVFDV0taWHJxbVhOaWtBNmJEQndIX0ItbUhsd0lDck45LXJxUHlYdUFnUGhrTy05MTMxYjBKVw?oc=5",
-      "fonte": "Cambira Notícias",
-      "publicado_em": "2026-12-17T08:44:05-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Acidente grave na Rodovia Anhanguera, em São Paulo, deixa um morto e vários feridos - R7",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2ZldmlSZlVxVmFIMFRUbDktRk1WeUZaR2RsOVFLS3p3SUlTbXlBTXJCbEJ0QUhzcmJ3eTZ6X3hpU0JVTWhSbXR6eEVtSF80cy1aZkM1cDBSV05iU1FuV0QyLVEyeHVFVzFyVjF0SEhpUVBOTS1rbUNPM1ZsYkU4N2dLQzdFZ0VBbkdkMDVLUlBFODB3OWZhUDR0N1M4R2VjR1hmSUgwTmxZanpWX0s2ZVYyaDRrY0lxVk9uMGFjVnBiaVVKNEFQTHBCaWRsRDZCbHVIZTV3?oc=5",
       "fonte": "R7",
@@ -555,17 +511,6 @@
       "publicado_em": "2026-12-17T08:43:42-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Acidente com caminhões de tijolos interdita Via Anhanguera em São Paulo - band.com.br",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcnV2a0l1UUJMbjNJdC1RM0V3enJLdmd0WUl2TjNNdmlkQmVZcTBnOVk5dk8yVzZmNERFa1JxdkhvWWFEY1htU2cwOHhISi1jNWRjZ0ZHWUJnWWRGNWROY1pCTXdHME9lWVdPVkVsZkJIRWNtTmpUY2RidXNGZDhaV19GeWdxdkR5cGR1dkJKeHRuUHNtU3JlRlpBSHNqM2pqXzZSUzVsR0RPWm1BVTlmYQ?oc=5",
-      "fonte": "band.com.br",
-      "publicado_em": "2026-12-17T08:42:07-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "SP-330"
       ]
@@ -648,17 +593,6 @@
       ]
     },
     {
-      "titulo": "BR-116: acidente entre van e caminhão com combustível interdita a rodovia em MG - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0hIV3Q1TEpYRUxFVHI5aE8xMzczNnZ0amRVSmZZT1dzc3JRM1hWRmFwR2RHMDF4WDh0QnlIdjhUQUdrbHctWEJvVUdndzBfc0tVWEktYVQ2YkJ4QXRMcEdxdnZGUk1ER2tKTjJqMG05UHRja1haYVZpYUE4NkRkdU5VcFlTUVdBdkFaYTNfRERTR0ZIWjUwczZlWDdkaTU0bVRXeGFlUGcxYU1DdHUtNHNpckg?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-17T07:30:34-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Engavetamento deixa um morto e cinco feridos e provoca 16 km de congestionamento na Rodovia Anhanguera, na Grande SP - G1",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZkpscW1GS2NXMTJTVVVrT2VFZU16RG1PMVFVc2ZHWnd6eUc1T1RDQUJBd3lMWlMzVlBFeVF5WWJUNU5nalBWNWJnLVJjQnlVaklkM010WVd5ZXhWRUVra2o4MUFrUHZNMUJVd1lsM3ZQcE5yckc1SmU3aDJyeWg4VmxtZDdnSzBfeUJCVmZqZVRPcmd1bXVQQjVPR0xvbk1BUm1hR1VnVi1FU0oxYWFDT1dXaWYtUHdvNFlnT0hSYllTXzE1N2tvMVZNYlAtdzhuaURRenBZbjlEVVdIcEliSFpHTVdrZTZhX3o3QnptRTHSAf8BQVVfeXFMTUNYTWROWm1FdGFZclVsRDRWNEM1VUVzR21XLWYyOXV0Zl9Xd3d5VjNFaTFrd3B1UW13YVg2OVNOOFJsT3BudzJGZkJBYVZ1ejBScE9QYjREdmJPdnUxSHhMeTV3LXN1RlYyWUl6Q0lhRVJ6R2Ytd1ZUMjRkWndRTVpza01IdmJuZWk3bGVoNm04NGNzR3hhNk55VkpJNVJGbmRkV3JsY1N3SGpNTWZvU1JNcTF4RVh5bDZFYmQyRDRuSXhfRGFzLXV6TDMtajJaTDlUV3RHWnRMQi1pR0pJVGppZUJrT21peVZOS3VKalVHZDJMbWt2bnd1ajZfR2tV?oc=5",
       "fonte": "G1",
@@ -678,6 +612,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Colisão entre moto e caminhão deixa dois mortos na BR-116 em Arroio Grande - A Hora do Sul",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDVUODE5Mksyd1JybndjMmg3WkFramJtNU9uT1p4X1JPY0EwWVRyQW9CS1hkS2JCLVo5SUtTRDBIN1lGMlR4MWl0S3l1cTEtQ25xTV9NSk41Njk3NE9pYnp3YUhrbklOLXZueGRsRXItbmNqZmNma1hxS2pSRlBqRF9UQTFiZ3g0MTRYZnBpMUlybzMzUE4yM2ZGd3NkMnBRdmhSX0VPNDZiWFU3ZW1qZmxtTDJjUzVoUXRuUXVVaw?oc=5",
+      "fonte": "A Hora do Sul",
+      "publicado_em": "2026-12-17T06:58:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -747,17 +692,6 @@
       ]
     },
     {
-      "titulo": "BR-376 acaba de ser liberada após tombamento de carreta com 42 bovinos em Ortigueira - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNblpkUlk3d3BUci1fOFJzek9sNEp0LXV6NXhmWmtKSFF3YU9Qek45VzlEVUREM2g1dFdCcThoWDA0Z2o3ZWRRTnhNTW5MUnVXUEd4WUxrcl9MWlp1V2gyUkpHYWpNdTg2bjRvZG9mQy1yUzRMcWlCWkt3ZGQyZVViZ2FYV3ItMEIwVEt5amluNWF3V2RWNk5uak1wVm1RWmhrc1BFMTh4dW5CT3JyY2FWb2FmY2JZSmloN1d5dXY5Y3RYOTByemc?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-16T23:19:03-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Caminhão com 42 bois tomba na rodovia BR-376 em Ortigueira - Tem Londrina",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3duU0dnd1RIbXl4NnhLZXdLWUpsYjZWTE1TMUhiM0swNXVSU1pPQllvdGVUdjZCdVBvNTZzWkFmSFFkYV9GdnliQlhvVl82UkRzOXprbndlR1FGNDJSRTJJc0lWSEY5X2VWdmZQaV9ldWhFQ2VLVjdkSEYxVk1LXzM3eEZqMWRIS3ByUlNEQUNuN1Y2Sm1LMVpNSlI?oc=5",
       "fonte": "Tem Londrina",
@@ -766,6 +700,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-153 mata duas mulheres e duas crianças no Tocantins - Daqui",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWl3VnNvX1JyYU9fR1ZIbHFnT1kxaXlLd3ZmV05DLXlnTGJsOUNhWWgyRGhzZEViX0tCYUl4ZDU0VmFxVDktZnV1YTMzYzhidDF0UEZDSEc4VUk5RU11NTNEbmFkcmw3QTVLQUhrZURDUFVQZ2FUdmVfMF9DTXdfajVhUmJ6VkVSN29VRXczWmRjVEhNaFdpNzBkaDJ2Q2U2NmhoU0gyakZwVU1fV3I2R1J3?oc=5",
+      "fonte": "Daqui",
+      "publicado_em": "2026-12-16T20:15:36-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -788,17 +733,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Incêndio em caminhão e acidentes causam bloqueios e 20 km de fila na rodovia Régis Bittencourt - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUjIxTTZ1a0EwcUx4clZ1bzZmQ2lQc2tqOVozV2piUEp4SDJWZkhOZUJTdXF3WlQ4UHVlNXVUaXR3dEp5d3FzSXIyLXI5dl9ycXVzQmVKUE5ZTFE3cUtiZnRWUGdrbDNUM19DcVZsYVg1N2NneHhZczMxU0FLSk9IZEs3ZzhwZkhkazJuUF9BbU90S0pHYVZwVE9RTV91eEE?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-16T19:00:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -854,28 +788,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Beto Preto alerta no plenário da Câmara sobre condições precárias da Rodovia do Café - Paraná Portal",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMnUtaFY4OE1SR2Q3WTlibzMzdFRfS0lTNkNFYmktZ0Nja0lnN0tEdUlaSmlCOERWVmhWYTdzWWJYaUF4UFNoUXVrcjdBdUQ2R25pSVRqcUlpQ1RDa3ZLTFJ1SXFhVE9rd3E0QWdPdXBXUzI4XzlPWVdJLWRWR1psU2t1cUc4OF9zUnZKWXBOSGRsTENuelZLcFNwY1NJMzhiYlZzU0ZVRXFtSXdFTjFDODdMM0xteGo4c0VUSVQ3U18?oc=5",
-      "fonte": "Paraná Portal",
-      "publicado_em": "2026-12-16T17:30:40-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Carreta tomba na BR-376 e provoca fila de três quilômetros em Ponta Grossa - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORUpBbzdWRDJyTzRtTEVJQjIyYnVDbzlTV2NuMWJ6aE9pZnVwdjBPOFE4a1RkUmVOOWJNWldGbmdvUGNtTHlOd04zX3laQWNpWTRZel80d3dsVWtYNllyNS1DTGt4TmI1ZFpyOWVaMmYtaTBmUHlaREZVVmx4ei1QcUJHTkp1MGo1ajFkY3htWVZMS0NmY2pyOEhIWEc1VUkxd1p3VWlWenlrUlNOVHlPRWpmTdIBuwFBVV95cUxPRnNVVEdfcmJmSFBralItaDlYSklMbHVFcExyY0t1OExjc0tqVVFxUXRxbER3alVUWGhIRFlPQUlrMHBOU05LakdOX3p5b05iZTRpaFZVd19KRlhTOV9Rb2lDU0dxRWhoQi1xWkZxRkQ3Zm1teHk2RmxmYVdHOU5pQm1GZ2VZNGYxYS1WUXlEdG5iNXY4aVRwR2NzMDg3REJyX1JocFNOTVpnYXNTSUhfREJ3RDQtZ2M4ZXow?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-16T17:22:25-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -938,6 +850,17 @@
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPalNWaUpFQ2FMUXB0WllJbExwRmNRS2VCZjNOaFZsc0pIS3FOOGV5UlJMWkRkU2phakVnYmh0S21JaU9HTV81eG9FRFVab1QwZE40ZHA4TXNOQXRsWjZ4Z2JkVDcweG10djNBNmpiOHZCX2dQTmljbzFVU0E5SzF4T3hhQ0hxSElUQmVZT29kN3BBd3QxZVBQQ3o2aWt4VldJdW0yaFR5dVh3STFUVUFxZC0zNDY5czlhdTJhb2JMUjY5bXR2V1ZmNWV5SlNoZ1I0dWJrSGF2TnJfZ9IB6AFBVV95cUxNanNtd1JmS3N1ZTlVeF80LXpFVms4RzdJcXo3anZnOS1PdTRXbDMxWnVkVVF2NDk2X3lpOFdSREFuMUhNMF8tS1ZGMndLb1EycUlVczVXVVlQcDNQVktXRjFYUHVlWG54SklieS10VnppeDF5Nl9tTDc1eWRkUHVVSXFfczdjejNzX1hZTjNEZ0R6QXF5UzdoS3lHc1JGYzM1RFptdGFVRUxDT0twSW5OZi1BaXV6MHd1eDhrb004cnByaXZRZVRjazY1U3NrTUZiY1BiOGlWSDFEemotRzJHdlZHUjRSMWpU?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-16T16:49:41-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Caminhão carregado com tomates bate em barreira na Dutra e deixa três feridos em Cachoeira Paulista - MEON",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMHBNTVROWmpjSmpZUlJRa0dDb0w4d0Z1R1luUXI4cjBvNW9BdEx4Q0RPQTNmemc1WG1zUlpIRVpVbl81aXBYck0waFNaZUtRbEVBUzRqelNfM2VabTVFNWNyVkZveUpraXN1c0VkR1NpSm1lWGVhcTVwWHJQWVprb1JzaXR0Wll3dERBVDRaOWNCSGpscldoTlhpMkRiOFhFaGRlYThYdDR1VE9ZdElGdlRzZTdGcHduRkg4OXNKbzJfNGJCNC11bDhHVXhqYWd2cWVhVXpER1ZqWGZxeE95VkpzdDM2Q3lFLWtKSTJwZVZkeVRUbkpHY1VZbkhVNDFsTGloaGRXVGllUGdQTEhBY1NqU2tJOFE?oc=5",
+      "fonte": "MEON",
+      "publicado_em": "2026-12-16T16:38:09-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
