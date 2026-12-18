@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T20:11:41.818223-03:00",
+  "atualizado_em": "2026-12-18T20:13:57.494195-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -200,24 +200,6 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Porecatu",
-      "uf": "PR",
-      "temp": 24.4,
-      "sensacao": 29.5,
-      "umidade": 92,
-      "chuva_mm": 0.0,
-      "vento_kmh": 3.1,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 28.4,
-      "min": 22.5,
-      "prob_chuva": 90,
-      "chuva_prevista_mm": 3.5,
-      "vento_max": 12.2,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "São José dos Campos",
       "uf": "SP",
       "temp": 22.7,
@@ -342,6 +324,24 @@
       "chuva_prevista_mm": 5.1,
       "vento_max": 11.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Candiota",
+      "uf": "RS",
+      "temp": 24.1,
+      "sensacao": 26.2,
+      "umidade": 81,
+      "chuva_mm": 0.03,
+      "vento_kmh": 14.9,
+      "codigo": 51,
+      "condicao": "Chuvisco fraco",
+      "icone": "🌦️",
+      "max": 33.0,
+      "min": 20.7,
+      "prob_chuva": 67,
+      "chuva_prevista_mm": 2.7,
+      "vento_max": 16.3,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Esteio",

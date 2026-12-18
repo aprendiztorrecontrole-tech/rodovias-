@@ -1,15 +1,15 @@
 {
-  "atualizado_em": "2026-12-18T20:11:03.642574-03:00",
+  "atualizado_em": "2026-12-18T20:13:17.492203-03:00",
   "estatisticas": {
-    "critico": 30,
+    "critico": 29,
     "alto": 25,
     "medio": 2,
     "baixo": 25
   },
   "itens": [
     {
-      "titulo": "Notícia: notícias > > Trânsito intenso de fim de ano eleva riscos na Fernão Dias; tombamento de carreta cegonha interdita trecho próximo a Lavras - Jornal de Lavras",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIY01MQ29kNHJEMGJsdVNLZ1ZaQ3cxUnQwYjJMNnJ3T2k1ZWdfdUF0Q1FidWdxR3JZWlJIVzM0cXlIZzhaUVZrRFhOM0l3OVZ4eDdfRFdCdEQ3QTdzdmlVOW9iX2FDNU82R1otVVVyanc0UkZZOVVZ?oc=5",
+      "titulo": "Notícia: > > Trânsito intenso de fim de ano eleva riscos na Fernão Dias; tombamento de carreta cegonha interdita trecho próximo a Lavras - Jornal de Lavras",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1UkdYX3NBVUprZUdfZFRTY3VKM250cW13ZE1Sb1BEdVJERHcyYV9pSG4tMjBWYXROVHhqeEFIRlBsZFJHUmtsWGJmRGJYWGRZRVNzUGlPSXBwNzdRMS1oOG8wWWZiNDlHaGVlYWFB?oc=5",
       "fonte": "Jornal de Lavras",
       "publicado_em": "2026-12-18T20:05:00-03:00",
       "resumo": "",
@@ -82,6 +82,18 @@
       "severidade": "baixo",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Plano de desenvolvimento dos Campos Gerais prevê ampliação da BR-376 e PR-151 - Diário dos Campos",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3pPSUd3V2g3WTAtMWNrY2o0Ym9QZm5OQXcxS185YTFwWWI2NWdRMWNTUTduS1Jib2cyeXpUQ3gtZ25Ha3Nnci1KRHROZEdTYkxMNUdjSkE3eGM3TmljU0htbEVDekxHLU9GeDRfQ2ZKTjUzakFNS2IxeGxnTnRoUFNwc3U2a3l4eENsbk1IQzlacHhkSC1VSGV5REkxYzJBY0FJb3diZzJnUWxBSTgwMXkxX3nSAboBQVVfeXFMTjUxTDN0VnRZU19qUUpRS1h5cG1GT1AxSmJZRE5ZU1QzUUI2Q1VmSUU3Mi1rYXNBUFFFcWxfTXRXbzNfTWFBcUZBVEtNMXpDVmJhVVF3cDNYSTdJaUhRdERqRVhrUWg5ZS1fSkF1SzFUaDB3cm5SVERFck1sbVN3amRNOHk2eW5NV2h1dWd4R3dJTVNRakNRdGRqYjhWTGJVUlkxYXhxTGhveFpwUmU1OXJIUy10S2NaZzVR?oc=5",
+      "fonte": "Diário dos Campos",
+      "publicado_em": "2026-12-18T17:24:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376",
+        "PR-151"
       ]
     },
     {
@@ -559,17 +571,6 @@
       ]
     },
     {
-      "titulo": "Moto colide na traseira de caminhão na BR-381, em Timóteo, e deixa dois adolescentes feridos - Vale 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3ZfLXpUYnROTEYzX1hBRUJfZFdMckVvYW9UbW5QSEwxcmNYZHppdHoxXzQtUEZKOVlicW5HNGRaVUZZSm5IandRZmlRZEpNOHVZUy1hS3ZmX21xNVJvYUhDSE56VUExMmxiLWlSLU9rWHlOZ0dlS3diQnFuS01yTW0yQXY4UnFSZl9wd2hlQUJVNEdON3hRWjBWTnkxVVd1dVNVTWp6UkRnLTdmdmNjbjFRMzFHYllqS013NkNtckc3Uy1kU1E?oc=5",
-      "fonte": "Vale 24 Horas",
-      "publicado_em": "2026-12-18T10:24:11-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "PRF apreende quase meia tonelada de cocaína na BR-153 - G1",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX1VnSkNDbDEtODQ3d25sMTAwQmFPWWluU2hKZVlseHFEcEluRENfbFpmdm1NdG9aZEhOUG5XNlhOQTBydVZLMnF3aWhSR2xCMDFqR0JOSzJRT09RMW1ndTFlSU03RlppUzA4YXRyZTZpSGpFSzFiUEtodi1uYnUyc29rR05idmxnSzFmOWhXV0IwR3RWT2FxVGhOa0xfQm15bl9OQXZzNWo3Q2xUbDlVaDFnTE9ncmpPVHZuSkdfd9IBzgFBVV95cUxOMlVVWS1vam1WS2c2aFMweF9BWVNjZTlrM0dTdGRDYmNCWGVQa3JQcmdKMk01TXlDbnpndjRUWUp2LVp5LXhvWkt6a1VaeWEtcWNFM0NDSFZqbUNpa0NwVmFVaktZT1RWbXN4OEcwY1Izcjg2NWp4WVhzYXlydHVGSk1XVnYyMVFva3otOWRZeWVZR3pkSkFMRE52NkNlT3ZJYUM1Yjd3YVNIUUZqMTNIZFEtUnBpaEtnQWtBMmRDZWE3UE4xUFgtdW0wRUc3Zw?oc=5",
       "fonte": "G1",
@@ -710,17 +711,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "BR-381 tem queda de 13% nas mortes - Jornal A Notícia",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR2FtSmlpUUNGVGFjcHlWWG5BaldaRTk4WkthRHhieF9hTk1CSE5lRHF0QkVGWVBxOE91UDNzSDExaHQtQ3M1YWp0bk85MGJrUmNORC1lU3k5V04xOVRRSmFvT0RiUHVOY3JhYy1GNy1iRUdvbW5KMmpMSTNDSWxUTVhxZGVLVnpTTXc?oc=5",
-      "fonte": "Jornal A Notícia",
-      "publicado_em": "2026-12-18T08:34:04-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
