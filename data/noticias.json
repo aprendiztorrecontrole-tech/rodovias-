@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-18T17:59:10.937407-03:00",
+  "atualizado_em": "2026-12-18T18:16:21.528290-03:00",
   "estatisticas": {
-    "critico": 30,
-    "alto": 22,
+    "critico": 29,
+    "alto": 23,
     "medio": 1,
     "baixo": 24
   },
@@ -130,7 +130,7 @@
     },
     {
       "titulo": "BR-376 registra 4 mortes em Ortigueira e acidente em Mauá da Serra - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbGpuelJiZzJnUGZoQUtVTFZjRElvek1iSWdCX3JWZ1FjQU9zaWZGWHNjUmw5Q1pEN1I0NkhvZHh3VjlhWG5HMV9kdlhra3hCVWMtMUVhNzc4MUg0ZE1YVlpTX0lVTDNDVHJackpZLUJHM3A4dlhRNUJrVFNHNHU3RFV6SEZhUGNEVDBrd1UyNEY3MEQ2cXU1OGhyY05ibEJkbmNaVU9wM1NTMS1tMVhjWUN0bGh3UDlhMnfSAcQBQVVfeXFMUEpJeDM4WE9SQU5wSGplbjdmQVVFWFd4YUdreTFrbnRkUnNJTndycUQydE1NUWR3aGY0dHRTazUyM2ZEWlpDMlcwQ05MMEFkT1dvMDNvcGZ5NWpzSHh5ZGd6Rkl0aTAtdzVrZS1mZFY4dWpKQk9lRXB1REc0NEFVd25CZk0yOFNESjViUENXcEN0bGc1NExRUnRrRENUbkdGNE9RZ2k0WjVuNmpXcndJcXl1TWR5UUtTOEE3ZFlyN1ZwMlI2aQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTUFGUzNES1JuOXJwbXk0bFluNkNuWFFmaHdqaHJweDJUVXY1ZjlnR2lSN3lIVlREZ0lHM044VkF2M0xlYlE4Nk8xeFdCVHlLMDRQeE9LZktzZDFZY1I3TFoxMEpNX0NOVFY5M3AxR0VUbEhLa0dsUU4ySlZnMTNJMFV1ODdEN25ZUklnOVpCVG5ScTdsT1VFRG9XVFJWRjlxck4zNjN1a0xuM2puYXfSAcQBQVVfeXFMUEpJeDM4WE9SQU5wSGplbjdmQVVFWFd4YUdreTFrbnRkUnNJTndycUQydE1NUWR3aGY0dHRTazUyM2ZEWlpDMlcwQ05MMEFkT1dvMDNvcGZ5NWpzSHh5ZGd6Rkl0aTAtdzVrZS1mZFY4dWpKQk9lRXB1REc0NEFVd25CZk0yOFNESjViUENXcEN0bGc1NExRUnRrRENUbkdGNE9RZ2k0WjVuNmpXcndJcXl1TWR5UUtTOEE3ZFlyN1ZwMlI2aQ?oc=5",
       "fonte": "TNOnline",
       "publicado_em": "2026-12-18T14:34:32-03:00",
       "resumo": "",
@@ -258,6 +258,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente entre moto e carreta deixa duas pessoas feridas na Dutra, em Taubaté - G1",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZFg4N1d6ZllGTXBaNWkyQ0xDSFFfai14SWljNmxvV3hHMFR5TllOSFdXUWxQNzNtUjhITVFFSzduWjg1N2R3S2MtUHVvWDNiWGZYTll1NXViNlhDLVZPQmNzTFpjUUY1Q19mbm9TcWh5TFlpRnpCMHBPN1Z0b05FSFZTT3FvVHBWZEd6a0dHaUhiemZwUHY2a3E3aTk3M3I1QlhGSlhkeEs5QjhTajJjTDQzVFgxd0JWSjN4SkdXdUhZVjZXM3R2QzlCTUFuMlJpQ21oY3dEV1VZajJ5Nmg3VEVR0gHwAUFVX3lxTE9POUtlN0Y5dXVYQzg0d0hXZERTREtqNkY2ZlpNdWdWeGJvMXpJOXZJeHY4R19XbVVWd2JzNXdiNkUyeUN0d0ZpUlNpUmIzdlUxdXB5NXk1SlcwckhKa29mRVh1bFZrazh1a2RQWE44Y2dSb2FIRERGV3hTVEhXVTJDVkVsMU82WmtJeFFGdS1ZRDBuNTBtbWhyUmRKY2ZqRmRQQno1SWc3VEZyOUJiSjZ1S281UVQtdjdNWldmZVFYZ0tUWGd6SXFhemp2N1k0YnBKd21zR1BlbHZ3ckFWX2t5MmJ5NW1KX3hubk5INWE3dQ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-18T12:53:39-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -470,28 +481,6 @@
       ]
     },
     {
-      "titulo": "Moto colide na traseira de caminhão na BR-381, em Timóteo, e deixa dois adolescentes feridos - Vale 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3ZfLXpUYnROTEYzX1hBRUJfZFdMckVvYW9UbW5QSEwxcmNYZHppdHoxXzQtUEZKOVlicW5HNGRaVUZZSm5IandRZmlRZEpNOHVZUy1hS3ZmX21xNVJvYUhDSE56VUExMmxiLWlSLU9rWHlOZ0dlS3diQnFuS01yTW0yQXY4UnFSZl9wd2hlQUJVNEdON3hRWjBWTnkxVVd1dVNVTWp6UkRnLTdmdmNjbjFRMzFHYllqS013NkNtckc3Uy1kU1E?oc=5",
-      "fonte": "Vale 24 Horas",
-      "publicado_em": "2026-12-18T10:24:11-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "PRF apreende quase meia tonelada de cocaína na BR-153 - G1",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX1VnSkNDbDEtODQ3d25sMTAwQmFPWWluU2hKZVlseHFEcEluRENfbFpmdm1NdG9aZEhOUG5XNlhOQTBydVZLMnF3aWhSR2xCMDFqR0JOSzJRT09RMW1ndTFlSU03RlppUzA4YXRyZTZpSGpFSzFiUEtodi1uYnUyc29rR05idmxnSzFmOWhXV0IwR3RWT2FxVGhOa0xfQm15bl9OQXZzNWo3Q2xUbDlVaDFnTE9ncmpPVHZuSkdfd9IBzgFBVV95cUxOMlVVWS1vam1WS2c2aFMweF9BWVNjZTlrM0dTdGRDYmNCWGVQa3JQcmdKMk01TXlDbnpndjRUWUp2LVp5LXhvWkt6a1VaeWEtcWNFM0NDSFZqbUNpa0NwVmFVaktZT1RWbXN4OEcwY1Izcjg2NWp4WVhzYXlydHVGSk1XVnYyMVFva3otOWRZeWVZR3pkSkFMRE52NkNlT3ZJYUM1Yjd3YVNIUUZqMTNIZFEtUnBpaEtnQWtBMmRDZWE3UE4xUFgtdW0wRUc3Zw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-18T10:13:43-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "BR-376 tem três acidentes na mesma manhã e uma pessoa morre após as batidas entre o PR e SC - NSC Total",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkQydUZzLXZoYWNjWTUzck1qNTBYbGNmc1k3djdfYlNvb1RKRF8ySzZlZGYwLTg3ZHNtdkVjSDFRcnJjS0lRM0ROZEtVWTVhNFQ4RlFwZi0tTG9rWDdUMEc1ZFVfRVYzX0wxdmxNR2txX2I1Qmp1d0Q3NVJJLWxMVGhTOUZjUS03NEpOMkFyNFhsNk1qTUtFTGRLeW04TVY4SnZKSktUVkdVaGVLQnpucElhM29Xd3FsRzVRUzFQRzJPWFRPOGd3?oc=5",
       "fonte": "NSC Total",
@@ -624,17 +613,6 @@
       ]
     },
     {
-      "titulo": "Colisão frontal entre caminhonetes deixa homem ferido na BR-369 em Cascavel - Preto no Branco",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa1NweVk2U1NmN2kzb0U1RXd2bWl2U0FyNjNJcFVTQmFIdlNoM0VwN0dfQ0JhLVd1UzFkcnVFR1hBZU9uUGprTDNPUVgwVzdtbkNVSmFVUS1lLU5ScFRVNGdIcEhZQ0F0RmhzVHozYi1qdWMteVZ0aWFEUU1KOWw0bkRMbWZoTmRGWXhDUEYyR1lPYWhoM29OQUdRTGk2N3NRRThOMnRFRUVURUx3eGFodVVXWGtHM3oxTmc?oc=5",
-      "fonte": "Preto no Branco",
-      "publicado_em": "2026-12-18T08:36:56-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-116 acaba com engavetamento entre 4 caminhões, motorista fica preso às ferragens e precisa ser socorrido com manobra complexa em SC - ND Mais",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONkJfblFVbHRRQ0xRcEVNTnI3WnNVcU9EYmhNUlZQREg2bUVsbGVETzRUZjFkTDN5WlNWOEtGNlZfYkFmYkEycVhkbzhMdDBycE5jdUFCWWFmZXJ6cl9zbTBvR0Z5NFl0VWpLeHByZUNQNElINlZkamc2UmFrS19rbzVvc2p4bFlTRXdzRWQxSmUwRFU5QVY1TklLWmFYS1U5NHlfbExCdW5wMFR4b0ZSRnR6NHV5N3VDb2dDRmpzQTBSclhzbHBJbHBjYW43UnRldEo4MXdOVF94TTR1dFhCVUprSDhteTJPbUF6aTc4LW5BamIxRVBYa0lTTU15YURCU3N3TlJoNEE?oc=5",
       "fonte": "ND Mais",
@@ -712,6 +690,17 @@
       ]
     },
     {
+      "titulo": "Driver is caught drunk after leaving the road on PR-151 in Castro - bntonline.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2l5cDgtN0todDR5Y09ZNF9TMWdVa0xsbHkzV256VUd1WVpGbkhNZFRKLUwxZlRBcm1LXzgteV9QU1RGV29XOElTZURmVXBUb3J0Y3FwVkp2aUFqVWZYZDZVd29QaXdhdmdxSzRrWFhJa0c0NHVuOEJuRGlxSXVnTEp6WURuVWhjb2dvcE1jbjA5UmpEbUhmTldZOEFwTnBQY1dZ?oc=5",
+      "fonte": "bntonline.com.br",
+      "publicado_em": "2026-12-18T07:07:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Morre segunda vítima de acidente entre carro e micro na BR-369, em Corbélia - Catve",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EWHlvMFVVS29nSXBOcFAxSjZ3R09maF95VWxyYjJzXzFHdXJmNkxoLWp3N3pjeFBweEY5Z3piNWJEaEFwNkpXU0FPcw?oc=5",
       "fonte": "Catve",
@@ -742,6 +731,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Ultrapassagem em local proibido provoca batida frontal entre Fiorino e Hilux na BR-369 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HVkRwWUtMNnQ0LWRaVXV0RFhIRXBWRTZBaC1JakZiT0FHX0RkdFdGUTgxZFJoU1hsMnUxOFI1aTFfVnZhZXY1cnJfcw?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-18T05:58:22-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
