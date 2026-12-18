@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-18T07:29:21.889753-03:00",
+  "atualizado_em": "2026-12-18T07:44:52.462226-03:00",
   "estatisticas": {
-    "critico": 22,
-    "alto": 28,
+    "critico": 21,
+    "alto": 26,
     "medio": 3,
-    "baixo": 26
+    "baixo": 27
   },
   "itens": [
+    {
+      "titulo": "Cavalo morre após ser atropelado por micro-ônibus na BR-369 em Cascavel - O Presente",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTjFFUmhnUk5Wb3VVZlUySllXby1FNjRMTW1VakNOUWh1Wlo3cTlEN3pjVDJWTWFIS3M0UzA4eWZnbWhxZ0cxQVVqcVBoV0xZczAxMXpXaTRTeTlHazR6US1LVTBKNzA4SnhTazdhQUJzOWZtQ2lrNkxjQlQ3ZVJmUjN6cHdSS1lzWnNPWm9kd0UzWlMxQlhuOWNoTUNYTGcwbjUxT0ZlcXNjX095OTd2V0lR?oc=5",
+      "fonte": "O Presente",
+      "publicado_em": "2026-12-18T07:37:57-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
     {
       "titulo": "Motorista fica preso na cabine após engavetamento de quatro caminhões na BR-116 - CLICSC",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT251OGt1QlJqazhiZ09ua2VMMmJrWTNLX1VmWWs3ckxibGJRcmgtNWp3a2FnZVdzZmJfVnNqZkZxOXZmUkxmS0VmZDdrZVFGeHFJUDhUYTZpcThFb2VhenlVVTEzV0c3WURhRURyS0RtWUNCQUM1QVU2MWpDb2NvT20yanZCUkdJN2o4RWZidzVrdnM?oc=5",
@@ -27,6 +38,28 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-277 ganha novas pistas e iluminação antes do verão; veja o que muda para quem vai ao Litoral - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3lXLTNLVTZyNjVxVTFIUmp6N0dWRXlrbEdSdVlwLWtueVNyQThQRVlkVlR1SzNyYXpVc3VDRFZ3dFpVUXVmWjVmY1ZSU2YwRUNzNDJnVHpBQXZKTTRmYTJucW94N0luUkhGU0h1YjY4YmRHX01xdENXaXp1d254N2l6MUhwSXVrTjRGZVZTWDA0bGRRcXNjTjFZY29oay1LbFJuNnpRemNrWGh5a0JyN0J5R05KQUdQeEZNSWNXNjJSbHlqYXI0Z3NR0gHPAUFVX3lxTFBBQWxQYnFfUGpTbEJPWmh0OGRKUW4tVVB3d0tUV0NiOUVZY19PanQwZ2lraXpla2tVaEZTaGE1dER2SmoyQVZURE1kbjhhMlFjNE15OHdkSFJYUmpBUG15Z3JhcDd0X2VNRGFVT0tkYUpVaG9YTzJfU09leWZrWE1qOU5ycGtCMEE3N1JJYXdWMEVJbFZrTmF2Qk53WjdmUHcxbzRleFNwOE81ZGE4VzJuLWRUWS11T2ttZkQtUlo0dExLcXZBak04STBlWmg5NA?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-18T07:18:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Ônibus que transportava atletas atinge cavalo e provoca acidente na BR-369, em Cascavel - Portal 24 horas",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQem9WUWNUOFcxQ0xOZnN5QWo1T1l3ZFJiNnVmYTktZ2RuOWJZY1lWY21UbGw4aUZUZUxkMnk1RGNOMFBQNjJqbVAwZHBhMVBfR2JNQ1dqb1ZXSEcxcVF1ZXZHTmpxWmJWYndHTmN6aW44bTJwUmlJRWRNNVlJdnZGbGpDaEZnWUxQSUwtRlQ0R2ExM25OQkx0cXdEdTNHOXBfSnc1Y3lzdU9Gd2hGUTlvVmZ4X1Y2WlF2ekRWVUVlcC1lMGFIX0NodnBiVkY0TFJ0b0QwV0ExT0hLdw?oc=5",
+      "fonte": "Portal 24 horas",
+      "publicado_em": "2026-12-18T07:08:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -63,17 +96,6 @@
       ]
     },
     {
-      "titulo": "Cavalo morre após ser atingido por ônibus e arremessado contra Fiat Toro na BR-369, em Cascavel - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRDVYS2ljMGlGM3ctV2NYSlluVnhhQ2lWdS1NYWdMOGM0Ykp3d2VkYXZGQVBKY25qUFFPdm5yT20ta3pnOEZKOXVwczJJeFc3UUVKU0F1cHpiYTlyU2hUTTN4Wk1WYW9RS1dhTnhuNWNORTdIODNEcWhNb1pndXhjZTRGS2RfOFpCS2dLSU1KQXFpeGZXVW51TmR6SVlUdTNUSVFDTjkyeWZiX3V6REM5SFZlZVRRaXJLMWZkOHB1ZjBZa2RHdjQ2UTg1X1VSV3lSSFUw?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-18T06:18:33-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "Motorista morre em colisão traseira entre carro e caminhão na BR-376 - CGN",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3JQOVBsRGZwVHJYaVRIajdMYnpqaVpXM0w4TjBrWWJZMjEyNlMzNXBxbHpUek05VzFIOUx0LXNjdzF6WHpfQTdfbWJnT0d3YUNQTFR5bHdaQ2dnM2dSX2N6MUt2UktXTTh4Skx6RnFBSjFCS0dCVG5kclNuZ1JiMm1hbjFkelVlNjJJX2FNOG94OF84TUxTZjVKcWdVYURJZVBISnp3?oc=5",
       "fonte": "CGN",
@@ -85,12 +107,12 @@
       ]
     },
     {
-      "titulo": "Cavalo morre após ser atropelado por micro-ônibus na BR-369, em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTk0tTUVaUnVkU2pTWTE3bW83LVhfLTllajJSZGRrQ0dSaHVGTDNFRjdMUG5xYkRmbmJKNTB5OVFrSFdXU1hNQ2dHUV82c1NubVZjRlNLcVlxUFRXcHk5T2VQMGxqbUVwendJM1hMUm00aS1kMHN4QjhJTkNVMTN3QmkxTTZ6QnF1QURwUkptSlNfU2hDRGc5VXJtYlNHaHhrT2U1OF9nLWl0Zw?oc=5",
+      "titulo": "\"Graças a Deus não aconteceu nada comigo\", diz motorista após acidente na BR-369 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzBDQjlQbkFVRjdFeVJBZXF3MEJVZzE2OHFNaU9RSll5cDFFcTREUFF4cjAzcWxaUnptZEUtcXJhVFBqcDQzRy1lWmJaWHRNZlJwaTlfWHVuUFoxblhJRk5hSnVRM0xjUlEtb2p2a3ljbkdwZTNsUzJiSkFObk5lQ05VODZDeDFfb1BOaDBIRU1SYlVjcGliaDBpY2dKeW1SRGJ3MTRUQVhOdWNCVFlVSnVR?oc=5",
       "fonte": "Catve",
-      "publicado_em": "2026-12-18T04:15:37-03:00",
+      "publicado_em": "2026-12-18T04:25:36-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
       "eixos": [
         "BR-369"
       ]
@@ -261,6 +283,17 @@
       ]
     },
     {
+      "titulo": "Confira as condições da rodovia Presidente Dutra na tarde desta quinta (17) - Costa Norte",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUU5NVTExR3JmMkMwNU5acnZlbGFCN21XRnNoYWJRV1NXTkVhMGgxUzNReExhbXJsVFQ4bHozQjNWbWVCSVpBRW1SbzQyZVpsb1IzYTdnajU2UjZQcG8zbXdpTVd6dFYybjY0Qmk1bXhjWUp3V0Zib1BaRlo2ekZNblpxZk5ncTJVeDR6MUR4QWlFOXBfOWdOcW5TZmZPNzBZcHVMLVUySVVmRzREU1pPbjdOSE9MSjBWWkpZNEZNVWp2ZWIt0gHKAUFVX3lxTE03YWdhT2FJZ0ZVWk1WTTJOeEVfQmhnWU8xVXBNWTdRYkdVbFp5SkJfekdWM20tWU05b0xoSTlWRjZHZmZuNGZNUnpXODlDQmRjYzZ6QXVkd3NmamVRX0k5RTVBU0o1YnhlZHRKTVY2OUFJbkNEcnBNT202QWNRLW54WHd0N21ySjJtNEFSTlFaZUo0ZDVVT2NzaUpLUTZIQVpEMWg1dEM5RUxDblliMHVNU1l4RjF5bDRGV1BWc2VkVjB2bmNkZU96R0E?oc=5",
+      "fonte": "Costa Norte",
+      "publicado_em": "2026-12-17T15:39:23-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Inspetor da PRF reencontra funcionária da Lojas Cem que ajudou a salvar em grave acidente na BR-153 - Gazeta do Interior",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLThLcFowMHlMZnBkTG9FM1k0QUl0WHBjZ0FsNW9kTkQ2U0d3Y0U3QnRQR21QNHMzSTZ0dnU3b19PMTBhd0lQdlh1c29BS1lCNEtlRjFKSTd6ZUthbGNPbHNaOXVtV3Q5b0k3R2NiTGpFZmRKbXlJZVl2SGx3N0RRTzZFdkhFMlRGa1hKZHF4LWpmeUZiejVPYkQ4cGJpOU1vNEIxeWNGNXVKMURIenRidUhRUTdXb1lUQmVoamNabEViRXFrSkJsNHVuRU1nNzE0dDBr?oc=5",
       "fonte": "Gazeta do Interior",
@@ -338,17 +371,6 @@
       ]
     },
     {
-      "titulo": "Tombamento com derramamento de carga provoca fila de 10 quilômetros na BR-376 em Ponta Grossa - Portal Nova Santa Rosa",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUN6NjZ5TThYeDZHRURsUEtGOG5KVFBFYmJvZ216UVFLUUNkVmNoWWlyVE5zLUxadzlEN1U2MHdud0Nac0JadDlHZHVXMy10NnNTM1h2aFJNRVpobUpxVC04OEJfNzlxMzJ2R3Q2U0pGUUtYeXhxbzI1bF9MV0dBVkN6RVdyU20tUkxhT09QYnVfX2tQSHZTcHQyeXZpNHRGdFlhVGt5Rk42VTV4cFpEaUNMUGxjSnR5TXJGNGRLWXE0TVBrdWpHZWJSbDY3c1RtbUE?oc=5",
-      "fonte": "Portal Nova Santa Rosa",
-      "publicado_em": "2026-12-17T13:27:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "BR-116/MG é liberada após interdição de mais de 14 horas por acidente com caminhão-tanque - Estradas",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZG9qYlRuYkp4cl8xcHgzNU1tdUhVWHNqM3ZHek1heUxnWVRTMTVnUXUzWU9LbFJHS3p3RnBadXQydWJ2N185OUNsb2pWckZmRzNwU1pwZ3FOa1hFeU1kU3NKcGxPalhBZFFtUEIzSGZrV0xVTEVrWXI4TmxZeUtRVG5zYWpabXNxRTdNTFlBaGVJSkNteWF5QmdYWnc1ZnlHY0N1UW1DeEx4bDJ6TzdlRjR6LXA?oc=5",
       "fonte": "Estradas",
@@ -368,17 +390,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Dois homens fogem após capotamento na BR-369 e deixam duas mulheres feridas em Londrina - SOT",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTFhNOUdGX1RSSmlidzVfSVdrR3FhaVUtVDNEWTVUVHB2MXEzbzUzWUJ3ZkRGZ3R1ZGoxX3hBZ1VTVy1acG9IemJOcFBmUUo0eGppSkVZQUotR0tzUkt0YmVuZDBacVNiSVBIQ3AxTC05bTVxdTVOZVNyNmZmVGZIOE1xSzF5emtwTFpHQmEzc3pvMnYzdVp4VFpGVjJaY0NsQ3p0aC10bEw4NTJCekpLXzJPenplaFlPbjg4Tg?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-17T13:24:51-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
       ]
     },
     {
@@ -404,10 +415,10 @@
       ]
     },
     {
-      "titulo": "Trecho da BR-277 em Campo Largo é liberado após carreta tombar - G1",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOHlxNTg2TTRRRG1PUGdiTlJCLVg5cTJLekl1bWkyNlFOcUtQWG9EcklUTVQ0WGRWWDlkaXZxQ2wyU2pCS2h5NEpHLW8yaFlaSzdJZnoyelVXSmdQbGhtS3N3bWROd2VIRzktNTV1eUE1SDd3ZVpHQ0lWSUdHM2hqcXUtS0Y1OXp4Q2g0VHRNWkhUZjV1SUM0RGhVZllnMTlkX3QzVDNDZ3FmOG5YSk1acU5OaFIzVEdIMHZBX0MtRnNhVzBZUXpJbTZydHdGNjRhZ1I40gHiAUFVX3lxTE5LZktEQ1lnSWQwQU1VODhIcFI4a3FUN20zaDFuV3p4MzFSNXhHdDFYRGpvRThyRHZ6T2JKSmcxODdYQmMybGxyS3laNlZMZnptek13eHNkN19Bb2xuVmVoUjVsMVh6Y2pOSFBLa2pxQ2QwQ1V5UGFLRmRRZU9WOGkybmVzU1prd1hDU1p0TE9teTREeGlVOEhtbF9WM09jRnNFS2FSbWpEOEx3c3J1cGt0dFhXTS1mYnByVnhuWFByYkhacC0zUUhMSkJwQ096enVWN1IzdDdYU1hFb2pZTWdkanc?oc=5",
+      "titulo": "Carreta carregada de milho tomba e interdita totalmente a BR-277 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVzlIUDJiX1V6alZoc0xFemhncDJwTkJVLVQyQ0NRVTlISXJiRXdBcUZKaXFZbGt1Wk5POENFemZyRm9tV0lyQnBuRDl5RXdnSVBLZG14ZkhWRGEwTmhJRmlKVDBrRGpFelozOUtDMjFKRExrQmlSVEtsdTJuTVFKVmJranlobHZPYy13Tm96RVdCSUc4TWNXcFV0UV93Rm9DQzhOM1Q1OVhNeS1FOHM5TkxKMy16SlpHU1hBRDNTeXh1eWc4ZWgtcGo2Q0pNckdwOV93TTVR0gHkAUFVX3lxTE1iMVlERlpmcF9yOXctSllKbnp0ckZfY2U0Z1lHdHpJdEdZb05yVl9lamYwQ1lwZnhZczk1c1RSWE1UMWhGS3c0VW5qUXlVcUZMeTVNV2FieklKazg4SjFodUNYOHpTeEpDSVQyN0lUUlN3RDlVLUx2RkRZRks4N0EzemtQYnhLNFJZU1pXMDEtaG96SXRqWUdRdzM2NlhPRGFlcUIwLUtEUDk1QXktRThNN3RjejdscTJrZHRGSTNJU2FFbmNTejJfVkhiM0w5Q3V5b0ZaSGg3cFZKLUJrZjRHeGNCbg?oc=5",
       "fonte": "G1",
-      "publicado_em": "2026-12-17T13:02:16-03:00",
+      "publicado_em": "2026-12-17T13:06:37-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -599,17 +610,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Bitrem carregado de soja tomba e interdita a BR-277 em Campo Largo - Folha de Campo Largo",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRzB1cTFESnNNeVQ4a080OFJaMl81VmM1U3Qwdmc0UkhVZnBablQxN0lmc25pd1FBSHQ5anl5UTA0a3ZiRE5vWnlTWk0xZHVvY0N6SjVhb0VNeDBGYllBWXlGVFFQNWNHU0pZQVowODZkT0FWUWdkRENsQnUtTG9xY1YzOXZKMnZZNmQwQllyVXR5YzZBUlRUSlp5bk50dzlaQjlOUVpWdGpjS0F5MXUxcw?oc=5",
-      "fonte": "Folha de Campo Largo",
-      "publicado_em": "2026-12-17T10:43:59-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -813,6 +813,17 @@
       ]
     },
     {
+      "titulo": "Jovem e adolescente ficam feridas em capotamento na BR-369 em Londrina - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMU1qX1FMekU4UmRUZWtrWHA1UHUtSllDR1duMFdHZGtXMmc2Vm1GNXZWaU15SlRrR2lxMldrRW8wVkFINE5obUduNnRUbTVnZ05sMjRkbVl6a2pVVDVVcnN0ZXNmbXRKY3NIZzcyektzeTlsdFkyUWtIc083akhuaXJBOEJBakRJUlFJeVh6ZXpwQTliMkhrUDl2eEZFMlBKQ3pZODl2MnlhT3pNZkplM0R6cEtmeUlZOU1IMVRJONIBygFBVV95cUxQYldOQm5QYTRpY2pRc1JkOG9RWl9QMktYNm12THllY3l4NF9ZdlVmWmV0S2NlSFV6dTB2WGZ3RENQTkpIR0M0RjRnVTdUR1owNXRXb3NSVWZMemNLbmxMbmFTMWEwRHZ2LWF1LXhZYVBzMFNlZlI3UGVOSHBtQ3VkX0RpUzFnZDY4ZFNTdFlnTUk3TTdTVDMzZmtxaHQ1RUU3UmtaOWtIUTIxbXEwLTFfMHg2ZVNCZ1V0bmpuVzFFMEJFbThJMUpPVXBR?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-17T08:34:54-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "BR-381: acidente entre carreta e carro deixa cinco feridos e interdita pista em MG - Rádio Itatiaia",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT2pyTVZVenNSZU1wNERBTi1WVmlSWE9SY2dJTnV3MVNyb2poUHdSQ1N0SUM2Q3FzLTY0SmRnamFGNzI0M1ZtSV9oYVlGOXdmY2hDbngyWjE4aUhyMFRGQzhXRThIamhNMHhRUXFXTHJVSU1SR3pqT0lTTmR1Q0dqaDVscHBFd3MycFM3NWY5aV9YUElYSVRqc3NRaTdZOGZLQ3owNThic0VTeWpqY1hxTmtJdmR0UEpBeElFTjkzS0wzMWhYODlV?oc=5",
       "fonte": "Rádio Itatiaia",
@@ -821,17 +832,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Últimas imagens do PRF Kremer durante fiscalização na BR-277 - Coluna do Meio",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzhYYnp5U2ZvbTRHODlycE9fQUtBV2ZrTkVZV2ppV3lheDRlUmdJaXdJMzltVTNyQTRtajNLbFFaWXZwenE3X3BKbjFzNW1EODBDQjBuR3VrY0xPTUI4WHltVTY4RUpNZXREMVZfckhNVWhYMTRHbVg2Z2VzRU85d3puTjdUUW9mdW5lR1dpQ2VBOTl6OWZoOW01NXo0T0w4SWc?oc=5",
-      "fonte": "Coluna do Meio",
-      "publicado_em": "2026-12-17T08:13:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -854,28 +854,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Tombamento de caminhão é registrado na BR-101, em Joaquim Gomes - Já é Notícia",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0lBVG4tLV84NXBfaGFLak1BdFBGVmFicXotRFhKNG0xdGd6T1AwR0RIaF8zWll5NHU1ODItUlVDV3ZXZGtXQnVmanBLR1JNWlRvQjJDVzQ2bkdRdDlMcGdKRTU1eFRuci1qRUNGNE8ydWxXeDhtZl85OXNnRFYwTUNqSU1SMTl3QjV6UmFUZC1xaWgyMHFNWXUzT0RVRnNRTmNzS2pEUzc2SmdVM2oxTm9pVUwwWUJlZ1pr?oc=5",
-      "fonte": "Já é Notícia",
-      "publicado_em": "2026-12-17T07:43:26-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
-      "titulo": "BR-116: acidente entre van e caminhão com combustível interdita a rodovia em MG - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0hIV3Q1TEpYRUxFVHI5aE8xMzczNnZ0amRVSmZZT1dzc3JRM1hWRmFwR2RHMDF4WDh0QnlIdjhUQUdrbHctWEJvVUdndzBfc0tVWEktYVQ2YkJ4QXRMcEdxdnZGUk1ER2tKTjJqMG05UHRja1haYVZpYUE4NkRkdU5VcFlTUVdBdkFaYTNfRERTR0ZIWjUwczZlWDdkaTU0bVRXeGFlUGcxYU1DdHUtNHNpckg?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-17T07:30:34-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
