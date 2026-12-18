@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T22:23:00.912916-03:00",
+  "atualizado_em": "2026-12-17T22:36:12.513931-03:00",
   "estatisticas": {
     "critico": 23,
     "alto": 30,
     "medio": 4,
-    "baixo": 19
+    "baixo": 20
   },
   "itens": [
     {
@@ -733,6 +733,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Carro capota na BR-369 e dois homens abandonam passageiras - Tarobá",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNczBLejgwUFNHSjBpOFJya1dlWGtReS1GTlpOZGdSNlprUnREX21lTkJuWlRtaFc3SUhuNzg5Q2ZTZ0NWOU9GV1VfSGhHdTJEV3hyOUd0TDZOb2VDOHJwbzFrdkQxMmFRYmQyZUtmWGt2NTBESkxSTnZIelF6eVZKLUlvcE5MNmJHUXZWNjQ5emxZNC1TMEVxbU51Tzk?oc=5",
+      "fonte": "Tarobá",
+      "publicado_em": "2026-12-17T08:00:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
