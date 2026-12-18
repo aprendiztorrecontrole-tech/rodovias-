@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-18T12:28:22.600061-03:00",
+  "atualizado_em": "2026-12-18T12:30:56.614538-03:00",
   "estatisticas": {
     "critico": 23,
-    "alto": 27,
+    "alto": 28,
     "medio": 1,
     "baixo": 31
   },
   "itens": [
+    {
+      "titulo": "Acidente na Fernão Dias deixa dois homens feridos em Atibaia - Portal da Cidade - Atibaia / SP",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeDJubFB6bWNFenNBWklYUGNLTmJZdkJ6N1NFSjVqN3pTTG5sRDNPS0xsTVFSQnJkZENUYUtVXzh6QzlaaHFMeXVTajhEYWVtcEp3Q25TemNyRFkwT2ZYWmVkc2JsQ3NveHhXcjJGeENXMXVLZ1ZSRXhPMGlKck9YWEtEM1djODRDc00yUDVDOUtyeUNZNVZKMkc0VTVBOU1GZ29mSy1OR25oYXhzMjJDR25IN1FKNXc?oc=5",
+      "fonte": "Portal da Cidade - Atibaia / SP",
+      "publicado_em": "2026-12-18T12:16:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Acidente grave provoca interdição na BR-101 em SC e deixa trecho no sentido Sul sem previsão de liberação - ND Mais",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOczVFckNCLXg3VC1wbkFCYkhNay1NM1ZyWF9zM1U1WlhzVlU1cmZTNWFKYlBHVVJ5Q1Z1OVpOYzVyR0xiSnd2TmMxVGxld01OX3FGUWdLQXJHRkdFOGlXSW40anZVdkQ0cVh2b1NUcWMya2VBS2NNeXNUX29kdEJXTXJNTFNIV0lETTZtTlFZQ1pHd1NKQ3lqT0pfV0VBSnZCNGlJeEFLWHBKWTl5T3c1Vzc4bVFuREZKUVVSRmJWbVNneUl3aTYteWY0YlZJSUN0dWRLeg?oc=5",
@@ -127,6 +138,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Segunda vítima de grave acidente na BR-369, entre Corbélia e Anahy, morre após quase dois meses internada - Ponto da Notícia",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRHNzNGZadHZqcFAxT3djNkNkZmE2ZFBkdVlsZHhqVzBpQTJhckIwbjR5VVlaLXQteVBXM0RyVFZOVE1VY2dLNlBKLUF5bUZoZEV1a2FQR3NzdVkyQzZ4QkRFeHJGZ1l4aHNub3pLSFR5T0xzSXNsN2NVNllPR2c4cXQyY0EyM01EbVF3Q0I0VzdMd2RoRjFFN0VWUU5fbjJBSVhMNnd6YWN0VTExdzMxWXVQSjR4c2ZMWHpPcEtaVmduSjBTQ1RsQlhZTldRYWJCQ0hCS2NFSVBTdw?oc=5",
+      "fonte": "Ponto da Notícia",
+      "publicado_em": "2026-12-18T10:48:02-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -284,7 +306,7 @@
       ]
     },
     {
-      "titulo": "Três acidentes na BR-376 deixam trânsito parado na Grande Curitiba - Bem Paraná",
+      "titulo": "Três acidentes na BR-376 provocam fila de 25 quilômetros na Grande Curitiba - Bem Paraná",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LcU5RN29ZZkRFX29hWlhJWUNkMW90MWF4bk84d3JSX1pHZ1BzZ1NiVW9vV19qY2tDRy1UZFM1QWxqaWVKcnRjalJzWTdxbmhVRzE1YmhUY3hYT0dWM2ZibjdUSGNxQUZhYnZqUXhDa9IBdEFVX3lxTE9penVlajh1NWUzUnFuRnpuZGJ4dUxEQ2xZZEF2eEVhWDF5QjNFTVk2c1lyUGtsSkdJWDVCbXpPTWprY3BFR0tkblZaYUxQXzMyZGJfaXEtM2xMNkZ2QnA3c0FlaW5PNDAyU0JjU2hkTmFWcjNs?oc=5",
       "fonte": "Bem Paraná",
       "publicado_em": "2026-12-18T09:10:00-03:00",
@@ -391,17 +413,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Cavalo morre após ser atingido por micro-ônibus e Fiat Toro na BR-369 - Preto no Branco",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcE5JSFZ4b2xlRDQ0dG1zVXE2M21wbkVOLUdNVEc1cG90bGExNHhtd2laU0Y4amxHRmRJMEdhVElPWFYydUIxYXVrVjB3cjNTZFRiaXlabldTeEphYmN1YUZtYWM0aTUwbmJrbGdGQm9uLUZRTkpubXA3WlVzQzBNdl9vX1BqaERjNUtiZmhOSjU4UC1fM3Q3d283eTE0M1BXWkdkR1pNcGdyQ1hWQ19oSUNn?oc=5",
-      "fonte": "Preto no Branco",
-      "publicado_em": "2026-12-18T08:04:48-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
       ]
     },
     {
