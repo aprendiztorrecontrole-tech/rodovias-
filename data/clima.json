@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T15:43:24.977028-03:00",
+  "atualizado_em": "2026-12-18T15:44:49.541574-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -323,24 +323,6 @@
       "prob_chuva": 96,
       "chuva_prevista_mm": 6.5,
       "vento_max": 8.1,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Guararema",
-      "uf": "SP",
-      "temp": 25.1,
-      "sensacao": 29.4,
-      "umidade": 80,
-      "chuva_mm": 0.03,
-      "vento_kmh": 2.4,
-      "codigo": 51,
-      "condicao": "Chuvisco fraco",
-      "icone": "🌦️",
-      "max": 29.9,
-      "min": 17.6,
-      "prob_chuva": 99,
-      "chuva_prevista_mm": 6.5,
-      "vento_max": 8.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
