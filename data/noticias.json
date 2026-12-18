@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-17T23:25:58.227237-03:00",
+  "atualizado_em": "2026-12-17T23:27:15.302740-03:00",
   "estatisticas": {
     "critico": 23,
-    "alto": 29,
+    "alto": 28,
     "medio": 4,
-    "baixo": 20
+    "baixo": 21
   },
   "itens": [
     {
@@ -236,17 +236,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Tombamento com derramamento de carga provoca fila de 10 quilômetros na BR-376 em Ponta Grossa - Portal Nova Santa Rosa",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUN6NjZ5TThYeDZHRURsUEtGOG5KVFBFYmJvZ216UVFLUUNkVmNoWWlyVE5zLUxadzlEN1U2MHdud0Nac0JadDlHZHVXMy10NnNTM1h2aFJNRVpobUpxVC04OEJfNzlxMzJ2R3Q2U0pGUUtYeXhxbzI1bF9MV0dBVkN6RVdyU20tUkxhT09QYnVfX2tQSHZTcHQyeXZpNHRGdFlhVGt5Rk42VTV4cFpEaUNMUGxjSnR5TXJGNGRLWXE0TVBrdWpHZWJSbDY3c1RtbUE?oc=5",
-      "fonte": "Portal Nova Santa Rosa",
-      "publicado_em": "2026-12-17T13:27:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -534,6 +523,18 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "BR-163 e BR-376 viram rios e moradores aproveitam para pescar na porta de casa - Primeira Página",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdmpYRzdWN2dtMGxKRXZiYi1HbW0xaUpQYmhjQlIwVk1lZHNLUm1NUDJLSUJqVDlzWnRHb1FleGQ2MC1OaDltaF9yUFNZV2pBWVBMaUg5Um1vdm1odjhRWXBkNEo5cmdsd2NkMWkxM3A3OU5RNW9NOE9razc4VjNNNi0zWlY0Z1pxWGtlSXdFemNpaWhJNDFocGFKMktiMWRWdXcwanFJTkRSTU80UENiaG1ILTdxdGVXVzZWX29JbFFmZw?oc=5",
+      "fonte": "Primeira Página",
+      "publicado_em": "2026-12-17T10:08:12-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-163",
+        "BR-376"
       ]
     },
     {
