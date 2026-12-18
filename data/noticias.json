@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-18T16:23:13.115824-03:00",
+  "atualizado_em": "2026-12-18T16:30:32.685198-03:00",
   "estatisticas": {
-    "critico": 28,
+    "critico": 29,
     "alto": 20,
     "medio": 0,
-    "baixo": 27
+    "baixo": 26
   },
   "itens": [
+    {
+      "titulo": "BR-116 será interditada para passagem de carga excedente em São José dos Pinhais; saiba quando - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRTZSUmdUa0dKdHVHMXNKMUZ2bzlqcVp3SV92S2R2ZUFRem1RdzRWUEdGbnBPUzFTWHl1ZWdwUmwyQ2RBSWQtNUZsb0lZSWpibUpIbWhvcjE1Xzh5M0xnc1doVmNVS3VQMWhYQlhkNFVmRUVoVzRjZ0NZRGxCOHJIU1ZEbW8xYUcyaVp4b01HRllyZ9IBlwFBVV95cUxOYXFBa1lsQ2hsbTd6cUUwN2NHMHlkZDB4Yk1TM3ByQjlDclJGeG05SjdjcHNNSHprVy00amJLdzl1OFRfZ3drR0wxSDh3aUlFdElWWEVNMDdSUTZmclNFRVhrVUM4c3k3T3F5LW05T2hnSGxGSVBwaFowUUR6cTgzQ2dXYWNKakFRVjFpMkJoMjlURXFxMF9V?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-18T16:18:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-277 inaugura novas faixas e ganha iluminação noturna entre Curitiba e litoral - Tribuna do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWFVqaWlwZjRhS1kwcDdIWVJBa2g2ZTBRSWtiVWpoYlZoSGYycF9wY1pxQ1RKS09uNzVJXzRPdTV6QWlaODNFRTloVEw3MEY1Y1NWX1RoamhZM1J1T2R3dXJDaHdjWkROTHR4elR5ci1vYXp1b3NfWlVNcmN5Skk0T19ieFE4bWdpZk5aTmFwUW1LRkNxSVJ0bTVUdVN2Ym8wVHA1UUt30gGrAUFVX3lxTE43SDctU1EtQVN4VjBkZXJIQVdPMnJMaHIyTVZXQndnRW9sR3lraVYxV2hyWlo4UEJuRUlXWDJHZUQ3eWE5bTM3WEtXemQtTWd1aV9jekpJeTVXWVFZYXBlOTY0MzB4THM5SDVLM2dCdmJfTXNDY2xHWEsxRkR0SHRPSlVDSWVmM3d4TGRhSmFhSERuX2pkY0hHMnZLT0xyaGZ6dDJVaV9aMnFTYw?oc=5",
+      "fonte": "Tribuna do Paraná",
+      "publicado_em": "2026-12-18T16:13:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Acidente na BR-376 deixa quatro mortos entre Ortigueira e Mauá da Serra - Jornal Paraná Centro",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPclFEQzJfRkZOY1ZwalhGZkVkYW8zNjlHMjQ5OGNEZ183M2lVRlhOZElOdW53UmJ2NkdCcUhTc09IamNzUlVlVUtuWmdWNmJCaXJPTjJnRUFmQWVKVXVQSEVmNXZ1TV9vZXZiaER4OFVDY2U1bWpmVndWcTNMNy1QYjJhMVdGOUZhM1Z0NThPZEM4UnFEcl9FSUFQQ19icWhFYjVmRnJZanlTa0RpRmVLRDgyalhTSkFXV21pdQ?oc=5",
@@ -151,17 +173,6 @@
       ]
     },
     {
-      "titulo": "VÍDEO: Helicóptero Águia da PM pousa na Fernão Dias para socorrer vítima de acidente grave - G1",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR25XNTliSHgzYm1pbm9Hbzk1bG0xN3ZnQ0RNZTJlRnBSQ0czeUU4VVRWaUtzTEo4OXZoYXV6N0ZyekVUVVZwRFAwbmRscUZZVnVvWTBKNDE2YVRLdklBdFdwWDhfUmlwcEh0dmthNW1yV2VTYmhWLUxYSmlka2JqYThQMUM5TGJteU45SlQwa0FSYXNOTFBwT29CZGZUS1piN3Zqcm45RExsaFhFWjYwbVFHd1NfZEtaMXdHdXRXR3NXc3Z5SEFKb01YOXB0TEFVXzJib0VDaW0zdHhqVkFVLXkycTZCVGJDcDR0MzVn0gH8AUFVX3lxTE9tdTd2MXJmQ25yNVRvdkN5X0xYdDN0V1lYU2FhVmJYUVUybEVCRlVHVzNOSHFQTlhYSkk2Z3BuVmVYUHJWaU1OZzVMaWRwU25QdGJ4M1ljWE14YzlaQU9tYjlIa1RBLUN1THg3RklRVWlKclM1eURfUWJfSWJ3SnJwcjJfOHY3dHB0Ti0wYjQ2TDZxSHo1RlduYjRXV0pHVXBPOXFJVzlicUFQNm5XczdrVEpGOWItOEpNaFJOdmZ6SHI5S09KQXdrQmRSMWtkbWozNFhyajJ2ZzM0VU5tS1Q3NFBqdWw3ckY3dFB3QXYyZnlDWHB0aG5aTkY4aw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-18T13:38:46-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Colisão entre motocicleta e carreta deixa duas pessoas feridas na Via Dutra em Taubaté - AgoraVale",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNemQ4amxEaHo0ZVVPZHpuYTBqTEUtODhpd3gwUnp2SldLYTlWX3RXSlZEaTRLcDd4QVUxN2ItWTdFYXFEVlVrb1p4aDFqbmI2OEZpLXIzclRkbDNvUzR6QUtBMHk3V1NSVHhIbmcwU0xhNUt1QWt5Y0p2cVkxMEJxeVVwcHV5ci05STBmcHJ1eTd4MXFwTFV0T25hbEtGOXByWWdzUjBtYThjRERXTFItak1TcWdlUWdhdEdRZzM2MUxXc3VXeVliNA?oc=5",
       "fonte": "AgoraVale",
@@ -239,17 +250,6 @@
       ]
     },
     {
-      "titulo": "Caminhão tomba e pega fogo na Rodovia Presidente Dutra interdita faixa no sentido Rio - RioPress",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1JPVVl2WC1UT3V6Mk9zR1g5b2VRQXg5MDhGTzFXM1hSeFpWa2dOSXFSQkVZdEwwcC10b3NmaUlkQ19fMTF1TjlvS0wxd0tFV3JxbGhUZmRsSEhKclJPV3d5bm04Y29ZdHJzQUpid01Xb2xxTnJYRVFKUWdsbmNPSWRWZE5pbXdITkdQd00xLWlrMzdlcHk4bVBhYXJXdmdVRTkzVW9KaGE5cGMxOEI4?oc=5",
-      "fonte": "RioPress",
-      "publicado_em": "2026-12-18T12:00:06-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Motorista é levado à delegacia por embriaguez ao volante depois de sair da pista na PR-151, em Castro - P1 News",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcUl0ZG9LbEpEenQyQ0p1ZlRNZFpfSk9ZTnFGWnBvZGpXcU4wVGZiOHZDdl9DVlloUUJMb1F1WGl5dnM5YmtrVEw3S1B4cnRoSXA3RHNGMUJYbnVoc0w2UWUxWTl1U1llWUJscy1BTHRqVjlpRmpQcFlHSVJGeXhKalZlNkhoWlg2dTZiT0U4UmxLY21EMVU5eHpqa2xEMkpUdjgtaUJrWEc5TDAwYXhPY0Frc0dnMUJ5Zm5UYjl4RjJBaGJzVEcwSllQUEg?oc=5",
       "fonte": "P1 News",
@@ -313,6 +313,17 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Acidentes com caminhões deixam feridos graves e interditam a BR-376 em Tijucas do Sul nesta sexta-feira (18) - União Metropolitana Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTjZfSDdqOHlDOVNYTldzdlFkWFY3TlR2QVFHNTlOVHpkU0N0YW9vV3ZCWHloaGZXZmFma0NmUEEzMW5xeFhxZ2tqMzh4Uzg1d0tGbG5KcktQM01nS1BZT2g2NUl4a2pwd0Jnakd5SUtJLW91Q2lVUlIxZk85OHNpZklvTzhhS0QwMG0xcEJsRzgxZWtQajEtVUJTRFFXMGFIN3BCQzRBUF9OQm5ic1JIR1MxZDFUYTB6Y3h5ZlVmQnJORXAwWVNLeXBTbHBLVmk4Rkl3dmlGZC0?oc=5",
+      "fonte": "União Metropolitana Curitiba",
+      "publicado_em": "2026-12-18T11:02:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -465,6 +476,17 @@
       "publicado_em": "2026-12-18T09:46:00-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
+      "titulo": "Ultrapassagem proibida termina em batida frontal entre caminhonetes na BR-369, no Paraná - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1lGZGpZbk1rd1FZaThzbmJoLUpER1dPd1o1dTdNMXAxRm9XMFBjaHNGNjdzUWVjT0xLMXU2X2luTzNSVU9TYUFDWTNBMHVqYXNialVqcGh5V1M3QlFmYmFXdXQtNnE4NXd4Y0dxS1VudlBFVXZINWJHLUZmOVdmRlRFQkx4akRUSmJTdzF4bG9tV3JuWWRCQm9XZTNBQVk5c1FLYlJSb2dCUmw2QzBJNGRn?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-18T09:26:41-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-369"
       ]
@@ -657,17 +679,6 @@
       ]
     },
     {
-      "titulo": "Driver is caught drunk after leaving the road on PR-151 in Castro - bntonline.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2l5cDgtN0todDR5Y09ZNF9TMWdVa0xsbHkzV256VUd1WVpGbkhNZFRKLUwxZlRBcm1LXzgteV9QU1RGV29XOElTZURmVXBUb3J0Y3FwVkp2aUFqVWZYZDZVd29QaXdhdmdxSzRrWFhJa0c0NHVuOEJuRGlxSXVnTEp6WURuVWhjb2dvcE1jbjA5UmpEbUhmTldZOEFwTnBQY1dZ?oc=5",
-      "fonte": "bntonline.com.br",
-      "publicado_em": "2026-12-18T07:07:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Morre segunda vítima de acidente entre carro e micro na BR-369, em Corbélia - Catve",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EWHlvMFVVS29nSXBOcFAxSjZ3R09maF95VWxyYjJzXzFHdXJmNkxoLWp3N3pjeFBweEY5Z3piNWJEaEFwNkpXU0FPcw?oc=5",
       "fonte": "Catve",
@@ -698,17 +709,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Ultrapassagem em local proibido provoca batida frontal entre Fiorino e Hilux na BR-369 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HVkRwWUtMNnQ0LWRaVXV0RFhIRXBWRTZBaC1JakZiT0FHX0RkdFdGUTgxZFJoU1hsMnUxOFI1aTFfVnZhZXY1cnJfcw?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-18T05:58:22-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
       ]
     },
     {
