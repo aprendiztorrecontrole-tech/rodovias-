@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-18T05:55:37.328400-03:00",
+  "atualizado_em": "2026-12-18T06:20:20.210215-03:00",
   "estatisticas": {
     "critico": 23,
     "alto": 28,
-    "medio": 5,
+    "medio": 6,
     "baixo": 23
   },
   "itens": [
@@ -371,17 +371,6 @@
       ]
     },
     {
-      "titulo": "Aparecida abre licitação para dois viadutos na BR-153 que devem desafogar o trânsito na Grande Goiânia - Jornal Opção",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNX1BaaVZtaGI5QldRTE9EUkx2M1AyWVpMRGRsM2Z2aGVFSGF1eVl5QU15alJMOFRFbzZoaGxaMF9aTzBRb1J3NXUzclo5dlEzcUE3T2Y0U21keVpGNjVvYmJFRmtjdk5xemZ6ZlgyLXBsY09VeS1ZUXNBSEt1amc4bkt2WXdpUEktQ1p5Z21QYTI2NUFWV2U2eEJZOVpab215SE5LMzJxYXZDQ1o1eTlPdE1NNTVhdkllM05Hd25vMEQ2LWpnT25zLTRKaWloRURQTkZYbzY2X21WYkxJanFrUlc0NWpVTDZMWVBPZExPTQ?oc=5",
-      "fonte": "Jornal Opção",
-      "publicado_em": "2026-12-17T12:38:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Quatro vítimas de acidente na BR-153 são identificadas no TO - Jornal do Tocantins",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbF9RNF9JaV9GQUNhSG9WTHZLY2h4MmdBcG9aZkJ6T25vZWZ2S2xTajhjNmVxTXNlaW9qa2dDM2JROUVyNEprblJkZktEQ0ZZblI3RV9EWmlacDlBaEZKV01uS1Vpc04wci1lckNoMGdaS3J6N3NPdG4xYjAwV1N1ck5jR3dvYW1OOFJpX2JucW5KcURWUjE4UTJPWWd5cUk3S3V1Rmp4NnVJOTJmQmNMWUpIMjVEQQ?oc=5",
       "fonte": "Jornal do Tocantins",
@@ -604,6 +593,17 @@
       ]
     },
     {
+      "titulo": "BR-277 tem Pare e Siga na Serra da Esperança nesta quinta e sexta-feira - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUkhDLXdVcDR2aTJoSTNiUDlaTnZ2Z05YMUt5TW55a090UUVRaFhuYjA5SXN3RWhDQlVUTVpYZEVOYnFhejJEaEZuVHBRdzRpbVBKc3pSZktSMVhrZk1qZFFsMjN4RjV5NF9QdWVjRnMwUmt2cEt0Zk9Sb012YTVHQTBSZGNTZVNUaHlZZ2dxeEU2eXhMSTdjWHJ2Y3AyV2pVcU5peFUyTUxXdw?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-17T10:00:56-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Jovens passageiras de 18 e 15 anos são abandonadas na BR-369 após carro capotar e motorista fugir com outro homem - Banda B",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcVNlUlVhbHVsMHYybUg4akR2LWJ1b21jdnJib1NtbUpLazF3VDZ4a0VhbVRNUTc5UmJnd2ZYMTlSU3JVelUtZTFFNFBTWTVvQWwwMlk5eEpPRDRIY0E5Tl9EcGlMbXVxbEc0QkNfNThKaHNMd2x0cHdnUFpsYVgwS1FKWnhWNzZaV1lpY3Nn0gGTAUFVX3lxTE8yNGJFcS1rOXYyZmVTcW9zbzc5eEpkYkZCZ244dVhlWm9maWFIVV84SkJvLWsyQ2M3Y245b09CLTl6Ry1BYjZfRC1kNjZIMS1oR0M5Qk9aTzd0ZFFXa0dGUzJfYWV5bVFtQ1BablU4Rm9lOWxvbWljMEZxOXYwOVNyWWRvSk5oVDFIQTJUUXhfYjd5OA?oc=5",
       "fonte": "Banda B",
@@ -811,6 +811,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Polícia Rodoviária Federal apreende meia tonelada de cocaína na BR-153 em GO - Diário Goianiense",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbUZ3MTlGUFpTX0dLQXZycjE1bE5NMXJiRUVSa3NTRUpaMWJOTDE0bVpjbGdaQTJvWHU5WE5lRXBfQ2ZWODh6Q0Y4WVMxcURCMUxxMzNqb0owNDhKeU9RSlBJNjdsd0ZKcjJwX0xwck9RaTRBOWhoelF5SjF1N0duTDdaVEJwZVZqbEd2Mm5iTEpaNU5oQ2JTalFJWjBJUmFZYWRUVm9ORXNZZGZmazFMTVNWNnJLOHlrZW1rTQ?oc=5",
+      "fonte": "Diário Goianiense",
+      "publicado_em": "2026-12-17T08:01:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
