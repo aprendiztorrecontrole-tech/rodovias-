@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-18T19:13:48.770127-03:00",
+  "atualizado_em": "2026-12-18T19:25:51.425681-03:00",
   "estatisticas": {
-    "critico": 29,
+    "critico": 30,
     "alto": 24,
-    "medio": 0,
-    "baixo": 26
+    "medio": 1,
+    "baixo": 23
   },
   "itens": [
+    {
+      "titulo": "Quatro pessoas da mesma família morrem em acidente entre carro e carreta na BR-376, no Paraná - G1",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc0VaQnk4QlFYZ2VfeFpXYUM2Ymk2a3hZcnprcjlvZVhrZktITHpwMGhnT0tYbzlLaS1YaEFaaDVCMTBNaTRocjF4MnRRYUZMSjNZQWZsSFdUYkJuNXNSeFdBeHNqMlFsdU4ya2w4LTBsSVV2eDQzOUo3SlRnTEhiM0JPd1Q3aUZ5MHFUb3JTbl9jOGpCd0tBM0RUNWhrRFB2R0HSAbABQVVfeXFMT1ZmSVpjZlNrazVZQzdnZlRPRDlBV2poWkt2WmxlNHREZ1QwOWdtcXEyRF9EV01Dc0RJSWJzRWVfMjhZYmxxdHdMMEFMYjdmQi0wbDFXRzNiSzFBaUZ6V0FGM2lfZzcwMlJzZmc4U2pPYlJaREM0blcwYkZKUUJsXzhBaVdfdF93ZS1BUjJIT0ZOTl9xbGNUWThmZDZkR1hfTVVkLVVuS1NyUG5MdmxPYWY?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-18T19:12:10-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre em acidente na marginal da BR-476, em Araucária - Band",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdVZQZXdveW5sNm9aeVRFUXJTTmhNUXV4WTVlaWVBNmtSQmdnWTRjc05vYUJqb0l3N2ZOUnJjd19NakhXemNDSXJIVldmbXBrQ2hFX1RTSTVrRExDS2dlZmhURW1yNG02VnNTU2VFcktyck85YkxLUVl0a0FzN0YxaGpWYV9RYk1jcnpxRUtaOTROYnZ5dy05eXNDVGdrRnVIYk1N?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-18T19:06:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-476"
+      ]
+    },
     {
       "titulo": "PMPR inaugura base rodoviária na PR-423 e prevê mais 11 unidades em rodovias do Paraná - MZ Notícia",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS2N1bFRMVXZwVjQ4bXE2UGNfbkRDSVU3bEN5Nmp3WWx3UjdxRXFNMUxYNjI5MS1kSDFwYWJTT3dTTzBvM01aOVRjYjB6N0tRWlI3U2hsZ3d6Tm9BWWxRSjJVZzVla3Bhd3N4VkROcDFlbDVUdXNHM3pxLUV4YlV3cklLTHV3eFJDUXNlWGxpbXE1TndSNXVBMVRTRTY2NE9mVDc1Q1NQNjZnd3BDczUwT0ln?oc=5",
@@ -71,6 +93,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "RioSP terá restrições para realização de obras na Via Dutra e na Rio-Santos durante os feriados de Natal e Ano Novo - PortalR3",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQY292anYtc1FETUJKbmhTUUczM1hMa3Z6dGtVZXJiTFFHN2QxWGFNaW5HUXlyUWtrTVpGZmQxTkFvcmwwM1d6dTJwOEg3ODV6a0JFal9KQk5UZHJFSzVvSGpVb0h6aHJNVTNQU3FTWkQzbE43LU42emdKY00zNDFGcFFvbEQ2QjE0RWlGSjg0R3gtV1FtTDNocWRSemJnbUoydDBldk9pc0d5VXB2eDBoNTZzY3BtcUZ6MFhrTVU5ZVFzMEdNeWhxdHgxOXRTZllRd1NyYkl4TVJyaFQxc3BQTFhOX216RXZQX1E?oc=5",
+      "fonte": "PortalR3",
+      "publicado_em": "2026-12-18T16:32:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -346,17 +379,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Idoso de 73 anos morre após colidir carro contra árvore na BR-116 - Terra",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQnpoR3p5aFp6TGFmYVY4YTlIZFBHZVpSWGlwN0Q0RHU1a1hCWkxJU005Zmd0TXNubm44aWtlcEhPcS1jX2lFaTdMVEs4MUdfdnBibG1sNXlIZGFmd3Z2VUR4eFR1MG82cERxQk03eV9NOXZCQ3dac2FxQzNrQzQ1cDdRUTNaRi1UQ0dtYkdNNGZUTFlTVlZfZHRoVlVkOFA2VFAtTUhWbk9PV0t5TXJiODlIZWNOV1gzVDdGWGZ4TkcyVVE5TjBwUEtlekRSY3NBbmF6dk1jUk9rSnpnM2ltTUU0RXBUM3M?oc=5",
-      "fonte": "Terra",
-      "publicado_em": "2026-12-18T12:10:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -690,17 +712,6 @@
       ]
     },
     {
-      "titulo": "DNIT declara situação de emergência após erosão em trecho da BR-116, na Bahia - G1",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3Y2VU14U1phazYzRTNleVpaX1I5Sy14M0UtSW92ZnlMR2I2YlhybVFXcF9rNmtDakxjZm5NVVdWMGVEZkNyLWluV0xZbDk5OExLdnl6YWlfdDFTSlhxam13Y3dZZ0N4WV9aYmdTOUo5SWdveXVPcUFXRXRLVk5aQ3M4bE9LNkxJNTFNXzA1cU9UWkNPYjYyLVBGNWM0bE0xLXBIbEtOS0pYemIyTjBLZUg1Q1FQNUh10gHHAUFVX3lxTFBFUTZJd2JkZ3NlVm5iM1UwYzJMTE9DYlpKTENXVV8xSjJvODRPaXUzTDRBV0NwaVZ6RXViNXJSNjZMUGZxLXZhNF9LbXIwSHJwVjd1OWliMlZRLTVzdGFBTGFmVnJFZjJzdGQ5NGN2dWZUajFWR2hGaXdRN0N2OGxBMGU4UnNDc0lQLUtOTkFDSmgwN21pTmF4Nkc0TWZtU1p0ZlJsMWEwVVZCZW1oQ2dxRklGNkdwa2NBOE9teWtLU1RSdFp5djg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-18T08:10:24-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Últimas notícias | Acidente interdita a BR-376, sentido Santa Catarina - Band News FM Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb0FxUUZKaUpocnJTdnJTSUJyd1ctQkxRZ0VLTWV6cHlwaTlxSzlwaFJQWW9HZU1WVnJPZ0FuemtZX0JoQnUzS1pvOUd2SXExYkpJZTBsZlNBZmdBem5GQXZBYXBVT1RyS0puNC1XQmM4RC1laV9MVDl4a3VxaUYtMEhCZnNCYkl2WGc?oc=5",
       "fonte": "Band News FM Curitiba",
@@ -709,28 +720,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Motorista fica preso na cabine após engavetamento de quatro caminhões na BR-116 - CLICSC",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT251OGt1QlJqazhiZ09ua2VMMmJrWTNLX1VmWWs3ckxibGJRcmgtNWp3a2FnZVdzZmJfVnNqZkZxOXZmUkxmS0VmZDdrZVFGeHFJUDhUYTZpcThFb2VhenlVVTEzV0c3WURhRURyS0RtWUNCQUM1QVU2MWpDb2NvT20yanZCUkdJN2o4RWZidzVrdnM?oc=5",
-      "fonte": "CLICSC",
-      "publicado_em": "2026-12-18T07:23:20-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Engavetamento com quatro caminhões deixa motorista preso às ferragens na BR-116, em Monte Castelo - TopElegance",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYVpDZVJ1Xy1yYnQwTkc1NjZHMUg0a0pVd1Z1R3FwalJTZkRXNklteFFyOGcwclZTNTByQm5oeTlMMUJjTVVvUlk3OXpKS2tPSnV3M1VieHpvdlpQSWRkaFJ6a0xpejhOdWJwUVZndEJBT25kMVkyR3RTbXRvd0tpZUVsUkdSTkZIQWZXQWlSUmszbFRSMXBqc1h6eDFGXzdFNmcwM0NDUWM2RjFIa3JXTkZqSU50TlA3bHFSNVdncU9EU2x1US1GOGRndnJBYk55dGc?oc=5",
-      "fonte": "TopElegance",
-      "publicado_em": "2026-12-18T07:18:51-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
