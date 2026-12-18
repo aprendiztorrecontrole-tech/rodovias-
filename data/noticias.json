@@ -1,12 +1,24 @@
 {
-  "atualizado_em": "2026-12-18T18:27:11.645089-03:00",
+  "atualizado_em": "2026-12-18T18:38:04.017175-03:00",
   "estatisticas": {
-    "critico": 31,
+    "critico": 28,
     "alto": 23,
     "medio": 1,
-    "baixo": 24
+    "baixo": 25
   },
   "itens": [
+    {
+      "titulo": "Plano de desenvolvimento dos Campos Gerais prevê ampliação da BR-376 e PR-151 - Diário dos Campos",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3pPSUd3V2g3WTAtMWNrY2o0Ym9QZm5OQXcxS185YTFwWWI2NWdRMWNTUTduS1Jib2cyeXpUQ3gtZ25Ha3Nnci1KRHROZEdTYkxMNUdjSkE3eGM3TmljU0htbEVDekxHLU9GeDRfQ2ZKTjUzakFNS2IxeGxnTnRoUFNwc3U2a3l4eENsbk1IQzlacHhkSC1VSGV5REkxYzJBY0FJb3diZzJnUWxBSTgwMXkxX3nSAboBQVVfeXFMTjUxTDN0VnRZU19qUUpRS1h5cG1GT1AxSmJZRE5ZU1QzUUI2Q1VmSUU3Mi1rYXNBUFFFcWxfTXRXbzNfTWFBcUZBVEtNMXpDVmJhVVF3cDNYSTdJaUhRdERqRVhrUWg5ZS1fSkF1SzFUaDB3cm5SVERFck1sbVN3amRNOHk2eW5NV2h1dWd4R3dJTVNRakNRdGRqYjhWTGJVUlkxYXhxTGhveFpwUmU1OXJIUy10S2NaZzVR?oc=5",
+      "fonte": "Diário dos Campos",
+      "publicado_em": "2026-12-18T17:24:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376",
+        "PR-151"
+      ]
+    },
     {
       "titulo": "Motociclista fica ferido em acidente com caminhão na BR-116, em Caxias do Sul - Rádio Solaris",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1dMdXp5aGVxU3VvM3hHWnU4UVB1a19fQzhveWxHaHpReVM3ZTVSSmRhdWdVU1F5elpMaUFSRnVYZU1yVlRnSVR4aXpPQWxkN0FtNXl4T0I5Ym50aFBsdmVtd3BGaGc4ZXNyWVNFdGZqWHJ1dWFEOVN0Nzk5LUlxdFhXOUotR092WnNhQ2tFUXFVVkFHY1VpMFpyZ1lkc1htWFMyQldvVm0?oc=5",
@@ -16,6 +28,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Novo vídeo mostra carro após acidente que matou família na BR-376; confira - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHdTeFZYLVA3N0szYjBYbVVmRVY0anFXQVE5RzV6OGpUVzBiWlYzaWVMY1NadzJkWnBIdkR3NWFhOHRZczhGT0JjYXd0a0lwNEtvOXM1T2gxTmxXYnRESGNCUDhCUGU0aHpFUlZOTE4wTnZsNWM1R3FMMkZyY1g2Qmx2YXNDM2U1UWZtdWhvcEFNZHljWEF3eElSSXlWMV95MXRSQXo4M1BEUGNIRlBnODJDd9IBuwFBVV95cUxOTWFDTUZTcWMtVVU0V0U4ajI5SlVrSWxTbzN1d2Y0cmJjeHJPMjNnamoxU1liLVNwUnlIblVXaUZ2Wll3dDYwRWpnamF1RnFkQ0doanMwUExVQWZ2NHdqMjJWVXhqZGs2blo5UGp6cF91a2xhWHYyNFlLUjdXS2pIMkhIamtFcHRFZFo0cm9MMEJoRjh4dEl4dmE4MXhZclF4ZmM2YVVwU1psUFFEd0hHNmZrMkJhMEU4a044?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-18T16:42:52-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -261,17 +284,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre moto e carreta deixa duas pessoas feridas na Dutra, em Taubaté - G1",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZFg4N1d6ZllGTXBaNWkyQ0xDSFFfai14SWljNmxvV3hHMFR5TllOSFdXUWxQNzNtUjhITVFFSzduWjg1N2R3S2MtUHVvWDNiWGZYTll1NXViNlhDLVZPQmNzTFpjUUY1Q19mbm9TcWh5TFlpRnpCMHBPN1Z0b05FSFZTT3FvVHBWZEd6a0dHaUhiemZwUHY2a3E3aTk3M3I1QlhGSlhkeEs5QjhTajJjTDQzVFgxd0JWSjN4SkdXdUhZVjZXM3R2QzlCTUFuMlJpQ21oY3dEV1VZajJ5Nmg3VEVR0gHwAUFVX3lxTE9POUtlN0Y5dXVYQzg0d0hXZERTREtqNkY2ZlpNdWdWeGJvMXpJOXZJeHY4R19XbVVWd2JzNXdiNkUyeUN0d0ZpUlNpUmIzdlUxdXB5NXk1SlcwckhKa29mRVh1bFZrazh1a2RQWE44Y2dSb2FIRERGV3hTVEhXVTJDVkVsMU82WmtJeFFGdS1ZRDBuNTBtbWhyUmRKY2ZqRmRQQno1SWc3VEZyOUJiSjZ1S281UVQtdjdNWldmZVFYZ0tUWGd6SXFhemp2N1k0YnBKd21zR1BlbHZ3ckFWX2t5MmJ5NW1KX3hubk5INWE3dQ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-18T12:53:39-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Pedágio da BR-116 vai ficar mais caro entre Curitiba e São Paulo - Bem Paraná",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTU51bWhWTlNoM1gzcHhNb2tjVUNBbXJwYy0zX1NkNEc2dnFfMFplOHVoSWUwS053eFJIeFdEMTRKMC04cFYyQlU0a0VGa3p1UVlvZno4TS12c0VRb1p5cmRabWJKZDNCMFR0Z0hFcjhLdVVFcEtHLW0tWlNiZl80elRwMlNxTGdienBiMmxUS05mcDhYSEHSAZsBQVVfeXFMTVBORnpiQXVXX1QtQXZPNDlQTEhvUDJsUWRZT283V0RaODJ1T1RBSFhUbTZmOEVYaDdHUnQ3SFZ3NG10dzlmU1N1U1BENW1JOUdITDZjeS10T2dhZGxYVHRzSV9fdzJQZnZhb3cxZFVCMXdHdnVLbXRRdnZlR0hzR2dWV3BTSVpTY1RrN3lqWHJpRFZvc3dzOERieXc?oc=5",
       "fonte": "Bem Paraná",
@@ -283,7 +295,7 @@
       ]
     },
     {
-      "titulo": "AGORA: Engavetamento deixa vítima em estado grave e trânsito bloqueado na BR-101 - TVBV ONLINE",
+      "titulo": "Engavetamento deixa vítima em estado grave e trânsito bloqueado na BR-101 - TVBV ONLINE",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSDR4MVVWS2c4LS1XemRvTTlMczl3NU04VUZlOXUySlVhSmdDVjVOM0JzNDhSWWQxRkphR3hGU1hqUGZ5ejc3dDN3ZXZTZzdGeUF6bnJtc0Z2UFMzRDk3N1h4ZDUwZVB3ODNBUDNaaWZCOEFKbmJIQTJ4Rk1ZZnVBbXdVRHZYVnE2OUlUcG5FcVg4VWtYdVZqZFRmeGljajA?oc=5",
       "fonte": "TVBV ONLINE",
       "publicado_em": "2026-12-18T12:27:56-03:00",
@@ -346,17 +358,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-376 deixa quatro mortos em Ortigueira - Catve",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdnpPY2theUttVjhscVJnaWx4MDJkV29Ub3dPaENVQ0VVTk9YX0paMjE5a1ZsLUxyVDB6aDliTTJYU2ZEcllxU0drZHdCWlRIYVNLNGlteG5NeWZzemhmUUFXVmhZR0ZjN0NycXpjSlJfY2NoTmpUOEs4WG9CNTh2UzhsWW9TNnd3V0huby1VR00?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-18T11:46:01-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -478,17 +479,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Moto colide na traseira de caminhão na BR-381, em Timóteo, e deixa dois adolescentes feridos - Vale 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3ZfLXpUYnROTEYzX1hBRUJfZFdMckVvYW9UbW5QSEwxcmNYZHppdHoxXzQtUEZKOVlicW5HNGRaVUZZSm5IandRZmlRZEpNOHVZUy1hS3ZmX21xNVJvYUhDSE56VUExMmxiLWlSLU9rWHlOZ0dlS3diQnFuS01yTW0yQXY4UnFSZl9wd2hlQUJVNEdON3hRWjBWTnkxVVd1dVNVTWp6UkRnLTdmdmNjbjFRMzFHYllqS013NkNtckc3Uy1kU1E?oc=5",
-      "fonte": "Vale 24 Horas",
-      "publicado_em": "2026-12-18T10:24:11-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -643,17 +633,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "BR-381 tem queda de 13% nas mortes - Jornal A Notícia",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR2FtSmlpUUNGVGFjcHlWWG5BaldaRTk4WkthRHhieF9hTk1CSE5lRHF0QkVGWVBxOE91UDNzSDExaHQtQ3M1YWp0bk85MGJrUmNORC1lU3k5V04xOVRRSmFvT0RiUHVOY3JhYy1GNy1iRUdvbW5KMmpMSTNDSWxUTVhxZGVLVnpTTXc?oc=5",
-      "fonte": "Jornal A Notícia",
-      "publicado_em": "2026-12-18T08:34:04-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -866,14 +845,14 @@
       ]
     },
     {
-      "titulo": "Identificado motorista que morreu em acidente na BR-277 em Morretes - Folha do Litoral",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUnlxc1lVMC1td3ZneGs3QkppN19rM29UM2twcWdZZ0ZlVkdrTHNENzIwYTNCZllCV0hUQ0ktTEtuSkhYbDF3NFBNOVZuMWRvU0hYNlIteDBSU0kxcHZITXgtM09wLUV3V3dpOTB0QlVNNEN3U0ktazBMbWd4OHp6Yi1zejF0Z2lyVDRoS19vSDhGVmloYzYxeGRkTWRBSVF5LS1uVnFrQWxndGpPYllEVWN0a25kMlk?oc=5",
-      "fonte": "Folha do Litoral",
-      "publicado_em": "2026-12-17T18:35:17-03:00",
+      "titulo": "PMPR inaugura base rodoviária na PR-423 em Campo Largo; concessões preveem 12 unidades - REDE BRASIL DE TELEVISÃO",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZnd4Ml92YVZDOWREeFNYTEtLN3JZeUV3eDVoMXZfanpvTUdjT1B6S1NWTkl4ODVKbE9BRnowXzhONE5QeGZORXlvTWg3elFMT3k3Mmo3VTFGS0d3RTVCdmxpRDJkRVE2Z3oxMU5fbVdpY1FHdmNlbXZreDJUZWNlRWxmWHRhZ0NzVjQyMW1hLVh4QUp2akg3SzJacnRjOVJEblNGYnlDX2ZmcDZNSXJpWE4tWkJhV2NuWVpj?oc=5",
+      "fonte": "REDE BRASIL DE TELEVISÃO",
+      "publicado_em": "2026-12-17T19:05:15-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "BR-277"
+        "PR-423"
       ]
     }
   ]
