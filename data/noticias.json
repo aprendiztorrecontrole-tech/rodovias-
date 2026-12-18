@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-17T23:20:09.901612-03:00",
+  "atualizado_em": "2026-12-17T23:25:58.227237-03:00",
   "estatisticas": {
-    "critico": 22,
-    "alto": 28,
+    "critico": 23,
+    "alto": 29,
     "medio": 4,
-    "baixo": 21
+    "baixo": 20
   },
   "itens": [
+    {
+      "titulo": "Motociclista fica gravemente ferido após colisão com caminhão na BR-381, em Timóteo - vox97.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ0dVTFV5aVFKS1ZTZml6dTVVTFpVQ2ZKVEpDd1F3WHlQYmpLSnNSYTBNZXBMeGZwR252NmJVQ1ItZVI5T1FDZlFQYi1vWFZtMjRrdTVhWWZaX3F1NHNKVFNUcXpSNEdybDJOQ25zVkk1anctSjYtU0h4UjktbUVnOFNzUFpETHdUcmtnWWN2eUk4UGE0M3g0UjU0OXNLcVRFT0pKQ3BiSTlmWGJuUW11LUxhbzYxOEVM?oc=5",
+      "fonte": "vox97.com.br",
+      "publicado_em": "2026-12-17T23:16:21-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "GCN: Batida entre caminhões provoca derramamento de suco na Anhanguera - sampi.net.br",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTWRnZXBSemlWcTlBZ2liZzQ3ZG91QVhORVhtSlM4LW1keGRyUFE4T0xaRFBKMkpfVW1EaW1fU2FHLUx6N1hVM0NsMTdKdm03T1JGRWtITkNON3dzeTdieTlwYkNobDgxaUdhbmhKbkZuZWRSUGxJTnlpcmFWckhROFR3aDAzdjg1WXkyQy01QVBIQmRQcDlTS3NpbGdVME1mdTF6Zm5sUkdsazRMRU9FdkZ5SUNfV3htVGw5ODNDMVh5a1k1?oc=5",
@@ -49,17 +60,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carretas provoca 14 km de congestionamento na rodovia dos Bandeirantes - THMais",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOREFRUERDMnpNUHV1UHJuYjZBOXNGVDRFSXJxNi1Lc0YzaWVrUnZ6WEFIMkFvOG5ieDFIdGh4RkRET1lsREV0cVBLTkszcVgzeGNueEh5WUtkaDRmWjI4VWxEZDR5WXhmXy1VRGRFN3V5cFJDUUxOa2sxVmZJNDBuZ0M0NzRlMVYyRnFyQzY0dHJvWWdWU01sNVI0MkZRRnpIQkd3b2tqV2had3ltQzlVWU0tNm5jTWtod1FIcjZ1UzFUMDFpSi1hc1FfRFR5em5ZVzlJTDJRTkw0OWsx?oc=5",
-      "fonte": "THMais",
-      "publicado_em": "2026-12-17T17:39:14-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-348"
       ]
     },
     {
@@ -236,6 +236,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Tombamento com derramamento de carga provoca fila de 10 quilômetros na BR-376 em Ponta Grossa - Portal Nova Santa Rosa",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUN6NjZ5TThYeDZHRURsUEtGOG5KVFBFYmJvZ216UVFLUUNkVmNoWWlyVE5zLUxadzlEN1U2MHdud0Nac0JadDlHZHVXMy10NnNTM1h2aFJNRVpobUpxVC04OEJfNzlxMzJ2R3Q2U0pGUUtYeXhxbzI1bF9MV0dBVkN6RVdyU20tUkxhT09QYnVfX2tQSHZTcHQyeXZpNHRGdFlhVGt5Rk42VTV4cFpEaUNMUGxjSnR5TXJGNGRLWXE0TVBrdWpHZWJSbDY3c1RtbUE?oc=5",
+      "fonte": "Portal Nova Santa Rosa",
+      "publicado_em": "2026-12-17T13:27:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -526,18 +537,6 @@
       ]
     },
     {
-      "titulo": "BR-163 e BR-376 viram rios e moradores aproveitam para pescar na porta de casa - Primeira Página",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdmpYRzdWN2dtMGxKRXZiYi1HbW0xaUpQYmhjQlIwVk1lZHNLUm1NUDJLSUJqVDlzWnRHb1FleGQ2MC1OaDltaF9yUFNZV2pBWVBMaUg5Um1vdm1odjhRWXBkNEo5cmdsd2NkMWkxM3A3OU5RNW9NOE9razc4VjNNNi0zWlY0Z1pxWGtlSXdFemNpaWhJNDFocGFKMktiMWRWdXcwanFJTkRSTU80UENiaG1ILTdxdGVXVzZWX29JbFFmZw?oc=5",
-      "fonte": "Primeira Página",
-      "publicado_em": "2026-12-17T10:08:12-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-163",
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Acidente com caminhão-tanque e van mantém BR-116 totalmente interditada em Teófilo Otoni nesta quinta-feira (17) - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbDBIdHhyUF9sQWpmSEVINWF6SzlkejRhNHVpRldvS0hXMlRTVnF6QWZHaHF1YWVTSFlYZlpqUkNkbTlFbklzTWZYUEdJNTN3d1hvY3dFWVFZYk5Fc0NWa0JJN0hEVHFtdWtwTTFQaGtPNjFETWIyUi0za1FnZFFONDQ2VEs2V0dBZUEwOUI3dGNTQnZwZlBHa0tWMUF2Qmd6NjBwR2Z5X1FtNTNKX2kwU242WFFCTkNFdE9FOEhheFVPbzk3bWdfbTB0el9qT3RZOHRETTd3ZmxxVDA?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -579,6 +578,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Perseguição policial termina com tiroteio e suspeito morto na Rodovia Anhanguera, em São Paulo - R7",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNTNka2FmaHZHdVZnUy1mMVhaM2FCVlRjeTlQUDQyTzFpVDNCNk9tOEN4M3l6TFZoblYzNG9namNhV2x5aGYzZVdYUkpET0ZqMS1lVlY1VG1mckd4NlhvdUV3VlptZW9lbVFTUkhRaFA3RXlManIzUWY0YjUxQzJPbWtkel9idDhBSkRzSkNBeGtMREpUVktHMmRJcmN3SHJZc29WcDBWMkpYX2l2Nzg1N1NfdXlQSUtfSmxFRnhsRGd3dVRGZndVWUVfczlCYzNNVnQ3S0J2U0VDbDNnNUlqU2pJVXhWdw?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-12-17T09:27:19-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
