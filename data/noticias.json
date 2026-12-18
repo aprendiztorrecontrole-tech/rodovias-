@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-18T15:41:40.374958-03:00",
+  "atualizado_em": "2026-12-18T15:43:18.838743-03:00",
   "estatisticas": {
-    "critico": 27,
-    "alto": 18,
+    "critico": 28,
+    "alto": 20,
     "medio": 0,
-    "baixo": 29
+    "baixo": 28
   },
   "itens": [
     {
@@ -283,6 +283,17 @@
       ]
     },
     {
+      "titulo": "Veículo oficial da Câmara de São José de Piranhas-PB sofre acidente na BR-116, em Milagres-CE - Agência Caririceara.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVnBjMDZLWExDQTZoMUcxUzgtWXFWYXJEbUhMV2oybVpETThHenl2aFV3TFpDZ083eU13V2FFQ1k1dlNoLU1EWF9DUDlTcHJpQnVLOUJqRlRTMjR4eUMwWEVXNHJFWHNPbkpZUGtWYXN2N3dyV2tpM3lBLWl6c3dkSTZxUzRqVmNKclFqUDFPQUdEdi1UMmdfN0ViYlByc01veGEwZFNWTmQ3dUwtRGV1TEQyR3UzOTJGMlY1M2V0Q04yQVFuLUN3?oc=5",
+      "fonte": "Agência Caririceara.com",
+      "publicado_em": "2026-12-18T10:53:45-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Temporada de verão começa com terceiras faixas da BR-277 totalmente liberadas entre Curitiba e São José dos Pinhais - Em PG é Assim",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc1Y3N1ZUU3Q2R2RJQUlqV2pnZC1YNGRzSTlBNTJ6Z3Q0a0ktcC0zMnpfLU9sUFkxellLZ1JlbHg1UFVsNVZvaHJ1dTZ2dWdSUy1HamNMVUhvWmpPRGxMa3JkREs3cTlxTzZJMURmRUItajQxY04wNWNFVHhFb2ZZcE1Jd3ZKRzdnaXJpbGl0OVpZMndZ?oc=5",
       "fonte": "Em PG é Assim",
@@ -503,6 +514,17 @@
       ]
     },
     {
+      "titulo": "Colisão frontal entre caminhonetes deixa homem ferido na BR-369 em Cascavel - Preto no Branco",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa1NweVk2U1NmN2kzb0U1RXd2bWl2U0FyNjNJcFVTQmFIdlNoM0VwN0dfQ0JhLVd1UzFkcnVFR1hBZU9uUGprTDNPUVgwVzdtbkNVSmFVUS1lLU5ScFRVNGdIcEhZQ0F0RmhzVHozYi1qdWMteVZ0aWFEUU1KOWw0bkRMbWZoTmRGWXhDUEYyR1lPYWhoM29OQUdRTGk2N3NRRThOMnRFRUVURUx3eGFodVVXWGtHM3oxTmc?oc=5",
+      "fonte": "Preto no Branco",
+      "publicado_em": "2026-12-18T08:36:56-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "BR-381 tem queda de 13% nas mortes - Jornal A Notícia",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR2FtSmlpUUNGVGFjcHlWWG5BaldaRTk4WkthRHhieF9hTk1CSE5lRHF0QkVGWVBxOE91UDNzSDExaHQtQ3M1YWp0bk85MGJrUmNORC1lU3k5V04xOVRRSmFvT0RiUHVOY3JhYy1GNy1iRUdvbW5KMmpMSTNDSWxUTVhxZGVLVnpTTXc?oc=5",
       "fonte": "Jornal A Notícia",
@@ -536,17 +558,6 @@
       ]
     },
     {
-      "titulo": "DNIT declara situação de emergência após erosão em trecho da BR-116, na Bahia - G1",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3Y2VU14U1phazYzRTNleVpaX1I5Sy14M0UtSW92ZnlMR2I2YlhybVFXcF9rNmtDakxjZm5NVVdWMGVEZkNyLWluV0xZbDk5OExLdnl6YWlfdDFTSlhxam13Y3dZZ0N4WV9aYmdTOUo5SWdveXVPcUFXRXRLVk5aQ3M4bE9LNkxJNTFNXzA1cU9UWkNPYjYyLVBGNWM0bE0xLXBIbEtOS0pYemIyTjBLZUg1Q1FQNUh10gHHAUFVX3lxTFBFUTZJd2JkZ3NlVm5iM1UwYzJMTE9DYlpKTENXVV8xSjJvODRPaXUzTDRBV0NwaVZ6RXViNXJSNjZMUGZxLXZhNF9LbXIwSHJwVjd1OWliMlZRLTVzdGFBTGFmVnJFZjJzdGQ5NGN2dWZUajFWR2hGaXdRN0N2OGxBMGU4UnNDc0lQLUtOTkFDSmgwN21pTmF4Nkc0TWZtU1p0ZlJsMWEwVVZCZW1oQ2dxRklGNkdwa2NBOE9teWtLU1RSdFp5djg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-18T08:10:24-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Últimas notícias | Acidente interdita a BR-376, sentido Santa Catarina - Band News FM Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb0FxUUZKaUpocnJTdnJTSUJyd1ctQkxRZ0VLTWV6cHlwaTlxSzlwaFJQWW9HZU1WVnJPZ0FuemtZX0JoQnUzS1pvOUd2SXExYkpJZTBsZlNBZmdBem5GQXZBYXBVT1RyS0puNC1XQmM4RC1laV9MVDl4a3VxaUYtMEhCZnNCYkl2WGc?oc=5",
       "fonte": "Band News FM Curitiba",
@@ -555,6 +566,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Ônibus que transportava atletas atinge cavalo e provoca acidente na BR-369, em Cascavel - Portal 24 horas",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQem9WUWNUOFcxQ0xOZnN5QWo1T1l3ZFJiNnVmYTktZ2RuOWJZY1lWY21UbGw4aUZUZUxkMnk1RGNOMFBQNjJqbVAwZHBhMVBfR2JNQ1dqb1ZXSEcxcVF1ZXZHTmpxWmJWYndHTmN6aW44bTJwUmlJRWRNNVlJdnZGbGpDaEZnWUxQSUwtRlQ0R2ExM25OQkx0cXdEdTNHOXBfSnc1Y3lzdU9Gd2hGUTlvVmZ4X1Y2WlF2ekRWVUVlcC1lMGFIX0NodnBiVkY0TFJ0b0QwV0ExT0hLdw?oc=5",
+      "fonte": "Portal 24 horas",
+      "publicado_em": "2026-12-18T07:46:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
