@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T11:31:26.698329-03:00",
+  "atualizado_em": "2026-12-18T11:32:46.903558-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -128,24 +128,6 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Quitandinha",
-      "uf": "PR",
-      "temp": 27.1,
-      "sensacao": 31.3,
-      "umidade": 65,
-      "chuva_mm": 0.05,
-      "vento_kmh": 12.6,
-      "codigo": 51,
-      "condicao": "Chuvisco fraco",
-      "icone": "🌦️",
-      "max": 29.1,
-      "min": 17.3,
-      "prob_chuva": 92,
-      "chuva_prevista_mm": 3.7,
-      "vento_max": 12.5,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Irati",
       "uf": "PR",
       "temp": 26.8,
@@ -252,6 +234,24 @@
       "chuva_prevista_mm": 8.8,
       "vento_max": 8.6,
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
+    },
+    {
+      "cidade": "Paulínia",
+      "uf": "SP",
+      "temp": 29.0,
+      "sensacao": 35.5,
+      "umidade": 68,
+      "chuva_mm": 0.03,
+      "vento_kmh": 7.9,
+      "codigo": 51,
+      "condicao": "Chuvisco fraco",
+      "icone": "🌦️",
+      "max": 29.1,
+      "min": 20.1,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 6.3,
+      "vento_max": 9.0,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Conchal",
