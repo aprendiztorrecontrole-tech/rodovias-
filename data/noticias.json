@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-18T11:29:30.018252-03:00",
+  "atualizado_em": "2026-12-18T11:30:47.184419-03:00",
   "estatisticas": {
-    "critico": 22,
+    "critico": 24,
     "alto": 27,
     "medio": 1,
-    "baixo": 30
+    "baixo": 31
   },
   "itens": [
     {
@@ -272,6 +272,17 @@
       ]
     },
     {
+      "titulo": "Idoso de 80 anos é atropelado por caminhão na BR-376 e vai parar na UTI - Diário dos Campos",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOalBNZGF6akw1bHhTRUpOcWJSd2hYaDJQeU95aE52ZDZlLVlHeVJ2VHdiZWVIcnE4UldodGRDQ0VUZWtLY3dYeExmZDRtZ0Y2QVdCU09tRUJfdkZQalItampaTkRYbHljSWtuNUdFNzJuSm8yaFExQlVTSF9TSlk5aEFhcFdHa1ZjVVhNWTRyOXpkMnJ0N0tyQWROa3dlLURscl92aG1QbWxHbm_SAbABQVVfeXFMT1l1cFJXWVNFSWFiZjVWRXptVlJfSHp3aWhBTURScEQyNVVsdGVaejdFNk14QmpUdGx5T19LcjBrM01QeWgwUUh0NUU2M0I5cmpyejJ0cEY4Yk1rVHJJS25LdWxQWlU2WjhoVk1Vd05YTGxmQ0ZsUnE1TXlXSlZUdzNZNFZnbDZxSGJvUzRiZVBsUDJHUHlRb1M1Y0QzbmZHYnNIV1FnaDZKRVRGUVB5MGc?oc=5",
+      "fonte": "Diário dos Campos",
+      "publicado_em": "2026-12-18T08:44:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "BR-277 deve ter pico de 110 mil veículos neste sábado; veja horários para fugir do trânsito nas festas - Brasil do Trecho",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObVhidHNwU0g0TlVsel9qSkZVSUVtcHhTSmtuQXkzWVZBOGZpbVg2S21ZYWJtZi13TzNFeEF5RDVQTXUybWszU3JLR0l4aExRX3ExWGVVVVB6SXdsQlF5M1ZSMUtlanNGSWlWZVRwQ21LcTFiTkhmUHNsSmN5d2dyd3BUQ3JwQ2k1?oc=5",
       "fonte": "Brasil do Trecho",
@@ -280,6 +291,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal entre caminhonetes deixa homem ferido na BR-369 em Cascavel - Preto no Branco",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa1NweVk2U1NmN2kzb0U1RXd2bWl2U0FyNjNJcFVTQmFIdlNoM0VwN0dfQ0JhLVd1UzFkcnVFR1hBZU9uUGprTDNPUVgwVzdtbkNVSmFVUS1lLU5ScFRVNGdIcEhZQ0F0RmhzVHozYi1qdWMteVZ0aWFEUU1KOWw0bkRMbWZoTmRGWXhDUEYyR1lPYWhoM29OQUdRTGk2N3NRRThOMnRFRUVURUx3eGFodVVXWGtHM3oxTmc?oc=5",
+      "fonte": "Preto no Branco",
+      "publicado_em": "2026-12-18T08:36:56-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -756,17 +778,6 @@
       ]
     },
     {
-      "titulo": "Carreta carregada de milho tomba e interdita totalmente a BR-277 - G1",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVzlIUDJiX1V6alZoc0xFemhncDJwTkJVLVQyQ0NRVTlISXJiRXdBcUZKaXFZbGt1Wk5POENFemZyRm9tV0lyQnBuRDl5RXdnSVBLZG14ZkhWRGEwTmhJRmlKVDBrRGpFelozOUtDMjFKRExrQmlSVEtsdTJuTVFKVmJranlobHZPYy13Tm96RVdCSUc4TWNXcFV0UV93Rm9DQzhOM1Q1OVhNeS1FOHM5TkxKMy16SlpHU1hBRDNTeXh1eWc4ZWgtcGo2Q0pNckdwOV93TTVR0gHkAUFVX3lxTE1iMVlERlpmcF9yOXctSllKbnp0ckZfY2U0Z1lHdHpJdEdZb05yVl9lamYwQ1lwZnhZczk1c1RSWE1UMWhGS3c0VW5qUXlVcUZMeTVNV2FieklKazg4SjFodUNYOHpTeEpDSVQyN0lUUlN3RDlVLUx2RkRZRks4N0EzemtQYnhLNFJZU1pXMDEtaG96SXRqWUdRdzM2NlhPRGFlcUIwLUtEUDk1QXktRThNN3RjejdscTJrZHRGSTNJU2FFbmNTejJfVkhiM0w5Q3V5b0ZaSGg3cFZKLUJrZjRHeGNCbg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-17T13:06:37-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente entre carreta e carro deixa cinco feridos na BR-381, em Perdões; vítimas foram trazidas para Lavras - Jornal de Lavras",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wWDgzbHE0V2NkUlY3b3dEdUJoNGplRDdpMEZWTUtBSFdsb2p4TUdrUldKcmNYcEoxczFxLUk0bWdwakxHaklYOEwxdHlvdDJ1WGVQYko1T3NUVVFPSTJrTVFTMVZiRHFQWUpjcmhn?oc=5",
       "fonte": "Jornal de Lavras",
@@ -775,6 +786,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carreta carregada de milho tomba e interdita totalmente a BR-277 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdzNhcXBJN05SbVVGWTJJNmRZdV9lSmxUMnFXQXJhUlJnMm5FVGlzekxoMHpja0ZmbVcxZXJwR2ROelljVmo0aHFnU0VIeGZqUlJEaEdmbVJaRExJVzhBRHJaMHlvcWk5b1hzSnhCUjdmaGU2WEQtZXZuc0ZtM3BkNmF6SWxPaEJYbFFSRTNTbTlLcGxCOXpWSWx5N0FwNmY5dk5SN3lieV9TakpZOV9nSy1oU3FsMi1JR1p0TUVvVW5EVUw5VjNHdGsyQWlQUUtfeXQ3V2lB0gHkAUFVX3lxTE1aVWJncFhXcWdQLV9BWF9kVTUyV2VLbVVZQlduV3dEUEZackVNeklKeDJJRkFvNlAzcUtibnF0RWpmQnFxS2dZSzNpSVhMTTN6a2RvTzBHc1duRjNzczJpOTdSNnZpTFhVUzBEeTJjSUVyTXI5ZC1OYk9nYUpFR1U2VXo2U3BqNHBQaGxPb09qM0ZoR09GbE1RVUMwTFVMaGgzODdZY0hfMW5zWUw3QnpvV2h3d0FwSW9PYmZIOEkxLTJGbmp0WVE5d1BrRHRCWGRxbjBidjAzZEdadDNFd0c1ZVlGNg?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-17T12:51:50-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -819,6 +841,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Capotamento na BR-369 em Londrina: dois homens fogem e abandonam passageiras de 18 e 15 anos feridas - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LY3R6Z3A2ak9DZ2ctQnZvLWswbDRpQ2V2YmRYN3MxX3NfXzJzQTU0T01jaDZ6UUhIRkJUQ281SmxDRVp5LTUxWXF1eVdrc2M4bGxteDJQLUJwWFlOYzktMjl4T3cwR00xLWtUWFNPN2Vza1pwUVMyd01yUks?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-17T12:18:03-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
