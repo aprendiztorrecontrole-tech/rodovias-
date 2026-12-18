@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-18T13:05:19.215704-03:00",
+  "atualizado_em": "2026-12-18T13:12:39.908711-03:00",
   "estatisticas": {
     "critico": 21,
     "alto": 26,
-    "medio": 1,
-    "baixo": 31
+    "medio": 0,
+    "baixo": 30
   },
   "itens": [
+    {
+      "titulo": "Médico iratiense, Ricardo Zanlorenzi, morre em grave acidente na BR-376 - Folha de Irati",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV3A1RTc2Wkt5aFByVUNzZUF6Y09FVk9ROTZGTmtqTWJpTjhzc09fUi1OMHBzOU9GcmVXbHR1LU5kNjZIMThoVFd5djI2Q0t5UUZ2cEV0M0ZHdEQxNDhqS1EyZENMV2tlM2JFaHZPYm9PRGpnOEFKZnJ6Z2s3Y29JTTFEOHV3MUdSQmhTNnlJanBwam5Sb2RQWmk4NVJhdGs?oc=5",
+      "fonte": "Folha de Irati",
+      "publicado_em": "2026-12-18T13:09:06-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Temporada de verão começa com terceiras faixas da BR-277 totalmente liberadas entre Curitiba e São José dos Pinhais - Folha de Curitiba",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcGFTeDBMWkJPa1JLNy1nZnBwd25qTHZ0dkU4cDA3emxmdFk5aWRiM0VxTDV5dDMtWGpMY1QwUTlMbWtPYWRVUDhVc2dxS2k3UEVYMXVXUFVJZzRZS1hhZ1RHZ25kRWotd28yYV9UM3Rtb2I4OWpVLXRYTlItNWluOHRLMy1OZFVCeFlHamlvWHRLTmFZN2xwNUotaGtaZ2Q1Q0pHU0gxb2NpV3pDQU50Z3RSREhiWUZNbkJxYjlKaWRLTVdxbkNMcVpTT2tnZU1VbkJHWlpzcWs5WEhzNEpjLQ?oc=5",
@@ -56,17 +67,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOczVFckNCLXg3VC1wbkFCYkhNay1NM1ZyWF9zM1U1WlhzVlU1cmZTNWFKYlBHVVJ5Q1Z1OVpOYzVyR0xiSnd2TmMxVGxld01OX3FGUWdLQXJHRkdFOGlXSW40anZVdkQ0cVh2b1NUcWMya2VBS2NNeXNUX29kdEJXTXJNTFNIV0lETTZtTlFZQ1pHd1NKQ3lqT0pfV0VBSnZCNGlJeEFLWHBKWTl5T3c1Vzc4bVFuREZKUVVSRmJWbVNneUl3aTYteWY0YlZJSUN0dWRLeg?oc=5",
       "fonte": "ND Mais",
       "publicado_em": "2026-12-18T12:12:58-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
-      "titulo": "BR-101 tem pista interditada por acidente com caminhões em Penha - CLICSC",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUTFaZVBveEU3UDVUZGxUX0hmc2lZT19NRkM0UnlldlpublZ5aDJ6RlVQVjNjMjlWNEVfbUFpMFBQRHdwaGZhVi16ZWVkTGdvZnBPblNVYXFELU5rclNFOF9iSnJ0bzQ5V2ZkbXBaYS03X3lKZjdmYnk5dGl3dw?oc=5",
-      "fonte": "CLICSC",
-      "publicado_em": "2026-12-18T12:11:35-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -262,17 +262,6 @@
       ]
     },
     {
-      "titulo": "Jovem de 26 anos morre após grave acidente entre carro e ônibus na BR-369 - Portal 24 horas",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORS0teUhWc3N6MGtNaDBxT2hkMGkxWVFsNzdVcjZCR2Vpa3VPRkdYWHNBNFE4Y0psQkVDbEZLa19HeVd1YnJmMUVqTldDSk5aT3B3X2EwbXo1dVk3SmdTSE1BTWZYR3ZmN0FPMS1TeUE2ajRUT3kwc0txRU1tdFNYZjZ4UjV3WDd1NDdGOE8zaTdFdEwyaVE2cm4ycHNUR2o4Q0JmTEszYTBkSlJKLVh1RjRKclE0T3dxMW43bXNnR3pidFR1UDRnaWZWb1gyUlM5ZHA0YQ?oc=5",
-      "fonte": "Portal 24 horas",
-      "publicado_em": "2026-12-18T10:09:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "BR-376 tem três acidentes na mesma manhã e uma pessoa morre após as batidas entre o PR e SC - NSC Total",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkQydUZzLXZoYWNjWTUzck1qNTBYbGNmc1k3djdfYlNvb1RKRF8ySzZlZGYwLTg3ZHNtdkVjSDFRcnJjS0lRM0ROZEtVWTVhNFQ4RlFwZi0tTG9rWDdUMEc1ZFVfRVYzX0wxdmxNR2txX2I1Qmp1d0Q3NVJJLWxMVGhTOUZjUS03NEpOMkFyNFhsNk1qTUtFTGRLeW04TVY4SnZKSktUVkdVaGVLQnpucElhM29Xd3FsRzVRUzFQRzJPWFRPOGd3?oc=5",
       "fonte": "NSC Total",
@@ -446,6 +435,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Ônibus que transportava atletas atinge cavalo e provoca acidente na BR-369, em Cascavel - Portal 24 horas",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQem9WUWNUOFcxQ0xOZnN5QWo1T1l3ZFJiNnVmYTktZ2RuOWJZY1lWY21UbGw4aUZUZUxkMnk1RGNOMFBQNjJqbVAwZHBhMVBfR2JNQ1dqb1ZXSEcxcVF1ZXZHTmpxWmJWYndHTmN6aW44bTJwUmlJRWRNNVlJdnZGbGpDaEZnWUxQSUwtRlQ0R2ExM25OQkx0cXdEdTNHOXBfSnc1Y3lzdU9Gd2hGUTlvVmZ4X1Y2WlF2ekRWVUVlcC1lMGFIX0NodnBiVkY0TFJ0b0QwV0ExT0hLdw?oc=5",
+      "fonte": "Portal 24 horas",
+      "publicado_em": "2026-12-18T07:46:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -853,28 +853,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Batida entre caminhão e carro provoca lentidão na marginal da BR-277 em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TbTlUdGdmMy1wQy11a2cyb3RCMlpoMHZFek95Mk5Jd0hWUDlBTThCa2VxTVMySUlwZlA2dzVKZFItcWNYSFdXcXRXOA?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-17T13:09:58-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Carreta carregada de milho tomba e interdita totalmente a BR-277 - G1",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVzlIUDJiX1V6alZoc0xFemhncDJwTkJVLVQyQ0NRVTlISXJiRXdBcUZKaXFZbGt1Wk5POENFemZyRm9tV0lyQnBuRDl5RXdnSVBLZG14ZkhWRGEwTmhJRmlKVDBrRGpFelozOUtDMjFKRExrQmlSVEtsdTJuTVFKVmJranlobHZPYy13Tm96RVdCSUc4TWNXcFV0UV93Rm9DQzhOM1Q1OVhNeS1FOHM5TkxKMy16SlpHU1hBRDNTeXh1eWc4ZWgtcGo2Q0pNckdwOV93TTVR0gHkAUFVX3lxTE1iMVlERlpmcF9yOXctSllKbnp0ckZfY2U0Z1lHdHpJdEdZb05yVl9lamYwQ1lwZnhZczk1c1RSWE1UMWhGS3c0VW5qUXlVcUZMeTVNV2FieklKazg4SjFodUNYOHpTeEpDSVQyN0lUUlN3RDlVLUx2RkRZRks4N0EzemtQYnhLNFJZU1pXMDEtaG96SXRqWUdRdzM2NlhPRGFlcUIwLUtEUDk1QXktRThNN3RjejdscTJrZHRGSTNJU2FFbmNTejJfVkhiM0w5Q3V5b0ZaSGg3cFZKLUJrZjRHeGNCbg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-17T13:06:37-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
