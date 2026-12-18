@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-18T12:58:57.013399-03:00",
+  "atualizado_em": "2026-12-18T13:05:19.215704-03:00",
   "estatisticas": {
-    "critico": 22,
-    "alto": 25,
+    "critico": 21,
+    "alto": 26,
     "medio": 1,
-    "baixo": 30
+    "baixo": 31
   },
   "itens": [
+    {
+      "titulo": "Temporada de verão começa com terceiras faixas da BR-277 totalmente liberadas entre Curitiba e São José dos Pinhais - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcGFTeDBMWkJPa1JLNy1nZnBwd25qTHZ0dkU4cDA3emxmdFk5aWRiM0VxTDV5dDMtWGpMY1QwUTlMbWtPYWRVUDhVc2dxS2k3UEVYMXVXUFVJZzRZS1hhZ1RHZ25kRWotd28yYV9UM3Rtb2I4OWpVLXRYTlItNWluOHRLMy1OZFVCeFlHamlvWHRLTmFZN2xwNUotaGtaZ2Q1Q0pHU0gxb2NpV3pDQU50Z3RSREhiWUZNbkJxYjlKaWRLTVdxbkNMcVpTT2tnZU1VbkJHWlpzcWs5WEhzNEpjLQ?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-18T12:57:23-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente entre moto e carreta deixa duas pessoas feridas na Dutra, em Taubaté - G1",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZFg4N1d6ZllGTXBaNWkyQ0xDSFFfai14SWljNmxvV3hHMFR5TllOSFdXUWxQNzNtUjhITVFFSzduWjg1N2R3S2MtUHVvWDNiWGZYTll1NXViNlhDLVZPQmNzTFpjUUY1Q19mbm9TcWh5TFlpRnpCMHBPN1Z0b05FSFZTT3FvVHBWZEd6a0dHaUhiemZwUHY2a3E3aTk3M3I1QlhGSlhkeEs5QjhTajJjTDQzVFgxd0JWSjN4SkdXdUhZVjZXM3R2QzlCTUFuMlJpQ21oY3dEV1VZajJ5Nmg3VEVR0gHwAUFVX3lxTE9POUtlN0Y5dXVYQzg0d0hXZERTREtqNkY2ZlpNdWdWeGJvMXpJOXZJeHY4R19XbVVWd2JzNXdiNkUyeUN0d0ZpUlNpUmIzdlUxdXB5NXk1SlcwckhKa29mRVh1bFZrazh1a2RQWE44Y2dSb2FIRERGV3hTVEhXVTJDVkVsMU82WmtJeFFGdS1ZRDBuNTBtbWhyUmRKY2ZqRmRQQno1SWc3VEZyOUJiSjZ1S281UVQtdjdNWldmZVFYZ0tUWGd6SXFhemp2N1k0YnBKd21zR1BlbHZ3ckFWX2t5MmJ5NW1KX3hubk5INWE3dQ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-18T12:53:39-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Pedágio da BR-116 vai ficar mais caro entre Curitiba e São Paulo - Bem Paraná",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTU51bWhWTlNoM1gzcHhNb2tjVUNBbXJwYy0zX1NkNEc2dnFfMFplOHVoSWUwS053eFJIeFdEMTRKMC04cFYyQlU0a0VGa3p1UVlvZno4TS12c0VRb1p5cmRabWJKZDNCMFR0Z0hFcjhLdVVFcEtHLW0tWlNiZl80elRwMlNxTGdienBiMmxUS05mcDhYSEHSAZsBQVVfeXFMTVBORnpiQXVXX1QtQXZPNDlQTEhvUDJsUWRZT283V0RaODJ1T1RBSFhUbTZmOEVYaDdHUnQ3SFZ3NG10dzlmU1N1U1BENW1JOUdITDZjeS10T2dhZGxYVHRzSV9fdzJQZnZhb3cxZFVCMXdHdnVLbXRRdnZlR0hzR2dWV3BTSVpTY1RrN3lqWHJpRFZvc3dzOERieXc?oc=5",
@@ -721,17 +743,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre após colidir contra traseira de caminhão na Rodovia Anhanguera, em Americana - Notícia FM",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXhCV2dRVUhlaDF3MlRUN3BDbjlNWXNQbEc0enpEMXJmRThtb3cwVHo4VkV4WlZsOWxqSWxFZmM3eXM1VHVQenRRTWRac0NwbzcySU5hRjNxLWRuLUVQWXh3TXV1YXpqMDVVSnFTVVhGakFqVHdwbTlseTU1UEh5c3hQV2dXMWdpVjdsMkkyVXBlelR4WFliT1JlVFgyZ3NQeE8yWnllaG1JdUVkZ1BmcDEyXzg4RnVZX2pDNzNaZllaQQ?oc=5",
-      "fonte": "Notícia FM",
-      "publicado_em": "2026-12-17T15:32:43-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
       ]
     },
     {
