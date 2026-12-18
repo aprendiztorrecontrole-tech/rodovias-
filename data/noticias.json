@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-18T05:34:07.098053-03:00",
+  "atualizado_em": "2026-12-18T05:53:43.977144-03:00",
   "estatisticas": {
-    "critico": 21,
-    "alto": 29,
+    "critico": 23,
+    "alto": 28,
     "medio": 5,
     "baixo": 24
   },
   "itens": [
+    {
+      "titulo": "Motorista morre em colisão traseira entre carro e caminhão na BR-376 - CGN",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3JQOVBsRGZwVHJYaVRIajdMYnpqaVpXM0w4TjBrWWJZMjEyNlMzNXBxbHpUek05VzFIOUx0LXNjdzF6WHpfQTdfbWJnT0d3YUNQTFR5bHdaQ2dnM2dSX2N6MUt2UktXTTh4Skx6RnFBSjFCS0dCVG5kclNuZ1JiMm1hbjFkelVlNjJJX2FNOG94OF84TUxTZjVKcWdVYURJZVBISnp3?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-18T05:38:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Motociclista fica gravemente ferido após colisão com caminhão na BR-381, em Timóteo - vox97.com.br",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ0dVTFV5aVFKS1ZTZml6dTVVTFpVQ2ZKVEpDd1F3WHlQYmpLSnNSYTBNZXBMeGZwR252NmJVQ1ItZVI5T1FDZlFQYi1vWFZtMjRrdTVhWWZaX3F1NHNKVFNUcXpSNEdybDJOQ25zVkk1anctSjYtU0h4UjktbUVnOFNzUFpETHdUcmtnWWN2eUk4UGE0M3g0UjU0OXNLcVRFT0pKQ3BiSTlmWGJuUW11LUxhbzYxOEVM?oc=5",
@@ -71,17 +82,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carretas provoca 14 km de congestionamento na rodovia dos Bandeirantes - THMais",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOREFRUERDMnpNUHV1UHJuYjZBOXNGVDRFSXJxNi1Lc0YzaWVrUnZ6WEFIMkFvOG5ieDFIdGh4RkRET1lsREV0cVBLTkszcVgzeGNueEh5WUtkaDRmWjI4VWxEZDR5WXhmXy1VRGRFN3V5cFJDUUxOa2sxVmZJNDBuZ0M0NzRlMVYyRnFyQzY0dHJvWWdWU01sNVI0MkZRRnpIQkd3b2tqV2had3ltQzlVWU0tNm5jTWtod1FIcjZ1UzFUMDFpSi1hc1FfRFR5em5ZVzlJTDJRTkw0OWsx?oc=5",
-      "fonte": "THMais",
-      "publicado_em": "2026-12-17T17:39:14-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-348"
       ]
     },
     {
@@ -547,6 +547,17 @@
       ]
     },
     {
+      "titulo": "Bitrem carregado de soja tomba e interdita a BR-277 em Campo Largo - Folha de Campo Largo",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRzB1cTFESnNNeVQ4a080OFJaMl81VmM1U3Qwdmc0UkhVZnBablQxN0lmc25pd1FBSHQ5anl5UTA0a3ZiRE5vWnlTWk0xZHVvY0N6SjVhb0VNeDBGYllBWXlGVFFQNWNHU0pZQVowODZkT0FWUWdkRENsQnUtTG9xY1YzOXZKMnZZNmQwQllyVXR5YzZBUlRUSlp5bk50dzlaQjlOUVpWdGpjS0F5MXUxcw?oc=5",
+      "fonte": "Folha de Campo Largo",
+      "publicado_em": "2026-12-17T10:43:59-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "​Obras da EPR Litoral Pioneiro provocam Pare e Siga na BR-153 e na BR-369 nesta quinta - Portal da Cidade - Jacarezinho / PR",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOXR6QkJMRDZ3SkYzekJqMWZnTE1VZmdlUWR1ei0zcGlfSFRSV19YejNjN1ZqdHFWNHhUUnk3dk1LUkVhMjRELWtabTdpRjlmeC1DVHNaVGdXU0ZMZTJsVEY1OVd0QzQ3dFg3b0xDQ3JDX3RUOUh5TVRkdHl5bWt1ZHVFWVZ3Y1dfejhUVFlyS09QakNnNWVkWnF1SnBXZ0hLamt0UlN2RlY4X3NpYUJraFp5eXN1NWpmLWtKRWZhLWF2eVhTbHlBclpfWFRCVlJOTEVocm1oSTVWbW80bGc?oc=5",
       "fonte": "Portal da Cidade - Jacarezinho / PR",
@@ -634,6 +645,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Perseguição policial termina com tiroteio e suspeito morto na Rodovia Anhanguera, em São Paulo - R7",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNTNka2FmaHZHdVZnUy1mMVhaM2FCVlRjeTlQUDQyTzFpVDNCNk9tOEN4M3l6TFZoblYzNG9namNhV2x5aGYzZVdYUkpET0ZqMS1lVlY1VG1mckd4NlhvdUV3VlptZW9lbVFTUkhRaFA3RXlManIzUWY0YjUxQzJPbWtkel9idDhBSkRzSkNBeGtMREpUVktHMmRJcmN3SHJZc29WcDBWMkpYX2l2Nzg1N1NfdXlQSUtfSmxFRnhsRGd3dVRGZndVWUVfczlCYzNNVnQ3S0J2U0VDbDNnNUlqU2pJVXhWdw?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-12-17T09:27:19-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -866,17 +888,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Carro capota na BR-369 e dois homens fogem, deixando mulheres feridas no veículo - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TemItTFBUamhKSkJ1Q0R0Qy1EbHUtcjBQaWE3YnFfcVdqMlBxa2dJbUFwVkFLbDZOZGVYWXdIVXpsZjJWZklocU9jaw?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-17T05:40:06-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
       ]
     }
   ]
