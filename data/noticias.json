@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-18T09:02:12.830440-03:00",
+  "atualizado_em": "2026-12-18T09:05:24.121777-03:00",
   "estatisticas": {
-    "critico": 19,
-    "alto": 24,
-    "medio": 3,
-    "baixo": 29
+    "critico": 22,
+    "alto": 27,
+    "medio": 5,
+    "baixo": 30
   },
   "itens": [
     {
@@ -12,6 +12,17 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdVVqQXN0VzBzN2RfcUZFT01pVWFBY1lublhnV1VReTBIWXhiNmxyZ3Fnc1dVT2FvYWlCaXUyeFU4T1QyblJGZVQ3Z3NOclo3dmZ4QXlyOVdUVE9NVW0yRGpMakRPOW1JaXl5NU4zTHZOai1DcE5hbU1XRnFyM29TR1g4d0p1Vjh1LXBtQk04ZjBCOHJLY1U0Wk5Fc2Y5MF95NDdHQjRRbko3bzRCVTlSY012eHlOeE52Skx5MWp6WHBFX2ktQVRJ?oc=5",
       "fonte": "RRMAIS",
       "publicado_em": "2026-12-18T08:49:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
+      "titulo": "Cavalo morre em batida com carro na BR-369 - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRU04Q3RhVldIMjA4Sk03Sk5aX3ZrcUVRdTRIZ3hRNm0zajB1MVZZRzFSZHE1SWZxa3hCSGhkZV9EUFFQR0xnUHN3dW9BMUtNNmhIbW1VaFFzekVwektvcmJERXJqQ0xwelE3Z1ZtczQ0ZGRfcHM2S3BDS1J0T0VPbDdJUjVGMGlzVUFYbDJ6VWFDcHNNN2poeXVB0gGkAUFVX3lxTE1MQ1VpUkRYNXJtVnlNUGtHY2RJMHVhZkR3OUZQZFZqREpQdlBXekVWN2k3TUZ6elBMNUZQaWItdXpMU3VONGY0TFBveGdkRGJ5a1FfdVdwemRuWE1XNk1IMUFzTm43OUdPY0ltZ3BkVl9hYWd6Q2o5OUFjZXMtXzRWZmtiZnlIQVlsUDIwSTVwSmszcHBMSDNxTWxqaFU3QlVRZ3NJ?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-18T08:46:50-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -184,6 +195,17 @@
       ]
     },
     {
+      "titulo": "Cavalo morre após ser atingido por ônibus e arremessado contra Fiat Toro na BR-369, em Cascavel - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRDVYS2ljMGlGM3ctV2NYSlluVnhhQ2lWdS1NYWdMOGM0Ykp3d2VkYXZGQVBKY25qUFFPdm5yT20ta3pnOEZKOXVwczJJeFc3UUVKU0F1cHpiYTlyU2hUTTN4Wk1WYW9RS1dhTnhuNWNORTdIODNEcWhNb1pndXhjZTRGS2RfOFpCS2dLSU1KQXFpeGZXVW51TmR6SVlUdTNUSVFDTjkyeWZiX3V6REM5SFZlZVRRaXJLMWZkOHB1ZjBZa2RHdjQ2UTg1X1VSV3lSSFUw?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-18T06:18:33-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "Acidente entre caminhões deixa motorista preso às ferragens e interdita BR-376 - Catve",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNzF5eDBaMEZDUnB1MWhGUVVkbnB3cnJsUEdDcXYyWkFRaWZ0WHNFZHpWdU51aDhGWGQ2bnAwNlRjLVo1d0IwdERGejJvdGo0aE1rakxKOHdHT2FMWUx6djlMenpZVThYNV9aMzEyZUhHa2kwTWExazJlTmphM3BEeVR1ZDdoYy1la0UtdmNVcVJETDFkQW1Zb1dmbndTV3Q3bFlkSktOUUZnRTQ1LUVJdmF3Zw?oc=5",
       "fonte": "Catve",
@@ -206,14 +228,25 @@
       ]
     },
     {
-      "titulo": "Nova base policial rodoviária é inaugurada na PR-423 em Campo Largo - paranahoje.com.br",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZmFqZHVMMnZNN250ZFNWWlVSMjM0MHBxLUswZ3hOV3o1N1A1ZEx5NWV3V0tjSGhOTkpwOTktSnNFUWVTX1ZkT1Z0c3k5Qzk2dVlsclFKbTJwVkRTd1dER00wV3UxOFJMcVg1dWE0X3lDaEVkb2tpWVQxMHhUaWJWME0xZXEybGJVbC10eEl2Skc3dFdjWUhpMGx3?oc=5",
-      "fonte": "paranahoje.com.br",
-      "publicado_em": "2026-12-18T00:15:15-03:00",
+      "titulo": "\"Graças a Deus não aconteceu nada comigo\", diz motorista após acidente na BR-369 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzBDQjlQbkFVRjdFeVJBZXF3MEJVZzE2OHFNaU9RSll5cDFFcTREUFF4cjAzcWxaUnptZEUtcXJhVFBqcDQzRy1lWmJaWHRNZlJwaTlfWHVuUFoxblhJRk5hSnVRM0xjUlEtb2p2a3ljbkdwZTNsUzJiSkFObk5lQ05VODZDeDFfb1BOaDBIRU1SYlVjcGliaDBpY2dKeW1SRGJ3MTRUQVhOdWNCVFlVSnVR?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-18T04:25:36-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "alto",
       "eixos": [
-        "PR-423"
+        "BR-369"
+      ]
+    },
+    {
+      "titulo": "Cavalo morre após ser atropelado por micro-ônibus na BR-369, em Cascavel - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTk0tTUVaUnVkU2pTWTE3bW83LVhfLTllajJSZGRrQ0dSaHVGTDNFRjdMUG5xYkRmbmJKNTB5OVFrSFdXU1hNQ2dHUV82c1NubVZjRlNLcVlxUFRXcHk5T2VQMGxqbUVwendJM1hMUm00aS1kMHN4QjhJTkNVMTN3QmkxTTZ6QnF1QURwUkptSlNfU2hDRGc5VXJtYlNHaHhrT2U1OF9nLWl0Zw?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-18T04:15:37-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -338,10 +371,10 @@
       ]
     },
     {
-      "titulo": "Polícia Militar do Paraná inaugura base rodoviária na PR-423 em Campo Largo; concessões preveem 12 unidades - Hoje no Centro Sul",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVmJnU05pOTJyOGZfV3c0N2NHaGwyb2Q5cjNraHltdVAxblNOVEdndXM3NzNOSGpkTXRKdEN2amNBaldtVmpodDM5VVFKZzJvcTlCZTF6TTRlRkhhRGJ5cFlqMXlBZ0ZtdlhXQUVWR1E3azZIOFRRWW1TSXJrT2RTY21FVEwtSjdBOU5yUjdNRS16b0pVUURaYlNQbzA2YlJmTHVVM2R0TzNhcy10S25JVmcyVFFvRFNYNGZMV0d4OTIzRXRPYU1ZQ2V0T2xmSmNnVkE?oc=5",
-      "fonte": "Hoje no Centro Sul",
-      "publicado_em": "2026-12-17T16:30:22-03:00",
+      "titulo": "PMPR inaugura base rodoviária na PR-423 em Campo Largo; concessões preveem 12 unidades - Portal Maripá ®",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYXMzN1AwNDNqaW9DdWZkdFlCbXhKY09rVDBKUUFEZS0zaTJXVXFONW51ejFwN3BBZnJmSVdwQ2FzTzQyaW4zSEE2NU5wdUd0ZUh0TjdzSUM0UUI2SlN1cUNEaDdIQmxHdnRHMFpwN2tjaHpPcXBmXzkteGRGZWJFQzVQNVVwZEJYYWFncmVjZTFwcXdCU2xTUlRTVHhIcVdjcFhSaUZySXNOV3ZTTWFzaGxxQnBBRmtkTFgtemRnQkJvaHhrQ21NUElpcw?oc=5",
+      "fonte": "Portal Maripá ®",
+      "publicado_em": "2026-12-17T15:54:51-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -349,14 +382,14 @@
       ]
     },
     {
-      "titulo": "Vídeo mostra últimos momentos de policial da PRF antes de ser atropelado e morto por motociclista na BR-277 - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQUJtVmc3Um9QRlVlT0pGQkd4OVZISlFsRlJ2VjhmUjVub25vZWRjbWw0NnYwZlh6emtRQlJuMlZPUmNwLUlRaFpMaHBrT0M1cm5zdV9TblpQYmZVYVVYdk0zdHZadWxRYTUxWHkxWWNhSnBrckJDNE9QLXk5WXRKNW1Oa0loaXZGNTB0c3ZTUWM4U1hHdGNXRXRsdUdvSWJ2ZlJ0UzRfSV_SAa4BQVVfeXFMUHdnYWNHVGhkS3RrVVl0dlc3LUhwY2Q4SnpMbTBrYTFWMWVsTHhyNnkwRHBIc2pxbV9KbmFHeGUzZl85SXlTTndVNHhXSGZnVDh3N2ZJQmVRTjYyaG94Qm13aUxoaE5VYV9vTWVfZVpNWG5NOTJpMUE2Q2tJdDZhYUp4R2hHaE4zUExITW9ITUpXOWxjQnJjUFh5eUZOelJLMWhvVkFsNHhyUHpxdk1n?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-17T16:03:00-03:00",
+      "titulo": "Campo Largo ganha posto da PMPR na PR-423 - Jornal Ponta Grossa",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUmw0YzcxUm5IS09Eazd0RWR4NmpCc1lFSFJiOTBEY09uM2NxTkFpcE8yUk82X1Z3TkhxWG1KMWZyUjBzNGYxdnNMWDZrVEpSeGNlRTBaT2g1cDRFWVZQaERJMnoyTFlKc3VYZDhXaGlSa0l1TFNyWnB0MEVNd1NNMFBZX0YwOWxFLU5NTzc2TGZTb2w1UmJySw?oc=5",
+      "fonte": "Jornal Ponta Grossa",
+      "publicado_em": "2026-12-17T15:52:31-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "BR-277"
+        "PR-423"
       ]
     },
     {
@@ -547,6 +580,17 @@
       ]
     },
     {
+      "titulo": "Dois acidentes envolvendo caminhões provocam lentidão na Fernão Dias, em Lavras e Perdões - Lavras 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQm1WdnhhVWpmY0piNm1KaUdMdThTSG1BRl9JY1JnNzdLampYQldEZ2hEeVVwdG5OQjZZTHBzUlV1LWV4Tk1Fb0kxbXpfclIyendqN1F1aEZGVkJ4QzFOdVFMWnpoMXBSZE1mTnRhZFQtZ05KVUliRzZXUFZNTFVoSFE0dzJJMFNPTmZ6b2NvSURpYlVXeXlhLVFUcU9Ja1QxRXJabUFlS2tHNmZKcjhXSFVka1FzeVA0SjNRZi03UkhhRVU?oc=5",
+      "fonte": "Lavras 24 Horas",
+      "publicado_em": "2026-12-17T12:43:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Aparecida abre licitação para dois viadutos na BR-153 que devem desafogar o trânsito na Grande Goiânia - Jornal Opção",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNX1BaaVZtaGI5QldRTE9EUkx2M1AyWVpMRGRsM2Z2aGVFSGF1eVl5QU15alJMOFRFbzZoaGxaMF9aTzBRb1J3NXUzclo5dlEzcUE3T2Y0U21keVpGNjVvYmJFRmtjdk5xemZ6ZlgyLXBsY09VeS1ZUXNBSEt1amc4bkt2WXdpUEktQ1p5Z21QYTI2NUFWV2U2eEJZOVpab215SE5LMzJxYXZDQ1o1eTlPdE1NNTVhdkllM05Hd25vMEQ2LWpnT25zLTRKaWloRURQTkZYbzY2X21WYkxJanFrUlc0NWpVTDZMWVBPZExPTQ?oc=5",
       "fonte": "Jornal Opção",
@@ -635,6 +679,17 @@
       ]
     },
     {
+      "titulo": "BR-153 no Paraná terá pedágio sem cancela; obras devem terminar até fevereiro - Brasil do Trecho",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV09VUkdoNnRyeWVZSl9hTWxrdjEyWFhGcnRZcFE5SG5CdUFNNklXU3U0em1ER21xNWNkcVkxQlc2NDJwa290eDRHdW9ERWo4RUg1TS1oV3FHSkRBc1N2QnFTVHh2U2RyRUFIRXV1R1lWemVyT1RJdnVaNFB1WVBZVDJsOGNYRklnMlE?oc=5",
+      "fonte": "Brasil do Trecho",
+      "publicado_em": "2026-12-17T12:00:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Mortos em acidente entre carreta e carro na BR-153 são identificados - G1",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZzBVcDJsVTlQQUJmbW4xMGNqY3VTZUtZbjN3Rl9UNnM2Tl9sSVB5RXJ0UEtHRHd6ZVFad0VPUi00SUc3ajJldGFZRlAtOWNLLUs4NHlScjNUdDUxM21DWVBDTThnODFEd1hBaHNjb29DeGpkUXYwT2dMSjd2dTdrY0xtUWtfMnQ3WUw2a0hlbGRUS3RKc2ZnQ0tCMlJwV1pYT0RNcUpsWlZLWDFqaGpvWEUwNnBzWjZWeHVUNnhSTFNSeTFVTkHSAdQBQVVfeXFMUDFUN0FueUx1ZkNPYnBCZjRkMWVvTkttZTVTMDN6Z1dtQkFJeG9uamlmODlQenBJTDJlOGtCdEwxOGV1OVVVcDVGbXFhcE1oWXdSZ0ZjRGZLejgxT0RRWDdjRWFXeG9ZdmVTSERtTXdnS0tqNVM2SUFEcG1VaTFOQ251dUZOVTdGOUQ5UHY2cElJSV9NRk41aEE1dm40alZlQUpBVGpORG1kYkU4MW9UcjVxdGdYdGZrSUt1bzZQOGJlUnBwdDZURlF5OGNrNkNkZEZtRkk?oc=5",
       "fonte": "G1",
@@ -652,6 +707,17 @@
       "publicado_em": "2026-12-17T11:50:27-03:00",
       "resumo": "",
       "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro e carreta deixa cinco feridos na Rodovia Fernão Dias, em Perdões - Por Dentro de Minas",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUkJyVWRaaFM3RzRBTGZFemFjSXVfTE1HRkdjQmJTc0tnTEFZTjQ3R3hwOXF6WFFHa2JzYV9jeFcwTWVOMm9hOGI0TmZBNHplSzBRWU5ySWRiX1J4V3I3VEdoNzVJZjJwUWZUQ1JUelg1UHdWbkFzbmVSb1R3b003b3QxUGpEdlpvMW9WNnFHLXFid0N6aEEwWjVzWHdIeE1TbFd0TTFicG9VRUtOWWU1OGUxVEFaSHBtaGRHZFdCN2hIWWJsVU1CNmk1cWZRX2k5ME0xZWF0U0I?oc=5",
+      "fonte": "Por Dentro de Minas",
+      "publicado_em": "2026-12-17T11:43:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-381"
       ]
@@ -701,6 +767,17 @@
       ]
     },
     {
+      "titulo": "Carro capota na BR-369, em Londrina, e dois ocupantes fogem do local - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWHhHMzlEUzJwQmY5SG9DaEFsNHllUzVCek5NaE9GYkZRYXFCUml1TWYtbmJBaWVjVGEzRFNXU1d6ZTE0VzgwaEhCX0Zyc3FIamw2YWtQU2ZIQ2Z6T0xPUHA2dkQtbnMzUzNSaHRiazRMRDVOZzg1WlVvN2UwbVdWZUloRERZcFFFelJuVlFLMFdvUVJ6eGRqTw?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-17T10:51:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "Carro de prefeitura que transportava paciente bate em caminhão na BR-381, em Coronel Fabriciano - Plox",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcmJfMUF1SGE4aTl1bl8taDR1cEZRUkhOc0FPNkxaMHE3a2dUS3BwWmxOSU9rRlcxbGNmQjJkbFBpWTRaNG1rTVAxTjdfbXktWFhRRkpiM2xhMEEzS2xMRURFX2VmRWtlU21OeVZQOVphR1dKek9ObFcyRHJBYzVHMDVCUXpnTkJFNGU4SktGSW9iSXBTeFBneVY1R2lQLTZ2VEtv?oc=5",
       "fonte": "Plox",
@@ -724,6 +801,17 @@
       ]
     },
     {
+      "titulo": "Colisão frontal entre carro e carreta deixa cinco feridos e bloqueia Fernão Dias - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk1BTnpZTC1ySzU5UE1jUy1GT2V1LUs2SEhFbnJYbnY2ZWloaHRVUlc1c0dQUWJsZ2w0RVB4VDlYandCeUpQdEtkbUtobmVReDRxRFZsc1NpWXFqc2I5cVV6WmJCcGVnS0RrUnVycUJNSkgyUGthVlBXc2w3cmtjZUM2ZEpXOXpORFVIMGgwUG9rZno5M0k5UmI4aU05LVk4cmlMckpqRERteWJ6bjVQVjkxMVnSAboBQVVfeXFMTW9kbGNOaTV0b3p2VTFOVkpwbkt5d2g2SDdUYk9OM0laX1owZ09UZFdQdWdJc25mSlpSdE85WDVNUVNCQlA3NXFGMHFCLVJlbkJHaG1HZ3pNQVctakZwdk1BNU90aHA3bENiNVh3YXZxWWItcGtMRl9aRlQxc2FIME9IMEk5ZUlEWmd1WkoxSFNGdmllMXU2WkEtRUsyVGxCeHpoTTZ0RXdORnZjUWZCbFR1eFRETXVONWt3?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-17T10:29:46-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Acidente na Anhanguera mata um e fere cinco em Cajamar - Zatum",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTNhVVVrczVfUzRxQjNCc3lsb1AzTzdQcVpZMUNLYnZhVWF1VVZUZ2g5TjNIbUJFSlRBX3B3NDNETk5YRXU1MGhNQ2JqbmlpcTFNRWctTjZDWXE0WGcxYThZSDRRc1p2ZjBCbHRXVGo4N0xpWmRaU200VVJsaWV3WUM0WDFjSS01dTRxOHFNV2RobFFiNWtrQw?oc=5",
       "fonte": "Zatum",
@@ -743,6 +831,39 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-277 tem Pare e Siga na Serra da Esperança nesta quinta e sexta-feira - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUkhDLXdVcDR2aTJoSTNiUDlaTnZ2Z05YMUt5TW55a090UUVRaFhuYjA5SXN3RWhDQlVUTVpYZEVOYnFhejJEaEZuVHBRdzRpbVBKc3pSZktSMVhrZk1qZFFsMjN4RjV5NF9QdWVjRnMwUmt2cEt0Zk9Sb012YTVHQTBSZGNTZVNUaHlZZ2dxeEU2eXhMSTdjWHJ2Y3AyV2pVcU5peFUyTUxXdw?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-17T10:00:56-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Jovens passageiras de 18 e 15 anos são abandonadas na BR-369 após carro capotar e motorista fugir com outro homem - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcVNlUlVhbHVsMHYybUg4akR2LWJ1b21jdnJib1NtbUpLazF3VDZ4a0VhbVRNUTc5UmJnd2ZYMTlSU3JVelUtZTFFNFBTWTVvQWwwMlk5eEpPRDRIY0E5Tl9EcGlMbXVxbEc0QkNfNThKaHNMd2x0cHdnUFpsYVgwS1FKWnhWNzZaV1lpY3Nn0gGTAUFVX3lxTE8yNGJFcS1rOXYyZmVTcW9zbzc5eEpkYkZCZ244dVhlWm9maWFIVV84SkJvLWsyQ2M3Y245b09CLTl6Ry1BYjZfRC1kNjZIMS1oR0M5Qk9aTzd0ZFFXa0dGUzJfYWV5bVFtQ1BablU4Rm9lOWxvbWljMEZxOXYwOVNyWWRvSk5oVDFIQTJUUXhfYjd5OA?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-17T09:52:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carreta e carro interdita Fernão Dias, em Perdões (MG) - G1",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVd3eGNuems5TTdtNFlnUnJtMmF3Q3hBLXdBRDFPZVJ5VmlZNUxIX1Z3aVJYRlFSbVYza3ZUTzFuaE9xZHpJSmVmNkxOaVkyMHdEUXM5RllWRHVoQ2xNd1JzLTNtUDZlVFR5VEdpNEFUTXJac1k0OG5NMktYTm11QzBkY1NBMU9faDZ2SUg1SGlkZTlyRzlJR043MFAzUV9Kd3RvLVJGSktpVjBGaEh5d2RLeXZGVW8xU2NMbS1oZzZ2Z9IB0AFBVV95cUxOOE9VT1hpclg1bTJFUERpanJDMURGRzMyUTJfUFNPZW9DNkN4WmpsTnJ4SmR2UEYzVDBXZTQ0MG9yS29zdkNJczNzS1lYOTlsRFNtTVB3djJWUE9iMkttV0RmdS1rYXVCNENnNEE4Tk95QmZOV2hpSVR4dWJjcnFnSkZfZzRFQ2hqMmFhTTdIeGhya2VyQmc1VWdfdHh3d2hLQ2VKekI1cmNuRmFpX2RNdkd2azlCTUVqNVM0N1ZGZ1BKRnlJM0IxLU5IRURVcmJG?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-17T09:42:38-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -809,29 +930,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "PMPR inaugura nova base rodoviária na PR-423; concessões preveem 12 unidades - POLÍCIA MILITAR DO PARANÁ",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRV9HUEs5bV90X19NRjhfR1JMd1hYSy1idnNHS3NpWGhnR3FySDVfVTJlamdRRm5fbWY4TlVEeFBzaU1ySzVuN2FBbGtha3BTekQ3Tnoyb0s3WkpycFB6eDkwZ0JMSm1kM1N4WlVkS3NjQ2p4NHhwWFJvdTNuTHNrcWxaNnlRZlh6YTE2NHhvRl9nU3BvSnhPeFNJdG9oUzkzenR1bTJGMENXVVNSZFdn?oc=5",
-      "fonte": "POLÍCIA MILITAR DO PARANÁ",
-      "publicado_em": "2026-12-17T09:04:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-423"
-      ]
-    },
-    {
-      "titulo": "Bloqueios na BR-487 e meia pista na BR-476 mudam o trânsito no Paraná nesta quinta (17) - Tribuna do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnY4al9EZjBCWkRfc0hmbjlac2xIamJNanhNRmVYRk5ld2RRRzRzaFZLck9ULURjMEhNSzlBWlFVcjJwUVdnczdrNVV4TXB1UWVSZXg3NVhjMjNHanEtTzlQcDRVT003SXJCcnNtZnlCZ2xRMldQazFVVFRVeXRUeURUMlFCN1g1aTF3bU5YOU9nR0VuYTFIdzRoX0dnVkVJLTVROWEwbGlteEhUQXhuWjlmZ3poUdIBuwFBVV95cUxOM2hVRWtrYmhYUk1JV0dtbEhpZTBJXzhjY3V1RGpKN29lYU8ydlhwVGxXcVlEMi00WXg2aHF3SU11djBsUlFFck1ic0JCaFJGRUJ5V1MtRDVnaG1iMGpGWmN1b0lJVk82U1d1Q2JnWEEzaDU3Mi1VS0FUWXkwLTdVeXhyVnFaZGt3aDlDcVhYT3gxZ3gyRUliZGlIMUdXY2FkWHp6empPdzRJdDdBaHd5MXFrNlVkRVBzWTBN?oc=5",
-      "fonte": "Tribuna do Paraná",
-      "publicado_em": "2026-12-17T09:04:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-487",
-        "BR-476"
       ]
     }
   ]
