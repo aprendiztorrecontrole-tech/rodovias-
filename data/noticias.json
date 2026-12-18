@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-18T11:06:38.134355-03:00",
+  "atualizado_em": "2026-12-18T11:19:18.272464-03:00",
   "estatisticas": {
     "critico": 25,
-    "alto": 26,
-    "medio": 2,
-    "baixo": 26
+    "alto": 25,
+    "medio": 1,
+    "baixo": 30
   },
   "itens": [
+    {
+      "titulo": "VÍDEO: Segurança presta apoio a dois jovens após acidente na Rodovia Anhanguera, em Pirassununga - Pirassununguense",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTJSQklnUExMM1Q4aHJEbF9WOFRseUVTUTMtaHVpS3FpV1cwcXVlMlZXbk1CT05mS3NreGVOYzVzZkU2MWc5YUdfOW5WYldtOHFQaTl6VHg5LVZrOXA2X0pLUFpSMHpyTUlCZ1dLV1hVSG5SQjg5dVV1SFcwUkcwd3JLV3hfdUV2cXI5V0FOcVFHZjZxblVsUDJEdUtNRXBSQUlpc1Zfd2l6MC0zdFYzcGEtdG5WSnBuRzFCcm94S2dmRWhpYUE?oc=5",
+      "fonte": "Pirassununguense",
+      "publicado_em": "2026-12-18T11:04:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-330"
+      ]
+    },
     {
       "titulo": "Acidentes com caminhões deixam feridos graves e interditam a BR-376 em Tijucas do Sul nesta sexta-feira (18) - União Metropolitana Curitiba",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTjZfSDdqOHlDOVNYTldzdlFkWFY3TlR2QVFHNTlOVHpkU0N0YW9vV3ZCWHloaGZXZmFma0NmUEEzMW5xeFhxZ2tqMzh4Uzg1d0tGbG5KcktQM01nS1BZT2g2NUl4a2pwd0Jnakd5SUtJLW91Q2lVUlIxZk85OHNpZklvTzhhS0QwMG0xcEJsRzgxZWtQajEtVUJTRFFXMGFIN3BCQzRBUF9OQm5ic1JIR1MxZDFUYTB6Y3h5ZlVmQnJORXAwWVNLeXBTbHBLVmk4Rkl3dmlGZC0?oc=5",
@@ -14,6 +25,28 @@
       "publicado_em": "2026-12-18T11:02:00-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Motorista é encaminhado à delegacia após saída de pista na PR-151 - Mídia Sudoeste",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVkl4czVzYTd3Y1UtcnAyNmlIMGpNVzR5azBmbDZPOXlPckFDenFxSVYwZnRHaHowTExPYnk5N0w4Tm54bTdJT1JoOWFIQnlKUWRnd25IbS1ndFpoWTRlMlhMc1JuYjNNVWhiTXRIdkRQS1IzNUk2WTQ5REpuTEZXeklOMnFKS0pEU2VjS1h2QUJ6cElSSFo3UDZCRDJwaW5sUzFvQ1R3RQ?oc=5",
+      "fonte": "Mídia Sudoeste",
+      "publicado_em": "2026-12-18T10:54:58-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Três acidentes graves complicam o trânsito no sentido Santa Catarina da BR-376 nesta sexta-feira (18) - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTjZoZzR5YUJha2ctOVN0SDYwNzZtV1BfdXVtRGhuVVF2cklKZHZDUFlhTkdCMFFDcWVhOFZ1NDM3RVBDTnJ0OWRHZnFrc2pFbXNSZ0RYOFJZc2dtR3otV0pzRTdjbmdKQzQyMENJSHJpU1BpRHRxQl9UOGdLMXR6VGRlZ3VlZ3ZmbHhyTGlMMmdyNU43SUV6amktRnRqZ2FWejVxbEpTRHRJdmZBdFFvaUk3TjJONUpKcXBjS3lzOExRdzlyUC1lOS1SaThxZlVfSnc?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-18T10:46:31-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-376"
       ]
@@ -74,6 +107,28 @@
       ]
     },
     {
+      "titulo": "PRF apreende quase meia tonelada de cocaína na BR-153 - G1",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX1VnSkNDbDEtODQ3d25sMTAwQmFPWWluU2hKZVlseHFEcEluRENfbFpmdm1NdG9aZEhOUG5XNlhOQTBydVZLMnF3aWhSR2xCMDFqR0JOSzJRT09RMW1ndTFlSU03RlppUzA4YXRyZTZpSGpFSzFiUEtodi1uYnUyc29rR05idmxnSzFmOWhXV0IwR3RWT2FxVGhOa0xfQm15bl9OQXZzNWo3Q2xUbDlVaDFnTE9ncmpPVHZuSkdfd9IBzgFBVV95cUxOMlVVWS1vam1WS2c2aFMweF9BWVNjZTlrM0dTdGRDYmNCWGVQa3JQcmdKMk01TXlDbnpndjRUWUp2LVp5LXhvWkt6a1VaeWEtcWNFM0NDSFZqbUNpa0NwVmFVaktZT1RWbXN4OEcwY1Izcjg2NWp4WVhzYXlydHVGSk1XVnYyMVFva3otOWRZeWVZR3pkSkFMRE52NkNlT3ZJYUM1Yjd3YVNIUUZqMTNIZFEtUnBpaEtnQWtBMmRDZWE3UE4xUFgtdW0wRUc3Zw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-18T10:13:43-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Jovem de 26 anos morre após grave acidente entre carro e ônibus na BR-369 - Portal 24 horas",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORS0teUhWc3N6MGtNaDBxT2hkMGkxWVFsNzdVcjZCR2Vpa3VPRkdYWHNBNFE4Y0psQkVDbEZLa19HeVd1YnJmMUVqTldDSk5aT3B3X2EwbXo1dVk3SmdTSE1BTWZYR3ZmN0FPMS1TeUE2ajRUT3kwc0txRU1tdFNYZjZ4UjV3WDd1NDdGOE8zaTdFdEwyaVE2cm4ycHNUR2o4Q0JmTEszYTBkSlJKLVh1RjRKclE0T3dxMW43bXNnR3pidFR1UDRnaWZWb1gyUlM5ZHA0YQ?oc=5",
+      "fonte": "Portal 24 horas",
+      "publicado_em": "2026-12-18T10:09:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "BR-376 tem três acidentes na mesma manhã e uma pessoa morre após as batidas entre o PR e SC - NSC Total",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkQydUZzLXZoYWNjWTUzck1qNTBYbGNmc1k3djdfYlNvb1RKRF8ySzZlZGYwLTg3ZHNtdkVjSDFRcnJjS0lRM0ROZEtVWTVhNFQ4RlFwZi0tTG9rWDdUMEc1ZFVfRVYzX0wxdmxNR2txX2I1Qmp1d0Q3NVJJLWxMVGhTOUZjUS03NEpOMkFyNFhsNk1qTUtFTGRLeW04TVY4SnZKSktUVkdVaGVLQnpucElhM29Xd3FsRzVRUzFQRzJPWFRPOGd3?oc=5",
       "fonte": "NSC Total",
@@ -99,7 +154,7 @@
       "titulo": "Engavetamento entre 4 caminhões deixa motorista preso às ferragens na BR-116, em SC - TVBV ONLINE",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVVJhVmhRVThQWWVjMXQ1WFl4dFNQZWN1RjNPZWYxbjNDYnBvQ1kyY3U2VS1uc2x0VGFIV2N2aUZibUpkaXBaaTNfTkNIdERRb0EtMGlmTUxTZkwxQTk4alFQeG9KM1doSEFySWxDaDJhdjVlejk5Z01VUDYyNE4wd3YwTWlfLWd4NURWMkt3T3JuUDVXTWstRmE2R2NVbzVnOV9JWm13bS0wUGc?oc=5",
       "fonte": "TVBV ONLINE",
-      "publicado_em": "2026-12-18T09:46:40-03:00",
+      "publicado_em": "2026-12-18T09:48:59-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -195,12 +250,12 @@
       ]
     },
     {
-      "titulo": "Três acidentes graves complicam o trânsito no sentido Santa Catarina da BR-376 nesta sexta-feira (18) - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTjZoZzR5YUJha2ctOVN0SDYwNzZtV1BfdXVtRGhuVVF2cklKZHZDUFlhTkdCMFFDcWVhOFZ1NDM3RVBDTnJ0OWRHZnFrc2pFbXNSZ0RYOFJZc2dtR3otV0pzRTdjbmdKQzQyMENJSHJpU1BpRHRxQl9UOGdLMXR6VGRlZ3VlZ3ZmbHhyTGlMMmdyNU43SUV6amktRnRqZ2FWejVxbEpTRHRJdmZBdFFvaUk3TjJONUpKcXBjS3lzOExRdzlyUC1lOS1SaThxZlVfSnc?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-12-18T08:38:16-03:00",
+      "titulo": "Idoso de 80 anos é atropelado por caminhão na BR-376 e vai parar na UTI - Diário dos Campos",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOalBNZGF6akw1bHhTRUpOcWJSd2hYaDJQeU95aE52ZDZlLVlHeVJ2VHdiZWVIcnE4UldodGRDQ0VUZWtLY3dYeExmZDRtZ0Y2QVdCU09tRUJfdkZQalItampaTkRYbHljSWtuNUdFNzJuSm8yaFExQlVTSF9TSlk5aEFhcFdHa1ZjVVhNWTRyOXpkMnJ0N0tyQWROa3dlLURscl92aG1QbWxHbm_SAbABQVVfeXFMT1l1cFJXWVNFSWFiZjVWRXptVlJfSHp3aWhBTURScEQyNVVsdGVaejdFNk14QmpUdGx5T19LcjBrM01QeWgwUUh0NUU2M0I5cmpyejJ0cEY4Yk1rVHJJS25LdWxQWlU2WjhoVk1Vd05YTGxmQ0ZsUnE1TXlXSlZUdzNZNFZnbDZxSGJvUzRiZVBsUDJHUHlRb1M1Y0QzbmZHYnNIV1FnaDZKRVRGUVB5MGc?oc=5",
+      "fonte": "Diário dos Campos",
+      "publicado_em": "2026-12-18T08:44:00-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "baixo",
       "eixos": [
         "BR-376"
       ]
@@ -316,17 +371,6 @@
       ]
     },
     {
-      "titulo": "Ônibus que transportava atletas atinge cavalo e provoca acidente na BR-369, em Cascavel - Portal 24 horas",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQem9WUWNUOFcxQ0xOZnN5QWo1T1l3ZFJiNnVmYTktZ2RuOWJZY1lWY21UbGw4aUZUZUxkMnk1RGNOMFBQNjJqbVAwZHBhMVBfR2JNQ1dqb1ZXSEcxcVF1ZXZHTmpxWmJWYndHTmN6aW44bTJwUmlJRWRNNVlJdnZGbGpDaEZnWUxQSUwtRlQ0R2ExM25OQkx0cXdEdTNHOXBfSnc1Y3lzdU9Gd2hGUTlvVmZ4X1Y2WlF2ekRWVUVlcC1lMGFIX0NodnBiVkY0TFJ0b0QwV0ExT0hLdw?oc=5",
-      "fonte": "Portal 24 horas",
-      "publicado_em": "2026-12-18T07:08:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "Motorista é flagrado embriagado após sair da pista na PR-151 em Castro - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVFOODRWQUJnaXlCOFQ4WjBCUXVwU1poUURVLWtZOFBLYTA5VHA0MEwwMDd5dHhRZllseFdqdmx0enI0ZjktZk9hYk9Ub0Y3ZEZsR3VqbDZtQUJxVXU0RDRfUjZSZGcwVHE4M1NYTTRCbElHR3ppOVg5Y3BoOTNyeWZLbnY0bHloeUVXeHA2aURDaTZvX0ZNc0dGU2Q?oc=5",
       "fonte": "BNT - Boca no Trombone",
@@ -394,7 +438,7 @@
     },
     {
       "titulo": "Acidente entre caminhões deixa motorista preso às ferragens e interdita BR-376 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zU3d0aXRqVGdseFJlR2dDWmdHVllrNlJkc0gxUTh4N3RLNzZ6YU5WZWtKX2QzRFNTN3lRakFwcVFnRVJBaDd1M3dYdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNzF5eDBaMEZDUnB1MWhGUVVkbnB3cnJsUEdDcXYyWkFRaWZ0WHNFZHpWdU51aDhGWGQ2bnAwNlRjLVo1d0IwdERGejJvdGo0aE1rakxKOHdHT2FMWUx6djlMenpZVThYNV9aMzEyZUhHa2kwTWExazJlTmphM3BEeVR1ZDdoYy1la0UtdmNVcVJETDFkQW1Zb1dmbndTV3Q3bFlkSktOUUZnRTQ1LUVJdmF3Zw?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-18T05:39:12-03:00",
       "resumo": "",
@@ -416,7 +460,7 @@
     },
     {
       "titulo": "\"Graças a Deus não aconteceu nada comigo\", diz motorista após acidente na BR-369 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41dTJaYjYxeURyREQyUDFPOFpPcTl3aXZqcENwLTJ1Ti0tNlVJN1NZU0pIYUlSZmJGdzB3SlBaeXQ0alRTTVZKcHRUVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzBDQjlQbkFVRjdFeVJBZXF3MEJVZzE2OHFNaU9RSll5cDFFcTREUFF4cjAzcWxaUnptZEUtcXJhVFBqcDQzRy1lWmJaWHRNZlJwaTlfWHVuUFoxblhJRk5hSnVRM0xjUlEtb2p2a3ljbkdwZTNsUzJiSkFObk5lQ05VODZDeDFfb1BOaDBIRU1SYlVjcGliaDBpY2dKeW1SRGJ3MTRUQVhOdWNCVFlVSnVR?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-18T04:25:36-03:00",
       "resumo": "",
@@ -580,28 +624,6 @@
       ]
     },
     {
-      "titulo": "Motociclista morre após colidir contra traseira de caminhão na Rodovia Anhanguera, em Americana - Notícia FM",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXhCV2dRVUhlaDF3MlRUN3BDbjlNWXNQbEc0enpEMXJmRThtb3cwVHo4VkV4WlZsOWxqSWxFZmM3eXM1VHVQenRRTWRac0NwbzcySU5hRjNxLWRuLUVQWXh3TXV1YXpqMDVVSnFTVVhGakFqVHdwbTlseTU1UEh5c3hQV2dXMWdpVjdsMkkyVXBlelR4WFliT1JlVFgyZ3NQeE8yWnllaG1JdUVkZ1BmcDEyXzg4RnVZX2pDNzNaZllaQQ?oc=5",
-      "fonte": "Notícia FM",
-      "publicado_em": "2026-12-17T15:32:43-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Inspetor da PRF reencontra funcionária da Lojas Cem que ajudou a salvar em grave acidente na BR-153 - Gazeta do Interior",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLThLcFowMHlMZnBkTG9FM1k0QUl0WHBjZ0FsNW9kTkQ2U0d3Y0U3QnRQR21QNHMzSTZ0dnU3b19PMTBhd0lQdlh1c29BS1lCNEtlRjFKSTd6ZUthbGNPbHNaOXVtV3Q5b0k3R2NiTGpFZmRKbXlJZVl2SGx3N0RRTzZFdkhFMlRGa1hKZHF4LWpmeUZiejVPYkQ4cGJpOU1vNEIxeWNGNXVKMURIenRidUhRUTdXb1lUQmVoamNabEViRXFrSkJsNHVuRU1nNzE0dDBr?oc=5",
-      "fonte": "Gazeta do Interior",
-      "publicado_em": "2026-12-17T15:30:58-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Acidente com carreta interdita totalmente a BR-277 em Balsa Nova, no sentido Guarapuava - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMHNHWjk1UXpHcG82LXlGRWxTX2x3ZjZMMkhoQ2lkWERpWHpMazBZOWlEdUtwS1lsaW5QRTJaWHlhcURjOHdzMXZpUjRKUldPMmUtdURTTkQybGg3MWp3YzN2eXB6M1Q3eDc2QzhSNHZSOWRkMFliWS13SUZsR2dOTUI4di1Od01NY1A1d2xTRnlERkdOMWhEbndpUkNhX2lqWDZHZklXLUp5Y0hsMTVJYXJuR0Z6MkRoT0lLLVJUTlg?oc=5",
       "fonte": "CBN Curitiba",
@@ -718,6 +740,17 @@
       "publicado_em": "2026-12-17T13:09:58-03:00",
       "resumo": "",
       "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Carreta carregada de milho tomba e interdita totalmente a BR-277 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVzlIUDJiX1V6alZoc0xFemhncDJwTkJVLVQyQ0NRVTlISXJiRXdBcUZKaXFZbGt1Wk5POENFemZyRm9tV0lyQnBuRDl5RXdnSVBLZG14ZkhWRGEwTmhJRmlKVDBrRGpFelozOUtDMjFKRExrQmlSVEtsdTJuTVFKVmJranlobHZPYy13Tm96RVdCSUc4TWNXcFV0UV93Rm9DQzhOM1Q1OVhNeS1FOHM5TkxKMy16SlpHU1hBRDNTeXh1eWc4ZWgtcGo2Q0pNckdwOV93TTVR0gHkAUFVX3lxTE1iMVlERlpmcF9yOXctSllKbnp0ckZfY2U0Z1lHdHpJdEdZb05yVl9lamYwQ1lwZnhZczk1c1RSWE1UMWhGS3c0VW5qUXlVcUZMeTVNV2FieklKazg4SjFodUNYOHpTeEpDSVQyN0lUUlN3RDlVLUx2RkRZRks4N0EzemtQYnhLNFJZU1pXMDEtaG96SXRqWUdRdzM2NlhPRGFlcUIwLUtEUDk1QXktRThNN3RjejdscTJrZHRGSTNJU2FFbmNTejJfVkhiM0w5Q3V5b0ZaSGg3cFZKLUJrZjRHeGNCbg?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-17T13:06:37-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-277"
       ]
@@ -861,17 +894,6 @@
       "publicado_em": "2026-12-17T11:19:19-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Carreta carregada com milho tomba e provoca congestionamento na BR-277 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zTnM3V2o5d2xPVjc5MERPb2Jxa1lfQUFreWJ1N1VXdnBqX0VZWS1RTVdQdGtCN3I5T0N4R0tEUzFXRlh1YURuYnBrMA?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-17T11:10:26-03:00",
-      "resumo": "",
-      "severidade": "medio",
       "eixos": [
         "BR-277"
       ]
