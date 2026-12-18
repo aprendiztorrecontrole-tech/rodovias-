@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T20:00:56.481180-03:00",
+  "atualizado_em": "2026-12-18T20:09:07.117522-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -254,6 +254,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Paulínia",
+      "uf": "SP",
+      "temp": 22.6,
+      "sensacao": 26.6,
+      "umidade": 96,
+      "chuva_mm": 0.0,
+      "vento_kmh": 6.5,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 28.7,
+      "min": 20.1,
+      "prob_chuva": 90,
+      "chuva_prevista_mm": 4.1,
+      "vento_max": 11.7,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Conchal",
       "uf": "SP",
       "temp": 22.2,
@@ -324,24 +342,6 @@
       "chuva_prevista_mm": 5.1,
       "vento_max": 11.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Candiota",
-      "uf": "RS",
-      "temp": 24.1,
-      "sensacao": 26.2,
-      "umidade": 81,
-      "chuva_mm": 0.03,
-      "vento_kmh": 14.9,
-      "codigo": 51,
-      "condicao": "Chuvisco fraco",
-      "icone": "🌦️",
-      "max": 33.0,
-      "min": 20.7,
-      "prob_chuva": 67,
-      "chuva_prevista_mm": 2.7,
-      "vento_max": 16.3,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Esteio",
