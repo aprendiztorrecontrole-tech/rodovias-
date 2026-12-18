@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-18T18:19:16.924468-03:00",
+  "atualizado_em": "2026-12-18T18:27:11.645089-03:00",
   "estatisticas": {
-    "critico": 30,
+    "critico": 31,
     "alto": 23,
     "medio": 1,
-    "baixo": 25
+    "baixo": 24
   },
   "itens": [
     {
@@ -592,7 +592,7 @@
     },
     {
       "titulo": "Colisão frontal entre duas caminhonetes deixa homem ferido na BR-369, em Cascavel - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU5Mc1NLUjg4aGlDNHpFTDI5QXYzTVBpT085bHNWV0xEakh2NHVPUllURHBZNEU2aFI5Z3NXR0ZjWHJoUzFhYzN1MWpmTFdNdF92blFOR3lzZkJRUS1SR1hnWE1vUTZKdE9JT3ExaFJjeHFGaW5oQ0lrU0N0NzdXUW1qTkFQLXR6RHlVUUdjTEJMb2FsU01RUkI0MkxUSTdtV2dSVk54bktrX0pTR2M1ZXNGanFyNVp4Ym44?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaExhd3EwUDh1RGRRWWl5MzNteHBTNXlOWWFDckxPZEhKc3FjSm02ZERyY1paMWlDaU9BeFV3YVA3T1pSVFdUYXhLcGRMVmFUUzNEX2NkOFIzS0o2LWZEcm9VYzNMNGpTVHFwTGtoS1BVRkMwb1gwRm4zVmFodDM5c0hZalNmNFg2d0tRZDFEWDBhVUhMdDZQd1JCc0hsYWwwazVmcHJVTmt6VE1FOHZ4SmdERnVLZmtLZ2hSUVNDSkRlRGNqc0w1b1lBamw?oc=5",
       "fonte": "RRMAIS",
       "publicado_em": "2026-12-18T08:49:00-03:00",
       "resumo": "",
@@ -643,6 +643,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "BR-381 tem queda de 13% nas mortes - Jornal A Notícia",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR2FtSmlpUUNGVGFjcHlWWG5BaldaRTk4WkthRHhieF9hTk1CSE5lRHF0QkVGWVBxOE91UDNzSDExaHQtQ3M1YWp0bk85MGJrUmNORC1lU3k5V04xOVRRSmFvT0RiUHVOY3JhYy1GNy1iRUdvbW5KMmpMSTNDSWxUTVhxZGVLVnpTTXc?oc=5",
+      "fonte": "Jornal A Notícia",
+      "publicado_em": "2026-12-18T08:34:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -715,17 +726,6 @@
       "titulo": "Motorista é flagrado embriagado após sair da pista na PR-151 em Castro - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVFOODRWQUJnaXlCOFQ4WjBCUXVwU1poUURVLWtZOFBLYTA5VHA0MEwwMDd5dHhRZllseFdqdmx0enI0ZjktZk9hYk9Ub0Y3ZEZsR3VqbDZtQUJxVXU0RDRfUjZSZGcwVHE4M1NYTTRCbElHR3ppOVg5Y3BoOTNyeWZLbnY0bHloeUVXeHA2aURDaTZvX0ZNc0dGU2Q?oc=5",
       "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-18T07:07:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Driver is caught drunk after leaving the road on PR-151 in Castro - bntonline.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2l5cDgtN0todDR5Y09ZNF9TMWdVa0xsbHkzV256VUd1WVpGbkhNZFRKLUwxZlRBcm1LXzgteV9QU1RGV29XOElTZURmVXBUb3J0Y3FwVkp2aUFqVWZYZDZVd29QaXdhdmdxSzRrWFhJa0c0NHVuOEJuRGlxSXVnTEp6WURuVWhjb2dvcE1jbjA5UmpEbUhmTldZOEFwTnBQY1dZ?oc=5",
-      "fonte": "bntonline.com.br",
       "publicado_em": "2026-12-18T07:07:00-03:00",
       "resumo": "",
       "severidade": "baixo",
