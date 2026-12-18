@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T05:02:31.014348-03:00",
+  "atualizado_em": "2026-12-18T05:08:53.520348-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -254,24 +254,6 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Paulínia",
-      "uf": "SP",
-      "temp": 20.1,
-      "sensacao": 23.2,
-      "umidade": 98,
-      "chuva_mm": 0.0,
-      "vento_kmh": 4.0,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 29.1,
-      "min": 20.1,
-      "prob_chuva": 92,
-      "chuva_prevista_mm": 8.0,
-      "vento_max": 17.6,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Conchal",
       "uf": "SP",
       "temp": 20.3,
@@ -305,6 +287,24 @@
       "prob_chuva": 88,
       "chuva_prevista_mm": 3.0,
       "vento_max": 8.4,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Jacareí",
+      "uf": "SP",
+      "temp": 18.8,
+      "sensacao": 21.5,
+      "umidade": 98,
+      "chuva_mm": 0.0,
+      "vento_kmh": 3.3,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 29.2,
+      "min": 18.8,
+      "prob_chuva": 95,
+      "chuva_prevista_mm": 5.9,
+      "vento_max": 11.5,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
