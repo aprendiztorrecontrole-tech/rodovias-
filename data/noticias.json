@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-18T09:56:18.411607-03:00",
+  "atualizado_em": "2026-12-18T10:16:00.154896-03:00",
   "estatisticas": {
-    "critico": 18,
-    "alto": 25,
+    "critico": 20,
+    "alto": 24,
     "medio": 3,
-    "baixo": 32
+    "baixo": 31
   },
   "itens": [
+    {
+      "titulo": "BR-376 tem três acidentes na mesma manhã e uma pessoa morre após as batidas entre o PR e SC - NSC Total",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkQydUZzLXZoYWNjWTUzck1qNTBYbGNmc1k3djdfYlNvb1RKRF8ySzZlZGYwLTg3ZHNtdkVjSDFRcnJjS0lRM0ROZEtVWTVhNFQ4RlFwZi0tTG9rWDdUMEc1ZFVfRVYzX0wxdmxNR2txX2I1Qmp1d0Q3NVJJLWxMVGhTOUZjUS03NEpOMkFyNFhsNk1qTUtFTGRLeW04TVY4SnZKSktUVkdVaGVLQnpucElhM29Xd3FsRzVRUzFQRzJPWFRPOGd3?oc=5",
+      "fonte": "NSC Total",
+      "publicado_em": "2026-12-18T10:07:36-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Carga especial se desloca na BR-277, em Morretes, e causa lentidão - Litorânea",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaHg3SU8zQTBHQk93c1gxek1ROERmM211S1d4cmw5cUNwT2lsUTVIOEJkU1VtMWktdXlKbUtCQWx2U3gwR0xjdUxsSVIwcWpMV2NqMHlQOUd3RkN3VXFoNkRiR1l6ZmVoMlE5SnFhMUtHMzg5ZWJSZ2tteGZNNjNJVVd5aWZxbm90ei03dzR3Zw?oc=5",
+      "fonte": "Litorânea",
+      "publicado_em": "2026-12-18T10:06:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Engavetamento entre 4 caminhões deixa motorista preso às ferragens na BR-116, em SC - TVBV ONLINE",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVVJhVmhRVThQWWVjMXQ1WFl4dFNQZWN1RjNPZWYxbjNDYnBvQ1kyY3U2VS1uc2x0VGFIV2N2aUZibUpkaXBaaTNfTkNIdERRb0EtMGlmTUxTZkwxQTk4alFQeG9KM1doSEFySWxDaDJhdjVlejk5Z01VUDYyNE4wd3YwTWlfLWd4NURWMkt3T3JuUDVXTWstRmE2R2NVbzVnOV9JWm13bS0wUGc?oc=5",
@@ -27,6 +49,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Sequência de acidentes na BR-376: um motorista morre em Guaratuba e dois ficam gravemente feridos em Tijucas do Sul nesta sexta (18) - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFIwZ01mTkN3ZGZTYXRKMWlKZUZRS3JjY2Z3aWl3ZXJFYTNQRXZuSXNNa1ZaY3doWGEyLTZoaUplc3VCOThiSUlsWFFncFhtRkJDZUtMQVRvdDRRNGZYMHU2eDFGR3ZfTjBzTkNpMFAyN0NOZjFtazRjRnpFQ25rS1BNS3pxdXNzeGc?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-18T09:30:38-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -162,17 +195,6 @@
       ]
     },
     {
-      "titulo": "Pedestre é socorrido de helicóptero após atropelamento na BR-376 em Imbaú - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWnoxemk2ZnZOM1l5YnF1WVhhVGlWeXJTc1gza2o5RUFsSnNicXA4N2NYcHpKbXBKWGMxbC1sNEl6NDA0YmFvX3gzYmJ0SjhtdS1CWFdiTGwwa0RaZ200RGhReWRhd0MzcXNteWVMdGJnR3Fyc2NLNGZFV2UzY0hpMm5DcnhXU05zZUpucXh0cFJNbk1wN2VSWmtKUmJ3UUw3RlZjNGVjZGlfNy1NaUs0UDRfa9IBuwFBVV95cUxQNnJRMzkxbXRPeTZGRlBTNnhRY1JIbDdvTGRiLUxqcURmNnJYRTJHMjJHZlJCRENtLVVNZ0ZGbUItd3RRNHplVXNIVF9KREdYRk41TjNsd1p2YkRkSVMxSU5DYnNzbnlvbUdrczhmeVlWZ2pRSVczbGl6VzRNdTJNV09rcDE4TEFzYlQxb2U3eko2eWVoUlg4ckw4UmVqRXpEUUE1cVhUQVB2NlBHcV9PdDNMQlNSVExMVG80?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-18T07:31:28-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Motorista fica preso na cabine após engavetamento de quatro caminhões na BR-116 - CLICSC",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT251OGt1QlJqazhiZ09ua2VMMmJrWTNLX1VmWWs3ckxibGJRcmgtNWp3a2FnZVdzZmJfVnNqZkZxOXZmUkxmS0VmZDdrZVFGeHFJUDhUYTZpcThFb2VhenlVVTEzV0c3WURhRURyS0RtWUNCQUM1QVU2MWpDb2NvT20yanZCUkdJN2o4RWZidzVrdnM?oc=5",
       "fonte": "CLICSC",
@@ -239,7 +261,7 @@
       ]
     },
     {
-      "titulo": "Tragédia na BR-376: motorista morre após carro bater na traseira de caminhão; novo acidente complica rodovia - Banda B",
+      "titulo": "Tragédia na BR-376: motorista morre após carro bater na traseira de caminhão; novos acidentes complicam rodovia - Banda B",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTnF4WjNSMVJDanI0YjB1a2xSdVV0dzJiVlJzdkhQS0FRbGlZcE4zUERPNkV3SG1jdGhmREk0XzgzcW11cHJGLW5JclU0elFuNERzWmZRem40cW9IdEE5aUxvN3Y0QllackM4aXJEOThoTEtXdmFtenAwZEl5Y2RKTWx0QUtlYVMzbGVjQjZISFZjaVRFdGZ1MW1FWkVZOFFvTEZPY2g5a3FqQVk1TzMzd05Ybm5BVm9uWTAwbmhUWWQ1WGRWbFdsZksxc2xpR3dsSmt5dFpEZk5Kd9IB3wFBVV95cUxQTWhqQ2lMT1hhUHRraHNOVU5QbVFvTnJLVTc4QWZVNlRBd2VoaGVkc1pYRmZpTXVXb0I1QnJGTmtzbDVMbmJhaFRJc180b1pnSEpvUnhsMmZtdXJsam0tSHRDbEJKc3dYcWFLNzNHcTVFTzJzRTZuU3IybzB4dkcxSU5jQzRQWFFGWHBvTzdEalJkMGx5Q1I1VmVTaGpJQ3hJRW1jQzZMV0M5cEFHZ3NEUkVfOEl5ZElHRUI0R1QtVEV0aTRab0h6LWE2Ml9MbG5naTh0TmRfRUVhRXFyZlJn?oc=5",
       "fonte": "Banda B",
       "publicado_em": "2026-12-18T06:19:00-03:00",
@@ -811,17 +833,6 @@
       ]
     },
     {
-      "titulo": "Carro de prefeitura que transportava paciente bate em caminhão na BR-381, em Coronel Fabriciano - Plox",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcmJfMUF1SGE4aTl1bl8taDR1cEZRUkhOc0FPNkxaMHE3a2dUS3BwWmxOSU9rRlcxbGNmQjJkbFBpWTRaNG1rTVAxTjdfbXktWFhRRkpiM2xhMEEzS2xMRURFX2VmRWtlU21OeVZQOVphR1dKek9ObFcyRHJBYzVHMDVCUXpnTkJFNGU4SktGSW9iSXBTeFBneVY1R2lQLTZ2VEtv?oc=5",
-      "fonte": "Plox",
-      "publicado_em": "2026-12-17T10:43:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "​Obras da EPR Litoral Pioneiro provocam Pare e Siga na BR-153 e na BR-369 nesta quinta - Portal da Cidade - Jacarezinho / PR",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOXR6QkJMRDZ3SkYzekJqMWZnTE1VZmdlUWR1ei0zcGlfSFRSV19YejNjN1ZqdHFWNHhUUnk3dk1LUkVhMjRELWtabTdpRjlmeC1DVHNaVGdXU0ZMZTJsVEY1OVd0QzQ3dFg3b0xDQ3JDX3RUOUh5TVRkdHl5bWt1ZHVFWVZ3Y1dfejhUVFlyS09QakNnNWVkWnF1SnBXZ0hLamt0UlN2RlY4X3NpYUJraFp5eXN1NWpmLWtKRWZhLWF2eVhTbHlBclpfWFRCVlJOTEVocm1oSTVWbW80bGc?oc=5",
       "fonte": "Portal da Cidade - Jacarezinho / PR",
@@ -853,17 +864,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Acidente com caminhão-tanque e van mantém BR-116 totalmente interditada em Teófilo Otoni nesta quinta-feira (17) - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbDBIdHhyUF9sQWpmSEVINWF6SzlkejRhNHVpRldvS0hXMlRTVnF6QWZHaHF1YWVTSFlYZlpqUkNkbTlFbklzTWZYUEdJNTN3d1hvY3dFWVFZYk5Fc0NWa0JJN0hEVHFtdWtwTTFQaGtPNjFETWIyUi0za1FnZFFONDQ2VEs2V0dBZUEwOUI3dGNTQnZwZlBHa0tWMUF2Qmd6NjBwR2Z5X1FtNTNKX2kwU242WFFCTkNFdE9FOEhheFVPbzk3bWdfbTB0el9qT3RZOHRETTd3ZmxxVDA?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-17T10:07:43-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
