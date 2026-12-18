@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-18T06:40:23.468038-03:00",
+  "atualizado_em": "2026-12-18T06:47:20.913818-03:00",
   "estatisticas": {
     "critico": 24,
-    "alto": 26,
-    "medio": 5,
-    "baixo": 23
+    "alto": 27,
+    "medio": 4,
+    "baixo": 24
   },
   "itens": [
     {
@@ -49,17 +49,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Nova base policial rodoviária é inaugurada na PR-423 em Campo Largo - paranahoje.com.br",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZmFqZHVMMnZNN250ZFNWWlVSMjM0MHBxLUswZ3hOV3o1N1A1ZEx5NWV3V0tjSGhOTkpwOTktSnNFUWVTX1ZkT1Z0c3k5Qzk2dVlsclFKbTJwVkRTd1dER00wV3UxOFJMcVg1dWE0X3lDaEVkb2tpWVQxMHhUaWJWME0xZXEybGJVbC10eEl2Skc3dFdjWUhpMGx3?oc=5",
-      "fonte": "paranahoje.com.br",
-      "publicado_em": "2026-12-18T00:15:15-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-423"
       ]
     },
     {
@@ -162,6 +151,39 @@
       ]
     },
     {
+      "titulo": "Vídeo mostra últimos momentos de policial da PRF antes de ser atropelado e morto por motociclista na BR-277 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQUJtVmc3Um9QRlVlT0pGQkd4OVZISlFsRlJ2VjhmUjVub25vZWRjbWw0NnYwZlh6emtRQlJuMlZPUmNwLUlRaFpMaHBrT0M1cm5zdV9TblpQYmZVYVVYdk0zdHZadWxRYTUxWHkxWWNhSnBrckJDNE9QLXk5WXRKNW1Oa0loaXZGNTB0c3ZTUWM4U1hHdGNXRXRsdUdvSWJ2ZlJ0UzRfSV_SAa4BQVVfeXFMUHdnYWNHVGhkS3RrVVl0dlc3LUhwY2Q4SnpMbTBrYTFWMWVsTHhyNnkwRHBIc2pxbV9KbmFHeGUzZl85SXlTTndVNHhXSGZnVDh3N2ZJQmVRTjYyaG94Qm13aUxoaE5VYV9vTWVfZVpNWG5NOTJpMUE2Q2tJdDZhYUp4R2hHaE4zUExITW9ITUpXOWxjQnJjUFh5eUZOelJLMWhvVkFsNHhyUHpxdk1n?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-17T16:03:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "PMPR inaugura base rodoviária na PR-423 em Campo Largo; concessões preveem 12 unidades - Portal Maripá ®",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYXMzN1AwNDNqaW9DdWZkdFlCbXhKY09rVDBKUUFEZS0zaTJXVXFONW51ejFwN3BBZnJmSVdwQ2FzTzQyaW4zSEE2NU5wdUd0ZUh0TjdzSUM0UUI2SlN1cUNEaDdIQmxHdnRHMFpwN2tjaHpPcXBmXzkteGRGZWJFQzVQNVVwZEJYYWFncmVjZTFwcXdCU2xTUlRTVHhIcVdjcFhSaUZySXNOV3ZTTWFzaGxxQnBBRmtkTFgtemRnQkJvaHhrQ21NUElpcw?oc=5",
+      "fonte": "Portal Maripá ®",
+      "publicado_em": "2026-12-17T15:54:51-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-423"
+      ]
+    },
+    {
+      "titulo": "Campo Largo ganha posto da PMPR na PR-423 - Jornal Ponta Grossa",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUmw0YzcxUm5IS09Eazd0RWR4NmpCc1lFSFJiOTBEY09uM2NxTkFpcE8yUk82X1Z3TkhxWG1KMWZyUjBzNGYxdnNMWDZrVEpSeGNlRTBaT2g1cDRFWVZQaERJMnoyTFlKc3VYZDhXaGlSa0l1TFNyWnB0MEVNd1NNMFBZX0YwOWxFLU5NTzc2TGZTb2w1UmJySw?oc=5",
+      "fonte": "Jornal Ponta Grossa",
+      "publicado_em": "2026-12-17T15:52:31-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-423"
+      ]
+    },
+    {
       "titulo": "PMPR abre posto rodoviário na PR-423; pacote prevê 12 bases no PR - TNOnline",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR2JKY1ZTV3JEcERJckRrOEs4MTV3bmk2eEhfQUxobUx4SFJJQi03Uk9XT0lmZUpKRC1yd2JxLVB3WVhVUVR3RUxyaWNTcHoyTFlnRmFyYjlzQ2N1bUhPbU1qcVJFejlkOENHRW9CdjRpLXQ5Zlp5VnZYd2o1SWZlT0k5VFZWcW95TlJIZGJqSUdhRTlrakoyQU1XajFKbUt2ZjRCV2c4Y2o5YTRndXdLT293VktUX0nSAcIBQVVfeXFMT2N0eGNkbkN6WTBZRGRTbkFMdEdPM0JwNnB3V0dmbDhuTHJMSG9jM0xzN3N3aTdvMXRQSThfbUhEN0luNmNpa2V2dmxtd3ZaWmxIZ2lFR0d0OGdvZzBCN2JzM1FOUmc5a0ZaOGVDdi1FQjZvNVViVTFQcm1QdkN4RDdSSGI1UTZLZ1licVdMd1VEMWtjZkRSSThULVd1a3ptRmRjbTdXZlB5Z1VheDlLQlh1YzNvSHpsUDB1ZFlvV2FWVnc?oc=5",
       "fonte": "TNOnline",
@@ -261,17 +283,6 @@
       ]
     },
     {
-      "titulo": "Capotamento na BR-369 deixa duas mulheres feridas e ocupantes abandonam veículo em Londrina - Jornal Repórter do Vale",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS0tIMzd1Y0ZvMWpDV3Q0SzNCaFVhNWNLOFkxZTdjSzFOTVI2SEt6N3dxMndVaExCSWZJM2FvVXFfMUxIM0RUVlJhalJRTUR0cU5pamo4TzdxTTJXUnk5b00wSzVfY21rT2o5b0JGMUNYVWZqYVdsNGlrTlc5RXFBMnRtcVcwMXpZLV8zandwNXZCdUhoX0ZobHY2bmRBbUladm1zRGV5UU9GMHJHS1BrT3RZano0SmFkQlJ5NW5LTVVaQjg?oc=5",
-      "fonte": "Jornal Repórter do Vale",
-      "publicado_em": "2026-12-17T13:41:05-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "Acidente entre carreta e carro deixa cinco feridos e provoca congestionamento na Fernão Dias, em Perdões - PORTAL CAMPO BELO",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOajhqMzJvLUNodjUyN1kwTnhESnJRMmt5SzNTUTVLYVVOVUlUTEpDR2FPQ0VyaU4zUUNUVFFKR3JrZVRaQ1RaLVpJQnNmb1Rad1VoLWYwUjdyWmFnOGhhZ1otczZGRWlwTG53MDdhSjlQZy1SX0huTTdUeFZaT2w1bS1yaG51ZkNIS3J6N09uT2YzbzdWVzU0STFsT01nbWgtMGRZcmUwV1dPR3FraGFscXZ6NFY3bzhNSk94WE5CU1kwNHIxTHJBc0VLS2VqaktQcERKT29KaTdFaVAwV0pB?oc=5",
       "fonte": "PORTAL CAMPO BELO",
@@ -346,6 +357,28 @@
       "severidade": "medio",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Trecho da BR-277 em Campo Largo é liberado após carreta tombar - G1",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOHlxNTg2TTRRRG1PUGdiTlJCLVg5cTJLekl1bWkyNlFOcUtQWG9EcklUTVQ0WGRWWDlkaXZxQ2wyU2pCS2h5NEpHLW8yaFlaSzdJZnoyelVXSmdQbGhtS3N3bWROd2VIRzktNTV1eUE1SDd3ZVpHQ0lWSUdHM2hqcXUtS0Y1OXp4Q2g0VHRNWkhUZjV1SUM0RGhVZllnMTlkX3QzVDNDZ3FmOG5YSk1acU5OaFIzVEdIMHZBX0MtRnNhVzBZUXpJbTZydHdGNjRhZ1I40gHiAUFVX3lxTE5LZktEQ1lnSWQwQU1VODhIcFI4a3FUN20zaDFuV3p4MzFSNXhHdDFYRGpvRThyRHZ6T2JKSmcxODdYQmMybGxyS3laNlZMZnptek13eHNkN19Bb2xuVmVoUjVsMVh6Y2pOSFBLa2pxQ2QwQ1V5UGFLRmRRZU9WOGkybmVzU1prd1hDU1p0TE9teTREeGlVOEhtbF9WM09jRnNFS2FSbWpEOEx3c3J1cGt0dFhXTS1mYnByVnhuWFByYkhacC0zUUhMSkJwQ096enVWN1IzdDdYU1hFb2pZTWdkanc?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-17T13:02:16-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "BR-101 será interditada nos dois sentidos em Laguna na noite desta quinta-feira - Ligado no Sul",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVDg2dGlDako1QUlzT0NvOU96SXg4Q2w1SXNnN3ZYbUdOM0NSeXhJQVBlelF2aVFYVndjblpRSjdwTy10dFlFR3kxNXFFd0NMeUJFdGNPbFJxQnZHNFJJZHVHcE5LbTIyUW5tQVFkMGxnd0RvVFI2TmU3NlFXV3FSQ3E3UzQ2ZTFRakxZT282UHV2VV91bTNGLWNyMjBTZlpmT2JGVV9kaGMyS2hoRks5TmY0RHlkY3hRUjhtTw?oc=5",
+      "fonte": "Ligado no Sul",
+      "publicado_em": "2026-12-17T13:01:06-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
@@ -593,17 +626,6 @@
       ]
     },
     {
-      "titulo": "BR-277 tem Pare e Siga na Serra da Esperança nesta quinta e sexta-feira - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUkhDLXdVcDR2aTJoSTNiUDlaTnZ2Z05YMUt5TW55a090UUVRaFhuYjA5SXN3RWhDQlVUTVpYZEVOYnFhejJEaEZuVHBRdzRpbVBKc3pSZktSMVhrZk1qZFFsMjN4RjV5NF9QdWVjRnMwUmt2cEt0Zk9Sb012YTVHQTBSZGNTZVNUaHlZZ2dxeEU2eXhMSTdjWHJ2Y3AyV2pVcU5peFUyTUxXdw?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-17T10:00:56-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Jovens passageiras de 18 e 15 anos são abandonadas na BR-369 após carro capotar e motorista fugir com outro homem - Banda B",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcVNlUlVhbHVsMHYybUg4akR2LWJ1b21jdnJib1NtbUpLazF3VDZ4a0VhbVRNUTc5UmJnd2ZYMTlSU3JVelUtZTFFNFBTWTVvQWwwMlk5eEpPRDRIY0E5Tl9EcGlMbXVxbEc0QkNfNThKaHNMd2x0cHdnUFpsYVgwS1FKWnhWNzZaV1lpY3Nn0gGTAUFVX3lxTE8yNGJFcS1rOXYyZmVTcW9zbzc5eEpkYkZCZ244dVhlWm9maWFIVV84SkJvLWsyQ2M3Y245b09CLTl6Ry1BYjZfRC1kNjZIMS1oR0M5Qk9aTzd0ZFFXa0dGUzJfYWV5bVFtQ1BablU4Rm9lOWxvbWljMEZxOXYwOVNyWWRvSk5oVDFIQTJUUXhfYjd5OA?oc=5",
       "fonte": "Banda B",
@@ -690,17 +712,6 @@
       "eixos": [
         "BR-487",
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "PMPR inaugura nova base rodoviária na PR-423; concessões preveem 12 unidades - POLÍCIA MILITAR DO PARANÁ",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRV9HUEs5bV90X19NRjhfR1JMd1hYSy1idnNHS3NpWGhnR3FySDVfVTJlamdRRm5fbWY4TlVEeFBzaU1ySzVuN2FBbGtha3BTekQ3Tnoyb0s3WkpycFB6eDkwZ0JMSm1kM1N4WlVkS3NjQ2p4NHhwWFJvdTNuTHNrcWxaNnlRZlh6YTE2NHhvRl9nU3BvSnhPeFNJdG9oUzkzenR1bTJGMENXVVNSZFdn?oc=5",
-      "fonte": "POLÍCIA MILITAR DO PARANÁ",
-      "publicado_em": "2026-12-17T09:04:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-423"
       ]
     },
     {
