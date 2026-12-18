@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-18T13:42:17.772252-03:00",
+  "atualizado_em": "2026-12-18T13:55:43.317562-03:00",
   "estatisticas": {
-    "critico": 21,
+    "critico": 24,
     "alto": 24,
     "medio": 0,
-    "baixo": 30
+    "baixo": 29
   },
   "itens": [
+    {
+      "titulo": "Acidente entre caminhões deixa um morto e um ferido na Dutra (RJ) - CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmtOc1V6d001UXZydjZkOEM2QnBYU3pmMkRHNjlHLVdITmFDNm1iOVVSUUxVWFI5WTkzdHFCNm5pTjNGV0lfbTBZZXRMSGtIRWM5VE9PWjF1bVFXcHdPVVVZX0EwSkhUZXh6bm5lTTVLd0FyaDljbWQ2SmJ5cmNHXzVmb1RVRGlEZnljR2RoWjN4UEN3bG1MRmF6M0VkbklzYmpzbWpxd19iWGRlV0hKbXZFUQ?oc=5",
+      "fonte": "CNN Brasil",
+      "publicado_em": "2026-12-18T13:47:36-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Colisão entre motocicleta e carreta deixa duas pessoas feridas na Via Dutra em Taubaté - AgoraVale",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNemQ4amxEaHo0ZVVPZHpuYTBqTEUtODhpd3gwUnp2SldLYTlWX3RXSlZEaTRLcDd4QVUxN2ItWTdFYXFEVlVrb1p4aDFqbmI2OEZpLXIzclRkbDNvUzR6QUtBMHk3V1NSVHhIbmcwU0xhNUt1QWt5Y0p2cVkxMEJxeVVwcHV5ci05STBmcHJ1eTd4MXFwTFV0T25hbEtGOXByWWdzUjBtYThjRERXTFItak1TcWdlUWdhdEdRZzM2MUxXc3VXeVliNA?oc=5",
@@ -438,6 +449,28 @@
       ]
     },
     {
+      "titulo": "BR-381 tem queda de 13% nas mortes - Jornal A Notícia",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR2FtSmlpUUNGVGFjcHlWWG5BaldaRTk4WkthRHhieF9hTk1CSE5lRHF0QkVGWVBxOE91UDNzSDExaHQtQ3M1YWp0bk85MGJrUmNORC1lU3k5V04xOVRRSmFvT0RiUHVOY3JhYy1GNy1iRUdvbW5KMmpMSTNDSWxUTVhxZGVLVnpTTXc?oc=5",
+      "fonte": "Jornal A Notícia",
+      "publicado_em": "2026-12-18T08:34:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Motorista morre após colidir contra árvore na BR-116, em São Marcos - Rádio Caxias",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZldfd1UxdFV6VFR4SzVWbWNhbW9nUVo2Wjc4SU9oMEc0VnVTUDhZWVg4U1JtWXV5N2FkUkxqRGJKNEVhOVdXX0xEakNpSE42Q1RGM2pkM3RLVm5teDZFQ2RVVklzSWRDN3E1Y1pjY1p5SDJHbG9ObVF1d185MlV6SlVKeVZRc1ZWdDUtOFYwUHk3WEx4QklnQ1FSZF9jb3M?oc=5",
+      "fonte": "Rádio Caxias",
+      "publicado_em": "2026-12-18T08:26:15-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente na BR-116 acaba com engavetamento entre 4 caminhões, motorista fica preso às ferragens e precisa ser socorrido com manobra complexa em SC - ND Mais",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONkJfblFVbHRRQ0xRcEVNTnI3WnNVcU9EYmhNUlZQREg2bUVsbGVETzRUZjFkTDN5WlNWOEtGNlZfYkFmYkEycVhkbzhMdDBycE5jdUFCWWFmZXJ6cl9zbTBvR0Z5NFl0VWpLeHByZUNQNElINlZkamc2UmFrS19rbzVvc2p4bFlTRXdzRWQxSmUwRFU5QVY1TklLWmFYS1U5NHlfbExCdW5wMFR4b0ZSRnR6NHV5N3VDb2dDRmpzQTBSclhzbHBJbHBjYW43UnRldEo4MXdOVF94TTR1dFhCVUprSDhteTJPbUF6aTc4LW5BamIxRVBYa0lTTU15YURCU3N3TlJoNEE?oc=5",
       "fonte": "ND Mais",
@@ -820,17 +853,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "BR-277: ANTT autoriza teste \"Conexão Litoral\" na Serra do Mar por 24 meses - Jornal Plural",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb1Q3ZENISEhCTURjZjlNYzRiYWtqT0prUkM3TTQwMl9JaUh5NXJ2a1hvcnMySUhYNG03d0dzZTBVVHI0RFpIV3R0d21mdzlYVFZVRkJIWnlvbnNSN19qU09PMlRqNS0yM0R6aFJObjJlUmtQdjRnS3h3ZXQydnJLVjdrVGtfQmUz?oc=5",
-      "fonte": "Jornal Plural",
-      "publicado_em": "2026-12-17T14:00:02-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
