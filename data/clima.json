@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T14:55:23.744326-03:00",
+  "atualizado_em": "2026-12-18T14:58:30.822157-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -236,24 +236,6 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Piracicaba",
-      "uf": "SP",
-      "temp": 23.5,
-      "sensacao": 27.6,
-      "umidade": 93,
-      "chuva_mm": 0.23,
-      "vento_kmh": 6.4,
-      "codigo": 53,
-      "condicao": "Chuvisco",
-      "icone": "🌦️",
-      "max": 28.9,
-      "min": 20.7,
-      "prob_chuva": 98,
-      "chuva_prevista_mm": 8.8,
-      "vento_max": 8.6,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Paulínia",
       "uf": "SP",
       "temp": 23.1,
@@ -288,6 +270,24 @@
       "chuva_prevista_mm": 5.6,
       "vento_max": 13.6,
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
+    },
+    {
+      "cidade": "Cubatão",
+      "uf": "SP",
+      "temp": 27.6,
+      "sensacao": 32.6,
+      "umidade": 76,
+      "chuva_mm": 0.03,
+      "vento_kmh": 3.5,
+      "codigo": 51,
+      "condicao": "Chuvisco fraco",
+      "icone": "🌦️",
+      "max": 28.0,
+      "min": 22.6,
+      "prob_chuva": 90,
+      "chuva_prevista_mm": 3.2,
+      "vento_max": 8.9,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Jacareí",
