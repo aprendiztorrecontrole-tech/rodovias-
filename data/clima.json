@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T09:00:45.080751-03:00",
+  "atualizado_em": "2026-12-18T09:02:48.829521-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -161,24 +161,6 @@
       "prob_chuva": 88,
       "chuva_prevista_mm": 8.4,
       "vento_max": 16.8,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Paulo Frontin",
-      "uf": "PR",
-      "temp": 23.0,
-      "sensacao": 25.8,
-      "umidade": 81,
-      "chuva_mm": 0.0,
-      "vento_kmh": 9.4,
-      "codigo": 1,
-      "condicao": "Predominantemente limpo",
-      "icone": "🌤️",
-      "max": 27.3,
-      "min": 17.7,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 8.2,
-      "vento_max": 20.1,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
