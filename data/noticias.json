@@ -1,21 +1,32 @@
 {
-  "atualizado_em": "2026-12-18T10:37:46.917197-03:00",
+  "atualizado_em": "2026-12-18T10:43:31.053559-03:00",
   "estatisticas": {
-    "critico": 21,
+    "critico": 22,
     "alto": 24,
     "medio": 2,
     "baixo": 31
   },
   "itens": [
     {
-      "titulo": "Trecho triplicado e iluminado da BR-277 entra em operação para temporada de verão no Paraná - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbDU2Mk00aUY4ZFlrOHo4d0RoMlBwNkoyTmVQU3BpVnkyMGIxcll6TjBGZjhZcFpQeDkxZXJTMEVvYjc5cl9VUmEzNV9uTC1qTnNLVEpLbnUyV0dTUlFyQlNUZlBjTUppdVJkckR4RGJHbm04MG96YUxaNElUVmIwQUM1Zk5xbmhzMGdSVkJROXJsXzFVbGpiNC1WVnA1WndUa1hkQ3dmQ1pDVERjUl9XNW5ueVhiN3FrQy1ydm00MV9HTWhGX0Zz?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-12-18T10:20:55-03:00",
+      "titulo": "Motociclista fica ferido em acidente envolvendo carro na BR-116, em Santa Cecília - Rádio Fraiburgo",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHVTN3RQa0cxc3J2dWFYYU9ZZnNtcG1LQ1dsQkg1OVdLSGRSNm5nU01qMXlLTGlVeXZOdTJwQzVZZGpQY1hyc0R4WEttQzFoUzFJRk9tSEp1cWJSV3d5dDZkaEd1WER2c2tybVgxSGFzVFF2ZHFrWEU5VGNYSW04Q2J0ZFozeldOc2M1dkRucnJfMXVUOHhHMGVIamVHZTJZQUQ0dTRRVlNkYnhuZlQ4?oc=5",
+      "fonte": "Rádio Fraiburgo",
+      "publicado_em": "2026-12-18T10:38:20-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "alto",
       "eixos": [
-        "BR-277"
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-376 registra três acidentes com um morto e dois feridos graves no Paraná - www.band.com.br",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONzZfcXI0XzZHd3RNTFIwOVF4cGdNczk1UXpTemVlSUJFaWxJVDEtRjYyUmJia0NqRzU1a0VYOXlqSXVfMGZsR3k4QzFRaHo4aF9FcG1LcmtLZnctSWFXUFR4ZXBQUFdHOVo1MnZuUzk1Y0lNMFgzVVQ0bzJndW1qcWFwTm1ZN20ybVJ2WkszcWVlNHdmbmlUM2p2SzNNS1V4SExQdnRuSFkwYmFEbzVGSg?oc=5",
+      "fonte": "www.band.com.br",
+      "publicado_em": "2026-12-18T10:32:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -313,6 +324,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Cavalo morre após ser atingido por ônibus e arremessado contra Fiat Toro na BR-369, em Cascavel - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRDVYS2ljMGlGM3ctV2NYSlluVnhhQ2lWdS1NYWdMOGM0Ykp3d2VkYXZGQVBKY25qUFFPdm5yT20ta3pnOEZKOXVwczJJeFc3UUVKU0F1cHpiYTlyU2hUTTN4Wk1WYW9RS1dhTnhuNWNORTdIODNEcWhNb1pndXhjZTRGS2RfOFpCS2dLSU1KQXFpeGZXVW51TmR6SVlUdTNUSVFDTjkyeWZiX3V6REM5SFZlZVRRaXJLMWZkOHB1ZjBZa2RHdjQ2UTg1X1VSV3lSSFUw?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-18T06:18:33-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -647,11 +669,22 @@
     },
     {
       "titulo": "Batida entre caminhão e carro provoca lentidão na marginal da BR-277 em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzVtRlBFSmdMaFhLcGJ6NExMbzNtcUxOb2UwbzcwN1BoZXV4d3VlWTRUYnZOTy1IRk9zandNaHdSSHA5WUxzZ0FqQXdLREtxWWtIS1h2XzJwY1ZRWG1FalBRNndGeFRTbS1vazJVclFDVHpOMkpEcF9iVEpCVkRDUW1yS0lHT3VpYldwUFV1cjZaU0x4UWlvU010d2tLdUlKcXdmN1AzU1VjQTdoUzBtdmJSckZhZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TbTlUdGdmMy1wQy11a2cyb3RCMlpoMHZFek95Mk5Jd0hWUDlBTThCa2VxTVMySUlwZlA2dzVKZFItcWNYSFdXcXRXOA?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-17T13:09:58-03:00",
       "resumo": "",
       "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Carreta carregada de milho tomba e interdita totalmente a BR-277 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVzlIUDJiX1V6alZoc0xFemhncDJwTkJVLVQyQ0NRVTlISXJiRXdBcUZKaXFZbGt1Wk5POENFemZyRm9tV0lyQnBuRDl5RXdnSVBLZG14ZkhWRGEwTmhJRmlKVDBrRGpFelozOUtDMjFKRExrQmlSVEtsdTJuTVFKVmJranlobHZPYy13Tm96RVdCSUc4TWNXcFV0UV93Rm9DQzhOM1Q1OVhNeS1FOHM5TkxKMy16SlpHU1hBRDNTeXh1eWc4ZWgtcGo2Q0pNckdwOV93TTVR0gHkAUFVX3lxTE1iMVlERlpmcF9yOXctSllKbnp0ckZfY2U0Z1lHdHpJdEdZb05yVl9lamYwQ1lwZnhZczk1c1RSWE1UMWhGS3c0VW5qUXlVcUZMeTVNV2FieklKazg4SjFodUNYOHpTeEpDSVQyN0lUUlN3RDlVLUx2RkRZRks4N0EzemtQYnhLNFJZU1pXMDEtaG96SXRqWUdRdzM2NlhPRGFlcUIwLUtEUDk1QXktRThNN3RjejdscTJrZHRGSTNJU2FFbmNTejJfVkhiM0w5Q3V5b0ZaSGg3cFZKLUJrZjRHeGNCbg?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-17T13:06:37-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-277"
       ]
@@ -665,17 +698,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente com caminhão-tanque interdita trecho da BR-116 por 16 horas em MG - G1",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS243bnJzR0lmNkF6SVJHMVVnaEJobmJUMWNIWGl6NDB2dlVWc1VxUHpBOHlhVkwxWXVWOWp1cEhBUm11TGE4Mkpub1hrVW1ORklDQjM5cWl6Mk1wZld6d1ZfU1Nqd2dUWjFWei1MNUJjNVU1Z092dWJuclZKNFNRY0xQMFJBTkZhdDZuOUpQNVMzLUhlVVh1cVNOZkFQcjkzb0ktTkRlWEVqQVRBZVNmUVBIRGVZS0pDRUtnU2RHMXo1QVFNSnA4aXVsSXbSAdsBQVVfeXFMUEJJWE5xb21idFJibjlWYnBpeFA2MEhWdGpob21qMGxHVzlkblA4X2xhRHZUdVIxNzFHc3Fvc3JxbkVyeUthbUdfUEtxQ3owM3A4RlhmQzRVdmJRXzBHODJobVlweGpSeUxrYVpfOU9fVGJicGYwZ2lBUHpBMENoN2tLRnB4c21pZjhUMGVQaWNNSDg2RDRyTExMX1lRY3d6TVIweDdWdGZqR0o5amtyYnJhQ0p1SEdBM01aaXRucGFkWUM1Mk5hZkpEeFpNZi1nNm5HT2NwMHFoWVln?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-17T12:54:26-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -709,17 +731,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Jovem morre soterrado durante obra na marginal da Rodovia Anhanguera em Cravinhos - G1",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQUtyaFJhQzMtNC10QV84RTVwUFNGM0pVOU5zTE40WFgybEIzUzg3cnctcVBsQmQtWkZTQW1wQlBqYnZtbWVfR3VjLTNNcFZFeDNQU3Fnb0k5cTBqVzBqejJJd1BiZVBqWDhzUllYTVVXNmg5N0pfMjFBMlp3eXZaOTVxT01ZdXFxLWhKUDJTNE8yQjJhVENCZ0Fwc3hRc2IxRjNyZHBmMXg1cEYtdUN4NFhPQ1FzREV1TnNUMktnQTNLVDFRSTdmc0JsczBvLXpkeWxwTmd6cXFsSXRzSmV6NVVzNS1aWG9DQjhMenhjRlFYdWxuY0HSAYQCQVVfeXFMT0NnbncxaEthWlh6MFR1MUlPSUZmY25SYnU3N2hyX3MwRllQRGpUenRKTlh3NlF2clZrc3p2X1ZxM0Y0Y1h3MDNHMlIxWTBLWUFwOWktWURWQ1NvU2dheV84NmdseEdGNVlkX1E5V0hENVlMc05NS0Y0c3Z1Sk1JcTJOQVFNa01QWVJyNEI2d2ZuQWt1UEVpTEVwSGRjSVpsTVBONFR6c0tyVzNzd0p3QUEyRVdGWXdMSy1naGVhRXFGQTlPZ3RncG9pNk5jNVB2VkJaSmN3UVh4R0xlOWMxanJDYk43dDNXVks4dEU0Yzcxd1lpd0FxN1FHRWxNU1M0MzIxaC0?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-17T12:32:31-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
       ]
     },
     {

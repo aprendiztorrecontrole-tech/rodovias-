@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T10:37:52.240599-03:00",
+  "atualizado_em": "2026-12-18T10:44:10.305798-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -305,24 +305,6 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 3.2,
       "vento_max": 8.9,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Jacareí",
-      "uf": "SP",
-      "temp": 26.8,
-      "sensacao": 32.6,
-      "umidade": 73,
-      "chuva_mm": 0.0,
-      "vento_kmh": 2.9,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 29.8,
-      "min": 18.9,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 6.5,
-      "vento_max": 8.1,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
