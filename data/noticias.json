@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-18T05:08:14.410814-03:00",
+  "atualizado_em": "2026-12-18T05:24:50.398483-03:00",
   "estatisticas": {
-    "critico": 20,
-    "alto": 30,
+    "critico": 21,
+    "alto": 31,
     "medio": 5,
     "baixo": 23
   },
@@ -102,6 +102,17 @@
       "publicado_em": "2026-12-17T17:03:19-03:00",
       "resumo": "",
       "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Vídeo mostra últimos momentos de policial da PRF antes de ser atropelado e morto por motociclista na BR-277 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQUJtVmc3Um9QRlVlT0pGQkd4OVZISlFsRlJ2VjhmUjVub25vZWRjbWw0NnYwZlh6emtRQlJuMlZPUmNwLUlRaFpMaHBrT0M1cm5zdV9TblpQYmZVYVVYdk0zdHZadWxRYTUxWHkxWWNhSnBrckJDNE9QLXk5WXRKNW1Oa0loaXZGNTB0c3ZTUWM4U1hHdGNXRXRsdUdvSWJ2ZlJ0UzRfSV_SAa4BQVVfeXFMUHdnYWNHVGhkS3RrVVl0dlc3LUhwY2Q4SnpMbTBrYTFWMWVsTHhyNnkwRHBIc2pxbV9KbmFHeGUzZl85SXlTTndVNHhXSGZnVDh3N2ZJQmVRTjYyaG94Qm13aUxoaE5VYV9vTWVfZVpNWG5NOTJpMUE2Q2tJdDZhYUp4R2hHaE4zUExITW9ITUpXOWxjQnJjUFh5eUZOelJLMWhvVkFsNHhyUHpxdk1n?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-17T16:03:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-277"
       ]
@@ -247,6 +258,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Tombamento com derramamento de carga provoca fila de 10 quilômetros na BR-376 em Ponta Grossa - Portal Nova Santa Rosa",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUN6NjZ5TThYeDZHRURsUEtGOG5KVFBFYmJvZ216UVFLUUNkVmNoWWlyVE5zLUxadzlEN1U2MHdud0Nac0JadDlHZHVXMy10NnNTM1h2aFJNRVpobUpxVC04OEJfNzlxMzJ2R3Q2U0pGUUtYeXhxbzI1bF9MV0dBVkN6RVdyU20tUkxhT09QYnVfX2tQSHZTcHQyeXZpNHRGdFlhVGt5Rk42VTV4cFpEaUNMUGxjSnR5TXJGNGRLWXE0TVBrdWpHZWJSbDY3c1RtbUE?oc=5",
+      "fonte": "Portal Nova Santa Rosa",
+      "publicado_em": "2026-12-17T13:27:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
