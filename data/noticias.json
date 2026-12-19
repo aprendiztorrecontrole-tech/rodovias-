@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-19T18:57:39.366995-03:00",
+  "atualizado_em": "2026-12-19T19:10:04.435187-03:00",
   "estatisticas": {
     "critico": 22,
-    "alto": 29,
+    "alto": 30,
     "medio": 6,
-    "baixo": 22
+    "baixo": 23
   },
   "itens": [
+    {
+      "titulo": "Batida entre três carros mobiliza equipes na BR-277 - CGN",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeG1RcVlMWjFQUVlYZHdDbThQb0V0VDUtc1EzX0VUUDBmZU9JQjFZbG1fdHQyd3RfeWplekxEaDN1VFBzWmZxR2ZHVFJaMklhQ0c1MGowTWRIY1NaeG5tMEktYWtGUUxKUnJhQnl0LTZYWlEtcW0wQTVYVU1UeTJVZk1adThTRVAzS3I1NjRMbw?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-19T18:57:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Jovem de 19 anos fica ferido em acidente na PR-151 em Castro - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTE5FR3VuWmRhZVFxdkNmTFVIRTMyanhkVFZKYmc0NkZBZnBydVZCZ1c1Wm13N1F1M2E0aFNFSFZCaFdKX24wWWtfTnlORC01LWZ2TzJZajBsRWZveURPSnJVeG5OZlluTnVKV0NWc3B5X241N0ZFaUhySjNqUFJoUGhEM1ZIV0VldVFFSG45SQ?oc=5",
@@ -60,6 +71,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Carreta perde os freios na descida da serra e passageiro de caminhonete morre na BR-376 em Mauá da Serra - Portal Nova Santa Rosa",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWnZCelNjSUVaX3dmbGxDZnNabUpuckJCMTVyQ3pyaWpHdE1VTmU3aXRDcHdfOUNLdzg2TzV6a2UxNkY2VU9YX3lGcTZxazFSQ2ZOSUY1Mjdzc0lleEpwbW9wZXhmRndwVnVMV0FRWm1aVUQ2TExPSHJRY0tiRDdlSkU0c3ZUVThIcnVaOF9iTFNHbVJJZTEzNFNNOE5WSkFBbTRiZEVTajZuLUdyT3A1dVphcXU4MjEyWjc5b0s5RWJ1dThGWGctNkcwUFoyUUpScWNFb3dSZTFUSkN1bGdfWg?oc=5",
+      "fonte": "Portal Nova Santa Rosa",
+      "publicado_em": "2026-12-19T17:22:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -746,6 +768,17 @@
       ]
     },
     {
+      "titulo": "Tombamento de carreta deixa duas pessoas feridas e provoca 14 km de congestionamento na Bandeirantes - RCA1",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT3JUYTFiZ0RRdWs2YTNabFNaWUc0Zkc0RnpzQlc0TzY4VjBKVkQxZGRQcEZSVXNGWEVuWmUtUEgyUVVldmJncGxZWFgwT2pCNkd5dll2Z0FwNWNUbmoyWTlyTWI2TElMVDJfMWJfV2daUm0xYnRGZG5JVGdhTV8yT1luclBDRjYxaUlCMkFZQlNyanBZVFQ2d0VEdjR2aWg5WEpCT2M3OFlPQUQyV1U3WW10QWhZX1NtT0hNMU930gG-AUFVX3lxTE1PclRhMWJnRFF1azZhM1psU1pZRzRmRzRGenNCVzRPNjhWMEpWRDFkZFBwRlJVc0ZYRW5aZS1QSDJRVWV2YmdwbFlYWDBPakI2R3l2WXZnQXA1Y1RuajJZOXJNYjZMSUxUMl8xYl9XZ1pSbTFidEZkbklUZ2FNXzJPWW5yUENGNjFpSUIyQVlCU3JqcFlUVDZ3RUR2NHZpaDlYSkJPYzc4WU9BRDJXVTdZbXRBaFlfU21PSE0xT3c?oc=5",
+      "fonte": "RCA1",
+      "publicado_em": "2026-12-18T21:55:01-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
       "titulo": "Acidente é registrado na PR-151 entre Carambeí e Ponta Grossa, perto do Posto Menegatti - P1 News",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN0p4eEZGcDRSc2tIeUVVR3E4RXBWcDFqaERMNFNvNWZNUDQ5YjJEUDkyWWxsVUM5ZnlGYXV1OTA4OHdDdGxtTzI1VjVodEdDNEJ3em5NaFJ1RGhyRVRIb3ZRNVo3NVpWUXE4YmR4c05QQ1N3YlJuVV9KSkt6d0pUUktFRlQ4Sy1yQWhNRGx6NUszOEJsaUR2OUc0UFdFM00yQ2JSUzhHb1NTdHFlUFV4OGlkX0hESnJkWmc?oc=5",
       "fonte": "P1 News",
@@ -864,17 +897,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre em acidente na marginal da BR-476, em Araucária - Band",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdVZQZXdveW5sNm9aeVRFUXJTTmhNUXV4WTVlaWVBNmtSQmdnWTRjc05vYUJqb0l3N2ZOUnJjd19NakhXemNDSXJIVldmbXBrQ2hFX1RTSTVrRExDS2dlZmhURW1yNG02VnNTU2VFcktyck85YkxLUVl0a0FzN0YxaGpWYV9RYk1jcnpxRUtaOTROYnZ5dy05eXNDVGdrRnVIYk1N?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-18T19:06:41-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-476"
       ]
     }
   ]
