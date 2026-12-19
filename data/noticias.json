@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T13:11:11.157757-03:00",
+  "atualizado_em": "2026-12-19T13:15:13.004158-03:00",
   "estatisticas": {
     "critico": 25,
     "alto": 29,
-    "medio": 4,
-    "baixo": 21
+    "medio": 5,
+    "baixo": 22
   },
   "itens": [
     {
@@ -19,14 +19,14 @@
       ]
     },
     {
-      "titulo": "Tragédia na BR-376: dois acidentes deixam cinco mortos entre Ortigueira e Mauá da Serra - Cambira Notícias",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVRpc1FXM0lwQWl2bU9FU0M2SHVVMkVNaFJMQnA2VGJJN05fSnBxYklUT0R2RGtEb1NGb0FGSUNSeEFlNVNQVTRhZ2tDYlFGbVBZZHRabVZwamxneklSQ2xrcUtBeTUxOXNVNWlncDFYNWkxcG8tNHRhTTZKdUpQTXgzMnBxbEVKR2NwYXlrXzZoeENaMnE5aTI3a2pZdm5RbENtNzd3VjE0WkJhNk5PbWRTVVdScTFBQ0E?oc=5",
-      "fonte": "Cambira Notícias",
-      "publicado_em": "2026-12-19T11:35:39-03:00",
+      "titulo": "DNIT alerta para obras e manutenção na BR-116 até 26 de dezembro - abc+",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVJhMHprcUR5SHhnVE01eEhXTmdxZ1JDWU5qVnZEOTFxVUJjMDQtNUdrT3lDLUlYdl9IbW9LbVJ0cWJBeTdNLW1jMDJKY3ZvM2pFbEVMTGd4V1Q5aTBVbzhDdmhlSjk3RDJDVVBYR0ZNVTZ2LTdVQ0ZmMWhJcEpRbkdhazZzdWM0MzlPdHRqdmtjaXgwbWthbzVMZTJYZ2RhTVRfd0xrV2gzcnc3elVLRC1waWc?oc=5",
+      "fonte": "abc+",
+      "publicado_em": "2026-12-19T11:26:23-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "medio",
       "eixos": [
-        "BR-376"
+        "BR-116"
       ]
     },
     {
@@ -372,6 +372,18 @@
       ]
     },
     {
+      "titulo": "Bahia terá R$ 14,3 bilhões para BR-116 e BR-324; concessão foi para a BTG - Portal NE9",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FRVdSVzM5YUpQVkhJeFpzVjI3V0RXbVFoSm01SVFCSnlEUDRMRkwtQW1EanQyWnZJbjVMdXhCQTVKRzFvb2pFZjlyNFZLeGR2TlhJOVM4U1VkNF8wRWdubndDM2RSTGpNYkRXbHRzYUQ5VTA?oc=5",
+      "fonte": "Portal NE9",
+      "publicado_em": "2026-12-19T05:53:37-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116",
+        "BR-324"
+      ]
+    },
+    {
       "titulo": "Acidente entre carro e caminhão bloqueia faixa da BR-476 na Lapa - Catve",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Od1JOeFNlT2N0UmY1VG9iLVpCd0Z2ei1Qa2xZQWRoWE1KN0YxZ1lWTWNMdG1JTEJYNE1KY2ZTZzV5RURPa1VCRnoyTQ?oc=5",
       "fonte": "Catve",
@@ -526,17 +538,6 @@
       ]
     },
     {
-      "titulo": "OVALE: Motociclista sofre acidente na Dutra após passar mal em Taubaté - sampi.net.br",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd2dkdWFzclk1ckc2SGNJUTFBOVF0TjdYVEkwcWc2Z0x5RkMyWXVmTWZSZUJxMlE4WndvMERPbVlwOU9FOHhhdHY5X0w1bUlnQjBuc2NPVEdJNDNYS3FLcDVSWnFaX0Y5RGYzODZQWUtza2NBSWE5S3hkMnEydS1lVk54c1Z1a0ZQRUZPYmRqT3ZzeUdYOVVlWTRPWlppMF8yaHkxb2pBM1Q1cjBSbkJhQU1TRUphME52ZVZaQ0hxY1E3TTRCaHNwRXliUQ?oc=5",
-      "fonte": "sampi.net.br",
-      "publicado_em": "2026-12-18T20:07:55-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Notícia: > > Trânsito intenso de fim de ano eleva riscos na Fernão Dias; tombamento de carreta cegonha interdita trecho próximo a Lavras - Jornal de Lavras",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1UkdYX3NBVUprZUdfZFRTY3VKM250cW13ZE1Sb1BEdVJERHcyYV9pSG4tMjBWYXROVHhqeEFIRlBsZFJHUmtsWGJmRGJYWGRZRVNzUGlPSXBwNzdRMS1oOG8wWWZiNDlHaGVlYWFB?oc=5",
       "fonte": "Jornal de Lavras",
@@ -633,6 +634,18 @@
       "severidade": "alto",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Plano de desenvolvimento dos Campos Gerais prevê ampliação da BR-376 e PR-151 - Diário dos Campos",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3pPSUd3V2g3WTAtMWNrY2o0Ym9QZm5OQXcxS185YTFwWWI2NWdRMWNTUTduS1Jib2cyeXpUQ3gtZ25Ha3Nnci1KRHROZEdTYkxMNUdjSkE3eGM3TmljU0htbEVDekxHLU9GeDRfQ2ZKTjUzakFNS2IxeGxnTnRoUFNwc3U2a3l4eENsbk1IQzlacHhkSC1VSGV5REkxYzJBY0FJb3diZzJnUWxBSTgwMXkxX3nSAboBQVVfeXFMTjUxTDN0VnRZU19qUUpRS1h5cG1GT1AxSmJZRE5ZU1QzUUI2Q1VmSUU3Mi1rYXNBUFFFcWxfTXRXbzNfTWFBcUZBVEtNMXpDVmJhVVF3cDNYSTdJaUhRdERqRVhrUWg5ZS1fSkF1SzFUaDB3cm5SVERFck1sbVN3amRNOHk2eW5NV2h1dWd4R3dJTVNRakNRdGRqYjhWTGJVUlkxYXhxTGhveFpwUmU1OXJIUy10S2NaZzVR?oc=5",
+      "fonte": "Diário dos Campos",
+      "publicado_em": "2026-12-18T17:24:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376",
+        "PR-151"
       ]
     },
     {
@@ -735,17 +748,6 @@
       ]
     },
     {
-      "titulo": "Motorista fica preso às ferragens após engavetamento envolvendo quatro caminhões na BR-116 - Canoinhas Online",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWlOdVdRRWY1M3RNdVBiMWlSQTBOeDd5ZXdaU05yMTZBRTRPXzlrS3BaR2VvNlY2ck41bG5FRFZVLTduZDFBanUzRXFTX3RManFDR0VMbnU0eDkyNlNvLWdBZ1lMUm9aNi1GNzYzc3EtQmZBYXRRTVBhSWJGeVlyQWlSLWpCOE5aRk42NE5sVmM1bFZWSi1zU1pHYw?oc=5",
-      "fonte": "Canoinhas Online",
-      "publicado_em": "2026-12-18T15:19:06-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Três acidentes na BR-376 deixam um morto e provocam interdições no sentido de SC - CBN Total",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkNFTUczWlp0YjJxSUVkWGlLY1hrdlJ5U3Q2NDNrTlQxd2pfWFRmNUQ1LTFxMEJhdnRsUGp5dl9XVTJoVTdlYnJON0hBT0JFX204b0FZRVhOMjhpdWx4a3htR1daX1BHQXhvUGNTTkZVYmdXRm1QTUlRemZ6MVJwdHlxOWxNY2tBbTJZdTJ0TmY0WDUyNWFnaFVlQU9STUFST0FxQnBjT0dvWDNTQlg2T1FVcw?oc=5",
       "fonte": "CBN Total",
@@ -823,6 +825,17 @@
       ]
     },
     {
+      "titulo": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaldubXhBMHh3SzJweXFSOFhDc3JDTEVYZV83MGc0ZzFhb1J0M2xPNVNsQlJLdkh1dmFhRjlnTHZYS01FYUJCcXNpU184VURTY21WZTcyOE1sc28tVG0xYlllcFhrUVpfRnVER2hBX0dIbjVWT2JFWHNFMUkxdkcxZWxHRFBWUzhCN3IxcllHWGcyaVd3ZXRsZGFjaEUwVXJOVTFHWENESmVVbS1pTF8zZFRrX0FBTFAxaHQ0Yncwdjc?oc=5",
+      "fonte": "O Diário de Teresópolis",
+      "publicado_em": "2026-12-18T14:27:51-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Capotamento de van na Rodovia Anhanguera mobiliza Corpo de Bombeiros em Pirassununga - Repórter Naressi",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWldDUWtQMlVpcVl2S0xwTnlYU1dBR0xacExjZGFsMEdVdTZhdnVHZTUxd2FOcXZ6ZHJVY2dvVEc0RmVhdkR4RkRoS3FFbGE5STFBWHZZc3I5UHJOUUVjRUZoVmlKX19kMXdoMW96VWhyNU1ObEdwZ1E4TDJZZGdKbFlLc1drTUJpV002emhySmxVbFJ2MENjS0V3S1h5SUpVbHRSSXlfVkwxTTVCbUpOMTBYTTVmdW4tQUJJY2VHOHNwME1xWHN1bXpjNHFyUQ?oc=5",
       "fonte": "Repórter Naressi",
@@ -875,6 +888,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Engavetamento com cinco veículos deixa ferido grave na BR-101 - Guararema News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMXlQVDk3eVVOYTJlelV3NkNuaEx5d2phNDhnR2c1QTdaZVFNajR1MnlSbnRjZ2JZWUJ1bUo1aXJPQWZiSk9PaUlKMlJNOFFDQzlIQ2pGQklQa0YtZklFTVZnVVBLZVJpVnQ3WkxJa0lkVFEtbHVSWVl5b2hpRi03ZGwzNVJ1TDVzcUhWQVpSelBpZmhWckJwZ3M3Zml0TU1jMHc?oc=5",
+      "fonte": "Guararema News",
+      "publicado_em": "2026-12-18T14:00:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
       ]
     }
   ]
