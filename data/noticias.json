@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-19T20:10:40.531256-03:00",
+  "atualizado_em": "2026-12-19T20:13:19.330682-03:00",
   "estatisticas": {
-    "critico": 20,
+    "critico": 21,
     "alto": 28,
     "medio": 5,
     "baixo": 23
@@ -173,17 +173,6 @@
       ]
     },
     {
-      "titulo": "Acidente na BR-116 em Jampruca deixa quatro mortos em MG - Rede 98",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbm9ZVElHa2p5U2prZ0QzQWd4dzN6MUEyY3RnbEVfWFo1X3dfMGRfTGxIZFQzRDBzVzNpcHZHdGRSMlNkeERFU2g4WVIxTE13OGlqUzFOX05RTmRVZVZSa0VkWlJCeF9UVVJ5UmVQSVZFaThsUXgyT2NzcTZjMzRYTmpBMWl3S1FmYUE2VzBSb2FxbGFCNmNseko3dw?oc=5",
-      "fonte": "Rede 98",
-      "publicado_em": "2026-12-19T15:25:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Capotamento deixa três feridos na BR-381, próximo à Parada do Bolacha, em Oliveira - BH 24 Horas",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUVVHS0tlVnFfVHZWUi15Mi1vX2gtaGVULXVBclFUbWZCdDRZVUtIT09XQkdiLUlUVEJ3WFpwbjlvZ3JxbUJVS3RZSk1xbG5EVDhQVkdGblE2NDRrYlZ4SzdJdjY5TnFiR25PcjVScjgxam5WY2xSVzBiM29RbW5ZOTVndnYzMlRNOWZ6VG5DMzdtTDZka3Nrci1aY1FqQjJ1TlB2dmxnVFFNVnhuelhnTGs5cS1IZUhVc3RkcHN6RFYxUllZT1Ywdm42ZGRLazQzd1E?oc=5",
       "fonte": "BH 24 Horas",
@@ -313,6 +302,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Quatro pessoas morrem em colisão entre carreta e carros na BR-116 - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSnE0bld3YnpPQUhBTEtWa0hubFhrYUh3UXdUSXladEhfQVVteHlDV2JwblJlaVZUZjBGS1FnWVhCc3dmd1dPT3ZmcnY3MzFRSTJvZ2hsV2w4WGxMajduZkRzS3V5ODM3NC1iYWFaNTJQMkRSV0tTVWtibFJXVnNqcWhuUlJ3aURWeE1pTVVCZThUdjFlZ0liVTA4dVlvSXZKTzNpZW1OTC1Uc2wwVktF?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-19T12:30:31-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -566,6 +566,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Capotamento na Fernão Dias deixa três feridos em Oliveira - Portal Gerais",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sSk5raE96ZDZhZlY5NUh2Q2FjeExqWlFJUVFwZjVIdGNaWERET2ZmQ0VDcEFSU1Nvdi1OdEFxRE02NjgzMVhSdkVuNjZPd3NTeC1Mb0N4ekU1TjB4WG4xSTNRMVNJRGM5VEtTWFg2REs3LTRCR0tOUV8zRQ?oc=5",
+      "fonte": "Portal Gerais",
+      "publicado_em": "2026-12-19T08:31:56-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {

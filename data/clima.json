@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T20:10:46.749641-03:00",
+  "atualizado_em": "2026-12-19T20:13:24.644435-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -50,7 +50,7 @@
       "icone": "⛅",
       "max": 27.4,
       "min": 23.4,
-      "prob_chuva": 98,
+      "prob_chuva": 100,
       "chuva_prevista_mm": 6.1,
       "vento_max": 11.7,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -230,7 +230,7 @@
       "icone": "🌦️",
       "max": 31.7,
       "min": 20.1,
-      "prob_chuva": 97,
+      "prob_chuva": 90,
       "chuva_prevista_mm": 4.3,
       "vento_max": 18.8,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -248,7 +248,7 @@
       "icone": "☁️",
       "max": 30.7,
       "min": 21.3,
-      "prob_chuva": 100,
+      "prob_chuva": 97,
       "chuva_prevista_mm": 20.1,
       "vento_max": 18.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -284,7 +284,7 @@
       "icone": "☁️",
       "max": 30.9,
       "min": 20.9,
-      "prob_chuva": 98,
+      "prob_chuva": 97,
       "chuva_prevista_mm": 11.3,
       "vento_max": 21.3,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -302,10 +302,10 @@
       "icone": "☁️",
       "max": 34.7,
       "min": 24.0,
-      "prob_chuva": 66,
+      "prob_chuva": 93,
       "chuva_prevista_mm": 1.4,
       "vento_max": 13.5,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Jacareí",
@@ -320,7 +320,7 @@
       "icone": "🌦️",
       "max": 31.3,
       "min": 20.3,
-      "prob_chuva": 97,
+      "prob_chuva": 90,
       "chuva_prevista_mm": 3.4,
       "vento_max": 23.8,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -338,7 +338,7 @@
       "icone": "🌦️",
       "max": 31.0,
       "min": 19.6,
-      "prob_chuva": 97,
+      "prob_chuva": 94,
       "chuva_prevista_mm": 4.5,
       "vento_max": 24.9,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -356,10 +356,10 @@
       "icone": "🌤️",
       "max": 29.7,
       "min": 20.1,
-      "prob_chuva": 69,
+      "prob_chuva": 96,
       "chuva_prevista_mm": 1.7,
       "vento_max": 24.4,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Esteio",
@@ -410,10 +410,10 @@
       "icone": "⛅",
       "max": 31.1,
       "min": 19.9,
-      "prob_chuva": 64,
+      "prob_chuva": 76,
       "chuva_prevista_mm": 1.0,
       "vento_max": 12.7,
-      "alerta": null
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     }
   ]
 }
