@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T11:56:36.770132-03:00",
+  "atualizado_em": "2026-12-19T11:58:24.425973-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -194,7 +194,7 @@
       "icone": "🌦️",
       "max": 22.9,
       "min": 19.2,
-      "prob_chuva": 96,
+      "prob_chuva": 100,
       "chuva_prevista_mm": 44.4,
       "vento_max": 28.7,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -212,7 +212,7 @@
       "icone": "🌦️",
       "max": 28.2,
       "min": 21.9,
-      "prob_chuva": 95,
+      "prob_chuva": 100,
       "chuva_prevista_mm": 27.6,
       "vento_max": 15.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -230,7 +230,7 @@
       "icone": "🌦️",
       "max": 30.3,
       "min": 20.1,
-      "prob_chuva": 100,
+      "prob_chuva": 97,
       "chuva_prevista_mm": 11.1,
       "vento_max": 13.6,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -284,7 +284,7 @@
       "icone": "⛈️",
       "max": 29.1,
       "min": 20.9,
-      "prob_chuva": 99,
+      "prob_chuva": 98,
       "chuva_prevista_mm": 17.2,
       "vento_max": 18.7,
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
@@ -302,10 +302,10 @@
       "icone": "☁️",
       "max": 34.1,
       "min": 24.0,
-      "prob_chuva": 93,
+      "prob_chuva": 66,
       "chuva_prevista_mm": 1.9,
       "vento_max": 15.2,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Jacareí",
@@ -320,7 +320,7 @@
       "icone": "🌤️",
       "max": 30.1,
       "min": 20.3,
-      "prob_chuva": 100,
+      "prob_chuva": 97,
       "chuva_prevista_mm": 6.5,
       "vento_max": 19.1,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -338,7 +338,7 @@
       "icone": "🌦️",
       "max": 29.6,
       "min": 19.6,
-      "prob_chuva": 100,
+      "prob_chuva": 97,
       "chuva_prevista_mm": 5.4,
       "vento_max": 19.6,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -378,6 +378,24 @@
       "chuva_prevista_mm": 11.3,
       "vento_max": 18.8,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Itajaí",
+      "uf": "SC",
+      "temp": 25.6,
+      "sensacao": 31.1,
+      "umidade": 91,
+      "chuva_mm": 1.5,
+      "vento_kmh": 3.6,
+      "codigo": 95,
+      "condicao": "Tempestade",
+      "icone": "⛈️",
+      "max": 26.8,
+      "min": 23.2,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 20.3,
+      "vento_max": 10.5,
+      "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
     },
     {
       "cidade": "Betim",
