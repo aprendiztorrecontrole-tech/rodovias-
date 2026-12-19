@@ -1,12 +1,35 @@
 {
-  "atualizado_em": "2026-12-19T06:16:03.155155-03:00",
+  "atualizado_em": "2026-12-19T06:41:26.027956-03:00",
   "estatisticas": {
-    "critico": 30,
-    "alto": 26,
+    "critico": 29,
+    "alto": 25,
     "medio": 5,
-    "baixo": 26
+    "baixo": 25
   },
   "itens": [
+    {
+      "titulo": "Bahia terá R$ 14,3 bilhões para BR-116 e BR-324; concessão foi para a BTG - Portal NE9",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FRVdSVzM5YUpQVkhJeFpzVjI3V0RXbVFoSm01SVFCSnlEUDRMRkwtQW1EanQyWnZJbjVMdXhCQTVKRzFvb2pFZjlyNFZLeGR2TlhJOVM4U1VkNF8wRWdubndDM2RSTGpNYkRXbHRzYUQ5VTA?oc=5",
+      "fonte": "Portal NE9",
+      "publicado_em": "2026-12-19T05:53:37-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116",
+        "BR-324"
+      ]
+    },
+    {
+      "titulo": "BR-381 deve ser totalmente duplicada até 2032, garante diretor-geral da ANTT - lestemais.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQajM1N05RUkVaNDFRTVdvcUFaU0I2NHNGcGRiN2RGaTc0d213UXFBX2FhMzRyMi1RSndGc1RxeGZMOFVoSjBFaHJwS1I0Q28zSHEzZGhtUXc3QTVOY3NYN3VtRktGQmMzdVpVQ2c4aXZuOGowWjBKQXZwT3NKRUQtcXhBSUtCaUI1RW1zMEJUMUIyejc3V2ItX0pWY2JRZw?oc=5",
+      "fonte": "lestemais.com",
+      "publicado_em": "2026-12-19T04:22:41-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Caminhão tomba na BR-116, em Ubaporanga, e deixa três feridos - Diário de Caratinga",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcERxQVRYUXFwcDdIRkQ4akh0MTFONk9fZzhIQjgxNFBXMlBMTnZvdEFZQkR0SGFqQVRHYmp0azJXRUhGN1pDV0ZuY2JIX3BxRXhFV1RlTU5IYUVXcGJ1bGpYUURERks3dnRKcVZBUy0tMWJUal9ScFFPQ3d5ckM2RWhRVm9SMFBIZG9OZG80eWlncEViN0dmdDNYS3FlYjVHZ3c?oc=5",
@@ -493,17 +516,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre moto e carreta deixa duas pessoas feridas na Dutra, em Taubaté - G1",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZFg4N1d6ZllGTXBaNWkyQ0xDSFFfai14SWljNmxvV3hHMFR5TllOSFdXUWxQNzNtUjhITVFFSzduWjg1N2R3S2MtUHVvWDNiWGZYTll1NXViNlhDLVZPQmNzTFpjUUY1Q19mbm9TcWh5TFlpRnpCMHBPN1Z0b05FSFZTT3FvVHBWZEd6a0dHaUhiemZwUHY2a3E3aTk3M3I1QlhGSlhkeEs5QjhTajJjTDQzVFgxd0JWSjN4SkdXdUhZVjZXM3R2QzlCTUFuMlJpQ21oY3dEV1VZajJ5Nmg3VEVR0gHwAUFVX3lxTE9POUtlN0Y5dXVYQzg0d0hXZERTREtqNkY2ZlpNdWdWeGJvMXpJOXZJeHY4R19XbVVWd2JzNXdiNkUyeUN0d0ZpUlNpUmIzdlUxdXB5NXk1SlcwckhKa29mRVh1bFZrazh1a2RQWE44Y2dSb2FIRERGV3hTVEhXVTJDVkVsMU82WmtJeFFGdS1ZRDBuNTBtbWhyUmRKY2ZqRmRQQno1SWc3VEZyOUJiSjZ1S281UVQtdjdNWldmZVFYZ0tUWGd6SXFhemp2N1k0YnBKd21zR1BlbHZ3ckFWX2t5MmJ5NW1KX3hubk5INWE3dQ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-18T12:53:39-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Pedágio da BR-116 vai ficar mais caro entre Curitiba e São Paulo - Bem Paraná",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTU51bWhWTlNoM1gzcHhNb2tjVUNBbXJwYy0zX1NkNEc2dnFfMFplOHVoSWUwS053eFJIeFdEMTRKMC04cFYyQlU0a0VGa3p1UVlvZno4TS12c0VRb1p5cmRabWJKZDNCMFR0Z0hFcjhLdVVFcEtHLW0tWlNiZl80elRwMlNxTGdienBiMmxUS05mcDhYSEHSAZsBQVVfeXFMTVBORnpiQXVXX1QtQXZPNDlQTEhvUDJsUWRZT283V0RaODJ1T1RBSFhUbTZmOEVYaDdHUnQ3SFZ3NG10dzlmU1N1U1BENW1JOUdITDZjeS10T2dhZGxYVHRzSV9fdzJQZnZhb3cxZFVCMXdHdnVLbXRRdnZlR0hzR2dWV3BTSVpTY1RrN3lqWHJpRFZvc3dzOERieXc?oc=5",
       "fonte": "Bem Paraná",
@@ -670,6 +682,17 @@
       ]
     },
     {
+      "titulo": "Morre segunda vítima de grave acidente entre carro e micro-ônibus na BR-369 - GMC Online",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMF9DX1FKSTZYRXVOeHNPY3RSR25HcUtOVDFDUURZaGlqQ1V0b3B5SkRfSEVpNjhZOElFenM3NElsM3lVZ1R6YUUwcDdwbzhBb2dYcFZIeWpjQ1JidW9GQWo2a0pVQktkSklORUxQdFBRcmRaVm96eEl3blNPWGZCa0tsaVA1SnVKTDh2MEtaS3kteHZGTDliTVNsdDhUMENsQ1lyNjZPQWtUNWFhWjUxWnRtYkNOTkxQ0gG-AUFVX3lxTE0wbHlRWlE4SEQ0SUttMm5mbEhxdmh6QVp6Y08yRTUwSTBEMWVGZ0VSZFhveF9YTU9lNmc5X1lZaGZZZk5nRXB1ejVDSTdFcXdkb2o2clNmTWtYNmR5NzdyaktWeTBuSHdSLTI5dWlpM1Rqb3FGZ0FUS29TandQSTgtd3RudWhtMng3WUxPaGNCYXJnZWM4SXdWczBSanM4ZTNjLS1VTkpINnFad2pBcnlQNnVyT2VlcndIMmhSVkE?oc=5",
+      "fonte": "GMC Online",
+      "publicado_em": "2026-12-18T10:31:23-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "Moto colide na traseira de caminhão na BR-381, em Timóteo, e deixa dois adolescentes feridos - Vale 24 Horas",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3ZfLXpUYnROTEYzX1hBRUJfZFdMckVvYW9UbW5QSEwxcmNYZHppdHoxXzQtUEZKOVlicW5HNGRaVUZZSm5IandRZmlRZEpNOHVZUy1hS3ZmX21xNVJvYUhDSE56VUExMmxiLWlSLU9rWHlOZ0dlS3diQnFuS01yTW0yQXY4UnFSZl9wd2hlQUJVNEdON3hRWjBWTnkxVVd1dVNVTWp6UkRnLTdmdmNjbjFRMzFHYllqS013NkNtckc3Uy1kU1E?oc=5",
       "fonte": "Vale 24 Horas",
@@ -780,17 +803,6 @@
       ]
     },
     {
-      "titulo": "BR-381 deve ser totalmente duplicada até 2032, garante diretor-geral da ANTT - Jornal A Notícia",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeHpjYkdRd2UwU2JGTEppUlBFLTIzbjhJUG9ySTZTTFp2TXhtY3d1NGNLLXpUUnc1Ym1DaXBGVE9yMUgyTTB2UTd3S2tBM1NHYzB6RmRoQy1jN1dxSmxBRFRSSERWU3NTb2o4dUhYZjlJMW1USTJFTTg4WmZKQ1hLbll4MTFrblBRc1VZSlJCY1lWU3lBNXhRUEZ4VUNBS1NmRGNsWlYyVTlBRnk1alBKOWpKR05QaTB2enZNNXJjaUdWUQ?oc=5",
-      "fonte": "Jornal A Notícia",
-      "publicado_em": "2026-12-18T08:49:04-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Colisão frontal entre duas caminhonetes deixa homem ferido na BR-369, em Cascavel - RRMAIS",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaExhd3EwUDh1RGRRWWl5MzNteHBTNXlOWWFDckxPZEhKc3FjSm02ZERyY1paMWlDaU9BeFV3YVA3T1pSVFdUYXhLcGRMVmFUUzNEX2NkOFIzS0o2LWZEcm9VYzNMNGpTVHFwTGtoS1BVRkMwb1gwRm4zVmFodDM5c0hZalNmNFg2d0tRZDFEWDBhVUhMdDZQd1JCc0hsYWwwazVmcHJVTmt6VE1FOHZ4SmdERnVLZmtLZ2hSUVNDSkRlRGNqc0w1b1lBamw?oc=5",
       "fonte": "RRMAIS",
@@ -890,17 +902,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento com quatro caminhões deixa motorista preso às ferragens na BR-116, em Monte Castelo - TopElegance",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYVpDZVJ1Xy1yYnQwTkc1NjZHMUg0a0pVd1Z1R3FwalJTZkRXNklteFFyOGcwclZTNTByQm5oeTlMMUJjTVVvUlk3OXpKS2tPSnV3M1VieHpvdlpQSWRkaFJ6a0xpejhOdWJwUVZndEJBT25kMVkyR3RTbXRvd0tpZUVsUkdSTkZIQWZXQWlSUmszbFRSMXBqc1h6eDFGXzdFNmcwM0NDUWM2RjFIa3JXTkZqSU50TlA3bHFSNVdncU9EU2x1US1GOGRndnJBYk55dGc?oc=5",
-      "fonte": "TopElegance",
-      "publicado_em": "2026-12-18T07:18:51-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "BR-277 ganha novas pistas e iluminação antes do verão; veja o que muda para quem vai ao Litoral - Banda B",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3lXLTNLVTZyNjVxVTFIUmp6N0dWRXlrbEdSdVlwLWtueVNyQThQRVlkVlR1SzNyYXpVc3VDRFZ3dFpVUXVmWjVmY1ZSU2YwRUNzNDJnVHpBQXZKTTRmYTJucW94N0luUkhGU0h1YjY4YmRHX01xdENXaXp1d254N2l6MUhwSXVrTjRGZVZTWDA0bGRRcXNjTjFZY29oay1LbFJuNnpRemNrWGh5a0JyN0J5R05KQUdQeEZNSWNXNjJSbHlqYXI0Z3NR0gHPAUFVX3lxTFBBQWxQYnFfUGpTbEJPWmh0OGRKUW4tVVB3d0tUV0NiOUVZY19PanQwZ2lraXpla2tVaEZTaGE1dER2SmoyQVZURE1kbjhhMlFjNE15OHdkSFJYUmpBUG15Z3JhcDd0X2VNRGFVT0tkYUpVaG9YTzJfU09leWZrWE1qOU5ycGtCMEE3N1JJYXdWMEVJbFZrTmF2Qk53WjdmUHcxbzRleFNwOE81ZGE4VzJuLWRUWS11T2ttZkQtUlo0dExLcXZBak04STBlWmg5NA?oc=5",
       "fonte": "Banda B",
@@ -931,39 +932,6 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Morre segunda vítima de acidente entre carro e micro na BR-369, em Corbélia - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EWHlvMFVVS29nSXBOcFAxSjZ3R09maF95VWxyYjJzXzFHdXJmNkxoLWp3N3pjeFBweEY5Z3piNWJEaEFwNkpXU0FPcw?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-18T06:37:26-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "Novo Posto Policial na PR-423 reforça segurança em Campo Largo - Agora Litoral",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ0dmS0ZSZmk3Y05WUGRRUG15THJQNDh4QjVwYmpjcE5WOFIzRFNNLUhhNkRlLURIeDB4VWw1MVd2UVNjWWlIQTEyVjBPNHZQbk83WTkzV2NTamdrRFE1Q3BvVVBpcDllNWpIbndhOXZpenNLR2hUOXY4bVhiZm9RRDdqOERRS2NkR3d0eEZVNkFHNEFFbUZQaklXblFpSjB1Y2dpZ1VwZW1WNU5ZTERQZGF2ZnlCUQ?oc=5",
-      "fonte": "Agora Litoral",
-      "publicado_em": "2026-12-18T06:28:20-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-423"
-      ]
-    },
-    {
-      "titulo": "Tragédia na BR-376: motorista morre após carro bater na traseira de caminhão; novos acidentes complicam rodovia - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTnF4WjNSMVJDanI0YjB1a2xSdVV0dzJiVlJzdkhQS0FRbGlZcE4zUERPNkV3SG1jdGhmREk0XzgzcW11cHJGLW5JclU0elFuNERzWmZRem40cW9IdEE5aUxvN3Y0QllackM4aXJEOThoTEtXdmFtenAwZEl5Y2RKTWx0QUtlYVMzbGVjQjZISFZjaVRFdGZ1MW1FWkVZOFFvTEZPY2g5a3FqQVk1TzMzd05Ybm5BVm9uWTAwbmhUWWQ1WGRWbFdsZksxc2xpR3dsSmt5dFpEZk5Kd9IB3wFBVV95cUxQTWhqQ2lMT1hhUHRraHNOVU5QbVFvTnJLVTc4QWZVNlRBd2VoaGVkc1pYRmZpTXVXb0I1QnJGTmtzbDVMbmJhaFRJc180b1pnSEpvUnhsMmZtdXJsam0tSHRDbEJKc3dYcWFLNzNHcTVFTzJzRTZuU3IybzB4dkcxSU5jQzRQWFFGWHBvTzdEalJkMGx5Q1I1VmVTaGpJQ3hJRW1jQzZMV0M5cEFHZ3NEUkVfOEl5ZElHRUI0R1QtVEV0aTRab0h6LWE2Ml9MbG5naTh0TmRfRUVhRXFyZlJn?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-18T06:19:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
