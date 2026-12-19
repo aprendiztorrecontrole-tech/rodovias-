@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-19T09:14:16.542280-03:00",
+  "atualizado_em": "2026-12-19T09:36:52.086035-03:00",
   "estatisticas": {
-    "critico": 31,
-    "alto": 30,
+    "critico": 29,
+    "alto": 32,
     "medio": 5,
-    "baixo": 21
+    "baixo": 22
   },
   "itens": [
+    {
+      "titulo": "Vídeo mostra estado de carro após acidente que matou casal e duas crianças na BR-376, no Paraná - GMC Online",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWUMyOGY2Rk02TG9MMUtZaFBQWU5NajhSWXJVcmVaRm9JZWZRdlY1WnhwNWx2aFNsQnNDMm9KMncxWmhCUnJKM2VSQk9SaGtQakM3cnBLR1NhRVl4alljUEdMNDhuTU1WTFdvVkFNdnMyWEtqRUt5VzhZWDRfR093RU4xNVh5WFV3U2dzYTNNVHpmdnFxOXZtRllySkNXeVl0U0NuZ1ZaYjktTENRdXdrNndxNUp4dDlPSU9XdXBVVEFPN0dwT2l5TTFJWUFTcG02cGfSAdcBQVVfeXFMUDBDYW53ZTFjREdpYUd3N1Y2TzduV1VoRW1HcFpNY3h6WFZyd2NESkRkX00xWk82MUpxajJnS0pNRzAzMWs0S3JrZEFlRDF3RFQtVExpUXMxRl90RTA3QjA0WDY1bzZfZ1pKTFFRMHBpTGFobnhzNnJKLXVHNlpPdVFIVS0zdEVkTllqeXMwYUZNV24tbFFGb2t5Z3pQUVhYNmxNb3FEbS1LZ0FDZWFqdXc5bHZiMVlqVnZpUUUyeno3MF9HUmZtaUJPNEp4eGJDVE1iVURIcnc?oc=5",
+      "fonte": "GMC Online",
+      "publicado_em": "2026-12-19T09:27:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Carro capota na BR-116 em Papanduva e passageiro é ejetado do veículo - TopElegance",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWkktd1NfbU9ybzMteTZWTTZTR1Q5am5pQWJTamo5UElJY2RTQVlUc0EyR3RfVU1rdGhONFFCOEU4UmFjSk1LeVUxU3FqSGZiTnVENHc5S2l4VVRycXNYSWZQamprbjlYd0k4OEZRRFBwOWtIVUtHVk83OWFENUxtNHBoZ1BTTTZYQV81YWpfaDJvVFZkdjQxN0NwNEhKdkZzQWVrYzREeFVGNDlfVHc?oc=5",
@@ -49,6 +60,18 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "ATENÇÃO - Obra na BR-494 aumenta tráfego na Fernão Dias - Folha do Povo Itatiaiuçu",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU1lRSlBmRHBTY2xWMTBZeG5Va3p2WC1uVG5FMC1rWDNfQlNjV3FNQkZtM3hlZXBtSklYRUVubEZuWUJ2R3lfZFp0QUhzX0ZFQ3ljVW9MSWtiMlpsMXBwaWpFV0NFOUlsbXl6LS1IZXl2R0wtNllPUkp3WV9oUk1XMnZkT3RHTjJTRWExUDFQc29qMGM?oc=5",
+      "fonte": "Folha do Povo Itatiaiuçu",
+      "publicado_em": "2026-12-19T07:58:45-03:00",
+      "resumo": "Obra na BR-494 aumenta tráfego na Fernão Dias",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-494",
+        "BR-381"
       ]
     },
     {
@@ -350,6 +373,17 @@
       ]
     },
     {
+      "titulo": "Diário | Homem passa mal e sofre acidente na Via Dutra, em Taubaté - T7news",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeV9JdFE1T0NsbWJzYWRFRW5mbi1VTkxsTzhQa2JnanJ4Wkp3QTRaaVdiOHlKOUMtTGtnbTdOX3ZUZ2RweVBwY05nVHpraHA3UlZmRkg4NWlUdUpWS0gydTY2UXJYdEhsbG85NFBBWldyMDdYcWtzWHJUanVsRjhHaDlQMUNRRzlpV2tWUkxjcw?oc=5",
+      "fonte": "T7news",
+      "publicado_em": "2026-12-18T18:44:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Atualização PRF: acidente com seis veículos deixa motorista gravemente ferido na BR-101 - Rádio Araguaia",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNHU2RTYxZ3hnOGZwRF8yYU5wb1haY0JvQ3AtbHFyTktsTjJsdjgwT01MeUxscjZCZkRsenNQU3RXd3JzcHh1SDQ1bm1jVUtLdEdWRkdmWVB2YmJBU3lhcEtvYWt2NnpydHpjVmxlSW5GX1NkT1B0MUx6TkRYcm04Qks0VTBGMHd3VnBuMmYzd0E0dW1xdjBacDNWNU5BeE84OWtTRzNVU19qcnZoc29MdmZwbGtvNE9JeXc?oc=5",
       "fonte": "Rádio Araguaia",
@@ -511,17 +545,6 @@
       "publicado_em": "2026-12-18T14:46:00-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Casal e duas crianças são vítimas de acidente grave na BR-376 em Ortigueira - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUjE0cU1vd0VVaE9KV1AtVFduaV82cHNCNUswdEJBQ0xuNTYtTktaT2h0LVVSV2ljYnVGcFl6aEYtN2VfZjFLT243NmxqTW54MDloWHV6QWxuempNNjU1Y1BBRXJVbWJ5dnV3NWs2b0JENVZlbzgwRzRfVzhTaUZrM3ZXZjhFSlMxdEJRbFMwUTgzU2hOTVVPNS1qaGNEa1Q0UmJmZkdIVXJGTUV2YV90eUpfcmd5d9IBvgFBVV95cUxNV3l6VXc2QXI4S2FUS25UbkY3SllINXpjR255bjdUMkdSc1ZiS3dpWVM0TU9FcE1ienc2ajlmUG5Lb1JRRjJET3hhWDdGQThyUG8zSmd0Q01vSHRYM01RQmZORlcyTlBETnB6THdPSkRWU0tSZ3JzMXZzOEdmNnRiTTEtMGFCczJCMUdZWm9uMTBHSzhhUGxXc1kwdXRwcWF1OENnSXhmQ19uNHdzNEo1Y2lnOHpBSGhaZlpjTDJn?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-18T14:40:29-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-376"
       ]
@@ -803,6 +826,17 @@
       ]
     },
     {
+      "titulo": "Acidente fatal na BR-376 provoca fila de 18 km e nova colisão no sentido Santa Catarina - MZ Notícia",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTnhqZU1aakJUaDJ0OGJyMnBSaFBDeVdOMU5oM1lPU0h4Wmx2TldIYXZEYjVJbFVNZlRUdFhPclN2aDhTTjNnZDJ3SzBLRGZGbDZTR3JjaFlLVTJNOXdRYjFTTllCdkF3RXFRY2dTU0RDVENybVk0ankzU0dtQVRMaTdadkZZVXEtOWRlWkFBLURoa2FJNDA2cXd0NnVJbUotV0dkM1pqZVR2RXhnSzhzbnUwcw?oc=5",
+      "fonte": "MZ Notícia",
+      "publicado_em": "2026-12-18T11:06:59-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "VÍDEO: Segurança presta apoio a dois jovens após acidente na Rodovia Anhanguera, em Pirassununga - Pirassununguense",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTJSQklnUExMM1Q4aHJEbF9WOFRseUVTUTMtaHVpS3FpV1cwcXVlMlZXbk1CT05mS3NreGVOYzVzZkU2MWc5YUdfOW5WYldtOHFQaTl6VHg5LVZrOXA2X0pLUFpSMHpyTUlCZ1dLV1hVSG5SQjg5dVV1SFcwUkcwd3JLV3hfdUV2cXI5V0FOcVFHZjZxblVsUDJEdUtNRXBSQUlpc1Zfd2l6MC0zdFYzcGEtdG5WSnBuRzFCcm94S2dmRWhpYUE?oc=5",
       "fonte": "Pirassununguense",
@@ -880,6 +914,17 @@
       ]
     },
     {
+      "titulo": "Ultrapassagem em local proibido provoca batida frontal entre Fiorino e Hilux na BR-369 - Aqui Agora",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVnFZVjgtX1ltOUNNeF9VRVFBSzBwdEJFcFNqNGYxbndWeUhBSlNBc1JpY05SSElKbTBfdTBLdE1uZ2FHRHBremhGUURkRHk4WU5CWVpIUi13NFdMRnpkejRnS2lzUmc1dEZvV1FZMkRKRFc3TWl4UmZXNkVsS2pGNHAtRHduUHJSbHU2ZTMtZlhEUWRFZThmSEFlNnRidkZwcWdMQmZfdy1mYk91UDRJNHNUb2FrcG1ENHUyQ0hxczZWWjA0MUNjTjV2Z1Y?oc=5",
+      "fonte": "Aqui Agora",
+      "publicado_em": "2026-12-18T10:24:51-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "Moto colide na traseira de caminhão na BR-381, em Timóteo, e deixa dois adolescentes feridos - Vale 24 Horas",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3ZfLXpUYnROTEYzX1hBRUJfZFdMckVvYW9UbW5QSEwxcmNYZHppdHoxXzQtUEZKOVlicW5HNGRaVUZZSm5IandRZmlRZEpNOHVZUy1hS3ZmX21xNVJvYUhDSE56VUExMmxiLWlSLU9rWHlOZ0dlS3diQnFuS01yTW0yQXY4UnFSZl9wd2hlQUJVNEdON3hRWjBWTnkxVVd1dVNVTWp6UkRnLTdmdmNjbjFRMzFHYllqS013NkNtckc3Uy1kU1E?oc=5",
       "fonte": "Vale 24 Horas",
@@ -932,39 +977,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Engavetamento entre 4 caminhões deixa motorista preso às ferragens na BR-116, em SC - TVBV ONLINE",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVVJhVmhRVThQWWVjMXQ1WFl4dFNQZWN1RjNPZWYxbjNDYnBvQ1kyY3U2VS1uc2x0VGFIV2N2aUZibUpkaXBaaTNfTkNIdERRb0EtMGlmTUxTZkwxQTk4alFQeG9KM1doSEFySWxDaDJhdjVlejk5Z01VUDYyNE4wd3YwTWlfLWd4NURWMkt3T3JuUDVXTWstRmE2R2NVbzVnOV9JWm13bS0wUGc?oc=5",
-      "fonte": "TVBV ONLINE",
-      "publicado_em": "2026-12-18T09:48:59-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Segunda vítima de grave acidente na BR-369 morre após quase dois meses internada - CGN",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS2l0NXJuRXhMOHFSS2dzNmVxQjBwY3NJNmV5VjA4MUhKaUY4WTQ5UDJMRmxtTkpHUjV5TGt1eGR5WmVjc0JrYTdQQV9BaVJnY28tbzR4OFM5UHp1UXMwc2xmY1JxN1dsNkNaTG1JOUNRNU5tNWljcDNERkl0ZUg2V3NmOURpb0ladFFrLWtZLXRYSFpJNnJkQnFlRDVqY1JEaGZobEppZVJncE5Vd05QSDBycUxOZw?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-18T09:46:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "Sequência de acidentes na BR-376: um motorista morre em Guaratuba e dois ficam gravemente feridos em Tijucas do Sul nesta sexta (18) - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFIwZ01mTkN3ZGZTYXRKMWlKZUZRS3JjY2Z3aWl3ZXJFYTNQRXZuSXNNa1ZaY3doWGEyLTZoaUplc3VCOThiSUlsWFFncFhtRkJDZUtMQVRvdDRRNGZYMHU2eDFGR3ZfTjBzTkNpMFAyN0NOZjFtazRjRnpFQ25rS1BNS3pxdXNzeGc?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-18T09:30:38-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
