@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T11:12:53.345680-03:00",
+  "atualizado_em": "2026-12-19T11:20:12.536740-03:00",
   "estatisticas": {
-    "critico": 26,
-    "alto": 31,
+    "critico": 25,
+    "alto": 32,
     "medio": 4,
-    "baixo": 23
+    "baixo": 24
   },
   "itens": [
     {
@@ -205,17 +205,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Passageiro morre após carreta perder os freios e atingir veículo na BR-376, no Paraná - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGlSeHd5eUtlZVZkdGlWc0h3ZFA1M1V5MWM2M2tLeHE3eGFOalZHWHNzYlVTU0VXendkUnNKc3NjMDJ4d0gzWFFKaFdzZm9ucFJBSzlrd0hsbkN0Y3ktZ19Oc1dXNl9MMDNINHFHZl96SUxaRDdYZXZSd3h0QzVGZnFSRXNTLWYtTF9iY2p0MmFCOHMwRDM2dmRWMnp1WXlHOTc2RHAtb1N6X3RXTWc?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-19T08:09:22-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -684,6 +673,17 @@
       ]
     },
     {
+      "titulo": "Acidente na Dutra em Taubaté deixa dois feridos - Life Informa",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1JPd3dSSE81NU8yV2lYTzR3czJ4aWVRYlpKRFlyTTRzbk91RUMzZ1VLdU1aaEhPZnpGYTluMDlVS05IQS1wSFh0SG5PbTdvd21mb3AwTHlZQkdpYUMtUzd1cnAzRG9fYVZYVmk1ZGplT01WQW1ocl9CQ1gxUl8tekVvLWZZQi01LU40dE1CMGY4a0g2UVJScnU2MlcyV1BC?oc=5",
+      "fonte": "Life Informa",
+      "publicado_em": "2026-12-18T16:12:16-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Motorista fica preso às ferragens após engavetamento envolvendo quatro caminhões na BR-116 - Canoinhas Online",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWlOdVdRRWY1M3RNdVBiMWlSQTBOeDd5ZXdaU05yMTZBRTRPXzlrS3BaR2VvNlY2ck41bG5FRFZVLTduZDFBanUzRXFTX3RManFDR0VMbnU0eDkyNlNvLWdBZ1lMUm9aNi1GNzYzc3EtQmZBYXRRTVBhSWJGeVlyQWlSLWpCOE5aRk42NE5sVmM1bFZWSi1zU1pHYw?oc=5",
       "fonte": "Canoinhas Online",
@@ -932,6 +932,17 @@
       "publicado_em": "2026-12-18T12:12:58-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
+      "titulo": "Engavetamento com seis veículos na BR-101 em Penha fere motorista; pista é liberada - CLICSC",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUTFaZVBveEU3UDVUZGxUX0hmc2lZT19NRkM0UnlldlpublZ5aDJ6RlVQVjNjMjlWNEVfbUFpMFBQRHdwaGZhVi16ZWVkTGdvZnBPblNVYXFELU5rclNFOF9iSnJ0bzQ5V2ZkbXBaYS03X3lKZjdmYnk5dGl3dw?oc=5",
+      "fonte": "CLICSC",
+      "publicado_em": "2026-12-18T12:11:35-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-101"
       ]
