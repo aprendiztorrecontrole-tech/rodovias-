@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T15:39:09.725038-03:00",
+  "atualizado_em": "2026-12-19T15:41:18.972561-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -89,6 +89,24 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 22.4,
       "vento_max": 31.4,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Campo Largo",
+      "uf": "PR",
+      "temp": 22.2,
+      "sensacao": 22.6,
+      "umidade": 88,
+      "chuva_mm": 0.0,
+      "vento_kmh": 24.5,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 22.7,
+      "min": 18.5,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 18.2,
+      "vento_max": 25.4,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
