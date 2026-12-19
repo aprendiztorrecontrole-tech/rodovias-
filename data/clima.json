@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T11:30:48.374182-03:00",
+  "atualizado_em": "2026-12-19T11:31:57.126546-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -288,6 +288,24 @@
       "chuva_prevista_mm": 17.2,
       "vento_max": 18.7,
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
+    },
+    {
+      "cidade": "Cubatão",
+      "uf": "SP",
+      "temp": 33.4,
+      "sensacao": 37.5,
+      "umidade": 52,
+      "chuva_mm": 0.0,
+      "vento_kmh": 13.8,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 34.1,
+      "min": 24.0,
+      "prob_chuva": 93,
+      "chuva_prevista_mm": 1.9,
+      "vento_max": 15.2,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Jacareí",
