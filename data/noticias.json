@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T12:58:26.699575-03:00",
+  "atualizado_em": "2026-12-19T13:08:06.444429-03:00",
   "estatisticas": {
-    "critico": 26,
+    "critico": 25,
     "alto": 30,
     "medio": 5,
-    "baixo": 21
+    "baixo": 22
   },
   "itens": [
     {
@@ -19,9 +19,9 @@
       ]
     },
     {
-      "titulo": "DNIT alerta para obras e manutenção na BR-116 até 26 de dezembro - Diário de Cachoeirinha",
+      "titulo": "DNIT alerta para obras e manutenção na BR-116 até 26 de dezembro - abc+",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVJhMHprcUR5SHhnVE01eEhXTmdxZ1JDWU5qVnZEOTFxVUJjMDQtNUdrT3lDLUlYdl9IbW9LbVJ0cWJBeTdNLW1jMDJKY3ZvM2pFbEVMTGd4V1Q5aTBVbzhDdmhlSjk3RDJDVVBYR0ZNVTZ2LTdVQ0ZmMWhJcEpRbkdhazZzdWM0MzlPdHRqdmtjaXgwbWthbzVMZTJYZ2RhTVRfd0xrV2gzcnc3elVLRC1waWc?oc=5",
-      "fonte": "Diário de Cachoeirinha",
+      "fonte": "abc+",
       "publicado_em": "2026-12-19T11:26:23-03:00",
       "resumo": "",
       "severidade": "medio",
@@ -155,6 +155,17 @@
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR01CdmJyTUJWT0JzMlFTcXdMbGVqRUpBSk4xSUJPRUxVTmYxSlZRU3RuM3p6dlJZcnRKTXFqU0hTQko4amFBT2ZJdUJQb3MtVjlDRldzVXM5d0RES1BTVGZ1NDRKdzlqT3hLamd0QlpWb3ZPT1NfUVZzaG5fTTlORTR2U0RGRnZjQThkNnhTbG9ZT3ZYQlIyVEoyOENPUmExSUIyNmc4OVFBTGZ0M0MwNTZpRHlQX0ZKV1FWT0pZbnY5YWtmRlHSAcsBQVVfeXFMTVlwZ3RNT1NxeTBRSWptV1pLdEl4ekY1NF96czBUTm1HX09MRGFYdWppSWc0UHNmbVhiUFlBUjhlMUZkSHZJQ2ZNME1mS3VSS0NpMjVTZXFqUmkza3Ntb2w1SGdZVlhLUTZpd3A3VF9ieXZ0ZUU4YkhLVURUanZjRXA1MkFqeGlVLVc1ZzNndVUxa3AwQ29ITXd1ay01STlQVUwyNGxOUnZ4aXhYQnAzTDJkaTU2V1NsUzJRNUoxSjJsb2lLbllzbGdraGc?oc=5",
       "fonte": "Banda B",
       "publicado_em": "2026-12-19T09:52:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-476"
+      ]
+    },
+    {
+      "titulo": "Batida entre carro e caminhão deixa ferido na BR-476 na Lapa - G1",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT05UaTB5TVJReGFpWVNUejBsN1VzTzkyRW9DS3ltZzBvTzU2NW1Ydnc1eEZZYWxWRFhLWmNSUFdEbzZmMGxOMy1SQ1dwdElxSHJrZzk0SE9oLU43dXhjMmV6VGNYam5OczJCdEdGdGZ3eV9OYWVZQ0RtTHEyc25kMjNONk4zVS1xUWJUV0p4eXl2aENYM1pJcElyMG1takVtaGNSaDFGZEU3QldMT3I3ekV2eDhxdHp1VGNqT2pFRTJ3OUZGcXQxdUxrUnhEeTJpdHowc29DMDDSAecBQVVfeXFMTjB3OFhDTm1HVjdlaW9XWm1iQ3FKakZmN3dTSUl4Z0Vna3Y3UWhTaW5EOXB1VE5WOTk4NUd3YWtmNnlidWhvTUI2Smd4REJmRU14QTVpVG94MkVQRGdkSGdwZHZsYnhKWHVqbjlLWVNrODI4dEtvV3hnREppcnBHYlRuVkF0bHlaUHhWdnNtaXFrMXJRMGt3RlMyWUhsWGYyZ1B4MFFDcC1lVWE5bTB1aG5fNFVueWZmVHN3UnVLa01rY19QU295X1dERUlSamIydGNOcm8wTTc0U2lKLWNVZ3FvMXlxMlo4?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-19T09:42:48-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -899,17 +910,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Colisão entre motocicleta e carreta deixa duas pessoas feridas na Via Dutra em Taubaté - AgoraVale",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNemQ4amxEaHo0ZVVPZHpuYTBqTEUtODhpd3gwUnp2SldLYTlWX3RXSlZEaTRLcDd4QVUxN2ItWTdFYXFEVlVrb1p4aDFqbmI2OEZpLXIzclRkbDNvUzR6QUtBMHk3V1NSVHhIbmcwU0xhNUt1QWt5Y0p2cVkxMEJxeVVwcHV5ci05STBmcHJ1eTd4MXFwTFV0T25hbEtGOXByWWdzUjBtYThjRERXTFItak1TcWdlUWdhdEdRZzM2MUxXc3VXeVliNA?oc=5",
-      "fonte": "AgoraVale",
-      "publicado_em": "2026-12-18T13:33:54-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
