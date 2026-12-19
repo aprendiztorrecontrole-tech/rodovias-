@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T14:06:10.737733-03:00",
+  "atualizado_em": "2026-12-19T14:14:55.237692-03:00",
   "estatisticas": {
     "critico": 25,
     "alto": 27,
-    "medio": 4,
-    "baixo": 23
+    "medio": 5,
+    "baixo": 25
   },
   "itens": [
     {
@@ -30,6 +30,17 @@
       ]
     },
     {
+      "titulo": "Família catarinense morre em colisão frontal com carreta na BR-376 - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNanJEbHVvZnVWbVJCdnlLRW5NdFFPMkhBSTRtOHk4NVpmdFNzT05KZ2tXSkdDMEhyaTRjX1FNZWhWaFRlWUx0dXplOTBCb1FFcXhxcFhDQlRQWXViNzZjaU5aQzFLUkU2YkhrUXVldm5uTkx2N0pfNHNlNFpFMUxSZXhoanRKZHJXRlo0dXZ5S0huV2EtNFFrNVU3REowRUM5akpIcmEtbjc2d9IBsgFBVV95cUxQQkNCR3ljMlQzTjRIWjd0LVlrcFdzR1N6VTcxZFJDbmxnQ0g4amdVMVlCUmw3QWtLS1d0V2lXTi1nWHpEQ0FUVy0zSVZHd29adzJSZ0tlcXY0NUpxT3A3Y3NYS1VRNkhEZ0owMTVEODFsRENOQVdGaDBFNFdHMndoekktcmRaY21MdFpzQVh5YWp4TjdJU0R4UEZUQ0Z1a1FmV1VSTDh3d1p0T1hBd2p2RnpB?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-19T12:57:33-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Quatro pessoas morrem em colisão entre carreta e carros na BR-116 - O Tempo",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSnE0bld3YnpPQUhBTEtWa0hubFhrYUh3UXdUSXladEhfQVVteHlDV2JwblJlaVZUZjBGS1FnWVhCc3dmd1dPT3ZmcnY3MzFRSTJvZ2hsV2w4WGxMajduZkRzS3V5ODM3NC1iYWFaNTJQMkRSV0tTVWtibFJXVnNqcWhuUlJ3aURWeE1pTVVCZThUdjFlZ0liVTA4dVlvSXZKTzNpZW1OTC1Uc2wwVktF?oc=5",
       "fonte": "O Tempo",
@@ -49,17 +60,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Tombamento de carga interdita totalmente a Dutra na descida da Serra das Araras, em Piraí, RJ - A Gazeta RM",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTlE5bmRiWnBLOEVPQXRQZjJsM0l4TjNxeU9yWWpTcHQybHBDU1o4TDFmNVhuanJoOTJPMmExY29KaFNOT2lBYWx0dGozLXBGQ0NWejBLVG1FZlFFc2tIcnluenowM3M0dWQ3LVJkUEFGS3BtekdoNjJCZnU5bHRRVEVIQUFuWVdsN3VzT1ZFSkNQalZSSjRLWTF0Y2wxS0VnUXhEMVVXYkoyUDk1ZkN6WjJsekRCVVF0?oc=5",
-      "fonte": "A Gazeta RM",
-      "publicado_em": "2026-12-19T12:07:38-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -272,17 +272,6 @@
       ]
     },
     {
-      "titulo": "Capotamento na BR-116 deixa dois homens feridos em Papanduva - Jornal Correio do Norte",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUGVyekJnNzFRU3ZZc3o4UmMzemtyUl9OS0J5QmQ5c2N6M202cFNXZmdtUzBVSXlSWmdBQUhGT0MyOFZrTXdHRHJYSTJUX0JFcE03cnh4OWR2RHRCaTRfUktXOTB3d1ZrQmJkcXdfMXI3U3BjU1BuTmNCeU9kR1NnYTFJdG44eVcwcnhpbThQYjEzcGNlUnVRX0M0dmRxMUFlUkJzOVNqSXc3OXRqekRWa1Q3UVA3Qm9Bak8tXzE0RFhqRDhNNWxKZWE1VdIB0AFBVV95cUxNTDBnUEN1SGx3d3FZNmtYdWtQSzlxb0t5SXdOdFNYc2tVV2xKV1pHU0JzenN4UjdCMHhQQS1ZM1VTMl9KbmtlS0I2Y25ac0JadHJrQkFTZnJBZzVFQ1FEME1OS2FBa2drODhGZ3ZBV1ItVGtKd0o4UkMzVXN4cTBIZy1iMmpxT2FDQXdmcUJ1c2cyR08wdDJDWmlZdzJiLTllVkYyemVnR0dxN3BaVURIVkRNaWZVRnpfVWkyMHVQSkszVUY5TXc3UlFid0NwdnU1?oc=5",
-      "fonte": "Jornal Correio do Norte",
-      "publicado_em": "2026-12-19T08:47:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Passageiro é arremessado para fora do carro em capotamento na BR-116 em Papanduva - CLICSC",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53a0hNNUM0Ums4ejR1cHA3dHlzUlo0YWNIQURBOTh3WE9xay1KWlkxY2VBX1FOQWdxQ3NkX2YxLTBldGk4NUVCblZPTDlPM0RkOXlWRFh6d01Wd0l0ZTF4MXB5VFJLa1l0NnBidllZRUlTcjNSRi1YOXlB?oc=5",
       "fonte": "CLICSC",
@@ -394,6 +383,17 @@
       ]
     },
     {
+      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-19T06:53:45-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Grave engavetamento na BR-476 deixa carro esmagado e pessoas presas às ferragens - Portal Vvale",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLTNFTV83Ym5Cd3oybWl6YkswUzA3eU9SVmU1ekpMcTRqbFd4b0huckZRbnotUXdjMnhIcEFCOW1pTVlZNnlrYjFTQ2JtVkNkTW5aWThOamlEOFpSSWZJMVVka01wLUVOdDV4OW1taGpBYVd5Wkt5dHpUZ3Fxb1hRMXpjT2t6YzAxbDBjLXV0Vy1EcTZ2LVUtR2xGZzNmZ3NwSERMLUY4VHdQeDRzZFJRVGt3bG9iUQ?oc=5",
       "fonte": "Portal Vvale",
@@ -436,6 +436,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "BR-381 deve ser totalmente duplicada até 2032, garante diretor-geral da ANTT - lestemais.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQajM1N05RUkVaNDFRTVdvcUFaU0I2NHNGcGRiN2RGaTc0d213UXFBX2FhMzRyMi1RSndGc1RxeGZMOFVoSjBFaHJwS1I0Q28zSHEzZGhtUXc3QTVOY3NYN3VtRktGQmMzdVpVQ2c4aXZuOGowWjBKQXZwT3NKRUQtcXhBSUtCaUI1RW1zMEJUMUIyejc3V2ItX0pWY2JRZw?oc=5",
+      "fonte": "lestemais.com",
+      "publicado_em": "2026-12-19T04:22:41-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -524,6 +535,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "ANTT fiscaliza BR-381 e libera mais um quilômetro de pista duplicada em Antônio Dias - DeFato Online",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUWRvZGdtV243M0IzczZJU2FWOWxrMVdEeUtXNnVOc0lDM0RpZGozWEJ0a2JYSktGZmhRTXV3OHlHS1M3TnpoQjVUMklzTVgtdWMyUld5OTJ5cWVLLV9lWjdlMV91MGRPaHV2WDlUbFdrWWRHTEZIekJYb0ZfUHdHQl9vNHoyWXR1QmVpZHRXWjV1MmozWWhCWWhUWERKanYwMVBYb1Q5MmtVcFN2MHNXSFNTWQ?oc=5",
+      "fonte": "DeFato Online",
+      "publicado_em": "2026-12-18T21:00:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -648,6 +670,17 @@
       ]
     },
     {
+      "titulo": "VÍDEO: Pistas ficam bloqueadas após acidente grave na Rodovia dos Bandeirantes - THMais",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVZRajJHU09waDhXVlhEWS1oRUxta1pPUV9EVHVNaTJSM2lSOWRud2wyYXd1c0dhcG9lcjJydUtRTkNjd3F4ZUJlZ2JqUG9FZDhCNU9mZUhGSXI5SDEzRDFHYUs0RklieC1kZ3lCSEhOem1fXzFZUWtfZEV4Q1o3SGhVb3J6ajV1WGN2NW0wcnZtbW9xTGxmc0pzQWRIRDc1cER4S1RiWm1BMzR4dkJpRk5jNnRoVVBKY2xkc0RnSHVva3B2?oc=5",
+      "fonte": "THMais",
+      "publicado_em": "2026-12-18T17:58:02-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
       "titulo": "Queda de barreira interdita parcialmente a Via Dutra, em Barra Mansa - G1",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN29vemlLb2E0VzhfTU9MMl9EN2h2Z2ZqOTFHZzBDU1RYR0l5eFhxSzlKdUw4ZzRockxHNnQ0dXlqSVlJTkI1aTdCTl9zNl9WWUUtZmFURlZQanNmYTRFeVhvWDN2RlpNbGt2TzNTbU1sOFRIdEdZX0gyUFYtOHFna0VBODdHRlVQcjhZM2hmUno3d0l0UFdmanlJaXg4MllaRWkybkZScFppd2VkaGRKWE1TSDgycjQ4amJPcE16WDk3SWkzMGUzM2p6aEo0R3VoUHFSZHN30gHkAUFVX3lxTE1wc1ZlVkZaTHl6N25jSTd4d25hZGo0elFwdHNZaWxFSS1ybWdOOW96amJMcDcyTm9ZMUluMF95Ym9MaXN6eE5KdlBNakVPQTRMMWhVOTg2VFp4WVhFbDNCa0EzZjdhckdkUVRJeUxRd0hhbW8zVTVQUWllOVlWYjYyaGRtdHlxQ1pWdXlOaUtrc2diNWJIVFhGMV96YXZLczVDY3RBRDRHeHJXSWJ5NGEtTHVzLTJ1MFlTcjBLMENhTjBfakJBMV9Cek1tWWRVbjNHaFFMNU1VcGZuVVNTZTl0Z0Fhbg?oc=5",
       "fonte": "G1",
@@ -679,17 +712,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Novo vídeo mostra carro após acidente que matou família na BR-376; confira - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHdTeFZYLVA3N0szYjBYbVVmRVY0anFXQVE5RzV6OGpUVzBiWlYzaWVMY1NadzJkWnBIdkR3NWFhOHRZczhGT0JjYXd0a0lwNEtvOXM1T2gxTmxXYnRESGNCUDhCUGU0aHpFUlZOTE4wTnZsNWM1R3FMMkZyY1g2Qmx2YXNDM2U1UWZtdWhvcEFNZHljWEF3eElSSXlWMV95MXRSQXo4M1BEUGNIRlBnODJDd9IBuwFBVV95cUxOTWFDTUZTcWMtVVU0V0U4ajI5SlVrSWxTbzN1d2Y0cmJjeHJPMjNnamoxU1liLVNwUnlIblVXaUZ2Wll3dDYwRWpnamF1RnFkQ0doanMwUExVQWZ2NHdqMjJWVXhqZGs2blo5UGp6cF91a2xhWHYyNFlLUjdXS2pIMkhIamtFcHRFZFo0cm9MMEJoRjh4dEl4dmE4MXhZclF4ZmM2YVVwU1psUFFEd0hHNmZrMkJhMEU4a044?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-18T16:42:52-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -877,6 +899,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "VÍDEO: Helicóptero Águia da PM pousa na Fernão Dias para socorrer vítima de acidente grave, em Atibaia - G1",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOOEdOR0duejhzenA5SDN0ZV9UUUg3SXh5OHB4QVJZNzRRaC1ybVV5cURmZU9nMDZFY2NfZE1fX2s2SDdiaFR6YjRYWGRvMUhGNzZFcG1weS1mZlNZX1ItbUpwMTJTMm8yeVFrNXJBaDQzR0dEbXBqLUxWN011Q2pyVm1lT0h3Y1dKZUJRamh5dTBRYU1NY1ZjdUFiQ1QzZzZtSUFicmFYU3FXZTlWV2toVVRveUNBX1dlaFYzbGFIa3JSTlJHYm9Zc3ktTDhyMk1MM2lUNHJkam9SbGVFY0pYbTRUdWtMSTY4NmtqckRYMEhFVUFzWG9qUWZValpCRHpweHfSAZACQVVfeXFMTXFWazhuWGVOVkZhOTMzemJjdFZudml0eE9kcEdSQUNxVTlCaDZTcFJJUjdmOUkxT1c0MFZOZnpkOFhzMkFMSW5LRWRwdDVlb1FwUmZ6RzJPam02aEwtdC15Nno1NjlQMjdHWnJ6YTlmdGJWRFM1WjRTdlY3RWU1VWRVT0xzLVlMZ3Izc1V1X0ItUlktZjdUQmNYaU9hakE2c2ZhdlM1SXNyZ3JfalROdlM1OXZ3WkJqM1JaMWRoVGxIcG9xdDlzSlNZeW9TbjN2OWtHaFh1RjdaWTlvcVZ4aDlZeE85TTAzbHFZRUxpUmpJS0hsRTFfTW9zUWZOZ2JEMWR2YTMxMmlHUUFkWnctbk4?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-18T14:19:25-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     }
   ]
