@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-19T11:20:12.536740-03:00",
+  "atualizado_em": "2026-12-19T11:25:47.657913-03:00",
   "estatisticas": {
-    "critico": 25,
-    "alto": 32,
+    "critico": 26,
+    "alto": 31,
     "medio": 4,
-    "baixo": 24
+    "baixo": 25
   },
   "itens": [
+    {
+      "titulo": "Colisão frontal na BR-376 deixa quatro mortos, incluindo duas crianças na BR-376, em Ortigueira - sot.inf.br",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUXVWejYyUWNPc1dGWWIyQm54YjNSTUFnNDRuMjhtY3FSZnBTMjY1S2JvVkJkS1g0TTRuSm9zWjRzWTI3UW9FM01Od1RRM2VrQ0VaZ01OZFNfU01uZmdPdTU1c0t2VGkyVDVtYlY5bEpTbUpZQVhoN2NESHl6WGhHYXBXUkd2Z0hjd003Z1l3N25XVjdBelh1cnVmZGJaVDQ2UHAxTHJtVnY0WXR6eVRzM1Nsc0Z6LUJSLXI2c0pvelRIZ0gw?oc=5",
+      "fonte": "sot.inf.br",
+      "publicado_em": "2026-12-19T11:22:35-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Colisão traseira entre carro e caminhão deixa uma pessoa ferida na BR-476, na Lapa - SOT",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUNVeDFrYVlpSURxYVk2UThIbWdteEZwZ0VsWE13LUJyMlZkWVFiUDJFbDdpZjBJdktsRU5SdDlzNF8zVGVacHNGbU9OV0t3QWNCS3Z3SDU1eW9BUGRYTWVQVmJpcVV1YVFFYUVLb0ZPRGFsM2w3cXlSNWlYSThkRzllby1veVZlYlplYlJ5RlVtN05yM1ZVT0hjeVViQmY2ckpHdDVJT1l2R29iMGd3M0MxTGY?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-19T11:21:29-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-476"
+      ]
+    },
     {
       "titulo": "Motorista é detido em Caieiras após dirigir na contramão e provocar acidente na Rodovia dos Bandeirantes - Fato Paulista",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGtDWGVQWjViczJ2UVdFUEFYSklUNWtFS3M1YS1rZ3pNWFlWalVoS3ZUZXFQVU55NDJETm5kRkUxbDhQUkRHaUZmMUZLMHhRenVGR2FDcVAwSFZyVk9keUVlTTdXTFNJN0xoQTlfd09NMkJ4VFNSZ0F0WU0wbDdIek93?oc=5",
@@ -562,14 +584,14 @@
       ]
     },
     {
-      "titulo": "VÍDEO: Pistas ficam bloqueadas após acidente grave na Rodovia dos Bandeirantes - THMais",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVZRajJHU09waDhXVlhEWS1oRUxta1pPUV9EVHVNaTJSM2lSOWRud2wyYXd1c0dhcG9lcjJydUtRTkNjd3F4ZUJlZ2JqUG9FZDhCNU9mZUhGSXI5SDEzRDFHYUs0RklieC1kZ3lCSEhOem1fXzFZUWtfZEV4Q1o3SGhVb3J6ajV1WGN2NW0wcnZtbW9xTGxmc0pzQWRIRDc1cER4S1RiWm1BMzR4dkJpRk5jNnRoVVBKY2xkc0RnSHVva3B2?oc=5",
-      "fonte": "THMais",
-      "publicado_em": "2026-12-18T17:58:02-03:00",
+      "titulo": "Queda de barreira interdita parcialmente a Via Dutra, em Barra Mansa - G1",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN29vemlLb2E0VzhfTU9MMl9EN2h2Z2ZqOTFHZzBDU1RYR0l5eFhxSzlKdUw4ZzRockxHNnQ0dXlqSVlJTkI1aTdCTl9zNl9WWUUtZmFURlZQanNmYTRFeVhvWDN2RlpNbGt2TzNTbU1sOFRIdEdZX0gyUFYtOHFna0VBODdHRlVQcjhZM2hmUno3d0l0UFdmanlJaXg4MllaRWkybkZScFppd2VkaGRKWE1TSDgycjQ4amJPcE16WDk3SWkzMGUzM2p6aEo0R3VoUHFSZHN30gHkAUFVX3lxTE1wc1ZlVkZaTHl6N25jSTd4d25hZGo0elFwdHNZaWxFSS1ybWdOOW96amJMcDcyTm9ZMUluMF95Ym9MaXN6eE5KdlBNakVPQTRMMWhVOTg2VFp4WVhFbDNCa0EzZjdhckdkUVRJeUxRd0hhbW8zVTVQUWllOVlWYjYyaGRtdHlxQ1pWdXlOaUtrc2diNWJIVFhGMV96YXZLczVDY3RBRDRHeHJXSWJ5NGEtTHVzLTJ1MFlTcjBLMENhTjBfakJBMV9Cek1tWWRVbjNHaFFMNU1VcGZuVVNTZTl0Z0Fhbg?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-18T17:49:55-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "baixo",
       "eixos": [
-        "SP-348"
+        "BR-116"
       ]
     },
     {
@@ -670,17 +692,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente na Dutra em Taubaté deixa dois feridos - Life Informa",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1JPd3dSSE81NU8yV2lYTzR3czJ4aWVRYlpKRFlyTTRzbk91RUMzZ1VLdU1aaEhPZnpGYTluMDlVS05IQS1wSFh0SG5PbTdvd21mb3AwTHlZQkdpYUMtUzd1cnAzRG9fYVZYVmk1ZGplT01WQW1ocl9CQ1gxUl8tekVvLWZZQi01LU40dE1CMGY4a0g2UVJScnU2MlcyV1BC?oc=5",
-      "fonte": "Life Informa",
-      "publicado_em": "2026-12-18T16:12:16-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
