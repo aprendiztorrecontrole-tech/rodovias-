@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-19T08:37:08.343768-03:00",
+  "atualizado_em": "2026-12-19T08:57:42.008884-03:00",
   "estatisticas": {
-    "critico": 33,
-    "alto": 27,
+    "critico": 31,
+    "alto": 28,
     "medio": 5,
     "baixo": 24
   },
   "itens": [
+    {
+      "titulo": "Carro capota na BR-116 em Papanduva e passageiro é ejetado do veículo - TopElegance",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWkktd1NfbU9ybzMteTZWTTZTR1Q5am5pQWJTamo5UElJY2RTQVlUc0EyR3RfVU1rdGhONFFCOEU4UmFjSk1LeVUxU3FqSGZiTnVENHc5S2l4VVRycXNYSWZQamprbjlYd0k4OEZRRFBwOWtIVUtHVk83OWFENUxtNHBoZ1BTTTZYQV81YWpfaDJvVFZkdjQxN0NwNEhKdkZzQWVrYzREeFVGNDlfVHc?oc=5",
+      "fonte": "TopElegance",
+      "publicado_em": "2026-12-19T08:49:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Médico de 36 anos morre em acidente na BR-376, em Guaratuba - Litorânea",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUnYzbURxYXVhWUptdURxU2UxV1NGam01Y1k5T3FKNGZ4QnNLMm5WUVplXzhxLW9OM2Z6NXpGODd6ZWlxWU8xTVFFUEFHNHRocGd3X3c1SFlraHJPOUw5RG9KUGZxRmVJZmktNVVyQmFEYThCbzM2OGVHdzBVSFJpNE5uQlk0U0E?oc=5",
@@ -38,6 +49,18 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "ATENÇÃO - Obra na BR-494 aumenta tráfego na Fernão Dias - Folha do Povo Itatiaiuçu",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU1lRSlBmRHBTY2xWMTBZeG5Va3p2WC1uVG5FMC1rWDNfQlNjV3FNQkZtM3hlZXBtSklYRUVubEZuWUJ2R3lfZFp0QUhzX0ZFQ3ljVW9MSWtiMlpsMXBwaWpFV0NFOUlsbXl6LS1IZXl2R0wtNllPUkp3WV9oUk1XMnZkT3RHTjJTRWExUDFQc29qMGM?oc=5",
+      "fonte": "Folha do Povo Itatiaiuçu",
+      "publicado_em": "2026-12-19T07:58:45-03:00",
+      "resumo": "Obra na BR-494 aumenta tráfego na Fernão Dias",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-494",
+        "BR-381"
       ]
     },
     {
@@ -273,6 +296,17 @@
       ]
     },
     {
+      "titulo": "Notícia: > > Trânsito intenso de fim de ano eleva riscos na Fernão Dias; tombamento de carreta cegonha interdita trecho próximo a Lavras - Jornal de Lavras",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1UkdYX3NBVUprZUdfZFRTY3VKM250cW13ZE1Sb1BEdVJERHcyYV9pSG4tMjBWYXROVHhqeEFIRlBsZFJHUmtsWGJmRGJYWGRZRVNzUGlPSXBwNzdRMS1oOG8wWWZiNDlHaGVlYWFB?oc=5",
+      "fonte": "Jornal de Lavras",
+      "publicado_em": "2026-12-18T20:05:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Carreta tomba e causa 14 km de congestionamento na Rodovia dos Bandeirantes, em Campinas - G1",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM1BqY0NxYzVwajVHSHdBVUY3Rm05UkU1RWJNdm5rak5janRrbmY5ckp4cVZHbDNRWXNMdndZY2lMcng1TlZRNmJGdER0aVU5Yk80d1hwV2N6NTFrcTh0amc3WTdnUjhyV2VIbG5qa3hhRll3RjUtUmpHQ184emdZa0hIamNSb0VzOFRDclpQWFlEZEZLVFJFWlhYTDdXU2pXMHVfS2wyemhlMWwwaURha3FoV2NHZGR6cUh5WFRBYm5ja3pyTUtJQVowTdIB2gFBVV95cUxPdGtVVHhHaGdDa20yVnVOUmx5V21OZTdTQnNhSUVsVDNDS0paWEpTbTZ2d3c1NkJmNFhlcG9VRm8wVU5oRGVoZWRfT3FXOE5RMUVmWXMtRmdRcTVCeHdEMUMzUEZKd1VQM0RTbXh0WHNLTVBKSWJhZ0JTYTNOOHl2bU5jUFR2Z1l0YlpMRVM2Xy1Ca0VGZ1RhMTRrNGsyR1g4anpsd053bFk4ZFowMHJZOWp3OUROLXAzOF83NVp5MGVwVEJndVpyWllDY2l1TDdkaUpiSHZYSEYzUQ?oc=5",
       "fonte": "G1",
@@ -281,6 +315,17 @@
       "severidade": "medio",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Cavalo morre após ser atropelado por micro-ônibus na BR-369, em Cascavel - Rádio Difusora do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb2NfMUt1VFFVbF9pZExuWDBncFNzamxlcjM3X1VrS1dGT0otODlBejRRMVk4aDBNSVBOQUNuUGlkcDNiQTZ2T094RWQ4RUxueTJkSWxaMEFrNW1GVEtEdHh0Ul9zZF9Ka2RsTXptQ21WVndxaDJPYlZFNkhmREstRUZUc1pWY1I1enY2M1YxbGRhMXpSTjRKc3QtSEZjUQ?oc=5",
+      "fonte": "Rádio Difusora do Paraná",
+      "publicado_em": "2026-12-18T19:50:40-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -428,17 +473,6 @@
       ]
     },
     {
-      "titulo": "Motorista fica preso às ferragens após engavetamento envolvendo quatro caminhões na BR-116 - Canoinhas Online",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWlOdVdRRWY1M3RNdVBiMWlSQTBOeDd5ZXdaU05yMTZBRTRPXzlrS3BaR2VvNlY2ck41bG5FRFZVLTduZDFBanUzRXFTX3RManFDR0VMbnU0eDkyNlNvLWdBZ1lMUm9aNi1GNzYzc3EtQmZBYXRRTVBhSWJGeVlyQWlSLWpCOE5aRk42NE5sVmM1bFZWSi1zU1pHYw?oc=5",
-      "fonte": "Canoinhas Online",
-      "publicado_em": "2026-12-18T15:19:06-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Três acidentes na BR-376 deixam um morto e provocam interdições no sentido de SC - CBN Total",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkNFTUczWlp0YjJxSUVkWGlLY1hrdlJ5U3Q2NDNrTlQxd2pfWFRmNUQ1LTFxMEJhdnRsUGp5dl9XVTJoVTdlYnJON0hBT0JFX204b0FZRVhOMjhpdWx4a3htR1daX1BHQXhvUGNTTkZVYmdXRm1QTUlRemZ6MVJwdHlxOWxNY2tBbTJZdTJ0TmY0WDUyNWFnaFVlQU9STUFST0FxQnBjT0dvWDNTQlg2T1FVcw?oc=5",
       "fonte": "CBN Total",
@@ -478,6 +512,17 @@
       "publicado_em": "2026-12-18T14:46:00-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Casal e duas crianças são vítimas de acidente grave na BR-376 em Ortigueira - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUjE0cU1vd0VVaE9KV1AtVFduaV82cHNCNUswdEJBQ0xuNTYtTktaT2h0LVVSV2ljYnVGcFl6aEYtN2VfZjFLT243NmxqTW54MDloWHV6QWxuempNNjU1Y1BBRXJVbWJ5dnV3NWs2b0JENVZlbzgwRzRfVzhTaUZrM3ZXZjhFSlMxdEJRbFMwUTgzU2hOTVVPNS1qaGNEa1Q0UmJmZkdIVXJGTUV2YV90eUpfcmd5d9IBvgFBVV95cUxNV3l6VXc2QXI4S2FUS25UbkY3SllINXpjR255bjdUMkdSc1ZiS3dpWVM0TU9FcE1ienc2ajlmUG5Lb1JRRjJET3hhWDdGQThyUG8zSmd0Q01vSHRYM01RQmZORlcyTlBETnB6THdPSkRWU0tSZ3JzMXZzOEdmNnRiTTEtMGFCczJCMUdZWm9uMTBHSzhhUGxXc1kwdXRwcWF1OENnSXhmQ19uNHdzNEo1Y2lnOHpBSGhaZlpjTDJn?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-18T14:40:29-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-376"
       ]
@@ -748,6 +793,17 @@
       ]
     },
     {
+      "titulo": "Acidente envolvendo duas caminhonetes deixa motorista ferido na BR-369 - Mídia Sudoeste",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOakJQVzlNcFdacC12d0gxLUJCOHJWUHdYODllNGVEeVJGZXB3UjQ2dDZWSXBtRVdjWEZ0Z0Zac1NJSGMxdk9leERxRC1WVlR6aVFOOGhEQU1CX1g5c1NmNGsxYXd5eU1jblZvSS1zcE1Ua1dNTkRPSmtJamYtZE1aeXN1eDVqRnVRd19taHJxRThPTUJiZ3hXOUF3Ti1ueGFNMlpVdzhDc19QOS1Vanc?oc=5",
+      "fonte": "Mídia Sudoeste",
+      "publicado_em": "2026-12-18T11:34:08-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "VÍDEO: Segurança presta apoio a dois jovens após acidente na Rodovia Anhanguera, em Pirassununga - Pirassununguense",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTJSQklnUExMM1Q4aHJEbF9WOFRseUVTUTMtaHVpS3FpV1cwcXVlMlZXbk1CT05mS3NreGVOYzVzZkU2MWc5YUdfOW5WYldtOHFQaTl6VHg5LVZrOXA2X0pLUFpSMHpyTUlCZ1dLV1hVSG5SQjg5dVV1SFcwUkcwd3JLV3hfdUV2cXI5V0FOcVFHZjZxblVsUDJEdUtNRXBSQUlpc1Zfd2l6MC0zdFYzcGEtdG5WSnBuRzFCcm94S2dmRWhpYUE?oc=5",
       "fonte": "Pirassununguense",
@@ -847,6 +903,17 @@
       ]
     },
     {
+      "titulo": "Jovem de 26 anos morre após grave acidente entre carro e ônibus na BR-369 - Portal 24 horas",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORS0teUhWc3N6MGtNaDBxT2hkMGkxWVFsNzdVcjZCR2Vpa3VPRkdYWHNBNFE4Y0psQkVDbEZLa19HeVd1YnJmMUVqTldDSk5aT3B3X2EwbXo1dVk3SmdTSE1BTWZYR3ZmN0FPMS1TeUE2ajRUT3kwc0txRU1tdFNYZjZ4UjV3WDd1NDdGOE8zaTdFdEwyaVE2cm4ycHNUR2o4Q0JmTEszYTBkSlJKLVh1RjRKclE0T3dxMW43bXNnR3pidFR1UDRnaWZWb1gyUlM5ZHA0YQ?oc=5",
+      "fonte": "Portal 24 horas",
+      "publicado_em": "2026-12-18T10:09:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "BR-376 tem três acidentes na mesma manhã e uma pessoa morre após as batidas entre o PR e SC - NSC Total",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkQydUZzLXZoYWNjWTUzck1qNTBYbGNmc1k3djdfYlNvb1RKRF8ySzZlZGYwLTg3ZHNtdkVjSDFRcnJjS0lRM0ROZEtVWTVhNFQ4RlFwZi0tTG9rWDdUMEc1ZFVfRVYzX0wxdmxNR2txX2I1Qmp1d0Q3NVJJLWxMVGhTOUZjUS03NEpOMkFyNFhsNk1qTUtFTGRLeW04TVY4SnZKSktUVkdVaGVLQnpucElhM29Xd3FsRzVRUzFQRzJPWFRPOGd3?oc=5",
       "fonte": "NSC Total",
@@ -891,14 +958,14 @@
       ]
     },
     {
-      "titulo": "Sequência de acidentes na BR-376: um motorista morre em Guaratuba e dois ficam gravemente feridos em Tijucas do Sul nesta sexta (18) - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFIwZ01mTkN3ZGZTYXRKMWlKZUZRS3JjY2Z3aWl3ZXJFYTNQRXZuSXNNa1ZaY3doWGEyLTZoaUplc3VCOThiSUlsWFFncFhtRkJDZUtMQVRvdDRRNGZYMHU2eDFGR3ZfTjBzTkNpMFAyN0NOZjFtazRjRnpFQ25rS1BNS3pxdXNzeGc?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-18T09:30:38-03:00",
+      "titulo": "DOIS ADOLESCENTES FICAM FERIDOS APÓS MOTO BATER NA TRASEIRA DE CAMINHÃO NA BR-381, EM TIMÓTEO - MaisVip",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa3g2c09kTjZZejMyZFgxdURMYXhmSmtkb3ZXS0lqOTNQSFJhdkZLaUczZHNkZmktVEtYd1k1b2RGeEc4blZGYTZXamFPSmFTR3lVMzJicEx2d0otdXJHSkxJdFR2cnFVZ3YyT2I3cHptb2R4a1FZSTRGZnZNX1FKTkR5eXlVNzVUSVZTcUJ6a2tTOUQ0ZzRuMXlxNUxUVjdGUTFkUGVra1BiQ0dwRUY3R2dDNjNJN3Q2bW5scDVhWm54QWR3NnF5WVJlcG81UQ?oc=5",
+      "fonte": "MaisVip",
+      "publicado_em": "2026-12-18T09:29:41-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "BR-376"
+        "BR-381"
       ]
     },
     {
@@ -910,83 +977,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "BR-277 tem terceiras faixas liberadas entre Curitiba e São José dos Pinhais - Litorânea",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNkxveXRYdUVpRng1cUZVRGMtWGpRQmZTMXJpcE1FczExRjR2Y1ZLZ3MwOUhMX3BPTHRSSlprSk5ZQi15MnVwVUdscXlaSjNDT01QQngwWlhfZkZTOGp1MmpmRnlxbm1RYnpTdmt4RmFwSk9GSnZQaE1yQ2t6Q2pRODFMOGtEZ1I3UVo3cUh5U1RnWUszU3V4WTk2NkNGdw?oc=5",
-      "fonte": "Litorânea",
-      "publicado_em": "2026-12-18T09:20:38-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Três acidentes na BR-376 provocam fila de 25 quilômetros na Grande Curitiba - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LcU5RN29ZZkRFX29hWlhJWUNkMW90MWF4bk84d3JSX1pHZ1BzZ1NiVW9vV19qY2tDRy1UZFM1QWxqaWVKcnRjalJzWTdxbmhVRzE1YmhUY3hYT0dWM2ZibjdUSGNxQUZhYnZqUXhDa9IBdEFVX3lxTE9penVlajh1NWUzUnFuRnpuZGJ4dUxEQ2xZZEF2eEVhWDF5QjNFTVk2c1lyUGtsSkdJWDVCbXpPTWprY3BFR0tkblZaYUxQXzMyZGJfaXEtM2xMNkZ2QnA3c0FlaW5PNDAyU0JjU2hkTmFWcjNs?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-18T09:10:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente interdita BR-376 em Tijucas do Sul nesta sexta (18); veja bloqueios e obras no PR - Tribuna do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYWlza01wUlU4TWcteldRWEpTS0VrS2pzd1Z6Z0lDQ2xUcVpyNF8wM3N2X2hRTXh2S0tCUDg1OXJ0VmhwOHp0VDIweVZxS3NhM3ZJRzRZY2R4MFlBVlVEeTJKQWVDSDVqWkZwZGFBRHFjYVJnUmctdHpLY3p6ekloWVlIOXcyVkxxc2FjZFdxRTRDOTNWaWJHTW5wQ2hyVFB0VzB6WkhLa2UyNkFEQXFFaFk1OWljN011Zzc3YWh2Y9IBxAFBVV95cUxNNjlJT0NSdlU0NlEwMEh3T0hEbVRmMHViZG9XV1V6bnFsWi1lTnRqdDUzUkpHV3ZLRjlTampWcUlLWTNmejRlUHdRNXBvLUNiMVZleHY5TEVReUJHbTRBbDl3TkUwWTVTZVA4WjZYaEMxeV9JVTlESEhmS3JFbWFnOXROZGZ4cHpSTzA3bG5JbnU0a1BJWF9Ud1JybHhPNzY5UGR0NVJNdW81blZnV1dkM2hUTjNRV2NSNmg1bHlkQVFUdzVm?oc=5",
-      "fonte": "Tribuna do Paraná",
-      "publicado_em": "2026-12-18T09:07:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Sequência de acidentes na BR-376 deixa um morto e dois feridos graves - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa3VJQzJiWlg4b1hOeVlHekJnX201QVlleTJCYk1DZkVCb1B6aHVtbkVacFQ1TTNxYWVrNURrTDNUbzM3SGtnT0RPaHBIMkVEaXlIN25WQjk0b0ZVeVI0MXdhWVAtcjJJZExsMGRoQ1NISGowX2t5dFRjdDlJczFRSURRc1B4Y2dhU3pMek1BRWdSb0FzZnluOUdiOF9OdEQzMzZFNmNpZGEyTGl6bXI0SzlJd2M2eG1kOFNtdkJR0gHIAUFVX3lxTFBlOEJvZEVQUzUwNEtKdFhMd2FrLVd1WUM0aWM2eURfMG1mMmt3Z00yTTQ5aE9UdzI3S241SUpNNTNSanNzMHkweDU0VGVtZFJONVpmaFN4Mmp3LTZUWjFQRXJUT3JvQm5RVEUxWC10WGZvSTFOZWQ4UDFoaHZUX2N1Qk82bFNERWhES3F2bWtibFBUcWozbkNubXp5NVpMTUdTVlJFOXN4bmZKc0VfWmVvTmd1NU5XcXZINUJnNTdadExpMXNQek5H?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-18T09:05:46-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal entre duas caminhonetes deixa homem ferido na BR-369, em Cascavel - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaExhd3EwUDh1RGRRWWl5MzNteHBTNXlOWWFDckxPZEhKc3FjSm02ZERyY1paMWlDaU9BeFV3YVA3T1pSVFdUYXhLcGRMVmFUUzNEX2NkOFIzS0o2LWZEcm9VYzNMNGpTVHFwTGtoS1BVRkMwb1gwRm4zVmFodDM5c0hZalNmNFg2d0tRZDFEWDBhVUhMdDZQd1JCc0hsYWwwazVmcHJVTmt6VE1FOHZ4SmdERnVLZmtLZ2hSUVNDSkRlRGNqc0w1b1lBamw?oc=5",
-      "fonte": "RRMAIS",
-      "publicado_em": "2026-12-18T08:49:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "Cavalo morre em batida com carro na BR-369 - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRU04Q3RhVldIMjA4Sk03Sk5aX3ZrcUVRdTRIZ3hRNm0zajB1MVZZRzFSZHE1SWZxa3hCSGhkZV9EUFFQR0xnUHN3dW9BMUtNNmhIbW1VaFFzekVwektvcmJERXJqQ0xwelE3Z1ZtczQ0ZGRfcHM2S3BDS1J0T0VPbDdJUjVGMGlzVUFYbDJ6VWFDcHNNN2poeXVB0gGkAUFVX3lxTE1MQ1VpUkRYNXJtVnlNUGtHY2RJMHVhZkR3OUZQZFZqREpQdlBXekVWN2k3TUZ6elBMNUZQaWItdXpMU3VONGY0TFBveGdkRGJ5a1FfdVdwemRuWE1XNk1IMUFzTm43OUdPY0ltZ3BkVl9hYWd6Q2o5OUFjZXMtXzRWZmtiZnlIQVlsUDIwSTVwSmszcHBMSDNxTWxqaFU3QlVRZ3NJ?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-18T08:46:50-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "MOTORISTA É ENCAMINHADO À DELEGACIA APÓS SAÍDA DE PISTA NA PR-151 - Blog do Chaguinhas",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWEktLXBHcm5XU1NPczYwdll0WmtZWG1TekYxOHNYUnlaN2JIdkN5RUp5OWFSamdYNXNINkVPdmo1QmlBeTRDc1J4MjV0ZjIyMFJ5eVpuZlpnNHlrVVhpZU9OT1pfay1fVTg0dHlsX1NQZjZmSmF6R0c1MVU3R3R3bEZUcEpxNF9rWUppZ3BPUQ?oc=5",
-      "fonte": "Blog do Chaguinhas",
-      "publicado_em": "2026-12-18T08:44:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
