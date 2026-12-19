@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T02:35:10.560051-03:00",
+  "atualizado_em": "2026-12-19T02:37:29.451615-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -236,24 +236,6 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Piracicaba",
-      "uf": "SP",
-      "temp": 22.0,
-      "sensacao": 25.6,
-      "umidade": 95,
-      "chuva_mm": 0.0,
-      "vento_kmh": 6.1,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 30.2,
-      "min": 21.6,
-      "prob_chuva": 97,
-      "chuva_prevista_mm": 11.0,
-      "vento_max": 14.8,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Paulínia",
       "uf": "SP",
       "temp": 21.9,
@@ -323,6 +305,24 @@
       "prob_chuva": 97,
       "chuva_prevista_mm": 10.8,
       "vento_max": 19.9,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Guararema",
+      "uf": "SP",
+      "temp": 19.9,
+      "sensacao": 23.4,
+      "umidade": 100,
+      "chuva_mm": 0.0,
+      "vento_kmh": 2.3,
+      "codigo": 45,
+      "condicao": "Nevoeiro",
+      "icone": "🌫️",
+      "max": 30.2,
+      "min": 19.6,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 13.3,
+      "vento_max": 20.3,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
