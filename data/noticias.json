@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T17:34:44.025008-03:00",
+  "atualizado_em": "2026-12-19T17:36:41.026616-03:00",
   "estatisticas": {
-    "critico": 20,
-    "alto": 28,
+    "critico": 21,
+    "alto": 29,
     "medio": 6,
-    "baixo": 23
+    "baixo": 22
   },
   "itens": [
     {
@@ -47,17 +47,6 @@
       "publicado_em": "2026-12-19T16:30:36-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Quatro pessoas morrem em acidente entre carros e carreta na BR-116 - Estado de Minas",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmdYTm5pUkI5azVBM1JXNEJtVDJOQVJfRHVLS1oxcWRGWVc1dklRbW94ZzI4bHl5RU9aM09CNkN2SEFMcU5JMjJVaEZ5UmhHVDJONko4aVBfdW9tMHo4eC1PZzZKcW5xOXhHaFJpNEltVUlpZ3RMaWdoeC1jb0JKMnJHRHBYMFFGRjlWblBSdWJGNjcxU21LWG1hNkJGWlozX0o5TEZGXzE2UVZhWTY1TjB5b05SSHPSAbwBQVVfeXFMUE9udzJ5dC1ScXNiMlR2a1VNVHVoM09uTDJ4Uk54bUpJVU1LU2xPTlZFbmlqYjR0cUNsbjU1R3h1dzhLTnlNY2dnLWd3cGN6NEVtenBoMXhLU0hMa1VRbkdGZ0FSOWpqQVFvcnhpQVFybXVXdFlsYUlESTJaNWJkOFgzc2VGWGhZSy1VSnhpNUhkT0lCVS1wLWpKNlVtNEZtTHNvVllFUWNzXzFaaXRsWVJNUmpRWGZjSld5TVU?oc=5",
-      "fonte": "Estado de Minas",
-      "publicado_em": "2026-12-19T15:52:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -181,6 +170,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Rodovia dos Bandeirantes é liberada após tombamento de carreta em Campinas - G1",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQcUl4ZmxHNW1EQUg3ZGxuVHEtc2FfUWtkZUhvUEl5U1NQZ0h2X2JNc21QbGVLZ2xPQ2JqNDM5NXMtMkR3ZzZaNHY4QXlzaEVsYkdTTWc1ZVdKRk50OWxvUDRqNkdDaTFoWFRETWFWQ3k0WkFoeXFyMHhkbjA0NEd3amFRbm1CVHIzczhWQTVWcjdib0dkWF9KTVFacWN2STdqQ0hYM3Q5SU9zbjZYVXc2elVWTFBqdy11MTd4cWFXdEQ3YlpRcHRxdlk3dXFtbmtRVmF5NWZUQ213Zk9LNDNGTWs0Z3hNRldTTkUzMVMyTDdFVjJmOEFKWHBHX0Q0aUoyUWdQQTdjQi1URmh5b1VpcENiR2xReVXSAaYCQVVfeXFMTlotU1AtQUdWQmRsWk1iT0gyX2pJRy1VZFFwdkJsTXZZZnViSUVwSWxpbW1lVWJoWUNEY0F0c1Z4NHpHTC1uVGlYMFBZTW5GaGpweUhDYzBvSVE1WW1GSnFwc0lzclhpSjZTUUNOMXVFZHNwekhsUmh2WEVRckZpN3RiY3JaRC1HNUZackxYbkNQc05NWVJzVFZMTko4Vnk1VHpOdHNPSDMwbzBIMzM3dmFVR2pXeHNmU2E0YUJJd3p5cVlNempoTE1JaXAxX1pXaG54ODNqdzFTalhIS2NmajdNRUh1YnRSRWVEN1ZwOTJQRWNyTHFhU2JiZE1iWnlyWldZeTdSbjk1Q0twdy0zelp3N3lwQVIzS1FRVGNPSlRnc3ZWa09R?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-19T13:09:18-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
@@ -467,6 +467,28 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Capotamento na BR-116 deixa dois homens feridos em Papanduva - Jornal Correio do Norte",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUGVyekJnNzFRU3ZZc3o4UmMzemtyUl9OS0J5QmQ5c2N6M202cFNXZmdtUzBVSXlSWmdBQUhGT0MyOFZrTXdHRHJYSTJUX0JFcE03cnh4OWR2RHRCaTRfUktXOTB3d1ZrQmJkcXdfMXI3U3BjU1BuTmNCeU9kR1NnYTFJdG44eVcwcnhpbThQYjEzcGNlUnVRX0M0dmRxMUFlUkJzOVNqSXc3OXRqekRWa1Q3UVA3Qm9Bak8tXzE0RFhqRDhNNWxKZWE1VdIB0AFBVV95cUxNTDBnUEN1SGx3d3FZNmtYdWtQSzlxb0t5SXdOdFNYc2tVV2xKV1pHU0JzenN4UjdCMHhQQS1ZM1VTMl9KbmtlS0I2Y25ac0JadHJrQkFTZnJBZzVFQ1FEME1OS2FBa2drODhGZ3ZBV1ItVGtKd0o4UkMzVXN4cTBIZy1iMmpxT2FDQXdmcUJ1c2cyR08wdDJDWmlZdzJiLTllVkYyemVnR0dxN3BaVURIVkRNaWZVRnpfVWkyMHVQSkszVUY5TXc3UlFid0NwdnU1?oc=5",
+      "fonte": "Jornal Correio do Norte",
+      "publicado_em": "2026-12-19T08:47:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Capotamento na Fernão Dias deixa três feridos em Oliveira - Portal Gerais",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sSk5raE96ZDZhZlY5NUh2Q2FjeExqWlFJUVFwZjVIdGNaWERET2ZmQ0VDcEFSU1Nvdi1OdEFxRE02NjgzMVhSdkVuNjZPd3NTeC1Mb0N4ekU1TjB4WG4xSTNRMVNJRGM5VEtTWFg2REs3LTRCR0tOUV8zRQ?oc=5",
+      "fonte": "Portal Gerais",
+      "publicado_em": "2026-12-19T08:31:56-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -842,17 +864,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Queda de barreira interdita parcialmente a Via Dutra, em Barra Mansa - G1",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN29vemlLb2E0VzhfTU9MMl9EN2h2Z2ZqOTFHZzBDU1RYR0l5eFhxSzlKdUw4ZzRockxHNnQ0dXlqSVlJTkI1aTdCTl9zNl9WWUUtZmFURlZQanNmYTRFeVhvWDN2RlpNbGt2TzNTbU1sOFRIdEdZX0gyUFYtOHFna0VBODdHRlVQcjhZM2hmUno3d0l0UFdmanlJaXg4MllaRWkybkZScFppd2VkaGRKWE1TSDgycjQ4amJPcE16WDk3SWkzMGUzM2p6aEo0R3VoUHFSZHN30gHkAUFVX3lxTE1wc1ZlVkZaTHl6N25jSTd4d25hZGo0elFwdHNZaWxFSS1ybWdOOW96amJMcDcyTm9ZMUluMF95Ym9MaXN6eE5KdlBNakVPQTRMMWhVOTg2VFp4WVhFbDNCa0EzZjdhckdkUVRJeUxRd0hhbW8zVTVQUWllOVlWYjYyaGRtdHlxQ1pWdXlOaUtrc2diNWJIVFhGMV96YXZLczVDY3RBRDRHeHJXSWJ5NGEtTHVzLTJ1MFlTcjBLMENhTjBfakJBMV9Cek1tWWRVbjNHaFFMNU1VcGZuVVNTZTl0Z0Fhbg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-18T17:49:55-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
