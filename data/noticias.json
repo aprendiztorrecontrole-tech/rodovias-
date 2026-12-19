@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T02:06:02.123823-03:00",
+  "atualizado_em": "2026-12-19T02:26:06.769144-03:00",
   "estatisticas": {
-    "critico": 32,
-    "alto": 27,
+    "critico": 31,
+    "alto": 28,
     "medio": 5,
-    "baixo": 26
+    "baixo": 25
   },
   "itens": [
     {
@@ -225,17 +225,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Queda de barreira interdita parcialmente a Via Dutra, em Barra Mansa - G1",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN29vemlLb2E0VzhfTU9MMl9EN2h2Z2ZqOTFHZzBDU1RYR0l5eFhxSzlKdUw4ZzRockxHNnQ0dXlqSVlJTkI1aTdCTl9zNl9WWUUtZmFURlZQanNmYTRFeVhvWDN2RlpNbGt2TzNTbU1sOFRIdEdZX0gyUFYtOHFna0VBODdHRlVQcjhZM2hmUno3d0l0UFdmanlJaXg4MllaRWkybkZScFppd2VkaGRKWE1TSDgycjQ4amJPcE16WDk3SWkzMGUzM2p6aEo0R3VoUHFSZHN30gHkAUFVX3lxTE1wc1ZlVkZaTHl6N25jSTd4d25hZGo0elFwdHNZaWxFSS1ybWdOOW96amJMcDcyTm9ZMUluMF95Ym9MaXN6eE5KdlBNakVPQTRMMWhVOTg2VFp4WVhFbDNCa0EzZjdhckdkUVRJeUxRd0hhbW8zVTVQUWllOVlWYjYyaGRtdHlxQ1pWdXlOaUtrc2diNWJIVFhGMV96YXZLczVDY3RBRDRHeHJXSWJ5NGEtTHVzLTJ1MFlTcjBLMENhTjBfakJBMV9Cek1tWWRVbjNHaFFMNU1VcGZuVVNTZTl0Z0Fhbg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-18T17:49:55-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -526,6 +515,17 @@
       ]
     },
     {
+      "titulo": "Acidente entre moto e carreta deixa duas pessoas feridas na Dutra, em Taubaté - G1",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZFg4N1d6ZllGTXBaNWkyQ0xDSFFfai14SWljNmxvV3hHMFR5TllOSFdXUWxQNzNtUjhITVFFSzduWjg1N2R3S2MtUHVvWDNiWGZYTll1NXViNlhDLVZPQmNzTFpjUUY1Q19mbm9TcWh5TFlpRnpCMHBPN1Z0b05FSFZTT3FvVHBWZEd6a0dHaUhiemZwUHY2a3E3aTk3M3I1QlhGSlhkeEs5QjhTajJjTDQzVFgxd0JWSjN4SkdXdUhZVjZXM3R2QzlCTUFuMlJpQ21oY3dEV1VZajJ5Nmg3VEVR0gHwAUFVX3lxTE9POUtlN0Y5dXVYQzg0d0hXZERTREtqNkY2ZlpNdWdWeGJvMXpJOXZJeHY4R19XbVVWd2JzNXdiNkUyeUN0d0ZpUlNpUmIzdlUxdXB5NXk1SlcwckhKa29mRVh1bFZrazh1a2RQWE44Y2dSb2FIRERGV3hTVEhXVTJDVkVsMU82WmtJeFFGdS1ZRDBuNTBtbWhyUmRKY2ZqRmRQQno1SWc3VEZyOUJiSjZ1S281UVQtdjdNWldmZVFYZ0tUWGd6SXFhemp2N1k0YnBKd21zR1BlbHZ3ckFWX2t5MmJ5NW1KX3hubk5INWE3dQ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-18T12:53:39-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Pedágio da BR-116 vai ficar mais caro entre Curitiba e São Paulo - Bem Paraná",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTU51bWhWTlNoM1gzcHhNb2tjVUNBbXJwYy0zX1NkNEc2dnFfMFplOHVoSWUwS053eFJIeFdEMTRKMC04cFYyQlU0a0VGa3p1UVlvZno4TS12c0VRb1p5cmRabWJKZDNCMFR0Z0hFcjhLdVVFcEtHLW0tWlNiZl80elRwMlNxTGdienBiMmxUS05mcDhYSEHSAZsBQVVfeXFMTVBORnpiQXVXX1QtQXZPNDlQTEhvUDJsUWRZT283V0RaODJ1T1RBSFhUbTZmOEVYaDdHUnQ3SFZ3NG10dzlmU1N1U1BENW1JOUdITDZjeS10T2dhZGxYVHRzSV9fdzJQZnZhb3cxZFVCMXdHdnVLbXRRdnZlR0hzR2dWV3BTSVpTY1RrN3lqWHJpRFZvc3dzOERieXc?oc=5",
       "fonte": "Bem Paraná",
@@ -803,7 +803,7 @@
     },
     {
       "titulo": "Colisão frontal entre duas caminhonetes deixa homem ferido na BR-369, em Cascavel - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU5Mc1NLUjg4aGlDNHpFTDI5QXYzTVBpT085bHNWV0xEakh2NHVPUllURHBZNEU2aFI5Z3NXR0ZjWHJoUzFhYzN1MWpmTFdNdF92blFOR3lzZkJRUS1SR1hnWE1vUTZKdE9JT3ExaFJjeHFGaW5oQ0lrU0N0NzdXUW1qTkFQLXR6RHlVUUdjTEJMb2FsU01RUkI0MkxUSTdtV2dSVk54bktrX0pTR2M1ZXNGanFyNVp4Ym44?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaExhd3EwUDh1RGRRWWl5MzNteHBTNXlOWWFDckxPZEhKc3FjSm02ZERyY1paMWlDaU9BeFV3YVA3T1pSVFdUYXhLcGRMVmFUUzNEX2NkOFIzS0o2LWZEcm9VYzNMNGpTVHFwTGtoS1BVRkMwb1gwRm4zVmFodDM5c0hZalNmNFg2d0tRZDFEWDBhVUhMdDZQd1JCc0hsYWwwazVmcHJVTmt6VE1FOHZ4SmdERnVLZmtLZ2hSUVNDSkRlRGNqc0w1b1lBamw?oc=5",
       "fonte": "RRMAIS",
       "publicado_em": "2026-12-18T08:49:00-03:00",
       "resumo": "",
@@ -843,17 +843,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal entre caminhonetes deixa homem ferido na BR-369 em Cascavel - Preto no Branco",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa1NweVk2U1NmN2kzb0U1RXd2bWl2U0FyNjNJcFVTQmFIdlNoM0VwN0dfQ0JhLVd1UzFkcnVFR1hBZU9uUGprTDNPUVgwVzdtbkNVSmFVUS1lLU5ScFRVNGdIcEhZQ0F0RmhzVHozYi1qdWMteVZ0aWFEUU1KOWw0bkRMbWZoTmRGWXhDUEYyR1lPYWhoM29OQUdRTGk2N3NRRThOMnRFRUVURUx3eGFodVVXWGtHM3oxTmc?oc=5",
-      "fonte": "Preto no Branco",
-      "publicado_em": "2026-12-18T08:36:56-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
       ]
     },
     {
