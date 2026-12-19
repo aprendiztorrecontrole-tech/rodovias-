@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T08:34:13.154905-03:00",
+  "atualizado_em": "2026-12-19T08:34:58.873342-03:00",
   "estatisticas": {
-    "critico": 32,
+    "critico": 31,
     "alto": 28,
     "medio": 5,
-    "baixo": 24
+    "baixo": 23
   },
   "itens": [
     {
@@ -23,6 +23,17 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1Nsc0xuWnJURl94bDB2Mm9XSUFtc0h4eG1PTmtrZmN5OVc2bGIxQUdjTlUtdkd6dGIta2k0cHFLenpKX0VseEpJY2tMWWRaZmFrZHcwZlJDTXFSbldOM2lEblBZRHd2eWdFR1ZVdmh0enBla0g5QXF1b0xKMm1mZ1RrUkd4NFNJYy1Sc3ZrVTEyNk54LW1YQU4zbmtRZXdHQkE?oc=5",
       "fonte": "Band News FM Curitiba",
       "publicado_em": "2026-12-19T08:04:31-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "PRF atende acidente de trânsito com 04 óbitos – BR-376, em Ortigueira - Canal 38",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSlRoQXVxdF82aU1aZGFseGVEdEU0bzd1M1BmWjNTemZfM0xhWFFNdVJxN1ZXTUY0alpiMTI3b3BpcXJrVWVKZC0xcjlxRVFyeEYtejdMcDBjM1UxNF82OTBxLW1oVnZ4YVhOZGFFNndRSFJza2MtYnJrQ2JGMElMd1BfOThoeW51UVhrVDRJRWoyajRo?oc=5",
+      "fonte": "Canal 38",
+      "publicado_em": "2026-12-19T08:03:16-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -60,6 +71,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-19T06:53:45-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -141,17 +163,6 @@
       ]
     },
     {
-      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-18T22:33:43-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Carreta perde os freios e provoca acidente com morte na BR-376 - D'Ponta News",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa3ZDdmRMbUpnTkxFdGYzX3BEZkk2WW03b0NweGFZcnVFd1dSQXNMSms2YjNYNFVrc1IxdDA0U3VtcnBQSDkyQldnaDhiX2lTSWxtSHNNUzJvVWVMTFpWYndES1RhaUhkNzRDaG1FZElGYmlFZHFpS0tocmFQdDFyRGFoUDVqOVlRYUdnYVlkamVRblozTFEyVFBycVNXV2s?oc=5",
       "fonte": "D'Ponta News",
@@ -215,6 +226,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "ANTT fiscaliza BR-381 e libera mais um quilômetro de pista duplicada em Antônio Dias - DeFato Online",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUWRvZGdtV243M0IzczZJU2FWOWxrMVdEeUtXNnVOc0lDM0RpZGozWEJ0a2JYSktGZmhRTXV3OHlHS1M3TnpoQjVUMklzTVgtdWMyUld5OTJ5cWVLLV9lWjdlMV91MGRPaHV2WDlUbFdrWWRHTEZIekJYb0ZfUHdHQl9vNHoyWXR1QmVpZHRXWjV1MmozWWhCWWhUWERKanYwMVBYb1Q5MmtVcFN2MHNXSFNTWQ?oc=5",
+      "fonte": "DeFato Online",
+      "publicado_em": "2026-12-18T21:00:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -792,17 +814,6 @@
       ]
     },
     {
-      "titulo": "BR-376 registra três acidentes com um morto e dois feridos graves no Paraná - Band",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONzZfcXI0XzZHd3RNTFIwOVF4cGdNczk1UXpTemVlSUJFaWxJVDEtRjYyUmJia0NqRzU1a0VYOXlqSXVfMGZsR3k4QzFRaHo4aF9FcG1LcmtLZnctSWFXUFR4ZXBQUFdHOVo1MnZuUzk1Y0lNMFgzVVQ0bzJndW1qcWFwTm1ZN20ybVJ2WkszcWVlNHdmbmlUM2p2SzNNS1V4SExQdnRuSFkwYmFEbzVGSg?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-18T10:32:41-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Morre segunda vítima de grave acidente entre carro e micro-ônibus na BR-369 - GMC Online",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMF9DX1FKSTZYRXVOeHNPY3RSR25HcUtOVDFDUURZaGlqQ1V0b3B5SkRfSEVpNjhZOElFenM3NElsM3lVZ1R6YUUwcDdwbzhBb2dYcFZIeWpjQ1JidW9GQWo2a0pVQktkSklORUxQdFBRcmRaVm96eEl3blNPWGZCa0tsaVA1SnVKTDh2MEtaS3kteHZGTDliTVNsdDhUMENsQ1lyNjZPQWtUNWFhWjUxWnRtYkNOTkxQ0gG-AUFVX3lxTE0wbHlRWlE4SEQ0SUttMm5mbEhxdmh6QVp6Y08yRTUwSTBEMWVGZ0VSZFhveF9YTU9lNmc5X1lZaGZZZk5nRXB1ejVDSTdFcXdkb2o2clNmTWtYNmR5NzdyaktWeTBuSHdSLTI5dWlpM1Rqb3FGZ0FUS29TandQSTgtd3RudWhtMng3WUxPaGNCYXJnZWM4SXdWczBSanM4ZTNjLS1VTkpINnFad2pBcnlQNnVyT2VlcndIMmhSVkE?oc=5",
       "fonte": "GMC Online",
@@ -954,39 +965,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Cavalo morre em batida com carro na BR-369 - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRU04Q3RhVldIMjA4Sk03Sk5aX3ZrcUVRdTRIZ3hRNm0zajB1MVZZRzFSZHE1SWZxa3hCSGhkZV9EUFFQR0xnUHN3dW9BMUtNNmhIbW1VaFFzekVwektvcmJERXJqQ0xwelE3Z1ZtczQ0ZGRfcHM2S3BDS1J0T0VPbDdJUjVGMGlzVUFYbDJ6VWFDcHNNN2poeXVB0gGkAUFVX3lxTE1MQ1VpUkRYNXJtVnlNUGtHY2RJMHVhZkR3OUZQZFZqREpQdlBXekVWN2k3TUZ6elBMNUZQaWItdXpMU3VONGY0TFBveGdkRGJ5a1FfdVdwemRuWE1XNk1IMUFzTm43OUdPY0ltZ3BkVl9hYWd6Q2o5OUFjZXMtXzRWZmtiZnlIQVlsUDIwSTVwSmszcHBMSDNxTWxqaFU3QlVRZ3NJ?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-18T08:46:50-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "MOTORISTA É ENCAMINHADO À DELEGACIA APÓS SAÍDA DE PISTA NA PR-151 - Blog do Chaguinhas",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWEktLXBHcm5XU1NPczYwdll0WmtZWG1TekYxOHNYUnlaN2JIdkN5RUp5OWFSamdYNXNINkVPdmo1QmlBeTRDc1J4MjV0ZjIyMFJ5eVpuZlpnNHlrVVhpZU9OT1pfay1fVTg0dHlsX1NQZjZmSmF6R0c1MVU3R3R3bEZUcEpxNF9rWUppZ3BPUQ?oc=5",
-      "fonte": "Blog do Chaguinhas",
-      "publicado_em": "2026-12-18T08:44:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "BR-277 deve ter pico de 110 mil veículos neste sábado; veja horários para fugir do trânsito nas festas - Brasil do Trecho",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObVhidHNwU0g0TlVsel9qSkZVSUVtcHhTSmtuQXkzWVZBOGZpbVg2S21ZYWJtZi13TzNFeEF5RDVQTXUybWszU3JLR0l4aExRX3ExWGVVVVB6SXdsQlF5M1ZSMUtlanNGSWlWZVRwQ21LcTFiTkhmUHNsSmN5d2dyd3BUQ3JwQ2k1?oc=5",
-      "fonte": "Brasil do Trecho",
-      "publicado_em": "2026-12-18T08:36:57-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
