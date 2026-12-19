@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T18:00:02.578737-03:00",
+  "atualizado_em": "2026-12-19T18:05:04.801645-03:00",
   "estatisticas": {
-    "critico": 22,
+    "critico": 23,
     "alto": 29,
     "medio": 6,
-    "baixo": 23
+    "baixo": 24
   },
   "itens": [
     {
@@ -115,6 +115,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Acidente envolvendo carros e carreta mata uma criança, duas mulheres e um homem na BR-116 - Patos em Destaque",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pWm5nSEJtVEowWjNsMGVuZ0ExSG9BaFMweXRhU1N4d2JqUW1XdTZ0c1JNRGFWUVhLTExrZmhhM1plUFp6ZkhhempKeGhKSzkzTmFYRjJ6aWZhcHRaLWVjeGEtRQ?oc=5",
+      "fonte": "Patos em Destaque",
+      "publicado_em": "2026-12-19T15:41:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -316,6 +327,17 @@
       ]
     },
     {
+      "titulo": "Colisão frontal na BR-376 deixa quatro mortos, incluindo duas crianças na BR-376, em Ortigueira - SOT",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUXVWejYyUWNPc1dGWWIyQm54YjNSTUFnNDRuMjhtY3FSZnBTMjY1S2JvVkJkS1g0TTRuSm9zWjRzWTI3UW9FM01Od1RRM2VrQ0VaZ01OZFNfU01uZmdPdTU1c0t2VGkyVDVtYlY5bEpTbUpZQVhoN2NESHl6WGhHYXBXUkd2Z0hjd003Z1l3N25XVjdBelh1cnVmZGJaVDQ2UHAxTHJtVnY0WXR6eVRzM1Nsc0Z6LUJSLXI2c0pvelRIZ0gw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-19T11:22:35-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Colisão traseira entre carro e caminhão deixa uma pessoa ferida na BR-476, na Lapa - SOT",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUNVeDFrYVlpSURxYVk2UThIbWdteEZwZ0VsWE13LUJyMlZkWVFiUDJFbDdpZjBJdktsRU5SdDlzNF8zVGVacHNGbU9OV0t3QWNCS3Z3SDU1eW9BUGRYTWVQVmJpcVV1YVFFYUVLb0ZPRGFsM2w3cXlSNWlYSThkRzllby1veVZlYlplYlJ5RlVtN05yM1ZVT0hjeVViQmY2ckpHdDVJT1l2R29iMGd3M0MxTGY?oc=5",
       "fonte": "SOT",
@@ -423,6 +445,17 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "PRF flagra ciclista pegando \"rabeira\" em carreta na BR-153 - Região Noroeste",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMjBzaC13SHM1VzBvM0NxR1VHakgyd3V4ZWY2ZGNnbVZmdVZKOGNTa0VycjRRbi1aeVJhN1YyOEhEd2Q0cFh5SUpTREZQM1dGU1VZZF9VYWtXUURsTEZ6dnpXUm5DamFBdkFQazVqXzJEeEM2d1ZfNlNTQnpkbWdldkxxTWVMR3owd3JGbA?oc=5",
+      "fonte": "Região Noroeste",
+      "publicado_em": "2026-12-19T10:16:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -875,17 +908,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "BR-153 terá desvio no tráfego a partir deste sábado em Santo Antônio da Platina - PortalJNN",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcG9UajJvc25zWUtkeml5cktrX2F2bjQ5bE80c3JObzQyeWppUnF2V3BGRFBxYWV0OGNKWFVvX1A4b3JzUFp0ZTh1bEpBQzEwakpkelFGTk5HQ0t1T1N1bEFzemRHRHFUOVBPbWplZFJNZ280djIzbHQzSFBoX1IwTHNCVHdpVGpydlJyTk5mMGFiS2hPb3ZtSlBOYmo3ZWRsLTZ6dnA4aFJzZkpNQ1VTNXhJc04?oc=5",
-      "fonte": "PortalJNN",
-      "publicado_em": "2026-12-18T18:01:19-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
