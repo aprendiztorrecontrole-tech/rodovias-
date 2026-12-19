@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T08:57:42.008884-03:00",
+  "atualizado_em": "2026-12-19T09:12:38.220510-03:00",
   "estatisticas": {
     "critico": 31,
-    "alto": 28,
+    "alto": 30,
     "medio": 5,
-    "baixo": 24
+    "baixo": 21
   },
   "itens": [
     {
@@ -49,18 +49,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "ATENÇÃO - Obra na BR-494 aumenta tráfego na Fernão Dias - Folha do Povo Itatiaiuçu",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU1lRSlBmRHBTY2xWMTBZeG5Va3p2WC1uVG5FMC1rWDNfQlNjV3FNQkZtM3hlZXBtSklYRUVubEZuWUJ2R3lfZFp0QUhzX0ZFQ3ljVW9MSWtiMlpsMXBwaWpFV0NFOUlsbXl6LS1IZXl2R0wtNllPUkp3WV9oUk1XMnZkT3RHTjJTRWExUDFQc29qMGM?oc=5",
-      "fonte": "Folha do Povo Itatiaiuçu",
-      "publicado_em": "2026-12-19T07:58:45-03:00",
-      "resumo": "Obra na BR-494 aumenta tráfego na Fernão Dias",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-494",
-        "BR-381"
       ]
     },
     {
@@ -116,6 +104,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Duas crianças e dois adultos morrem em colisão na BR-376 em Ortigueira; trecho registra acidentes recorrentes - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcmxKQkhnWWJGako2c0M1dXRlYjh1X0tIMVBsY1JWajhSMEg5MWJOYVM5eVRiSGx3amp2ajBVNlFySk5jbkxnZDRGMGplUk9saVYtYjViSTJId0JOaEIzT0dtdk9ZeXc2SjhZcVM1eTRDem41b3lrLU4wT2VRdkhjaUVVZEtXUnZLUEpYM2V0X3lEQktkSFRtemZ3dklFbmZVVlNQX01nb1VZc09iUTZsdVA2RjVmUF9uSllLT1lUSUZmT1JSRVc4V05JSmxZLUVJ?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-19T06:24:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -362,6 +361,17 @@
       ]
     },
     {
+      "titulo": "Atualização PRF: acidente com seis veículos deixa motorista gravemente ferido na BR-101 - Rádio Araguaia",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNHU2RTYxZ3hnOGZwRF8yYU5wb1haY0JvQ3AtbHFyTktsTjJsdjgwT01MeUxscjZCZkRsenNQU3RXd3JzcHh1SDQ1bm1jVUtLdEdWRkdmWVB2YmJBU3lhcEtvYWt2NnpydHpjVmxlSW5GX1NkT1B0MUx6TkRYcm04Qks0VTBGMHd3VnBuMmYzd0E0dW1xdjBacDNWNU5BeE84OWtTRzNVU19qcnZoc29MdmZwbGtvNE9JeXc?oc=5",
+      "fonte": "Rádio Araguaia",
+      "publicado_em": "2026-12-18T18:20:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "BR-153 terá desvio no tráfego a partir deste sábado em Santo Antônio da Platina - PortalJNN",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcG9UajJvc25zWUtkeml5cktrX2F2bjQ5bE80c3JObzQyeWppUnF2V3BGRFBxYWV0OGNKWFVvX1A4b3JzUFp0ZTh1bEpBQzEwakpkelFGTk5HQ0t1T1N1bEFzemRHRHFUOVBPbWplZFJNZ280djIzbHQzSFBoX1IwTHNCVHdpVGpydlJyTk5mMGFiS2hPb3ZtSlBOYmo3ZWRsLTZ6dnA4aFJzZkpNQ1VTNXhJc04?oc=5",
       "fonte": "PortalJNN",
@@ -528,12 +538,12 @@
       ]
     },
     {
-      "titulo": "BR-376 registra 4 mortes em Ortigueira e acidente em Mauá da Serra - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTUFGUzNES1JuOXJwbXk0bFluNkNuWFFmaHdqaHJweDJUVXY1ZjlnR2lSN3lIVlREZ0lHM044VkF2M0xlYlE4Nk8xeFdCVHlLMDRQeE9LZktzZDFZY1I3TFoxMEpNX0NOVFY5M3AxR0VUbEhLa0dsUU4ySlZnMTNJMFV1ODdEN25ZUklnOVpCVG5ScTdsT1VFRG9XVFJWRjlxck4zNjN1a0xuM2puYXfSAcQBQVVfeXFMUEpJeDM4WE9SQU5wSGplbjdmQVVFWFd4YUdreTFrbnRkUnNJTndycUQydE1NUWR3aGY0dHRTazUyM2ZEWlpDMlcwQ05MMEFkT1dvMDNvcGZ5NWpzSHh5ZGd6Rkl0aTAtdzVrZS1mZFY4dWpKQk9lRXB1REc0NEFVd25CZk0yOFNESjViUENXcEN0bGc1NExRUnRrRENUbkdGNE9RZ2k0WjVuNmpXcndJcXl1TWR5UUtTOEE3ZFlyN1ZwMlI2aQ?oc=5",
+      "titulo": "BR-376 registra dois acidentes graves nesta sexta-feira (18) - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb3R6LWxQQnNtSUs5eTZqMElFbkh3MnJ1bUdXQ3FyUksxSU5fOXpQNDNwVTdLLVBtY0h0NENIMVZfXzh5d3VaRk5tanFaSDhDZTJKbmV0SXFhUERVRUNqZVJaajE0WmpnQllKSXlySkdibjNmdHdPQ3dmaUk2QWtublQzT2x0MlNseVdiV1NTdWRvWGtCQzZVMWJpZUg1c1NIeTJYdFdhMnNOdEFnbWhF0gG6AUFVX3lxTE9Ub3dkS3E5UGlFaHlNV3FWX29LdGFDQzdIRmpwMmNoWjl0a2JIbGVSSmtTV1FWOEtzMXlEMzhVR0toWnBFb2tVQTEwUFlrY1A2c2tab2VqRjZDd0FROVVYcGwwQ3JsQmdRTlBXc2JESVVMUWVpQ2ZQYmNuZkRzUUVwUlFDSDB2eXFJMjFYQTUtSWI1cFVwazU3ZzJkWFFoMzQ5QzJyTXkwWVhNLUZCRVVKUHJMSm5Ja0RPUQ?oc=5",
       "fonte": "TNOnline",
       "publicado_em": "2026-12-18T14:34:32-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
       "eixos": [
         "BR-376"
       ]
@@ -953,28 +963,6 @@
       "publicado_em": "2026-12-18T09:46:00-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "DOIS ADOLESCENTES FICAM FERIDOS APÓS MOTO BATER NA TRASEIRA DE CAMINHÃO NA BR-381, EM TIMÓTEO - MaisVip",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa3g2c09kTjZZejMyZFgxdURMYXhmSmtkb3ZXS0lqOTNQSFJhdkZLaUczZHNkZmktVEtYd1k1b2RGeEc4blZGYTZXamFPSmFTR3lVMzJicEx2d0otdXJHSkxJdFR2cnFVZ3YyT2I3cHptb2R4a1FZSTRGZnZNX1FKTkR5eXlVNzVUSVZTcUJ6a2tTOUQ0ZzRuMXlxNUxUVjdGUTFkUGVra1BiQ0dwRUY3R2dDNjNJN3Q2bW5scDVhWm54QWR3NnF5WVJlcG81UQ?oc=5",
-      "fonte": "MaisVip",
-      "publicado_em": "2026-12-18T09:29:41-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Ultrapassagem proibida termina em batida frontal entre caminhonetes na BR-369, no Paraná - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1lGZGpZbk1rd1FZaThzbmJoLUpER1dPd1o1dTdNMXAxRm9XMFBjaHNGNjdzUWVjT0xLMXU2X2luTzNSVU9TYUFDWTNBMHVqYXNialVqcGh5V1M3QlFmYmFXdXQtNnE4NXd4Y0dxS1VudlBFVXZINWJHLUZmOVdmRlRFQkx4akRUSmJTdzF4bG9tV3JuWWRCQm9XZTNBQVk5c1FLYlJSb2dCUmw2QzBJNGRn?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-18T09:26:41-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-369"
       ]
