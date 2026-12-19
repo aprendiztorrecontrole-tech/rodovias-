@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-18T21:27:36.774999-03:00",
+  "atualizado_em": "2026-12-18T21:44:58.583489-03:00",
   "estatisticas": {
     "critico": 30,
-    "alto": 26,
-    "medio": 4,
+    "alto": 28,
+    "medio": 3,
     "baixo": 25
   },
   "itens": [
+    {
+      "titulo": "Acidente é registrado na PR-151 entre Carambeí e Ponta Grossa, perto do Posto Menegatti - P1 News",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN0p4eEZGcDRSc2tIeUVVR3E4RXBWcDFqaERMNFNvNWZNUDQ5YjJEUDkyWWxsVUM5ZnlGYXV1OTA4OHdDdGxtTzI1VjVodEdDNEJ3em5NaFJ1RGhyRVRIb3ZRNVo3NVpWUXE4YmR4c05QQ1N3YlJuVV9KSkt6d0pUUktFRlQ4Sy1yQWhNRGx6NUszOEJsaUR2OUc0UFdFM00yQ2JSUzhHb1NTdHFlUFV4OGlkX0hESnJkWmc?oc=5",
+      "fonte": "P1 News",
+      "publicado_em": "2026-12-18T21:27:42-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Ciclista é flagrado pegando \"rabeira\" em caminhão na BR-153 em Rio Preto - Dhoje Interior",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2txa3AwUGRBU2o3SC12NEJVYXpGSVVkWEJRRzVzVXVKaTBLOHZoWmliT3o3M1ZRRE1oNTlvYnVBU3pwNlBfUzVHOVdBZlJkODhMOWtEZ3dESlQ1NUxUdmc4THd6TWtxVGhyMGtmd2VRcXkzMV90T1U3OGQ1cGN0NHhTWHRpMWtpSGFVcFFUaGNVQURfQ2F6eVNDbld6SlpQRWJOSEduOFllSl8tU1ktc2hpV3B3QQ?oc=5",
+      "fonte": "Dhoje Interior",
+      "publicado_em": "2026-12-18T21:07:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Carreta tomba e causa congestionamento na Rodovia dos Bandeirantes, em Campinas - Portal VV8",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOby1NNUYyNi10ZkVvZ09tTDVqVGpfbzV2ckY5SFJ6UktXYVlOSFNScHlqVFRQbVFxdkl6SUJUeHY2cTRLQkhqc1lYdXJBY2hvNm92T3pnWm5sMkRpa256U21ndjhTOHVtS0pmQktnYWFMZ09lT3lfd1ZXQWx5ZHZwa0VITGtIbFpCVWZrVElGdmd6MHB0WGh2eFJETVZyellXckY5RTlOZXctNEdzRTlGWkZxV1lDcTJO?oc=5",
@@ -82,6 +104,17 @@
       "severidade": "baixo",
       "eixos": [
         "PR-423"
+      ]
+    },
+    {
+      "titulo": "Diário | Homem passa mal e sofre acidente na Via Dutra, em Taubaté - T7news",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeV9JdFE1T0NsbWJzYWRFRW5mbi1VTkxsTzhQa2JnanJ4Wkp3QTRaaVdiOHlKOUMtTGtnbTdOX3ZUZ2RweVBwY05nVHpraHA3UlZmRkg4NWlUdUpWS0gydTY2UXJYdEhsbG85NFBBWldyMDdYcWtzWHJUanVsRjhHaDlQMUNRRzlpV2tWUkxjcw?oc=5",
+      "fonte": "T7news",
+      "publicado_em": "2026-12-18T18:44:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -460,18 +493,6 @@
       ]
     },
     {
-      "titulo": "EPR realiza obras na BR-153 e BR-369 nesta sexta-feira; trechos terão sistema Pare e Siga - PortalJNN",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTnhHZDQwVUpOR0k1bkxZQnFrRHBHSzNWSUpJYVRuNGRYcWhjdkpTTE1zLUQ2aVVpNlp4anYybWRUS3N1dk9UX0lac2RCRllkUFhSSVJ5cC1vZGJUS2UySU5YaDV2bjFxWG5ISFJuVVpURDdiV25lZVNZdlRFdGVqQ0pOdEtTUV94VktwN1lCTFEyYzRKd09WVGJWeDVfQ2czTGtTbWJMdEpHNHRNUGg2MlFUeWVDbGRtc1JJ?oc=5",
-      "fonte": "PortalJNN",
-      "publicado_em": "2026-12-18T11:54:05-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-153",
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "RJ: acidente com morte interdita a Via Dutra em Nova Iguaçu - Metrópoles",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ29ka2s2UkkwTHlHNXRyOXhkX3hvYkxueE9HTGl1aXIxNHNGNlRkX2o2RTlhSXM3ZWF3SkZXcVBubEhfbTd6WlZPS1N4elBieTZHaF8zSWJMakQtZU45c3R2WFhYdTM2MmRodkZHWnRpVGNzRVNQdUdyQTdFMWp3cHU0N1hkbVoyWk1ZMXlCTjRNcE1xV2pMM216UmJjWWp2LXc?oc=5",
       "fonte": "Metrópoles",
@@ -704,9 +725,20 @@
     },
     {
       "titulo": "Colisão frontal entre duas caminhonetes deixa homem ferido na BR-369, em Cascavel - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU5Mc1NLUjg4aGlDNHpFTDI5QXYzTVBpT085bHNWV0xEakh2NHVPUllURHBZNEU2aFI5Z3NXR0ZjWHJoUzFhYzN1MWpmTFdNdF92blFOR3lzZkJRUS1SR1hnWE1vUTZKdE9JT3ExaFJjeHFGaW5oQ0lrU0N0NzdXUW1qTkFQLXR6RHlVUUdjTEJMb2FsU01RUkI0MkxUSTdtV2dSVk54bktrX0pTR2M1ZXNGanFyNVp4Ym44?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaExhd3EwUDh1RGRRWWl5MzNteHBTNXlOWWFDckxPZEhKc3FjSm02ZERyY1paMWlDaU9BeFV3YVA3T1pSVFdUYXhLcGRMVmFUUzNEX2NkOFIzS0o2LWZEcm9VYzNMNGpTVHFwTGtoS1BVRkMwb1gwRm4zVmFodDM5c0hZalNmNFg2d0tRZDFEWDBhVUhMdDZQd1JCc0hsYWwwazVmcHJVTmt6VE1FOHZ4SmdERnVLZmtLZ2hSUVNDSkRlRGNqc0w1b1lBamw?oc=5",
       "fonte": "RRMAIS",
       "publicado_em": "2026-12-18T08:49:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
+      "titulo": "Cavalo morre em batida com carro na BR-369 - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRU04Q3RhVldIMjA4Sk03Sk5aX3ZrcUVRdTRIZ3hRNm0zajB1MVZZRzFSZHE1SWZxa3hCSGhkZV9EUFFQR0xnUHN3dW9BMUtNNmhIbW1VaFFzekVwektvcmJERXJqQ0xwelE3Z1ZtczQ0ZGRfcHM2S3BDS1J0T0VPbDdJUjVGMGlzVUFYbDJ6VWFDcHNNN2poeXVB0gGkAUFVX3lxTE1MQ1VpUkRYNXJtVnlNUGtHY2RJMHVhZkR3OUZQZFZqREpQdlBXekVWN2k3TUZ6elBMNUZQaWItdXpMU3VONGY0TFBveGdkRGJ5a1FfdVdwemRuWE1XNk1IMUFzTm43OUdPY0ltZ3BkVl9hYWd6Q2o5OUFjZXMtXzRWZmtiZnlIQVlsUDIwSTVwSmszcHBMSDNxTWxqaFU3QlVRZ3NJ?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-18T08:46:50-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -791,17 +823,6 @@
       ]
     },
     {
-      "titulo": "Cavalo morre após ser atingido por micro-ônibus e Fiat Toro na BR-369 - Preto no Branco",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcE5JSFZ4b2xlRDQ0dG1zVXE2M21wbkVOLUdNVEc1cG90bGExNHhtd2laU0Y4amxHRmRJMEdhVElPWFYydUIxYXVrVjB3cjNTZFRiaXlabldTeEphYmN1YUZtYWM0aTUwbmJrbGdGQm9uLUZRTkpubXA3WlVzQzBNdl9vX1BqaERjNUtiZmhOSjU4UC1fM3Q3d283eTE0M1BXWkdkR1pNcGdyQ1hWQ19oSUNn?oc=5",
-      "fonte": "Preto no Branco",
-      "publicado_em": "2026-12-18T08:04:48-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "Engavetamento com quatro caminhões deixa motorista preso às ferragens na BR-116, em Monte Castelo - TopElegance",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYVpDZVJ1Xy1yYnQwTkc1NjZHMUg0a0pVd1Z1R3FwalJTZkRXNklteFFyOGcwclZTNTByQm5oeTlMMUJjTVVvUlk3OXpKS2tPSnV3M1VieHpvdlpQSWRkaFJ6a0xpejhOdWJwUVZndEJBT25kMVkyR3RTbXRvd0tpZUVsUkdSTkZIQWZXQWlSUmszbFRSMXBqc1h6eDFGXzdFNmcwM0NDUWM2RjFIa3JXTkZqSU50TlA3bHFSNVdncU9EU2x1US1GOGRndnJBYk55dGc?oc=5",
       "fonte": "TopElegance",
@@ -827,17 +848,6 @@
       "titulo": "Motorista é flagrado embriagado após sair da pista na PR-151 em Castro - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVFOODRWQUJnaXlCOFQ4WjBCUXVwU1poUURVLWtZOFBLYTA5VHA0MEwwMDd5dHhRZllseFdqdmx0enI0ZjktZk9hYk9Ub0Y3ZEZsR3VqbDZtQUJxVXU0RDRfUjZSZGcwVHE4M1NYTTRCbElHR3ppOVg5Y3BoOTNyeWZLbnY0bHloeUVXeHA2aURDaTZvX0ZNc0dGU2Q?oc=5",
       "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-18T07:07:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Driver is caught drunk after leaving the road on PR-151 in Castro - bntonline.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2l5cDgtN0todDR5Y09ZNF9TMWdVa0xsbHkzV256VUd1WVpGbkhNZFRKLUwxZlRBcm1LXzgteV9QU1RGV29XOElTZURmVXBUb3J0Y3FwVkp2aUFqVWZYZDZVd29QaXdhdmdxSzRrWFhJa0c0NHVuOEJuRGlxSXVnTEp6WURuVWhjb2dvcE1jbjA5UmpEbUhmTldZOEFwTnBQY1dZ?oc=5",
-      "fonte": "bntonline.com.br",
       "publicado_em": "2026-12-18T07:07:00-03:00",
       "resumo": "",
       "severidade": "baixo",
