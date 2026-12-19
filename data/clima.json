@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T10:49:30.427538-03:00",
+  "atualizado_em": "2026-12-19T10:51:02.815897-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -287,24 +287,6 @@
       "prob_chuva": 99,
       "chuva_prevista_mm": 13.6,
       "vento_max": 16.4,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Cubatão",
-      "uf": "SP",
-      "temp": 32.7,
-      "sensacao": 40.2,
-      "umidade": 59,
-      "chuva_mm": 0.0,
-      "vento_kmh": 4.9,
-      "codigo": 2,
-      "condicao": "Parcialmente nublado",
-      "icone": "⛅",
-      "max": 33.2,
-      "min": 24.0,
-      "prob_chuva": 93,
-      "chuva_prevista_mm": 3.5,
-      "vento_max": 12.7,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
