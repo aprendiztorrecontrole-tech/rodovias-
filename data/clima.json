@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T04:50:25.643097-03:00",
+  "atualizado_em": "2026-12-19T04:57:31.157288-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -197,24 +197,6 @@
       "prob_chuva": 99,
       "chuva_prevista_mm": 33.8,
       "vento_max": 21.4,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Porecatu",
-      "uf": "PR",
-      "temp": 23.3,
-      "sensacao": 27.6,
-      "umidade": 93,
-      "chuva_mm": 0.0,
-      "vento_kmh": 4.9,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 29.0,
-      "min": 22.9,
-      "prob_chuva": 93,
-      "chuva_prevista_mm": 23.1,
-      "vento_max": 9.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
