@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-19T08:24:56.420882-03:00",
+  "atualizado_em": "2026-12-19T08:31:55.000268-03:00",
   "estatisticas": {
-    "critico": 33,
-    "alto": 28,
+    "critico": 34,
+    "alto": 27,
     "medio": 5,
     "baixo": 24
   },
   "itens": [
+    {
+      "titulo": "Médico de 36 anos morre em acidente na BR-376, em Guaratuba - Litorânea",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUnYzbURxYXVhWUptdURxU2UxV1NGam01Y1k5T3FKNGZ4QnNLMm5WUVplXzhxLW9OM2Z6NXpGODd6ZWlxWU8xTVFFUEFHNHRocGd3X3c1SFlraHJPOUw5RG9KUGZxRmVJZmktNVVyQmFEYThCbzM2OGVHdzBVSFJpNE5uQlk0U0E?oc=5",
+      "fonte": "Litorânea",
+      "publicado_em": "2026-12-19T08:27:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Batida entre carro e caminhão deixa uma pessoa ferida na BR-476, na RMC - Portal Nosso Dia",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ1UzMi1zM09TdDBPcEJ4ZTkxdW5uZDQ2U0ZIREdvOTRuWDRjQ2xSSEYyWVlueG15UHdJNnd5VDcteElLd0R1UzltVkNSdFhLWUVjLXNlWEtpOV8wX3NTSzR1c2pGek5SVktfeHBvUEQ0VGhBZlNhRDRTMHRjOWtTTE9LdzFxeXZnOHdzZkRFWnZzblM5MEFhYUlRNA?oc=5",
@@ -218,17 +229,6 @@
       ]
     },
     {
-      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de sexta-feira, 18 de dezembro de 2026 - Lance Goias",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRnNQRHJEbVdWLU9GQWdsTUhpUWJVd3hGc2JIc2xTeTZDdXBtNWZmcU0zOUZnRC1lRFl3SEhXVkoxVVdnemk4UU1udnlmUVlzT0JSMldSbnRmQjlsS1NpMjk5MlJ1Rm1sd3pYM1JXajFHbGxFcFVPSVIxaUFHUDVuNWVrVlNyVEZTVHU5V1Jpa1dtRXRaSXRzZnVYSkdodUVsQ2ItZnVtNm9uYkNsSHpVQw?oc=5",
-      "fonte": "Lance Goias",
-      "publicado_em": "2026-12-18T20:41:39-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
       "titulo": "ATUALIZAÇÃO Casal e duas crianças morrem em acidente na BR-376 em Ortigueira - Jornal Paraná Centro",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUjVaY1pDQXpTNUlRd0N0MHRHRWNrYlFNeHhrcDZVNU1PNEZJRTQwOWZON2NWZmUtMi15QVNuUXAxMHROb0lHbGFWLWNWdFVxY19lZDV1U1JpOU1td2RRSFp2U2Vwa3JqZmJsQlc0ODdoR2VhdWJ3c1piZmJibVZGcXEyTlNKU1hhZ1BrZWlVY2RNWnBDMWpicVZqVjBuUmJoaXlvVkR5UVpjVXVlMkhEQnRtZkNtZk9BMnpFTHlseE52TW8?oc=5",
       "fonte": "Jornal Paraná Centro",
@@ -417,6 +417,17 @@
       ]
     },
     {
+      "titulo": "Motorista fica preso às ferragens após engavetamento envolvendo quatro caminhões na BR-116 - Canoinhas Online",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWlOdVdRRWY1M3RNdVBiMWlSQTBOeDd5ZXdaU05yMTZBRTRPXzlrS3BaR2VvNlY2ck41bG5FRFZVLTduZDFBanUzRXFTX3RManFDR0VMbnU0eDkyNlNvLWdBZ1lMUm9aNi1GNzYzc3EtQmZBYXRRTVBhSWJGeVlyQWlSLWpCOE5aRk42NE5sVmM1bFZWSi1zU1pHYw?oc=5",
+      "fonte": "Canoinhas Online",
+      "publicado_em": "2026-12-18T15:19:06-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Três acidentes na BR-376 deixam um morto e provocam interdições no sentido de SC - CBN Total",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkNFTUczWlp0YjJxSUVkWGlLY1hrdlJ5U3Q2NDNrTlQxd2pfWFRmNUQ1LTFxMEJhdnRsUGp5dl9XVTJoVTdlYnJON0hBT0JFX204b0FZRVhOMjhpdWx4a3htR1daX1BHQXhvUGNTTkZVYmdXRm1QTUlRemZ6MVJwdHlxOWxNY2tBbTJZdTJ0TmY0WDUyNWFnaFVlQU9STUFST0FxQnBjT0dvWDNTQlg2T1FVcw?oc=5",
       "fonte": "CBN Total",
@@ -456,17 +467,6 @@
       "publicado_em": "2026-12-18T14:46:00-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Casal e duas crianças são vítimas de acidente grave na BR-376 em Ortigueira - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUjE0cU1vd0VVaE9KV1AtVFduaV82cHNCNUswdEJBQ0xuNTYtTktaT2h0LVVSV2ljYnVGcFl6aEYtN2VfZjFLT243NmxqTW54MDloWHV6QWxuempNNjU1Y1BBRXJVbWJ5dnV3NWs2b0JENVZlbzgwRzRfVzhTaUZrM3ZXZjhFSlMxdEJRbFMwUTgzU2hOTVVPNS1qaGNEa1Q0UmJmZkdIVXJGTUV2YV90eUpfcmd5d9IBvgFBVV95cUxNV3l6VXc2QXI4S2FUS25UbkY3SllINXpjR255bjdUMkdSc1ZiS3dpWVM0TU9FcE1ienc2ajlmUG5Lb1JRRjJET3hhWDdGQThyUG8zSmd0Q01vSHRYM01RQmZORlcyTlBETnB6THdPSkRWU0tSZ3JzMXZzOEdmNnRiTTEtMGFCczJCMUdZWm9uMTBHSzhhUGxXc1kwdXRwcWF1OENnSXhmQ19uNHdzNEo1Y2lnOHpBSGhaZlpjTDJn?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-18T14:40:29-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-376"
       ]
@@ -836,17 +836,6 @@
       ]
     },
     {
-      "titulo": "Jovem de 26 anos morre após grave acidente entre carro e ônibus na BR-369 - Portal 24 horas",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORS0teUhWc3N6MGtNaDBxT2hkMGkxWVFsNzdVcjZCR2Vpa3VPRkdYWHNBNFE4Y0psQkVDbEZLa19HeVd1YnJmMUVqTldDSk5aT3B3X2EwbXo1dVk3SmdTSE1BTWZYR3ZmN0FPMS1TeUE2ajRUT3kwc0txRU1tdFNYZjZ4UjV3WDd1NDdGOE8zaTdFdEwyaVE2cm4ycHNUR2o4Q0JmTEszYTBkSlJKLVh1RjRKclE0T3dxMW43bXNnR3pidFR1UDRnaWZWb1gyUlM5ZHA0YQ?oc=5",
-      "fonte": "Portal 24 horas",
-      "publicado_em": "2026-12-18T10:09:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "BR-376 tem três acidentes na mesma manhã e uma pessoa morre após as batidas entre o PR e SC - NSC Total",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkQydUZzLXZoYWNjWTUzck1qNTBYbGNmc1k3djdfYlNvb1RKRF8ySzZlZGYwLTg3ZHNtdkVjSDFRcnJjS0lRM0ROZEtVWTVhNFQ4RlFwZi0tTG9rWDdUMEc1ZFVfRVYzX0wxdmxNR2txX2I1Qmp1d0Q3NVJJLWxMVGhTOUZjUS03NEpOMkFyNFhsNk1qTUtFTGRLeW04TVY4SnZKSktUVkdVaGVLQnpucElhM29Xd3FsRzVRUzFQRzJPWFRPOGd3?oc=5",
       "fonte": "NSC Total",
@@ -888,6 +877,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Sequência de acidentes na BR-376: um motorista morre em Guaratuba e dois ficam gravemente feridos em Tijucas do Sul nesta sexta (18) - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFIwZ01mTkN3ZGZTYXRKMWlKZUZRS3JjY2Z3aWl3ZXJFYTNQRXZuSXNNa1ZaY3doWGEyLTZoaUplc3VCOThiSUlsWFFncFhtRkJDZUtMQVRvdDRRNGZYMHU2eDFGR3ZfTjBzTkNpMFAyN0NOZjFtazRjRnpFQ25rS1BNS3pxdXNzeGc?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-18T09:30:38-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -947,7 +947,7 @@
     },
     {
       "titulo": "Colisão frontal entre duas caminhonetes deixa homem ferido na BR-369, em Cascavel - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU5Mc1NLUjg4aGlDNHpFTDI5QXYzTVBpT085bHNWV0xEakh2NHVPUllURHBZNEU2aFI5Z3NXR0ZjWHJoUzFhYzN1MWpmTFdNdF92blFOR3lzZkJRUS1SR1hnWE1vUTZKdE9JT3ExaFJjeHFGaW5oQ0lrU0N0NzdXUW1qTkFQLXR6RHlVUUdjTEJMb2FsU01RUkI0MkxUSTdtV2dSVk54bktrX0pTR2M1ZXNGanFyNVp4Ym44?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaExhd3EwUDh1RGRRWWl5MzNteHBTNXlOWWFDckxPZEhKc3FjSm02ZERyY1paMWlDaU9BeFV3YVA3T1pSVFdUYXhLcGRMVmFUUzNEX2NkOFIzS0o2LWZEcm9VYzNMNGpTVHFwTGtoS1BVRkMwb1gwRm4zVmFodDM5c0hZalNmNFg2d0tRZDFEWDBhVUhMdDZQd1JCc0hsYWwwazVmcHJVTmt6VE1FOHZ4SmdERnVLZmtLZ2hSUVNDSkRlRGNqc0w1b1lBamw?oc=5",
       "fonte": "RRMAIS",
       "publicado_em": "2026-12-18T08:49:00-03:00",
       "resumo": "",
