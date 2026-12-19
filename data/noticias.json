@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T07:56:52.522817-03:00",
+  "atualizado_em": "2026-12-19T07:58:20.050122-03:00",
   "estatisticas": {
-    "critico": 30,
-    "alto": 29,
+    "critico": 29,
+    "alto": 28,
     "medio": 5,
-    "baixo": 22
+    "baixo": 23
   },
   "itens": [
     {
@@ -16,6 +16,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-19T06:53:45-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -97,17 +108,6 @@
       ]
     },
     {
-      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-18T22:33:43-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Colisão entre carro e caminhão deixa quatro mortos na BR-376, em Ortigueira - D'Ponta News",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV3J6UEF2bHE2dnNaY1VSaVhnUWtqRmhKdjVRNkdSOXZodzNZeGdsVTFCcWdmRWRSbnd6enhDNjhOa1RZOFd3dDFmNGlReWFuUUJjc2taa0pTTnlJdlZiQ2Z0OHpFNGdJbmpLN1ZVdk1qcVdPMTg1bHprSmtreTZYZDB2M3ZiOTNvbzRXR3VUV055dnhmdmc?oc=5",
       "fonte": "D'Ponta News",
@@ -160,6 +160,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de sexta-feira, 18 de dezembro de 2026 - Lance Goias",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRnNQRHJEbVdWLU9GQWdsTUhpUWJVd3hGc2JIc2xTeTZDdXBtNWZmcU0zOUZnRC1lRFl3SEhXVkoxVVdnemk4UU1udnlmUVlzT0JSMldSbnRmQjlsS1NpMjk5MlJ1Rm1sd3pYM1JXajFHbGxFcFVPSVIxaUFHUDVuNWVrVlNyVEZTVHU5V1Jpa1dtRXRaSXRzZnVYSkdodUVsQ2ItZnVtNm9uYkNsSHpVQw?oc=5",
+      "fonte": "Lance Goias",
+      "publicado_em": "2026-12-18T20:41:39-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -549,17 +560,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre moto e carreta deixa duas pessoas feridas na Dutra, em Taubaté - G1",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZFg4N1d6ZllGTXBaNWkyQ0xDSFFfai14SWljNmxvV3hHMFR5TllOSFdXUWxQNzNtUjhITVFFSzduWjg1N2R3S2MtUHVvWDNiWGZYTll1NXViNlhDLVZPQmNzTFpjUUY1Q19mbm9TcWh5TFlpRnpCMHBPN1Z0b05FSFZTT3FvVHBWZEd6a0dHaUhiemZwUHY2a3E3aTk3M3I1QlhGSlhkeEs5QjhTajJjTDQzVFgxd0JWSjN4SkdXdUhZVjZXM3R2QzlCTUFuMlJpQ21oY3dEV1VZajJ5Nmg3VEVR?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-18T12:53:39-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Pedágio da BR-116 vai ficar mais caro entre Curitiba e São Paulo - Bem Paraná",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTU51bWhWTlNoM1gzcHhNb2tjVUNBbXJwYy0zX1NkNEc2dnFfMFplOHVoSWUwS053eFJIeFdEMTRKMC04cFYyQlU0a0VGa3p1UVlvZno4TS12c0VRb1p5cmRabWJKZDNCMFR0Z0hFcjhLdVVFcEtHLW0tWlNiZl80elRwMlNxTGdienBiMmxUS05mcDhYSEHSAZsBQVVfeXFMTVBORnpiQXVXX1QtQXZPNDlQTEhvUDJsUWRZT283V0RaODJ1T1RBSFhUbTZmOEVYaDdHUnQ3SFZ3NG10dzlmU1N1U1BENW1JOUdITDZjeS10T2dhZGxYVHRzSV9fdzJQZnZhb3cxZFVCMXdHdnVLbXRRdnZlR0hzR2dWV3BTSVpTY1RrN3lqWHJpRFZvc3dzOERieXc?oc=5",
       "fonte": "Bem Paraná",
@@ -842,17 +842,6 @@
       "publicado_em": "2026-12-18T09:07:00-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Sequência de acidentes na BR-376 deixa um morto e dois feridos graves - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa3VJQzJiWlg4b1hOeVlHekJnX201QVlleTJCYk1DZkVCb1B6aHVtbkVacFQ1TTNxYWVrNURrTDNUbzM3SGtnT0RPaHBIMkVEaXlIN25WQjk0b0ZVeVI0MXdhWVAtcjJJZExsMGRoQ1NISGowX2t5dFRjdDlJczFRSURRc1B4Y2dhU3pMek1BRWdSb0FzZnluOUdiOF9OdEQzMzZFNmNpZGEyTGl6bXI0SzlJd2M2eG1kOFNtdkJR0gHIAUFVX3lxTFBlOEJvZEVQUzUwNEtKdFhMd2FrLVd1WUM0aWM2eURfMG1mMmt3Z00yTTQ5aE9UdzI3S241SUpNNTNSanNzMHkweDU0VGVtZFJONVpmaFN4Mmp3LTZUWjFQRXJUT3JvQm5RVEUxWC10WGZvSTFOZWQ4UDFoaHZUX2N1Qk82bFNERWhES3F2bWtibFBUcWozbkNubXp5NVpMTUdTVlJFOXN4bmZKc0VfWmVvTmd1NU5XcXZINUJnNTdadExpMXNQek5H?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-18T09:05:46-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-376"
       ]

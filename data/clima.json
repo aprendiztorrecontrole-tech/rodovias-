@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T07:56:58.315260-03:00",
+  "atualizado_em": "2026-12-19T07:58:58.336095-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -14,7 +14,7 @@
       "icone": "🌫️",
       "max": 23.5,
       "min": 19.1,
-      "prob_chuva": 100,
+      "prob_chuva": 98,
       "chuva_prevista_mm": 15.5,
       "vento_max": 19.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -32,7 +32,7 @@
       "icone": "🌦️",
       "max": 23.8,
       "min": 19.3,
-      "prob_chuva": 100,
+      "prob_chuva": 94,
       "chuva_prevista_mm": 10.2,
       "vento_max": 19.4,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -50,10 +50,10 @@
       "icone": "🌦️",
       "max": 30.6,
       "min": 23.0,
-      "prob_chuva": 98,
+      "prob_chuva": 84,
       "chuva_prevista_mm": 5.1,
       "vento_max": 8.7,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Balsa Nova",
@@ -104,7 +104,7 @@
       "icone": "🌫️",
       "max": 22.7,
       "min": 18.5,
-      "prob_chuva": 100,
+      "prob_chuva": 98,
       "chuva_prevista_mm": 18.1,
       "vento_max": 19.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -194,7 +194,7 @@
       "icone": "⛈️",
       "max": 24.0,
       "min": 19.2,
-      "prob_chuva": 96,
+      "prob_chuva": 99,
       "chuva_prevista_mm": 33.8,
       "vento_max": 21.4,
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
@@ -212,7 +212,7 @@
       "icone": "⛈️",
       "max": 29.0,
       "min": 22.9,
-      "prob_chuva": 95,
+      "prob_chuva": 93,
       "chuva_prevista_mm": 23.1,
       "vento_max": 9.0,
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
@@ -230,7 +230,7 @@
       "icone": "🌫️",
       "max": 30.7,
       "min": 19.5,
-      "prob_chuva": 100,
+      "prob_chuva": 97,
       "chuva_prevista_mm": 10.8,
       "vento_max": 11.4,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -248,7 +248,7 @@
       "icone": "⛅",
       "max": 28.9,
       "min": 21.4,
-      "prob_chuva": 100,
+      "prob_chuva": 97,
       "chuva_prevista_mm": 20.3,
       "vento_max": 12.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -266,7 +266,7 @@
       "icone": "⛅",
       "max": 29.0,
       "min": 21.6,
-      "prob_chuva": 100,
+      "prob_chuva": 91,
       "chuva_prevista_mm": 15.5,
       "vento_max": 15.1,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -284,27 +284,9 @@
       "icone": "☁️",
       "max": 29.6,
       "min": 20.7,
-      "prob_chuva": 99,
+      "prob_chuva": 88,
       "chuva_prevista_mm": 13.6,
       "vento_max": 16.4,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Cubatão",
-      "uf": "SP",
-      "temp": 26.1,
-      "sensacao": 32.8,
-      "umidade": 94,
-      "chuva_mm": 0.03,
-      "vento_kmh": 1.0,
-      "codigo": 51,
-      "condicao": "Chuvisco fraco",
-      "icone": "🌦️",
-      "max": 33.2,
-      "min": 24.0,
-      "prob_chuva": 93,
-      "chuva_prevista_mm": 3.5,
-      "vento_max": 12.7,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
