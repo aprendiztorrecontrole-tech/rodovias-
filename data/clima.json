@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T04:57:31.157288-03:00",
+  "atualizado_em": "2026-12-19T04:59:47.547932-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -200,6 +200,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Porecatu",
+      "uf": "PR",
+      "temp": 23.3,
+      "sensacao": 27.6,
+      "umidade": 93,
+      "chuva_mm": 0.0,
+      "vento_kmh": 4.9,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 29.0,
+      "min": 22.9,
+      "prob_chuva": 93,
+      "chuva_prevista_mm": 23.1,
+      "vento_max": 9.0,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "São José dos Campos",
       "uf": "SP",
       "temp": 19.6,
@@ -359,24 +377,6 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 13.3,
       "vento_max": 18.2,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Itajaí",
-      "uf": "SC",
-      "temp": 24.2,
-      "sensacao": 29.4,
-      "umidade": 97,
-      "chuva_mm": 0.0,
-      "vento_kmh": 5.8,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 27.4,
-      "min": 23.2,
-      "prob_chuva": 89,
-      "chuva_prevista_mm": 11.2,
-      "vento_max": 11.5,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
