@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T09:37:28.759799-03:00",
+  "atualizado_em": "2026-12-19T09:38:48.854718-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -89,6 +89,24 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 20.3,
       "vento_max": 22.9,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Campo Largo",
+      "uf": "PR",
+      "temp": 21.2,
+      "sensacao": 23.1,
+      "umidade": 95,
+      "chuva_mm": 0.3,
+      "vento_kmh": 15.6,
+      "codigo": 55,
+      "condicao": "Chuvisco forte",
+      "icone": "🌧️",
+      "max": 22.7,
+      "min": 18.5,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 18.1,
+      "vento_max": 19.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
@@ -342,24 +360,6 @@
       "chuva_prevista_mm": 0.7,
       "vento_max": 25.2,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
-    },
-    {
-      "cidade": "Esteio",
-      "uf": "RS",
-      "temp": 23.6,
-      "sensacao": 27.0,
-      "umidade": 88,
-      "chuva_mm": 0.03,
-      "vento_kmh": 8.5,
-      "codigo": 51,
-      "condicao": "Chuvisco fraco",
-      "icone": "🌦️",
-      "max": 28.9,
-      "min": 21.6,
-      "prob_chuva": 99,
-      "chuva_prevista_mm": 13.3,
-      "vento_max": 18.2,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Itajaí",
