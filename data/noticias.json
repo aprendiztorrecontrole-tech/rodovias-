@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T09:38:12.073825-03:00",
+  "atualizado_em": "2026-12-19T09:59:58.603075-03:00",
   "estatisticas": {
-    "critico": 29,
-    "alto": 31,
+    "critico": 28,
+    "alto": 32,
     "medio": 5,
-    "baixo": 21
+    "baixo": 22
   },
   "itens": [
     {
@@ -127,6 +127,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Duas crianças e dois adultos morrem em colisão na BR-376 em Ortigueira; trecho registra acidentes recorrentes - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcmxKQkhnWWJGako2c0M1dXRlYjh1X0tIMVBsY1JWajhSMEg5MWJOYVM5eVRiSGx3amp2ajBVNlFySk5jbkxnZDRGMGplUk9saVYtYjViSTJId0JOaEIzT0dtdk9ZeXc2SjhZcVM1eTRDem41b3lrLU4wT2VRdkhjaUVVZEtXUnZLUEpYM2V0X3lEQktkSFRtemZ3dklFbmZVVlNQX01nb1VZc09iUTZsdVA2RjVmUF9uSllLT1lUSUZmT1JSRVc4V05JSmxZLUVJ?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-19T06:24:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -392,6 +403,28 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "VÍDEO: Pistas ficam bloqueadas após acidente grave na Rodovia dos Bandeirantes - THMais",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVZRajJHU09waDhXVlhEWS1oRUxta1pPUV9EVHVNaTJSM2lSOWRud2wyYXd1c0dhcG9lcjJydUtRTkNjd3F4ZUJlZ2JqUG9FZDhCNU9mZUhGSXI5SDEzRDFHYUs0RklieC1kZ3lCSEhOem1fXzFZUWtfZEV4Q1o3SGhVb3J6ajV1WGN2NW0wcnZtbW9xTGxmc0pzQWRIRDc1cER4S1RiWm1BMzR4dkJpRk5jNnRoVVBKY2xkc0RnSHVva3B2?oc=5",
+      "fonte": "THMais",
+      "publicado_em": "2026-12-18T17:58:02-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
+      "titulo": "Queda de barreira interdita parcialmente a Via Dutra, em Barra Mansa - G1",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN29vemlLb2E0VzhfTU9MMl9EN2h2Z2ZqOTFHZzBDU1RYR0l5eFhxSzlKdUw4ZzRockxHNnQ0dXlqSVlJTkI1aTdCTl9zNl9WWUUtZmFURlZQanNmYTRFeVhvWDN2RlpNbGt2TzNTbU1sOFRIdEdZX0gyUFYtOHFna0VBODdHRlVQcjhZM2hmUno3d0l0UFdmanlJaXg4MllaRWkybkZScFppd2VkaGRKWE1TSDgycjQ4amJPcE16WDk3SWkzMGUzM2p6aEo0R3VoUHFSZHN30gHkAUFVX3lxTE1wc1ZlVkZaTHl6N25jSTd4d25hZGo0elFwdHNZaWxFSS1ybWdOOW96amJMcDcyTm9ZMUluMF95Ym9MaXN6eE5KdlBNakVPQTRMMWhVOTg2VFp4WVhFbDNCa0EzZjdhckdkUVRJeUxRd0hhbW8zVTVQUWllOVlWYjYyaGRtdHlxQ1pWdXlOaUtrc2diNWJIVFhGMV96YXZLczVDY3RBRDRHeHJXSWJ5NGEtTHVzLTJ1MFlTcjBLMENhTjBfakJBMV9Cek1tWWRVbjNHaFFMNU1VcGZuVVNTZTl0Z0Fhbg?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-18T17:49:55-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -933,28 +966,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "BR-376 tem três acidentes na mesma manhã e uma pessoa morre após as batidas entre o PR e SC - NSC Total",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkQydUZzLXZoYWNjWTUzck1qNTBYbGNmc1k3djdfYlNvb1RKRF8ySzZlZGYwLTg3ZHNtdkVjSDFRcnJjS0lRM0ROZEtVWTVhNFQ4RlFwZi0tTG9rWDdUMEc1ZFVfRVYzX0wxdmxNR2txX2I1Qmp1d0Q3NVJJLWxMVGhTOUZjUS03NEpOMkFyNFhsNk1qTUtFTGRLeW04TVY4SnZKSktUVkdVaGVLQnpucElhM29Xd3FsRzVRUzFQRzJPWFRPOGd3?oc=5",
-      "fonte": "NSC Total",
-      "publicado_em": "2026-12-18T10:07:36-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Carga especial se desloca na BR-277, em Morretes, e causa lentidão - Litorânea",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaHg3SU8zQTBHQk93c1gxek1ROERmM211S1d4cmw5cUNwT2lsUTVIOEJkU1VtMWktdXlKbUtCQWx2U3gwR0xjdUxsSVIwcWpMV2NqMHlQOUd3RkN3VXFoNkRiR1l6ZmVoMlE5SnFhMUtHMzg5ZWJSZ2tteGZNNjNJVVd5aWZxbm90ei03dzR3Zw?oc=5",
-      "fonte": "Litorânea",
-      "publicado_em": "2026-12-18T10:06:04-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
