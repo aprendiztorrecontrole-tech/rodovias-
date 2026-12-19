@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-19T00:14:11.406930-03:00",
+  "atualizado_em": "2026-12-19T00:23:48.247126-03:00",
   "estatisticas": {
     "critico": 31,
-    "alto": 27,
-    "medio": 4,
+    "alto": 26,
+    "medio": 5,
     "baixo": 26
   },
   "itens": [
@@ -41,14 +41,14 @@
       ]
     },
     {
-      "titulo": "Acidente na PR-151 em Carambeí mobiliza equipes de resgate - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQkN0ZWxwcFV4VWY0cFF4WGtPRDFLS1E5VDdyN2ZiVmZFNERUVHBlNHZBdDdsWnNYY3lpcDlGUXlSM3VlZ21pRDFGdzFGdEFyNEpxVG11RF9kcG9Nbnp1cmcyVVBCLVNUWjBtUTlPakR4OFo4MkZkc2FaVDNSS3ZJS2JaWnBTXzVfUTQ3NFlBbUk5Y0hTd2x1NXFOWE9fOGvSAacBQVVfeXFMTWJqak9tRDBCcWxHSVR0U1lGaDRLUENjVDJOcmdfVmQ5bnFoUHRZbmpoeEloQzNyaWloSUJTOXdUM1pvd2lHR25RNDR5QUhVbDJtWEY1S3hlZjFweVE0N1U0OU1yUzVhc3EyZC1ZbTdiS1ZwVk5tWERYejFjeWdacU85S1F6NkZocl9GV2JURXU0c0YzQWNlUmtrbHhxdXBRdmFlX0ZaTFk?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-18T22:50:38-03:00",
+      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-18T22:33:43-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "medio",
       "eixos": [
-        "PR-151"
+        "BR-381"
       ]
     },
     {
@@ -559,6 +559,18 @@
       ]
     },
     {
+      "titulo": "EPR realiza obras na BR-153 e BR-369 nesta sexta-feira; trechos terão sistema Pare e Siga - PortalJNN",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTnhHZDQwVUpOR0k1bkxZQnFrRHBHSzNWSUpJYVRuNGRYcWhjdkpTTE1zLUQ2aVVpNlp4anYybWRUS3N1dk9UX0lac2RCRllkUFhSSVJ5cC1vZGJUS2UySU5YaDV2bjFxWG5ISFJuVVpURDdiV25lZVNZdlRFdGVqQ0pOdEtTUV94VktwN1lCTFEyYzRKd09WVGJWeDVfQ2czTGtTbWJMdEpHNHRNUGg2MlFUeWVDbGRtc1JJ?oc=5",
+      "fonte": "PortalJNN",
+      "publicado_em": "2026-12-18T11:54:05-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-153",
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "RJ: acidente com morte interdita a Via Dutra em Nova Iguaçu - Metrópoles",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ29ka2s2UkkwTHlHNXRyOXhkX3hvYkxueE9HTGl1aXIxNHNGNlRkX2o2RTlhSXM3ZWF3SkZXcVBubEhfbTd6WlZPS1N4elBieTZHaF8zSWJMakQtZU45c3R2WFhYdTM2MmRodkZHWnRpVGNzRVNQdUdyQTdFMWp3cHU0N1hkbVoyWk1ZMXlCTjRNcE1xV2pMM216UmJjWWp2LXc?oc=5",
       "fonte": "Metrópoles",
@@ -589,6 +601,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Motorista é encaminhado à delegacia após saída de pista na PR-151 - Mídia Sudoeste",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVkl4czVzYTd3Y1UtcnAyNmlIMGpNVzR5azBmbDZPOXlPckFDenFxSVYwZnRHaHowTExPYnk5N0w4Tm54bTdJT1JoOWFIQnlKUWRnd25IbS1ndFpoWTRlMlhMc1JuYjNNVWhiTXRIdkRQS1IzNUk2WTQ5REpuTEZXeklOMnFKS0pEU2VjS1h2QUJ6cElSSFo3UDZCRDJwaW5sUzFvQ1R3RQ?oc=5",
+      "fonte": "Mídia Sudoeste",
+      "publicado_em": "2026-12-18T11:07:57-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -758,7 +781,7 @@
     },
     {
       "titulo": "Colisão frontal entre duas caminhonetes deixa homem ferido na BR-369, em Cascavel - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU5Mc1NLUjg4aGlDNHpFTDI5QXYzTVBpT085bHNWV0xEakh2NHVPUllURHBZNEU2aFI5Z3NXR0ZjWHJoUzFhYzN1MWpmTFdNdF92blFOR3lzZkJRUS1SR1hnWE1vUTZKdE9JT3ExaFJjeHFGaW5oQ0lrU0N0NzdXUW1qTkFQLXR6RHlVUUdjTEJMb2FsU01RUkI0MkxUSTdtV2dSVk54bktrX0pTR2M1ZXNGanFyNVp4Ym44?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaExhd3EwUDh1RGRRWWl5MzNteHBTNXlOWWFDckxPZEhKc3FjSm02ZERyY1paMWlDaU9BeFV3YVA3T1pSVFdUYXhLcGRMVmFUUzNEX2NkOFIzS0o2LWZEcm9VYzNMNGpTVHFwTGtoS1BVRkMwb1gwRm4zVmFodDM5c0hZalNmNFg2d0tRZDFEWDBhVUhMdDZQd1JCc0hsYWwwazVmcHJVTmt6VE1FOHZ4SmdERnVLZmtLZ2hSUVNDSkRlRGNqc0w1b1lBamw?oc=5",
       "fonte": "RRMAIS",
       "publicado_em": "2026-12-18T08:49:00-03:00",
       "resumo": "",
@@ -922,17 +945,6 @@
       ]
     },
     {
-      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-18T05:30:28-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Jornal Anhanguera 2ª Edição destaca notícias do Tocantins - Correio do Povo Penedo",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHZvajF4N3Z5SUlBZG9NQTRzNENid1Y4a3hIOVZiMUxzWno1LWlyWk9yTXBLZXBBSkNzVHZBek9kSnJ2QXk5MElveXYzdnlBOWd1M3NkT29tNzZyR2dRVTNOMTNGNU1QbTF6d2VoNk1faGxCT2ZaeGVnOFN3XzBHTXd5ZmhUNTZMblQ1emtaWTRtZk5WMG5Wc1JzY2gzOVk4bkpYYW5seEhXYUk?oc=5",
       "fonte": "Correio do Povo Penedo",
@@ -963,17 +975,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Nova base policial rodoviária é inaugurada na PR-423 em Campo Largo - paranahoje.com.br",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZmFqZHVMMnZNN250ZFNWWlVSMjM0MHBxLUswZ3hOV3o1N1A1ZEx5NWV3V0tjSGhOTkpwOTktSnNFUWVTX1ZkT1Z0c3k5Qzk2dVlsclFKbTJwVkRTd1dER00wV3UxOFJMcVg1dWE0X3lDaEVkb2tpWVQxMHhUaWJWME0xZXEybGJVbC10eEl2Skc3dFdjWUhpMGx3?oc=5",
-      "fonte": "paranahoje.com.br",
-      "publicado_em": "2026-12-18T00:15:15-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-423"
       ]
     }
   ]
