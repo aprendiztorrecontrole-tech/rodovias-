@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T12:06:29.005013-03:00",
+  "atualizado_em": "2026-12-19T12:17:06.814967-03:00",
   "estatisticas": {
-    "critico": 24,
+    "critico": 25,
     "alto": 29,
     "medio": 5,
-    "baixo": 24
+    "baixo": 23
   },
   "itens": [
     {
@@ -107,19 +107,6 @@
       ]
     },
     {
-      "titulo": "Sinistros na BR-116/RJ, BR-376/476/PR, BR-343/PI e SE-325 deixam 9 mortos em 48 horas - Estradas",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVdSdVhjMmtUWUZJTWZWYzV1R19OY0JBTnJSdllzc214RFV6SlRzN2lQVHF2Z0tmejhCcmtlRjlDRDV4SUZMVVZicmNGREFLYUE1WEhTVEV2NjdManFMbUJVdi12LW5XWjZiMkU3a1Y5S3FGdUk1UlB4Ni1SOGlEbW44eUY1VDRNaTFyR05fMFlacVVkQ21jTGc4eHZZM2lGcTFGU0c5ZHIxT1pZ?oc=5",
-      "fonte": "Estradas",
-      "publicado_em": "2026-12-19T10:28:23-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116",
-        "BR-376",
-        "BR-343"
-      ]
-    },
-    {
       "titulo": "MOTOCICLISTA DE 19 ANOS FICA FERIDO APÓS COLIDIR CONTRA TRASEIRA DE CARRETA NA PR-151 - Blog do Chaguinhas",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTnZRVWZjaWhoRWEwT2dMdTNfRXl4S2hkVTU3VlFCbEt2dy00MlJ4cG1qeUs1ajVicU1LbC1HUzUzbzA1TVNuRG02Q0xRbVhTLUZsUmkzVk1NUTNWNU1CTDVmc0lRdG5rS2hLREgycGx5bEQwbHdUSVFyZHpPV0JlWWljYWM2U1U3UnU4?oc=5",
       "fonte": "Blog do Chaguinhas",
@@ -153,6 +140,17 @@
       ]
     },
     {
+      "titulo": "Carro bate na traseira de caminhão e fica preso embaixo do veículo na BR-476; motorista é levado ao hospital - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR01CdmJyTUJWT0JzMlFTcXdMbGVqRUpBSk4xSUJPRUxVTmYxSlZRU3RuM3p6dlJZcnRKTXFqU0hTQko4amFBT2ZJdUJQb3MtVjlDRldzVXM5d0RES1BTVGZ1NDRKdzlqT3hLamd0QlpWb3ZPT1NfUVZzaG5fTTlORTR2U0RGRnZjQThkNnhTbG9ZT3ZYQlIyVEoyOENPUmExSUIyNmc4OVFBTGZ0M0MwNTZpRHlQX0ZKV1FWT0pZbnY5YWtmRlHSAcsBQVVfeXFMTVlwZ3RNT1NxeTBRSWptV1pLdEl4ekY1NF96czBUTm1HX09MRGFYdWppSWc0UHNmbVhiUFlBUjhlMUZkSHZJQ2ZNME1mS3VSS0NpMjVTZXFqUmkza3Ntb2w1SGdZVlhLUTZpd3A3VF9ieXZ0ZUU4YkhLVURUanZjRXA1MkFqeGlVLVc1ZzNndVUxa3AwQ29ITXd1ay01STlQVUwyNGxOUnZ4aXhYQnAzTDJkaTU2V1NsUzJRNUoxSjJsb2lLbllzbGdraGc?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-19T09:52:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-476"
+      ]
+    },
+    {
       "titulo": "Batida entre carro e caminhão deixa ferido na BR-476 na Lapa - G1",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT05UaTB5TVJReGFpWVNUejBsN1VzTzkyRW9DS3ltZzBvTzU2NW1Ydnc1eEZZYWxWRFhLWmNSUFdEbzZmMGxOMy1SQ1dwdElxSHJrZzk0SE9oLU43dXhjMmV6VGNYam5OczJCdEdGdGZ3eV9OYWVZQ0RtTHEyc25kMjNONk4zVS1xUWJUV0p4eXl2aENYM1pJcElyMG1takVtaGNSaDFGZEU3QldMT3I3ekV2eDhxdHp1VGNqT2pFRTJ3OUZGcXQxdUxrUnhEeTJpdHowc29DMDDSAecBQVVfeXFMTjB3OFhDTm1HVjdlaW9XWm1iQ3FKakZmN3dTSUl4Z0Vna3Y3UWhTaW5EOXB1VE5WOTk4NUd3YWtmNnlidWhvTUI2Smd4REJmRU14QTVpVG94MkVQRGdkSGdwZHZsYnhKWHVqbjlLWVNrODI4dEtvV3hnREppcnBHYlRuVkF0bHlaUHhWdnNtaXFrMXJRMGt3RlMyWUhsWGYyZ1B4MFFDcC1lVWE5bTB1aG5fNFVueWZmVHN3UnVLa01rY19QU295X1dERUlSamIydGNOcm8wTTc0U2lKLWNVZ3FvMXlxMlo4?oc=5",
       "fonte": "G1",
@@ -161,6 +159,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Médico paranaense de 36 anos morre em acidente na BR-376, em Guaratuba, e causa comoção na comunidade médica - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb1lsQ0xvV2VxLWNmMFFNNzNFUG1ZUm4xb0tPRWo3SDVuMFZ1eDJXUnl6RmZaRllmOEVUUkdBeUFCNGc4amlLRUxhS2pEMk1ZWFhrd0c2Zy1Sd1lfaGdoNENIeFViM1IzLXFWN0NhamdKN1hzZk02eW9yUDdaYVNPTXBmZERWVk84c05KdEtkZzNJMUZxMDR5a1N6bGIyMG52eVhtWlM1SXpkYi1ndGxNOVNwdUJiZjJweHR5eTd2dXJMQS1nemJIQmhubw?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-19T09:38:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -238,6 +247,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Passageiro morre após carreta perder os freios e atingir veículo na BR-376, no Paraná - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGlSeHd5eUtlZVZkdGlWc0h3ZFA1M1V5MWM2M2tLeHE3eGFOalZHWHNzYlVTU0VXendkUnNKc3NjMDJ4d0gzWFFKaFdzZm9ucFJBSzlrd0hsbkN0Y3ktZ19Oc1dXNl9MMDNINHFHZl96SUxaRDdYZXZSd3h0QzVGZnFSRXNTLWYtTF9iY2p0MmFCOHMwRDM2dmRWMnp1WXlHOTc2RHAtb1N6X3RXTWc?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-19T08:09:22-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -354,7 +374,7 @@
     },
     {
       "titulo": "Acidente entre carro e caminhão bloqueia faixa da BR-476 na Lapa - Catve",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc2xvYzFCWlpkcVN2QndKQnpOR0dtcDM3blNzb2pibU1zellhbm1ZNFpDdDhMM0J6Y3B2dHJNZXJEV1Fkd1BqaHVrVkZrZ2xacmRmRElaVXV1WlhEQUZuQzJLZk9qVmJoeEZsbTBSVURTTUpGSHR0SUZfZXIyazNua3duQ2V6RWJpaVRjam9VVktYMjIwQzEzbERnaGtvMGl0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Od1JOeFNlT2N0UmY1VG9iLVpCd0Z2ei1Qa2xZQWRoWE1KN0YxZ1lWTWNMdG1JTEJYNE1KY2ZTZzV5RURPa1VCRnoyTQ?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-19T04:45:38-03:00",
       "resumo": "",
@@ -849,6 +869,17 @@
       ]
     },
     {
+      "titulo": "Engavetamento com cinco veículos deixa ferido grave na BR-101 - Guararema News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMXlQVDk3eVVOYTJlelV3NkNuaEx5d2phNDhnR2c1QTdaZVFNajR1MnlSbnRjZ2JZWUJ1bUo1aXJPQWZiSk9PaUlKMlJNOFFDQzlIQ2pGQklQa0YtZklFTVZnVVBLZVJpVnQ3WkxJa0lkVFEtbHVSWVl5b2hpRi03ZGwzNVJ1TDVzcUhWQVpSelBpZmhWckJwZ3M3Zml0TU1jMHc?oc=5",
+      "fonte": "Guararema News",
+      "publicado_em": "2026-12-18T14:00:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "Acidente entre caminhões deixa um morto e um ferido na Dutra (RJ) - CNN Brasil",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmtOc1V6d001UXZydjZkOEM2QnBYU3pmMkRHNjlHLVdITmFDNm1iOVVSUUxVWFI5WTkzdHFCNm5pTjNGV0lfbTBZZXRMSGtIRWM5VE9PWjF1bVFXcHdPVVVZX0EwSkhUZXh6bm5lTTVLd0FyaDljbWQ2SmJ5cmNHXzVmb1RVRGlEZnljR2RoWjN4UEN3bG1MRmF6M0VkbklzYmpzbWpxd19iWGRlV0hKbXZFUQ?oc=5",
       "fonte": "CNN Brasil",
@@ -877,39 +908,6 @@
       "publicado_em": "2026-12-18T13:33:54-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Médico iratiense, Ricardo Zanlorenzi, morre em grave acidente na BR-376 - Folha de Irati",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV3A1RTc2Wkt5aFByVUNzZUF6Y09FVk9ROTZGTmtqTWJpTjhzc09fUi1OMHBzOU9GcmVXbHR1LU5kNjZIMThoVFd5djI2Q0t5UUZ2cEV0M0ZHdEQxNDhqS1EyZENMV2tlM2JFaHZPYm9PRGpnOEFKZnJ6Z2s3Y29JTTFEOHV3MUdSQmhTNnlJanBwam5Sb2RQWmk4NVJhdGs?oc=5",
-      "fonte": "Folha de Irati",
-      "publicado_em": "2026-12-18T13:09:06-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Temporada de verão começa com terceiras faixas da BR-277 totalmente liberadas entre Curitiba e São José dos Pinhais - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcGFTeDBMWkJPa1JLNy1nZnBwd25qTHZ0dkU4cDA3emxmdFk5aWRiM0VxTDV5dDMtWGpMY1QwUTlMbWtPYWRVUDhVc2dxS2k3UEVYMXVXUFVJZzRZS1hhZ1RHZ25kRWotd28yYV9UM3Rtb2I4OWpVLXRYTlItNWluOHRLMy1OZFVCeFlHamlvWHRLTmFZN2xwNUotaGtaZ2Q1Q0pHU0gxb2NpV3pDQU50Z3RSREhiWUZNbkJxYjlKaWRLTVdxbkNMcVpTT2tnZU1VbkJHWlpzcWs5WEhzNEpjLQ?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-18T12:57:23-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Pedágio da BR-116 vai ficar mais caro entre Curitiba e São Paulo - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTU51bWhWTlNoM1gzcHhNb2tjVUNBbXJwYy0zX1NkNEc2dnFfMFplOHVoSWUwS053eFJIeFdEMTRKMC04cFYyQlU0a0VGa3p1UVlvZno4TS12c0VRb1p5cmRabWJKZDNCMFR0Z0hFcjhLdVVFcEtHLW0tWlNiZl80elRwMlNxTGdienBiMmxUS05mcDhYSEHSAZsBQVVfeXFMTVBORnpiQXVXX1QtQXZPNDlQTEhvUDJsUWRZT283V0RaODJ1T1RBSFhUbTZmOEVYaDdHUnQ3SFZ3NG10dzlmU1N1U1BENW1JOUdITDZjeS10T2dhZGxYVHRzSV9fdzJQZnZhb3cxZFVCMXdHdnVLbXRRdnZlR0hzR2dWV3BTSVpTY1RrN3lqWHJpRFZvc3dzOERieXc?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-18T12:34:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-116"
       ]
