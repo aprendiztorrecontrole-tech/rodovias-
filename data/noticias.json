@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-19T10:59:44.321711-03:00",
+  "atualizado_em": "2026-12-19T11:12:53.345680-03:00",
   "estatisticas": {
     "critico": 26,
-    "alto": 33,
-    "medio": 5,
-    "baixo": 24
+    "alto": 31,
+    "medio": 4,
+    "baixo": 23
   },
   "itens": [
+    {
+      "titulo": "Motorista é detido em Caieiras após dirigir na contramão e provocar acidente na Rodovia dos Bandeirantes - Fato Paulista",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGtDWGVQWjViczJ2UVdFUEFYSklUNWtFS3M1YS1rZ3pNWFlWalVoS3ZUZXFQVU55NDJETm5kRkUxbDhQUkRHaUZmMUZLMHhRenVGR2FDcVAwSFZyVk9keUVlTTdXTFNJN0xoQTlfd09NMkJ4VFNSZ0F0WU0wbDdIek93?oc=5",
+      "fonte": "Fato Paulista",
+      "publicado_em": "2026-12-19T10:58:46-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-348"
+      ]
+    },
     {
       "titulo": "Motorista foge de acidente e é preso após dirigir na contramão na rodovia dos Bandeirantes, em SP - UOL Notícias",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONXdOOFotSUlZRHM5SGpXTnA5dWxHSEhKV2tnMHdpb2QtZW5NemNTUjQ4WXVHdkpqLXlCTktQWFVxYkNac0ZsWEZ0ZEpJWWYyckVtdkxqaDVPcUlEeTByNm1Ud1EwbURCczYxQlVjZW5xM3lvQnZrOXM2czZ0WG1HQmxMUGRjZFZCN1Axb2pBNDQ3aWJNYUQ2eno3WVlvQlRQZmZ6UUdxbHJjQWgwaUFxVTNHcmpJeTBNZk05RzJJbFZvOVNSQzR1VmROeVFaZHlTckc4aU13?oc=5",
@@ -197,6 +208,17 @@
       ]
     },
     {
+      "titulo": "Passageiro morre após carreta perder os freios e atingir veículo na BR-376, no Paraná - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGlSeHd5eUtlZVZkdGlWc0h3ZFA1M1V5MWM2M2tLeHE3eGFOalZHWHNzYlVTU0VXendkUnNKc3NjMDJ4d0gzWFFKaFdzZm9ucFJBSzlrd0hsbkN0Y3ktZ19Oc1dXNl9MMDNINHFHZl96SUxaRDdYZXZSd3h0QzVGZnFSRXNTLWYtTF9iY2p0MmFCOHMwRDM2dmRWMnp1WXlHOTc2RHAtb1N6X3RXTWc?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-19T08:09:22-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Quatro pessoas, entre elas duas crianças, morrem em acidente na BR-376 - Band News FM Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1Nsc0xuWnJURl94bDB2Mm9XSUFtc0h4eG1PTmtrZmN5OVc2bGIxQUdjTlUtdkd6dGIta2k0cHFLenpKX0VseEpJY2tMWWRaZmFrZHcwZlJDTXFSbldOM2lEblBZRHd2eWdFR1ZVdmh0enBla0g5QXF1b0xKMm1mZ1RrUkd4NFNJYy1Sc3ZrVTEyNk54LW1YQU4zbmtRZXdHQkE?oc=5",
       "fonte": "Band News FM Curitiba",
@@ -228,6 +250,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Quatro pessoas, entre elas duas crianças, ficam feridas em acidente na PR-151 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV1ExdmhVN0Nrc05DZ3JQSnk0enhWT1JPR1dydkw4ZWx4aTByN2ppM2p1NUV0amtSOXhNQXNqTG1aVGVjOUdfZUsxekpmemd2aTFZU2dEU01HbTY5Xy1WYXdyTDYtZTFoSE9iSGRnRVMyUXhndF85em5wWWxERDA5N2s1YzgxeG9XRzBJcXprMTVKRFdfbzFHajA0ZVo4SXRWVHNVTUdXR2htTlRtR1cw?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-19T07:53:53-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -651,17 +684,6 @@
       ]
     },
     {
-      "titulo": "Acidente na Dutra em Taubaté deixa dois feridos - Life Informa",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1JPd3dSSE81NU8yV2lYTzR3czJ4aWVRYlpKRFlyTTRzbk91RUMzZ1VLdU1aaEhPZnpGYTluMDlVS05IQS1wSFh0SG5PbTdvd21mb3AwTHlZQkdpYUMtUzd1cnAzRG9fYVZYVmk1ZGplT01WQW1ocl9CQ1gxUl8tekVvLWZZQi01LU40dE1CMGY4a0g2UVJScnU2MlcyV1BC?oc=5",
-      "fonte": "Life Informa",
-      "publicado_em": "2026-12-18T16:12:16-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Motorista fica preso às ferragens após engavetamento envolvendo quatro caminhões na BR-116 - Canoinhas Online",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWlOdVdRRWY1M3RNdVBiMWlSQTBOeDd5ZXdaU05yMTZBRTRPXzlrS3BaR2VvNlY2ck41bG5FRFZVLTduZDFBanUzRXFTX3RManFDR0VMbnU0eDkyNlNvLWdBZ1lMUm9aNi1GNzYzc3EtQmZBYXRRTVBhSWJGeVlyQWlSLWpCOE5aRk42NE5sVmM1bFZWSi1zU1pHYw?oc=5",
       "fonte": "Canoinhas Online",
@@ -912,73 +934,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Motorista é levado à delegacia por embriaguez ao volante depois de sair da pista na PR-151, em Castro - P1 News",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcUl0ZG9LbEpEenQyQ0p1ZlRNZFpfSk9ZTnFGWnBvZGpXcU4wVGZiOHZDdl9DVlloUUJMb1F1WGl5dnM5YmtrVEw3S1B4cnRoSXA3RHNGMUJYbnVoc0w2UWUxWTl1U1llWUJscy1BTHRqVjlpRmpQcFlHSVJGeXhKalZlNkhoWlg2dTZiT0U4UmxLY21EMVU5eHpqa2xEMkpUdjgtaUJrWEc5TDAwYXhPY0Frc0dnMUJ5Zm5UYjl4RjJBaGJzVEcwSllQUEg?oc=5",
-      "fonte": "P1 News",
-      "publicado_em": "2026-12-18T11:54:29-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "EPR realiza obras na BR-153 e BR-369 nesta sexta-feira; trechos terão sistema Pare e Siga - PortalJNN",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTnhHZDQwVUpOR0k1bkxZQnFrRHBHSzNWSUpJYVRuNGRYcWhjdkpTTE1zLUQ2aVVpNlp4anYybWRUS3N1dk9UX0lac2RCRllkUFhSSVJ5cC1vZGJUS2UySU5YaDV2bjFxWG5ISFJuVVpURDdiV25lZVNZdlRFdGVqQ0pOdEtTUV94VktwN1lCTFEyYzRKd09WVGJWeDVfQ2czTGtTbWJMdEpHNHRNUGg2MlFUeWVDbGRtc1JJ?oc=5",
-      "fonte": "PortalJNN",
-      "publicado_em": "2026-12-18T11:54:05-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-153",
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "RJ: acidente com morte interdita a Via Dutra em Nova Iguaçu - Metrópoles",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ29ka2s2UkkwTHlHNXRyOXhkX3hvYkxueE9HTGl1aXIxNHNGNlRkX2o2RTlhSXM3ZWF3SkZXcVBubEhfbTd6WlZPS1N4elBieTZHaF8zSWJMakQtZU45c3R2WFhYdTM2MmRodkZHWnRpVGNzRVNQdUdyQTdFMWp3cHU0N1hkbVoyWk1ZMXlCTjRNcE1xV2pMM216UmJjWWp2LXc?oc=5",
-      "fonte": "Metrópoles",
-      "publicado_em": "2026-12-18T11:53:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente com caminhões interdita a BR-101 em Penha, perto do Beto Carrero - TopElegance",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORUUyQ2ZncUtQaXJvTmstX0FTX0t5MGJzWS1zNTVseXdMX2lVWldlbWZpNzhBc0NnTGNkOUtrbjFyX1RVMmNFZlZMNWNhLVVNMDVEWUE1TDMtTWpjUFB4d2tSM3RtbTZEUVBXOUJVTk1OMkZlVkg2QjVrbzRsVTFsTVNWTlNtaUZ0SFdPc19Tamxka3pzeTFqaFduci14dW9LVVhCNzZPNDNzdmtrQm4taFh3?oc=5",
-      "fonte": "TopElegance",
-      "publicado_em": "2026-12-18T11:46:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carro e moto deixa duas pessoas feridas, uma delas em estado grave, na Fernão Dias, em Atibaia - Jornal Estância de Atibaia",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTZjS0pYdW9vMjhwNjVLSE5PVS1UODI2dDRSMENGekxKU2x4MGN3bk1wZ25Tc09hRGpZNmVrelo4U2hNQVp1cXdISEs3M3pLSThwbFhZQmxEZ1JEOUtVVWR3LVlJT1pLckJ3UG9GM3VIaDk3TjlFN2lDckJxMERRUjd5LXdRQWxRby1HT1dQSHdBUXFtWmI4MzB0VHItLTdnTnNaMldPalcwd2pRX1JLUDBucXktZTFRNXdfTl9PNmZHUHltRjZCOUJLeE5BZk9vOVprTWtUaldFeTdtbmlB?oc=5",
-      "fonte": "Jornal Estância de Atibaia",
-      "publicado_em": "2026-12-18T11:34:24-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente envolvendo duas caminhonetes deixa motorista ferido na BR-369 - Mídia Sudoeste",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOakJQVzlNcFdacC12d0gxLUJCOHJWUHdYODllNGVEeVJGZXB3UjQ2dDZWSXBtRVdjWEZ0Z0Zac1NJSGMxdk9leERxRC1WVlR6aVFOOGhEQU1CX1g5c1NmNGsxYXd5eU1jblZvSS1zcE1Ua1dNTkRPSmtJamYtZE1aeXN1eDVqRnVRd19taHJxRThPTUJiZ3hXOUF3Ti1ueGFNMlpVdzhDc19QOS1Vanc?oc=5",
-      "fonte": "Mídia Sudoeste",
-      "publicado_em": "2026-12-18T11:34:08-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-369"
       ]
     }
   ]
