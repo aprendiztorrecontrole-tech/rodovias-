@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T17:15:18.799334-03:00",
+  "atualizado_em": "2026-12-19T17:30:21.676322-03:00",
   "estatisticas": {
-    "critico": 21,
+    "critico": 23,
     "alto": 28,
     "medio": 6,
-    "baixo": 24
+    "baixo": 22
   },
   "itens": [
     {
@@ -283,6 +283,17 @@
       ]
     },
     {
+      "titulo": "Colisão frontal na BR-376 deixa quatro mortos, incluindo duas crianças na BR-376, em Ortigueira - SOT",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUXVWejYyUWNPc1dGWWIyQm54YjNSTUFnNDRuMjhtY3FSZnBTMjY1S2JvVkJkS1g0TTRuSm9zWjRzWTI3UW9FM01Od1RRM2VrQ0VaZ01OZFNfU01uZmdPdTU1c0t2VGkyVDVtYlY5bEpTbUpZQVhoN2NESHl6WGhHYXBXUkd2Z0hjd003Z1l3N25XVjdBelh1cnVmZGJaVDQ2UHAxTHJtVnY0WXR6eVRzM1Nsc0Z6LUJSLXI2c0pvelRIZ0gw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-19T11:22:35-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Colisão traseira entre carro e caminhão deixa uma pessoa ferida na BR-476, na Lapa - SOT",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUNVeDFrYVlpSURxYVk2UThIbWdteEZwZ0VsWE13LUJyMlZkWVFiUDJFbDdpZjBJdktsRU5SdDlzNF8zVGVacHNGbU9OV0t3QWNCS3Z3SDU1eW9BUGRYTWVQVmJpcVV1YVFFYUVLb0ZPRGFsM2w3cXlSNWlYSThkRzllby1veVZlYlplYlJ5RlVtN05yM1ZVT0hjeVViQmY2ckpHdDVJT1l2R29iMGd3M0MxTGY?oc=5",
       "fonte": "SOT",
@@ -324,17 +335,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Caminhão com estruturas metálicas tomba na descida da Serra das Araras e interdita a Dutra - A Voz da Cidade",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekluZ3lpRHgtU2dKaUlvUmlRSHBscHVza2hpYnNZUXVPYkxqeV95T2ZacERJYU5EWTN4V1dTTDFJRjBmOGw2OUdibW5SUklQN0ctdW9mV0p2V1F1YTFiRGdGUXZzQ0s5QUpyeFZwSU1UaHZWVnhmSnh3Vm9famZNUEowaUEyRXFNYVRtVGVYSVJURTBTcGM4Xzh5WktiYnVLVk9ydVpicnU5SGVKYk9tWExRaHk2ZlhXRzdN?oc=5",
-      "fonte": "A Voz da Cidade",
-      "publicado_em": "2026-12-19T10:52:40-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -489,6 +489,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Capotamento na Fernão Dias deixa três feridos em Oliveira - Portal Gerais",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sSk5raE96ZDZhZlY5NUh2Q2FjeExqWlFJUVFwZjVIdGNaWERET2ZmQ0VDcEFSU1Nvdi1OdEFxRE02NjgzMVhSdkVuNjZPd3NTeC1Mb0N4ekU1TjB4WG4xSTNRMVNJRGM5VEtTWFg2REs3LTRCR0tOUV8zRQ?oc=5",
+      "fonte": "Portal Gerais",
+      "publicado_em": "2026-12-19T08:31:56-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -864,18 +875,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Plano de desenvolvimento dos Campos Gerais prevê ampliação da BR-376 e PR-151 - Diário dos Campos",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3pPSUd3V2g3WTAtMWNrY2o0Ym9QZm5OQXcxS185YTFwWWI2NWdRMWNTUTduS1Jib2cyeXpUQ3gtZ25Ha3Nnci1KRHROZEdTYkxMNUdjSkE3eGM3TmljU0htbEVDekxHLU9GeDRfQ2ZKTjUzakFNS2IxeGxnTnRoUFNwc3U2a3l4eENsbk1IQzlacHhkSC1VSGV5REkxYzJBY0FJb3diZzJnUWxBSTgwMXkxX3nSAboBQVVfeXFMTjUxTDN0VnRZU19qUUpRS1h5cG1GT1AxSmJZRE5ZU1QzUUI2Q1VmSUU3Mi1rYXNBUFFFcWxfTXRXbzNfTWFBcUZBVEtNMXpDVmJhVVF3cDNYSTdJaUhRdERqRVhrUWg5ZS1fSkF1SzFUaDB3cm5SVERFck1sbVN3amRNOHk2eW5NV2h1dWd4R3dJTVNRakNRdGRqYjhWTGJVUlkxYXhxTGhveFpwUmU1OXJIUy10S2NaZzVR?oc=5",
-      "fonte": "Diário dos Campos",
-      "publicado_em": "2026-12-18T17:24:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376",
-        "PR-151"
       ]
     }
   ]
