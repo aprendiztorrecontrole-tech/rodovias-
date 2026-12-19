@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-19T14:39:48.099313-03:00",
+  "atualizado_em": "2026-12-19T14:46:24.816846-03:00",
   "estatisticas": {
-    "critico": 25,
-    "alto": 24,
-    "medio": 5,
-    "baixo": 24
+    "critico": 24,
+    "alto": 25,
+    "medio": 4,
+    "baixo": 22
   },
   "itens": [
+    {
+      "titulo": "Acidente complica o trânsito na BR-381, em Betim, na tarde deste sábado - O TEMPO Betim",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWRHcWFqM3JnZlI3ZzhDZDg1VFF5bmF6VnpaSVJSejZQQnJ2MjZiX2RSNDFVSFVmeE45MFVxdjVWZ0NMb1NKbEduNFA0V3VBQWdyYmctOWhXQURUMXRPY29JRFE0MHlTQnZ3U3Ruck5qTUZLc3gwUElscC00bEFxWGZITHFhV2pTZEpMOFNpX1Q5VTJxR2tZQXp2dU11elpxM2ZXd29zLXlZZWh3UlBiUFVjb0hJa0pSa2440gHAAUFVX3lxTE1UeWg3TllOTC14Tl91YndwRkZWZzRrNk02SS1XdnRNbVFFaDNvd19UMl9RZHNDZm1lSlRaZWNTTC1wbjctY2s5N0FobWNxV3dqVmxRXzFDMmh3blc2NTg5d3p3dHZaTFlSU3QwaEhFSHIza3VDeUpwV1dJRnBzc2FKNEx3eW0yZU1PcGRGQXI2QzZNWEZMNTRPTUo5ZnNfMlplLWRWY3pwd1c3OThzMDVwYXRuTmVXZW5LUzdYREJqSg?oc=5",
+      "fonte": "O TEMPO Betim",
+      "publicado_em": "2026-12-19T14:25:09-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Criança de 2 anos e outras três pessoas morrem em acidente na BR-116, em Minas Gerais - R7",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYW5mZ3Z5Z2Q1Y2VsbUF5Q0NxVGdvMWtYRWVRTk14X0hFMXVnbXgwMm4yME9GbXFQWW5qbjlHbjJrX1dYd3FWNFBxZG8zRHIwS0IxSjJHOC1tUTF4NThJWEhLY0kxU3NiUnByNktGaVBxaGNYd3FwUGRCN1F0RUw1RnBSdFNPZ0JPNEphdjlyX1I5ZHNpR3Fzd3REMHI4dUJHNFlQOThHUUdsdjdBSFgwa1NfS0kwU3BxVVhGakJNZGJiMks0Ti1WOXU0dw?oc=5",
@@ -93,6 +104,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Tragédia na BR-376: dois acidentes deixam cinco mortos entre Ortigueira e Mauá da Serra - Cambira Notícias",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVRpc1FXM0lwQWl2bU9FU0M2SHVVMkVNaFJMQnA2VGJJN05fSnBxYklUT0R2RGtEb1NGb0FGSUNSeEFlNVNQVTRhZ2tDYlFGbVBZZHRabVZwamxneklSQ2xrcUtBeTUxOXNVNWlncDFYNWkxcG8tNHRhTTZKdUpQTXgzMnBxbEVKR2NwYXlrXzZoeENaMnE5aTI3a2pZdm5RbENtNzd3VjE0WkJhNk5PbWRTVVdScTFBQ0E?oc=5",
+      "fonte": "Cambira Notícias",
+      "publicado_em": "2026-12-19T11:35:39-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -305,17 +327,6 @@
       ]
     },
     {
-      "titulo": "Capotamento na BR-116 deixa dois homens feridos em Papanduva - Jornal Correio do Norte",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUGVyekJnNzFRU3ZZc3o4UmMzemtyUl9OS0J5QmQ5c2N6M202cFNXZmdtUzBVSXlSWmdBQUhGT0MyOFZrTXdHRHJYSTJUX0JFcE03cnh4OWR2RHRCaTRfUktXOTB3d1ZrQmJkcXdfMXI3U3BjU1BuTmNCeU9kR1NnYTFJdG44eVcwcnhpbThQYjEzcGNlUnVRX0M0dmRxMUFlUkJzOVNqSXc3OXRqekRWa1Q3UVA3Qm9Bak8tXzE0RFhqRDhNNWxKZWE1VdIB0AFBVV95cUxNTDBnUEN1SGx3d3FZNmtYdWtQSzlxb0t5SXdOdFNYc2tVV2xKV1pHU0JzenN4UjdCMHhQQS1ZM1VTMl9KbmtlS0I2Y25ac0JadHJrQkFTZnJBZzVFQ1FEME1OS2FBa2drODhGZ3ZBV1ItVGtKd0o4UkMzVXN4cTBIZy1iMmpxT2FDQXdmcUJ1c2cyR08wdDJDWmlZdzJiLTllVkYyemVnR0dxN3BaVURIVkRNaWZVRnpfVWkyMHVQSkszVUY5TXc3UlFid0NwdnU1?oc=5",
-      "fonte": "Jornal Correio do Norte",
-      "publicado_em": "2026-12-19T08:47:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Passageiro é arremessado para fora do carro em capotamento na BR-116 em Papanduva - CLICSC",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53a0hNNUM0Ums4ejR1cHA3dHlzUlo0YWNIQURBOTh3WE9xay1KWlkxY2VBX1FOQWdxQ3NkX2YxLTBldGk4NUVCblZPTDlPM0RkOXlWRFh6d01Wd0l0ZTF4MXB5VFJLa1l0NnBidllZRUlTcjNSRi1YOXlB?oc=5",
       "fonte": "CLICSC",
@@ -416,17 +427,6 @@
       ]
     },
     {
-      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-19T06:53:45-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Grave engavetamento na BR-476 deixa carro esmagado e pessoas presas às ferragens - Portal Vvale",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLTNFTV83Ym5Cd3oybWl6YkswUzA3eU9SVmU1ekpMcTRqbFd4b0huckZRbnotUXdjMnhIcEFCOW1pTVlZNnlrYjFTQ2JtVkNkTW5aWThOamlEOFpSSWZJMVVka01wLUVOdDV4OW1taGpBYVd5Wkt5dHpUZ3Fxb1hRMXpjT2t6YzAxbDBjLXV0Vy1EcTZ2LVUtR2xGZzNmZ3NwSERMLUY4VHdQeDRzZFJRVGt3bG9iUQ?oc=5",
       "fonte": "Portal Vvale",
@@ -472,17 +472,6 @@
       ]
     },
     {
-      "titulo": "BR-381 deve ser totalmente duplicada até 2032, garante diretor-geral da ANTT - lestemais.com",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQajM1N05RUkVaNDFRTVdvcUFaU0I2NHNGcGRiN2RGaTc0d213UXFBX2FhMzRyMi1RSndGc1RxeGZMOFVoSjBFaHJwS1I0Q28zSHEzZGhtUXc3QTVOY3NYN3VtRktGQmMzdVpVQ2c4aXZuOGowWjBKQXZwT3NKRUQtcXhBSUtCaUI1RW1zMEJUMUIyejc3V2ItX0pWY2JRZw?oc=5",
-      "fonte": "lestemais.com",
-      "publicado_em": "2026-12-19T04:22:41-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Caminhão tomba na BR-116, em Ubaporanga, e deixa três feridos - Diário de Caratinga",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcERxQVRYUXFwcDdIRkQ4akh0MTFONk9fZzhIQjgxNFBXMlBMTnZvdEFZQkR0SGFqQVRHYmp0azJXRUhGN1pDV0ZuY2JIX3BxRXhFV1RlTU5IYUVXcGJ1bGpYUURERks3dnRKcVZBUy0tMWJUal9ScFFPQ3d5ckM2RWhRVm9SMFBIZG9OZG80eWlncEViN0dmdDNYS3FlYjVHZ3c?oc=5",
       "fonte": "Diário de Caratinga",
@@ -513,17 +502,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Carreta perde os freios e provoca acidente com morte na BR-376 - D'Ponta News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa3ZDdmRMbUpnTkxFdGYzX3BEZkk2WW03b0NweGFZcnVFd1dSQXNMSms2YjNYNFVrc1IxdDA0U3VtcnBQSDkyQldnaDhiX2lTSWxtSHNNUzJvVWVMTFpWYndES1RhaUhkNzRDaG1FZElGYmlFZHFpS0tocmFQdDFyRGFoUDVqOVlRYUdnYVlkamVRblozTFEyVFBycVNXV2s?oc=5",
-      "fonte": "D'Ponta News",
-      "publicado_em": "2026-12-18T22:09:08-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -579,17 +557,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "ANTT fiscaliza BR-381 e libera mais um quilômetro de pista duplicada em Antônio Dias - DeFato Online",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUWRvZGdtV243M0IzczZJU2FWOWxrMVdEeUtXNnVOc0lDM0RpZGozWEJ0a2JYSktGZmhRTXV3OHlHS1M3TnpoQjVUMklzTVgtdWMyUld5OTJ5cWVLLV9lWjdlMV91MGRPaHV2WDlUbFdrWWRHTEZIekJYb0ZfUHdHQl9vNHoyWXR1QmVpZHRXWjV1MmozWWhCWWhUWERKanYwMVBYb1Q5MmtVcFN2MHNXSFNTWQ?oc=5",
-      "fonte": "DeFato Online",
-      "publicado_em": "2026-12-18T21:00:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
