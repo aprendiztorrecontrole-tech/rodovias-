@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-19T00:09:47.155021-03:00",
+  "atualizado_em": "2026-12-19T00:14:11.406930-03:00",
   "estatisticas": {
-    "critico": 30,
+    "critico": 31,
     "alto": 27,
     "medio": 4,
     "baixo": 26
@@ -41,14 +41,14 @@
       ]
     },
     {
-      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-18T22:33:43-03:00",
+      "titulo": "Acidente na PR-151 em Carambeí mobiliza equipes de resgate - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQkN0ZWxwcFV4VWY0cFF4WGtPRDFLS1E5VDdyN2ZiVmZFNERUVHBlNHZBdDdsWnNYY3lpcDlGUXlSM3VlZ21pRDFGdzFGdEFyNEpxVG11RF9kcG9Nbnp1cmcyVVBCLVNUWjBtUTlPakR4OFo4MkZkc2FaVDNSS3ZJS2JaWnBTXzVfUTQ3NFlBbUk5Y0hTd2x1NXFOWE9fOGvSAacBQVVfeXFMTWJqak9tRDBCcWxHSVR0U1lGaDRLUENjVDJOcmdfVmQ5bnFoUHRZbmpoeEloQzNyaWloSUJTOXdUM1pvd2lHR25RNDR5QUhVbDJtWEY1S3hlZjFweVE0N1U0OU1yUzVhc3EyZC1ZbTdiS1ZwVk5tWERYejFjeWdacU85S1F6NkZocl9GV2JURXU0c0YzQWNlUmtrbHhxdXBRdmFlX0ZaTFk?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-18T22:50:38-03:00",
       "resumo": "",
-      "severidade": "medio",
+      "severidade": "alto",
       "eixos": [
-        "BR-381"
+        "PR-151"
       ]
     },
     {
@@ -592,17 +592,6 @@
       ]
     },
     {
-      "titulo": "Motorista é encaminhado à delegacia após saída de pista na PR-151 - Mídia Sudoeste",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVkl4czVzYTd3Y1UtcnAyNmlIMGpNVzR5azBmbDZPOXlPckFDenFxSVYwZnRHaHowTExPYnk5N0w4Tm54bTdJT1JoOWFIQnlKUWRnd25IbS1ndFpoWTRlMlhMc1JuYjNNVWhiTXRIdkRQS1IzNUk2WTQ5REpuTEZXeklOMnFKS0pEU2VjS1h2QUJ6cElSSFo3UDZCRDJwaW5sUzFvQ1R3RQ?oc=5",
-      "fonte": "Mídia Sudoeste",
-      "publicado_em": "2026-12-18T11:07:57-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "VÍDEO: Segurança presta apoio a dois jovens após acidente na Rodovia Anhanguera, em Pirassununga - Pirassununguense",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTJSQklnUExMM1Q4aHJEbF9WOFRseUVTUTMtaHVpS3FpV1cwcXVlMlZXbk1CT05mS3NreGVOYzVzZkU2MWc5YUdfOW5WYldtOHFQaTl6VHg5LVZrOXA2X0pLUFpSMHpyTUlCZ1dLV1hVSG5SQjg5dVV1SFcwUkcwd3JLV3hfdUV2cXI5V0FOcVFHZjZxblVsUDJEdUtNRXBSQUlpc1Zfd2l6MC0zdFYzcGEtdG5WSnBuRzFCcm94S2dmRWhpYUE?oc=5",
       "fonte": "Pirassununguense",
@@ -769,7 +758,7 @@
     },
     {
       "titulo": "Colisão frontal entre duas caminhonetes deixa homem ferido na BR-369, em Cascavel - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaExhd3EwUDh1RGRRWWl5MzNteHBTNXlOWWFDckxPZEhKc3FjSm02ZERyY1paMWlDaU9BeFV3YVA3T1pSVFdUYXhLcGRMVmFUUzNEX2NkOFIzS0o2LWZEcm9VYzNMNGpTVHFwTGtoS1BVRkMwb1gwRm4zVmFodDM5c0hZalNmNFg2d0tRZDFEWDBhVUhMdDZQd1JCc0hsYWwwazVmcHJVTmt6VE1FOHZ4SmdERnVLZmtLZ2hSUVNDSkRlRGNqc0w1b1lBamw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU5Mc1NLUjg4aGlDNHpFTDI5QXYzTVBpT085bHNWV0xEakh2NHVPUllURHBZNEU2aFI5Z3NXR0ZjWHJoUzFhYzN1MWpmTFdNdF92blFOR3lzZkJRUS1SR1hnWE1vUTZKdE9JT3ExaFJjeHFGaW5oQ0lrU0N0NzdXUW1qTkFQLXR6RHlVUUdjTEJMb2FsU01RUkI0MkxUSTdtV2dSVk54bktrX0pTR2M1ZXNGanFyNVp4Ym44?oc=5",
       "fonte": "RRMAIS",
       "publicado_em": "2026-12-18T08:49:00-03:00",
       "resumo": "",
@@ -812,6 +801,17 @@
       ]
     },
     {
+      "titulo": "Colisão frontal entre caminhonetes deixa homem ferido na BR-369 em Cascavel - Preto no Branco",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa1NweVk2U1NmN2kzb0U1RXd2bWl2U0FyNjNJcFVTQmFIdlNoM0VwN0dfQ0JhLVd1UzFkcnVFR1hBZU9uUGprTDNPUVgwVzdtbkNVSmFVUS1lLU5ScFRVNGdIcEhZQ0F0RmhzVHozYi1qdWMteVZ0aWFEUU1KOWw0bkRMbWZoTmRGWXhDUEYyR1lPYWhoM29OQUdRTGk2N3NRRThOMnRFRUVURUx3eGFodVVXWGtHM3oxTmc?oc=5",
+      "fonte": "Preto no Branco",
+      "publicado_em": "2026-12-18T08:36:56-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "BR-381 tem queda de 13% nas mortes - Jornal A Notícia",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR2FtSmlpUUNGVGFjcHlWWG5BaldaRTk4WkthRHhieF9hTk1CSE5lRHF0QkVGWVBxOE91UDNzSDExaHQtQ3M1YWp0bk85MGJrUmNORC1lU3k5V04xOVRRSmFvT0RiUHVOY3JhYy1GNy1iRUdvbW5KMmpMSTNDSWxUTVhxZGVLVnpTTXc?oc=5",
       "fonte": "Jornal A Notícia",
@@ -834,6 +834,17 @@
       ]
     },
     {
+      "titulo": "DNIT declara situação de emergência após erosão em trecho da BR-116, na Bahia - G1",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3Y2VU14U1phazYzRTNleVpaX1I5Sy14M0UtSW92ZnlMR2I2YlhybVFXcF9rNmtDakxjZm5NVVdWMGVEZkNyLWluV0xZbDk5OExLdnl6YWlfdDFTSlhxam13Y3dZZ0N4WV9aYmdTOUo5SWdveXVPcUFXRXRLVk5aQ3M4bE9LNkxJNTFNXzA1cU9UWkNPYjYyLVBGNWM0bE0xLXBIbEtOS0pYemIyTjBLZUg1Q1FQNUh10gHHAUFVX3lxTFBFUTZJd2JkZ3NlVm5iM1UwYzJMTE9DYlpKTENXVV8xSjJvODRPaXUzTDRBV0NwaVZ6RXViNXJSNjZMUGZxLXZhNF9LbXIwSHJwVjd1OWliMlZRLTVzdGFBTGFmVnJFZjJzdGQ5NGN2dWZUajFWR2hGaXdRN0N2OGxBMGU4UnNDc0lQLUtOTkFDSmgwN21pTmF4Nkc0TWZtU1p0ZlJsMWEwVVZCZW1oQ2dxRklGNkdwa2NBOE9teWtLU1RSdFp5djg?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-18T08:10:24-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Últimas notícias | Acidente interdita a BR-376, sentido Santa Catarina - Band News FM Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb0FxUUZKaUpocnJTdnJTSUJyd1ctQkxRZ0VLTWV6cHlwaTlxSzlwaFJQWW9HZU1WVnJPZ0FuemtZX0JoQnUzS1pvOUd2SXExYkpJZTBsZlNBZmdBem5GQXZBYXBVT1RyS0puNC1XQmM4RC1laV9MVDl4a3VxaUYtMEhCZnNCYkl2WGc?oc=5",
       "fonte": "Band News FM Curitiba",
@@ -842,17 +853,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Ônibus que transportava atletas atinge cavalo e provoca acidente na BR-369, em Cascavel - Portal 24 horas",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQem9WUWNUOFcxQ0xOZnN5QWo1T1l3ZFJiNnVmYTktZ2RuOWJZY1lWY21UbGw4aUZUZUxkMnk1RGNOMFBQNjJqbVAwZHBhMVBfR2JNQ1dqb1ZXSEcxcVF1ZXZHTmpxWmJWYndHTmN6aW44bTJwUmlJRWRNNVlJdnZGbGpDaEZnWUxQSUwtRlQ0R2ExM25OQkx0cXdEdTNHOXBfSnc1Y3lzdU9Gd2hGUTlvVmZ4X1Y2WlF2ekRWVUVlcC1lMGFIX0NodnBiVkY0TFJ0b0QwV0ExT0hLdw?oc=5",
-      "fonte": "Portal 24 horas",
-      "publicado_em": "2026-12-18T07:46:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-369"
       ]
     },
     {
@@ -919,6 +919,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-18T05:30:28-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
