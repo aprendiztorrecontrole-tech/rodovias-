@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-19T13:42:28.033941-03:00",
+  "atualizado_em": "2026-12-19T13:54:19.128912-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 30,
-    "medio": 6,
+    "critico": 23,
+    "alto": 29,
+    "medio": 5,
     "baixo": 24
   },
   "itens": [
@@ -25,6 +25,17 @@
       "publicado_em": "2026-12-19T12:30:31-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Tombamento de carga interdita totalmente a Dutra na descida da Serra das Araras, em Piraí, RJ - A Gazeta RM",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTlE5bmRiWnBLOEVPQXRQZjJsM0l4TjNxeU9yWWpTcHQybHBDU1o4TDFmNVhuanJoOTJPMmExY29KaFNOT2lBYWx0dGozLXBGQ0NWejBLVG1FZlFFc2tIcnluenowM3M0dWQ3LVJkUEFGS3BtekdoNjJCZnU5bHRRVEVIQUFuWVdsN3VzT1ZFSkNQalZSSjRLWTF0Y2wxS0VnUXhEMVVXYkoyUDk1ZkN6WjJsekRCVVF0?oc=5",
+      "fonte": "A Gazeta RM",
+      "publicado_em": "2026-12-19T12:07:38-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -250,10 +261,10 @@
       ]
     },
     {
-      "titulo": "Capotamento na BR-116 deixa dois homens feridos em Papanduva - Jornal Correio do Norte",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUGVyekJnNzFRU3ZZc3o4UmMzemtyUl9OS0J5QmQ5c2N6M202cFNXZmdtUzBVSXlSWmdBQUhGT0MyOFZrTXdHRHJYSTJUX0JFcE03cnh4OWR2RHRCaTRfUktXOTB3d1ZrQmJkcXdfMXI3U3BjU1BuTmNCeU9kR1NnYTFJdG44eVcwcnhpbThQYjEzcGNlUnVRX0M0dmRxMUFlUkJzOVNqSXc3OXRqekRWa1Q3UVA3Qm9Bak8tXzE0RFhqRDhNNWxKZWE1VdIB0AFBVV95cUxNTDBnUEN1SGx3d3FZNmtYdWtQSzlxb0t5SXdOdFNYc2tVV2xKV1pHU0JzenN4UjdCMHhQQS1ZM1VTMl9KbmtlS0I2Y25ac0JadHJrQkFTZnJBZzVFQ1FEME1OS2FBa2drODhGZ3ZBV1ItVGtKd0o4UkMzVXN4cTBIZy1iMmpxT2FDQXdmcUJ1c2cyR08wdDJDWmlZdzJiLTllVkYyemVnR0dxN3BaVURIVkRNaWZVRnpfVWkyMHVQSkszVUY5TXc3UlFid0NwdnU1?oc=5",
-      "fonte": "Jornal Correio do Norte",
-      "publicado_em": "2026-12-19T08:47:00-03:00",
+      "titulo": "Passageiro é arremessado para fora do carro em capotamento na BR-116 em Papanduva - CLICSC",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53a0hNNUM0Ums4ejR1cHA3dHlzUlo0YWNIQURBOTh3WE9xay1KWlkxY2VBX1FOQWdxQ3NkX2YxLTBldGk4NUVCblZPTDlPM0RkOXlWRFh6d01Wd0l0ZTF4MXB5VFJLa1l0NnBidllZRUlTcjNSRi1YOXlB?oc=5",
+      "fonte": "CLICSC",
+      "publicado_em": "2026-12-19T08:43:39-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -582,8 +593,8 @@
       ]
     },
     {
-      "titulo": "Carreta tomba e causa 14 km de congestionamento na Rodovia dos Bandeirantes - G1",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM1BqY0NxYzVwajVHSHdBVUY3Rm05UkU1RWJNdm5rak5janRrbmY5ckp4cVZHbDNRWXNMdndZY2lMcng1TlZRNmJGdER0aVU5Yk80d1hwV2N6NTFrcTh0amc3WTdnUjhyV2VIbG5qa3hhRll3RjUtUmpHQ184emdZa0hIamNSb0VzOFRDclpQWFlEZEZLVFJFWlhYTDdXU2pXMHVfS2wyemhlMWwwaURha3FoV2NHZGR6cUh5WFRBYm5ja3pyTUtJQVowTdIB2gFBVV95cUxPdGtVVHhHaGdDa20yVnVOUmx5V21OZTdTQnNhSUVsVDNDS0paWEpTbTZ2d3c1NkJmNFhlcG9VRm8wVU5oRGVoZWRfT3FXOE5RMUVmWXMtRmdRcTVCeHdEMUMzUEZKd1VQM0RTbXh0WHNLTVBKSWJhZ0JTYTNOOHl2bU5jUFR2Z1l0YlpMRVM2Xy1Ca0VGZ1RhMTRrNGsyR1g4anpsd053bFk4ZFowMHJZOWp3OUROLXAzOF83NVp5MGVwVEJndVpyWllDY2l1TDdkaUpiSHZYSEYzUQ?oc=5",
+      "titulo": "Carreta tomba e causa 14 km de congestionamento na Rodovia dos Bandeirantes, em Campinas - G1",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM1BqY0NxYzVwajVHSHdBVUY3Rm05UkU1RWJNdm5rak5janRrbmY5ckp4cVZHbDNRWXNMdndZY2lMcng1TlZRNmJGdER0aVU5Yk80d1hwV2N6NTFrcTh0amc3WTdnUjhyV2VIbG5qa3hhRll3RjUtUmpHQ184emdZa0hIamNSb0VzOFRDclpQWFlEZEZLVFJFWlhYTDdXU2pXMHVfS2wyemhlMWwwaURha3FoV2NHZGR6cUh5WFRBYm5ja3pyTUtJQVowTQ?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-18T19:59:09-03:00",
       "resumo": "",
@@ -659,17 +670,6 @@
       ]
     },
     {
-      "titulo": "VÍDEO: Pistas ficam bloqueadas após acidente grave na Rodovia dos Bandeirantes - THMais",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVZRajJHU09waDhXVlhEWS1oRUxta1pPUV9EVHVNaTJSM2lSOWRud2wyYXd1c0dhcG9lcjJydUtRTkNjd3F4ZUJlZ2JqUG9FZDhCNU9mZUhGSXI5SDEzRDFHYUs0RklieC1kZ3lCSEhOem1fXzFZUWtfZEV4Q1o3SGhVb3J6ajV1WGN2NW0wcnZtbW9xTGxmc0pzQWRIRDc1cER4S1RiWm1BMzR4dkJpRk5jNnRoVVBKY2xkc0RnSHVva3B2?oc=5",
-      "fonte": "THMais",
-      "publicado_em": "2026-12-18T17:58:02-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
       "titulo": "Queda de barreira interdita parcialmente a Via Dutra, em Barra Mansa - G1",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN29vemlLb2E0VzhfTU9MMl9EN2h2Z2ZqOTFHZzBDU1RYR0l5eFhxSzlKdUw4ZzRockxHNnQ0dXlqSVlJTkI1aTdCTl9zNl9WWUUtZmFURlZQanNmYTRFeVhvWDN2RlpNbGt2TzNTbU1sOFRIdEdZX0gyUFYtOHFna0VBODdHRlVQcjhZM2hmUno3d0l0UFdmanlJaXg4MllaRWkybkZScFppd2VkaGRKWE1TSDgycjQ4amJPcE16WDk3SWkzMGUzM2p6aEo0R3VoUHFSZHN30gHkAUFVX3lxTE1wc1ZlVkZaTHl6N25jSTd4d25hZGo0elFwdHNZaWxFSS1ybWdOOW96amJMcDcyTm9ZMUluMF95Ym9MaXN6eE5KdlBNakVPQTRMMWhVOTg2VFp4WVhFbDNCa0EzZjdhckdkUVRJeUxRd0hhbW8zVTVQUWllOVlWYjYyaGRtdHlxQ1pWdXlOaUtrc2diNWJIVFhGMV96YXZLczVDY3RBRDRHeHJXSWJ5NGEtTHVzLTJ1MFlTcjBLMENhTjBfakJBMV9Cek1tWWRVbjNHaFFMNU1VcGZuVVNTZTl0Z0Fhbg?oc=5",
       "fonte": "G1",
@@ -723,17 +723,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Rodovia Presidente Dutra tem acidente em Guarulhos e lentidão em cinco trechos nesta sexta (18) - Costa Norte",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWXhhdFgta0t3cko4UlhwcTJXajFsSHZIZFVtalMxeU9lYTFFbWk4blJqTE1VNUtvU3F4cXBrLWVZZW5hU1BYNWN2NTFMV2ZuM0VreFVRZGk4WnFUTXZ1aGV6elc2ZVF6eGpaODBjNHVRak5TSnNBZnVlb1lfTTZPa01pTGVXcnpFajg5aWdjeE1VdFR5U2JtWlM0Z0FLN2MxMUd5NnloMUhxdDdxVnB2ZDJPM2IwYk4xSjFNQXdaX1lacUNHdGtHeEFuTVhFNm5UU2lOM212UVZzcVZfcmhB0gHkAUFVX3lxTE1teG1CR2hxZmlOU3k4VUlOejRpZ1gxZzFxVWpSazNRY2JZY0dVQlQ1MGtZUF9uTWFZYkVNbElJUVlWWUo2SVNvZm5Ed2xETHVhc3lwS3gteXVvQnhCckw1Q1dMcTFoQ21LeXMzeWNZSTk4Z1RvMDA5M21qRjRhTlJGVHk5cmtEMUxHc2Z5NVEtZjRndmhVSmtxMHg1S1hJdDlNaGhJbnF2XzJqQjNPT0x3NXZKdFlIZ2ZqUi10OGJYbTRrUk05TUktZE9DTWNlVXZ4S0dnTmVBWWhnMWIzMEhvQ1N5Tg?oc=5",
-      "fonte": "Costa Norte",
-      "publicado_em": "2026-12-18T16:34:01-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -800,17 +789,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente entre caminhões deixa um morto e um ferido na Dutra (RJ) - Juruá 24 horas",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSkRpVXBVLU5BdjYyRFN0SVdRME44S0VTcUJRU1lQWHBMWjJnZjRza0ZOWHk5QW50RXJQNG5DZHJ4QmJqUUR5SWEtMG9xR2ZXTVNmcDhOV0hmRDBaSl8yVjdjaVR3VU5DVXhnckotdU80blNGeUhPRFFGWDd3X3BPV1Z4LWpXTDBJQXN1bzJEWk5wQTU4UTdWMnVjX3Q?oc=5",
-      "fonte": "Juruá 24 horas",
-      "publicado_em": "2026-12-18T15:12:26-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -910,18 +888,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Nova concessão da BR-116 e BR-324 é definida com pedágio sem cancela e R$ 14 bilhões em obras - Aratu On",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWkVRXzAyTE53SEdDdUJ1djQ3TUpKX2dESjkydzM0dmpXRjZSZ2lmQWtTSTRlc0hhWDlycDhHN0ZTcWF0RW1OMW4xYS1RbFJTS2MtUmM4a0p1NHh1MC1pRm9vQzBTa3pEZmplTEhYektMTGNqWUJlbEgxSkV1dFRGU3VBZDlNYm9oZ3lmR19yYnhYWlVUb2VzLWRqLW4xdC1EMWlqam9UY3I?oc=5",
-      "fonte": "Aratu On",
-      "publicado_em": "2026-12-18T14:17:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116",
-        "BR-324"
       ]
     },
     {
