@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T11:46:56.509782-03:00",
+  "atualizado_em": "2026-12-19T11:55:08.848805-03:00",
   "estatisticas": {
     "critico": 24,
-    "alto": 30,
+    "alto": 29,
     "medio": 5,
-    "baixo": 24
+    "baixo": 23
   },
   "itens": [
     {
@@ -104,6 +104,19 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Sinistros na BR-116/RJ, BR-376/476/PR, BR-343/PI e SE-325 deixam 9 mortos em 48 horas - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVdSdVhjMmtUWUZJTWZWYzV1R19OY0JBTnJSdllzc214RFV6SlRzN2lQVHF2Z0tmejhCcmtlRjlDRDV4SUZMVVZicmNGREFLYUE1WEhTVEV2NjdManFMbUJVdi12LW5XWjZiMkU3a1Y5S3FGdUk1UlB4Ni1SOGlEbW44eUY1VDRNaTFyR05fMFlacVVkQ21jTGc4eHZZM2lGcTFGU0c5ZHIxT1pZ?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-19T10:28:23-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116",
+        "BR-376",
+        "BR-343"
       ]
     },
     {
@@ -836,17 +849,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento com cinco veículos deixa ferido grave na BR-101 - Guararema News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMXlQVDk3eVVOYTJlelV3NkNuaEx5d2phNDhnR2c1QTdaZVFNajR1MnlSbnRjZ2JZWUJ1bUo1aXJPQWZiSk9PaUlKMlJNOFFDQzlIQ2pGQklQa0YtZklFTVZnVVBLZVJpVnQ3WkxJa0lkVFEtbHVSWVl5b2hpRi03ZGwzNVJ1TDVzcUhWQVpSelBpZmhWckJwZ3M3Zml0TU1jMHc?oc=5",
-      "fonte": "Guararema News",
-      "publicado_em": "2026-12-18T14:00:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
       "titulo": "Acidente entre caminhões deixa um morto e um ferido na Dutra (RJ) - CNN Brasil",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmtOc1V6d001UXZydjZkOEM2QnBYU3pmMkRHNjlHLVdITmFDNm1iOVVSUUxVWFI5WTkzdHFCNm5pTjNGV0lfbTBZZXRMSGtIRWM5VE9PWjF1bVFXcHdPVVVZX0EwSkhUZXh6bm5lTTVLd0FyaDljbWQ2SmJ5cmNHXzVmb1RVRGlEZnljR2RoWjN4UEN3bG1MRmF6M0VkbklzYmpzbWpxd19iWGRlV0hKbXZFUQ?oc=5",
       "fonte": "CNN Brasil",
@@ -899,28 +901,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Pedágio da BR-116 vai ficar mais caro entre Curitiba e São Paulo - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTU51bWhWTlNoM1gzcHhNb2tjVUNBbXJwYy0zX1NkNEc2dnFfMFplOHVoSWUwS053eFJIeFdEMTRKMC04cFYyQlU0a0VGa3p1UVlvZno4TS12c0VRb1p5cmRabWJKZDNCMFR0Z0hFcjhLdVVFcEtHLW0tWlNiZl80elRwMlNxTGdienBiMmxUS05mcDhYSEHSAZsBQVVfeXFMTVBORnpiQXVXX1QtQXZPNDlQTEhvUDJsUWRZT283V0RaODJ1T1RBSFhUbTZmOEVYaDdHUnQ3SFZ3NG10dzlmU1N1U1BENW1JOUdITDZjeS10T2dhZGxYVHRzSV9fdzJQZnZhb3cxZFVCMXdHdnVLbXRRdnZlR0hzR2dWV3BTSVpTY1RrN3lqWHJpRFZvc3dzOERieXc?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-18T12:34:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Engavetamento deixa vítima em estado grave e trânsito bloqueado na BR-101 - TVBV ONLINE",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSDR4MVVWS2c4LS1XemRvTTlMczl3NU04VUZlOXUySlVhSmdDVjVOM0JzNDhSWWQxRkphR3hGU1hqUGZ5ejc3dDN3ZXZTZzdGeUF6bnJtc0Z2UFMzRDk3N1h4ZDUwZVB3ODNBUDNaaWZCOEFKbmJIQTJ4Rk1ZZnVBbXdVRHZYVnE2OUlUcG5FcVg4VWtYdVZqZFRmeGljajA?oc=5",
-      "fonte": "TVBV ONLINE",
-      "publicado_em": "2026-12-18T12:27:56-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
       ]
     }
   ]

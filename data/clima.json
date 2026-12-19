@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T11:47:34.261400-03:00",
+  "atualizado_em": "2026-12-19T11:55:15.192773-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -251,6 +251,24 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 6.5,
       "vento_max": 27.4,
+      "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
+    },
+    {
+      "cidade": "Paulínia",
+      "uf": "SP",
+      "temp": 28.8,
+      "sensacao": 33.7,
+      "umidade": 67,
+      "chuva_mm": 0.05,
+      "vento_kmh": 15.7,
+      "codigo": 95,
+      "condicao": "Tempestade",
+      "icone": "⛈️",
+      "max": 28.9,
+      "min": 21.4,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 20.7,
+      "vento_max": 16.4,
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
     },
     {
