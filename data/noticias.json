@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T01:25:28.146923-03:00",
+  "atualizado_em": "2026-12-19T01:51:25.857834-03:00",
   "estatisticas": {
-    "critico": 30,
+    "critico": 31,
     "alto": 27,
-    "medio": 5,
-    "baixo": 25
+    "medio": 4,
+    "baixo": 27
   },
   "itens": [
     {
@@ -570,18 +570,6 @@
       ]
     },
     {
-      "titulo": "EPR realiza obras na BR-153 e BR-369 nesta sexta-feira; trechos terão sistema Pare e Siga - PortalJNN",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTnhHZDQwVUpOR0k1bkxZQnFrRHBHSzNWSUpJYVRuNGRYcWhjdkpTTE1zLUQ2aVVpNlp4anYybWRUS3N1dk9UX0lac2RCRllkUFhSSVJ5cC1vZGJUS2UySU5YaDV2bjFxWG5ISFJuVVpURDdiV25lZVNZdlRFdGVqQ0pOdEtTUV94VktwN1lCTFEyYzRKd09WVGJWeDVfQ2czTGtTbWJMdEpHNHRNUGg2MlFUeWVDbGRtc1JJ?oc=5",
-      "fonte": "PortalJNN",
-      "publicado_em": "2026-12-18T11:54:05-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-153",
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "RJ: acidente com morte interdita a Via Dutra em Nova Iguaçu - Metrópoles",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ29ka2s2UkkwTHlHNXRyOXhkX3hvYkxueE9HTGl1aXIxNHNGNlRkX2o2RTlhSXM3ZWF3SkZXcVBubEhfbTd6WlZPS1N4elBieTZHaF8zSWJMakQtZU45c3R2WFhYdTM2MmRodkZHWnRpVGNzRVNQdUdyQTdFMWp3cHU0N1hkbVoyWk1ZMXlCTjRNcE1xV2pMM216UmJjWWp2LXc?oc=5",
       "fonte": "Metrópoles",
@@ -780,6 +768,17 @@
       ]
     },
     {
+      "titulo": "BR-381 deve ser totalmente duplicada até 2032, garante diretor-geral da ANTT - Jornal A Notícia",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeHpjYkdRd2UwU2JGTEppUlBFLTIzbjhJUG9ySTZTTFp2TXhtY3d1NGNLLXpUUnc1Ym1DaXBGVE9yMUgyTTB2UTd3S2tBM1NHYzB6RmRoQy1jN1dxSmxBRFRSSERWU3NTb2o4dUhYZjlJMW1USTJFTTg4WmZKQ1hLbll4MTFrblBRc1VZSlJCY1lWU3lBNXhRUEZ4VUNBS1NmRGNsWlYyVTlBRnk1alBKOWpKR05QaTB2enZNNXJjaUdWUQ?oc=5",
+      "fonte": "Jornal A Notícia",
+      "publicado_em": "2026-12-18T08:49:04-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Colisão frontal entre duas caminhonetes deixa homem ferido na BR-369, em Cascavel - RRMAIS",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaExhd3EwUDh1RGRRWWl5MzNteHBTNXlOWWFDckxPZEhKc3FjSm02ZERyY1paMWlDaU9BeFV3YVA3T1pSVFdUYXhLcGRMVmFUUzNEX2NkOFIzS0o2LWZEcm9VYzNMNGpTVHFwTGtoS1BVRkMwb1gwRm4zVmFodDM5c0hZalNmNFg2d0tRZDFEWDBhVUhMdDZQd1JCc0hsYWwwazVmcHJVTmt6VE1FOHZ4SmdERnVLZmtLZ2hSUVNDSkRlRGNqc0w1b1lBamw?oc=5",
       "fonte": "RRMAIS",
@@ -821,6 +820,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal entre caminhonetes deixa homem ferido na BR-369 em Cascavel - Preto no Branco",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa1NweVk2U1NmN2kzb0U1RXd2bWl2U0FyNjNJcFVTQmFIdlNoM0VwN0dfQ0JhLVd1UzFkcnVFR1hBZU9uUGprTDNPUVgwVzdtbkNVSmFVUS1lLU5ScFRVNGdIcEhZQ0F0RmhzVHozYi1qdWMteVZ0aWFEUU1KOWw0bkRMbWZoTmRGWXhDUEYyR1lPYWhoM29OQUdRTGk2N3NRRThOMnRFRUVURUx3eGFodVVXWGtHM3oxTmc?oc=5",
+      "fonte": "Preto no Branco",
+      "publicado_em": "2026-12-18T08:36:56-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -893,6 +903,17 @@
       "titulo": "Motorista é flagrado embriagado após sair da pista na PR-151 em Castro - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVFOODRWQUJnaXlCOFQ4WjBCUXVwU1poUURVLWtZOFBLYTA5VHA0MEwwMDd5dHhRZllseFdqdmx0enI0ZjktZk9hYk9Ub0Y3ZEZsR3VqbDZtQUJxVXU0RDRfUjZSZGcwVHE4M1NYTTRCbElHR3ppOVg5Y3BoOTNyeWZLbnY0bHloeUVXeHA2aURDaTZvX0ZNc0dGU2Q?oc=5",
       "fonte": "BNT - Boca no Trombone",
+      "publicado_em": "2026-12-18T07:07:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Driver is caught drunk after leaving the road on PR-151 in Castro - bntonline.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2l5cDgtN0todDR5Y09ZNF9TMWdVa0xsbHkzV256VUd1WVpGbkhNZFRKLUwxZlRBcm1LXzgteV9QU1RGV29XOElTZURmVXBUb3J0Y3FwVkp2aUFqVWZYZDZVd29QaXdhdmdxSzRrWFhJa0c0NHVuOEJuRGlxSXVnTEp6WURuVWhjb2dvcE1jbjA5UmpEbUhmTldZOEFwTnBQY1dZ?oc=5",
+      "fonte": "bntonline.com.br",
       "publicado_em": "2026-12-18T07:07:00-03:00",
       "resumo": "",
       "severidade": "baixo",
