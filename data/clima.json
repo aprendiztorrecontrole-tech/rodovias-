@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T02:37:29.451615-03:00",
+  "atualizado_em": "2026-12-19T02:42:29.238681-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -236,6 +236,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Piracicaba",
+      "uf": "SP",
+      "temp": 22.0,
+      "sensacao": 25.6,
+      "umidade": 95,
+      "chuva_mm": 0.0,
+      "vento_kmh": 6.1,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 30.2,
+      "min": 21.6,
+      "prob_chuva": 97,
+      "chuva_prevista_mm": 11.0,
+      "vento_max": 14.8,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Paulínia",
       "uf": "SP",
       "temp": 21.9,
@@ -251,24 +269,6 @@
       "prob_chuva": 91,
       "chuva_prevista_mm": 15.8,
       "vento_max": 15.2,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Conchal",
-      "uf": "SP",
-      "temp": 21.4,
-      "sensacao": 24.6,
-      "umidade": 98,
-      "chuva_mm": 0.0,
-      "vento_kmh": 8.0,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 30.3,
-      "min": 20.9,
-      "prob_chuva": 88,
-      "chuva_prevista_mm": 16.2,
-      "vento_max": 16.3,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
