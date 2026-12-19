@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-18T22:54:34.253890-03:00",
+  "atualizado_em": "2026-12-18T23:06:13.262994-03:00",
   "estatisticas": {
-    "critico": 30,
-    "alto": 27,
-    "medio": 3,
-    "baixo": 25
+    "critico": 31,
+    "alto": 26,
+    "medio": 4,
+    "baixo": 24
   },
   "itens": [
+    {
+      "titulo": "Carreta perde os freios e provoca acidente com morte na BR-376 - D'Ponta News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa3ZDdmRMbUpnTkxFdGYzX3BEZkk2WW03b0NweGFZcnVFd1dSQXNMSms2YjNYNFVrc1IxdDA0U3VtcnBQSDkyQldnaDhiX2lTSWxtSHNNUzJvVWVMTFpWYndES1RhaUhkNzRDaG1FZElGYmlFZHFpS0tocmFQdDFyRGFoUDVqOVlRYUdnYVlkamVRblozTFEyVFBycVNXV2s?oc=5",
+      "fonte": "D'Ponta News",
+      "publicado_em": "2026-12-18T22:09:08-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Colisão entre carro e caminhão deixa quatro mortos na BR-376, em Ortigueira - D'Ponta News",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV3J6UEF2bHE2dnNaY1VSaVhnUWtqRmhKdjVRNkdSOXZodzNZeGdsVTFCcWdmRWRSbnd6enhDNjhOa1RZOFd3dDFmNGlReWFuUUJjc2taa0pTTnlJdlZiQ2Z0OHpFNGdJbmpLN1ZVdk1qcVdPMTg1bHprSmtreTZYZDB2M3ZiOTNvbzRXR3VUV055dnhmdmc?oc=5",
@@ -504,6 +515,18 @@
       ]
     },
     {
+      "titulo": "EPR realiza obras na BR-153 e BR-369 nesta sexta-feira; trechos terão sistema Pare e Siga - PortalJNN",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTnhHZDQwVUpOR0k1bkxZQnFrRHBHSzNWSUpJYVRuNGRYcWhjdkpTTE1zLUQ2aVVpNlp4anYybWRUS3N1dk9UX0lac2RCRllkUFhSSVJ5cC1vZGJUS2UySU5YaDV2bjFxWG5ISFJuVVpURDdiV25lZVNZdlRFdGVqQ0pOdEtTUV94VktwN1lCTFEyYzRKd09WVGJWeDVfQ2czTGtTbWJMdEpHNHRNUGg2MlFUeWVDbGRtc1JJ?oc=5",
+      "fonte": "PortalJNN",
+      "publicado_em": "2026-12-18T11:54:05-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-153",
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "RJ: acidente com morte interdita a Via Dutra em Nova Iguaçu - Metrópoles",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ29ka2s2UkkwTHlHNXRyOXhkX3hvYkxueE9HTGl1aXIxNHNGNlRkX2o2RTlhSXM3ZWF3SkZXcVBubEhfbTd6WlZPS1N4elBieTZHaF8zSWJMakQtZU45c3R2WFhYdTM2MmRodkZHWnRpVGNzRVNQdUdyQTdFMWp3cHU0N1hkbVoyWk1ZMXlCTjRNcE1xV2pMM216UmJjWWp2LXc?oc=5",
       "fonte": "Metrópoles",
@@ -534,17 +557,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Motorista é encaminhado à delegacia após saída de pista na PR-151 - Mídia Sudoeste",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVkl4czVzYTd3Y1UtcnAyNmlIMGpNVzR5azBmbDZPOXlPckFDenFxSVYwZnRHaHowTExPYnk5N0w4Tm54bTdJT1JoOWFIQnlKUWRnd25IbS1ndFpoWTRlMlhMc1JuYjNNVWhiTXRIdkRQS1IzNUk2WTQ5REpuTEZXeklOMnFKS0pEU2VjS1h2QUJ6cElSSFo3UDZCRDJwaW5sUzFvQ1R3RQ?oc=5",
-      "fonte": "Mídia Sudoeste",
-      "publicado_em": "2026-12-18T11:07:57-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
@@ -725,7 +737,7 @@
     },
     {
       "titulo": "Colisão frontal entre duas caminhonetes deixa homem ferido na BR-369, em Cascavel - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaExhd3EwUDh1RGRRWWl5MzNteHBTNXlOWWFDckxPZEhKc3FjSm02ZERyY1paMWlDaU9BeFV3YVA3T1pSVFdUYXhLcGRMVmFUUzNEX2NkOFIzS0o2LWZEcm9VYzNMNGpTVHFwTGtoS1BVRkMwb1gwRm4zVmFodDM5c0hZalNmNFg2d0tRZDFEWDBhVUhMdDZQd1JCc0hsYWwwazVmcHJVTmt6VE1FOHZ4SmdERnVLZmtLZ2hSUVNDSkRlRGNqc0w1b1lBamw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU5Mc1NLUjg4aGlDNHpFTDI5QXYzTVBpT085bHNWV0xEakh2NHVPUllURHBZNEU2aFI5Z3NXR0ZjWHJoUzFhYzN1MWpmTFdNdF92blFOR3lzZkJRUS1SR1hnWE1vUTZKdE9JT3ExaFJjeHFGaW5oQ0lrU0N0NzdXUW1qTkFQLXR6RHlVUUdjTEJMb2FsU01RUkI0MkxUSTdtV2dSVk54bktrX0pTR2M1ZXNGanFyNVp4Ym44?oc=5",
       "fonte": "RRMAIS",
       "publicado_em": "2026-12-18T08:49:00-03:00",
       "resumo": "",
@@ -856,6 +868,17 @@
       ]
     },
     {
+      "titulo": "Driver is caught drunk after leaving the road on PR-151 in Castro - bntonline.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2l5cDgtN0todDR5Y09ZNF9TMWdVa0xsbHkzV256VUd1WVpGbkhNZFRKLUwxZlRBcm1LXzgteV9QU1RGV29XOElTZURmVXBUb3J0Y3FwVkp2aUFqVWZYZDZVd29QaXdhdmdxSzRrWFhJa0c0NHVuOEJuRGlxSXVnTEp6WURuVWhjb2dvcE1jbjA5UmpEbUhmTldZOEFwTnBQY1dZ?oc=5",
+      "fonte": "bntonline.com.br",
+      "publicado_em": "2026-12-18T07:07:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Morre segunda vítima de acidente entre carro e micro na BR-369, em Corbélia - Catve",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EWHlvMFVVS29nSXBOcFAxSjZ3R09maF95VWxyYjJzXzFHdXJmNkxoLWp3N3pjeFBweEY5Z3piNWJEaEFwNkpXU0FPcw?oc=5",
       "fonte": "Catve",
@@ -919,28 +942,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Nova base policial rodoviária é inaugurada na PR-423 em Campo Largo - paranahoje.com.br",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZmFqZHVMMnZNN250ZFNWWlVSMjM0MHBxLUswZ3hOV3o1N1A1ZEx5NWV3V0tjSGhOTkpwOTktSnNFUWVTX1ZkT1Z0c3k5Qzk2dVlsclFKbTJwVkRTd1dER00wV3UxOFJMcVg1dWE0X3lDaEVkb2tpWVQxMHhUaWJWME0xZXEybGJVbC10eEl2Skc3dFdjWUhpMGx3?oc=5",
-      "fonte": "paranahoje.com.br",
-      "publicado_em": "2026-12-18T00:15:15-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-423"
-      ]
-    },
-    {
-      "titulo": "Motociclista fica gravemente ferido após colisão com caminhão na BR-381, em Timóteo - vox97.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ0dVTFV5aVFKS1ZTZml6dTVVTFpVQ2ZKVEpDd1F3WHlQYmpLSnNSYTBNZXBMeGZwR252NmJVQ1ItZVI5T1FDZlFQYi1vWFZtMjRrdTVhWWZaX3F1NHNKVFNUcXpSNEdybDJOQ25zVkk1anctSjYtU0h4UjktbUVnOFNzUFpETHdUcmtnWWN2eUk4UGE0M3g0UjU0OXNLcVRFT0pKQ3BiSTlmWGJuUW11LUxhbzYxOEVM?oc=5",
-      "fonte": "vox97.com.br",
-      "publicado_em": "2026-12-17T23:16:21-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
