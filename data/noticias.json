@@ -1,16 +1,27 @@
 {
-  "atualizado_em": "2026-12-19T11:25:47.657913-03:00",
+  "atualizado_em": "2026-12-19T11:30:10.013545-03:00",
   "estatisticas": {
-    "critico": 26,
-    "alto": 31,
-    "medio": 4,
-    "baixo": 25
+    "critico": 25,
+    "alto": 33,
+    "medio": 5,
+    "baixo": 23
   },
   "itens": [
     {
-      "titulo": "Colisão frontal na BR-376 deixa quatro mortos, incluindo duas crianças na BR-376, em Ortigueira - sot.inf.br",
+      "titulo": "DNIT alerta para obras e manutenção na BR-116 até 26 de dezembro - www.abcmais.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVJhMHprcUR5SHhnVE01eEhXTmdxZ1JDWU5qVnZEOTFxVUJjMDQtNUdrT3lDLUlYdl9IbW9LbVJ0cWJBeTdNLW1jMDJKY3ZvM2pFbEVMTGd4V1Q5aTBVbzhDdmhlSjk3RDJDVVBYR0ZNVTZ2LTdVQ0ZmMWhJcEpRbkdhazZzdWM0MzlPdHRqdmtjaXgwbWthbzVMZTJYZ2RhTVRfd0xrV2gzcnc3elVLRC1waWc?oc=5",
+      "fonte": "www.abcmais.com",
+      "publicado_em": "2026-12-19T11:26:23-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal na BR-376 deixa quatro mortos, incluindo duas crianças na BR-376, em Ortigueira - SOT",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUXVWejYyUWNPc1dGWWIyQm54YjNSTUFnNDRuMjhtY3FSZnBTMjY1S2JvVkJkS1g0TTRuSm9zWjRzWTI3UW9FM01Od1RRM2VrQ0VaZ01OZFNfU01uZmdPdTU1c0t2VGkyVDVtYlY5bEpTbUpZQVhoN2NESHl6WGhHYXBXUkd2Z0hjd003Z1l3N25XVjdBelh1cnVmZGJaVDQ2UHAxTHJtVnY0WXR6eVRzM1Nsc0Z6LUJSLXI2c0pvelRIZ0gw?oc=5",
-      "fonte": "sot.inf.br",
+      "fonte": "SOT",
       "publicado_em": "2026-12-19T11:22:35-03:00",
       "resumo": "",
       "severidade": "critico",
@@ -584,14 +595,14 @@
       ]
     },
     {
-      "titulo": "Queda de barreira interdita parcialmente a Via Dutra, em Barra Mansa - G1",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN29vemlLb2E0VzhfTU9MMl9EN2h2Z2ZqOTFHZzBDU1RYR0l5eFhxSzlKdUw4ZzRockxHNnQ0dXlqSVlJTkI1aTdCTl9zNl9WWUUtZmFURlZQanNmYTRFeVhvWDN2RlpNbGt2TzNTbU1sOFRIdEdZX0gyUFYtOHFna0VBODdHRlVQcjhZM2hmUno3d0l0UFdmanlJaXg4MllaRWkybkZScFppd2VkaGRKWE1TSDgycjQ4amJPcE16WDk3SWkzMGUzM2p6aEo0R3VoUHFSZHN30gHkAUFVX3lxTE1wc1ZlVkZaTHl6N25jSTd4d25hZGo0elFwdHNZaWxFSS1ybWdOOW96amJMcDcyTm9ZMUluMF95Ym9MaXN6eE5KdlBNakVPQTRMMWhVOTg2VFp4WVhFbDNCa0EzZjdhckdkUVRJeUxRd0hhbW8zVTVQUWllOVlWYjYyaGRtdHlxQ1pWdXlOaUtrc2diNWJIVFhGMV96YXZLczVDY3RBRDRHeHJXSWJ5NGEtTHVzLTJ1MFlTcjBLMENhTjBfakJBMV9Cek1tWWRVbjNHaFFMNU1VcGZuVVNTZTl0Z0Fhbg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-18T17:49:55-03:00",
+      "titulo": "VÍDEO: Pistas ficam bloqueadas após acidente grave na Rodovia dos Bandeirantes - THMais",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVZRajJHU09waDhXVlhEWS1oRUxta1pPUV9EVHVNaTJSM2lSOWRud2wyYXd1c0dhcG9lcjJydUtRTkNjd3F4ZUJlZ2JqUG9FZDhCNU9mZUhGSXI5SDEzRDFHYUs0RklieC1kZ3lCSEhOem1fXzFZUWtfZEV4Q1o3SGhVb3J6ajV1WGN2NW0wcnZtbW9xTGxmc0pzQWRIRDc1cER4S1RiWm1BMzR4dkJpRk5jNnRoVVBKY2xkc0RnSHVva3B2?oc=5",
+      "fonte": "THMais",
+      "publicado_em": "2026-12-18T17:58:02-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "alto",
       "eixos": [
-        "BR-116"
+        "SP-348"
       ]
     },
     {
@@ -692,6 +703,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente na Dutra em Taubaté deixa dois feridos - Life Informa",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1JPd3dSSE81NU8yV2lYTzR3czJ4aWVRYlpKRFlyTTRzbk91RUMzZ1VLdU1aaEhPZnpGYTluMDlVS05IQS1wSFh0SG5PbTdvd21mb3AwTHlZQkdpYUMtUzd1cnAzRG9fYVZYVmk1ZGplT01WQW1ocl9CQ1gxUl8tekVvLWZZQi01LU40dE1CMGY4a0g2UVJScnU2MlcyV1BC?oc=5",
+      "fonte": "Life Informa",
+      "publicado_em": "2026-12-18T16:12:16-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -893,17 +915,6 @@
       ]
     },
     {
-      "titulo": "🚨🔥 Um caminhão tombou e pegou fogo após colidir contra um painel eletrônico na Rodovia Presidente Dutra, na manhã desta sexta-feira (18/12), em Nova Iguaçu, na Baixada Fluminense, no Rio de Janeiro.\n\nO acidente ocorreu na altura de Comendador Soares e provocou a interdição total da rodovia. Com o impacto, o veículo tombou e foi tomado pelas chamas.\n\nSegundo o Corpo de Bombeiros, dois homens ficaram feridos: um em estado grave e outro sem gravidade. Equipes do quartel de Nova Iguaçu foram acionadas para combater o incêndio.\n\nAs circunstâncias da colisão não foram divulgadas.\n\n🤳 Reprodução/X - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSlJZZmpyeThEMk1IWmRZMURXUFF2SG1VcDVUem1fbjd0Z0lfRXVIVzFFeWFLZnlGYzRlcG9uRTJrWklqX2cxTUdQNDdmU3QtV29Ka0k0ZTZ4Y0U1Sk9jZm9Ddk9tZ24wYVNfMlZKNzVkdm9FdGtwSnd5ZjR4bVJ1a3dnVlFXTWQ1M2lZOEVwdlViQTAtMmdkR2pGWGFGdVd2ZEpyR21HeVZkNWkwamxMUDhqVUxZQS05VENaUWZ1SXJGall0WjlfVDJGTF8xa3ZxWjFzbXVIV3Rham1yZ3lkd3B6S05ldFd1TWlR?oc=5",
-      "fonte": "Facebook",
-      "publicado_em": "2026-12-18T12:44:31-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Pedágio da BR-116 vai ficar mais caro entre Curitiba e São Paulo - Bem Paraná",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTU51bWhWTlNoM1gzcHhNb2tjVUNBbXJwYy0zX1NkNEc2dnFfMFplOHVoSWUwS053eFJIeFdEMTRKMC04cFYyQlU0a0VGa3p1UVlvZno4TS12c0VRb1p5cmRabWJKZDNCMFR0Z0hFcjhLdVVFcEtHLW0tWlNiZl80elRwMlNxTGdienBiMmxUS05mcDhYSEHSAZsBQVVfeXFMTVBORnpiQXVXX1QtQXZPNDlQTEhvUDJsUWRZT283V0RaODJ1T1RBSFhUbTZmOEVYaDdHUnQ3SFZ3NG10dzlmU1N1U1BENW1JOUdITDZjeS10T2dhZGxYVHRzSV9fdzJQZnZhb3cxZFVCMXdHdnVLbXRRdnZlR0hzR2dWV3BTSVpTY1RrN3lqWHJpRFZvc3dzOERieXc?oc=5",
       "fonte": "Bem Paraná",
@@ -943,17 +954,6 @@
       "publicado_em": "2026-12-18T12:12:58-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
-      "titulo": "Engavetamento com seis veículos na BR-101 em Penha fere motorista; pista é liberada - CLICSC",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUTFaZVBveEU3UDVUZGxUX0hmc2lZT19NRkM0UnlldlpublZ5aDJ6RlVQVjNjMjlWNEVfbUFpMFBQRHdwaGZhVi16ZWVkTGdvZnBPblNVYXFELU5rclNFOF9iSnJ0bzQ5V2ZkbXBaYS03X3lKZjdmYnk5dGl3dw?oc=5",
-      "fonte": "CLICSC",
-      "publicado_em": "2026-12-18T12:11:35-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-101"
       ]
