@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T04:14:37.693212-03:00",
+  "atualizado_em": "2026-12-19T04:43:40.445560-03:00",
   "estatisticas": {
-    "critico": 31,
-    "alto": 28,
+    "critico": 30,
+    "alto": 27,
     "medio": 5,
-    "baixo": 25
+    "baixo": 26
   },
   "itens": [
     {
@@ -60,17 +60,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carreta perde os freios e provoca acidente com morte na BR-376 - D'Ponta News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa3ZDdmRMbUpnTkxFdGYzX3BEZkk2WW03b0NweGFZcnVFd1dSQXNMSms2YjNYNFVrc1IxdDA0U3VtcnBQSDkyQldnaDhiX2lTSWxtSHNNUzJvVWVMTFpWYndES1RhaUhkNzRDaG1FZElGYmlFZHFpS0tocmFQdDFyRGFoUDVqOVlRYUdnYVlkamVRblozTFEyVFBycVNXV2s?oc=5",
-      "fonte": "D'Ponta News",
-      "publicado_em": "2026-12-18T22:09:08-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -758,6 +747,17 @@
       ]
     },
     {
+      "titulo": "Ultrapassagem proibida termina em batida frontal entre caminhonetes na BR-369, no Paraná - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1lGZGpZbk1rd1FZaThzbmJoLUpER1dPd1o1dTdNMXAxRm9XMFBjaHNGNjdzUWVjT0xLMXU2X2luTzNSVU9TYUFDWTNBMHVqYXNialVqcGh5V1M3QlFmYmFXdXQtNnE4NXd4Y0dxS1VudlBFVXZINWJHLUZmOVdmRlRFQkx4akRUSmJTdzF4bG9tV3JuWWRCQm9XZTNBQVk5c1FLYlJSb2dCUmw2QzBJNGRn?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-18T09:26:41-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "BR-277 tem terceiras faixas liberadas entre Curitiba e São José dos Pinhais - Litorânea",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNkxveXRYdUVpRng1cUZVRGMtWGpRQmZTMXJpcE1FczExRjR2Y1ZLZ3MwOUhMX3BPTHRSSlprSk5ZQi15MnVwVUdscXlaSjNDT01QQngwWlhfZkZTOGp1MmpmRnlxbm1RYnpTdmt4RmFwSk9GSnZQaE1yQ2t6Q2pRODFMOGtEZ1I3UVo3cUh5U1RnWUszU3V4WTk2NkNGdw?oc=5",
       "fonte": "Litorânea",
@@ -846,6 +846,17 @@
       ]
     },
     {
+      "titulo": "Colisão frontal entre caminhonetes deixa homem ferido na BR-369 em Cascavel - Preto no Branco",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa1NweVk2U1NmN2kzb0U1RXd2bWl2U0FyNjNJcFVTQmFIdlNoM0VwN0dfQ0JhLVd1UzFkcnVFR1hBZU9uUGprTDNPUVgwVzdtbkNVSmFVUS1lLU5ScFRVNGdIcEhZQ0F0RmhzVHozYi1qdWMteVZ0aWFEUU1KOWw0bkRMbWZoTmRGWXhDUEYyR1lPYWhoM29OQUdRTGk2N3NRRThOMnRFRUVURUx3eGFodVVXWGtHM3oxTmc?oc=5",
+      "fonte": "Preto no Branco",
+      "publicado_em": "2026-12-18T08:36:56-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "BR-381 tem queda de 13% nas mortes - Jornal A Notícia",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR2FtSmlpUUNGVGFjcHlWWG5BaldaRTk4WkthRHhieF9hTk1CSE5lRHF0QkVGWVBxOE91UDNzSDExaHQtQ3M1YWp0bk85MGJrUmNORC1lU3k5V04xOVRRSmFvT0RiUHVOY3JhYy1GNy1iRUdvbW5KMmpMSTNDSWxUTVhxZGVLVnpTTXc?oc=5",
       "fonte": "Jornal A Notícia",
@@ -923,6 +934,17 @@
       ]
     },
     {
+      "titulo": "Driver is caught drunk after leaving the road on PR-151 in Castro - bntonline.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2l5cDgtN0todDR5Y09ZNF9TMWdVa0xsbHkzV256VUd1WVpGbkhNZFRKLUwxZlRBcm1LXzgteV9QU1RGV29XOElTZURmVXBUb3J0Y3FwVkp2aUFqVWZYZDZVd29QaXdhdmdxSzRrWFhJa0c0NHVuOEJuRGlxSXVnTEp6WURuVWhjb2dvcE1jbjA5UmpEbUhmTldZOEFwTnBQY1dZ?oc=5",
+      "fonte": "bntonline.com.br",
+      "publicado_em": "2026-12-18T07:07:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Morre segunda vítima de acidente entre carro e micro na BR-369, em Corbélia - Catve",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EWHlvMFVVS29nSXBOcFAxSjZ3R09maF95VWxyYjJzXzFHdXJmNkxoLWp3N3pjeFBweEY5Z3piNWJEaEFwNkpXU0FPcw?oc=5",
       "fonte": "Catve",
@@ -953,39 +975,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Jornal Anhanguera 2ª Edição destaca notícias do Tocantins - Correio do Povo Penedo",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHZvajF4N3Z5SUlBZG9NQTRzNENid1Y4a3hIOVZiMUxzWno1LWlyWk9yTXBLZXBBSkNzVHZBek9kSnJ2QXk5MElveXYzdnlBOWd1M3NkT29tNzZyR2dRVTNOMTNGNU1QbTF6d2VoNk1faGxCT2ZaeGVnOFN3XzBHTXd5ZmhUNTZMblQ1emtaWTRtZk5WMG5Wc1JzY2gzOVk4bkpYYW5seEhXYUk?oc=5",
-      "fonte": "Correio do Povo Penedo",
-      "publicado_em": "2026-12-18T04:41:03-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "\"Graças a Deus não aconteceu nada comigo\", diz motorista após acidente na BR-369 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41dTJaYjYxeURyREQyUDFPOFpPcTl3aXZqcENwLTJ1Ti0tNlVJN1NZU0pIYUlSZmJGdzB3SlBaeXQ0alRTTVZKcHRUVQ?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-18T04:25:36-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "Cavalo morre após ser atropelado por micro-ônibus na BR-369, em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTk0tTUVaUnVkU2pTWTE3bW83LVhfLTllajJSZGRrQ0dSaHVGTDNFRjdMUG5xYkRmbmJKNTB5OVFrSFdXU1hNQ2dHUV82c1NubVZjRlNLcVlxUFRXcHk5T2VQMGxqbUVwendJM1hMUm00aS1kMHN4QjhJTkNVMTN3QmkxTTZ6QnF1QURwUkptSlNfU2hDRGc5VXJtYlNHaHhrT2U1OF9nLWl0Zw?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-18T04:15:37-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
       ]
     }
   ]
