@@ -1,23 +1,12 @@
 {
-  "atualizado_em": "2026-12-19T08:31:55.000268-03:00",
+  "atualizado_em": "2026-12-19T08:34:13.154905-03:00",
   "estatisticas": {
-    "critico": 34,
-    "alto": 27,
+    "critico": 32,
+    "alto": 28,
     "medio": 5,
     "baixo": 24
   },
   "itens": [
-    {
-      "titulo": "Médico de 36 anos morre em acidente na BR-376, em Guaratuba - Litorânea",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUnYzbURxYXVhWUptdURxU2UxV1NGam01Y1k5T3FKNGZ4QnNLMm5WUVplXzhxLW9OM2Z6NXpGODd6ZWlxWU8xTVFFUEFHNHRocGd3X3c1SFlraHJPOUw5RG9KUGZxRmVJZmktNVVyQmFEYThCbzM2OGVHdzBVSFJpNE5uQlk0U0E?oc=5",
-      "fonte": "Litorânea",
-      "publicado_em": "2026-12-19T08:27:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
     {
       "titulo": "Batida entre carro e caminhão deixa uma pessoa ferida na BR-476, na RMC - Portal Nosso Dia",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ1UzMi1zM09TdDBPcEJ4ZTkxdW5uZDQ2U0ZIREdvOTRuWDRjQ2xSSEYyWVlueG15UHdJNnd5VDcteElLd0R1UzltVkNSdFhLWUVjLXNlWEtpOV8wX3NTSzR1c2pGek5SVktfeHBvUEQ0VGhBZlNhRDRTMHRjOWtTTE9LdzFxeXZnOHdzZkRFWnZzblM5MEFhYUlRNA?oc=5",
@@ -71,17 +60,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-19T06:53:45-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -160,6 +138,17 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "BR-381 tem 107 frentes de obras e sistema Pare e Siga entre Caeté e GV nesta semana - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVC1ycXZ1VlRMWUVEQXAzbnlEUVZxN0ZNMGU5S0xEYkFSenhKZmtiLTBaSldKSGNfRGtKbWNXS1Z5RjBqZllZZVB2Y1Z6VFJtSmltZEEwbGRWYkxFNF9DdW9tM2IwZXFSMnhwbHRNYkNzcjhpWWpkZ0JsN1JuT0lTX25mamFWWFRLLUV2RVFJcTFubHd0S2hMT0dFRFh6RkdNTUJjc0hBNGtKazZfLXdXU01rZ1d4OUE?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-18T22:33:43-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -467,6 +456,17 @@
       "publicado_em": "2026-12-18T14:46:00-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Casal e duas crianças são vítimas de acidente grave na BR-376 em Ortigueira - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUjE0cU1vd0VVaE9KV1AtVFduaV82cHNCNUswdEJBQ0xuNTYtTktaT2h0LVVSV2ljYnVGcFl6aEYtN2VfZjFLT243NmxqTW54MDloWHV6QWxuempNNjU1Y1BBRXJVbWJ5dnV3NWs2b0JENVZlbzgwRzRfVzhTaUZrM3ZXZjhFSlMxdEJRbFMwUTgzU2hOTVVPNS1qaGNEa1Q0UmJmZkdIVXJGTUV2YV90eUpfcmd5d9IBvgFBVV95cUxNV3l6VXc2QXI4S2FUS25UbkY3SllINXpjR255bjdUMkdSc1ZiS3dpWVM0TU9FcE1ienc2ajlmUG5Lb1JRRjJET3hhWDdGQThyUG8zSmd0Q01vSHRYM01RQmZORlcyTlBETnB6THdPSkRWU0tSZ3JzMXZzOEdmNnRiTTEtMGFCczJCMUdZWm9uMTBHSzhhUGxXc1kwdXRwcWF1OENnSXhmQ19uNHdzNEo1Y2lnOHpBSGhaZlpjTDJn?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-18T14:40:29-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-376"
       ]
@@ -987,17 +987,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal entre caminhonetes deixa homem ferido na BR-369 em Cascavel - Preto no Branco",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa1NweVk2U1NmN2kzb0U1RXd2bWl2U0FyNjNJcFVTQmFIdlNoM0VwN0dfQ0JhLVd1UzFkcnVFR1hBZU9uUGprTDNPUVgwVzdtbkNVSmFVUS1lLU5ScFRVNGdIcEhZQ0F0RmhzVHozYi1qdWMteVZ0aWFEUU1KOWw0bkRMbWZoTmRGWXhDUEYyR1lPYWhoM29OQUdRTGk2N3NRRThOMnRFRUVURUx3eGFodVVXWGtHM3oxTmc?oc=5",
-      "fonte": "Preto no Branco",
-      "publicado_em": "2026-12-18T08:36:56-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
       ]
     }
   ]
