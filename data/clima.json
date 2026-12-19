@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T06:13:22.918407-03:00",
+  "atualizado_em": "2026-12-19T06:14:47.534079-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -308,6 +308,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Jacareí",
+      "uf": "SP",
+      "temp": 20.1,
+      "sensacao": 23.2,
+      "umidade": 99,
+      "chuva_mm": 0.0,
+      "vento_kmh": 5.1,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 30.9,
+      "min": 19.8,
+      "prob_chuva": 97,
+      "chuva_prevista_mm": 9.1,
+      "vento_max": 24.6,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Guararema",
       "uf": "SP",
       "temp": 19.5,
@@ -359,24 +377,6 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 13.3,
       "vento_max": 18.2,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Itajaí",
-      "uf": "SC",
-      "temp": 24.2,
-      "sensacao": 29.3,
-      "umidade": 97,
-      "chuva_mm": 0.0,
-      "vento_kmh": 5.8,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 27.4,
-      "min": 23.2,
-      "prob_chuva": 89,
-      "chuva_prevista_mm": 11.2,
-      "vento_max": 11.5,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
