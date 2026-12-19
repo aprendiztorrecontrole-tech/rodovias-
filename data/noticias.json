@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T15:00:04.326418-03:00",
+  "atualizado_em": "2026-12-19T15:02:17.289682-03:00",
   "estatisticas": {
-    "critico": 25,
-    "alto": 24,
-    "medio": 6,
-    "baixo": 24
+    "critico": 26,
+    "alto": 23,
+    "medio": 5,
+    "baixo": 23
   },
   "itens": [
     {
@@ -71,6 +71,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Motorista paraguaio é preso com 25 kg de drogas em caminhão na BR-277, em Céu Azul - SOT",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeEVkR1BlZWlJY04wNnhIWm9zOWNBNmVURVlRTlN1YTZMLW1zbEN4MzVOOVBxdExCTU50WG1kb25NaEowZXNxNnQwV1JCZDI5cHhSWnV5NHdoaVBwbUpwNVdNZ0s3SXZVM1d3TlMwT3R5M1l6Ty15SVJhckpjR1lWLWhLYlROM1A1aG9NQjZMUlpzb19qUDRoN1BiVlhJMXAtNFN1ckQzZ1I2cWNSZXpiTTFMVUs?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-19T12:31:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -247,17 +258,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Carreta fica atravessada e interdita a BR-277 em Cantagalo - Catve",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXpqdHZ1SW9sNmZQeEpJT2xVbXNWQ05tQ3p6VVMzYkwtcEgweTVMTkdVNlhUQ1ZydXpMNEdSYjV0cGNzNFNXaUo2cGZ1VGp5NTVreXMtSDRyd1NjMEt2cXc1cWgwNmRpOUFuWXRQMm5JSGFULUdJSDdkbHMtUlNoY0hNNTFfMGVoWTI1SDdTWUZialVQUHd6Sw?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-19T10:12:01-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -471,18 +471,6 @@
       ]
     },
     {
-      "titulo": "Bahia terá R$ 14,3 bilhões para BR-116 e BR-324; concessão foi para a BTG - Portal NE9",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FRVdSVzM5YUpQVkhJeFpzVjI3V0RXbVFoSm01SVFCSnlEUDRMRkwtQW1EanQyWnZJbjVMdXhCQTVKRzFvb2pFZjlyNFZLeGR2TlhJOVM4U1VkNF8wRWdubndDM2RSTGpNYkRXbHRzYUQ5VTA?oc=5",
-      "fonte": "Portal NE9",
-      "publicado_em": "2026-12-19T05:53:37-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116",
-        "BR-324"
-      ]
-    },
-    {
       "titulo": "Acidente entre carro e caminhão bloqueia faixa da BR-476 na Lapa - Catve",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Od1JOeFNlT2N0UmY1VG9iLVpCd0Z2ei1Qa2xZQWRoWE1KN0YxZ1lWTWNMdG1JTEJYNE1KY2ZTZzV5RURPa1VCRnoyTQ?oc=5",
       "fonte": "Catve",
@@ -659,17 +647,6 @@
       ]
     },
     {
-      "titulo": "Carreta tomba e causa 14 km de congestionamento na Rodovia dos Bandeirantes - G1",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM1BqY0NxYzVwajVHSHdBVUY3Rm05UkU1RWJNdm5rak5janRrbmY5ckp4cVZHbDNRWXNMdndZY2lMcng1TlZRNmJGdER0aVU5Yk80d1hwV2N6NTFrcTh0amc3WTdnUjhyV2VIbG5qa3hhRll3RjUtUmpHQ184emdZa0hIamNSb0VzOFRDclpQWFlEZEZLVFJFWlhYTDdXU2pXMHVfS2wyemhlMWwwaURha3FoV2NHZGR6cUh5WFRBYm5ja3pyTUtJQVowTdIB2gFBVV95cUxPdGtVVHhHaGdDa20yVnVOUmx5V21OZTdTQnNhSUVsVDNDS0paWEpTbTZ2d3c1NkJmNFhlcG9VRm8wVU5oRGVoZWRfT3FXOE5RMUVmWXMtRmdRcTVCeHdEMUMzUEZKd1VQM0RTbXh0WHNLTVBKSWJhZ0JTYTNOOHl2bU5jUFR2Z1l0YlpMRVM2Xy1Ca0VGZ1RhMTRrNGsyR1g4anpsd053bFk4ZFowMHJZOWp3OUROLXAzOF83NVp5MGVwVEJndVpyWllDY2l1TDdkaUpiSHZYSEYzUQ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-18T19:59:09-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
       "titulo": "Cavalo morre após ser atropelado por micro-ônibus na BR-369, em Cascavel - Rádio Difusora do Paraná",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb2NfMUt1VFFVbF9pZExuWDBncFNzamxlcjM3X1VrS1dGT0otODlBejRRMVk4aDBNSVBOQUNuUGlkcDNiQTZ2T094RWQ4RUxueTJkSWxaMEFrNW1GVEtEdHh0Ul9zZF9Ka2RsTXptQ21WVndxaDJPYlZFNkhmREstRUZUc1pWY1I1enY2M1YxbGRhMXpSTjRKc3QtSEZjUQ?oc=5",
       "fonte": "Rádio Difusora do Paraná",
@@ -714,17 +691,6 @@
       ]
     },
     {
-      "titulo": "Diário | Homem passa mal e sofre acidente na Via Dutra, em Taubaté - T7news",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeV9JdFE1T0NsbWJzYWRFRW5mbi1VTkxsTzhQa2JnanJ4Wkp3QTRaaVdiOHlKOUMtTGtnbTdOX3ZUZ2RweVBwY05nVHpraHA3UlZmRkg4NWlUdUpWS0gydTY2UXJYdEhsbG85NFBBWldyMDdYcWtzWHJUanVsRjhHaDlQMUNRRzlpV2tWUkxjcw?oc=5",
-      "fonte": "T7news",
-      "publicado_em": "2026-12-18T18:44:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Atualização PRF: acidente com seis veículos deixa motorista gravemente ferido na BR-101 - Rádio Araguaia",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNHU2RTYxZ3hnOGZwRF8yYU5wb1haY0JvQ3AtbHFyTktsTjJsdjgwT01MeUxscjZCZkRsenNQU3RXd3JzcHh1SDQ1bm1jVUtLdEdWRkdmWVB2YmJBU3lhcEtvYWt2NnpydHpjVmxlSW5GX1NkT1B0MUx6TkRYcm04Qks0VTBGMHd3VnBuMmYzd0E0dW1xdjBacDNWNU5BeE84OWtTRzNVU19qcnZoc29MdmZwbGtvNE9JeXc?oc=5",
       "fonte": "Rádio Araguaia",
@@ -744,17 +710,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "VÍDEO: Pistas ficam bloqueadas após acidente grave na Rodovia dos Bandeirantes - THMais",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVZRajJHU09waDhXVlhEWS1oRUxta1pPUV9EVHVNaTJSM2lSOWRud2wyYXd1c0dhcG9lcjJydUtRTkNjd3F4ZUJlZ2JqUG9FZDhCNU9mZUhGSXI5SDEzRDFHYUs0RklieC1kZ3lCSEhOem1fXzFZUWtfZEV4Q1o3SGhVb3J6ajV1WGN2NW0wcnZtbW9xTGxmc0pzQWRIRDc1cER4S1RiWm1BMzR4dkJpRk5jNnRoVVBKY2xkc0RnSHVva3B2?oc=5",
-      "fonte": "THMais",
-      "publicado_em": "2026-12-18T17:58:02-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-348"
       ]
     },
     {
@@ -811,6 +766,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Rodovia Presidente Dutra tem acidente em Guarulhos e lentidão em cinco trechos nesta sexta (18) - Costa Norte",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWXhhdFgta0t3cko4UlhwcTJXajFsSHZIZFVtalMxeU9lYTFFbWk4blJqTE1VNUtvU3F4cXBrLWVZZW5hU1BYNWN2NTFMV2ZuM0VreFVRZGk4WnFUTXZ1aGV6elc2ZVF6eGpaODBjNHVRak5TSnNBZnVlb1lfTTZPa01pTGVXcnpFajg5aWdjeE1VdFR5U2JtWlM0Z0FLN2MxMUd5NnloMUhxdDdxVnB2ZDJPM2IwYk4xSjFNQXdaX1lacUNHdGtHeEFuTVhFNm5UU2lOM212UVZzcVZfcmhB0gHkAUFVX3lxTE1teG1CR2hxZmlOU3k4VUlOejRpZ1gxZzFxVWpSazNRY2JZY0dVQlQ1MGtZUF9uTWFZYkVNbElJUVlWWUo2SVNvZm5Ed2xETHVhc3lwS3gteXVvQnhCckw1Q1dMcTFoQ21LeXMzeWNZSTk4Z1RvMDA5M21qRjRhTlJGVHk5cmtEMUxHc2Z5NVEtZjRndmhVSmtxMHg1S1hJdDlNaGhJbnF2XzJqQjNPT0x3NXZKdFlIZ2ZqUi10OGJYbTRrUk05TUktZE9DTWNlVXZ4S0dnTmVBWWhnMWIzMEhvQ1N5Tg?oc=5",
+      "fonte": "Costa Norte",
+      "publicado_em": "2026-12-18T16:34:01-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -877,6 +843,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente entre caminhões deixa um morto e um ferido na Dutra (RJ) - Juruá 24 horas",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSkRpVXBVLU5BdjYyRFN0SVdRME44S0VTcUJRU1lQWHBMWjJnZjRza0ZOWHk5QW50RXJQNG5DZHJ4QmJqUUR5SWEtMG9xR2ZXTVNmcDhOV0hmRDBaSl8yVjdjaVR3VU5DVXhnckotdU80blNGeUhPRFFGWDd3X3BPV1Z4LWpXTDBJQXN1bzJEWk5wQTU4UTdWMnVjX3Q?oc=5",
+      "fonte": "Juruá 24 horas",
+      "publicado_em": "2026-12-18T15:12:26-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     }
   ]
