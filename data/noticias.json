@@ -1,21 +1,54 @@
 {
-  "atualizado_em": "2026-12-19T08:04:22.868319-03:00",
+  "atualizado_em": "2026-12-19T08:24:56.420882-03:00",
   "estatisticas": {
-    "critico": 29,
-    "alto": 29,
+    "critico": 33,
+    "alto": 28,
     "medio": 5,
-    "baixo": 23
+    "baixo": 24
   },
   "itens": [
+    {
+      "titulo": "Batida entre carro e caminhão deixa uma pessoa ferida na BR-476, na RMC - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ1UzMi1zM09TdDBPcEJ4ZTkxdW5uZDQ2U0ZIREdvOTRuWDRjQ2xSSEYyWVlueG15UHdJNnd5VDcteElLd0R1UzltVkNSdFhLWUVjLXNlWEtpOV8wX3NTSzR1c2pGek5SVktfeHBvUEQ0VGhBZlNhRDRTMHRjOWtTTE9LdzFxeXZnOHdzZkRFWnZzblM5MEFhYUlRNA?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-19T08:17:37-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-476"
+      ]
+    },
+    {
+      "titulo": "Quatro pessoas, entre elas duas crianças, morrem em acidente na BR-376 - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1Nsc0xuWnJURl94bDB2Mm9XSUFtc0h4eG1PTmtrZmN5OVc2bGIxQUdjTlUtdkd6dGIta2k0cHFLenpKX0VseEpJY2tMWWRaZmFrZHcwZlJDTXFSbldOM2lEblBZRHd2eWdFR1ZVdmh0enBla0g5QXF1b0xKMm1mZ1RrUkd4NFNJYy1Sc3ZrVTEyNk54LW1YQU4zbmtRZXdHQkE?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2026-12-19T08:04:31-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "BR-381 - Trânsito intenso na próxima semana - Folha do Povo Itatiaiuçu",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSlZsWWcyeDBhdGZ1YXlmSW5jTHQzM1pRUVhWalFDR3VsWTRxNTAzajl5dDYwTEozVm1MUlkzOWU5RjdiQXAtTjdMdzVIUTRuRC0tWjE4ZFJ4RU04bmNaN0drMTVYT2VjdlJMYXQwZlFpWlhOcFZ5VFdPeU9QN0VBbWpsdw?oc=5",
       "fonte": "Folha do Povo Itatiaiuçu",
-      "publicado_em": "2026-12-19T07:58:43-03:00",
+      "publicado_em": "2026-12-19T07:57:54-03:00",
       "resumo": "Trânsito intenso na próxima semana",
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Cinco pessoas ficam feridas em acidentes na PR-151, em Castro e Carambeí - Diário dos Campos",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ0x3MnJaUHR1VnZJTjB2Sjl1VEpaS3lETFVsZGFKTHlDZjBJU0FHSXpyakQyVG4xb3NtUmQwQjByekxPOG05V290N2c2UjdWLXRLMzZxOVJtbVYxd0pPNmF1ZUEydzNOeUQwLURoM0ZYb1Z4TlZaODhVY2ZJRy1WNE1hbkJCTmRSSWVPVUdRS3JDNVNFQnR5dUI5NkFMdUEzdGZvbi1oTThBLUhv0gGyAUFVX3lxTFBsaHYxRGtWalYzY3NiejVlQjMwZmhnclE0RUJIMFF1ZURyUWhBQkhRZ2VBb21FWUYxMmE1YVI2d040d2RTcm5NcXRzQVI3bTM4UnhUZlVpanMwOEk1bXUzOGllek5iWU9IRHFOZ0g3Z2Q1c1VyYklPNm5OV0dWNkF5UVhaUFAxdnVDTEtGdnA3OWgzeWJ5YnBpODZGMFJXQ084cDhEWjlla216YlNKNEpEQUE?oc=5",
+      "fonte": "Diário dos Campos",
+      "publicado_em": "2026-12-19T07:45:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -119,6 +152,17 @@
       ]
     },
     {
+      "titulo": "Carreta perde os freios e provoca acidente com morte na BR-376 - D'Ponta News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa3ZDdmRMbUpnTkxFdGYzX3BEZkk2WW03b0NweGFZcnVFd1dSQXNMSms2YjNYNFVrc1IxdDA0U3VtcnBQSDkyQldnaDhiX2lTSWxtSHNNUzJvVWVMTFpWYndES1RhaUhkNzRDaG1FZElGYmlFZHFpS0tocmFQdDFyRGFoUDVqOVlRYUdnYVlkamVRblozTFEyVFBycVNXV2s?oc=5",
+      "fonte": "D'Ponta News",
+      "publicado_em": "2026-12-18T22:09:08-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Colisão entre carro e caminhão deixa quatro mortos na BR-376, em Ortigueira - D'Ponta News",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV3J6UEF2bHE2dnNaY1VSaVhnUWtqRmhKdjVRNkdSOXZodzNZeGdsVTFCcWdmRWRSbnd6enhDNjhOa1RZOFd3dDFmNGlReWFuUUJjc2taa0pTTnlJdlZiQ2Z0OHpFNGdJbmpLN1ZVdk1qcVdPMTg1bHprSmtreTZYZDB2M3ZiOTNvbzRXR3VUV055dnhmdmc?oc=5",
       "fonte": "D'Ponta News",
@@ -171,6 +215,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de sexta-feira, 18 de dezembro de 2026 - Lance Goias",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRnNQRHJEbVdWLU9GQWdsTUhpUWJVd3hGc2JIc2xTeTZDdXBtNWZmcU0zOUZnRC1lRFl3SEhXVkoxVVdnemk4UU1udnlmUVlzT0JSMldSbnRmQjlsS1NpMjk5MlJ1Rm1sd3pYM1JXajFHbGxFcFVPSVIxaUFHUDVuNWVrVlNyVEZTVHU5V1Jpa1dtRXRaSXRzZnVYSkdodUVsQ2ItZnVtNm9uYkNsSHpVQw?oc=5",
+      "fonte": "Lance Goias",
+      "publicado_em": "2026-12-18T20:41:39-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -571,6 +626,17 @@
       ]
     },
     {
+      "titulo": "🚨🔥 Um caminhão tombou e pegou fogo após colidir contra um painel eletrônico na Rodovia Presidente Dutra, na manhã desta sexta-feira (18/12), em Nova Iguaçu, na Baixada Fluminense, no Rio de Janeiro.\n\nO acidente ocorreu na altura de Comendador Soares e provocou a interdição total da rodovia. Com o impacto, o veículo tombou e foi tomado pelas chamas.\n\nSegundo o Corpo de Bombeiros, dois homens ficaram feridos: um em estado grave e outro sem gravidade. Equipes do quartel de Nova Iguaçu foram acionadas para combater o incêndio.\n\nAs circunstâncias da colisão não foram divulgadas.\n\n🤳 Reprodução/X - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSlJZZmpyeThEMk1IWmRZMURXUFF2SG1VcDVUem1fbjd0Z0lfRXVIVzFFeWFLZnlGYzRlcG9uRTJrWklqX2cxTUdQNDdmU3QtV29Ka0k0ZTZ4Y0U1Sk9jZm9Ddk9tZ24wYVNfMlZKNzVkdm9FdGtwSnd5ZjR4bVJ1a3dnVlFXTWQ1M2lZOEVwdlViQTAtMmdkR2pGWGFGdVd2ZEpyR21HeVZkNWkwamxMUDhqVUxZQS05VENaUWZ1SXJGall0WjlfVDJGTF8xa3ZxWjFzbXVIV3Rham1yZ3lkd3B6S05ldFd1TWlR?oc=5",
+      "fonte": "Facebook",
+      "publicado_em": "2026-12-18T12:44:31-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Pedágio da BR-116 vai ficar mais caro entre Curitiba e São Paulo - Bem Paraná",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTU51bWhWTlNoM1gzcHhNb2tjVUNBbXJwYy0zX1NkNEc2dnFfMFplOHVoSWUwS053eFJIeFdEMTRKMC04cFYyQlU0a0VGa3p1UVlvZno4TS12c0VRb1p5cmRabWJKZDNCMFR0Z0hFcjhLdVVFcEtHLW0tWlNiZl80elRwMlNxTGdienBiMmxUS05mcDhYSEHSAZsBQVVfeXFMTVBORnpiQXVXX1QtQXZPNDlQTEhvUDJsUWRZT283V0RaODJ1T1RBSFhUbTZmOEVYaDdHUnQ3SFZ3NG10dzlmU1N1U1BENW1JOUdITDZjeS10T2dhZGxYVHRzSV9fdzJQZnZhb3cxZFVCMXdHdnVLbXRRdnZlR0hzR2dWV3BTSVpTY1RrN3lqWHJpRFZvc3dzOERieXc?oc=5",
       "fonte": "Bem Paraná",
@@ -770,6 +836,17 @@
       ]
     },
     {
+      "titulo": "Jovem de 26 anos morre após grave acidente entre carro e ônibus na BR-369 - Portal 24 horas",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORS0teUhWc3N6MGtNaDBxT2hkMGkxWVFsNzdVcjZCR2Vpa3VPRkdYWHNBNFE4Y0psQkVDbEZLa19HeVd1YnJmMUVqTldDSk5aT3B3X2EwbXo1dVk3SmdTSE1BTWZYR3ZmN0FPMS1TeUE2ajRUT3kwc0txRU1tdFNYZjZ4UjV3WDd1NDdGOE8zaTdFdEwyaVE2cm4ycHNUR2o4Q0JmTEszYTBkSlJKLVh1RjRKclE0T3dxMW43bXNnR3pidFR1UDRnaWZWb1gyUlM5ZHA0YQ?oc=5",
+      "fonte": "Portal 24 horas",
+      "publicado_em": "2026-12-18T10:09:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "BR-376 tem três acidentes na mesma manhã e uma pessoa morre após as batidas entre o PR e SC - NSC Total",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkQydUZzLXZoYWNjWTUzck1qNTBYbGNmc1k3djdfYlNvb1RKRF8ySzZlZGYwLTg3ZHNtdkVjSDFRcnJjS0lRM0ROZEtVWTVhNFQ4RlFwZi0tTG9rWDdUMEc1ZFVfRVYzX0wxdmxNR2txX2I1Qmp1d0Q3NVJJLWxMVGhTOUZjUS03NEpOMkFyNFhsNk1qTUtFTGRLeW04TVY4SnZKSktUVkdVaGVLQnpucElhM29Xd3FsRzVRUzFQRzJPWFRPOGd3?oc=5",
       "fonte": "NSC Total",
@@ -870,7 +947,7 @@
     },
     {
       "titulo": "Colisão frontal entre duas caminhonetes deixa homem ferido na BR-369, em Cascavel - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaExhd3EwUDh1RGRRWWl5MzNteHBTNXlOWWFDckxPZEhKc3FjSm02ZERyY1paMWlDaU9BeFV3YVA3T1pSVFdUYXhLcGRMVmFUUzNEX2NkOFIzS0o2LWZEcm9VYzNMNGpTVHFwTGtoS1BVRkMwb1gwRm4zVmFodDM5c0hZalNmNFg2d0tRZDFEWDBhVUhMdDZQd1JCc0hsYWwwazVmcHJVTmt6VE1FOHZ4SmdERnVLZmtLZ2hSUVNDSkRlRGNqc0w1b1lBamw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU5Mc1NLUjg4aGlDNHpFTDI5QXYzTVBpT085bHNWV0xEakh2NHVPUllURHBZNEU2aFI5Z3NXR0ZjWHJoUzFhYzN1MWpmTFdNdF92blFOR3lzZkJRUS1SR1hnWE1vUTZKdE9JT3ExaFJjeHFGaW5oQ0lrU0N0NzdXUW1qTkFQLXR6RHlVUUdjTEJMb2FsU01RUkI0MkxUSTdtV2dSVk54bktrX0pTR2M1ZXNGanFyNVp4Ym44?oc=5",
       "fonte": "RRMAIS",
       "publicado_em": "2026-12-18T08:49:00-03:00",
       "resumo": "",
@@ -921,39 +998,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-116 acaba com engavetamento entre 4 caminhões, motorista fica preso às ferragens e precisa ser socorrido com manobra complexa em SC - ND Mais",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONkJfblFVbHRRQ0xRcEVNTnI3WnNVcU9EYmhNUlZQREg2bUVsbGVETzRUZjFkTDN5WlNWOEtGNlZfYkFmYkEycVhkbzhMdDBycE5jdUFCWWFmZXJ6cl9zbTBvR0Z5NFl0VWpLeHByZUNQNElINlZkamc2UmFrS19rbzVvc2p4bFlTRXdzRWQxSmUwRFU5QVY1TklLWmFYS1U5NHlfbExCdW5wMFR4b0ZSRnR6NHV5N3VDb2dDRmpzQTBSclhzbHBJbHBjYW43UnRldEo4MXdOVF94TTR1dFhCVUprSDhteTJPbUF6aTc4LW5BamIxRVBYa0lTTU15YURCU3N3TlJoNEE?oc=5",
-      "fonte": "ND Mais",
-      "publicado_em": "2026-12-18T08:25:56-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "DNIT declara situação de emergência após erosão em trecho da BR-116, na Bahia - G1",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3Y2VU14U1phazYzRTNleVpaX1I5Sy14M0UtSW92ZnlMR2I2YlhybVFXcF9rNmtDakxjZm5NVVdWMGVEZkNyLWluV0xZbDk5OExLdnl6YWlfdDFTSlhxam13Y3dZZ0N4WV9aYmdTOUo5SWdveXVPcUFXRXRLVk5aQ3M4bE9LNkxJNTFNXzA1cU9UWkNPYjYyLVBGNWM0bE0xLXBIbEtOS0pYemIyTjBLZUg1Q1FQNUh10gHHAUFVX3lxTFBFUTZJd2JkZ3NlVm5iM1UwYzJMTE9DYlpKTENXVV8xSjJvODRPaXUzTDRBV0NwaVZ6RXViNXJSNjZMUGZxLXZhNF9LbXIwSHJwVjd1OWliMlZRLTVzdGFBTGFmVnJFZjJzdGQ5NGN2dWZUajFWR2hGaXdRN0N2OGxBMGU4UnNDc0lQLUtOTkFDSmgwN21pTmF4Nkc0TWZtU1p0ZlJsMWEwVVZCZW1oQ2dxRklGNkdwa2NBOE9teWtLU1RSdFp5djg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-18T08:10:24-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Últimas notícias | Acidente interdita a BR-376, sentido Santa Catarina - Band News FM Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb0FxUUZKaUpocnJTdnJTSUJyd1ctQkxRZ0VLTWV6cHlwaTlxSzlwaFJQWW9HZU1WVnJPZ0FuemtZX0JoQnUzS1pvOUd2SXExYkpJZTBsZlNBZmdBem5GQXZBYXBVT1RyS0puNC1XQmM4RC1laV9MVDl4a3VxaUYtMEhCZnNCYkl2WGc?oc=5",
-      "fonte": "Band News FM Curitiba",
-      "publicado_em": "2026-12-18T08:05:27-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
