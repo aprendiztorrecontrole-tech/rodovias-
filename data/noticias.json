@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-19T16:14:26.876405-03:00",
+  "atualizado_em": "2026-12-19T16:18:26.065426-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 26,
+    "critico": 24,
+    "alto": 25,
     "medio": 6,
     "baixo": 24
   },
@@ -102,6 +102,17 @@
       "publicado_em": "2026-12-19T14:22:36-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente envolvendo carros e carreta mata uma criança, duas mulheres e um homem na BR-116 - Hoje em Dia",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdS1RRjVUcnF1UjM4Q0k0RWR6dnhBZHhrbko1UUlfQkxNQlE0ck5JYzFaSENSSHdxdmtPRmxrM1pLa0NoWnQxMnlSVkZaOVJrRTNnUW5ONXFhWXJ2YXA1LWVjZ3JwbzlRV0s0anhyZW0xOFYwT1dOdTJZNVpHd1RJampMNzNqeXZ1X25TU1ZaRElqWlpLR3FoQ0FTY21mTXNjb0RXZ0ttR1prcEhLQ0tBa2dEYjJKX1dESy0wT3R0SWl3Vlhid3pQeWgyM3JJZw?oc=5",
+      "fonte": "Hoje em Dia",
+      "publicado_em": "2026-12-19T14:12:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -328,7 +339,7 @@
     },
     {
       "titulo": "Carreta fica atravessada e interdita a BR-277 em Cantagalo - Catve",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXpqdHZ1SW9sNmZQeEpJT2xVbXNWQ05tQ3p6VVMzYkwtcEgweTVMTkdVNlhUQ1ZydXpMNEdSYjV0cGNzNFNXaUo2cGZ1VGp5NTVreXMtSDRyd1NjMEt2cXc1cWgwNmRpOUFuWXRQMm5JSGFULUdJSDdkbHMtUlNoY0hNNTFfMGVoWTI1SDdTWUZialVQUHd6Sw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkcFR2RHk3VlRZemZudEQzYzdiSk16eUw1YVJKSXR5ZHZXWTVIMzZNTW5hTFNWLWE4WjFsV2ZfZEtaY2xaZV95MTJyQQ?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-19T10:12:01-03:00",
       "resumo": "",
@@ -435,6 +446,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Passageiro morre após carreta perder os freios e atingir veículo na BR-376, no Paraná - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGlSeHd5eUtlZVZkdGlWc0h3ZFA1M1V5MWM2M2tLeHE3eGFOalZHWHNzYlVTU0VXendkUnNKc3NjMDJ4d0gzWFFKaFdzZm9ucFJBSzlrd0hsbkN0Y3ktZ19Oc1dXNl9MMDNINHFHZl96SUxaRDdYZXZSd3h0QzVGZnFSRXNTLWYtTF9iY2p0MmFCOHMwRDM2dmRWMnp1WXlHOTc2RHAtb1N6X3RXTWc?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-19T08:09:22-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -614,6 +636,17 @@
       ]
     },
     {
+      "titulo": "Tombamento de carreta deixa duas pessoas feridas e provoca 14 km de congestionamento na Bandeirantes - RCA1",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT3JUYTFiZ0RRdWs2YTNabFNaWUc0Zkc0RnpzQlc0TzY4VjBKVkQxZGRQcEZSVXNGWEVuWmUtUEgyUVVldmJncGxZWFgwT2pCNkd5dll2Z0FwNWNUbmoyWTlyTWI2TElMVDJfMWJfV2daUm0xYnRGZG5JVGdhTV8yT1luclBDRjYxaUlCMkFZQlNyanBZVFQ2d0VEdjR2aWg5WEpCT2M3OFlPQUQyV1U3WW10QWhZX1NtT0hNMU930gG-AUFVX3lxTE1PclRhMWJnRFF1azZhM1psU1pZRzRmRzRGenNCVzRPNjhWMEpWRDFkZFBwRlJVc0ZYRW5aZS1QSDJRVWV2YmdwbFlYWDBPakI2R3l2WXZnQXA1Y1RuajJZOXJNYjZMSUxUMl8xYl9XZ1pSbTFidEZkbklUZ2FNXzJPWW5yUENGNjFpSUIyQVlCU3JqcFlUVDZ3RUR2NHZpaDlYSkJPYzc4WU9BRDJXVTdZbXRBaFlfU21PSE0xT3c?oc=5",
+      "fonte": "RCA1",
+      "publicado_em": "2026-12-18T21:55:01-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
       "titulo": "Acidente é registrado na PR-151 entre Carambeí e Ponta Grossa, perto do Posto Menegatti - P1 News",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN0p4eEZGcDRSc2tIeUVVR3E4RXBWcDFqaERMNFNvNWZNUDQ5YjJEUDkyWWxsVUM5ZnlGYXV1OTA4OHdDdGxtTzI1VjVodEdDNEJ3em5NaFJ1RGhyRVRIb3ZRNVo3NVpWUXE4YmR4c05QQ1N3YlJuVV9KSkt6d0pUUktFRlQ4Sy1yQWhNRGx6NUszOEJsaUR2OUc0UFdFM00yQ2JSUzhHb1NTdHFlUFV4OGlkX0hESnJkWmc?oc=5",
       "fonte": "P1 News",
@@ -757,17 +790,6 @@
       ]
     },
     {
-      "titulo": "Diário | Homem passa mal e sofre acidente na Via Dutra, em Taubaté - T7news",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeV9JdFE1T0NsbWJzYWRFRW5mbi1VTkxsTzhQa2JnanJ4Wkp3QTRaaVdiOHlKOUMtTGtnbTdOX3ZUZ2RweVBwY05nVHpraHA3UlZmRkg4NWlUdUpWS0gydTY2UXJYdEhsbG85NFBBWldyMDdYcWtzWHJUanVsRjhHaDlQMUNRRzlpV2tWUkxjcw?oc=5",
-      "fonte": "T7news",
-      "publicado_em": "2026-12-18T18:44:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Atualização PRF: acidente com seis veículos deixa motorista gravemente ferido na BR-101 - Rádio Araguaia",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNHU2RTYxZ3hnOGZwRF8yYU5wb1haY0JvQ3AtbHFyTktsTjJsdjgwT01MeUxscjZCZkRsenNQU3RXd3JzcHh1SDQ1bm1jVUtLdEdWRkdmWVB2YmJBU3lhcEtvYWt2NnpydHpjVmxlSW5GX1NkT1B0MUx6TkRYcm04Qks0VTBGMHd3VnBuMmYzd0E0dW1xdjBacDNWNU5BeE84OWtTRzNVU19qcnZoc29MdmZwbGtvNE9JeXc?oc=5",
       "fonte": "Rádio Araguaia",
@@ -824,17 +846,6 @@
       ]
     },
     {
-      "titulo": "Motociclista fica ferido em acidente com caminhão na BR-116, em Caxias do Sul - Rádio Solaris",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1dMdXp5aGVxU3VvM3hHWnU4UVB1a19fQzhveWxHaHpReVM3ZTVSSmRhdWdVU1F5elpMaUFSRnVYZU1yVlRnSVR4aXpPQWxkN0FtNXl4T0I5Ym50aFBsdmVtd3BGaGc4ZXNyWVNFdGZqWHJ1dWFEOVN0Nzk5LUlxdFhXOUotR092WnNhQ2tFUXFVVkFHY1VpMFpyZ1lkc1htWFMyQldvVm0?oc=5",
-      "fonte": "Rádio Solaris",
-      "publicado_em": "2026-12-18T17:04:16-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Trecho triplicado e iluminado da BR-277 entra em operação para temporada de verão no Paraná - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbDU2Mk00aUY4ZFlrOHo4d0RoMlBwNkoyTmVQU3BpVnkyMGIxcll6TjBGZjhZcFpQeDkxZXJTMEVvYjc5cl9VUmEzNV9uTC1qTnNLVEpLbnUyV0dTUlFyQlNUZlBjTUppdVJkckR4RGJHbm04MG96YUxaNElUVmIwQUM1Zk5xbmhzMGdSVkJROXJsXzFVbGpiNC1WVnA1WndUa1hkQ3dmQ1pDVERjUl9XNW5ueVhiN3FrQy1ydm00MV9HTWhGX0Zz?oc=5",
       "fonte": "CBN Curitiba",
@@ -865,17 +876,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "BR-116 será interditada para passagem de carga excedente em São José dos Pinhais; saiba quando - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRTZSUmdUa0dKdHVHMXNKMUZ2bzlqcVp3SV92S2R2ZUFRem1RdzRWUEdGbnBPUzFTWHl1ZWdwUmwyQ2RBSWQtNUZsb0lZSWpibUpIbWhvcjE1Xzh5M0xnc1doVmNVS3VQMWhYQlhkNFVmRUVoVzRjZ0NZRGxCOHJIU1ZEbW8xYUcyaVp4b01HRllyZ9IBlwFBVV95cUxOYXFBa1lsQ2hsbTd6cUUwN2NHMHlkZDB4Yk1TM3ByQjlDclJGeG05SjdjcHNNSHprVy00amJLdzl1OFRfZ3drR0wxSDh3aUlFdElWWEVNMDdSUTZmclNFRVhrVUM4c3k3T3F5LW05T2hnSGxGSVBwaFowUUR6cTgzQ2dXYWNKakFRVjFpMkJoMjlURXFxMF9V?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-18T16:18:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
