@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T03:07:04.702210-03:00",
+  "atualizado_em": "2026-12-19T03:09:45.009553-03:00",
   "estatisticas": {
-    "critico": 32,
-    "alto": 26,
+    "critico": 31,
+    "alto": 27,
     "medio": 5,
-    "baixo": 26
+    "baixo": 25
   },
   "itens": [
     {
@@ -263,7 +263,7 @@
     },
     {
       "titulo": "Homens fogem e abandonam duas jovens feridas após capotamento na BR-369 em Londrina - Portal Nova Santa Rosa",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTDVMY0g3UjgtTW1fWjhLXzlKY2lNR3hfa2xVM2VoVzRBNGFBM1BVcUVsdzhDNFFSaXhrQVQ5ODJ1MU45cWhpWTN1SlE0Y2xQb0lJTGJERzFZcTFMc0lvbktadElSeU5wOVN0bElDRGNiZnFweGFrX2JwLWRHaUFEcmRndjZXS0NLUnpFR0F3MEV1amZMTmVhclNQQkx1Y0wyZ3B3Q1k0SnVzTDNtRElUWHM1ZV90SDlyRXNLMDJmcXU1a1Ju?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUUJMTVpLMnNmZEVYU1pXamdfVWc3UWRuZk8xZ2sxRDhPTDJURmZ3d2ZBVWdnZ2I1TkY0QmZyNTdPME5MZWlPWjZITW9HVG0tR1F3M0VVcGQxTjZ1SkRpUzdiU0g3bWl2MXZucllZQjRTdDFWb3dqRGVZVVNMeTlUSEtiUzdxMnFOSHc1QWFldTNNOV9wcllaQ3duU2xWTGlzX1E5TmNxY0ViRUVCbklJSXhjdnUwcnN3eFk0T05SOWo2MXNWNGl3NzBR?oc=5",
       "fonte": "Portal Nova Santa Rosa",
       "publicado_em": "2026-12-18T16:40:00-03:00",
       "resumo": "",
@@ -292,6 +292,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "BR-116 será interditada para passagem de carga excedente em São José dos Pinhais; saiba quando - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRTZSUmdUa0dKdHVHMXNKMUZ2bzlqcVp3SV92S2R2ZUFRem1RdzRWUEdGbnBPUzFTWHl1ZWdwUmwyQ2RBSWQtNUZsb0lZSWpibUpIbWhvcjE1Xzh5M0xnc1doVmNVS3VQMWhYQlhkNFVmRUVoVzRjZ0NZRGxCOHJIU1ZEbW8xYUcyaVp4b01HRllyZ9IBlwFBVV95cUxOYXFBa1lsQ2hsbTd6cUUwN2NHMHlkZDB4Yk1TM3ByQjlDclJGeG05SjdjcHNNSHprVy00amJLdzl1OFRfZ3drR0wxSDh3aUlFdElWWEVNMDdSUTZmclNFRVhrVUM4c3k3T3F5LW05T2hnSGxGSVBwaFowUUR6cTgzQ2dXYWNKakFRVjFpMkJoMjlURXFxMF9V?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-18T16:18:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -367,6 +378,17 @@
       "publicado_em": "2026-12-18T14:34:12-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaldubXhBMHh3SzJweXFSOFhDc3JDTEVYZV83MGc0ZzFhb1J0M2xPNVNsQlJLdkh1dmFhRjlnTHZYS01FYUJCcXNpU184VURTY21WZTcyOE1sc28tVG0xYlllcFhrUVpfRnVER2hBX0dIbjVWT2JFWHNFMUkxdkcxZWxHRFBWUzhCN3IxcllHWGcyaVd3ZXRsZGFjaEUwVXJOVTFHWENESmVVbS1pTF8zZFRrX0FBTFAxaHQ0Yncwdjc?oc=5",
+      "fonte": "O Diário de Teresópolis",
+      "publicado_em": "2026-12-18T14:27:51-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -615,17 +637,6 @@
       ]
     },
     {
-      "titulo": "Veículo oficial da Câmara de São José de Piranhas-PB sofre acidente na BR-116, em Milagres-CE - Agência Caririceara.com",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVnBjMDZLWExDQTZoMUcxUzgtWXFWYXJEbUhMV2oybVpETThHenl2aFV3TFpDZ083eU13V2FFQ1k1dlNoLU1EWF9DUDlTcHJpQnVLOUJqRlRTMjR4eUMwWEVXNHJFWHNPbkpZUGtWYXN2N3dyV2tpM3lBLWl6c3dkSTZxUzRqVmNKclFqUDFPQUdEdi1UMmdfN0ViYlByc01veGEwZFNWTmQ3dUwtRGV1TEQyR3UzOTJGMlY1M2V0Q04yQVFuLUN3?oc=5",
-      "fonte": "Agência Caririceara.com",
-      "publicado_em": "2026-12-18T10:53:45-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "VÍDEO: Três graves acidentes envolvendo caminhões ‘travam’ a BR-376 e deixam um morto, um ferido e um preso às ferragens no PR - ND Mais",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Jc0VfZGVrOWFLTWNaU0w0cGJpcG91ZFdGMFRocXNyM0UzWS11RFBGRnFLaEt6eHkxT2lULUtkUXVhZ1dpR0NVTWxXN0Z3NGczNFBJc0xsbURNb2tqNzRaOUNVbGNQaHJCVFdvYndUbUZtM1F4VWRNZw?oc=5",
       "fonte": "ND Mais",
@@ -835,23 +846,23 @@
       ]
     },
     {
-      "titulo": "Motorista morre após colidir contra árvore na BR-116, em São Marcos - Rádio Caxias",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZldfd1UxdFV6VFR4SzVWbWNhbW9nUVo2Wjc4SU9oMEc0VnVTUDhZWVg4U1JtWXV5N2FkUkxqRGJKNEVhOVdXX0xEakNpSE42Q1RGM2pkM3RLVm5teDZFQ2RVVklzSWRDN3E1Y1pjY1p5SDJHbG9ObVF1d185MlV6SlVKeVZRc1ZWdDUtOFYwUHk3WEx4QklnQ1FSZF9jb3M?oc=5",
-      "fonte": "Rádio Caxias",
-      "publicado_em": "2026-12-18T08:31:49-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-116 acaba com engavetamento entre 4 caminhões, motorista fica preso às ferragens e precisa ser socorrido com manobra complexa em SC - ND Mais",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONkJfblFVbHRRQ0xRcEVNTnI3WnNVcU9EYmhNUlZQREg2bUVsbGVETzRUZjFkTDN5WlNWOEtGNlZfYkFmYkEycVhkbzhMdDBycE5jdUFCWWFmZXJ6cl9zbTBvR0Z5NFl0VWpLeHByZUNQNElINlZkamc2UmFrS19rbzVvc2p4bFlTRXdzRWQxSmUwRFU5QVY1TklLWmFYS1U5NHlfbExCdW5wMFR4b0ZSRnR6NHV5N3VDb2dDRmpzQTBSclhzbHBJbHBjYW43UnRldEo4MXdOVF94TTR1dFhCVUprSDhteTJPbUF6aTc4LW5BamIxRVBYa0lTTU15YURCU3N3TlJoNEE?oc=5",
       "fonte": "ND Mais",
       "publicado_em": "2026-12-18T08:25:56-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "DNIT declara situação de emergência após erosão em trecho da BR-116, na Bahia - G1",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3Y2VU14U1phazYzRTNleVpaX1I5Sy14M0UtSW92ZnlMR2I2YlhybVFXcF9rNmtDakxjZm5NVVdWMGVEZkNyLWluV0xZbDk5OExLdnl6YWlfdDFTSlhxam13Y3dZZ0N4WV9aYmdTOUo5SWdveXVPcUFXRXRLVk5aQ3M4bE9LNkxJNTFNXzA1cU9UWkNPYjYyLVBGNWM0bE0xLXBIbEtOS0pYemIyTjBLZUg1Q1FQNUh10gHHAUFVX3lxTFBFUTZJd2JkZ3NlVm5iM1UwYzJMTE9DYlpKTENXVV8xSjJvODRPaXUzTDRBV0NwaVZ6RXViNXJSNjZMUGZxLXZhNF9LbXIwSHJwVjd1OWliMlZRLTVzdGFBTGFmVnJFZjJzdGQ5NGN2dWZUajFWR2hGaXdRN0N2OGxBMGU4UnNDc0lQLUtOTkFDSmgwN21pTmF4Nkc0TWZtU1p0ZlJsMWEwVVZCZW1oQ2dxRklGNkdwa2NBOE9teWtLU1RSdFp5djg?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-18T08:10:24-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-116"
       ]
@@ -865,17 +876,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Motorista fica preso na cabine após engavetamento de quatro caminhões na BR-116 - CLICSC",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT251OGt1QlJqazhiZ09ua2VMMmJrWTNLX1VmWWs3ckxibGJRcmgtNWp3a2FnZVdzZmJfVnNqZkZxOXZmUkxmS0VmZDdrZVFGeHFJUDhUYTZpcThFb2VhenlVVTEzV0c3WURhRURyS0RtWUNCQUM1QVU2MWpDb2NvT20yanZCUkdJN2o4RWZidzVrdnM?oc=5",
-      "fonte": "CLICSC",
-      "publicado_em": "2026-12-18T07:23:20-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -942,17 +942,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Ultrapassagem em local proibido provoca batida frontal entre Fiorino e Hilux na BR-369 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HVkRwWUtMNnQ0LWRaVXV0RFhIRXBWRTZBaC1JakZiT0FHX0RkdFdGUTgxZFJoU1hsMnUxOFI1aTFfVnZhZXY1cnJfcw?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-18T05:58:22-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
       ]
     },
     {

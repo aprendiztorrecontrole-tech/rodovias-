@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T03:07:41.072754-03:00",
+  "atualizado_em": "2026-12-19T03:10:21.655903-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -17,6 +17,24 @@
       "prob_chuva": 98,
       "chuva_prevista_mm": 4.9,
       "vento_max": 22.9,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Curitiba",
+      "uf": "PR",
+      "temp": 18.9,
+      "sensacao": 20.2,
+      "umidade": 96,
+      "chuva_mm": 0.0,
+      "vento_kmh": 11.7,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 25.0,
+      "min": 18.6,
+      "prob_chuva": 94,
+      "chuva_prevista_mm": 4.0,
+      "vento_max": 20.9,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
@@ -378,24 +396,6 @@
       "chuva_prevista_mm": 3.6,
       "vento_max": 14.1,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Betim",
-      "uf": "MG",
-      "temp": 19.3,
-      "sensacao": 22.0,
-      "umidade": 96,
-      "chuva_mm": 0.0,
-      "vento_kmh": 3.6,
-      "codigo": 1,
-      "condicao": "Predominantemente limpo",
-      "icone": "🌤️",
-      "max": 31.1,
-      "min": 19.0,
-      "prob_chuva": 67,
-      "chuva_prevista_mm": 5.1,
-      "vento_max": 7.7,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     }
   ]
 }
