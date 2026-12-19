@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T09:12:38.220510-03:00",
+  "atualizado_em": "2026-12-19T09:13:11.005322-03:00",
   "estatisticas": {
     "critico": 31,
     "alto": 30,
     "medio": 5,
-    "baixo": 21
+    "baixo": 22
   },
   "itens": [
     {
@@ -104,17 +104,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Duas crianças e dois adultos morrem em colisão na BR-376 em Ortigueira; trecho registra acidentes recorrentes - Rádio Paiquerê FM 98.9",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcmxKQkhnWWJGako2c0M1dXRlYjh1X0tIMVBsY1JWajhSMEg5MWJOYVM5eVRiSGx3amp2ajBVNlFySk5jbkxnZDRGMGplUk9saVYtYjViSTJId0JOaEIzT0dtdk9ZeXc2SjhZcVM1eTRDem41b3lrLU4wT2VRdkhjaUVVZEtXUnZLUEpYM2V0X3lEQktkSFRtemZ3dklFbmZVVlNQX01nb1VZc09iUTZsdVA2RjVmUF9uSllLT1lUSUZmT1JSRVc4V05JSmxZLUVJ?oc=5",
-      "fonte": "Rádio Paiquerê FM 98.9",
-      "publicado_em": "2026-12-19T06:24:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -965,6 +954,28 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Sequência de acidentes na BR-376: um motorista morre em Guaratuba e dois ficam gravemente feridos em Tijucas do Sul nesta sexta (18) - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFIwZ01mTkN3ZGZTYXRKMWlKZUZRS3JjY2Z3aWl3ZXJFYTNQRXZuSXNNa1ZaY3doWGEyLTZoaUplc3VCOThiSUlsWFFncFhtRkJDZUtMQVRvdDRRNGZYMHU2eDFGR3ZfTjBzTkNpMFAyN0NOZjFtazRjRnpFQ25rS1BNS3pxdXNzeGc?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-18T09:30:38-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "DOIS ADOLESCENTES FICAM FERIDOS APÓS MOTO BATER NA TRASEIRA DE CAMINHÃO NA BR-381, EM TIMÓTEO - MaisVip",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa3g2c09kTjZZejMyZFgxdURMYXhmSmtkb3ZXS0lqOTNQSFJhdkZLaUczZHNkZmktVEtYd1k1b2RGeEc4blZGYTZXamFPSmFTR3lVMzJicEx2d0otdXJHSkxJdFR2cnFVZ3YyT2I3cHptb2R4a1FZSTRGZnZNX1FKTkR5eXlVNzVUSVZTcUJ6a2tTOUQ0ZzRuMXlxNUxUVjdGUTFkUGVra1BiQ0dwRUY3R2dDNjNJN3Q2bW5scDVhWm54QWR3NnF5WVJlcG81UQ?oc=5",
+      "fonte": "MaisVip",
+      "publicado_em": "2026-12-18T09:29:41-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     }
   ]
