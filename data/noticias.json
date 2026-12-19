@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-19T03:09:45.009553-03:00",
+  "atualizado_em": "2026-12-19T03:15:17.741159-03:00",
   "estatisticas": {
-    "critico": 31,
-    "alto": 27,
+    "critico": 30,
+    "alto": 28,
     "medio": 5,
     "baixo": 25
   },
@@ -60,17 +60,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carreta perde os freios e provoca acidente com morte na BR-376 - D'Ponta News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa3ZDdmRMbUpnTkxFdGYzX3BEZkk2WW03b0NweGFZcnVFd1dSQXNMSms2YjNYNFVrc1IxdDA0U3VtcnBQSDkyQldnaDhiX2lTSWxtSHNNUzJvVWVMTFpWYndES1RhaUhkNzRDaG1FZElGYmlFZHFpS0tocmFQdDFyRGFoUDVqOVlRYUdnYVlkamVRblozTFEyVFBycVNXV2s?oc=5",
-      "fonte": "D'Ponta News",
-      "publicado_em": "2026-12-18T22:09:08-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -203,6 +192,17 @@
       "severidade": "baixo",
       "eixos": [
         "PR-423"
+      ]
+    },
+    {
+      "titulo": "Diário | Homem passa mal e sofre acidente na Via Dutra, em Taubaté - T7news",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeV9JdFE1T0NsbWJzYWRFRW5mbi1VTkxsTzhQa2JnanJ4Wkp3QTRaaVdiOHlKOUMtTGtnbTdOX3ZUZ2RweVBwY05nVHpraHA3UlZmRkg4NWlUdUpWS0gydTY2UXJYdEhsbG85NFBBWldyMDdYcWtzWHJUanVsRjhHaDlQMUNRRzlpV2tWUkxjcw?oc=5",
+      "fonte": "T7news",
+      "publicado_em": "2026-12-18T18:44:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
