@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-19T12:17:06.814967-03:00",
+  "atualizado_em": "2026-12-19T12:27:32.585309-03:00",
   "estatisticas": {
-    "critico": 25,
-    "alto": 29,
-    "medio": 5,
+    "critico": 24,
+    "alto": 28,
+    "medio": 6,
     "baixo": 23
   },
   "itens": [
@@ -107,6 +107,19 @@
       ]
     },
     {
+      "titulo": "Sinistros na BR-116/RJ, BR-376/476/PR, BR-343/PI e SE-325 deixam 9 mortos em 48 horas - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVdSdVhjMmtUWUZJTWZWYzV1R19OY0JBTnJSdllzc214RFV6SlRzN2lQVHF2Z0tmejhCcmtlRjlDRDV4SUZMVVZicmNGREFLYUE1WEhTVEV2NjdManFMbUJVdi12LW5XWjZiMkU3a1Y5S3FGdUk1UlB4Ni1SOGlEbW44eUY1VDRNaTFyR05fMFlacVVkQ21jTGc4eHZZM2lGcTFGU0c5ZHIxT1pZ?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-19T10:28:23-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116",
+        "BR-376",
+        "BR-343"
+      ]
+    },
+    {
       "titulo": "MOTOCICLISTA DE 19 ANOS FICA FERIDO APÓS COLIDIR CONTRA TRASEIRA DE CARRETA NA PR-151 - Blog do Chaguinhas",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTnZRVWZjaWhoRWEwT2dMdTNfRXl4S2hkVTU3VlFCbEt2dy00MlJ4cG1qeUs1ajVicU1LbC1HUzUzbzA1TVNuRG02Q0xRbVhTLUZsUmkzVk1NUTNWNU1CTDVmc0lRdG5rS2hLREgycGx5bEQwbHdUSVFyZHpPV0JlWWljYWM2U1U3UnU4?oc=5",
       "fonte": "Blog do Chaguinhas",
@@ -115,6 +128,17 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "PRF flagra ciclista pegando \"rabeira\" em carreta na BR-153 - Região Noroeste",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMjBzaC13SHM1VzBvM0NxR1VHakgyd3V4ZWY2ZGNnbVZmdVZKOGNTa0VycjRRbi1aeVJhN1YyOEhEd2Q0cFh5SUpTREZQM1dGU1VZZF9VYWtXUURsTEZ6dnpXUm5DamFBdkFQazVqXzJEeEM2d1ZfNlNTQnpkbWdldkxxTWVMR3owd3JGbA?oc=5",
+      "fonte": "Região Noroeste",
+      "publicado_em": "2026-12-19T10:16:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -137,17 +161,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Carro bate na traseira de caminhão e fica preso embaixo do veículo na BR-476; motorista é levado ao hospital - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR01CdmJyTUJWT0JzMlFTcXdMbGVqRUpBSk4xSUJPRUxVTmYxSlZRU3RuM3p6dlJZcnRKTXFqU0hTQko4amFBT2ZJdUJQb3MtVjlDRldzVXM5d0RES1BTVGZ1NDRKdzlqT3hLamd0QlpWb3ZPT1NfUVZzaG5fTTlORTR2U0RGRnZjQThkNnhTbG9ZT3ZYQlIyVEoyOENPUmExSUIyNmc4OVFBTGZ0M0MwNTZpRHlQX0ZKV1FWT0pZbnY5YWtmRlHSAcsBQVVfeXFMTVlwZ3RNT1NxeTBRSWptV1pLdEl4ekY1NF96czBUTm1HX09MRGFYdWppSWc0UHNmbVhiUFlBUjhlMUZkSHZJQ2ZNME1mS3VSS0NpMjVTZXFqUmkza3Ntb2w1SGdZVlhLUTZpd3A3VF9ieXZ0ZUU4YkhLVURUanZjRXA1MkFqeGlVLVc1ZzNndVUxa3AwQ29ITXd1ay01STlQVUwyNGxOUnZ4aXhYQnAzTDJkaTU2V1NsUzJRNUoxSjJsb2lLbllzbGdraGc?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-19T09:52:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-476"
       ]
     },
     {
@@ -247,17 +260,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Passageiro morre após carreta perder os freios e atingir veículo na BR-376, no Paraná - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGlSeHd5eUtlZVZkdGlWc0h3ZFA1M1V5MWM2M2tLeHE3eGFOalZHWHNzYlVTU0VXendkUnNKc3NjMDJ4d0gzWFFKaFdzZm9ucFJBSzlrd0hsbkN0Y3ktZ19Oc1dXNl9MMDNINHFHZl96SUxaRDdYZXZSd3h0QzVGZnFSRXNTLWYtTF9iY2p0MmFCOHMwRDM2dmRWMnp1WXlHOTc2RHAtb1N6X3RXTWc?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-19T08:09:22-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -374,7 +376,7 @@
     },
     {
       "titulo": "Acidente entre carro e caminhão bloqueia faixa da BR-476 na Lapa - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Od1JOeFNlT2N0UmY1VG9iLVpCd0Z2ei1Qa2xZQWRoWE1KN0YxZ1lWTWNMdG1JTEJYNE1KY2ZTZzV5RURPa1VCRnoyTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc2xvYzFCWlpkcVN2QndKQnpOR0dtcDM3blNzb2pibU1zellhbm1ZNFpDdDhMM0J6Y3B2dHJNZXJEV1Fkd1BqaHVrVkZrZ2xacmRmRElaVXV1WlhEQUZuQzJLZk9qVmJoeEZsbTBSVURTTUpGSHR0SUZfZXIyazNua3duQ2V6RWJpaVRjam9VVktYMjIwQzEzbERnaGtvMGl0?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-19T04:45:38-03:00",
       "resumo": "",
@@ -748,6 +750,17 @@
       ]
     },
     {
+      "titulo": "Acidente entre caminhões deixa um morto e um ferido na Dutra (RJ) - Juruá 24 horas",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSkRpVXBVLU5BdjYyRFN0SVdRME44S0VTcUJRU1lQWHBMWjJnZjRza0ZOWHk5QW50RXJQNG5DZHJ4QmJqUUR5SWEtMG9xR2ZXTVNmcDhOV0hmRDBaSl8yVjdjaVR3VU5DVXhnckotdU80blNGeUhPRFFGWDd3X3BPV1Z4LWpXTDBJQXN1bzJEWk5wQTU4UTdWMnVjX3Q?oc=5",
+      "fonte": "Juruá 24 horas",
+      "publicado_em": "2026-12-18T15:12:26-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Vídeo mostra momento de acidente que matou casal carbonizado na BR-277, em Curitiba - Banda B",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZGh0ak5BN3g1UjRDc1U5ZG5ZRmRCMUVteWNVN3BmdFRWUURxSmt3eTlySjl4TTJSdWE2bzJidW9pOU5ObzVKcEdrZjN1Ul9sOV9TMDc2ajBhdXFaQUhZWTRnY2VBcDVvY20tS0dmY09sRC1JWDVsTTJLTHRqZ0RWRnloZWdxLW9EM0kwaGpmOEt5aDFsTzFqRGdSd2HSAaIBQVVfeXFMUEh2WWQ5VUFMeEVSdVJlZTZRQnk4TkF0aXdwemFvZDllNmdlSW5UWGFFQkNkOG5uMmNUVHh5dUFGVDFjWXhGNlIwQVVHOVJsaFRnajBXRWdnQnByemJvOU1CMmUzR0thelBUQ2RqVGJxS2tuak9HZnJGNG5vVkpoVkxnQ01Dc2J1ajlVckU0ZmpFaGRuaWg4dTFhaXJWN1RZXzNn?oc=5",
       "fonte": "Banda B",
@@ -869,6 +882,17 @@
       ]
     },
     {
+      "titulo": "Carga excedente na BR-116 pode deixar trânsito lento na Grande Curitiba - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aUmR1dGQ4aXBEcGVBajNZTVVVdGJjd0pXc3VVaW1JbnU2SEk2YnBRSFhyUlZ0U0lFSTJEN3FkU01nUDg1Sk9sdVF2bUFyZzRVRXNkczAyb0txU0p2a0cxSUVtb3RvUkVxbkw4Wi05ZkVnYmRFSzkw0gF8QVVfeXFMTUhJN2RJc1YtR0JsU3N5TmtPUURwY2ZybXhRMkRUNTBvUWNiMWRvTmRTcC1QUHJpQlZ6NVRHVlgyMlFQMlhVVF9DUVgwTjhKZ0U1SjludzRCMTRPZ1hpUjhBRDI2VHA0MS0zMXk5TzU5ZkRoUGpFQ18zZkJ5Mg?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado_em": "2026-12-18T14:02:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Engavetamento com cinco veículos deixa ferido grave na BR-101 - Guararema News",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMXlQVDk3eVVOYTJlelV3NkNuaEx5d2phNDhnR2c1QTdaZVFNajR1MnlSbnRjZ2JZWUJ1bUo1aXJPQWZiSk9PaUlKMlJNOFFDQzlIQ2pGQklQa0YtZklFTVZnVVBLZVJpVnQ3WkxJa0lkVFEtbHVSWVl5b2hpRi03ZGwzNVJ1TDVzcUhWQVpSelBpZmhWckJwZ3M3Zml0TU1jMHc?oc=5",
       "fonte": "Guararema News",
@@ -877,39 +901,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Acidente entre caminhões deixa um morto e um ferido na Dutra (RJ) - CNN Brasil",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmtOc1V6d001UXZydjZkOEM2QnBYU3pmMkRHNjlHLVdITmFDNm1iOVVSUUxVWFI5WTkzdHFCNm5pTjNGV0lfbTBZZXRMSGtIRWM5VE9PWjF1bVFXcHdPVVVZX0EwSkhUZXh6bm5lTTVLd0FyaDljbWQ2SmJ5cmNHXzVmb1RVRGlEZnljR2RoWjN4UEN3bG1MRmF6M0VkbklzYmpzbWpxd19iWGRlV0hKbXZFUQ?oc=5",
-      "fonte": "CNN Brasil",
-      "publicado_em": "2026-12-18T13:47:36-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "VÍDEO: Helicóptero Águia da PM pousa na Fernão Dias para socorrer vítima de acidente grave - G1",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR25XNTliSHgzYm1pbm9Hbzk1bG0xN3ZnQ0RNZTJlRnBSQ0czeUU4VVRWaUtzTEo4OXZoYXV6N0ZyekVUVVZwRFAwbmRscUZZVnVvWTBKNDE2YVRLdklBdFdwWDhfUmlwcEh0dmthNW1yV2VTYmhWLUxYSmlka2JqYThQMUM5TGJteU45SlQwa0FSYXNOTFBwT29CZGZUS1piN3Zqcm45RExsaFhFWjYwbVFHd1NfZEtaMXdHdXRXR3NXc3Z5SEFKb01YOXB0TEFVXzJib0VDaW0zdHhqVkFVLXkycTZCVGJDcDR0MzVn0gH8AUFVX3lxTE9tdTd2MXJmQ25yNVRvdkN5X0xYdDN0V1lYU2FhVmJYUVUybEVCRlVHVzNOSHFQTlhYSkk2Z3BuVmVYUHJWaU1OZzVMaWRwU25QdGJ4M1ljWE14YzlaQU9tYjlIa1RBLUN1THg3RklRVWlKclM1eURfUWJfSWJ3SnJwcjJfOHY3dHB0Ti0wYjQ2TDZxSHo1RlduYjRXV0pHVXBPOXFJVzlicUFQNm5XczdrVEpGOWItOEpNaFJOdmZ6SHI5S09KQXdrQmRSMWtkbWozNFhyajJ2ZzM0VU5tS1Q3NFBqdWw3ckY3dFB3QXYyZnlDWHB0aG5aTkY4aw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-18T13:38:46-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Colisão entre motocicleta e carreta deixa duas pessoas feridas na Via Dutra em Taubaté - AgoraVale",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNemQ4amxEaHo0ZVVPZHpuYTBqTEUtODhpd3gwUnp2SldLYTlWX3RXSlZEaTRLcDd4QVUxN2ItWTdFYXFEVlVrb1p4aDFqbmI2OEZpLXIzclRkbDNvUzR6QUtBMHk3V1NSVHhIbmcwU0xhNUt1QWt5Y0p2cVkxMEJxeVVwcHV5ci05STBmcHJ1eTd4MXFwTFV0T25hbEtGOXByWWdzUjBtYThjRERXTFItak1TcWdlUWdhdEdRZzM2MUxXc3VXeVliNA?oc=5",
-      "fonte": "AgoraVale",
-      "publicado_em": "2026-12-18T13:33:54-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
