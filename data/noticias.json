@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-20T20:15:21.724394-03:00",
+  "atualizado_em": "2026-12-20T20:16:54.587012-03:00",
   "estatisticas": {
     "critico": 28,
-    "alto": 22,
-    "medio": 1,
-    "baixo": 12
+    "alto": 24,
+    "medio": 0,
+    "baixo": 11
   },
   "itens": [
     {
@@ -47,17 +47,6 @@
       "publicado_em": "2026-12-20T18:30:09-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-116 deixa um morto e três feridos graves em Capão do Leão - Agora RS",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaEF0d3ZUWXZGMDJDNzRjRmM0ZWZSaXloYzBhQ0dPaHB4aDFVb21JNWpEWjVRTE5aUjVkS0xyckRaNFlKWWgzYUVTclh1dTh6SHQtNXEtQ3B5c0FsVlJEbjJmZW9hQXR0V1dJdjZDQmNhUFczT2pLMFBQMC1LaHhxaXlrbHNhWDV5akJLM2gtWQ?oc=5",
-      "fonte": "Agora RS",
-      "publicado_em": "2026-12-20T17:53:22-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -327,12 +316,12 @@
       ]
     },
     {
-      "titulo": "Caminhões batem na BR-153, deixam um ferido e provocam congestionamento - G1",
+      "titulo": "Caminhões batem na BR-153, deixam um ferido e causam interdição temporária na pista - G1",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSmF6LTFQaC1Wa1BEREEtWVRlb0t3OUNDRnJXa3hJZ1cyTkpmeTBPTTUwaXhubkJab0IyMUp6Z294bzJpME5YZ1B4VlI5bUdDNG5uOUxRcXczSVY1OFVqM2h3QXk3ZUZzemtaSS1nV3VtYmFRRkNBQzh0RmFjR3dJNjNVVkRkd0FaQXBBUENpUUJjM1pJeTJ3UTJXUGtOZzJVX3NPUklNMFFoOGxCTUs5UThBQmlqZXN6alFsS21UTzFQWUtrMTRnaNIB1wFBVV95cUxPS2FkNXRWQXNETjNQTGZKa1Y4WnRPZ0tPVmNDdUZGeUt5WjQ0WHdPM1dudFRyN0RkYk5PdnBueUlxM0dZcjM5WmdOcGktVS1WTHBsMkk2bFZTTEU4WDBkUGNHeHdsc2t3ZnlOM3F0RlRDZlc1aU5wSE9YOXViV3hSWU9MaDMyczV5VHRuOWlrLVhMUjZYZGxPZ1dxODZFeWFMTjNXTUR4TktlSkV0RDdMcGZ0SGwxS1IxZ1IzZXRhNUlKR0VFWHJSeDF0eUJDdk5EZ1g0Z0k5Zw?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-20T13:30:50-03:00",
       "resumo": "",
-      "severidade": "medio",
+      "severidade": "alto",
       "eixos": [
         "BR-153"
       ]
@@ -379,17 +368,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Família busca arrecadar R$ 25 mil para traslado de vítimas da BR-376 - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb08zVThra1A2QlR4WUM0bjladURTNVdkS05KanBWRElZSnd3WWZOdkRYdmlDdlg0ZXVENGRwT3RBZW5TWDF6cWRPc1I4X2xPdTZILUdPXzlwLVVob05FOXN6QUNfTFpCYll4XzhKMmMzN0RTQnV2Q1g5Y3ItWEZYcDRSUkcxRUJtWkx4ZG5yc0pMdE53THQ3MjFmb1ZzeVVSTVlEQVJsMXVvZ1V5Qjl1azZBcFlHZDVQU1FB0gHGAUFVX3lxTFBrM29WWmpYNVVOcXJwSm1ocWU5RE1rRWc5dndGMm5QQU85WHBFWFBLc1JuUzhldFg1QV9VM21WSGlLZGFHczdGSGtmejJqaGd1ZDJoQ3hWdlEwSzgzaU0wMlI0UzVEaGZmRW5USjdDR1ZsdW1BRVg1WnRrb0RDcm5EbmhXOFYyMnBxOEl3M1pYVHpaRVUxWW5qWHRLQVJqRzByZC1scm1fN0ZsNFlHOVItdU93RERzZi1wLVlJb25GdEtnUVdnZw?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-20T12:04:34-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -537,7 +515,7 @@
     },
     {
       "titulo": "Cinco pessoas ficam feridas após Chevette bater na traseira de caminhão na PR-151 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KWk5ibWRvclNVMktNblFxNEdja2YzWnE4dGluVGVHaXpkVi1Ja0RjdjM3d2xHclR5c2VNZ2xiRmo2aHNfN2RKcVkxOA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOXlSSkVDNk5sSjhMYnlPdXlrdFJ5S3NJZGxjS0QtcENFbmJaWGdicHFRTjJTWmNqQlhfWXYzV2lnYUh2dUxJZzV0ajBSaUV3bW1IWWJfbV90dTFyTmtmeUp2VEltSTZqTFVwbXpzRTV6UnlPOVBMNVVQeHo2NHBaUnFuZUh1MEJuSkY1R0UyckM3ZHpoMG1LR014RklmWnRYWGVoNmNac1N2QjRCSlViWjlPUmpvc2M?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-20T09:25:28-03:00",
       "resumo": "",
@@ -581,7 +559,7 @@
     },
     {
       "titulo": "Carga excedente provoca bloqueios temporários na BR-116 no Paraná - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdk04ZDF2TmVKeFhQOXNrOU1VQ1BPZzJMWktfMm9mU3JiOWlwTUxzOVRBQURFUXdxbDFORVlGV25KbFQxVHd2dzNJWUpsbG50UHZvMEFqNW1aTFFxWXhaaVJJcndiNWQ1NW01LUY4M0ZYd1VoYklsV293VEhjZVlTQkk1U0FyeDNLUlZndlhTWDd2WkFnbFpzNGJEbkFKekxJckE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tekt3V1dCZFJlYy1fZHRZUHNiSE0yY2ktall2d1NtMExrVDJnQzg4Y3RnMkt1cUNCaGNYTS1YakdscEZqVzRkd2FiOA?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-20T09:14:08-03:00",
       "resumo": "",
@@ -657,6 +635,17 @@
       ]
     },
     {
+      "titulo": "Quatro pessoas da mesma família morrem em colisão na BR-116 entre Jampruca e Campanário - Diário Tribuna",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vNy1HUjZqcGJXTlM3cEJmWmw4Mk5iODJrT0Zoa3lyLXEwQlB2c3dwdFdmOExIMEdTdDN5Q3FEZU5oZ1Y2SDdna0FpQVJZZw?oc=5",
+      "fonte": "Diário Tribuna",
+      "publicado_em": "2026-12-20T07:22:30-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Motociclista fica ferido após bater na traseira de carro no acesso da BR-369, em Apucarana - Canal 38",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMm5LTGE5VlJqamZmLTI5TkkyQXZSWDBYbTVtR3czbjYyOGVjeU81T0ljWXhERTRRUTFZczR3c0x2U3lnZjhyd19ZSzJYZU5qUTBlbk9LUXpnbkxTbW9KNk0xOVFiTXpuWFZtQk00QUhhb2N1c3k2SlZhOGRDZDYwYlpmdzVRUFVuQ3RQZUlsYU9YYkl1aDJvVmNrRzZ5R0VaWVQ4YlZMdTNod2pWbHFNeURPbw?oc=5",
       "fonte": "Canal 38",
@@ -698,6 +687,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Cheia do Rio Dourados interdita novamente BR-376 entre Dourados e Fátima do Sul; MS tem 32 bloqueios - Folha de Dourados",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSnVKS0loSktqcEU1bFlEZTJocW04Nzlob3g0SmlBbGk0TkZacFE3cVhtSmltNFpkdUhJLVIzTlU2YndqYUNrcldYTy1ma0pDZmRqZFVIalFQbjlGVXhFenBuNGl3VExBNGhCN01MVWdWLWNwemlKaW0tTjhVVlI0M1V2QjFoTDVmdzEyVnE0SU5ZSVlfZktHbnpqcThDQy1SNGp6aU1OUE1NMXdpMmhSZkdNOUdNYkdEVE1EdEJPUk12eExmOXFJVHhUWjhOMVd1?oc=5",
+      "fonte": "Folha de Dourados",
+      "publicado_em": "2026-12-19T20:19:35-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     }
   ]
