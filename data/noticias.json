@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-20T08:02:44.387569-03:00",
+  "atualizado_em": "2026-12-20T08:04:47.912624-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 24,
+    "critico": 22,
+    "alto": 25,
     "medio": 1,
     "baixo": 20
   },
@@ -349,12 +349,12 @@
       ]
     },
     {
-      "titulo": "Criança de 2 anos e outras três pessoas morrem em acidente na BR-116, em Minas Gerais - R7",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYW5mZ3Z5Z2Q1Y2VsbUF5Q0NxVGdvMWtYRWVRTk14X0hFMXVnbXgwMm4yME9GbXFQWW5qbjlHbjJrX1dYd3FWNFBxZG8zRHIwS0IxSjJHOC1tUTF4NThJWEhLY0kxU3NiUnByNktGaVBxaGNYd3FwUGRCN1F0RUw1RnBSdFNPZ0JPNEphdjlyX1I5ZHNpR3Fzd3REMHI4dUJHNFlQOThHUUdsdjdBSFgwa1NfS0kwU3BxVVhGakJNZGJiMks0Ti1WOXU0dw?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2026-12-19T14:22:36-03:00",
+      "titulo": "Acidente envolvendo carros e carreta mata uma criança, duas mulheres e um homem na BR-116 - Hoje em Dia",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdS1RRjVUcnF1UjM4Q0k0RWR6dnhBZHhrbko1UUlfQkxNQlE0ck5JYzFaSENSSHdxdmtPRmxrM1pLa0NoWnQxMnlSVkZaOVJrRTNnUW5ONXFhWXJ2YXA1LWVjZ3JwbzlRV0s0anhyZW0xOFYwT1dOdTJZNVpHd1RJampMNzNqeXZ1X25TU1ZaRElqWlpLR3FoQ0FTY21mTXNjb0RXZ0ttR1prcEhLQ0tBa2dEYjJKX1dESy0wT3R0SWl3Vlhid3pQeWgyM3JJZw?oc=5",
+      "fonte": "Hoje em Dia",
+      "publicado_em": "2026-12-19T14:12:00-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -591,6 +591,19 @@
       ]
     },
     {
+      "titulo": "Sinistros na BR-116/RJ, BR-376/476/PR, BR-343/PI e SE-325 deixam 9 mortos em 48 horas - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVdSdVhjMmtUWUZJTWZWYzV1R19OY0JBTnJSdllzc214RFV6SlRzN2lQVHF2Z0tmejhCcmtlRjlDRDV4SUZMVVZicmNGREFLYUE1WEhTVEV2NjdManFMbUJVdi12LW5XWjZiMkU3a1Y5S3FGdUk1UlB4Ni1SOGlEbW44eUY1VDRNaTFyR05fMFlacVVkQ21jTGc4eHZZM2lGcTFGU0c5ZHIxT1pZ?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-19T10:28:23-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116",
+        "BR-376",
+        "BR-343"
+      ]
+    },
+    {
       "titulo": "Colisão traseira entre carro e caminhão deixa vítima ferida na BR-476 - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdjZpdzJnZnM4T2pFRnE1c0RTbmFSS0YxZUhtTTJicE5WdlhadWRKZXAtUS1PMnVJNHk3bDBoOE9hXy1LWlRwbDdVSFZlTXF4TkRWYV9xRDNLM3cyWl9YTXkzal9tZ0FFQ2h5MEwtMlg1cDViVy1MakFpY2g3Mm8yQ3hfOGdqbGlwUXpKRXhCY1dUS0VqeURPOWZqS18tR3B2M0RSbng0eFplWDZxcnlOc1l3?oc=5",
       "fonte": "Marechal News",
@@ -743,17 +756,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Quatro pessoas, entre elas duas crianças, morrem em acidente na BR-376 - Band News FM Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1Nsc0xuWnJURl94bDB2Mm9XSUFtc0h4eG1PTmtrZmN5OVc2bGIxQUdjTlUtdkd6dGIta2k0cHFLenpKX0VseEpJY2tMWWRaZmFrZHcwZlJDTXFSbldOM2lEblBZRHd2eWdFR1ZVdmh0enBla0g5QXF1b0xKMm1mZ1RrUkd4NFNJYy1Sc3ZrVTEyNk54LW1YQU4zbmtRZXdHQkE?oc=5",
-      "fonte": "Band News FM Curitiba",
-      "publicado_em": "2026-12-19T08:04:31-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
