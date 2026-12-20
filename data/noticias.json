@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-20T12:25:45.183854-03:00",
+  "atualizado_em": "2026-12-20T12:30:31.735433-03:00",
   "estatisticas": {
-    "critico": 26,
-    "alto": 22,
+    "critico": 25,
+    "alto": 23,
     "medio": 0,
     "baixo": 13
   },
@@ -203,6 +203,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Carga excedente provoca bloqueios temporários na BR-116 no Paraná - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdk04ZDF2TmVKeFhQOXNrOU1VQ1BPZzJMWktfMm9mU3JiOWlwTUxzOVRBQURFUXdxbDFORVlGV25KbFQxVHd2dzNJWUpsbG50UHZvMEFqNW1aTFFxWXhaaVJJcndiNWQ1NW01LUY4M0ZYd1VoYklsV293VEhjZVlTQkk1U0FyeDNLUlZndlhTWDd2WkFnbFpzNGJEbkFKekxJckE?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-20T09:14:08-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -665,17 +676,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Passageiro morre após carro ser atingido por carreta sem freio na BR-376, no Paraná - Única News",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0ZoZ2tvWWVLbXR2UkVqUkY2SlZnMWdadktNaHNxQnQ3MGxiT2s4RkJfaHpIU3F6REFsWWExZ0ZLY3NodnlBb3dWdDF6N0ZJWTZlQTVIWGVtNXg2ckFDU1RmdmZiSHFwekVzUkdWUHJ6ZnlLbF9hVGRrM3NLQmlyOUY2VE1Gak5VVzIwSHVOeC00b1k0RWZxTzhyWTNEOUdMYnlzQ05aS0NuZGtNNGxhTmdIOFlVX3gwd2N0MlVYMWJEbnc?oc=5",
-      "fonte": "Única News",
-      "publicado_em": "2026-12-19T12:29:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
