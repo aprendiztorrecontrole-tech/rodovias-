@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T11:53:50.292026-03:00",
+  "atualizado_em": "2026-12-20T11:56:49.845694-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -14,7 +14,7 @@
       "icone": "🌤️",
       "max": 28.0,
       "min": 17.0,
-      "prob_chuva": 33,
+      "prob_chuva": 39,
       "chuva_prevista_mm": 2.8,
       "vento_max": 18.3,
       "alerta": null
@@ -32,7 +32,7 @@
       "icone": "🌤️",
       "max": 28.2,
       "min": 17.9,
-      "prob_chuva": 42,
+      "prob_chuva": 51,
       "chuva_prevista_mm": 1.0,
       "vento_max": 12.5,
       "alerta": null
@@ -68,7 +68,7 @@
       "icone": "🌦️",
       "max": 27.9,
       "min": 16.4,
-      "prob_chuva": 17,
+      "prob_chuva": 24,
       "chuva_prevista_mm": 4.9,
       "vento_max": 18.4,
       "alerta": null
@@ -86,7 +86,7 @@
       "icone": "🌤️",
       "max": 27.9,
       "min": 16.7,
-      "prob_chuva": 29,
+      "prob_chuva": 35,
       "chuva_prevista_mm": 5.3,
       "vento_max": 17.8,
       "alerta": null
@@ -104,7 +104,7 @@
       "icone": "🌤️",
       "max": 27.6,
       "min": 16.4,
-      "prob_chuva": 33,
+      "prob_chuva": 39,
       "chuva_prevista_mm": 2.6,
       "vento_max": 17.4,
       "alerta": null
@@ -122,7 +122,7 @@
       "icone": "🌦️",
       "max": 27.8,
       "min": 16.8,
-      "prob_chuva": 27,
+      "prob_chuva": 37,
       "chuva_prevista_mm": 6.6,
       "vento_max": 19.5,
       "alerta": null
@@ -140,7 +140,7 @@
       "icone": "🌦️",
       "max": 28.2,
       "min": 16.4,
-      "prob_chuva": 29,
+      "prob_chuva": 35,
       "chuva_prevista_mm": 2.7,
       "vento_max": 18.4,
       "alerta": null
@@ -158,7 +158,7 @@
       "icone": "☁️",
       "max": 26.7,
       "min": 16.5,
-      "prob_chuva": 22,
+      "prob_chuva": 37,
       "chuva_prevista_mm": 0.2,
       "vento_max": 17.0,
       "alerta": null
@@ -176,7 +176,7 @@
       "icone": "⛅",
       "max": 25.8,
       "min": 15.8,
-      "prob_chuva": 14,
+      "prob_chuva": 43,
       "chuva_prevista_mm": 0.0,
       "vento_max": 18.1,
       "alerta": null
@@ -194,7 +194,7 @@
       "icone": "☁️",
       "max": 28.3,
       "min": 16.8,
-      "prob_chuva": 22,
+      "prob_chuva": 37,
       "chuva_prevista_mm": 5.6,
       "vento_max": 17.6,
       "alerta": null
@@ -230,7 +230,7 @@
       "icone": "☁️",
       "max": 29.4,
       "min": 19.7,
-      "prob_chuva": 63,
+      "prob_chuva": 50,
       "chuva_prevista_mm": 0.0,
       "vento_max": 17.4,
       "alerta": null
@@ -248,7 +248,7 @@
       "icone": "☁️",
       "max": 29.5,
       "min": 20.7,
-      "prob_chuva": 82,
+      "prob_chuva": 73,
       "chuva_prevista_mm": 4.9,
       "vento_max": 17.3,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
@@ -266,10 +266,10 @@
       "icone": "☁️",
       "max": 28.3,
       "min": 20.5,
-      "prob_chuva": 88,
+      "prob_chuva": 73,
       "chuva_prevista_mm": 3.3,
       "vento_max": 16.7,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Conchal",
@@ -284,10 +284,10 @@
       "icone": "☁️",
       "max": 28.7,
       "min": 20.5,
-      "prob_chuva": 85,
+      "prob_chuva": 67,
       "chuva_prevista_mm": 2.7,
       "vento_max": 14.8,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Cubatão",
@@ -302,7 +302,7 @@
       "icone": "🌦️",
       "max": 31.6,
       "min": 25.1,
-      "prob_chuva": 97,
+      "prob_chuva": 93,
       "chuva_prevista_mm": 3.7,
       "vento_max": 11.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -320,7 +320,7 @@
       "icone": "🌦️",
       "max": 29.6,
       "min": 20.3,
-      "prob_chuva": 63,
+      "prob_chuva": 50,
       "chuva_prevista_mm": 0.2,
       "vento_max": 22.6,
       "alerta": null
@@ -338,10 +338,10 @@
       "icone": "☁️",
       "max": 29.2,
       "min": 19.1,
-      "prob_chuva": 86,
+      "prob_chuva": 80,
       "chuva_prevista_mm": 0.1,
       "vento_max": 22.9,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Candiota",
@@ -356,7 +356,7 @@
       "icone": "☁️",
       "max": 30.6,
       "min": 20.4,
-      "prob_chuva": 53,
+      "prob_chuva": 45,
       "chuva_prevista_mm": 0.0,
       "vento_max": 15.6,
       "alerta": null
@@ -374,10 +374,28 @@
       "icone": "🌤️",
       "max": 31.4,
       "min": 21.7,
-      "prob_chuva": 85,
+      "prob_chuva": 94,
       "chuva_prevista_mm": 7.8,
       "vento_max": 12.5,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Itajaí",
+      "uf": "SC",
+      "temp": 28.8,
+      "sensacao": 34.1,
+      "umidade": 64,
+      "chuva_mm": 0.0,
+      "vento_kmh": 12.9,
+      "codigo": 1,
+      "condicao": "Predominantemente limpo",
+      "icone": "🌤️",
+      "max": 28.9,
+      "min": 21.4,
+      "prob_chuva": 61,
+      "chuva_prevista_mm": 0.4,
+      "vento_max": 20.4,
+      "alerta": null
     },
     {
       "cidade": "Betim",
