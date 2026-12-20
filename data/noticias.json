@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-19T22:00:01.887817-03:00",
+  "atualizado_em": "2026-12-19T22:25:32.851382-03:00",
   "estatisticas": {
-    "critico": 15,
+    "critico": 17,
     "alto": 28,
     "medio": 3,
     "baixo": 22
   },
   "itens": [
+    {
+      "titulo": "Família de quatro pessoas morre em acidente na BR-116, em Minas Gerais - Diário do Centro do Mundo",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeWtITE1CNEFOd0xHQU02dFBqcUxEMThZTjVwLUwxNVFzNE9WdkJabXY4Q3VMbjBxM1hub3llRUR2Rmtfa1Z4cjRwckUzdG1FYi1XcXptVGVqN0JiZ2piazgwMkxnNnVHZ3JHVmF2WTR2Z3JjZnZmV1N0bTFFbkpBNEdpOUpFTFFENFFkSGtBTUdHZmlvSUJWVkNNOG8tTHdlQldZYVZB?oc=5",
+      "fonte": "Diário do Centro do Mundo",
+      "publicado_em": "2026-12-19T22:01:33-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Moradora de Ipatinga é a vítima fatal do acidente que interditou a BR-381 nesta segunda (14) - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQekJ5MERLcl93dDEyc0pJZkdUWXJXSUtQQXM1V0xBczltVlg0NEcxQXBBUUJxWi10QjFGSVJ1WUZ6UExQS21JMS0yNGF0bUhoYnJSTnVKZDBRT3hTMTBrc01sRHdOOFUtci1CWmluOU8tSUM1WDZFcDJodm9NUFh3alRZS09TNEE4S3l3WmpNVjNYdDFBSFNoVHdMTVdmQS1zc3JkdzJqbDl2QU5oZkRFOVkwYWQ3UFZwQWVqZm9PLTY?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-19T21:53:46-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Batida na BR-381 deixa dois gravemente feridos e trava trecho em Betim - Por Dentro de Tudo",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWNfQVdGbko5VVB2NHprMl9paWxrM3NtRWRxRzduTERIbFA0Um1DOENoSUZtaXFaTnEzZm9LZ1hySW9FYm5MU2tXVHhzSkxsMWl5VVVnR1d3WEFuOE5HTGVZMVJEbVltMDlJUGFGZS01UmhyUXZvTk5GTHdPLXBVNXh6aWFtQzE3eXJTeHYwN3NuN1JLSjYxYmtKTzVuQTZOTjNhWg?oc=5",
@@ -459,6 +481,17 @@
       ]
     },
     {
+      "titulo": "Colisão traseira entre carro e caminhão deixa vítima ferida na BR-476 - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdjZpdzJnZnM4T2pFRnE1c0RTbmFSS0YxZUhtTTJicE5WdlhadWRKZXAtUS1PMnVJNHk3bDBoOE9hXy1LWlRwbDdVSFZlTXF4TkRWYV9xRDNLM3cyWl9YTXkzal9tZ0FFQ2h5MEwtMlg1cDViVy1MakFpY2g3Mm8yQ3hfOGdqbGlwUXpKRXhCY1dUS0VqeURPOWZqS18tR3B2M0RSbng0eFplWDZxcnlOc1l3?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-19T10:20:50-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-476"
+      ]
+    },
+    {
       "titulo": "PRF flagra ciclista pegando \"rabeira\" em carreta na BR-153 - Região Noroeste",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMjBzaC13SHM1VzBvM0NxR1VHakgyd3V4ZWY2ZGNnbVZmdVZKOGNTa0VycjRRbi1aeVJhN1YyOEhEd2Q0cFh5SUpTREZQM1dGU1VZZF9VYWtXUURsTEZ6dnpXUm5DamFBdkFQazVqXzJEeEM2d1ZfNlNTQnpkbWdldkxxTWVMR3owd3JGbA?oc=5",
       "fonte": "Região Noroeste",
@@ -536,12 +569,12 @@
       ]
     },
     {
-      "titulo": "Vídeo mostra estado de carro após acidente que matou casal e duas crianças na BR-376, no Paraná - GMC Online",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWUMyOGY2Rk02TG9MMUtZaFBQWU5NajhSWXJVcmVaRm9JZWZRdlY1WnhwNWx2aFNsQnNDMm9KMncxWmhCUnJKM2VSQk9SaGtQakM3cnBLR1NhRVl4alljUEdMNDhuTU1WTFdvVkFNdnMyWEtqRUt5VzhZWDRfR093RU4xNVh5WFV3U2dzYTNNVHpmdnFxOXZtRllySkNXeVl0U0NuZ1ZaYjktTENRdXdrNndxNUp4dDlPSU9XdXBVVEFPN0dwT2l5TTFJWUFTcG02cGfSAdcBQVVfeXFMUDBDYW53ZTFjREdpYUd3N1Y2TzduV1VoRW1HcFpNY3h6WFZyd2NESkRkX00xWk82MUpxajJnS0pNRzAzMWs0S3JrZEFlRDF3RFQtVExpUXMxRl90RTA3QjA0WDY1bzZfZ1pKTFFRMHBpTGFobnhzNnJKLXVHNlpPdVFIVS0zdEVkTllqeXMwYUZNV24tbFFGb2t5Z3pQUVhYNmxNb3FEbS1LZ0FDZWFqdXc5bHZiMVlqVnZpUUUyeno3MF9HUmZtaUJPNEp4eGJDVE1iVURIcnc?oc=5",
+      "titulo": "Quem era o médico paranaense de 36 anos que morreu em acidente na BR-376 - GMC Online",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNmtrY3c3czRDZS1CWDRHSnNfNlpPa2Y1SVRtQ051MnF1eGlmOU9jdUFuMDBzUnZRX0xteWNKT2hwZk9mSlE4Z1JfM0xHYWRqT0F6dWFSdkF6R1ByMzlZaW44YkFwMUZ1aGUzQUd4MXcyaHd4dDltem9sSjYydTBQQnNnNWpJTF9pNm5rTVRjTEpmbllwRFhnb1ExU3BKSjZscGtreGpFRnp3N1pjbDB2S1BZeTTSAboBQVVfeXFMUE9FODVuVW50cmxoM3VONV8ydTRrVVpoS2RzTmw5UWp2Y04zc1RnMFowYkdrTms3LXFQVVZCNmlrYkRHQkZXNlBrVFlUdEN6MjM1S0oxUmxKQ1RZcTl2Qkx2ZjBGZDFyUnFjc05adUdkUWRmTWNmaHhaSFJRbW4yZ3VEd1hIeUtLNFA3M1lLcGNUSWJXTVBFNWEzRHJyRmVqcmVNcW1rQloxdmN6bUpLMXBaSmc5dy1Tdl9R?oc=5",
       "fonte": "GMC Online",
-      "publicado_em": "2026-12-19T09:27:00-03:00",
+      "publicado_em": "2026-12-19T08:59:00-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
         "BR-376"
       ]
@@ -743,17 +776,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Colisão entre carro e caminhão deixa quatro mortos na BR-376, em Ortigueira - D'Ponta News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV3J6UEF2bHE2dnNaY1VSaVhnUWtqRmhKdjVRNkdSOXZodzNZeGdsVTFCcWdmRWRSbnd6enhDNjhOa1RZOFd3dDFmNGlReWFuUUJjc2taa0pTTnlJdlZiQ2Z0OHpFNGdJbmpLN1ZVdk1qcVdPMTg1bHprSmtreTZYZDB2M3ZiOTNvbzRXR3VUV055dnhmdmc?oc=5",
-      "fonte": "D'Ponta News",
-      "publicado_em": "2026-12-18T22:05:10-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
