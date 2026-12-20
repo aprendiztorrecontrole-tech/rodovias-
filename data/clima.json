@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T03:05:52.961825-03:00",
+  "atualizado_em": "2026-12-20T03:15:12.756470-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -290,6 +290,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Cubatão",
+      "uf": "SP",
+      "temp": 25.9,
+      "sensacao": 30.2,
+      "umidade": 81,
+      "chuva_mm": 0.0,
+      "vento_kmh": 5.6,
+      "codigo": 1,
+      "condicao": "Predominantemente limpo",
+      "icone": "🌤️",
+      "max": 30.2,
+      "min": 24.2,
+      "prob_chuva": 92,
+      "chuva_prevista_mm": 6.3,
+      "vento_max": 10.2,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Jacareí",
       "uf": "SP",
       "temp": 21.6,
@@ -326,31 +344,13 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Candiota",
-      "uf": "RS",
-      "temp": 20.3,
-      "sensacao": 21.3,
-      "umidade": 90,
-      "chuva_mm": 0.0,
-      "vento_kmh": 14.9,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 31.5,
-      "min": 19.9,
-      "prob_chuva": 43,
-      "chuva_prevista_mm": 1.1,
-      "vento_max": 16.2,
-      "alerta": null
-    },
-    {
       "cidade": "Esteio",
       "uf": "RS",
       "temp": 20.5,
       "sensacao": 22.7,
       "umidade": 94,
       "chuva_mm": 0.0,
-      "vento_kmh": 9.8,
+      "vento_kmh": 9.6,
       "codigo": 0,
       "condicao": "Céu limpo",
       "icone": "☀️",
@@ -364,8 +364,8 @@
     {
       "cidade": "Itajaí",
       "uf": "SC",
-      "temp": 21.2,
-      "sensacao": 24.8,
+      "temp": 21.1,
+      "sensacao": 24.6,
       "umidade": 98,
       "chuva_mm": 0.0,
       "vento_kmh": 5.5,
@@ -383,10 +383,10 @@
       "cidade": "Betim",
       "uf": "MG",
       "temp": 21.2,
-      "sensacao": 24.2,
+      "sensacao": 24.1,
       "umidade": 87,
       "chuva_mm": 0.0,
-      "vento_kmh": 2.5,
+      "vento_kmh": 2.8,
       "codigo": 0,
       "condicao": "Céu limpo",
       "icone": "☀️",

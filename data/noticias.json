@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-20T03:05:14.202741-03:00",
+  "atualizado_em": "2026-12-20T03:14:36.094443-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 27,
+    "critico": 22,
+    "alto": 26,
     "medio": 1,
-    "baixo": 20
+    "baixo": 21
   },
   "itens": [
     {
@@ -113,6 +113,17 @@
       "publicado_em": "2026-12-19T18:15:00-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "A 19-year-old is injured in accident on PR-151 in Castro - bntonline.com.br",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWVJNHBzamhVWk5BNjhFVEoyQnh2ZnhLTzZUbEpidXhaam0xaEE0Zmhfd0dGSUJMSlVWSlA4MndnUEhvX0hwOGJMeVI1WHJxZEdwcjVjSGh4VHhJSmgwcElPaXl1eUZKZUNtQkF1c1RtQ2J2YXBLVjBNOG9nN3JUdXVWVnJENDU1SkZiR0RjeGlVUU94R2Q4?oc=5",
+      "fonte": "bntonline.com.br",
+      "publicado_em": "2026-12-19T18:15:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "PR-151"
       ]
@@ -426,17 +437,6 @@
       ]
     },
     {
-      "titulo": "Colisão frontal na BR-376 deixa quatro mortos, incluindo duas crianças na BR-376, em Ortigueira - SOT",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUXVWejYyUWNPc1dGWWIyQm54YjNSTUFnNDRuMjhtY3FSZnBTMjY1S2JvVkJkS1g0TTRuSm9zWjRzWTI3UW9FM01Od1RRM2VrQ0VaZ01OZFNfU01uZmdPdTU1c0t2VGkyVDVtYlY5bEpTbUpZQVhoN2NESHl6WGhHYXBXUkd2Z0hjd003Z1l3N25XVjdBelh1cnVmZGJaVDQ2UHAxTHJtVnY0WXR6eVRzM1Nsc0Z6LUJSLXI2c0pvelRIZ0gw?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-19T11:22:35-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Colisão traseira entre carro e caminhão deixa uma pessoa ferida na BR-476, na Lapa - SOT",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUNVeDFrYVlpSURxYVk2UThIbWdteEZwZ0VsWE13LUJyMlZkWVFiUDJFbDdpZjBJdktsRU5SdDlzNF8zVGVacHNGbU9OV0t3QWNCS3Z3SDU1eW9BUGRYTWVQVmJpcVV1YVFFYUVLb0ZPRGFsM2w3cXlSNWlYSThkRzllby1veVZlYlplYlJ5RlVtN05yM1ZVT0hjeVViQmY2ckpHdDVJT1l2R29iMGd3M0MxTGY?oc=5",
       "fonte": "SOT",
@@ -599,17 +599,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Motociclista de 19 anos fica ferido após colisão traseira com caminhão na PR-151 - Mídia Sudoeste",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSHB2cGlqMzdpY1VWZzNfTE1ya00tLWd3T1ZZN0s0WUoyMVl0YUZGdGJqdU9WMUd2NFNPbGg4RWRRR2NXVjJibzNoLWxueV9CUEd3bVlINmYxM01tVFZKNDVYcGtmcHhoX2wxQnZ5QkNfRFpEQS1lUjYxM1g1VG4xV19PWk5rNW4tem0wX2FmalVfYU5zeFVEWWFDbTdtT25Zbms4eEZCQnZ6bTF1dGxSUU1aeUJmYXNLeDJV?oc=5",
-      "fonte": "Mídia Sudoeste",
-      "publicado_em": "2026-12-19T09:51:06-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
