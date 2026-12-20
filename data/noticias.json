@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-20T09:18:58.173346-03:00",
+  "atualizado_em": "2026-12-20T09:41:19.330148-03:00",
   "estatisticas": {
-    "critico": 21,
-    "alto": 25,
+    "critico": 25,
+    "alto": 23,
     "medio": 1,
-    "baixo": 18
+    "baixo": 19
   },
   "itens": [
+    {
+      "titulo": "Acidente grave na BR-101 resulta em morte e ferimentos - Diário do Estado",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOWJUZll2V0U0bjZVWkNoMm1hY2NaZGZXV2I0dHZGM2dZckZUbzJ5TkhucUxta0NNcm1HVnNxSmVWZDF4am5QNmpHTFNkMHpSbTNyai1ZZXFvR0hzLWhHQjQ2ZDZ0S3I2cmZiVUdTOGd0aW9UaVFDVWhXWTRaYUZxWmN3cHBsTEZXdFZuN0hCY00?oc=5",
+      "fonte": "Diário do Estado",
+      "publicado_em": "2026-12-20T09:30:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro, carreta e motocicleta deixa um morto e três feridos na BR-116, em Capão do Leão - GZH",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNOS1vcW9nNWJqRkVrUUplQUt0SUtDcnhJWG9GZ2hLbHg4M3FXUmh2b0NFMVlsQm80bGRNN3k3R1dHZ0dnN2dabnhaVGFoeUkzNF9ReGhYZ2dCdnExNW1zbVM5Yy1VRDlOWERnaFZwQXZiRXgzd3Qxd2lCWk5mQndxWGFUZ3lJUERsd3pkSkRZdl9zSG5zNW56eHRhbW45eTZUa1VkaThlVTh5RThmeTRBZ29GQmRnMU5BX2hEcnVDNDNhbVhIdWVZelpBWk5zM3pCTTBRS1FYeUd4ajlXelhwZ0JRYUVCZUhSX2hxQlJ5RGZUTWRwWjF2bVF6ZW94ZlFqQTZXZkt1elVjYlBodzNITHV0MllQcHhrRHRESm5lejJIUQ?oc=5",
+      "fonte": "GZH",
+      "publicado_em": "2026-12-20T09:22:30-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Batida entre três carros mobiliza equipes na BR-277 - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDUxT3JHcXNwRnFSWUNnTVNGU2N1akhtX1BJMUszNlo1NldMeFZJLVJ6czFOQWxMdTdOWHBOSUhlNWNYdk4tQzN6U0sybFpUenpwTDR2R080dzg5U0tBZXc0LWxWNk9fMDhpbnhEdjBfZHhXT1hTeWxCeDVTaF9pTG52OFYzajdOZ3hhRzhObEljc09rR09XMDZR?oc=5",
@@ -14,6 +36,17 @@
       "publicado_em": "2026-12-20T08:52:59-03:00",
       "resumo": "",
       "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Homem de 63 anos morre atropelado na BR-277, em Campo Largo - Folha de Campo Largo",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaF90RGlUZXdJTy1uSVhfUjN1VHNOQlBWRFI5dlIwVldXbU50M252QzI2QlRnVm02ZUhTeV9sUkxSTGVReHpRRGlka1FHSlgtZkdiTGpNSl9WZ0ZEV3U1c3E0OGR2WUlLWk0yMWxtbDB2TF95bmZWSzZWQ25lb0oxRzh6TFFYMF85ZWpzZHVEelItaE5zc28ybUN2cVZOX001aXFsZXM5TjBwYTJxVUE?oc=5",
+      "fonte": "Folha de Campo Largo",
+      "publicado_em": "2026-12-20T08:09:20-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-277"
       ]
@@ -93,6 +126,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Família de quatro pessoas morre em acidente na BR-116, em Minas Gerais - Diário do Centro do Mundo",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeWtITE1CNEFOd0xHQU02dFBqcUxEMThZTjVwLUwxNVFzNE9WdkJabXY4Q3VMbjBxM1hub3llRUR2Rmtfa1Z4cjRwckUzdG1FYi1XcXptVGVqN0JiZ2piazgwMkxnNnVHZ3JHVmF2WTR2Z3JjZnZmV1N0bTFFbkpBNEdpOUpFTFFENFFkSGtBTUdHZmlvSUJWVkNNOG8tTHdlQldZYVZB?oc=5",
+      "fonte": "Diário do Centro do Mundo",
+      "publicado_em": "2026-12-19T22:01:33-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -217,6 +261,17 @@
       ]
     },
     {
+      "titulo": "MAUÁ DA SERRA – Blog do Berimbau obtém mais fotos do acidente com morte na BR-376 - blog do berimbau",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzNaS210c1diRlZzSzA2dWtsamF1eHotR2tiWXJWTFBhMWJON3VTc0NESWZTYk4tbjZGVlh5X0NvaHc3MHJiQ05VdVBXRjM1azVrTGlaYjdBOTlUcm12eDdWVV9Ra2dKcEI2VWxkVmxsOUd3Z2I5VXFISkhKTHQ5T19GU3FmMkdINnFaWEZDNEE0aEg2WUZTR2tWdmpYWXpDMFNqb2NEYXZnZzg?oc=5",
+      "fonte": "blog do berimbau",
+      "publicado_em": "2026-12-19T17:11:27-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Carro invade contramão e mata 4 em acidente na BR-116, em MG - TV Sim Brasil",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTlpOTVZlYXZHZlJ2SWptLTBZejU5T1hGQ1I0N3FZMml4SXFLOEZaRVRsY2pkR2NtVURqY2gxUUU2Qm1vWGcyS2JiOHlEdUF6WnptbC1iUW1TbDNwMHNyLTNrRW02NWhzM0lkckJHUFIwQzlFZVdUVVYwSWZmd25sWjZZUEt4b0hBdXhRMVJoNlhqTDZ1MDlhRUZGN3pSVGlTTjRIenVzd19NYkZDaHZnejdn?oc=5",
       "fonte": "TV Sim Brasil",
@@ -276,6 +331,17 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3RORF9mdktEcU9DX3hNdkFYbl9VU0hMeENTVXl1NUFrc3pldW1lNXhIV3dwRThhU3BGZ3p2MU1yS1lzZmI0X2ViaER2TDAtVWJNMVQ5MFV5aEJFZmxHWnlxNUtsVHY3a3hlVm1Ma0lCc0dzZzhHcDdDSm5MYllscHA3UUgtdlRCMUh5QlNrc0pmNkdiaXQyNQ?oc=5",
       "fonte": "A Gazeta RM",
       "publicado_em": "2026-12-19T15:59:36-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Quatro pessoas morrem em acidente entre carros e carreta na BR-116 - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmdYTm5pUkI5azVBM1JXNEJtVDJOQVJfRHVLS1oxcWRGWVc1dklRbW94ZzI4bHl5RU9aM09CNkN2SEFMcU5JMjJVaEZ5UmhHVDJONko4aVBfdW9tMHo4eC1PZzZKcW5xOXhHaFJpNEltVUlpZ3RMaWdoeC1jb0JKMnJHRHBYMFFGRjlWblBSdWJGNjcxU21LWG1hNkJGWlozX0o5TEZGXzE2UVZhWTY1TjB5b05SSHPSAbwBQVVfeXFMUE9udzJ5dC1ScXNiMlR2a1VNVHVoM09uTDJ4Uk54bUpJVU1LU2xPTlZFbmlqYjR0cUNsbjU1R3h1dzhLTnlNY2dnLWd3cGN6NEVtenBoMXhLU0hMa1VRbkdGZ0FSOWpqQVFvcnhpQVFybXVXdFlsYUlESTJaNWJkOFgzc2VGWGhZSy1VSnhpNUhkT0lCVS1wLWpKNlVtNEZtTHNvVllFUWNzXzFaaXRsWVJNUmpRWGZjSld5TVU?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-19T15:52:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -346,28 +412,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Criança de 2 anos e outras três pessoas morrem em acidente na BR-116, em Minas Gerais - R7",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYW5mZ3Z5Z2Q1Y2VsbUF5Q0NxVGdvMWtYRWVRTk14X0hFMXVnbXgwMm4yME9GbXFQWW5qbjlHbjJrX1dYd3FWNFBxZG8zRHIwS0IxSjJHOC1tUTF4NThJWEhLY0kxU3NiUnByNktGaVBxaGNYd3FwUGRCN1F0RUw1RnBSdFNPZ0JPNEphdjlyX1I5ZHNpR3Fzd3REMHI4dUJHNFlQOThHUUdsdjdBSFgwa1NfS0kwU3BxVVhGakJNZGJiMks0Ti1WOXU0dw?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2026-12-19T14:22:36-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente envolvendo carros e carreta mata uma criança, duas mulheres e um homem na BR-116 - Hoje em Dia",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdS1RRjVUcnF1UjM4Q0k0RWR6dnhBZHhrbko1UUlfQkxNQlE0ck5JYzFaSENSSHdxdmtPRmxrM1pLa0NoWnQxMnlSVkZaOVJrRTNnUW5ONXFhWXJ2YXA1LWVjZ3JwbzlRV0s0anhyZW0xOFYwT1dOdTJZNVpHd1RJampMNzNqeXZ1X25TU1ZaRElqWlpLR3FoQ0FTY21mTXNjb0RXZ0ttR1prcEhLQ0tBa2dEYjJKX1dESy0wT3R0SWl3Vlhid3pQeWgyM3JJZw?oc=5",
-      "fonte": "Hoje em Dia",
-      "publicado_em": "2026-12-19T14:12:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -637,6 +681,17 @@
       ]
     },
     {
+      "titulo": "PRF flagra ciclista pegando \"rabeira\" em carreta na BR-153 - Região Noroeste",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMjBzaC13SHM1VzBvM0NxR1VHakgyd3V4ZWY2ZGNnbVZmdVZKOGNTa0VycjRRbi1aeVJhN1YyOEhEd2Q0cFh5SUpTREZQM1dGU1VZZF9VYWtXUURsTEZ6dnpXUm5DamFBdkFQazVqXzJEeEM2d1ZfNlNTQnpkbWdldkxxTWVMR3owd3JGbA?oc=5",
+      "fonte": "Região Noroeste",
+      "publicado_em": "2026-12-19T10:16:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Fernão Dias deve receber mais de 3,1 milhões de veículos durante o Natal e o Ano Novo - Varginha Online",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYWZhVGRGc0dqZWE5aFpZTy1UYTdpUDNhRHkweEVacUdqT3hkX0RlYXdvUFFlZkVEUG5yYTUxYnhvWnpBTW5rMTVfczdOcmsyOG1BY1JOakFpZDZNdzdvSzRWQlZqem93X2JoTEQ3Vk1KS0hPQWJlaDNpR25Jazk1WGxvRFR4T1VtQ2lON0VxUQ?oc=5",
       "fonte": "Varginha Online",
@@ -692,36 +747,14 @@
       ]
     },
     {
-      "titulo": "Médico paranaense de 36 anos morre em acidente na BR-376, em Guaratuba, e causa comoção na comunidade médica - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb1lsQ0xvV2VxLWNmMFFNNzNFUG1ZUm4xb0tPRWo3SDVuMFZ1eDJXUnl6RmZaRllmOEVUUkdBeUFCNGc4amlLRUxhS2pEMk1ZWFhrd0c2Zy1Sd1lfaGdoNENIeFViM1IzLXFWN0NhamdKN1hzZk02eW9yUDdaYVNPTXBmZERWVk84c05KdEtkZzNJMUZxMDR5a1N6bGIyMG52eVhtWlM1SXpkYi1ndGxNOVNwdUJiZjJweHR5eTd2dXJMQS1nemJIQmhubw?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-19T09:38:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente na PR-151 deixa quatro pessoas feridas, incluindo duas crianças - Mídia Sudoeste",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMndod0NoNl9pNl9QdVpZRVRyNVgzT0pHazZVV1JNZllKZ0JhdTRQRGNTeWo1Z0k1Mko0VUlTWWl0cjFTY0NxYTZrLVE1VHNEQ0k4T2xlWUszTlJib3BrbHlGTktfRnFMc1RZbF9JMDRPYnRPM3M4TmhyTThyWEM1dXJycEhKaURBTUhBem1RUndNUUZXalpTZVUxY3hzV3BSRU9LSnZaSmI5SUNId0c0?oc=5",
+      "titulo": "Motociclista de 19 anos fica ferido após colisão traseira com caminhão na PR-151 - Mídia Sudoeste",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSHB2cGlqMzdpY1VWZzNfTE1ya00tLWd3T1ZZN0s0WUoyMVl0YUZGdGJqdU9WMUd2NFNPbGg4RWRRR2NXVjJibzNoLWxueV9CUEd3bVlINmYxM01tVFZKNDVYcGtmcHhoX2wxQnZ5QkNfRFpEQS1lUjYxM1g1VG4xV19PWk5rNW4tem0wX2FmalVfYU5zeFVEWWFDbTdtT25Zbms4eEZCQnZ6bTF1dGxSUU1aeUJmYXNLeDJV?oc=5",
       "fonte": "Mídia Sudoeste",
-      "publicado_em": "2026-12-19T09:30:13-03:00",
+      "publicado_em": "2026-12-19T09:51:06-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Vídeo mostra estado de carro após acidente que matou casal e duas crianças na BR-376, no Paraná - GMC Online",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWUMyOGY2Rk02TG9MMUtZaFBQWU5NajhSWXJVcmVaRm9JZWZRdlY1WnhwNWx2aFNsQnNDMm9KMncxWmhCUnJKM2VSQk9SaGtQakM3cnBLR1NhRVl4alljUEdMNDhuTU1WTFdvVkFNdnMyWEtqRUt5VzhZWDRfR093RU4xNVh5WFV3U2dzYTNNVHpmdnFxOXZtRllySkNXeVl0U0NuZ1ZaYjktTENRdXdrNndxNUp4dDlPSU9XdXBVVEFPN0dwT2l5TTFJWUFTcG02cGfSAdcBQVVfeXFMUDBDYW53ZTFjREdpYUd3N1Y2TzduV1VoRW1HcFpNY3h6WFZyd2NESkRkX00xWk82MUpxajJnS0pNRzAzMWs0S3JrZEFlRDF3RFQtVExpUXMxRl90RTA3QjA0WDY1bzZfZ1pKTFFRMHBpTGFobnhzNnJKLXVHNlpPdVFIVS0zdEVkTllqeXMwYUZNV24tbFFGb2t5Z3pQUVhYNmxNb3FEbS1LZ0FDZWFqdXc5bHZiMVlqVnZpUUUyeno3MF9HUmZtaUJPNEp4eGJDVE1iVURIcnc?oc=5",
-      "fonte": "GMC Online",
-      "publicado_em": "2026-12-19T09:27:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
