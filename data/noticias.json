@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-20T18:48:47.829749-03:00",
+  "atualizado_em": "2026-12-20T19:03:26.395734-03:00",
   "estatisticas": {
-    "critico": 25,
+    "critico": 26,
     "alto": 24,
     "medio": 2,
-    "baixo": 14
+    "baixo": 12
   },
   "itens": [
     {
@@ -338,17 +338,6 @@
       ]
     },
     {
-      "titulo": "Família busca arrecadar R$ 25 mil para traslado de vítimas da BR-376 - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb08zVThra1A2QlR4WUM0bjladURTNVdkS05KanBWRElZSnd3WWZOdkRYdmlDdlg0ZXVENGRwT3RBZW5TWDF6cWRPc1I4X2xPdTZILUdPXzlwLVVob05FOXN6QUNfTFpCYll4XzhKMmMzN0RTQnV2Q1g5Y3ItWEZYcDRSUkcxRUJtWkx4ZG5yc0pMdE53THQ3MjFmb1ZzeVVSTVlEQVJsMXVvZ1V5Qjl1azZBcFlHZDVQU1FB0gHGAUFVX3lxTFBrM29WWmpYNVVOcXJwSm1ocWU5RE1rRWc5dndGMm5QQU85WHBFWFBLc1JuUzhldFg1QV9VM21WSGlLZGFHczdGSGtmejJqaGd1ZDJoQ3hWdlEwSzgzaU0wMlI0UzVEaGZmRW5USjdDR1ZsdW1BRVg1WnRrb0RDcm5EbmhXOFYyMnBxOEl3M1pYVHpaRVUxWW5qWHRLQVJqRzByZC1scm1fN0ZsNFlHOVItdU93RERzZi1wLVlJb25GdEtnUVdnZw?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-20T12:04:34-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Colisão entre dois carros deixa quatro feridos na BR-277, em Céu Azul - Portal 24 horas",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNejFuUUZMNUF2cG9oSFFReVN3NmhUc0Q5OWVMUEJ3UWlpSEtxU3oxVDVIUmdNLUxleWw4c3hHdTRTbm9EUU5RUG9HZk55OU12TlZqVV9zR29xYnRvc1kwNFlJUlJKR0FtUFh0MHdsTG56MkNZanVnM29yVXpLRlpUclhGVEJQM3l2T3BWYUZ4d2VkeVhScEdKemhlU0ZKbkQxVFFwNlpTREpVYnlwNGFKZkh0NUk3TGxDMW1rVUYyRHJSZXY1TGtaaklkWGVmZw?oc=5",
       "fonte": "Portal 24 horas",
@@ -415,6 +404,17 @@
       ]
     },
     {
+      "titulo": "Vídeos - Colisão frontal entre carro e carreta deixa uma pessoa morta na BR-381, em São Gonçalo do Rio Abaixo - Itabira Online",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM09ZalpqX3pGLUhIbEg2bThKWWVGS2xFZ0xOREp4SHhHWmdsZnR0cW1zNnZvLU1IYzB4cTM0dS1jdXBRd24wdmhCWER2WmNfMkQ5Rk1oeFpBWHlJVVRRWk00UHVvaGNWanlhdzdoanNjMzduVkFXS2lnenZWbzI3VURNaGtIT3NBU0ZLQW5JWXJldXFYd3VFcFp5VTlRcGNiVy1NWXhNb3ZVX2doaW1XcjJqZm83S2dvc2hfTE5QcHptb0ZvMW82WTVnVEN2NkppVHBhdEFTSDlfdXU2UUQwRQ?oc=5",
+      "fonte": "Itabira Online",
+      "publicado_em": "2026-12-20T11:24:35-03:00",
+      "resumo": "Colisão frontal entre carro e carreta deixa uma pessoa morta na BR-381, em São Gonçalo do Rio Abaixo",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Inspetor da PRF visita motorista que sobreviveu a acidente grave na BR-153 - Gazeta de Rio Preto",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXBRSXVKdnlBdGVVUlpuYnlSZUpMMUhRcVRFd3R1ckJIcHUtSGZMd2ptNVdOVlIzVzB0RzYtWmxIbktPa0RORWk0WnBQajdtZ1BSNFROeF9fbjNQZkNYUUlSdVpKOWtvaS1DZ2FsVlhmVlZQaTJLVlhvbEVrbHJqZldOcFk2TEpCcFZQZF9EeVlvTDJOX1VvLUdtUnVnZWRrT0pVeU5POXR2Uk9jVHZNMA?oc=5",
       "fonte": "Gazeta de Rio Preto",
@@ -449,7 +449,7 @@
     },
     {
       "titulo": "Batida frontal entre carros deixa três pessoas feridas na BR-277, em Céu Azul - Catve",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcklTb3J6X0ZIbmstb0ZFcTd0bktVUTh6YTAzOGx3QlU4dUp2NVJEd1o1X3oxaGhScUZpbFJfRmRsSnVpZlNwcEUxaDFzQmdDSFBvcVgwUHl1T1BhbTVPRVNncFFIRC1XUVhvRzJvRVZhRXp1d1FiamlWQTJRc1N2NG1KYXNBdGJqRFFlWDFmM3gwanpPS3VSQUg0UTR0Z0lVVW1WaWJkdjQ5QmFVaWg1OQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyYTBFZ1Z2TEs5YUFNMGNPcUhFeW5CYV9SXzFJbHdRMFpWU19OdHVKdWhzRFVLWGlEUFVpbGc0MTR0MlB2d191TFYtSQ?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-20T09:58:23-03:00",
       "resumo": "",
@@ -709,17 +709,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Batida entre três carros mobiliza equipes na BR-277 - CGN",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeG1RcVlMWjFQUVlYZHdDbThQb0V0VDUtc1EzX0VUUDBmZU9JQjFZbG1fdHQyd3RfeWplekxEaDN1VFBzWmZxR2ZHVFJaMklhQ0c1MGowTWRIY1NaeG5tMEktYWtGUUxKUnJhQnl0LTZYWlEtcW0wQTVYVU1UeTJVZk1adThTRVAzS3I1NjRMbw?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-19T18:57:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
