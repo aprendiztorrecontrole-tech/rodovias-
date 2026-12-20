@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T05:49:30.448896-03:00",
+  "atualizado_em": "2026-12-20T05:53:25.357455-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -146,6 +146,24 @@
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
+      "cidade": "Irati",
+      "uf": "PR",
+      "temp": 16.8,
+      "sensacao": 18.0,
+      "umidade": 98,
+      "chuva_mm": 0.0,
+      "vento_kmh": 7.5,
+      "codigo": 1,
+      "condicao": "Predominantemente limpo",
+      "icone": "🌤️",
+      "max": 26.7,
+      "min": 16.5,
+      "prob_chuva": 69,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 15.6,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
       "cidade": "Paulo Frontin",
       "uf": "PR",
       "temp": 15.9,
@@ -180,6 +198,24 @@
       "chuva_prevista_mm": 0.2,
       "vento_max": 13.4,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
+      "cidade": "Porecatu",
+      "uf": "PR",
+      "temp": 21.4,
+      "sensacao": 24.8,
+      "umidade": 95,
+      "chuva_mm": 0.05,
+      "vento_kmh": 5.1,
+      "codigo": 51,
+      "condicao": "Chuvisco fraco",
+      "icone": "🌦️",
+      "max": 27.9,
+      "min": 21.4,
+      "prob_chuva": 88,
+      "chuva_prevista_mm": 5.1,
+      "vento_max": 11.8,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "São José dos Campos",
@@ -236,21 +272,21 @@
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
-      "cidade": "Conchal",
+      "cidade": "Cubatão",
       "uf": "SP",
-      "temp": 20.5,
-      "sensacao": 23.3,
-      "umidade": 97,
+      "temp": 25.7,
+      "sensacao": 30.6,
+      "umidade": 82,
       "chuva_mm": 0.0,
-      "vento_kmh": 7.1,
+      "vento_kmh": 2.2,
       "codigo": 3,
       "condicao": "Encoberto",
       "icone": "☁️",
-      "max": 29.2,
-      "min": 20.4,
-      "prob_chuva": 85,
-      "chuva_prevista_mm": 11.7,
-      "vento_max": 18.7,
+      "max": 30.5,
+      "min": 24.1,
+      "prob_chuva": 92,
+      "chuva_prevista_mm": 5.7,
+      "vento_max": 8.6,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
