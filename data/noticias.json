@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-20T20:00:28.708786-03:00",
+  "atualizado_em": "2026-12-20T20:15:21.724394-03:00",
   "estatisticas": {
-    "critico": 27,
-    "alto": 23,
+    "critico": 28,
+    "alto": 22,
     "medio": 1,
     "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Colisão entre carro e carreta deixa uma pessoa morta na BR-381 - Conexão 424",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX2VEd1pYRHBoUVhDR0xSWkpLUWdtNlRmcXRJVUoyVzJQSTF1RF9XMFdiTFdrNkdYVDZReGM5LXpwYmtoMWJINjVOclhGWGlkWDBWWk5IZlFRR0kxRmNYcldnR0RqYmhSanM0UTk1VWdxUHFOckhwQmUzNWNXb2pVaWhVRTlhZUw2MkwxSi1qS2gwVi00dzFHX29SWm4xb1lsYzJoaw?oc=5",
+      "fonte": "Conexão 424",
+      "publicado_em": "2026-12-20T20:02:57-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Vítima fatal de acidente na BR-381 era de João Monlevade - ItabiraNet",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZmhFNWxyNF9YYXhmZEtpLWltTXg2SjVGMHNWMUtwbDBWakp6Mkx2S1I4Mm44OElPYlhlQldfRWZEZmstZXhPZk5kOHVyZ25PNk1XcHg1REJHNWZUaWZiU09ybGFWVzhob3RDR3lMTUlKdm8wMEY4YXFPMVlGYjNVM0tIX3psWXhyaFBJ?oc=5",
@@ -36,6 +47,17 @@
       "publicado_em": "2026-12-20T18:30:09-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-116 deixa um morto e três feridos graves em Capão do Leão - Agora RS",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaEF0d3ZUWXZGMDJDNzRjRmM0ZWZSaXloYzBhQ0dPaHB4aDFVb21JNWpEWjVRTE5aUjVkS0xyckRaNFlKWWgzYUVTclh1dTh6SHQtNXEtQ3B5c0FsVlJEbjJmZW9hQXR0V1dJdjZDQmNhUFczT2pLMFBQMC1LaHhxaXlrbHNhWDV5akJLM2gtWQ?oc=5",
+      "fonte": "Agora RS",
+      "publicado_em": "2026-12-20T17:53:22-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -360,6 +382,17 @@
       ]
     },
     {
+      "titulo": "Família busca arrecadar R$ 25 mil para traslado de vítimas da BR-376 - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb08zVThra1A2QlR4WUM0bjladURTNVdkS05KanBWRElZSnd3WWZOdkRYdmlDdlg0ZXVENGRwT3RBZW5TWDF6cWRPc1I4X2xPdTZILUdPXzlwLVVob05FOXN6QUNfTFpCYll4XzhKMmMzN0RTQnV2Q1g5Y3ItWEZYcDRSUkcxRUJtWkx4ZG5yc0pMdE53THQ3MjFmb1ZzeVVSTVlEQVJsMXVvZ1V5Qjl1azZBcFlHZDVQU1FB0gHGAUFVX3lxTFBrM29WWmpYNVVOcXJwSm1ocWU5RE1rRWc5dndGMm5QQU85WHBFWFBLc1JuUzhldFg1QV9VM21WSGlLZGFHczdGSGtmejJqaGd1ZDJoQ3hWdlEwSzgzaU0wMlI0UzVEaGZmRW5USjdDR1ZsdW1BRVg1WnRrb0RDcm5EbmhXOFYyMnBxOEl3M1pYVHpaRVUxWW5qWHRLQVJqRzByZC1scm1fN0ZsNFlHOVItdU93RERzZi1wLVlJb25GdEtnUVdnZw?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-20T12:04:34-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Colisão entre dois carros deixa quatro feridos na BR-277, em Céu Azul - Portal 24 horas",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNejFuUUZMNUF2cG9oSFFReVN3NmhUc0Q5OWVMUEJ3UWlpSEtxU3oxVDVIUmdNLUxleWw4c3hHdTRTbm9EUU5RUG9HZk55OU12TlZqVV9zR29xYnRvc1kwNFlJUlJKR0FtUFh0MHdsTG56MkNZanVnM29yVXpLRlpUclhGVEJQM3l2T3BWYUZ4d2VkeVhScEdKemhlU0ZKbkQxVFFwNlpTREpVYnlwNGFKZkh0NUk3TGxDMW1rVUYyRHJSZXY1TGtaaklkWGVmZw?oc=5",
       "fonte": "Portal 24 horas",
@@ -504,7 +537,7 @@
     },
     {
       "titulo": "Cinco pessoas ficam feridas após Chevette bater na traseira de caminhão na PR-151 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOXlSSkVDNk5sSjhMYnlPdXlrdFJ5S3NJZGxjS0QtcENFbmJaWGdicHFRTjJTWmNqQlhfWXYzV2lnYUh2dUxJZzV0ajBSaUV3bW1IWWJfbV90dTFyTmtmeUp2VEltSTZqTFVwbXpzRTV6UnlPOVBMNVVQeHo2NHBaUnFuZUh1MEJuSkY1R0UyckM3ZHpoMG1LR014RklmWnRYWGVoNmNac1N2QjRCSlViWjlPUmpvc2M?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KWk5ibWRvclNVMktNblFxNEdja2YzWnE4dGluVGVHaXpkVi1Ja0RjdjM3d2xHclR5c2VNZ2xiRmo2aHNfN2RKcVkxOA?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-20T09:25:28-03:00",
       "resumo": "",
@@ -624,17 +657,6 @@
       ]
     },
     {
-      "titulo": "Quatro pessoas da mesma família morrem em colisão na BR-116 entre Jampruca e Campanário - Diário Tribuna",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vNy1HUjZqcGJXTlM3cEJmWmw4Mk5iODJrT0Zoa3lyLXEwQlB2c3dwdFdmOExIMEdTdDN5Q3FEZU5oZ1Y2SDdna0FpQVJZZw?oc=5",
-      "fonte": "Diário Tribuna",
-      "publicado_em": "2026-12-20T07:22:30-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Motociclista fica ferido após bater na traseira de carro no acesso da BR-369, em Apucarana - Canal 38",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMm5LTGE5VlJqamZmLTI5TkkyQXZSWDBYbTVtR3czbjYyOGVjeU81T0ljWXhERTRRUTFZczR3c0x2U3lnZjhyd19ZSzJYZU5qUTBlbk9LUXpnbkxTbW9KNk0xOVFiTXpuWFZtQk00QUhhb2N1c3k2SlZhOGRDZDYwYlpmdzVRUFVuQ3RQZUlsYU9YYkl1aDJvVmNrRzZ5R0VaWVQ4YlZMdTNod2pWbHFNeURPbw?oc=5",
       "fonte": "Canal 38",
@@ -676,28 +698,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Batida na BR-381 deixa dois gravemente feridos e trava trecho em Betim - Por Dentro de Tudo",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWNfQVdGbko5VVB2NHprMl9paWxrM3NtRWRxRzduTERIbFA0Um1DOENoSUZtaXFaTnEzZm9LZ1hySW9FYm5MU2tXVHhzSkxsMWl5VVVnR1d3WEFuOE5HTGVZMVJEbVltMDlJUGFGZS01UmhyUXZvTk5GTHdPLXBVNXh6aWFtQzE3eXJTeHYwN3NuN1JLSjYxYmtKTzVuQTZOTjNhWg?oc=5",
-      "fonte": "Por Dentro de Tudo",
-      "publicado_em": "2026-12-19T20:14:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-116 em Jampruca (MG) mata família de 4 - folhadepatrocinio.com",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIdUhGN1hSSGk1SUJ1TzMtVGh4dkl0ZC04WGJsVGNlQ3N1R05VWHVJeFp6TGxReVphQ1hsVG9MTlk3Q0ZQNE0xVG5xLTRzT2JBTExtX0FmalREZjJVLXN1aHA4OHdlemNVWXAzRXV4dngxRDFfOUlDNHp3?oc=5",
-      "fonte": "folhadepatrocinio.com",
-      "publicado_em": "2026-12-19T20:02:59-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
