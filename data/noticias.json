@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-20T20:39:23.948763-03:00",
+  "atualizado_em": "2026-12-20T20:56:11.224969-03:00",
   "estatisticas": {
-    "critico": 28,
-    "alto": 23,
+    "critico": 29,
+    "alto": 21,
     "medio": 0,
-    "baixo": 12
+    "baixo": 13
   },
   "itens": [
     {
@@ -30,23 +30,12 @@
       ]
     },
     {
-      "titulo": "Governo libera R$ 80 milhões para obras na BR-116, incluindo o trecho da morte; mais R$ 20 milhões são prometidos para 2027 - abc+",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWlNMaXAyU1Y1TWt5djBCRFJIMmZDOFA5aVFuZkR3cnBZeF9yRWhnbzZqTGtJYUxPUzIyMXozLUdYcnQwOHRyRHFqR2JzUm5mT0xtVk9hMHMyV3NiaXBUUXVsQVhpX2tDZW1uUlFqSkpOWGJsSHg2NjdCWU5aZDNfVHZiaXhBLW03UUpCMG5ncURZaXhvenljeng4TFJIZkxwbUdKMkdCdGFkMjJKWTZ1VUxlUFJONmdkYWI3RExSbl9mYnlWekVqcXFRZWpPZ1dadGtRQzNfNHIwMFhlWWNIWnhOSHBiQW5fWVMzdTJONkJaNmJ2NnVlb3MxYW1pZw?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-20T19:00:00-03:00",
+      "titulo": "Acidente na BR-116 deixa um morto e três feridos graves em Capão do Leão - Agora RS",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaEF0d3ZUWXZGMDJDNzRjRmM0ZWZSaXloYzBhQ0dPaHB4aDFVb21JNWpEWjVRTE5aUjVkS0xyckRaNFlKWWgzYUVTclh1dTh6SHQtNXEtQ3B5c0FsVlJEbjJmZW9hQXR0V1dJdjZDQmNhUFczT2pLMFBQMC1LaHhxaXlrbHNhWDV5akJLM2gtWQ?oc=5",
+      "fonte": "Agora RS",
+      "publicado_em": "2026-12-20T17:53:22-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaldubXhBMHh3SzJweXFSOFhDc3JDTEVYZV83MGc0ZzFhb1J0M2xPNVNsQlJLdkh1dmFhRjlnTHZYS01FYUJCcXNpU184VURTY21WZTcyOE1sc28tVG0xYlllcFhrUVpfRnVER2hBX0dIbjVWT2JFWHNFMUkxdkcxZWxHRFBWUzhCN3IxcllHWGcyaVd3ZXRsZGFjaEUwVXJOVTFHWENESmVVbS1pTF8zZFRrX0FBTFAxaHQ0Yncwdjc?oc=5",
-      "fonte": "O Diário de Teresópolis",
-      "publicado_em": "2026-12-20T18:30:09-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -71,6 +60,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Caminhão tombado na BR 116, em São Marcos, ainda não possui perspectiva para ser retirado do acostamento da rodovia. - Rádio Caxias",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPanlJVkJ1bDRqQU9KMlRYQ2VReEgtcXF2aGItOWRrM0NvWjRPSVl5dHYtNTUtLTlRMUljWUgtTjVGUUVDbklRMnUxQVZ0VTNaSERYdHh3UlZVYlZOZkh0RlVudjNZRUpZdVR1NlphUkE2T3R1d1hjRGdqYUZNdUFnb2k3Z3NTREFpa0xYV2FnRmNFZnpTMU9PYnVwQ0tzV1MwSlMzT2pvRGc5UXE0UzQxQzFUeWlSdmNrMUtWTzBRVE1NRnNQVFlBampITTk0S2VYalVpeFBHbC03M0RQNUE?oc=5",
+      "fonte": "Rádio Caxias",
+      "publicado_em": "2026-12-20T17:12:22-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -195,17 +195,6 @@
       ]
     },
     {
-      "titulo": "Caminhão tomba na BR-376 em Mauá da Serra - CGN",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVGb3JlelZMdXpjVXpGUDEtWVBKQnlWTEVxZjV6bHNLR3FRT3o1dkhHMmFLdzlSWWIyNWxLYW9oX1Y2T2hQajE1N0dlbm45dFJTRzVTa3NlbjBfQmZwNFVCWW5OdEVYcy0ta1VTUF9zc3M3eXRKNmU5eWRWNk91b3FR?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-20T15:14:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-381 deixa uma pessoa morta em São Gonçalo - Correio do Povo Penedo",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSFNTV3cyUmlCdmlEYUU4bnRjZW5tTUxnV1pLdVRVZkdib2hhMHo5MExwaW9vMmRiNzlZTGpNYlFyNHM3MEdHc05JZEFCZllDTU1FRXJGMEd2a05wc2hBaDVfZXBQMk1XcnVvVElOajJITFQ2LU5kRmNNYWczazRMcUtwZW9ZeTdlWmlSdDdWN29zd3I4STdnYXJpYzktM2xrSkN4RXBhWHJvUHM?oc=5",
       "fonte": "Correio do Povo Penedo",
@@ -236,6 +225,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Batida entre carro e caminhão deixa cinco homens feridos na PR-151 - Tarobá",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTW1YMGpjWldVZ2cyTmp5eGwtMk1FYm5sVjBMVUtpenRfazhWTVRRUW5RMVk5OXRhdTdVanFNbnYzX2hmWndjR2NSMkN2TFZvYXVIUmVUS1FIUDBwd0JsUnh3WjJ4LWlFMjJtS25YbWUwd2RlNVozWlpqSjFQZFBqXzI1LVEyTEVkT0ZIX0U4endhalJCblFLRExrOVdnMS1iT0psbEhqaw?oc=5",
+      "fonte": "Tarobá",
+      "publicado_em": "2026-12-20T14:57:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -346,17 +346,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Tombamento de caminhão causa bloqueio na BR-116, em Jaguaribe - O POVO",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVVVLUkR4ZHZTT3BuWWhJazg4akgydXlENFZBZFBlbkFVVzhpNjhnMWU0YzRCTHNOcXRBRy1kWWE2NXY5ZlRNdzhmLTE4NkVMbnhKelV4UklaMXNxMERMUlBNd1N3dl9zUFBvRUlabGl1dGVRTWplWURtS05qc29QN2NmZXA1dTRqZF9mYkpaU3lzSWRCUXpmbVBsMDlDVS1ab2RPdU0yNjZ5SmVRWm5DWHNOVEc2OUJINGhuNWdGcVVWbzJn?oc=5",
-      "fonte": "O POVO",
-      "publicado_em": "2026-12-20T13:20:14-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -654,6 +643,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Quatro pessoas da mesma família morrem em colisão na BR-116 entre Jampruca e Campanário - Diário Tribuna",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vNy1HUjZqcGJXTlM3cEJmWmw4Mk5iODJrT0Zoa3lyLXEwQlB2c3dwdFdmOExIMEdTdDN5Q3FEZU5oZ1Y2SDdna0FpQVJZZw?oc=5",
+      "fonte": "Diário Tribuna",
+      "publicado_em": "2026-12-20T07:22:30-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
