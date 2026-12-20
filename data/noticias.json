@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-20T15:01:52.016401-03:00",
+  "atualizado_em": "2026-12-20T15:03:32.173039-03:00",
   "estatisticas": {
-    "critico": 22,
-    "alto": 23,
+    "critico": 23,
+    "alto": 22,
     "medio": 2,
-    "baixo": 10
+    "baixo": 13
   },
   "itens": [
     {
@@ -85,17 +85,6 @@
       ]
     },
     {
-      "titulo": "Acidente deixa uma pessoa ferida na BR-153. - G1",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcU1jRmhQTEpLUnlGZFFvMVh0RU5zeVZLVUs4ZzhncWpVdkR5RW05UWU4ZVd3UUpfVzRraEV2eENXbFJZTmdGd0RJcG5IcmNucGk3bFFLT1hYbVhZTFVjWXJoMHFQc0lyZlh0SlA5dDlhQUZDRTVob0hjbTZpWVFJclhWT3JsV29LS0hLZXhRMjVUZ1hOYktIZUtjVEllUdIBrAFBVV95cUxOejZyODNMUm9QblQ4THRsX3ZocXM5LWFNNEhTVVNQS1BKZnlOWXI3NDJfSFhETFF6SU4zRkstbEQ5RjBzMmF1SU1iWmtZNnJ5c2hRU05TcnROQmlUb2hFNUNpMk9JVDJMVEJIMWc5ZnVsdjJMcHVjbVFMaXNrQi1BSHhzd1ZfOU01MzN4LVFVdi1IaHdCd1ZwckN0SG9zRlVhWWU2STJEREF2U0dK?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-20T13:29:52-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Tombamento de caminhão causa bloqueio na BR-116, em Jaguaribe - O POVO",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVVVLUkR4ZHZTT3BuWWhJazg4akgydXlENFZBZFBlbkFVVzhpNjhnMWU0YzRCTHNOcXRBRy1kWWE2NXY5ZlRNdzhmLTE4NkVMbnhKelV4UklaMXNxMERMUlBNd1N3dl9zUFBvRUlabGl1dGVRTWplWURtS05qc29QN2NmZXA1dTRqZF9mYkpaU3lzSWRCUXpmbVBsMDlDVS1ab2RPdU0yNjZ5SmVRWm5DWHNOVEc2OUJINGhuNWdGcVVWbzJn?oc=5",
       "fonte": "O POVO",
@@ -129,17 +118,6 @@
       ]
     },
     {
-      "titulo": "COLISÃO TRASEIRA ENTRE CHEVETTE E CARRETA DEIXA CINCO FERIDOS NA PR-151 - VOZ DO POVO ARAPOTI",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU1JhaE9rNjlGSDA1dFR3dHFuV3JWMk5CcmlxWDBQeXVWd3ZmMHB0NUhMdjRpckVqTDJyWEl5VUw2WmctOFVQXzl0RGxWUEQ1MC1XZThVbXltTGE5S2FaZVRXbDdIcmdCaVNqM05ucEJ5QzIwM0E0U2liZU9FUGFXZTktZTQzTElC?oc=5",
-      "fonte": "VOZ DO POVO ARAPOTI",
-      "publicado_em": "2026-12-20T12:38:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaldubXhBMHh3SzJweXFSOFhDc3JDTEVYZV83MGc0ZzFhb1J0M2xPNVNsQlJLdkh1dmFhRjlnTHZYS01FYUJCcXNpU184VURTY21WZTcyOE1sc28tVG0xYlllcFhrUVpfRnVER2hBX0dIbjVWT2JFWHNFMUkxdkcxZWxHRFBWUzhCN3IxcllHWGcyaVd3ZXRsZGFjaEUwVXJOVTFHWENESmVVbS1pTF8zZFRrX0FBTFAxaHQ0Yncwdjc?oc=5",
       "fonte": "O Diário de Teresópolis",
@@ -148,6 +126,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "PRF atende grave acidente de trânsito com 04 óbitos na BR-376, em Ortigueira - Jornal Repórter do Vale",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUx6M2FrVUJTa2FBZkZNM2dOLVNfVVZPQjR3czgwYm1LRkhZN3dtX3ZkMmt1VlEwTFFsZmRfM3BMZVZBMlROUXlSUDI2bUZjX3lWRjVyNnVIaHYwdFB4MFBTNlFZLTdaSEEzNjBWdjdsNU9NS1R6OGZYZ2xIcTkwOHFocE1ITGFrNDJ0ekRqaklCdV9iTnBwcEdvOXY0YmtGOGZlbHlrRWhraS1ZREE?oc=5",
+      "fonte": "Jornal Repórter do Vale",
+      "publicado_em": "2026-12-20T12:18:08-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -327,6 +316,17 @@
       ]
     },
     {
+      "titulo": "Carreta com soja tomba na BR-376 em Mauá da Serra; motorista é socorrido - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd3p5T1VkOHV3aDJwMlJYdUZkTjVpWlU1RDBuQWxmVlVFY0M3cE1iUVc4ZFJYclNlYUZEQlhJWmo0TUt5cHJPR1VUVllXVVBVZkxHckJvdXBKSTE2SFRTRDM5cFROU2R0MFFIVFlxM0VUc0x0QnNlbV80OVJ6RzFiaXpZTWloajZzaXdyckxRbzVKTHZWU0hkUWZMSlFoTy1OelFEM1BoQlFJcFRTQmM1RWdvb2dXcXkzR1NoYkg0czIzYThFNU9TZNIB0wFBVV95cUxORTQ1ZEJzTWxZMFo1Z0J0UThpV1M5S19ZbEdlMGRNTjVlUlVUbVpVdXBKWmFONWZhelY4blF5SmpTeGJ0WDVwU3ZNT05QZjN2RWlHeTNTR1ZFb2M3MGtsSHZra0lHRkJ0VVVObXExbTgzN3poR29wb1dOLWpWTWhfbUpuNng0X3ZreE54SE4tc3R6eWE0dkFfZkExUkVPMi1EbE9JLUNvVk5XWHRXSl9mdm5jSmtJZDVRN1p1aHh4WjRHNXVrb09qdXY2WnREYXlrMklZ?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-20T09:20:36-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Homem de 63 anos morre atropelado na BR-277, em Campo Largo - aRede - aRede",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU19tZkRoUEFuZjZrdzlyLWpTRUhhSXhSc3VRc0VOXzhIdENVX1Z5NTk0clFkcC1NWEpaTC14aGhpNWdyRVZLcHU5ZkZoZHVhQkV1MzJ2a2tvcE5NcDlhOVI1WGZMcWcyWGJrU1NaZ2tFSWgwTzZwdGZWcWJuYjY4N1BhV3hQVDk0emVldHg4eDNHZGRuUjFSTVhfSGx6Z9IBpgFBVV95cUxPM0Q4ek82d3pjMXM5V096YUE3Zm1HWW1DQWktTXRkTTJvNnlBcE9wd2RvVWdLNnQyOGxCWTB3X1dpQ2FoNHJRbS1mYXBFbjI3dnJ6eXdYalcxeDUtNVJiTUNINDNZQkZjX3o2X29VWXhuZWc4YXNqV000dUpoVFBwMmtOQUh1R1pORzVvSndLajdYSHZNbG5Ec2FyU0xUVjM2SGFnQ3hR?oc=5",
       "fonte": "aRede",
@@ -335,6 +335,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Carreta de soja tomba em Mauá da Serra: motorista é levado a Apucarana e PRF trabalha no destombamento na BR-376 - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xSFlRZEdqQ0ZhNTNzVGtwTl9wV1ZxSzExRkE2VXBBd0hHRm1DZkZWdmY4WVlXZ2w0OFVjN2xxNW5oX3B3TjJOR3hMLXdGcXQxNUgySUdXR0Z5T0QyNk5objJvaE1QSjRCN3ZXYUFjU2ozSDFHZzhWSEdGcw?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-20T09:16:04-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -470,17 +481,6 @@
       ]
     },
     {
-      "titulo": "Cheia do Rio Dourados interdita novamente BR-376 entre Dourados e Fátima do Sul; MS tem 32 bloqueios - Folha de Dourados",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSnVKS0loSktqcEU1bFlEZTJocW04Nzlob3g0SmlBbGk0TkZacFE3cVhtSmltNFpkdUhJLVIzTlU2YndqYUNrcldYTy1ma0pDZmRqZFVIalFQbjlGVXhFenBuNGl3VExBNGhCN01MVWdWLWNwemlKaW0tTjhVVlI0M1V2QjFoTDVmdzEyVnE0SU5ZSVlfZktHbnpqcThDQy1SNGp6aU1OUE1NMXdpMmhSZkdNOUdNYkdEVE1EdEJPUk12eExmOXFJVHhUWjhOMVd1?oc=5",
-      "fonte": "Folha de Dourados",
-      "publicado_em": "2026-12-19T20:19:35-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Batida na BR-381 deixa dois gravemente feridos e trava trecho em Betim - Por Dentro de Tudo",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWNfQVdGbko5VVB2NHprMl9paWxrM3NtRWRxRzduTERIbFA0Um1DOENoSUZtaXFaTnEzZm9LZ1hySW9FYm5MU2tXVHhzSkxsMWl5VVVnR1d3WEFuOE5HTGVZMVJEbVltMDlJUGFGZS01UmhyUXZvTk5GTHdPLXBVNXh6aWFtQzE3eXJTeHYwN3NuN1JLSjYxYmtKTzVuQTZOTjNhWg?oc=5",
       "fonte": "Por Dentro de Tudo",
@@ -489,6 +489,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-116 em Jampruca (MG) mata família de 4 - folhadepatrocinio.com",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIdUhGN1hSSGk1SUJ1TzMtVGh4dkl0ZC04WGJsVGNlQ3N1R05VWHVJeFp6TGxReVphQ1hsVG9MTlk3Q0ZQNE0xVG5xLTRzT2JBTExtX0FmalREZjJVLXN1aHA4OHdlemNVWXAzRXV4dngxRDFfOUlDNHp3?oc=5",
+      "fonte": "folhadepatrocinio.com",
+      "publicado_em": "2026-12-19T20:02:59-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -531,6 +542,17 @@
       "publicado_em": "2026-12-19T18:15:00-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "A 19-year-old is injured in accident on PR-151 in Castro - bntonline.com.br",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWVJNHBzamhVWk5BNjhFVEoyQnh2ZnhLTzZUbEpidXhaam0xaEE0Zmhfd0dGSUJMSlVWSlA4MndnUEhvX0hwOGJMeVI1WHJxZEdwcjVjSGh4VHhJSmgwcElPaXl1eUZKZUNtQkF1c1RtQ2J2YXBLVjBNOG9nN3JUdXVWVnJENDU1SkZiR0RjeGlVUU94R2Q4?oc=5",
+      "fonte": "bntonline.com.br",
+      "publicado_em": "2026-12-19T18:15:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "PR-151"
       ]
@@ -632,6 +654,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "BR-376 é liberada por uma hora entre Fátima do Sul e Dourados, à espera da avaliação de técnicos do DNIT - Fátima em Dia",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeUZZOG9xUXo1cmdiNXpZT1otOUNSX1piLWpWaXNSVWtuSlVGc3h0NWYteFhOTDBYZllmR0JaZ3RCYU1uQk4xM0JGa2JYU0pWZlF3T3gtSDZmQmhaVFJOWTc4YzVKOHhLYkY0ZVBCSmY2OXI3SW5EX29rV2lEb0dSRjJ2WDFEOVBGOTBMNjhOX1VPMUppcERsM2Z0ZG53RW5femNROXV5cE9xVWo3Qm1JUA?oc=5",
+      "fonte": "Fátima em Dia",
+      "publicado_em": "2026-12-19T15:09:18-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     }
   ]
