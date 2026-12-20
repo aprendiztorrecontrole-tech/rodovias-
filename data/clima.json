@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T14:21:01.821544-03:00",
+  "atualizado_em": "2026-12-20T14:22:29.435572-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -324,24 +324,6 @@
       "chuva_prevista_mm": 0.2,
       "vento_max": 22.6,
       "alerta": null
-    },
-    {
-      "cidade": "Guararema",
-      "uf": "SP",
-      "temp": 29.1,
-      "sensacao": 30.8,
-      "umidade": 54,
-      "chuva_mm": 0.0,
-      "vento_kmh": 20.3,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 29.2,
-      "min": 19.1,
-      "prob_chuva": 80,
-      "chuva_prevista_mm": 0.1,
-      "vento_max": 22.9,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Candiota",
