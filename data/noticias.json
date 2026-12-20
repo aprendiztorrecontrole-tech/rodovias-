@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-20T12:39:06.940190-03:00",
+  "atualizado_em": "2026-12-20T12:45:01.281413-03:00",
   "estatisticas": {
     "critico": 25,
-    "alto": 25,
+    "alto": 26,
     "medio": 0,
-    "baixo": 13
+    "baixo": 14
   },
   "itens": [
     {
@@ -126,6 +126,17 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "\"Saiu do carro cambaleando\": Motorista atinge duas motos e bate em mureta da BR-116 - abc+",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQOHYxR0Nfa2J6cGozRGVuMjk5RVZBZWRaOG1MM2g4YkthX3ZnbEloS20xN3Q4eTlXdEhtVHlvM19WZVlfVXFtWjRsRzl2bG8xRU93R1plRVNGMXZfS0ZwekVsRXpOWjdmTmdHREZaSWh2a1FKc2U2V1B4STJjaEtuQVpEN1FNNllaY0NnSC1OS1hZOC15Q0tRNU1PMGlXczZqR21DSlN4OHhNVDRnV2VlczFhVGs4M2FJQzNHZ3lUY0J3QzAtZDlyNDlkMk5YTUJGc0xvYklOLVRvaFhXS3NCU2l2VGs5WnVldTRVLTlWLUs?oc=5",
+      "fonte": "abc+",
+      "publicado_em": "2026-12-20T10:57:08-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -630,6 +641,17 @@
       "publicado_em": "2026-12-19T14:11:00-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "BR-376 É TOTALMENTE INTERDITADA ENTRE FÁTIMA DO SUL E DOURADOS APÓS ÁGUA INVADIR A PISTA - Fátima em Dia",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1La19rOUx1QVJ5MTZzcUI4QWZrY3lOZE96YlRjTlNpeF9objd5ZG1ESEFyWmMycWhma3BMSk1ZME1Xd2lLeWVjalEtSGw0cUNLNWE3WQ?oc=5",
+      "fonte": "Fátima em Dia",
+      "publicado_em": "2026-12-19T13:58:07-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-376"
       ]
