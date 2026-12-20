@@ -1,12 +1,45 @@
 {
-  "atualizado_em": "2026-12-20T16:28:26.653051-03:00",
+  "atualizado_em": "2026-12-20T16:44:11.031160-03:00",
   "estatisticas": {
-    "critico": 21,
-    "alto": 27,
+    "critico": 26,
+    "alto": 26,
     "medio": 2,
     "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Motociclista morre em acidente com carro na Rodovia dos Bandeirantes em Campinas - Portal VV8",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbGtBZTlaUVIxZVU4UzJHc2luWFlsRl9EQkNqUHlVMDJ3Q0h1MHNaRkUwS3V3NU5sajFvWHpEVWg4NlA0VUlqMFpxWjU4aUJiOHZGeDNzNzU3RVhNbG91NTM3WGF1RkhZTjVQTTRNQnpiMjVPVEV6SjRUZXlDdFZqT0tSWXdxT2F5NGpEMmNPM19rWjZDQVB6T0F5N2ZYVExfNXVTTkhPNzhpR1lCcGt0cFhPbUdHYzhwUy00?oc=5",
+      "fonte": "Portal VV8",
+      "publicado_em": "2026-12-20T16:34:29-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre após acidente com carro na Rodovia dos Bandeirantes em Campinas - www.radioviramundo.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa2hNWDZYOVpsSURpNHRCS1gyNnBlWXJ4dG1pSXl3N05HWDhZZG0zSmY0eVpJMUV4d0MxanpDWElldDFHZHMxTm8ySnNpeTJ1MGJCM3dkLTl2SWNXVHZ6cDdtcldDWGFUWXIzWDQ3QjFhWTNqTDdyYjlmX0N4eHJvd1AyMldSSXhiTkRCek5DUmlUV0lVbUdZVjBVOWlvdXhhY2RlaHY1aTlyMUdCbkJDU1RNY01LcXh6dWc?oc=5",
+      "fonte": "www.radioviramundo.com",
+      "publicado_em": "2026-12-20T16:32:14-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre após acidente com carro na Rodovia dos Bandeirantes em Campinas - G1",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcXc2aTNjWDd0MXA2MUZUellEX3RHWjBpS3FjWXJ4aHJEN3dOQjY4dmttbkpHU2pXaGZDVUlvR3FISDhVN1doczhFUWhWdWt0RkszU0E5YWJsUnZvc1cxbEZOTEYyTmJSVURBUmg1eHYtUktFTWI4a3cyajVVcGxFdy12Z0VlR3BJV3g0M2dZeEdrcEJaOGpXdFh2Qk40QXMyeEpoaVpRMkFac2JmeGs5NXhjcFZjZDFDQXR0U1BHUXhsUFV1S1RjUUd3dWtNSjAwWTdiMkpablFSTGtRRGk3NtIB7wFBVV95cUxOX3pLaVBhemF2WUpBRmgzV2E5aEVVNER5b3E4UVRyVDFEaTJEN21JU0NkRkRvel9fTXhFZi1PNC1IRzUzRDZ1Z0ZxNUJ4d0R0YVE5QTB2TS1iWnptenkxU19xMy1FRHhzQlpzZDFwcVZNWVcyRmNyZ3F3SDJVTE1VYlRRTzJsMWFJa1FKMHAxWHFxNXhYdjdOQks0eWJrd3R4anAyRTJrdDV2dENlQnoxOWkwRnNkY0VhQzZGbmJJZXF1M19vSk1uUlBLTEdmSEo3WlF2S1BrcjBZTGlwUkl0N1BQaWh5a0Y5bDZpZmVFYw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-20T16:27:24-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
+      ]
+    },
     {
       "titulo": "Motorista fica ferido após colisão lateral na PR-151 em Palmeira - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSzJWazMxV0tyVkdYa1FjOG5SakZnQmIyRmlfTkN1UXF6NVdScjdNMndsNm9FNVpscndSWVluYzBBZFVEUlJwTXA4Ull4WDhDX0p5RTJibzQyNDRKRWpSUmx0RzV5NFFrS29DbDhZQVoyaVJrMmVXUmtmbjJhT1YxNHA3YnBRWElUTzd0dm5RZ24ycnhw?oc=5",
@@ -34,6 +67,17 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGlIMng1NXdfNU85eWdRdWhyMHFSX3UxUkFVUWp5M0NGckNzT2RneVdwWk1BbmZERFAyc2paOGRfWmZxUWI4UTVBZTNIZEFVQW9JZTNNTGNEdkxBN0NJNGx2dkNfMkpfbkhMd011RTdRNVJuVkc1QUpzZjc5WldPbEU2REFZRm9ueW4tT2Y1ZmdkM0ZNUF9xMVBpUU1sblp5X01kQTF3cUV4Uk1DWUE?oc=5",
       "fonte": "Marechal News",
       "publicado_em": "2026-12-20T15:49:28-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Idosa de 71 anos morre e motorista fica ferido após carro bater contra carreta na BR-153 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSFFhbENERktncEd3U2JkZHBvSEpGYUhIQUlNcklQaWZqQVB2cXktS3VuS1BvSzMwSjFmcTdPWTkweHluZEZiN0UzbGhPTVpQb0ozRnZ5SExBdUxkVVRBZnp4NGgyU0h3OW13R3M3clZRSV9Ma3dvRUFEZmdpSFNfdGtaOE1FVU4yeDMxWFFIai1vbFJveHhaMEFmazc2Y21BdXlLc3IxZ3FRNUgxMHpIaUQyYnRjbnh5SUEzMy1aN255d9IBxwFBVV95cUxQT2JDcHpkMlF4c0RpbmNkNVNvQVJZSVJlY3Q1Z2ZFTm0xVy1NdkxNWFNuV1NXRUlhVU9wbWg5OU5aV2dNd3gwMUN1UUJDdy1MSHJLbGk3Rmo2LWRLTnE0Sjd2RGVkbDhjcll4NktZWEotTjhyR0FReDBQa3Q2U01UX1RWNFhHUjVoS0VjUWlSQXF6QVQ3WU1zN2J2b1Uycm9OZExFaUdoTi1pU19PNDZFZmNQMDlMWGMyUzBkOENnRmpxNkg3Uy1v?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-20T15:45:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -426,6 +470,17 @@
       ]
     },
     {
+      "titulo": "Carreta de soja tomba em Mauá da Serra: motorista é levado a Apucarana e PRF trabalha no destombamento na BR-376 - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xSFlRZEdqQ0ZhNTNzVGtwTl9wV1ZxSzExRkE2VXBBd0hHRm1DZkZWdmY4WVlXZ2w0OFVjN2xxNW5oX3B3TjJOR3hMLXdGcXQxNUgySUdXR0Z5T0QyNk5objJvaE1QSjRCN3ZXYUFjU2ozSDFHZzhWSEdGcw?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-20T09:16:04-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Carreta com carga de soja tomba na BR-376 em Mauá da Serra - Cambira Notícias",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdzFhcU1LbUxmZUpDSXJrdEtKNV9VR2tOMHcwLU9lR3dSbktLSkN1cmZGR2NybGJ5SmJycTByU3JqTWY4bnRtWjFxUTZmWXlzemx1dWRJNmhRRjc0ZXM5bWlPYVNPV2xockxYS1BKNzFhbkRnelJNU21UODZVbGFvTlFBUGFyYXNUdmItMHU1bU9QYmUy?oc=5",
       "fonte": "Cambira Notícias",
@@ -456,6 +511,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Identificados pai, mãe e filhos que morreram em acidente na BR-376 - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaGJyT3dNUnA1WmZrbkJDY3k5MExwWTRtZ0xBOE5zWEd6N29mLWh3VzZ4UDNfUTV0bm1CaFNERmhfakNQQmlNc3BYcnpzNFlzYTZNSTdWakVxRThDOXRYOE5rV01zRENfUTZlYm5VNWNoU3h1UXVsRFVyYXQwZGtPMEZNdjZjc3NqenNIWVExT1JLRlZBME5sV2RpX1VYeENmbkZlYm9TeHhXRDM2?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-20T08:37:52-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -533,17 +599,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Cheia do Rio Dourados interdita novamente BR-376 entre Dourados e Fátima do Sul; MS tem 32 bloqueios - Folha de Dourados",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSnVKS0loSktqcEU1bFlEZTJocW04Nzlob3g0SmlBbGk0TkZacFE3cVhtSmltNFpkdUhJLVIzTlU2YndqYUNrcldYTy1ma0pDZmRqZFVIalFQbjlGVXhFenBuNGl3VExBNGhCN01MVWdWLWNwemlKaW0tTjhVVlI0M1V2QjFoTDVmdzEyVnE0SU5ZSVlfZktHbnpqcThDQy1SNGp6aU1OUE1NMXdpMmhSZkdNOUdNYkdEVE1EdEJPUk12eExmOXFJVHhUWjhOMVd1?oc=5",
-      "fonte": "Folha de Dourados",
-      "publicado_em": "2026-12-19T20:19:35-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -676,17 +731,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "PRF recupera caminhonete furtada durante fiscalização na Via Dutra, em Piraí - G1",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUjFHSmRfNWJZUDQ3T0ZpWmNFUy1FQlZ5enN6RFhsQXhRc1RKN3huSWtPelVqMzhhdEpEVXpYbXg5cnNWcWVWRXBfOFp4cEVrVVpldjNDcEJSOFNtcTZneFRFOXlfdHVCZkNWTXE0LWFvVy1oMWRoV1pZQVRmQmEzTnlaM2JUcXlSS2M0NmJZWkxpZDdQZTRBak1UUF94a1gwRHA3OURqT1JXWXNxRTUxcHozVGUzc0pKX1RBS0lQQ093VVUyczE3NFo1aUJFc0Zkak5TQ1RHYmZtUzFJOEJFcdIB7wFBVV95cUxONk9JMmZ3QVoxRUhUZmtZZmxxQy1SbnZpZDFBQW9pX21sUm9NLWxKaDFKVGZVeVlaSnhyZlFXREpvbGxSYnRnT01NTlBGVzZkRHNIYU9JS244M0pPaV9KdmdQdGROQVBwaHFSZk5iNThUaVVxQVlQODB0WExaMlVyZWZ3RkM3X0g2a2tDcVI0T3lUNFVKU1BiMjZ4UklzYUFZc2N2WHU0aXRPVkx4a3V6V1N3eXBFckFaejRvOEQweml6OHFMV254dEZqaDRVOXlDUHo3MHN2UlNsWkh2NGJUQUJ6THkxVTI2bnUyckI4TQ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-19T16:30:36-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
