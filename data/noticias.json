@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-20T00:42:47.371618-03:00",
+  "atualizado_em": "2026-12-20T00:45:49.999124-03:00",
   "estatisticas": {
-    "critico": 22,
+    "critico": 21,
     "alto": 27,
     "medio": 1,
-    "baixo": 19
+    "baixo": 20
   },
   "itens": [
     {
@@ -225,17 +225,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Jovem morre após acidente na Rodovia Presidente Dutra, em Taubaté, SP - A Gazeta RM",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3RORF9mdktEcU9DX3hNdkFYbl9VU0hMeENTVXl1NUFrc3pldW1lNXhIV3dwRThhU3BGZ3p2MU1yS1lzZmI0X2ViaER2TDAtVWJNMVQ5MFV5aEJFZmxHWnlxNUtsVHY3a3hlVm1Ma0lCc0dzZzhHcDdDSm5MYllscHA3UUgtdlRCMUh5QlNrc0pmNkdiaXQyNQ?oc=5",
-      "fonte": "A Gazeta RM",
-      "publicado_em": "2026-12-19T15:59:36-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -533,6 +522,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "PRF flagra ciclista pegando \"rabeira\" em carreta na BR-153 - Região Noroeste",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMjBzaC13SHM1VzBvM0NxR1VHakgyd3V4ZWY2ZGNnbVZmdVZKOGNTa0VycjRRbi1aeVJhN1YyOEhEd2Q0cFh5SUpTREZQM1dGU1VZZF9VYWtXUURsTEZ6dnpXUm5DamFBdkFQazVqXzJEeEM2d1ZfNlNTQnpkbWdldkxxTWVMR3owd3JGbA?oc=5",
+      "fonte": "Região Noroeste",
+      "publicado_em": "2026-12-19T10:16:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
