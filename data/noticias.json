@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-20T10:34:02.880944-03:00",
+  "atualizado_em": "2026-12-20T10:55:43.862274-03:00",
   "estatisticas": {
-    "critico": 26,
+    "critico": 24,
     "alto": 22,
     "medio": 1,
-    "baixo": 16
+    "baixo": 14
   },
   "itens": [
     {
@@ -63,12 +63,23 @@
       ]
     },
     {
-      "titulo": "Carreta com soja tomba na BR-376 em Mauá da Serra; motorista é socorrido - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd3p5T1VkOHV3aDJwMlJYdUZkTjVpWlU1RDBuQWxmVlVFY0M3cE1iUVc4ZFJYclNlYUZEQlhJWmo0TUt5cHJPR1VUVllXVVBVZkxHckJvdXBKSTE2SFRTRDM5cFROU2R0MFFIVFlxM0VUc0x0QnNlbV80OVJ6RzFiaXpZTWloajZzaXdyckxRbzVKTHZWU0hkUWZMSlFoTy1OelFEM1BoQlFJcFRTQmM1RWdvb2dXcXkzR1NoYkg0czIzYThFNU9TZNIB0wFBVV95cUxORTQ1ZEJzTWxZMFo1Z0J0UThpV1M5S19ZbEdlMGRNTjVlUlVUbVpVdXBKWmFONWZhelY4blF5SmpTeGJ0WDVwU3ZNT05QZjN2RWlHeTNTR1ZFb2M3MGtsSHZra0lHRkJ0VVVObXExbTgzN3poR29wb1dOLWpWTWhfbUpuNng0X3ZreE54SE4tc3R6eWE0dkFfZkExUkVPMi1EbE9JLUNvVk5XWHRXSl9mdm5jSmtJZDVRN1p1aHh4WjRHNXVrb09qdXY2WnREYXlrMklZ?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-20T09:20:36-03:00",
+      "titulo": "Homem de 63 anos morre atropelado na BR-277, em Campo Largo - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU19tZkRoUEFuZjZrdzlyLWpTRUhhSXhSc3VRc0VOXzhIdENVX1Z5NTk0clFkcC1NWEpaTC14aGhpNWdyRVZLcHU5ZkZoZHVhQkV1MzJ2a2tvcE5NcDlhOVI1WGZMcWcyWGJrU1NaZ2tFSWgwTzZwdGZWcWJuYjY4N1BhV3hQVDk0emVldHg4eDNHZGRuUjFSTVhfSGx6Z9IBpgFBVV95cUxPM0Q4ek82d3pjMXM5V096YUE3Zm1HWW1DQWktTXRkTTJvNnlBcE9wd2RvVWdLNnQyOGxCWTB3X1dpQ2FoNHJRbS1mYXBFbjI3dnJ6eXdYalcxeDUtNVJiTUNINDNZQkZjX3o2X29VWXhuZWc4YXNqV000dUpoVFBwMmtOQUh1R1pORzVvSndLajdYSHZNbG5Ec2FyU0xUVjM2SGFnQ3hR?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-20T09:20:25-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Carreta de soja tomba em Mauá da Serra: motorista é levado a Apucarana e PRF trabalha no destombamento na BR-376 - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xSFlRZEdqQ0ZhNTNzVGtwTl9wV1ZxSzExRkE2VXBBd0hHRm1DZkZWdmY4WVlXZ2w0OFVjN2xxNW5oX3B3TjJOR3hMLXdGcXQxNUgySUdXR0Z5T0QyNk5objJvaE1QSjRCN3ZXYUFjU2ozSDFHZzhWSEdGcw?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-20T09:16:04-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-376"
       ]
@@ -382,6 +393,17 @@
       ]
     },
     {
+      "titulo": "Quatro pessoas, entre elas duas crianças, ficam feridas em acidente na PR-151 - Oeste Notícias",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdkVRVGJfZUdKbWNrN2prQklxcW1NMUFibWtrQzcxNTJkd3BwdlBqU2VSWUdPNkZ2alpsNm1UTHdGdHBpNWliQ0VScWZfVlVqa3VKeEtUcDdWQWZ3NmlEaVpRZmZ3WkI4YXkwWS1tMzRadEliOWV0Rk9uSGNMWmhRR05XYTBwOFdCeWVxSzhZMTFFTUNpX01pRFRTQXA2dWFwYlE1V19IMWZydktmSTlZYWZRUTdJZWFF?oc=5",
+      "fonte": "Oeste Notícias",
+      "publicado_em": "2026-12-19T16:30:09-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Casal e duas crianças morrem em acidente entre carro e carreta na BR-376, no Paraná - Oeste Notícias",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRndoZk9sa19mRjlQNlZZaFZsZnMtRHE3RV9XanVqY3Jlc2J2RDZQX29HYW5Nc0NLZTJMNFZHRExPRlBkVHpfalQ5T0t2NXpZcG9aSDR0WjdfSTZKYXo1bjhEdjNjREZiR3VvdVZQUFpaZDJkVVpPazNpeXBBOVhhMXJOUHh3Mi13SnBpdzRIWDIwUUZHT2tqWkxMamU1LTVNTFoyWXJGb0hSNG0tYzVSQ2hyeEFmQjk1S2RHd3k5M1Eydw?oc=5",
       "fonte": "Oeste Notícias",
@@ -390,17 +412,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Jovem morre após acidente na Rodovia Presidente Dutra, em Taubaté, SP - A Gazeta RM",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3RORF9mdktEcU9DX3hNdkFYbl9VU0hMeENTVXl1NUFrc3pldW1lNXhIV3dwRThhU3BGZ3p2MU1yS1lzZmI0X2ViaER2TDAtVWJNMVQ5MFV5aEJFZmxHWnlxNUtsVHY3a3hlVm1Ma0lCc0dzZzhHcDdDSm5MYllscHA3UUgtdlRCMUh5QlNrc0pmNkdiaXQyNQ?oc=5",
-      "fonte": "A Gazeta RM",
-      "publicado_em": "2026-12-19T15:59:36-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -569,17 +580,6 @@
       ]
     },
     {
-      "titulo": "Passageiro morre após carro ser atingido por carreta sem freio na BR-376, no Paraná - Única News",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0ZoZ2tvWWVLbXR2UkVqUkY2SlZnMWdadktNaHNxQnQ3MGxiT2s4RkJfaHpIU3F6REFsWWExZ0ZLY3NodnlBb3dWdDF6N0ZJWTZlQTVIWGVtNXg2ckFDU1RmdmZiSHFwekVzUkdWUHJ6ZnlLbF9hVGRrM3NLQmlyOUY2VE1Gak5VVzIwSHVOeC00b1k0RWZxTzhyWTNEOUdMYnlzQ05aS0NuZGtNNGxhTmdIOFlVX3gwd2N0MlVYMWJEbnc?oc=5",
-      "fonte": "Única News",
-      "publicado_em": "2026-12-19T12:29:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Confira as principais notícias do Jornal Anhanguera 1ª Edição deste sábado (19) - G1",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc2JYT1h4SWlncEh0QzFwc193S2JoYXNPSVh4YXJVYnF6VnlleVZZb1J1bTlKV1lwVVRxd0lCSFBKMEFBUzlNMER6dW9salpOZ011UVBVN0ZqYUE4VklkRU84MG40VFR2WVNMdFdYVWFSeDEtbVNZanF2RXRRazRXWkxkMXA2d3pzVURyVU5zRERsTmhQRmxzUjYzN0NsNk56WTJvZVAtUXZYR3BBZXRsUkthTWFFTVRTU2pRY3JweVc2ZmN2emtmX3Z2S2RfYXkzSEt0c19uZTItQnA2ZW1ZZtIB7wFBVV95cUxONk5EU2lMSEg2cElVN2lnY0l5X1R2bDFab3FfQkJOUnFJUk1kblZPaWtjU1NodlJiNzU1bFcwS1FncTQ1QnU4Y2NoR3MyczBQcWFpNzNVdXR2cl9scXVVNEVvM3c4Ym5EdXNjNTVDbU9tYWFveDdoWTRmT1UwdzVVeHdmb0ltUXdTbWhPcmlOVFE1eE96V2N5WjhIOE5peUJmUDZxMC1kRmlFX1lGQk43SHVEQmRzajJQU1FNMndTclJnZGJrMFNHeENXMmRRYXZjZ3MtY2laTWladVhUT3R5cnp6LU52X2xuaVNzWE5Udw?oc=5",
       "fonte": "G1",
@@ -676,50 +676,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Motorista foge de acidente e é preso após dirigir na contramão na rodovia dos Bandeirantes, em SP - UOL Notícias",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONXdOOFotSUlZRHM5SGpXTnA5dWxHSEhKV2tnMHdpb2QtZW5NemNTUjQ4WXVHdkpqLXlCTktQWFVxYkNac0ZsWEZ0ZEpJWWYyckVtdkxqaDVPcUlEeTByNm1Ud1EwbURCczYxQlVjZW5xM3lvQnZrOXM2czZ0WG1HQmxMUGRjZFZCN1Axb2pBNDQ3aWJNYUQ2eno3WVlvQlRQZmZ6UUdxbHJjQWgwaUFxVTNHcmpJeTBNZk05RzJJbFZvOVNSQzR1VmROeVFaZHlTckc4aU13?oc=5",
-      "fonte": "UOL Notícias",
-      "publicado_em": "2026-12-19T10:52:44-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
-      "titulo": "Casal e dois filhos morrem em batida entre carro e carreta na BR-376, no Paraná; família teria saído de SC - TopElegance",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOM21HRF8yQ1pXanVFVWNId0FjUnMzQ25nTXo5NlhkNVphSXVlbDNrQ0F4bE1QcE9HS3lrWlNZM3RNVjRFSnNaN0RoZzdjZWh5R2NNSU9kU1FIN2M1NUowV1lnY0ZaRDkxRS1xMktGWnJZazBkNVRneW9fOFlDYW45d20ybm1NMnFmWFJFM3NaVXZKNm9xOGFwTkFXc1l5bTB0QUJ3aGYwM3U4eTgtRjN1STc2V2xUMHk2M216N0xvWUdXTmVFLTRKQktIbmZvTUVabnpYWmp2WlM3dm9U?oc=5",
-      "fonte": "TopElegance",
-      "publicado_em": "2026-12-19T10:37:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "QUATRO PESSOAS, ENTRE ELAS DUAS CRIANÇAS, FICAM FERIDAS EM ACIDENTE NA PR-151 - Blog do Chaguinhas",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG5NYXFLSldQZDBRS21zY3pkczB5Y0E1ZXQwb090d3NfLVZBZEFPOFBqWEVaeEMyVWJPSFdjeUc5SDY4NnF6dHMtb1pIZnRaTXF4LTR5Wm9iUUxZRE1nN2ZLcXF0UzBsTzZLSXNCdmRadm1qbDNfSVp4a2lHU295WTRIMkdITW5CU1dhb1hFaVc?oc=5",
-      "fonte": "Blog do Chaguinhas",
-      "publicado_em": "2026-12-19T10:37:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Motociclista de 19 anos fica ferido ao bater na traseira de carreta na PR-151, em Castro - P1 News",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU1NFdnhCTWRIMWlydmxoRDVzTjFyWVBpZ0Z6SGkzWFdfemZLUW9DaWhGeF9PRUxmRFdUcHhzZ0dhZXJKR2Q1Rm1pZnFpUFRyNE9UZkoxbVZIakw4LW5zWEh0ZVFLRlJLLXFWZzV1b0tucUdUUms5UlZCZ3VNTlh0Z2dhM2Y2a2dmeXg3bG8ySjZ2c3dLTzdURmUxVzFxNl9mVjI4cHMwT1ZlTkdLczBoUGFsbE5jcDJ6SEZZ?oc=5",
-      "fonte": "P1 News",
-      "publicado_em": "2026-12-19T10:36:22-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
