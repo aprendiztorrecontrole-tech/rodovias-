@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-20T15:49:17.817970-03:00",
+  "atualizado_em": "2026-12-20T16:09:17.661299-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 23,
+    "critico": 22,
+    "alto": 24,
     "medio": 2,
     "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "BR 376 - Casal e duas crianças morrem em acidente entre carro e carreta no Paraná - Portal Guaíra",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZmxVNXhIOEM0ampTLXU0ZTF6V1JpcmNNOGNYMWRhd3JRVUdPQzV0V1JEcU80U2U4dVBTNHRucU5HSlpCVlprb0s1RnY3akNXZnpjWHYyZWtIR01wUzJnWlBnanpRcjY4N2p0d1NWbWN3clg5MFRSU1Y0bXJCLUUwYTVnYWl3UlgxZ253TGdqdWhkU1hMVEs4eXBRVnRyS0NwUU9WRlNlQQ?oc=5",
+      "fonte": "Portal Guaíra",
+      "publicado_em": "2026-12-20T16:00:04-03:00",
+      "resumo": "Casal e duas crianças morrem em acidente entre carro e carreta no Paraná",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Motorista é preso após acidente e fuga na contramão da Rodovia dos Bandeirantes - Tribuna de Jundiaí",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWXZyaTZtMUlRT0syaEVnZ1RxU0MyQXdmU3QyX3I4WTZGa0tUYUJIakU0SmpURVJsenQ4WE9obUlDclR3d29vTWdBTmNJaGJMc2xtekwzWncwVHRJY3NSRm1sVGJaMjJBM3hSdTlsXzRVVUFXai1DWm9VNEJUb3hvekN5dTltQmhWOFQ2Y0dhSm9OY3UyZWJCb21VZWM?oc=5",
@@ -294,17 +305,6 @@
       ]
     },
     {
-      "titulo": "BR 376 - Casal e duas crianças morrem em acidente entre carro e carreta no Paraná - Portal Guaíra",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZmxVNXhIOEM0ampTLXU0ZTF6V1JpcmNNOGNYMWRhd3JRVUdPQzV0V1JEcU80U2U4dVBTNHRucU5HSlpCVlprb0s1RnY3akNXZnpjWHYyZWtIR01wUzJnWlBnanpRcjY4N2p0d1NWbWN3clg5MFRSU1Y0bXJCLUUwYTVnYWl3UlgxZ253TGdqdWhkU1hMVEs4eXBRVnRyS0NwUU9WRlNlQQ?oc=5",
-      "fonte": "Portal Guaíra",
-      "publicado_em": "2026-12-20T11:04:40-03:00",
-      "resumo": "Casal e duas crianças morrem em acidente entre carro e carreta no Paraná",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "PR 151 - Quatro pessoas, entre elas duas crianças, ficam feridas em acidente - Portal Guaíra",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbktCazBYNHU1MHUtT0V0dFNZYWszMlJhbHIzWW5RVUdZUjhUb2V4N1c4N010NWQ5ZU9ydFNSbkFZaEgzWExpeGJsY01waUwxTFZONHA3ZTJFbXRlQnNZR0g2aEV3aGpxakg0Uzdnd1ZMMXd4SHA5bUNCM0w4eUh5aHZwU1ZZVmx2azJVZmE4QUk1dEw5WkQ2X0QzXzNZQQ?oc=5",
       "fonte": "Portal Guaíra",
@@ -470,6 +470,17 @@
       ]
     },
     {
+      "titulo": "Quatro pessoas da mesma família morrem em colisão na BR-116 entre Jampruca e Campanário - Diário Tribuna",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vNy1HUjZqcGJXTlM3cEJmWmw4Mk5iODJrT0Zoa3lyLXEwQlB2c3dwdFdmOExIMEdTdDN5Q3FEZU5oZ1Y2SDdna0FpQVJZZw?oc=5",
+      "fonte": "Diário Tribuna",
+      "publicado_em": "2026-12-20T07:22:30-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Motociclista fica ferido após bater na traseira de carro no acesso da BR-369, em Apucarana - Canal 38",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMm5LTGE5VlJqamZmLTI5TkkyQXZSWDBYbTVtR3czbjYyOGVjeU81T0ljWXhERTRRUTFZczR3c0x2U3lnZjhyd19ZSzJYZU5qUTBlbk9LUXpnbkxTbW9KNk0xOVFiTXpuWFZtQk00QUhhb2N1c3k2SlZhOGRDZDYwYlpmdzVRUFVuQ3RQZUlsYU9YYkl1aDJvVmNrRzZ5R0VaWVQ4YlZMdTNod2pWbHFNeURPbw?oc=5",
       "fonte": "Canal 38",
@@ -503,17 +514,6 @@
       ]
     },
     {
-      "titulo": "Família de quatro pessoas morre em acidente na BR-116, em Minas Gerais - Diário do Centro do Mundo",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeWtITE1CNEFOd0xHQU02dFBqcUxEMThZTjVwLUwxNVFzNE9WdkJabXY4Q3VMbjBxM1hub3llRUR2Rmtfa1Z4cjRwckUzdG1FYi1XcXptVGVqN0JiZ2piazgwMkxnNnVHZ3JHVmF2WTR2Z3JjZnZmV1N0bTFFbkpBNEdpOUpFTFFENFFkSGtBTUdHZmlvSUJWVkNNOG8tTHdlQldZYVZB?oc=5",
-      "fonte": "Diário do Centro do Mundo",
-      "publicado_em": "2026-12-19T22:01:33-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Moradora de Ipatinga é a vítima fatal do acidente que interditou a BR-381 nesta segunda (14) - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQekJ5MERLcl93dDEyc0pJZkdUWXJXSUtQQXM1V0xBczltVlg0NEcxQXBBUUJxWi10QjFGSVJ1WUZ6UExQS21JMS0yNGF0bUhoYnJSTnVKZDBRT3hTMTBrc01sRHdOOFUtci1CWmluOU8tSUM1WDZFcDJodm9NUFh3alRZS09TNEE4S3l3WmpNVjNYdDFBSFNoVHdMTVdmQS1zc3JkdzJqbDl2QU5oZkRFOVkwYWQ3UFZwQWVqZm9PLTY?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -533,6 +533,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-116 em Jampruca (MG) mata família de 4 - folhadepatrocinio.com",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIdUhGN1hSSGk1SUJ1TzMtVGh4dkl0ZC04WGJsVGNlQ3N1R05VWHVJeFp6TGxReVphQ1hsVG9MTlk3Q0ZQNE0xVG5xLTRzT2JBTExtX0FmalREZjJVLXN1aHA4OHdlemNVWXAzRXV4dngxRDFfOUlDNHp3?oc=5",
+      "fonte": "folhadepatrocinio.com",
+      "publicado_em": "2026-12-19T20:02:59-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -654,17 +665,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Casal e duas crianças morrem em acidente entre carro e carreta na BR-376, no Paraná - Oeste Notícias",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRndoZk9sa19mRjlQNlZZaFZsZnMtRHE3RV9XanVqY3Jlc2J2RDZQX29HYW5Nc0NLZTJMNFZHRExPRlBkVHpfalQ5T0t2NXpZcG9aSDR0WjdfSTZKYXo1bjhEdjNjREZiR3VvdVZQUFpaZDJkVVpPazNpeXBBOVhhMXJOUHh3Mi13SnBpdzRIWDIwUUZHT2tqWkxMamU1LTVNTFoyWXJGb0hSNG0tYzVSQ2hyeEFmQjk1S2RHd3k5M1Eydw?oc=5",
-      "fonte": "Oeste Notícias",
-      "publicado_em": "2026-12-19T16:05:11-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
