@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-20T05:01:38.575803-03:00",
+  "atualizado_em": "2026-12-20T05:08:34.181947-03:00",
   "estatisticas": {
-    "critico": 22,
-    "alto": 25,
-    "medio": 1,
-    "baixo": 19
+    "critico": 23,
+    "alto": 24,
+    "medio": 0,
+    "baixo": 18
   },
   "itens": [
+    {
+      "titulo": "PR 151 - Quatro pessoas, entre elas duas crianças, ficam feridas em acidente - Portal Guaíra",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbktCazBYNHU1MHUtT0V0dFNZYWszMlJhbHIzWW5RVUdZUjhUb2V4N1c4N010NWQ5ZU9ydFNSbkFZaEgzWExpeGJsY01waUwxTFZONHA3ZTJFbXRlQnNZR0g2aEV3aGpxakg0Uzdnd1ZMMXd4SHA5bUNCM0w4eUh5aHZwU1ZZVmx2azJVZmE4QUk1dEw5WkQ2X0QzXzNZQQ?oc=5",
+      "fonte": "Portal Guaíra",
+      "publicado_em": "2026-12-20T05:00:00-03:00",
+      "resumo": "Quatro pessoas, entre elas duas crianças, ficam feridas em acidente",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
+      ]
+    },
     {
       "titulo": "BR 376 - Casal e duas crianças morrem em acidente entre carro e carreta no Paraná - Portal Guaíra",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZmxVNXhIOEM0ampTLXU0ZTF6V1JpcmNNOGNYMWRhd3JRVUdPQzV0V1JEcU80U2U4dVBTNHRucU5HSlpCVlprb0s1RnY3akNXZnpjWHYyZWtIR01wUzJnWlBnanpRcjY4N2p0d1NWbWN3clg5MFRSU1Y0bXJCLUUwYTVnYWl3UlgxZ253TGdqdWhkU1hMVEs4eXBRVnRyS0NwUU9WRlNlQQ?oc=5",
@@ -96,34 +107,12 @@
       ]
     },
     {
-      "titulo": "BR-376 terá interdição total a partir das 18h em Fátima do Sul devido ao grande volume de água na pista - Fátima em Dia",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlYybnlkdVB1ZC1LUU9zZlhLZXpPTzR3aF8ydEpJNnlrWW1tTEZVT1owbm9JWThsYmMxT0Nrb05wRWNlcjkxVlBEazk2VEFlX3VJdXdFTVpTdlpvTXdwRV9VVXdwcE02enY4a1NkX1hpT25GUUpJaXlqZEdoZFNOOThPc0h0UGpLQk1OUnFfM3F4ZzBDNW93dUZmekx1MFljTlFidlNpb1k5Z1FMcEVFYmJB?oc=5",
-      "fonte": "Fátima em Dia",
-      "publicado_em": "2026-12-19T18:24:28-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Jovem de 19 anos fica ferido em acidente na PR-151 em Castro - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTE5FR3VuWmRhZVFxdkNmTFVIRTMyanhkVFZKYmc0NkZBZnBydVZCZ1c1Wm13N1F1M2E0aFNFSFZCaFdKX24wWWtfTnlORC01LWZ2TzJZajBsRWZveURPSnJVeG5OZlluTnVKV0NWc3B5X241N0ZFaUhySjNqUFJoUGhEM1ZIV0VldVFFSG45SQ?oc=5",
       "fonte": "BNT - Boca no Trombone",
       "publicado_em": "2026-12-19T18:15:00-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "A 19-year-old is injured in accident on PR-151 in Castro - bntonline.com.br",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWVJNHBzamhVWk5BNjhFVEoyQnh2ZnhLTzZUbEpidXhaam0xaEE0Zmhfd0dGSUJMSlVWSlA4MndnUEhvX0hwOGJMeVI1WHJxZEdwcjVjSGh4VHhJSmgwcElPaXl1eUZKZUNtQkF1c1RtQ2J2YXBLVjBNOG9nN3JUdXVWVnJENDU1SkZiR0RjeGlVUU94R2Q4?oc=5",
-      "fonte": "bntonline.com.br",
-      "publicado_em": "2026-12-19T18:15:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "PR-151"
       ]
@@ -236,17 +225,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Cheia do Rio Dourados provoca interdição de ponte na BR-376 em Fátima do Sul - A Crítica de Campo Grande",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOblVRY0VQSURRVm5ISnVBTUJyQzlSeGRkOC14S0k1OGtvNGJadThldk5MaXpKZDVSMzRDQ09PekY0bmZLVFY5LXNkaTNyQ2RJTFNqNlh0RkJVM3c2bVFHcjM3ZWlRaVBqa0FwUG1kN2tDZE1rV0hUYWdRdm5yYk1MYXI2RUY4V3BqdnpCcmY3NA?oc=5",
-      "fonte": "A Crítica de Campo Grande",
-      "publicado_em": "2026-12-19T15:40:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -404,6 +382,17 @@
       ]
     },
     {
+      "titulo": "Tragédia na BR-376: dois acidentes deixam cinco mortos entre Ortigueira e Mauá da Serra - Cambira Notícias",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVRpc1FXM0lwQWl2bU9FU0M2SHVVMkVNaFJMQnA2VGJJN05fSnBxYklUT0R2RGtEb1NGb0FGSUNSeEFlNVNQVTRhZ2tDYlFGbVBZZHRabVZwamxneklSQ2xrcUtBeTUxOXNVNWlncDFYNWkxcG8tNHRhTTZKdUpQTXgzMnBxbEVKR2NwYXlrXzZoeENaMnE5aTI3a2pZdm5RbENtNzd3VjE0WkJhNk5PbWRTVVdScTFBQ0E?oc=5",
+      "fonte": "Cambira Notícias",
+      "publicado_em": "2026-12-19T11:35:39-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Duas crianças estão entre os quatro feridos em acidente na PR-151 - Portal Nova Santa Rosa",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLWtBeWo3dFdvVEpRTkt4WGVudnZocEpoRHdLdUdzdjhlVlA1VmdKMW9Jb1U0RWVMN2lkM3pLbzZuMlRqODlZLTZrX2hiYUo5VDJJRlVNcThHblZ4Y2UtSDV6eFVvVGd2VHpUUFZlZXdWdlZLS1phTWpRZkZHbU1JRE1KeHVLZjB5WENDN3dLX2d1a2pRUzRlbmhzc2l5cVBFa19YVUlqVW9sOUM1?oc=5",
       "fonte": "Portal Nova Santa Rosa",
@@ -412,17 +401,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "DNIT alerta para obras e manutenção na BR-116 até 26 de dezembro - abc+",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVJhMHprcUR5SHhnVE01eEhXTmdxZ1JDWU5qVnZEOTFxVUJjMDQtNUdrT3lDLUlYdl9IbW9LbVJ0cWJBeTdNLW1jMDJKY3ZvM2pFbEVMTGd4V1Q5aTBVbzhDdmhlSjk3RDJDVVBYR0ZNVTZ2LTdVQ0ZmMWhJcEpRbkdhazZzdWM0MzlPdHRqdmtjaXgwbWthbzVMZTJYZ2RhTVRfd0xrV2gzcnc3elVLRC1waWc?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-19T11:26:23-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
