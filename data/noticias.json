@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-20T14:21:51.812912-03:00",
+  "atualizado_em": "2026-12-20T14:33:19.640867-03:00",
   "estatisticas": {
-    "critico": 17,
-    "alto": 24,
+    "critico": 20,
+    "alto": 22,
     "medio": 2,
     "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Colisão entre dois caminhões deixa motorista ferido na BR-153, próximo a Talismã - Jornal Opção Tocantins - Notícias do Tocantins",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUnExVWtqN0ZmaUFnV3ZNSUhEejEwVzg2OWJLUGFKMW1OR0J3OFRHX3ZMOVlYNnRBQnB2cGpBNjdZU1JiQmg2NWxtM1lQamZQam9qNURDYXprN3dPSWFnZEVKVTFaQnM1Q0xRemxLQ3FTZ1BoMDhBb2NKMkhQTTBWRmhuX1Ixd2ZUNnNWeUh3R1ZrcTA2dzlxNGxDYUVKWXB5cUp1MDdfRzV3VmF5UGc1QWF3S1lfUDNEVTdqV1F6aVhuNl84ajhwUzhsYlpwdw?oc=5",
+      "fonte": "Jornal Opção Tocantins - Notícias do Tocantins",
+      "publicado_em": "2026-12-20T14:23:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Carro desgovernado bate em caminhão, cai sobre outro e mata motorista na BR-101; condutor e passageira ficam feridos - G1",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONGFFdnFSV1VOdnpQOFFrNURDYk5EYWNvZzZZajFXNVBkRndTcm9CcG12QVJqNV9TcjNoSFhjYnpXbkZvcjlPaGVpUUhRVnlaNXF1R1o5ZVZIZmVrV01IeHdfVDFab2VXeXZoYlRPTzhsWHdTdzBFS1R6eU5USlh5ZHBwLWJjUDZiVnFwendTMU9kRFZJX0hpQUZKRUlQSkMzZThNTVk1Zi1TRElTUDBLQ09NMi0tQ3FRRkJCMjNqSUFEVjDSAdIBQVVfeXFMTnk3UXFkeE42N0JxZEhoMkRVUzNoRnBnQzRBaTkzZkU1ZHgxVUVZdUVFUF9yeGVseHIyU2JoTkF4SFl5bGZSLUJ2Qk93Tl9VdllxekVDdUNQaTl0T1hpTEliMDNwajN3TWhROFVTcnVLZzBlODFZZjRPLWVaUGlCMzE4NHlQcUJoTVk3cUJncWg2R0Fmc2pYeFE4VWYxeE83U0hRWHhSWlBVOU1mOGlXdlhWU0UxWl96Yk1QaHAtTENKQlFvYnVkTWg2T1Fac1kySEt3?oc=5",
@@ -173,6 +184,17 @@
       ]
     },
     {
+      "titulo": "BR 376 - Casal e duas crianças morrem em acidente entre carro e carreta no Paraná - Portal Guaíra",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZmxVNXhIOEM0ampTLXU0ZTF6V1JpcmNNOGNYMWRhd3JRVUdPQzV0V1JEcU80U2U4dVBTNHRucU5HSlpCVlprb0s1RnY3akNXZnpjWHYyZWtIR01wUzJnWlBnanpRcjY4N2p0d1NWbWN3clg5MFRSU1Y0bXJCLUUwYTVnYWl3UlgxZ253TGdqdWhkU1hMVEs4eXBRVnRyS0NwUU9WRlNlQQ?oc=5",
+      "fonte": "Portal Guaíra",
+      "publicado_em": "2026-12-20T11:04:40-03:00",
+      "resumo": "Casal e duas crianças morrem em acidente entre carro e carreta no Paraná",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "PR 151 - Quatro pessoas, entre elas duas crianças, ficam feridas em acidente - Portal Guaíra",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbktCazBYNHU1MHUtT0V0dFNZYWszMlJhbHIzWW5RVUdZUjhUb2V4N1c4N010NWQ5ZU9ydFNSbkFZaEgzWExpeGJsY01waUwxTFZONHA3ZTJFbXRlQnNZR0g2aEV3aGpxakg0Uzdnd1ZMMXd4SHA5bUNCM0w4eUh5aHZwU1ZZVmx2azJVZmE4QUk1dEw5WkQ2X0QzXzNZQQ?oc=5",
       "fonte": "Portal Guaíra",
@@ -203,17 +225,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "BR 376 - Casal e duas crianças morrem em acidente entre carro e carreta no Paraná - Portal Guaíra",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZmxVNXhIOEM0ampTLXU0ZTF6V1JpcmNNOGNYMWRhd3JRVUdPQzV0V1JEcU80U2U4dVBTNHRucU5HSlpCVlprb0s1RnY3akNXZnpjWHYyZWtIR01wUzJnWlBnanpRcjY4N2p0d1NWbWN3clg5MFRSU1Y0bXJCLUUwYTVnYWl3UlgxZ253TGdqdWhkU1hMVEs4eXBRVnRyS0NwUU9WRlNlQQ?oc=5",
-      "fonte": "Portal Guaíra",
-      "publicado_em": "2026-12-20T09:57:23-03:00",
-      "resumo": "Casal e duas crianças morrem em acidente entre carro e carreta no Paraná",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -335,6 +346,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Quatro pessoas da mesma família morrem em colisão na BR-116 entre Jampruca e Campanário - Diário Tribuna",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vNy1HUjZqcGJXTlM3cEJmWmw4Mk5iODJrT0Zoa3lyLXEwQlB2c3dwdFdmOExIMEdTdDN5Q3FEZU5oZ1Y2SDdna0FpQVJZZw?oc=5",
+      "fonte": "Diário Tribuna",
+      "publicado_em": "2026-12-20T07:22:30-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -503,6 +525,17 @@
       ]
     },
     {
+      "titulo": "Carreta perde os freios na descida da serra e passageiro de caminhonete morre na BR-376 em Mauá da Serra - Portal Nova Santa Rosa",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWnZCelNjSUVaX3dmbGxDZnNabUpuckJCMTVyQ3pyaWpHdE1VTmU3aXRDcHdfOUNLdzg2TzV6a2UxNkY2VU9YX3lGcTZxazFSQ2ZOSUY1Mjdzc0lleEpwbW9wZXhmRndwVnVMV0FRWm1aVUQ2TExPSHJRY0tiRDdlSkU0c3ZUVThIcnVaOF9iTFNHbVJJZTEzNFNNOE5WSkFBbTRiZEVTajZuLUdyT3A1dVphcXU4MjEyWjc5b0s5RWJ1dThGWGctNkcwUFoyUUpScWNFb3dSZTFUSkN1bGdfWg?oc=5",
+      "fonte": "Portal Nova Santa Rosa",
+      "publicado_em": "2026-12-19T17:22:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "MAUÁ DA SERRA – Blog do Berimbau obtém mais fotos do acidente com morte na BR-376 - blog do berimbau",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzNaS210c1diRlZzSzA2dWtsamF1eHotR2tiWXJWTFBhMWJON3VTc0NESWZTYk4tbjZGVlh5X0NvaHc3MHJiQ05VdVBXRjM1azVrTGlaYjdBOTlUcm12eDdWVV9Ra2dKcEI2VWxkVmxsOUd3Z2I5VXFISkhKTHQ5T19GU3FmMkdINnFaWEZDNEE0aEg2WUZTR2tWdmpYWXpDMFNqb2NEYXZnZzg?oc=5",
       "fonte": "blog do berimbau",
@@ -511,17 +544,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Carro invade contramão e mata 4 em acidente na BR-116, em MG - TV Sim Brasil",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTlpOTVZlYXZHZlJ2SWptLTBZejU5T1hGQ1I0N3FZMml4SXFLOEZaRVRsY2pkR2NtVURqY2gxUUU2Qm1vWGcyS2JiOHlEdUF6WnptbC1iUW1TbDNwMHNyLTNrRW02NWhzM0lkckJHUFIwQzlFZVdUVVYwSWZmd25sWjZZUEt4b0hBdXhRMVJoNlhqTDZ1MDlhRUZGN3pSVGlTTjRIenVzd19NYkZDaHZnejdn?oc=5",
-      "fonte": "TV Sim Brasil",
-      "publicado_em": "2026-12-19T17:03:31-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -599,17 +621,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente complica o trânsito na BR-381, em Betim, na tarde deste sábado - O TEMPO Betim",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWRHcWFqM3JnZlI3ZzhDZDg1VFF5bmF6VnpaSVJSejZQQnJ2MjZiX2RSNDFVSFVmeE45MFVxdjVWZ0NMb1NKbEduNFA0V3VBQWdyYmctOWhXQURUMXRPY29JRFE0MHlTQnZ3U3Ruck5qTUZLc3gwUElscC00bEFxWGZITHFhV2pTZEpMOFNpX1Q5VTJxR2tZQXp2dU11elpxM2ZXd29zLXlZZWh3UlBiUFVjb0hJa0pSa2440gHAAUFVX3lxTE1UeWg3TllOTC14Tl91YndwRkZWZzRrNk02SS1XdnRNbVFFaDNvd19UMl9RZHNDZm1lSlRaZWNTTC1wbjctY2s5N0FobWNxV3dqVmxRXzFDMmh3blc2NTg5d3p3dHZaTFlSU3QwaEhFSHIza3VDeUpwV1dJRnBzc2FKNEx3eW0yZU1PcGRGQXI2QzZNWEZMNTRPTUo5ZnNfMlplLWRWY3pwd1c3OThzMDVwYXRuTmVXZW5LUzdYREJqSg?oc=5",
-      "fonte": "O TEMPO Betim",
-      "publicado_em": "2026-12-19T14:25:09-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
