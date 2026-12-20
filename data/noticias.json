@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-20T15:46:38.874814-03:00",
+  "atualizado_em": "2026-12-20T15:49:17.817970-03:00",
   "estatisticas": {
-    "critico": 22,
-    "alto": 26,
+    "critico": 23,
+    "alto": 23,
     "medio": 2,
-    "baixo": 11
+    "baixo": 12
   },
   "itens": [
     {
@@ -151,17 +151,6 @@
       ]
     },
     {
-      "titulo": "Acidente deixa uma pessoa ferida na BR-153. - G1",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcU1jRmhQTEpLUnlGZFFvMVh0RU5zeVZLVUs4ZzhncWpVdkR5RW05UWU4ZVd3UUpfVzRraEV2eENXbFJZTmdGd0RJcG5IcmNucGk3bFFLT1hYbVhZTFVjWXJoMHFQc0lyZlh0SlA5dDlhQUZDRTVob0hjbTZpWVFJclhWT3JsV29LS0hLZXhRMjVUZ1hOYktIZUtjVEllUdIBrAFBVV95cUxOejZyODNMUm9QblQ4THRsX3ZocXM5LWFNNEhTVVNQS1BKZnlOWXI3NDJfSFhETFF6SU4zRkstbEQ5RjBzMmF1SU1iWmtZNnJ5c2hRU05TcnROQmlUb2hFNUNpMk9JVDJMVEJIMWc5ZnVsdjJMcHVjbVFMaXNrQi1BSHhzd1ZfOU01MzN4LVFVdi1IaHdCd1ZwckN0SG9zRlVhWWU2STJEREF2U0dK?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-20T13:29:52-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Tombamento de caminhão causa bloqueio na BR-116, em Jaguaribe - O POVO",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVVVLUkR4ZHZTT3BuWWhJazg4akgydXlENFZBZFBlbkFVVzhpNjhnMWU0YzRCTHNOcXRBRy1kWWE2NXY5ZlRNdzhmLTE4NkVMbnhKelV4UklaMXNxMERMUlBNd1N3dl9zUFBvRUlabGl1dGVRTWplWURtS05qc29QN2NmZXA1dTRqZF9mYkpaU3lzSWRCUXpmbVBsMDlDVS1ab2RPdU0yNjZ5SmVRWm5DWHNOVEc2OUJINGhuNWdGcVVWbzJn?oc=5",
       "fonte": "O POVO",
@@ -269,6 +258,17 @@
       "severidade": "alto",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Vídeos - Colisão frontal entre carro e carreta deixa uma pessoa morta na BR-381, em São Gonçalo do Rio Abaixo - Itabira Online",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM09ZalpqX3pGLUhIbEg2bThKWWVGS2xFZ0xOREp4SHhHWmdsZnR0cW1zNnZvLU1IYzB4cTM0dS1jdXBRd24wdmhCWER2WmNfMkQ5Rk1oeFpBWHlJVVRRWk00UHVvaGNWanlhdzdoanNjMzduVkFXS2lnenZWbzI3VURNaGtIT3NBU0ZLQW5JWXJldXFYd3VFcFp5VTlRcGNiVy1NWXhNb3ZVX2doaW1XcjJqZm83S2dvc2hfTE5QcHptb0ZvMW82WTVnVEN2NkppVHBhdEFTSDlfdXU2UUQwRQ?oc=5",
+      "fonte": "Itabira Online",
+      "publicado_em": "2026-12-20T11:24:35-03:00",
+      "resumo": "Colisão frontal entre carro e carreta deixa uma pessoa morta na BR-381, em São Gonçalo do Rio Abaixo",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -393,6 +393,17 @@
       ]
     },
     {
+      "titulo": "Carreta com carga de soja tomba na BR-376 em Mauá da Serra - Cambira Notícias",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdzFhcU1LbUxmZUpDSXJrdEtKNV9VR2tOMHcwLU9lR3dSbktLSkN1cmZGR2NybGJ5SmJycTByU3JqTWY4bnRtWjFxUTZmWXlzemx1dWRJNmhRRjc0ZXM5bWlPYVNPV2xockxYS1BKNzFhbkRnelJNU21UODZVbGFvTlFBUGFyYXNUdmItMHU1bU9QYmUy?oc=5",
+      "fonte": "Cambira Notícias",
+      "publicado_em": "2026-12-20T09:15:16-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Carga excedente provoca bloqueios temporários na BR-116 no Paraná - Catve",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdk04ZDF2TmVKeFhQOXNrOU1VQ1BPZzJMWktfMm9mU3JiOWlwTUxzOVRBQURFUXdxbDFORVlGV25KbFQxVHd2dzNJWUpsbG50UHZvMEFqNW1aTFFxWXhaaVJJcndiNWQ1NW01LUY4M0ZYd1VoYklsV293VEhjZVlTQkk1U0FyeDNLUlZndlhTWDd2WkFnbFpzNGJEbkFKekxJckE?oc=5",
       "fonte": "Catve",
@@ -401,6 +412,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Batida entre três carros mobiliza equipes na BR-277 - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDUxT3JHcXNwRnFSWUNnTVNGU2N1akhtX1BJMUszNlo1NldMeFZJLVJ6czFOQWxMdTdOWHBOSUhlNWNYdk4tQzN6U0sybFpUenpwTDR2R080dzg5U0tBZXc0LWxWNk9fMDhpbnhEdjBfZHhXT1hTeWxCeDVTaF9pTG52OFYzajdOZ3hhRzhObEljc09rR09XMDZR?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-20T08:52:59-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -503,17 +525,6 @@
       ]
     },
     {
-      "titulo": "Cheia do Rio Dourados interdita novamente BR-376 entre Dourados e Fátima do Sul; MS tem 32 bloqueios - Folha de Dourados",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSnVKS0loSktqcEU1bFlEZTJocW04Nzlob3g0SmlBbGk0TkZacFE3cVhtSmltNFpkdUhJLVIzTlU2YndqYUNrcldYTy1ma0pDZmRqZFVIalFQbjlGVXhFenBuNGl3VExBNGhCN01MVWdWLWNwemlKaW0tTjhVVlI0M1V2QjFoTDVmdzEyVnE0SU5ZSVlfZktHbnpqcThDQy1SNGp6aU1OUE1NMXdpMmhSZkdNOUdNYkdEVE1EdEJPUk12eExmOXFJVHhUWjhOMVd1?oc=5",
-      "fonte": "Folha de Dourados",
-      "publicado_em": "2026-12-19T20:19:35-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Batida na BR-381 deixa dois gravemente feridos e trava trecho em Betim - Por Dentro de Tudo",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWNfQVdGbko5VVB2NHprMl9paWxrM3NtRWRxRzduTERIbFA0Um1DOENoSUZtaXFaTnEzZm9LZ1hySW9FYm5MU2tXVHhzSkxsMWl5VVVnR1d3WEFuOE5HTGVZMVJEbVltMDlJUGFGZS01UmhyUXZvTk5GTHdPLXBVNXh6aWFtQzE3eXJTeHYwN3NuN1JLSjYxYmtKTzVuQTZOTjNhWg?oc=5",
       "fonte": "Por Dentro de Tudo",
@@ -522,17 +533,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-116 em Jampruca (MG) mata família de 4 - folhadepatrocinio.com",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIdUhGN1hSSGk1SUJ1TzMtVGh4dkl0ZC04WGJsVGNlQ3N1R05VWHVJeFp6TGxReVphQ1hsVG9MTlk3Q0ZQNE0xVG5xLTRzT2JBTExtX0FmalREZjJVLXN1aHA4OHdlemNVWXAzRXV4dngxRDFfOUlDNHp3?oc=5",
-      "fonte": "folhadepatrocinio.com",
-      "publicado_em": "2026-12-19T20:02:59-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -555,17 +555,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Batida entre três carros mobiliza equipes na BR-277 - CGN",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeG1RcVlMWjFQUVlYZHdDbThQb0V0VDUtc1EzX0VUUDBmZU9JQjFZbG1fdHQyd3RfeWplekxEaDN1VFBzWmZxR2ZHVFJaMklhQ0c1MGowTWRIY1NaeG5tMEktYWtGUUxKUnJhQnl0LTZYWlEtcW0wQTVYVU1UeTJVZk1adThTRVAzS3I1NjRMbw?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-19T18:57:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
