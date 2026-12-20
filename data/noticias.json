@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-20T11:25:22.185899-03:00",
+  "atualizado_em": "2026-12-20T11:28:59.891794-03:00",
   "estatisticas": {
-    "critico": 22,
+    "critico": 23,
     "alto": 20,
-    "medio": 1,
+    "medio": 0,
     "baixo": 14
   },
   "itens": [
@@ -115,6 +115,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Homem de 63 anos morre atropelado na BR-277, em Campo Largo - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU19tZkRoUEFuZjZrdzlyLWpTRUhhSXhSc3VRc0VOXzhIdENVX1Z5NTk0clFkcC1NWEpaTC14aGhpNWdyRVZLcHU5ZkZoZHVhQkV1MzJ2a2tvcE5NcDlhOVI1WGZMcWcyWGJrU1NaZ2tFSWgwTzZwdGZWcWJuYjY4N1BhV3hQVDk0emVldHg4eDNHZGRuUjFSTVhfSGx6Z9IBpgFBVV95cUxPM0Q4ek82d3pjMXM5V096YUE3Zm1HWW1DQWktTXRkTTJvNnlBcE9wd2RvVWdLNnQyOGxCWTB3X1dpQ2FoNHJRbS1mYXBFbjI3dnJ6eXdYalcxeDUtNVJiTUNINDNZQkZjX3o2X29VWXhuZWc4YXNqV000dUpoVFBwMmtOQUh1R1pORzVvSndLajdYSHZNbG5Ec2FyU0xUVjM2SGFnQ3hR?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-20T09:20:25-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -621,17 +632,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "DNIT alerta para obras e manutenção na BR-116 até 26 de dezembro - abc+",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVJhMHprcUR5SHhnVE01eEhXTmdxZ1JDWU5qVnZEOTFxVUJjMDQtNUdrT3lDLUlYdl9IbW9LbVJ0cWJBeTdNLW1jMDJKY3ZvM2pFbEVMTGd4V1Q5aTBVbzhDdmhlSjk3RDJDVVBYR0ZNVTZ2LTdVQ0ZmMWhJcEpRbkdhazZzdWM0MzlPdHRqdmtjaXgwbWthbzVMZTJYZ2RhTVRfd0xrV2gzcnc3elVLRC1waWc?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-19T11:26:23-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
