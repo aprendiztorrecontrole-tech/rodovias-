@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-20T08:15:06.549162-03:00",
+  "atualizado_em": "2026-12-20T08:23:49.014540-03:00",
   "estatisticas": {
-    "critico": 22,
+    "critico": 25,
     "alto": 24,
     "medio": 1,
-    "baixo": 18
+    "baixo": 19
   },
   "itens": [
     {
@@ -294,6 +294,17 @@
       ]
     },
     {
+      "titulo": "Jovem morre após acidente na Rodovia Presidente Dutra, em Taubaté, SP - A Gazeta RM",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3RORF9mdktEcU9DX3hNdkFYbl9VU0hMeENTVXl1NUFrc3pldW1lNXhIV3dwRThhU3BGZ3p2MU1yS1lzZmI0X2ViaER2TDAtVWJNMVQ5MFV5aEJFZmxHWnlxNUtsVHY3a3hlVm1Ma0lCc0dzZzhHcDdDSm5MYllscHA3UUgtdlRCMUh5QlNrc0pmNkdiaXQyNQ?oc=5",
+      "fonte": "A Gazeta RM",
+      "publicado_em": "2026-12-19T15:59:36-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Quatro pessoas morrem em acidente entre carros e carreta na BR-116 - Estado de Minas",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmdYTm5pUkI5azVBM1JXNEJtVDJOQVJfRHVLS1oxcWRGWVc1dklRbW94ZzI4bHl5RU9aM09CNkN2SEFMcU5JMjJVaEZ5UmhHVDJONko4aVBfdW9tMHo4eC1PZzZKcW5xOXhHaFJpNEltVUlpZ3RMaWdoeC1jb0JKMnJHRHBYMFFGRjlWblBSdWJGNjcxU21LWG1hNkJGWlozX0o5TEZGXzE2UVZhWTY1TjB5b05SSHPSAbwBQVVfeXFMUE9udzJ5dC1ScXNiMlR2a1VNVHVoM09uTDJ4Uk54bUpJVU1LU2xPTlZFbmlqYjR0cUNsbjU1R3h1dzhLTnlNY2dnLWd3cGN6NEVtenBoMXhLU0hMa1VRbkdGZ0FSOWpqQVFvcnhpQVFybXVXdFlsYUlESTJaNWJkOFgzc2VGWGhZSy1VSnhpNUhkT0lCVS1wLWpKNlVtNEZtTHNvVllFUWNzXzFaaXRsWVJNUmpRWGZjSld5TVU?oc=5",
       "fonte": "Estado de Minas",
@@ -437,6 +448,28 @@
       ]
     },
     {
+      "titulo": "Polícia de SP prende casal suspeito de integrar grupo especializado em roubos de carga na Fernão Dias - Tá No Site",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWXVPakdJaTFmbjJnc2FGWE9tVTlTckpQSk1vV25tc19RdkJxVHlveThsSWhQQUowRXh1aEVuMW80VmhzZ1otc3A5QVVSU0o5V2R2dk5VVVZTc3dsemlTY1ZGZ2VRUi1KYWNaVVl0TmpMaDBhQ3NPS055QXhaSVZkZ2pPeTNmMnJPNnJVSEsxQjlPV09LR0xGM1JLV3Aydm9IX0U4ZUx1ZkNlSEtlMUpSTjJOY1FxZ3FIYVNmS0hiRWM0MUNpTERHY3piSDJfVTdUUjJSZkVUU0dEX0ZkZmRqSQ?oc=5",
+      "fonte": "Tá No Site",
+      "publicado_em": "2026-12-19T12:49:11-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Quatro pessoas morrem em colisão entre carreta e carros na BR-116 - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSnE0bld3YnpPQUhBTEtWa0hubFhrYUh3UXdUSXladEhfQVVteHlDV2JwblJlaVZUZjBGS1FnWVhCc3dmd1dPT3ZmcnY3MzFRSTJvZ2hsV2w4WGxMajduZkRzS3V5ODM3NC1iYWFaNTJQMkRSV0tTVWtibFJXVnNqcWhuUlJ3aURWeE1pTVVCZThUdjFlZ0liVTA4dVlvSXZKTzNpZW1OTC1Uc2wwVktF?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-19T12:30:31-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Confira as principais notícias do Jornal Anhanguera 1ª Edição deste sábado (19) - G1",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc2JYT1h4SWlncEh0QzFwc193S2JoYXNPSVh4YXJVYnF6VnlleVZZb1J1bTlKV1lwVVRxd0lCSFBKMEFBUzlNMER6dW9salpOZ011UVBVN0ZqYUE4VklkRU84MG40VFR2WVNMdFdYVWFSeDEtbVNZanF2RXRRazRXWkxkMXA2d3pzVURyVU5zRERsTmhQRmxzUjYzN0NsNk56WTJvZVAtUXZYR3BBZXRsUkthTWFFTVRTU2pRY3JweVc2ZmN2emtmX3Z2S2RfYXkzSEt0c19uZTItQnA2ZW1ZZtIB7wFBVV95cUxONk5EU2lMSEg2cElVN2lnY0l5X1R2bDFab3FfQkJOUnFJUk1kblZPaWtjU1NodlJiNzU1bFcwS1FncTQ1QnU4Y2NoR3MyczBQcWFpNzNVdXR2cl9scXVVNEVvM3c4Ym5EdXNjNTVDbU9tYWFveDdoWTRmT1UwdzVVeHdmb0ltUXdTbWhPcmlOVFE1eE96V2N5WjhIOE5peUJmUDZxMC1kRmlFX1lGQk43SHVEQmRzajJQU1FNMndTclJnZGJrMFNHeENXMmRRYXZjZ3MtY2laTWladVhUT3R5cnp6LU52X2xuaVNzWE5Udw?oc=5",
       "fonte": "G1",
@@ -536,6 +569,17 @@
       ]
     },
     {
+      "titulo": "Caminhão com estruturas metálicas tomba na descida da Serra das Araras e interdita a Dutra - A Voz da Cidade",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekluZ3lpRHgtU2dKaUlvUmlRSHBscHVza2hpYnNZUXVPYkxqeV95T2ZacERJYU5EWTN4V1dTTDFJRjBmOGw2OUdibW5SUklQN0ctdW9mV0p2V1F1YTFiRGdGUXZzQ0s5QUpyeFZwSU1UaHZWVnhmSnh3Vm9famZNUEowaUEyRXFNYVRtVGVYSVJURTBTcGM4Xzh5WktiYnVLVk9ydVpicnU5SGVKYk9tWExRaHk2ZlhXRzdN?oc=5",
+      "fonte": "A Voz da Cidade",
+      "publicado_em": "2026-12-19T10:52:40-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Casal e dois filhos morrem em batida entre carro e carreta na BR-376, no Paraná; família teria saído de SC - TopElegance",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOM21HRF8yQ1pXanVFVWNId0FjUnMzQ25nTXo5NlhkNVphSXVlbDNrQ0F4bE1QcE9HS3lrWlNZM3RNVjRFSnNaN0RoZzdjZWh5R2NNSU9kU1FIN2M1NUowV1lnY0ZaRDkxRS1xMktGWnJZazBkNVRneW9fOFlDYW45d20ybm1NMnFmWFJFM3NaVXZKNm9xOGFwTkFXc1l5bTB0QUJ3aGYwM3U4eTgtRjN1STc2V2xUMHk2M216N0xvWUdXTmVFLTRKQktIbmZvTUVabnpYWmp2WlM3dm9U?oc=5",
       "fonte": "TopElegance",
@@ -580,6 +624,19 @@
       ]
     },
     {
+      "titulo": "Sinistros na BR-116/RJ, BR-376/476/PR, BR-343/PI e SE-325 deixam 9 mortos em 48 horas - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVdSdVhjMmtUWUZJTWZWYzV1R19OY0JBTnJSdllzc214RFV6SlRzN2lQVHF2Z0tmejhCcmtlRjlDRDV4SUZMVVZicmNGREFLYUE1WEhTVEV2NjdManFMbUJVdi12LW5XWjZiMkU3a1Y5S3FGdUk1UlB4Ni1SOGlEbW44eUY1VDRNaTFyR05fMFlacVVkQ21jTGc4eHZZM2lGcTFGU0c5ZHIxT1pZ?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-19T10:28:23-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116",
+        "BR-376",
+        "BR-343"
+      ]
+    },
+    {
       "titulo": "Colisão traseira entre carro e caminhão deixa vítima ferida na BR-476 - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdjZpdzJnZnM4T2pFRnE1c0RTbmFSS0YxZUhtTTJicE5WdlhadWRKZXAtUS1PMnVJNHk3bDBoOE9hXy1LWlRwbDdVSFZlTXF4TkRWYV9xRDNLM3cyWl9YTXkzal9tZ0FFQ2h5MEwtMlg1cDViVy1MakFpY2g3Mm8yQ3hfOGdqbGlwUXpKRXhCY1dUS0VqeURPOWZqS18tR3B2M0RSbng0eFplWDZxcnlOc1l3?oc=5",
       "fonte": "Marechal News",
@@ -588,6 +645,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Fernão Dias deve receber mais de 3,1 milhões de veículos durante o Natal e o Ano Novo - Varginha Online",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYWZhVGRGc0dqZWE5aFpZTy1UYTdpUDNhRHkweEVacUdqT3hkX0RlYXdvUFFlZkVEUG5yYTUxYnhvWnpBTW5rMTVfczdOcmsyOG1BY1JOakFpZDZNdzdvSzRWQlZqem93X2JoTEQ3Vk1KS0hPQWJlaDNpR25Jazk1WGxvRFR4T1VtQ2lON0VxUQ?oc=5",
+      "fonte": "Varginha Online",
+      "publicado_em": "2026-12-19T10:15:46-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -698,29 +766,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "ATENÇÃO - Obra na BR-494 aumenta tráfego na Fernão Dias - Folha do Povo Itatiaiuçu",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU1lRSlBmRHBTY2xWMTBZeG5Va3p2WC1uVG5FMC1rWDNfQlNjV3FNQkZtM3hlZXBtSklYRUVubEZuWUJ2R3lfZFp0QUhzX0ZFQ3ljVW9MSWtiMlpsMXBwaWpFV0NFOUlsbXl6LS1IZXl2R0wtNllPUkp3WV9oUk1XMnZkT3RHTjJTRWExUDFQc29qMGM?oc=5",
-      "fonte": "Folha do Povo Itatiaiuçu",
-      "publicado_em": "2026-12-19T08:23:00-03:00",
-      "resumo": "Obra na BR-494 aumenta tráfego na Fernão Dias",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-494",
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Batida entre carro e caminhão deixa uma pessoa ferida na BR-476, na RMC - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ1UzMi1zM09TdDBPcEJ4ZTkxdW5uZDQ2U0ZIREdvOTRuWDRjQ2xSSEYyWVlueG15UHdJNnd5VDcteElLd0R1UzltVkNSdFhLWUVjLXNlWEtpOV8wX3NTSzR1c2pGek5SVktfeHBvUEQ0VGhBZlNhRDRTMHRjOWtTTE9LdzFxeXZnOHdzZkRFWnZzblM5MEFhYUlRNA?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-19T08:17:37-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-476"
       ]
     }
   ]
