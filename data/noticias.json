@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-20T09:13:08.014394-03:00",
+  "atualizado_em": "2026-12-20T09:14:15.720081-03:00",
   "estatisticas": {
-    "critico": 22,
+    "critico": 23,
     "alto": 24,
     "medio": 1,
     "baixo": 18
@@ -14,6 +14,17 @@
       "publicado_em": "2026-12-20T08:52:59-03:00",
       "resumo": "",
       "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Homem de 63 anos morre atropelado na BR-277, em Campo Largo - Folha de Campo Largo",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnhNclVhVmt3SlkxRE1kQmtvcGVLZmtCNExkUnBHZXRldkJIakZzanF2a25kN3NHT21uZDJkWW5FT3NUOGVFUTQ1SHJZTFBEZlpiUlpFSTFzX0RyaWRsVFk1OUNtUFo5UVRQcUt2RjVjNWlnWE9JZ09nQXlsMEdVcVBVUU8zM3dKRTE1bnJGb2J1S2VzMVlLaW9nY3g0ZWptU2ZUZXRnYlQ?oc=5",
+      "fonte": "Folha de Campo Largo",
+      "publicado_em": "2026-12-20T08:08:16-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-277"
       ]
