@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T04:18:08.930828-03:00",
+  "atualizado_em": "2026-12-20T04:24:40.824813-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -164,6 +164,24 @@
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
+      "cidade": "Paulo Frontin",
+      "uf": "PR",
+      "temp": 17.8,
+      "sensacao": 19.8,
+      "umidade": 99,
+      "chuva_mm": 0.0,
+      "vento_kmh": 5.0,
+      "codigo": 45,
+      "condicao": "Nevoeiro",
+      "icone": "🌫️",
+      "max": 25.0,
+      "min": 17.1,
+      "prob_chuva": 71,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 18.3,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
       "cidade": "São Mateus do Sul",
       "uf": "PR",
       "temp": 17.4,
@@ -287,24 +305,6 @@
       "prob_chuva": 92,
       "chuva_prevista_mm": 6.3,
       "vento_max": 10.2,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Jacareí",
-      "uf": "SP",
-      "temp": 21.3,
-      "sensacao": 24.8,
-      "umidade": 91,
-      "chuva_mm": 0.0,
-      "vento_kmh": 1.9,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 30.7,
-      "min": 21.0,
-      "prob_chuva": 87,
-      "chuva_prevista_mm": 13.1,
-      "vento_max": 18.1,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {

@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-20T04:17:27.701790-03:00",
+  "atualizado_em": "2026-12-20T04:24:03.371438-03:00",
   "estatisticas": {
-    "critico": 22,
+    "critico": 23,
     "alto": 26,
     "medio": 1,
-    "baixo": 20
+    "baixo": 19
   },
   "itens": [
     {
@@ -426,6 +426,17 @@
       ]
     },
     {
+      "titulo": "Colisão frontal na BR-376 deixa quatro mortos, incluindo duas crianças na BR-376, em Ortigueira - SOT",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUXVWejYyUWNPc1dGWWIyQm54YjNSTUFnNDRuMjhtY3FSZnBTMjY1S2JvVkJkS1g0TTRuSm9zWjRzWTI3UW9FM01Od1RRM2VrQ0VaZ01OZFNfU01uZmdPdTU1c0t2VGkyVDVtYlY5bEpTbUpZQVhoN2NESHl6WGhHYXBXUkd2Z0hjd003Z1l3N25XVjdBelh1cnVmZGJaVDQ2UHAxTHJtVnY0WXR6eVRzM1Nsc0Z6LUJSLXI2c0pvelRIZ0gw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-19T11:22:35-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Colisão traseira entre carro e caminhão deixa uma pessoa ferida na BR-476, na Lapa - SOT",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUNVeDFrYVlpSURxYVk2UThIbWdteEZwZ0VsWE13LUJyMlZkWVFiUDJFbDdpZjBJdktsRU5SdDlzNF8zVGVacHNGbU9OV0t3QWNCS3Z3SDU1eW9BUGRYTWVQVmJpcVV1YVFFYUVLb0ZPRGFsM2w3cXlSNWlYSThkRzllby1veVZlYlplYlJ5RlVtN05yM1ZVT0hjeVViQmY2ckpHdDVJT1l2R29iMGd3M0MxTGY?oc=5",
       "fonte": "SOT",
@@ -754,17 +765,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "BR-381 deve ser totalmente duplicada até 2032, garante diretor-geral da ANTT - lestemais.com",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQajM1N05RUkVaNDFRTVdvcUFaU0I2NHNGcGRiN2RGaTc0d213UXFBX2FhMzRyMi1RSndGc1RxeGZMOFVoSjBFaHJwS1I0Q28zSHEzZGhtUXc3QTVOY3NYN3VtRktGQmMzdVpVQ2c4aXZuOGowWjBKQXZwT3NKRUQtcXhBSUtCaUI1RW1zMEJUMUIyejc3V2ItX0pWY2JRZw?oc=5",
-      "fonte": "lestemais.com",
-      "publicado_em": "2026-12-19T04:22:41-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
