@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-20T03:56:00.539200-03:00",
+  "atualizado_em": "2026-12-20T04:17:27.701790-03:00",
   "estatisticas": {
-    "critico": 23,
+    "critico": 22,
     "alto": 26,
     "medio": 1,
-    "baixo": 21
+    "baixo": 20
   },
   "itens": [
+    {
+      "titulo": "BR 376 - Casal e duas crianças morrem em acidente entre carro e carreta no Paraná - Portal Guaíra",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZmxVNXhIOEM0ampTLXU0ZTF6V1JpcmNNOGNYMWRhd3JRVUdPQzV0V1JEcU80U2U4dVBTNHRucU5HSlpCVlprb0s1RnY3akNXZnpjWHYyZWtIR01wUzJnWlBnanpRcjY4N2p0d1NWbWN3clg5MFRSU1Y0bXJCLUUwYTVnYWl3UlgxZ253TGdqdWhkU1hMVEs4eXBRVnRyS0NwUU9WRlNlQQ?oc=5",
+      "fonte": "Portal Guaíra",
+      "publicado_em": "2026-12-20T04:00:00-03:00",
+      "resumo": "Casal e duas crianças morrem em acidente entre carro e carreta no Paraná",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Família que viajava para passar o Natal com parentes morre em acidente na BR-376 - Canoinhas Online",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQlRIa1ZZUy0wbEJfRjFfZUlZa1lKQmk1VTZsUnpuUlF5UW1nc2hxNHRWQnNtOG5YTWgwRE9iay05RDR5a0tkcDlqbFBiSGRPaElaWFdTMkdOeTd2Y285aVdEZnpIaDBZVDNsVXIxWlMzZUxfR0xyQ0ZyZk82YUdpSkpLTEJfWGtDejE5Y1A4c2g1dklYOEpDUzA2aDBTX1lPSGlseXNHWS1mRkpzSXI0RkIwSktkTHIxT0F5TVFOZGNKOWxWajJFVG5n?oc=5",
@@ -82,17 +93,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Batida entre três carros mobiliza equipes na BR-277 - CGN",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeG1RcVlMWjFQUVlYZHdDbThQb0V0VDUtc1EzX0VUUDBmZU9JQjFZbG1fdHQyd3RfeWplekxEaDN1VFBzWmZxR2ZHVFJaMklhQ0c1MGowTWRIY1NaeG5tMEktYWtGUUxKUnJhQnl0LTZYWlEtcW0wQTVYVU1UeTJVZk1adThTRVAzS3I1NjRMbw?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-19T18:57:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -173,17 +173,6 @@
       ]
     },
     {
-      "titulo": "MAUÁ DA SERRA – Blog do Berimbau obtém mais fotos do acidente com morte na BR-376 - blog do berimbau",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzNaS210c1diRlZzSzA2dWtsamF1eHotR2tiWXJWTFBhMWJON3VTc0NESWZTYk4tbjZGVlh5X0NvaHc3MHJiQ05VdVBXRjM1azVrTGlaYjdBOTlUcm12eDdWVV9Ra2dKcEI2VWxkVmxsOUd3Z2I5VXFISkhKTHQ5T19GU3FmMkdINnFaWEZDNEE0aEg2WUZTR2tWdmpYWXpDMFNqb2NEYXZnZzg?oc=5",
-      "fonte": "blog do berimbau",
-      "publicado_em": "2026-12-19T17:11:27-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Carro invade contramão e mata 4 em acidente na BR-116, em MG - TV Sim Brasil",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTlpOTVZlYXZHZlJ2SWptLTBZejU5T1hGQ1I0N3FZMml4SXFLOEZaRVRsY2pkR2NtVURqY2gxUUU2Qm1vWGcyS2JiOHlEdUF6WnptbC1iUW1TbDNwMHNyLTNrRW02NWhzM0lkckJHUFIwQzlFZVdUVVYwSWZmd25sWjZZUEt4b0hBdXhRMVJoNlhqTDZ1MDlhRUZGN3pSVGlTTjRIenVzd19NYkZDaHZnejdn?oc=5",
       "fonte": "TV Sim Brasil",
@@ -239,17 +228,6 @@
       ]
     },
     {
-      "titulo": "Jovem morre após acidente na Rodovia Presidente Dutra, em Taubaté, SP - A Gazeta RM",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3RORF9mdktEcU9DX3hNdkFYbl9VU0hMeENTVXl1NUFrc3pldW1lNXhIV3dwRThhU3BGZ3p2MU1yS1lzZmI0X2ViaER2TDAtVWJNMVQ5MFV5aEJFZmxHWnlxNUtsVHY3a3hlVm1Ma0lCc0dzZzhHcDdDSm5MYllscHA3UUgtdlRCMUh5QlNrc0pmNkdiaXQyNQ?oc=5",
-      "fonte": "A Gazeta RM",
-      "publicado_em": "2026-12-19T15:59:36-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Quatro pessoas morrem em acidente entre carros e carreta na BR-116 - Estado de Minas",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmdYTm5pUkI5azVBM1JXNEJtVDJOQVJfRHVLS1oxcWRGWVc1dklRbW94ZzI4bHl5RU9aM09CNkN2SEFMcU5JMjJVaEZ5UmhHVDJONko4aVBfdW9tMHo4eC1PZzZKcW5xOXhHaFJpNEltVUlpZ3RMaWdoeC1jb0JKMnJHRHBYMFFGRjlWblBSdWJGNjcxU21LWG1hNkJGWlozX0o5TEZGXzE2UVZhWTY1TjB5b05SSHPSAbwBQVVfeXFMUE9udzJ5dC1ScXNiMlR2a1VNVHVoM09uTDJ4Uk54bUpJVU1LU2xPTlZFbmlqYjR0cUNsbjU1R3h1dzhLTnlNY2dnLWd3cGN6NEVtenBoMXhLU0hMa1VRbkdGZ0FSOWpqQVFvcnhpQVFybXVXdFlsYUlESTJaNWJkOFgzc2VGWGhZSy1VSnhpNUhkT0lCVS1wLWpKNlVtNEZtTHNvVllFUWNzXzFaaXRsWVJNUmpRWGZjSld5TVU?oc=5",
       "fonte": "Estado de Minas",
@@ -295,7 +273,7 @@
     },
     {
       "titulo": "Batida entre três carros provoca desvio no trânsito da BR-277 em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcGdkT09LOWFjQXZpSFIwd0RUdmRwdkljUHJRTzFQMjlLbFp2UzRya2J1RlV1VkozdTBlb0c4R3RvRHRwSjFObFpRRFlCV0J2WjVfamp1YkdDOVhTaVVUaTBUTzlmdXRpUVptOUFZeDJHQ0psaGhqWHllUy1PUkEySWM3VV9VN0RGelc4Uy1MeUprUVpnT1pYbjltLTVjdE5ZSTVkT0RTeUFiR2FP?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93SWk4TnhHdElqWUR3aXZKQ24yczZMUDQ0RjZMNlRqRTRjODRUbVFJeFdvRjJDc1QwcWNvRTRGMnNuLU1COU9SWHZQMA?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-19T14:55:54-03:00",
       "resumo": "",
@@ -313,6 +291,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal na BR-376 deixa quatro mortos da mesma família - CGN",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkdKVlJsVlBfN1loN3NITXZFNUNZWDkxTUZWNWM0NE1nMzVDTVFMUnNaVVBYel8xMlRWaXpsWHF0Y2pUUTJYRlNhVWoyM2NDQjI0TDN1NGJxTVJaY3AzUlRpR0w1Q3daaWRKRmdUd1VpV3hVQzlMZUVIVXdQSVNVOVlraEFreUY2MHJ3RmV1R0wxbVhJWllfUXZubk9nZw?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-19T14:11:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -434,17 +423,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal na BR-376 deixa quatro mortos, incluindo duas crianças na BR-376, em Ortigueira - SOT",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUXVWejYyUWNPc1dGWWIyQm54YjNSTUFnNDRuMjhtY3FSZnBTMjY1S2JvVkJkS1g0TTRuSm9zWjRzWTI3UW9FM01Od1RRM2VrQ0VaZ01OZFNfU01uZmdPdTU1c0t2VGkyVDVtYlY5bEpTbUpZQVhoN2NESHl6WGhHYXBXUkd2Z0hjd003Z1l3N25XVjdBelh1cnVmZGJaVDQ2UHAxTHJtVnY0WXR6eVRzM1Nsc0Z6LUJSLXI2c0pvelRIZ0gw?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-19T11:22:35-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
