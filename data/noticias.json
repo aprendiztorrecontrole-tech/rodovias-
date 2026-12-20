@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-19T22:45:09.710241-03:00",
+  "atualizado_em": "2026-12-19T23:10:49.992754-03:00",
   "estatisticas": {
-    "critico": 18,
-    "alto": 28,
+    "critico": 19,
+    "alto": 27,
     "medio": 3,
-    "baixo": 22
+    "baixo": 21
   },
   "itens": [
     {
@@ -261,12 +261,12 @@
       ]
     },
     {
-      "titulo": "Acidente envolvendo carros e carreta mata uma criança, duas mulheres e um homem na BR-116 - Hoje em Dia",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdS1RRjVUcnF1UjM4Q0k0RWR6dnhBZHhrbko1UUlfQkxNQlE0ck5JYzFaSENSSHdxdmtPRmxrM1pLa0NoWnQxMnlSVkZaOVJrRTNnUW5ONXFhWXJ2YXA1LWVjZ3JwbzlRV0s0anhyZW0xOFYwT1dOdTJZNVpHd1RJampMNzNqeXZ1X25TU1ZaRElqWlpLR3FoQ0FTY21mTXNjb0RXZ0ttR1prcEhLQ0tBa2dEYjJKX1dESy0wT3R0SWl3Vlhid3pQeWgyM3JJZw?oc=5",
-      "fonte": "Hoje em Dia",
-      "publicado_em": "2026-12-19T14:12:00-03:00",
+      "titulo": "Criança de 2 anos e outras três pessoas morrem em acidente na BR-116, em Minas Gerais - R7",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYW5mZ3Z5Z2Q1Y2VsbUF5Q0NxVGdvMWtYRWVRTk14X0hFMXVnbXgwMm4yME9GbXFQWW5qbjlHbjJrX1dYd3FWNFBxZG8zRHIwS0IxSjJHOC1tUTF4NThJWEhLY0kxU3NiUnByNktGaVBxaGNYd3FwUGRCN1F0RUw1RnBSdFNPZ0JPNEphdjlyX1I5ZHNpR3Fzd3REMHI4dUJHNFlQOThHUUdsdjdBSFgwa1NfS0kwU3BxVVhGakJNZGJiMks0Ti1WOXU0dw?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-12-19T14:22:36-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -295,7 +295,7 @@
     },
     {
       "titulo": "Pai, mãe, filho de 2 anos e avó morrem em acidente entre dois carros e carreta na BR-116, em Jampruca - G1",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWURNVHFoUkZlTU4wVWRrVnRzWVU5d3U5S3RBcm4yZmtuRWlJZDBLYURKalZaaDdvamhnVmktb1dqelRvN01EQ0N5d3VsanVra3hrdW5jaXZjVEFkNGNQdTFtanFKR3dicXRSM2NDQXU4bWlNYl9qLTBaQzUzOHhuUDRQY3lHcVA0SHo5QUJ1Nno4a2RLX2lwakx1MlpqOTFiMzV5aG1TZmR4ZWJNa2FKLThqdFFveG5lZ3Q1ZWU2YjhBdTJMYklHVUZObDRCN1JCOWdnYnJsY2pFZ2ZvNXBaS0pscktYY1pzYWsxdNIB-wFBVV95cUxPTHRYZmhuQnduMGVKMWV0dFVSeFdsTjI4TGhuX3hvWVhENEZGc2liVXEybzRlYkYxdTYzQ2tBSHlkS0hwZUJMV1NEU2VJVGg2UmJVNkFvcDRibndJcWRPNWtiS1ZxV3BzVmlUaHRGbnpOSWItSTBhbkxMVXpGa0sxMFplMGJXV05tN2JSZ1F2VEkzNmpTZU5tVGxvRGl0WDBzcG1aUHNLQjZtZ1ZtMFU2cjY5X1M0OGF6TFZKamhwbG5fQ3JWU09FbHRzT3o1ckRGTThRWTVPQTIwUDBGZ2R3elBWNV9IbF9LSXZMYUVvc2JCTURuTkJ4d3REOA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWURNVHFoUkZlTU4wVWRrVnRzWVU5d3U5S3RBcm4yZmtuRWlJZDBLYURKalZaaDdvamhnVmktb1dqelRvN01EQ0N5d3VsanVra3hrdW5jaXZjVEFkNGNQdTFtanFKR3dicXRSM2NDQXU4bWlNYl9qLTBaQzUzOHhuUDRQY3lHcVA0SHo5QUJ1Nno4a2RLX2lwakx1MlpqOTFiMzV5aG1TZmR4ZWJNa2FKLThqdFFveG5lZ3Q1ZWU2YjhBdTJMYklHVUZObDRCN1JCOWdnYnJsY2pFZ2ZvNXBaS0pscktYY1pzYWsxdA?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-19T13:14:09-03:00",
       "resumo": "",
@@ -558,6 +558,17 @@
       ]
     },
     {
+      "titulo": "Motociclista de 19 anos fica ferido após colisão traseira com caminhão na PR-151 - Mídia Sudoeste",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSHB2cGlqMzdpY1VWZzNfTE1ya00tLWd3T1ZZN0s0WUoyMVl0YUZGdGJqdU9WMUd2NFNPbGg4RWRRR2NXVjJibzNoLWxueV9CUEd3bVlINmYxM01tVFZKNDVYcGtmcHhoX2wxQnZ5QkNfRFpEQS1lUjYxM1g1VG4xV19PWk5rNW4tem0wX2FmalVfYU5zeFVEWWFDbTdtT25Zbms4eEZCQnZ6bTF1dGxSUU1aeUJmYXNLeDJV?oc=5",
+      "fonte": "Mídia Sudoeste",
+      "publicado_em": "2026-12-19T09:51:06-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Médico paranaense de 36 anos morre em acidente na BR-376, em Guaratuba, e causa comoção na comunidade médica - Portal Nosso Dia",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb1lsQ0xvV2VxLWNmMFFNNzNFUG1ZUm4xb0tPRWo3SDVuMFZ1eDJXUnl6RmZaRllmOEVUUkdBeUFCNGc4amlLRUxhS2pEMk1ZWFhrd0c2Zy1Sd1lfaGdoNENIeFViM1IzLXFWN0NhamdKN1hzZk02eW9yUDdaYVNPTXBmZERWVk84c05KdEtkZzNJMUZxMDR5a1N6bGIyMG52eVhtWlM1SXpkYi1ndGxNOVNwdUJiZjJweHR5eTd2dXJMQS1nemJIQmhubw?oc=5",
       "fonte": "Portal Nosso Dia",
@@ -765,28 +776,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Temporada de verão começa com terceiras faixas da BR-277 totalmente liberadas entre Curitiba e São José dos Pinhais - Diário Indústria & Comércio",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOR2VHbkxQcWM3ZEIzREJDaEZ2Z0RyNFhFZE9aTnFHQTdVdGFaWUd4NEV3TnZhWGYyaDVxRVdHbEl0VjVnNkNwemNEbVc1dmFjWVlPQnhxT2RFbjh0MUx3Nk1Gb3M3TUlkLUNVZFVZcUVHQWJNV28weHlvVldNTTJPTWJCbHFQUjN1aHNjcHlGeXF3RmIyMjJzWTJYaFJNV3diT24zUmFEaWlneVhDOWk2NU9rRmJiRUNRa3lkRzBPbDRneV9uWGlmNjNmajFqSW5wSDBmd0VmZ1NUX042aHQwM3BBWDQxV2lxMWdobjdHT20zYW5QNEhsQg?oc=5",
-      "fonte": "Diário Indústria & Comércio",
-      "publicado_em": "2026-12-18T23:08:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente na PR-151 em Carambeí mobiliza equipes de resgate - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQkN0ZWxwcFV4VWY0cFF4WGtPRDFLS1E5VDdyN2ZiVmZFNERUVHBlNHZBdDdsWnNYY3lpcDlGUXlSM3VlZ21pRDFGdzFGdEFyNEpxVG11RF9kcG9Nbnp1cmcyVVBCLVNUWjBtUTlPakR4OFo4MkZkc2FaVDNSS3ZJS2JaWnBTXzVfUTQ3NFlBbUk5Y0hTd2x1NXFOWE9fOGvSAacBQVVfeXFMTWJqak9tRDBCcWxHSVR0U1lGaDRLUENjVDJOcmdfVmQ5bnFoUHRZbmpoeEloQzNyaWloSUJTOXdUM1pvd2lHR25RNDR5QUhVbDJtWEY1S3hlZjFweVE0N1U0OU1yUzVhc3EyZC1ZbTdiS1ZwVk5tWERYejFjeWdacU85S1F6NkZocl9GV2JURXU0c0YzQWNlUmtrbHhxdXBRdmFlX0ZaTFk?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-18T22:50:38-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
