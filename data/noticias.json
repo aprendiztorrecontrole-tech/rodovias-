@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-21T16:11:16.303624-03:00",
+  "atualizado_em": "2026-12-21T16:14:38.165988-03:00",
   "estatisticas": {
-    "critico": 28,
-    "alto": 19,
-    "medio": 7,
-    "baixo": 28
+    "critico": 27,
+    "alto": 18,
+    "medio": 8,
+    "baixo": 29
   },
   "itens": [
+    {
+      "titulo": "BR-376 tem faixas liberadas após obras de novo viaduto em Ponta Grossa - BNT - Boca no Trombone",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOHhKci1ibVRBQnNOaGJ2Wl9uR1RYY0Z6Mkg0eGRPa1dya3NEV1lxYTdyYVVHQWQtb1VCbTQ3aVpic1pXeDNmb0FLUFNkb2txNEU4OVdFQzNnSk5vblZCeWpVNmVIUUREOVAxbnBsWlFXRXJxdXZZdWxQSEo0eHAtQzV4WnhrRE54aC1icWJtVVhSYjAtT2c?oc=5",
+      "fonte": "BNT - Boca no Trombone",
+      "publicado_em": "2026-12-21T15:44:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas nesta segunda-feira - O Diário de Teresópolis",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaldubXhBMHh3SzJweXFSOFhDc3JDTEVYZV83MGc0ZzFhb1J0M2xPNVNsQlJLdkh1dmFhRjlnTHZYS01FYUJCcXNpU184VURTY21WZTcyOE1sc28tVG0xYlllcFhrUVpfRnVER2hBX0dIbjVWT2JFWHNFMUkxdkcxZWxHRFBWUzhCN3IxcllHWGcyaVd3ZXRsZGFjaEUwVXJOVTFHWENESmVVbS1pTF8zZFRrX0FBTFAxaHQ0Yncwdjc?oc=5",
@@ -45,17 +56,6 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdjVXUDQ0THNHMWthanFvanV6Q2FGaEdYOUZoOWFLSmNvSGVjQ2xidlNYR3dpQnVHT2JsRjRWVmFEdjhpc0FydFdpcFkzMWFzY0xiaHV1Q2d6Zk5Cb1dSRXhDamNpUmJxZzhBZDQyYmJMeXJUUFlJeWRWQVNtZ25KNGFoUVdxS0owUm52eUpPZ1lzSkpIUVdXeldxWmJkTXFTZk5qdzJGOExhQ1FrR0ZMNl9QaWRpUGwwc0hiblA3UzBQNDQ?oc=5",
       "fonte": "JB Litoral",
       "publicado_em": "2026-12-21T15:00:59-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Trabalhador encontra ossada humana às margens da BR-277, em Laranjeiras do Sul - oestenoticias.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObklvQ0x0WXBsVnVmbDQxczNVRDBsWWw3V2xEVXBRbTVmS3gwczZaeHFrSlYtaFFJYWgyVWJIYUFLbkxUc2IyYTlGNHBRX1pBUUozUDFGLWxUSG9qX3ZJdlI3emJNRURlc3M3d21tYmlKdVkzby1ySjFPQkx6Vl9zVzlHbDhjVkowcDBqLW9UVlVjNW12Z3g3VXFuRU1odzAwaS1MS0dESDNQV1Y4bU94WXNCLVZjMmFqcDN3?oc=5",
-      "fonte": "oestenoticias.com.br",
-      "publicado_em": "2026-12-21T15:00:14-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -217,6 +217,17 @@
       ]
     },
     {
+      "titulo": "BR-376 tem faixas liberadas após avanço de obra de R$ 160 milhões em Ponta Grossa - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa1lZQk1ZVEtETXZ0UHZjczNndU5JVU5DekxVZ2dqZ0JLQVFkQlBENTJfUUdUa1pRLTF6TjREX294Z0NRY0dQTmxzQkRHOVg0M0R3V0xrcHFHX2gxWllKZEdSRWZkNTB0UUdWU2FBQXBYeFFraVZHekx2RTJaQ0FEOFFJdnhsUHk1WXgxdWNmdUhZdU5xQVZzOWVQcXk4eElQcmRSY3JhNFpZUHd0ZGxuSVVtV29YOG9lM3U00gHDAUFVX3lxTFBySmZNTmVBWnJxUXh4WjREbkZWQ1Y2UnFuaGg0YUItWkl3cnJkTVZtQm9GLU90RDYzbEJ4YTZwcUdDd3pWSC05cEFOaWZibm4ySDhtSnFBYVFEN19pU1Zqc0ZVc1NQZ3dmTElmd0lfZjJSWG1XTndfODBjN0p6ZDVDeFM3cnJvSnFoLXNxWk40eVBTNm1UWDhGYVkxYWtvVnlfTHJFeDRUaXJmdGlKNEVnaWdlWUhFVUhRNERnd3FMVkV3QQ?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-21T14:06:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Motorista morre depois de bater de frente com caminhão em acidente na BR-277 - Banda B",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRFJJTFVsbWdiMmxqWGtXdzloNjloVmZBdVBaUXNVZHo4STBPS0VIbjRjOXpSbFBOd2FET1kwZ2g0am5XLXJ1X3B3NkI4Vkx6dy1mQVRXZFc4TXNvNmpjdjRUaFdQX3VMS09ibl9HLTNRWEc3LUNlbkpJTDlraEYwcXg2UVBwdGQ2NVk3U2pIemhnaU5KSWpuVndkUTfSAaIBQVVfeXFMT3A3elhTb1ZjNXFmU3plTFE5Uk1uTHAzV0RKWjBVbXVrY2o5X3Mtb2ZkVmVPV1RJNC1MbVlnc0lITjltTllFUFNJNGxaaXFiOUQ3b2dUbDNOMFV3aWNSRXJkUFk2RVhMa2dWbU9lZnMwbGhLRE16dmZ3SmtTUHkydjlEdlhrR2lydlpEcGlad3JVODBBRk5tczh1WWhmMThXUG9B?oc=5",
       "fonte": "Banda B",
@@ -261,17 +272,6 @@
       ]
     },
     {
-      "titulo": "Motorista de 51 anos morre em colisão frontal com caminhão na BR-277 - P1 News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWmR4Q0p5UWQwZmJpVGZibU5LOWRMckZWUm0zUTNyZ0hpb1Z4V1l3aHdrWWtPa3lQMmplaXBpY1kzR01iZVlKX2owRUxrYzJfQ1dSV2hPME8wS1ZhRGs4cmlYQ1IzeEloUGtGMjgzeVRSMkxRaWdDZVk5Vy1GRUkwTWRNLUhNTDZxS0hyU2VBT0kwb3B6Y2xqSHpjajJrXzdOZHc?oc=5",
-      "fonte": "P1 News",
-      "publicado_em": "2026-12-21T13:10:45-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Motorista de 51 anos morre em batida com caminhão na BR-277 - aRede - aRede",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdldHbzRCQndXTk95ckZMbHFTV0w3UGx5T3c2bjZia1MtWnFVZUdPRk93WUc5WHRsZVg1M002ZGVZTnRQSHhibnlkcmhBRENrX1dhc3h6VnJTTmdwekZBUHJkSnZwQlJLRzIyUll5NlFKMFdQLXhRT0JkYkZ3TkdGRWNPNTczZUxkUWtEbE84aHhzSW9GN19lSlhEQdIBowFBVV95cUxNM0hLSklURDh5U2FOV3plRFFaRU1qUjM5UHJScy1iMWlOel9saTBaVDhPeGZNUXFfd2pCX21sYlhPblVPYndNcUxlN2ktcG1IT1ZIaTd5STZhX2haR29EZVRtS2laT2VRajI4Zmc5bVc1U0FoamxWcHU5UmxsYzltLUlHZmp2ZjJkM0NwVGl5ZlVxQzROY3VocTlOazZaQW95aHBn?oc=5",
       "fonte": "aRede",
@@ -291,6 +291,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Carreta carregada de soja tomba na BR-376 e motorista é socorrido - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcGt0NWZfVzhVY2pqbUZLWEtleFZsdjdqVGhtNGJ1WmxuVDZocTl3b1JTTERJRWVVdHV2YzlzSng2UGlFNXF2Sk5mNXN2R2podzJkY2xRMEd6ZzZIOF9nMFl6LTRJUXh1ZjNad3hSWlplbm16Wi1rVHp1VHRaS3hURDFkYk5kNEFjM2xvZzFDeWk4TzFVUFF5dzhNd0xrRTMzZ3BV0gGrAUFVX3lxTE5uOXlmMmNNM0EzbHkzT2tCQ1FnOE5uWkw3eXFnQkE4LXprZE01djZHRWdpN1pGdUdnT0JiTUFlLVl5ZllUU0ZMeDB1WjJ4VEVZR1BMMXVjS0hhaUh3a1pCanZQWkYzeVl6ekZ5SHFZdGRQNlJvN3FJM0JvSVNhRHVYZjhnYUZWUEFISGpuSUtBN2d4Ykg1UTlJanZfeGVGaUc2a0Zjb0ZOWS0ydw?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-21T13:00:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -371,17 +382,6 @@
       ]
     },
     {
-      "titulo": "Ponte da BR-376 fechada: qual é a rota oficial até Dourados? - A Crítica de Campo Grande",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzBpaTRMWDBtUFJ4Y3Y5ZGlxeWpnajVTcFlSTE5aMHNJZnlUY2pGa1RPWWNJVU1qMnpXdktCU1RmZWtURDhyWWhOMTEzb1V0V1VwbUQydm56TGxFOEE0cDFWMElNQy1INUpFU1ZIXzlra25hcUx1X0JqMlVwWmh3bXZXbFZReDhoalZJMUNQbm5fS21xQUdBNEo0ZHg?oc=5",
-      "fonte": "A Crítica de Campo Grande",
-      "publicado_em": "2026-12-21T11:56:53-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Colisão frontal entre automóvel e caminhão deixa um morto na BR-277, em Guarapuava - SOT",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOXzhIMzZBMTU0d2pCT1lpTG5pTXBndVdzU0JMZDFrZEdCVGllR1BvcnByQVh3dUFsU3IwVmk2emJodUNvcFNwTWZSeDAtc2FqdmdtNVBEXzR4VjRoOXlJTms1THRPWWxWMFpjbGxTejAwOTVQd29CSGtSOG50UmhDRXlPbjh5VjRGSnFEQWNsTWhrMXh4RXFaRmNqMGlPcDJDcjBZbzh5b0RfcjhtM3FOZ0VkWVI?oc=5",
       "fonte": "SOT",
@@ -412,6 +412,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Motociclista fica gravemente ferido após cair e ser atropelado por caminhão na BR-376 em PG - Diário dos Campos",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONFE4bThIb2QxaEV1eWtOVHIxV2Vxb1E5Tl9MLWI0LUJUYmJXNzB5Rk5TT0YtaFdyLTR4ZXZkNWdZalhRc2RNMG56NEIyQk1lNkFJa1VlTGpJUWFxSWlFTzhyQ2lXNXNITHFMa0plS09QVV94WGpMVTJmdmdOQldncm1ZSEZ1YkVMVS1YWFFxWFpGaDhCZWV6OXlUNE92V3pDT3FDdWs4SzQ0VS1MaXRYMG9ScUR0Y1FKYUpJWU50Qy1EWnh0eWfSAcsBQVVfeXFMTWdUeExidGVjWVQ1bVpQcjNyMmVERzZubzhrb1dIbTUyM09DWTFLMVIyTVZManFWM3BCcXdvV2VYV1Rtb1FYTnpyTEVaa0M1NVl1Z2RPYkZOMElTOGlhQWplUFJjTTl1WjFCNEsxZzJOanpJR0ZPMVZxWGNhMXdRRWhnZXhlS2JIX1l3RFg3ODB0b09jb05UM2ZMeEQ5OHpYYm1EWm1IZGNqU1dxbzU1TUJFSlI3YnpPR0dvUE1WMENhRDd0QVM5TFV1X2s?oc=5",
+      "fonte": "Diário dos Campos",
+      "publicado_em": "2026-12-21T11:49:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -448,17 +459,6 @@
       ]
     },
     {
-      "titulo": "Ônibus que seguia de Goiânia para Belém tomba na BR-153; três pessoas estão em estado grave - Mais Goiás",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTzNaempPY0pOcUlpX1l3V1BqRXpncXFBTDA4SGIyZ1RjR0pxLVRycEdudHdOMmVoREhaQUhvZE1vN01CNG9zVHBBblZEYkhHQzZIWnJfelY0RmNaRDdfMEhHWnpWX19jdUxhN0l2YTF0bXh6djlTdU5YSXIyTFhsRFNnUzRNSTNyVnp6cWxzeGhjdTFyb0xRVjdDWjlyUWJROTFOaXViSWR0VFBxQkhUMUhIODRNZklZbHJmQWt3VFdTQQ?oc=5",
-      "fonte": "Mais Goiás",
-      "publicado_em": "2026-12-21T11:39:18-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Batida lateral na PR-151 em Palmeira deixa um ferido leve no sábado - Gazeta de Palmeira",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHU0RHJsNERVbXA5NWNrSzdUZHl2cnpyMWJESjNtdkdJcHNyLXlkY2g3MFNVMHZiUUZIQXR1bUtXRVY5WExYdW9tUXZKZHRuejNxZkVJSmc3Q0R6OGlhdEtfcW9HV3B6Q2RIeGpnRy1BSWQ3NTI4RTVCcW5HOHhQZlFPeFo5OXBvYnVIMmQyeGFmMm94RU4xSnVReU14SjN6LVVVSmNEWEtWTnljVDZWM3FTRQ?oc=5",
       "fonte": "Gazeta de Palmeira",
@@ -478,6 +478,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Caminhões batem na BR-153, deixam um ferido e causam interdição temporária na pista - Portal do Amaral",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2FFY1JfcWdlRElHcGJmUUJ3S3g4Ry1jRHFQbVYtQjhUV3k5NlRFTjZaUjhhTHVJelk0bkp0RDJaclQzVVhjUkN4a0dqekV2TndraDhRNEN0ZG5HZldlVklJcjV4S0k1VFUyaEtwbDhDQzhPZU9HS1lPdl9pcjhTdnlYYnA1UVBMeGZHS0oxZE9XSUlDQy1IdE1UV0F2Z1RQQkw1LUF4VTdVYlpWSjhNQUtrVQ?oc=5",
+      "fonte": "Portal do Amaral",
+      "publicado_em": "2026-12-21T11:01:54-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -648,14 +659,14 @@
       ]
     },
     {
-      "titulo": "Cheia do Rio Dourados fecha BR-376 e agrava situação das rodovias - Região News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWktvNTJIR0JmUnlZSVRPZXpiV2wxeGdlSkdJTUxjazctU0NRSGNjMVgwTm1CSHpDUHllM1hnbnVDSnpEQzRDVlNRY285d2dkazNlQk9sc1FZVVV1SjlCb2kzQ1lDWmx5WkJDd3g3SW42Vk5VNnpKdWZtM1lsSmdrLS1DcVVmQUE0bmVOaTVpdVVaRmdXNmxISGloMWZNaml5bHVJNXJSNA?oc=5",
-      "fonte": "Região News",
-      "publicado_em": "2026-12-21T08:54:00-03:00",
+      "titulo": "Batida frontal entre carreta e carro deixa uma pessoa morta na BR-381 - Radar Geral",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdU1FVUFsaWJIaVFibElzQmlHaWdzazhFVHhnN01MeFZmb1RPWEUwbXplVVRtZU41WVNjVU5ULUNQMFFkT1dXOEgzVTBrTHVYMGNTNXl6QVJoZTBfa3BydHVCZ1hQQy1NQmtnWlJZSlVTa2FBQ0xoVUl5OGtvSnNQaFFVYURJeEhTR00wM0xVS3NXQUhWZ2pHQkk5UnZYQjVpZHdNMHVGRHBPYnJIQVE?oc=5",
+      "fonte": "Radar Geral",
+      "publicado_em": "2026-12-21T08:53:31-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
-        "BR-376"
+        "BR-381"
       ]
     },
     {
@@ -898,17 +909,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Motorista fica ferido após colisão lateral na PR-151 em Palmeira - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSzJWazMxV0tyVkdYa1FjOG5SakZnQmIyRmlfTkN1UXF6NVdScjdNMndsNm9FNVpscndSWVluYzBBZFVEUlJwTXA4Ull4WDhDX0p5RTJibzQyNDRKRWpSUmx0RzV5NFFrS29DbDhZQVoyaVJrMmVXUmtmbjJhT1YxNHA3YnBRWElUTzd0dm5RZ24ycnhw?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-20T16:12:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
