@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-21T11:30:18.520960-03:00",
+  "atualizado_em": "2026-12-21T11:34:28.247434-03:00",
   "estatisticas": {
-    "critico": 29,
-    "alto": 25,
+    "critico": 30,
+    "alto": 23,
     "medio": 4,
-    "baixo": 18
+    "baixo": 19
   },
   "itens": [
     {
@@ -71,17 +71,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente entre veículo e moto deixa motociclista ferido na BR-376 em Ponta Grossa - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWJobk5pOUZLcU05bVN5SlFXa1VydC1MbThJbVdidHFkak90VzA1eUVzX09ITUtESy1ZQzhDOVpmVDJyT2VOb2xGM1pvakV1YVQzVHkyVzUyWmFjRDJSV19VSGdSRjVGaENxbnNBS0RGRlZod0ZJUGdaNGtkc0xqZzhwOG1YclpCRG54VVpDRDAza3I5MWhTenJhekdDd2E0LXY5MllpTjNlMGhXYmtkbDdxdXkxT0tqazR1c9IBxAFBVV95cUxNaURyT0J2MVdlMVdmYzZ6RW9XVkdGQmdiYjQ3NWdCdDkwVVFTSldYTkxWdWE2aVlBTV9ZekFHY0RzRk9UZ1FEQmdzNnRTYnM0dWZtQzJ4V1M2OE1fY0RETF9iS3pxWGs5M01COThLVW1YWEhtNlBmXzZtMlAzN2RPUWZ4M244YTYxVml4c2dtZW5iTXM2a1JBR1VlWkVqczFZRGRwTDY3SVo5dzZPOUk0SFZnOEZ1clZWbFZSX3pLTEFZUW1V?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-21T09:58:30-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -159,6 +148,17 @@
       "publicado_em": "2026-12-21T09:39:58-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Família de Nova Serrana morre em acidente durante viagem de férias na BR-116 - Rádio Santa Cruz FM",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOER6Y2RGMUVDMjBRQ0R5eDMzTGVrOEU4dGlCdGNreXJDX2hVdldJTTQ4MXdnbmp0R19DQlFBWlVPQ2lGZlo3RWdHRHNfNXcyOTAtMWJOdTNnbXAzcGRBZmJreS1Qa1oxZlJVRldLQk82NjdTbHhOeHVKZHRBOFVWMkFRemluTkx1TWNDbWtxN19TTUZsUDZHSmFVSjdjWmJlSmk5Z1lmRlB5dnNDNW41WndtLV9DU1ZVTHVMMUdPQkxJM3ZrSUZsTUw0dUlmVEItQ1d6aQ?oc=5",
+      "fonte": "Rádio Santa Cruz FM",
+      "publicado_em": "2026-12-21T09:35:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -648,6 +648,17 @@
       ]
     },
     {
+      "titulo": "Caminhão tomba na BR-376 em Mauá da Serra - CGN",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVGb3JlelZMdXpjVXpGUDEtWVBKQnlWTEVxZjV6bHNLR3FRT3o1dkhHMmFLdzlSWWIyNWxLYW9oX1Y2T2hQajE1N0dlbm45dFJTRzVTa3NlbjBfQmZwNFVCWW5OdEVYcy0ta1VTUF9zc3M3eXRKNmU5eWRWNk91b3FR?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-20T15:14:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Acidente na BR-381 deixa uma pessoa morta em São Gonçalo - Correio do Povo Penedo",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSFNTV3cyUmlCdmlEYUU4bnRjZW5tTUxnV1pLdVRVZkdib2hhMHo5MExwaW9vMmRiNzlZTGpNYlFyNHM3MEdHc05JZEFCZllDTU1FRXJGMEd2a05wc2hBaDVfZXBQMk1XcnVvVElOajJITFQ2LU5kRmNNYWczazRMcUtwZW9ZeTdlWmlSdDdWN29zd3I4STdnYXJpYzktM2xrSkN4RXBhWHJvUHM?oc=5",
       "fonte": "Correio do Povo Penedo",
@@ -791,17 +802,6 @@
       ]
     },
     {
-      "titulo": "Tombamento de caminhão causa bloqueio na BR-116, em Jaguaribe - O POVO",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVVVLUkR4ZHZTT3BuWWhJazg4akgydXlENFZBZFBlbkFVVzhpNjhnMWU0YzRCTHNOcXRBRy1kWWE2NXY5ZlRNdzhmLTE4NkVMbnhKelV4UklaMXNxMERMUlBNd1N3dl9zUFBvRUlabGl1dGVRTWplWURtS05qc29QN2NmZXA1dTRqZF9mYkpaU3lzSWRCUXpmbVBsMDlDVS1ab2RPdU0yNjZ5SmVRWm5DWHNOVEc2OUJINGhuNWdGcVVWbzJn?oc=5",
-      "fonte": "O POVO",
-      "publicado_em": "2026-12-20T13:20:14-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente entre carro e carreta deixa um morto na BR-381, em São Gonçalo do Rio Abaixo - Por Dentro de Minas",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUjFZcm5teXVVcjlGX1RXYVh3UHQxNlJJWDNxNUJGSk9vMG9pcExwVVRQLU1MM2NVZEdrd0daUW4wekxtdmVJNm1OMGRsbmZ2b2ZFWklaV2x6RWw4dWJoVGk3WXl1VC1pY2d6aTByeTNscFdQZVNmUVRSWGJFNV8wc01lSTg4X3VqR0loN2Fncm9ZMTdJeHpia2tucnE4OENkcm02T0QtWUVxTEExV3hBN3hnam9DcGdkTzhLLU5TMTlTcm1DaU91SUNvb0RQZGY5bmNFNThqbkY?oc=5",
       "fonte": "Por Dentro de Minas",
@@ -824,23 +824,23 @@
       ]
     },
     {
+      "titulo": "Família busca arrecadar R$ 25 mil para traslado de vítimas da BR-376 - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb08zVThra1A2QlR4WUM0bjladURTNVdkS05KanBWRElZSnd3WWZOdkRYdmlDdlg0ZXVENGRwT3RBZW5TWDF6cWRPc1I4X2xPdTZILUdPXzlwLVVob05FOXN6QUNfTFpCYll4XzhKMmMzN0RTQnV2Q1g5Y3ItWEZYcDRSUkcxRUJtWkx4ZG5yc0pMdE53THQ3MjFmb1ZzeVVSTVlEQVJsMXVvZ1V5Qjl1azZBcFlHZDVQU1FB0gHGAUFVX3lxTFBrM29WWmpYNVVOcXJwSm1ocWU5RE1rRWc5dndGMm5QQU85WHBFWFBLc1JuUzhldFg1QV9VM21WSGlLZGFHczdGSGtmejJqaGd1ZDJoQ3hWdlEwSzgzaU0wMlI0UzVEaGZmRW5USjdDR1ZsdW1BRVg1WnRrb0RDcm5EbmhXOFYyMnBxOEl3M1pYVHpaRVUxWW5qWHRLQVJqRzByZC1scm1fN0ZsNFlHOVItdU93RERzZi1wLVlJb25GdEtnUVdnZw?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-20T12:04:34-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Tragédia na BR-376: família arrecada R$ 28 mil para levar ao Acre corpos de casal e filhos mortos no Paraná - Banda B",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNlpZOW5FWHVhelUyQXlMTmVwRlRmcGtHNV9GaXRHTEVvcjhCcVBGcmplWUdGWE5MdG83YnhWbk1MT2RsSnllSEJhdDFFTi0tNmdJLXk1ZjJQOFVJVXVXZDlENmRoZm0xWHpBYjVEWFpXNTV3STdpN0Q4NEhFWTl6QnF3LUh6cnFPRENkZ3hxbFdVcXPSAZgBQVVfeXFMTlFFZmZiTlZpOEdMa2NQRDBkRUNwS1VibXZGUmpoTDJ2ekJ4UWg1ZlVWV3NuMXV3czhnUklXZUVsZV91Q28yX1VJV3ZYTmxReFBxbzZjSEV6WGhBcjVGWGxiQnQ1MlQ5Qk5JTFNlYUdRdmlJYVM0bE9hUGdZdnNMeEFrYlZEZHUzX0UweEpDblNVM1A1V08zOEM?oc=5",
       "fonte": "Banda B",
       "publicado_em": "2026-12-20T11:41:00-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Carreta com soja tomba na BR-376; motorista é socorrido - GMC Online",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnNqeXBCNEFBVmk0TFQyYmlLSF9JWlQ3c28tN3RiTGRqX25TTE1hTldSOWpwdTZTcThHSzFuNVM3UVFqd2huU2NHZTBEbXNOX3ByTFFkOVNLbEUwVWhmOFFIMnRuak82U3BiYndzMjNKWWJxMlBHYjdkZ3hrQ1hEazh4ZnhOSjlGMzJyV0pvTkEyTWVVYkY2M0c2TmzSAaIBQVVfeXFMUGRfd3lsTTJTSkpVTVYyVUdOb0t2ZGcxZVlsS2pDMklXRnVvQmxHSUxSWEdvM1JGNDFKemNqeWUzajlWemRUSFZCWDRQbU4zeU9hVms5WVNkU2VXVkdCUUF1X1ozYnVYZFlsemV0c3BPRXM0UmtnV1NxNUtWakhmb05SQU9rLXZoWk16c1RPM1hmYVhSYkFOZ2lzY1JJejdxYnl3?oc=5",
-      "fonte": "GMC Online",
-      "publicado_em": "2026-12-20T11:31:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-376"
       ]
