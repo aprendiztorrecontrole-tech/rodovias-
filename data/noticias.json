@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-21T13:58:57.706594-03:00",
+  "atualizado_em": "2026-12-21T14:04:41.948253-03:00",
   "estatisticas": {
-    "critico": 36,
+    "critico": 34,
     "alto": 24,
     "medio": 6,
-    "baixo": 25
+    "baixo": 26
   },
   "itens": [
     {
@@ -258,17 +258,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motorista morre em batida entre carro e caminhão na BR-277 - Tarobá",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXBuOEFxR3kzSVhMTXpjbG1MczFVei1KVGNfLXdhajJ5X1Y5UVB3TVV4d3RRT1ZHZ25lUVJIUkZyTV9lcm92OEhXR3FLbklaZHpwQlJzNnQwbGpNaTRRQlRFWlIxTGZxdk55d05TWGVrajdkTGp4elg2VllmUkJfQmVZOFlBMDl5R1F4Q05iNGFmTXZVajUwSmtDMmc?oc=5",
-      "fonte": "Tarobá",
-      "publicado_em": "2026-12-21T11:21:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -725,17 +714,6 @@
       ]
     },
     {
-      "titulo": "Governo libera R$ 80 milhões para obras na BR-116, incluindo o trecho da morte; mais R$ 20 milhões são prometidos para 2027 - abc+",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWlNMaXAyU1Y1TWt5djBCRFJIMmZDOFA5aVFuZkR3cnBZeF9yRWhnbzZqTGtJYUxPUzIyMXozLUdYcnQwOHRyRHFqR2JzUm5mT0xtVk9hMHMyV3NiaXBUUXVsQVhpX2tDZW1uUlFqSkpOWGJsSHg2NjdCWU5aZDNfVHZiaXhBLW03UUpCMG5ncURZaXhvenljeng4TFJIZkxwbUdKMkdCdGFkMjJKWTZ1VUxlUFJONmdkYWI3RExSbl9mYnlWekVqcXFRZWpPZ1dadGtRQzNfNHIwMFhlWWNIWnhOSHBiQW5fWVMzdTJONkJaNmJ2NnVlb3MxYW1pZw?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-20T19:00:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Motociclista morre após colisão com carro na Rodovia dos Bandeirantes - RCA1",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnpoQzJWMHJPOHJnMFh2a0VOelFtMXZHZFFwSFJEdmRaZzFhTkoxOGR1bjBOc0VIRG8zNDAxV0p0Z1JZZ3VkN18yZS1fQXFXdkJORF9JQjMzVmE1N1pWMy1CbHdVNWZ4WDV1T0tMWHR1ZWlUb3ZCTXlCVnZ0SGZhQjJJLV8yX3ZGQUZrUnNOczZfVFU00gGUAUFVX3lxTE1OemhDMlYwck84cmcwWHZrRU56UW0xdkdkUXBIUkR2ZFpnMWFOSjE4ZHVuME5zRUhEbzM0MDFXSnRnUllndWQ3XzJlLV9BcVd2Qk5EX0lCMzNWYTU3WlYzLUJsd1U1ZnhYNXVPS0xYdHVlaVRvdkJNeUJWdnRIZmFCMkktXzJfdkZBRmtSc05zNl9UVTQ?oc=5",
       "fonte": "RCA1",
@@ -744,6 +722,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Batida frontal entre carros deixa três pessoas feridas na BR-277 - Portal Costa Oeste",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRjh0eGZDQm9OQ3BzR3VVODBfVXF6dVdudXVMNUVhWlJ3NTB0c0V0NEFHNDJYV1dabEpwbzB1amlQZjVKTTY0SFFNaHdLTnBMcVVYTXNmRFlEb2lwSGNpbjd5ZnhuV0REVmV0YW1fQTBBekdyZGxTUFpIcjZyTHF0bDhZamdrd3doMFFZSC1jQzllUGJPMzRaT1JtUGJwSmtXaFd6WXI0VHZ4QUVISDJfenhxZkhMNHR3M1ZvSHRhMFl6cnlWN2g3bmpabm9lSUlhNkJpUNIB2gFBVV95cUxOV0xRRmNLM3FDeHhjWG84eU95eDRMLW1ySlZ0cEpTenZveGJRSElhN3lGREZfNXYtN0lSbVg1NzZrRVpOdkNnTVI4VGN2UktwU0cxMl9VR1JGYVRqWW9OYzktUkdqcGlwN3RZTmo2YmVaYWJ1b0JXQWJOVlNBVER1ZmZrU0hfcjdjY0hrN19ralhqdVY0UjE2NzI3OUtfLWZ4R0UxR0l3V2pZV1ZTeUtKVDhzTmszRmZ4Q2FHXzNHOEJPdnZEVUUwT2JLbDhEdEd0dW1RUlJuVVBoZw?oc=5",
+      "fonte": "Portal Costa Oeste",
+      "publicado_em": "2026-12-20T18:29:56-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
