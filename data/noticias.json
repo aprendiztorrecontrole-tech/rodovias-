@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-21T18:04:44.421262-03:00",
+  "atualizado_em": "2026-12-21T18:07:43.359166-03:00",
   "estatisticas": {
     "critico": 25,
     "alto": 17,
     "medio": 9,
-    "baixo": 30
+    "baixo": 31
   },
   "itens": [
     {
@@ -71,6 +71,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Ônibus com mais de 50 pessoas tomba na BR-153 - O Popular",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTlBcTM0b2d3aXZGVjdlYU80cnZCM09kQkEzOF9MalFTSHp5Y3plOHpzM1E4MG5wQ01GNlJWWVFxOG9VanNKdmk2UHJSRGtuZHdKSzZXQkN5THRwVkI3WlRRUTJsbjlLUFQzU09scUxtOGtRd2dHQmhmdk9pSGh3blB3ZkpJRjVyOXBuZUljcGg?oc=5",
+      "fonte": "O Popular",
+      "publicado_em": "2026-12-21T16:33:55-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -155,6 +166,17 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdjVXUDQ0THNHMWthanFvanV6Q2FGaEdYOUZoOWFLSmNvSGVjQ2xidlNYR3dpQnVHT2JsRjRWVmFEdjhpc0FydFdpcFkzMWFzY0xiaHV1Q2d6Zk5Cb1dSRXhDamNpUmJxZzhBZDQyYmJMeXJUUFlJeWRWQVNtZ25KNGFoUVdxS0owUm52eUpPZ1lzSkpIUVdXeldxWmJkTXFTZk5qdzJGOExhQ1FrR0ZMNl9QaWRpUGwwc0hiblA3UzBQNDQ?oc=5",
       "fonte": "JB Litoral",
       "publicado_em": "2026-12-21T15:00:59-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Trabalhador encontra ossada humana às margens da BR-277, em Laranjeiras do Sul - oestenoticias.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObklvQ0x0WXBsVnVmbDQxczNVRDBsWWw3V2xEVXBRbTVmS3gwczZaeHFrSlYtaFFJYWgyVWJIYUFLbkxUc2IyYTlGNHBRX1pBUUozUDFGLWxUSG9qX3ZJdlI3emJNRURlc3M3d21tYmlKdVkzby1ySjFPQkx6Vl9zVzlHbDhjVkowcDBqLW9UVlVjNW12Z3g3VXFuRU1odzAwaS1MS0dESDNQV1Y4bU94WXNCLVZjMmFqcDN3?oc=5",
+      "fonte": "oestenoticias.com.br",
+      "publicado_em": "2026-12-21T15:00:14-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -379,17 +401,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Ônibus com mais de 50 pessoas tomba na BR-153 - O Popular",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTlBcTM0b2d3aXZGVjdlYU80cnZCM09kQkEzOF9MalFTSHp5Y3plOHpzM1E4MG5wQ01GNlJWWVFxOG9VanNKdmk2UHJSRGtuZHdKSzZXQkN5THRwVkI3WlRRUTJsbjlLUFQzU09scUxtOGtRd2dHQmhmdk9pSGh3blB3ZkpJRjVyOXBuZUljcGg?oc=5",
-      "fonte": "O Popular",
-      "publicado_em": "2026-12-21T12:47:49-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
