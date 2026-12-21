@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-21T18:56:29.672219-03:00",
+  "atualizado_em": "2026-12-21T18:59:46.795795-03:00",
   "estatisticas": {
-    "critico": 24,
+    "critico": 25,
     "alto": 15,
-    "medio": 10,
-    "baixo": 32
+    "medio": 11,
+    "baixo": 30
   },
   "itens": [
+    {
+      "titulo": "BR-116 terá obras entre São Leopoldo e Novo Hamburgo durante a semana do Natal - Berlinda News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmhHTjhNV3FURXAwTFFCVkpkLUtpNjBHUDFxUzJQaDJ1Wkppbjg0SHVNTklJeTh1VDJaMlBPOVcyY3VEN3ZQTlg1dWdVRkp2dEFIZFE1dVI4TElDeGUwRmZzTnNhX1hvWVptNTE5dnJlVEVIaHgwdjVNb1lHei1TalFpNmdDaTNsbDFyQ2UtWFpXQ0lXck43amw1MjI5MHRRckZlWFBiQ0dYSmZZ?oc=5",
+      "fonte": "Berlinda News",
+      "publicado_em": "2026-12-21T18:57:21-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas nesta segunda-feira - O Diário de Teresópolis",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaldubXhBMHh3SzJweXFSOFhDc3JDTEVYZV83MGc0ZzFhb1J0M2xPNVNsQlJLdkh1dmFhRjlnTHZYS01FYUJCcXNpU184VURTY21WZTcyOE1sc28tVG0xYlllcFhrUVpfRnVER2hBX0dIbjVWT2JFWHNFMUkxdkcxZWxHRFBWUzhCN3IxcllHWGcyaVd3ZXRsZGFjaEUwVXJOVTFHWENESmVVbS1pTF8zZFRrX0FBTFAxaHQ0Yncwdjc?oc=5",
@@ -104,6 +115,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Ônibus com mais de 50 pessoas tomba na BR-153 - O Popular",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTlBcTM0b2d3aXZGVjdlYU80cnZCM09kQkEzOF9MalFTSHp5Y3plOHpzM1E4MG5wQ01GNlJWWVFxOG9VanNKdmk2UHJSRGtuZHdKSzZXQkN5THRwVkI3WlRRUTJsbjlLUFQzU09scUxtOGtRd2dHQmhmdk9pSGh3blB3ZkpJRjVyOXBuZUljcGg?oc=5",
+      "fonte": "O Popular",
+      "publicado_em": "2026-12-21T16:33:55-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -404,17 +426,6 @@
       ]
     },
     {
-      "titulo": "Ônibus com mais de 50 pessoas tomba na BR-153 - O Popular",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTlBcTM0b2d3aXZGVjdlYU80cnZCM09kQkEzOF9MalFTSHp5Y3plOHpzM1E4MG5wQ01GNlJWWVFxOG9VanNKdmk2UHJSRGtuZHdKSzZXQkN5THRwVkI3WlRRUTJsbjlLUFQzU09scUxtOGtRd2dHQmhmdk9pSGh3blB3ZkpJRjVyOXBuZUljcGg?oc=5",
-      "fonte": "O Popular",
-      "publicado_em": "2026-12-21T12:47:49-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Colisão traseira entre Chevette e carreta deixa cinco feridos na PR-151, em Jaguariaíva - P1 News",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMlItQ01yaThaOHprQWtrdXpiamozX0NaLWVpYWJmeW9hNGFsbzBZS0ZteUt4WWRmU0p1eldBT3h4V0dRSnd3cTFha0IzbHV4VU5FMlI1Y2IySHd0RVg5dTc2VDBYd21NeFJmSU9ldEtqZDVObVc4LTI4YVowZUtiaTJzQWRZQ1RNMjlNQ2duel8zM3RjS1FCME9sVlBKZl80SUE2Y0FBSG02V0wtSzhoZnJrcHhERFlZdFE?oc=5",
       "fonte": "P1 News",
@@ -423,17 +434,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Motociclista fica gravemente ferido após cair na BR-376 e ser atropelado por caminhão - SOT",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZGtQYlY0XzI3b1pyemxYcW9qUzk0Qm9QaUlRWUNCZDRTaTd4aHZVTnJEbW9sV0JWQW9uQUMyTnlWNE9EX1RrcHNTSktMWVpVUE5lU2dJM2lHN0dTQWF6WURzMFJ4RHdDczVTTk1IRUxCaHF2RDNzcU9HRVAweUVOVU9TNEhBYTUyOXVMRHhDVE9iV0xwN3hwM0lZdTlPcU1NU0p1N3VtVlNqOVNqcC1ybTVLcTBLZGx1QkE?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-21T12:36:21-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -489,6 +489,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Ponte da BR-376 fechada: qual é a rota oficial até Dourados? - A Crítica de Campo Grande",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzBpaTRMWDBtUFJ4Y3Y5ZGlxeWpnajVTcFlSTE5aMHNJZnlUY2pGa1RPWWNJVU1qMnpXdktCU1RmZWtURDhyWWhOMTEzb1V0V1VwbUQydm56TGxFOEE0cDFWMElNQy1INUpFU1ZIXzlra25hcUx1X0JqMlVwWmh3bXZXbFZReDhoalZJMUNQbm5fS21xQUdBNEo0ZHg?oc=5",
+      "fonte": "A Crítica de Campo Grande",
+      "publicado_em": "2026-12-21T11:56:53-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -555,6 +566,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Condutor inabilitado sofre graves ferimentos após queda de moto e atropelamento na BR-376 - CGN",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaTdqRlQzRndTZ1c4WXA3WmxiMnVvd1p3N3Axa0VLaE5KTHVId2t4emNUVHpiNks1Qm5VM0hwWFJOUzNicGRJTEJkVk1zOEhDRTB0cTBtOHNPWWpVZTZGcTRCVjRDZHpZMzgxcTdoM3U3MktqRGxRQXI4X1lUYUtoVm8wOFQzTzRjcElSOS16UUJSZURHeFozTXlRc3dVYTRVV0NhLXUzZmV5LU54dFFETjFuNm1nSWdyS1pPamFlZDF4UQ?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-21T11:43:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -689,17 +711,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carro e ônibus na BR-116 deixa adolescente de 14 anos em estado gravíssimo na Grande Curitiba - Litorânea",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHNhcFR4cUxjeHE4dVd0OEFydkdqX0RZWnRoekxUdWRienktWEZTVm9iQzZsWmhEdVhJa2tEMGMwbmZYLXp3TjdZZ3NnZ1oyYm85WmJ0MWwwWXhsVWc0N1VaeEU3aHZYYWRQTjVGMWFCZkk0TmI3Z1FFTl9vakM5VUpRZU84Xy1ZZEo5d1lIZUU1akhzOHBndi1jUkJ0ZTFsZWJMRkktblI3N1dHbXpuRERiM1RMNVc5cXA5N2dnVnFodUpKbGQyUHRB?oc=5",
-      "fonte": "Litorânea",
-      "publicado_em": "2026-12-21T09:27:03-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -854,17 +865,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Carro capota, derruba poste e deixa mãe e filhos feridos na BR-369 - Tarobá",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVGVWWTl5Xy12U0o1dHJBS3RTUm9tVEJrcGVRV1p3TVlncXMyOW9mYzdfMWYtcWNOM2paZ0VsRWh0b01NMm5LY0dKaDZyQTJZLWRjRDVtWTVDWlc4QzJ5Ui1mZUYtUldveVpLek9FN3NUc0JYX0JFYnBuZG1MZzVxbTMtZ1VKcWRDd24xZVctMXhfWU5GR0Zvcmp5Rk9aSHcza0V6T2dB?oc=5",
-      "fonte": "Tarobá",
-      "publicado_em": "2026-12-21T06:56:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
       ]
     },
     {
