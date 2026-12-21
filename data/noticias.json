@@ -1,12 +1,45 @@
 {
-  "atualizado_em": "2026-12-21T12:17:06.847205-03:00",
+  "atualizado_em": "2026-12-21T12:23:00.530532-03:00",
   "estatisticas": {
     "critico": 34,
-    "alto": 26,
-    "medio": 4,
-    "baixo": 17
+    "alto": 25,
+    "medio": 5,
+    "baixo": 18
   },
   "itens": [
+    {
+      "titulo": "Motociclista fica gravemente ferido em acidente na BR-376 em PG - Em PG é Assim",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMjc1YURGVTNlMTdGMjRkbHIteDJLS240VWo4dUpybmxBaXNvem00QzA0amFhSVlIbkRSQ2VLcVFUUkVTZkppTjM2OWpGbllmRDl5NDAwbFRzZkYzcDF2d1NGQmx5bGlQcjVwUk5yNmpERWE5UWlhVTdIU3FqLTFTM0FGZklQWnFJc1hjamhjUnNQd29MZEVIZVd2bldjdw?oc=5",
+      "fonte": "Em PG é Assim",
+      "publicado_em": "2026-12-21T12:17:22-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "BR-101 tem congestionamento de 17 km na região de Itajaí nesta segunda-feira - CLICSC",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWVBKcDVrcnhoazctZWNGdlpfbGwxWVFHcGRZQUtrYWtacHkzUExRMGd5MkwxS1kxRkFubXFxUXdSbWFzVmRMdnZRU2VhRVhnU093TGJqa2tTZkx6VC0wd0tydVI0RnE1dWtkMXo1ZWM2N1NWbmdTM2xqMXNwTFgzeUU0QUlaMGhnbUxCMG9NMmhRZw?oc=5",
+      "fonte": "CLICSC",
+      "publicado_em": "2026-12-21T12:16:31-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
+      "titulo": "Motorista de 51 anos morre em colisão frontal com caminhão de botijões de gás na BR-277, em Guarapuava - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDF5VmhYcFNaZzRreWhMb0Y1dHplekZFU2poVlZKMUw2S2M3Wkk5MV8tZ2N2bVdqbVZpbHFURVEzaEJtXzliN0djbS1CVXp2cWgzSG44WGx6U3FTS1Z4dzNpbnQ5TTdtNTFiY3h6aGR1XzBBS2hLQ20yQ3hyc2czWWpES0o?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-21T12:15:17-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Bebê de sete meses é ejetado de caminhão após capotamento na BR-476 - Massa.com.br",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwb3VMY08wY0VjMjRBUXhFZzVYcjNyN0NQT0JUbVdYX1N6djN4dHJOSlR0MU1LR3JHNlQwOHc1Tkt1UV9xYWlPb0o0alVWNE5kZ0h4SVF0MlJvSkdhdFc2bEUtU2s2ZURNcmdCUk9BN0w?oc=5",
@@ -38,6 +71,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motociclista sem CNH cair de moto e é atropelado na BR-376 - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QU20yWEowRGtIUm1uUjNINVRCck12SllQaEFpZXN2VHBWUGlXNXFacnF5cEdQUUNnMnlLZDY1eVRRUHhJZEV4VDdMWWZXcS1sckw3QXktbV94d3YxRDVOUlBuMHBQVWJSb1dDVzhOdHNyNknSAXhBVV95cUxQYjZWd2szNl9KT1Niek9DVHBweUU1d1hMRTBDWU1wVHRrdHQ3LVQxQ19BTFFUdmozN3BrTXVIdnFwT2FRTjU1MHBsdjI5dFpreTVwWlNXRFQtMmg5M19sMzE0Nk9KR1ZTVzZaTnEtSTJnSlFVRVVzcVU?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado_em": "2026-12-21T11:55:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -184,17 +228,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre veículo e moto deixa motociclista ferido na BR-376 em Ponta Grossa - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWJobk5pOUZLcU05bVN5SlFXa1VydC1MbThJbVdidHFkak90VzA1eUVzX09ITUtESy1ZQzhDOVpmVDJyT2VOb2xGM1pvakV1YVQzVHkyVzUyWmFjRDJSV19VSGdSRjVGaENxbnNBS0RGRlZod0ZJUGdaNGtkc0xqZzhwOG1YclpCRG54VVpDRDAza3I5MWhTenJhekdDd2E0LXY5MllpTjNlMGhXYmtkbDdxdXkxT0tqazR1c9IBxAFBVV95cUxNaURyT0J2MVdlMVdmYzZ6RW9XVkdGQmdiYjQ3NWdCdDkwVVFTSldYTkxWdWE2aVlBTV9ZekFHY0RzRk9UZ1FEQmdzNnRTYnM0dWZtQzJ4V1M2OE1fY0RETF9iS3pxWGs5M01COThLVW1YWEhtNlBmXzZtMlAzN2RPUWZ4M244YTYxVml4c2dtZW5iTXM2a1JBR1VlWkVqczFZRGRwTDY3SVo5dzZPOUk0SFZnOEZ1clZWbFZSX3pLTEFZUW1V?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-21T09:58:30-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Mulher morre em capotamento após acidente com carreta na BR-153 - Tá No Site",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUW9MX2JGcEJWMTlMT3RMTkRoNDY1NEdQSmNDUk1PR040MklaM083dE9DVXN2VmpOck9RMHAteDYwZkpGSkU3ZWVjMGYxWWp4Y0hmUkd5dlFHckFwZ01xQjRWVk55d05YUi1ka2NjTDNIZ1djcXl6d1pnT05jczNQSEdac0NtRjRnUS1ESDlndG1kcGdFcEV4czRIdmQwMmRVTWxsSTF6MnRtaG9hUmc?oc=5",
       "fonte": "Tá No Site",
@@ -226,17 +259,6 @@
       "eixos": [
         "BR-153",
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Acidente entre caminhão e moto deixa vítima ferida na BR-376 em Ponta Grossa - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTUxOeXJTdkFmV1IycDhQZGdrajZSX0dtc3hPbVpxcENJRVJQb3dOT2FJcTQ5N1pESU9mRjdZQU8yZnh5b2RKa3pkRDgtaUUyRnpBdDIwQnFOd1RxZm9iMnBVMDBUak9NWVlucGVyaHUxXzhINnVVaHZuYm1vZms4RXgtcDFzMFQ1S0E?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-21T09:54:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -417,17 +439,6 @@
       ]
     },
     {
-      "titulo": "Colisão entre motocicleta e bicicleta é registrada na BR-277, em Cascavel - Portal 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMUlKdnBXVlZRWXgyQ3daNTBxQ01ILTZyVWExdVBrUDhfQl9mS1dQX2RIbDAzS205S3pyU1VDbnpvRlladnVvaWdWQVh2enVQSFRUY25OYjRPTzZPYmZWdy1vY2ZkQzJnUDZ6dmdaMy1tUnVEUnZvdjU4TzM1c3NuMXFCX3FWcE5iM2JKNm1KQW03c1kxMlFQMHpXcmxZaUpCRWpCdk1NS2NkNmpFQTEtdEVSQ3FRY1A3YnhlUGdZUjJCVHhKMFozWnVEb1NWMmJYTXNB?oc=5",
-      "fonte": "Portal 24 Horas",
-      "publicado_em": "2026-12-21T08:43:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Carro teria invadido pista contrária antes de acidente que deixou um morto e três feridos na BR-116 - GZH",
       "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPWVM2SXRHX0lkT2tYRG5BMjVLOG1fSGFDY0pWZnpLWHNOZTF2T2dBb2QwbkR1bXF3RzE4ZVFMSWJCTC01OGpUVGpFV1FXNUVIdHVSNmFvVG5YTXRHY2pmdDhwUTY4Y2lfaWswLTViRnFKN0c5MGswZTU0RjZ0RUdmakxSNW9vTWs0eld4NjRQTXVXTk4tWmNaSnVsWWtKZk1BUHhkSjBzNkxabm1sTU5MR0ZGOERiaHFna1F2RjJxX1Ftb3AxTkJTYXBIbWRHT0NsVE95SE5pc0ZEU0lqQTIzR01BeDMxdFFuZWk0cDVuN2pzVS0yY1FKeWN4SjBvZVlkU0VEbzNwM0xJUnNTdEI4UFNKRmI5V21qaTZpbGVTMUJ3UQ?oc=5",
       "fonte": "GZH",
@@ -524,17 +535,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "PRF prende motorista embriagado dirigindo em zigue-zague na BR-153 - Agora No Vale",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXM0ajc2RWphcXBQUHBGbEVRaHNkMzU2dTg0dGNreWZVQTQzYUQ3dGlvdmYxNWlhWmRQMEFQRmZxbWR4ajFTa3E0blpxbndfTGFPQmJzZzY0dkZUcldRV3M5d2dReVNHU2sxV00yZHNFTUhraW14ZUt0b1NpRzBHQTN5TG9mV2ZuWVVvQWJKSmNvRE9XekUyaXZ6ODdnMjNkZDU2bTdR?oc=5",
-      "fonte": "Agora No Vale",
-      "publicado_em": "2026-12-21T07:24:05-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -810,6 +810,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carreta pega fogo e interdita BR-101 na divisa do Paraná com SC - Tribuna do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRld6MkJJdF9NYWxpNnlhY1dycWpRUFhDT0ZwVTdRdFpOd0lkQ1FWZmlQTXRGdHd2VDZZdVlsYllra1k1S1pjQk1kbmFrQWdTcGhrc0NaeElmS3hiQjlkZGQ5akZFcTI2R3dYMzFERkViLURSbUhEV2kwZ29qb0RHckZFcEJlMXRYM2Y4dklhWnN1eGUwZWV0ZWcyUkliR21NMTFyYk83TjREZmYza1HSAbMBQVVfeXFMTTRlUS1OMlNVYXF3T3dvdUQtMl9UaVNjYzJ1ZmM0SE9Ybjg2bWJNLUwtTzlWV1BWOG14QXIxN1BzaFFJdDNYRldvazd3anlMWmNjdkRSb0k0NUg0OVpzTlVyLTBwWGhVOUVENXdXLTk3MTIyVG5PUnpmTXVvOXo3SnYyVWhTLUQ4MmU5eDZ3OF9HcFkwTHBMcXk4SUJzWDJyQ2FyNFY0aUdFVGhoRS1PSUVEU2M?oc=5",
+      "fonte": "Tribuna do Paraná",
+      "publicado_em": "2026-12-20T14:31:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
