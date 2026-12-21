@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-21T12:23:00.530532-03:00",
+  "atualizado_em": "2026-12-21T12:25:51.677520-03:00",
   "estatisticas": {
-    "critico": 34,
+    "critico": 33,
     "alto": 25,
     "medio": 5,
     "baixo": 18
@@ -148,6 +148,17 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "PRF apreende motocicleta com chassi adulterado e sem QR Code na placa na BR-153 - Região Noroeste",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOei0zVXJPX25wc1hDWW5rLTY1aGRSUHR3cFlDaHZBcE9tbElHbWRhQy0tMjNpbHBjdUVFSWpXd2l1TG9HUlRGMEw0Ti1KMGdSQk5xQXhEbFV6RmpBaGtOOWFmTUMtTkoxQUdydzRyX1NLT3hydkZTMW9XUVlJRks5VHVaaENjOEdZT0pKNGN2WWpzaWZzTVdJdjBZTmpKelk5a05PR2MxN3kxdkU?oc=5",
+      "fonte": "Região Noroeste",
+      "publicado_em": "2026-12-21T11:31:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -714,17 +725,6 @@
       ]
     },
     {
-      "titulo": "Idosa morre e motorista fica ferido em colisão na BR-153 no PR - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV2ZHNExUR1c2SlNDVUVLTTgzTkdmckZPWnlQWTNWTjlKQmI0b05FVFFUOFhoNFJxQ2Q3UU91Q3l4WVdBZ3h4Qmo5NWpHaUQwa0dpdXo1MUJtMHdBV3hiMjZWRVd3ejJ6em5fQWQtMmZqR2ZBRlN3TGVybUtzUEw5U2EzUmhGcllUVEdoM0F3dmd2Qjc4SjBjSUIyb0VCRE1jQ215OTRWSUhzYk1HMG1qU2lJaVrSAb8BQVVfeXFMT1VuSWt2XzhHcERIbVVXZ2liZTctOWpmQ0plQjA0XzZyZElZNFNfZ3lpRWdBSWVGNHhnejNFZWVtNm1nejI1S2tUaVozR2tINGFJb0VDYndTR3U5dV9qU015aVFYa1lHMGFMZWJGNWZ4RTF6RXhZLVpQTFliWlJwcG9HN1hyUHNWM3hDYXMtdEFkRGNudGdyWnNfUld6N0dENVAxT01BMmR0bDZCRllGV3VMclpCQ29xR0xQX213U1k?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-20T15:54:34-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Idosa de 71 anos morre e motorista fica ferido após carro bater contra carreta na BR-153 - Banda B",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSFFhbENERktncEd3U2JkZHBvSEpGYUhIQUlNcklQaWZqQVB2cXktS3VuS1BvSzMwSjFmcTdPWTkweHluZEZiN0UzbGhPTVpQb0ozRnZ5SExBdUxkVVRBZnp4NGgyU0h3OW13R3M3clZRSV9Ma3dvRUFEZmdpSFNfdGtaOE1FVU4yeDMxWFFIai1vbFJveHhaMEFmazc2Y21BdXlLc3IxZ3FRNUgxMHpIaUQyYnRjbnh5SUEzMy1aN255d9IBxwFBVV95cUxQT2JDcHpkMlF4c0RpbmNkNVNvQVJZSVJlY3Q1Z2ZFTm0xVy1NdkxNWFNuV1NXRUlhVU9wbWg5OU5aV2dNd3gwMUN1UUJDdy1MSHJLbGk3Rmo2LWRLTnE0Sjd2RGVkbDhjcll4NktZWEotTjhyR0FReDBQa3Q2U01UX1RWNFhHUjVoS0VjUWlSQXF6QVQ3WU1zN2J2b1Uycm9OZExFaUdoTi1pU19PNDZFZmNQMDlMWGMyUzBkOENnRmpxNkg3Uy1v?oc=5",
       "fonte": "Banda B",
@@ -810,17 +810,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carreta pega fogo e interdita BR-101 na divisa do Paraná com SC - Tribuna do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRld6MkJJdF9NYWxpNnlhY1dycWpRUFhDT0ZwVTdRdFpOd0lkQ1FWZmlQTXRGdHd2VDZZdVlsYllra1k1S1pjQk1kbmFrQWdTcGhrc0NaeElmS3hiQjlkZGQ5akZFcTI2R3dYMzFERkViLURSbUhEV2kwZ29qb0RHckZFcEJlMXRYM2Y4dklhWnN1eGUwZWV0ZWcyUkliR21NMTFyYk83TjREZmYza1HSAbMBQVVfeXFMTTRlUS1OMlNVYXF3T3dvdUQtMl9UaVNjYzJ1ZmM0SE9Ybjg2bWJNLUwtTzlWV1BWOG14QXIxN1BzaFFJdDNYRldvazd3anlMWmNjdkRSb0k0NUg0OVpzTlVyLTBwWGhVOUVENXdXLTk3MTIyVG5PUnpmTXVvOXo3SnYyVWhTLUQ4MmU5eDZ3OF9HcFkwTHBMcXk4SUJzWDJyQ2FyNFY0aUdFVGhoRS1PSUVEU2M?oc=5",
-      "fonte": "Tribuna do Paraná",
-      "publicado_em": "2026-12-20T14:31:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
