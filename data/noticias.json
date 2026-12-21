@@ -1,12 +1,45 @@
 {
-  "atualizado_em": "2026-12-21T10:41:39.006915-03:00",
+  "atualizado_em": "2026-12-21T11:22:59.984967-03:00",
   "estatisticas": {
-    "critico": 30,
-    "alto": 26,
+    "critico": 29,
+    "alto": 24,
     "medio": 4,
-    "baixo": 14
+    "baixo": 17
   },
   "itens": [
+    {
+      "titulo": "Caminhões batem na BR-153, deixam um ferido e causam interdição temporária na pista - Portal do Amaral",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2FFY1JfcWdlRElHcGJmUUJ3S3g4Ry1jRHFQbVYtQjhUV3k5NlRFTjZaUjhhTHVJelk0bkp0RDJaclQzVVhjUkN4a0dqekV2TndraDhRNEN0ZG5HZldlVklJcjV4S0k1VFUyaEtwbDhDQzhPZU9HS1lPdl9pcjhTdnlYYnA1UVBMeGZHS0oxZE9XSUlDQy1IdE1UV0F2Z1RQQkw1LUF4VTdVYlpWSjhNQUtrVQ?oc=5",
+      "fonte": "Portal do Amaral",
+      "publicado_em": "2026-12-21T11:01:54-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Gestante fica ferida após carro capotar na BR-381, em Oliveira - Últimas Notícias",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOallHWWE4VlN5WXJhOTh4QWdZUUhKUVJXYk1PTHRlbDF2U0lyRnhHSWQ0ZG4xa2RET3hTZFFJNU90WUQxckVpdno4NmxXYVpobGFXcGpRQmJWeUNPU3hlT2F4VkpJYnRULUFFcm1PSGs5NWR4cDE2cWVJNDhjV01CdmxzbHkxSmpSZ28yUW9HYkQ1c3kyMlhFd1hrcjFWU3RIbUxz?oc=5",
+      "fonte": "Últimas Notícias",
+      "publicado_em": "2026-12-21T10:59:47-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Motorista morre em grave acidente entre carro e caminhão na BR-277 - Massa.com.br",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wbmJXOXZlNUVraEo5b3JBanZPak5WMXlKMzRnUmlXb0w3OTJwcFVVUHhsYl91cW1FQkJNS0RMM0hleG9vSHZNLUUyUzYtRVRvOUJYczhGaFZ0QUxxTzQ2R3o2TlRrSUFQSU04NmVzeHpDLXE3WDFOYjJsdUVMZw?oc=5",
+      "fonte": "Massa.com.br",
+      "publicado_em": "2026-12-21T10:54:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Caminhão-tanque capota na BR-476 e deixa família de quatro pessoas ferida - SOT",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenlQU0FmZ2RLRkFfam9ESGNHdHU3OWJzcnFqbjc5S0EwYUlONXpRVWt0eXpGZ0ZueW12SlViYVpZN1ZCRHdJdm9RNVRIczMtQWdPc0ZmUVItQUJFUmZYSnFpTllVVm5jYlE3cmlwOHlMNDRfaHBma1pjenBMU3ZKbHR0clVmWE02aHozb3dlZW5ralNhTElMLVdjcVp5dWY5Zkh4Z3c1UEhCUQ?oc=5",
@@ -72,17 +105,6 @@
       "eixos": [
         "BR-153",
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Acidente entre caminhão e moto deixa vítima ferida na BR-376 em Ponta Grossa - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTUxOeXJTdkFmV1IycDhQZGdrajZSX0dtc3hPbVpxcENJRVJQb3dOT2FJcTQ5N1pESU9mRjdZQU8yZnh5b2RKa3pkRDgtaUUyRnpBdDIwQnFOd1RxZm9iMnBVMDBUak9NWVlucGVyaHUxXzhINnVVaHZuYm1vZms4RXgtcDFzMFQ1S0E?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-21T09:54:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -396,7 +418,7 @@
     },
     {
       "titulo": "Bebê é ejetado de caminhão após capotamento na BR-476 em Lapa - Catve",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzNEYTdXUEhTRFdqOEhZMUE1SVBJTGFod3RSV1FDMGtMZUI5a3lZVmR1WGdwZ2paWHduUENDMkdwaExfSlBJMXZGdElxam9Eazl5ZXVvQnRkRm9Obl83b1JXZzVJUlZ5WWo4WUk1QkpVeWxEUTMxUkJ5c3lyQWljaU84Ti1UeUpleU52eWR5enF0NDlITzJueXhJaGk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEFJamRMckNJMjk0cDFyY0ZYMUN4MFhDdVNuMjJXWnhiQkppZUd2VDdlQnhlNTR5TzNCaXRRZ3NNVmNrSGk5aDNwTUxSd0tsR1NoQWpFMHhhdW1nb1VuVUw2Q1BFR1o2ZU9yYUhBNVluUkJxWXo1dHBvb2xOSGFaeDZiajdXQldmNXNQMXNEaTZKSDR4RkU1RUEyVkwtaUZQVHIza19OMGZlVmZrRFZV?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-21T04:23:54-03:00",
       "resumo": "",
@@ -414,17 +436,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Colisão entre carro e carreta deixa uma pessoa morta na BR-381 - Conexão 424",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX2VEd1pYRHBoUVhDR0xSWkpLUWdtNlRmcXRJVUoyVzJQSTF1RF9XMFdiTFdrNkdYVDZReGM5LXpwYmtoMWJINjVOclhGWGlkWDBWWk5IZlFRR0kxRmNYcldnR0RqYmhSanM0UTk1VWdxUHFOckhwQmUzNWNXb2pVaWhVRTlhZUw2MkwxSi1qS2gwVi00dzFHX29SWm4xb1lsYzJoaw?oc=5",
-      "fonte": "Conexão 424",
-      "publicado_em": "2026-12-20T20:02:57-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -582,6 +593,17 @@
       ]
     },
     {
+      "titulo": "Caminhão tomba na BR-376 em Mauá da Serra - CGN",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVGb3JlelZMdXpjVXpGUDEtWVBKQnlWTEVxZjV6bHNLR3FRT3o1dkhHMmFLdzlSWWIyNWxLYW9oX1Y2T2hQajE1N0dlbm45dFJTRzVTa3NlbjBfQmZwNFVCWW5OdEVYcy0ta1VTUF9zc3M3eXRKNmU5eWRWNk91b3FR?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-20T15:14:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Acidente na BR-381 deixa uma pessoa morta em São Gonçalo - Correio do Povo Penedo",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSFNTV3cyUmlCdmlEYUU4bnRjZW5tTUxnV1pLdVRVZkdib2hhMHo5MExwaW9vMmRiNzlZTGpNYlFyNHM3MEdHc05JZEFCZllDTU1FRXJGMEd2a05wc2hBaDVfZXBQMk1XcnVvVElOajJITFQ2LU5kRmNNYWczazRMcUtwZW9ZeTdlWmlSdDdWN29zd3I4STdnYXJpYzktM2xrSkN4RXBhWHJvUHM?oc=5",
       "fonte": "Correio do Povo Penedo",
@@ -648,6 +670,17 @@
       ]
     },
     {
+      "titulo": "Carreta pega fogo e interdita BR-101 na divisa do Paraná com SC - Tribuna do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRld6MkJJdF9NYWxpNnlhY1dycWpRUFhDT0ZwVTdRdFpOd0lkQ1FWZmlQTXRGdHd2VDZZdVlsYllra1k1S1pjQk1kbmFrQWdTcGhrc0NaeElmS3hiQjlkZGQ5akZFcTI2R3dYMzFERkViLURSbUhEV2kwZ29qb0RHckZFcEJlMXRYM2Y4dklhWnN1eGUwZWV0ZWcyUkliR21NMTFyYk83TjREZmYza1HSAbMBQVVfeXFMTTRlUS1OMlNVYXF3T3dvdUQtMl9UaVNjYzJ1ZmM0SE9Ybjg2bWJNLUwtTzlWV1BWOG14QXIxN1BzaFFJdDNYRldvazd3anlMWmNjdkRSb0k0NUg0OVpzTlVyLTBwWGhVOUVENXdXLTk3MTIyVG5PUnpmTXVvOXo3SnYyVWhTLUQ4MmU5eDZ3OF9HcFkwTHBMcXk4SUJzWDJyQ2FyNFY0aUdFVGhoRS1PSUVEU2M?oc=5",
+      "fonte": "Tribuna do Paraná",
+      "publicado_em": "2026-12-20T14:31:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "Carreta pega fogo e interdita totalmente a BR-101 em Garuva, na divisa com o Paraná - TopElegance",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOelY1VHpMVW9uVkVSeTZKSlpWZ3R6OHJBS3BMREYtR2QyLTFDOGpFckgxZ2ZKV2hkVndrak1JLTZmX2tNVkEzV1o5bVU4RXJyY3V0cEZXb2NRQV9iaFczbTlnVzBCM0E4MTEzX3hHTUFQNWIyeWtLU0dOd1lKS3BQTHNmVjdvQllEd1Facm8wTXlidlZkV1RZMTJybnV3MmxabjdFY0NvZy03al9lZ3BmNFVhWlg0RE9FenBQeWVYUQ?oc=5",
       "fonte": "TopElegance",
@@ -667,17 +700,6 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Colisão entre dois caminhões deixa motorista ferido na BR-153, próximo a Talismã - Jornal Opção | Tocantins",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUnExVWtqN0ZmaUFnV3ZNSUhEejEwVzg2OWJLUGFKMW1OR0J3OFRHX3ZMOVlYNnRBQnB2cGpBNjdZU1JiQmg2NWxtM1lQamZQam9qNURDYXprN3dPSWFnZEVKVTFaQnM1Q0xRemxLQ3FTZ1BoMDhBb2NKMkhQTTBWRmhuX1Ixd2ZUNnNWeUh3R1ZrcTA2dzlxNGxDYUVKWXB5cUp1MDdfRzV3VmF5UGc1QWF3S1lfUDNEVTdqV1F6aVhuNl84ajhwUzhsYlpwdw?oc=5",
-      "fonte": "Jornal Opção | Tocantins",
-      "publicado_em": "2026-12-20T14:23:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -722,6 +744,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Tombamento de caminhão causa bloqueio na BR-116, em Jaguaribe - O POVO",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVVVLUkR4ZHZTT3BuWWhJazg4akgydXlENFZBZFBlbkFVVzhpNjhnMWU0YzRCTHNOcXRBRy1kWWE2NXY5ZlRNdzhmLTE4NkVMbnhKelV4UklaMXNxMERMUlBNd1N3dl9zUFBvRUlabGl1dGVRTWplWURtS05qc29QN2NmZXA1dTRqZF9mYkpaU3lzSWRCUXpmbVBsMDlDVS1ab2RPdU0yNjZ5SmVRWm5DWHNOVEc2OUJINGhuNWdGcVVWbzJn?oc=5",
+      "fonte": "O POVO",
+      "publicado_em": "2026-12-20T13:20:14-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -788,39 +821,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Um acidente na manhã deste domingo (20), na BR-116, em Canoas, deixou um motociclista ferido após um carro atingir duas motocicletas e bater na mureta central da rodovia. A vítima foi socorrida pelo Samu e encaminhada à emergência do Hospital Noss - Instagram",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LQlE4OHlGbEdsZlgzSmJxNEluZmZwQmlCYmNCN05LVlR4aC1xVTU0ZFdKWGgzMFN3UkVjTE9Hc2lSVExvV2VYVjRwYkd6RGM4T1Z1Z0JB?oc=5",
-      "fonte": "Instagram",
-      "publicado_em": "2026-12-20T11:21:55-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Inspetor da PRF visita motorista que sobreviveu a acidente grave na BR-153 - Gazeta de Rio Preto",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXBRSXVKdnlBdGVVUlpuYnlSZUpMMUhRcVRFd3R1ckJIcHUtSGZMd2ptNVdOVlIzVzB0RzYtWmxIbktPa0RORWk0WnBQajdtZ1BSNFROeF9fbjNQZkNYUUlSdVpKOWtvaS1DZ2FsVlhmVlZQaTJLVlhvbEVrbHJqZldOcFk2TEpCcFZQZF9EeVlvTDJOX1VvLUdtUnVnZWRrT0pVeU5POXR2Uk9jVHZNMA?oc=5",
-      "fonte": "Gazeta de Rio Preto",
-      "publicado_em": "2026-12-20T11:13:33-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Colisão na PR-151 deixa motorista ferido em Palmeira - Portal Vvale",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdzNRcUd6T0N1aVA5TTlQcDllbGViaHNxam82cHJEN0tfSEpMalUwWXM2c0R1dUlpc0JLaDMwa3UzYjV3TVZlYjhDVm95QWV1bGtBcDZOeThRMldUZE5BbkNTLThmNEI0R1hVV1RsVXpyakFCdDJ4MFN4c1U1aGdWWGx4T19PX0hTWnJUa0RsWEw?oc=5",
-      "fonte": "Portal Vvale",
-      "publicado_em": "2026-12-20T10:58:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
