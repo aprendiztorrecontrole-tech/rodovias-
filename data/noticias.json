@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-21T13:11:48.425233-03:00",
+  "atualizado_em": "2026-12-21T13:16:04.068156-03:00",
   "estatisticas": {
-    "critico": 33,
+    "critico": 34,
     "alto": 25,
     "medio": 6,
-    "baixo": 23
+    "baixo": 21
   },
   "itens": [
     {
@@ -93,6 +93,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Motorista de 51 anos morre em colisão frontal com caminhão de botijões de gás na BR-277, em Guarapuava - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDF5VmhYcFNaZzRreWhMb0Y1dHplekZFU2poVlZKMUw2S2M3Wkk5MV8tZ2N2bVdqbVZpbHFURVEzaEJtXzliN0djbS1CVXp2cWgzSG44WGx6U3FTS1Z4dzNpbnQ5TTdtNTFiY3h6aGR1XzBBS2hLQ20yQ3hyc2czWWpES0o?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-21T12:15:17-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -269,6 +280,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Caminhão-tanque capota na BR-476 e deixa família de quatro pessoas ferida - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenlQU0FmZ2RLRkFfam9ESGNHdHU3OWJzcnFqbjc5S0EwYUlONXpRVWt0eXpGZ0ZueW12SlViYVpZN1ZCRHdJdm9RNVRIczMtQWdPc0ZmUVItQUJFUmZYSnFpTllVVm5jYlE3cmlwOHlMNDRfaHBma1pjenBMU3ZKbHR0clVmWE02aHozb3dlZW5ralNhTElMLVdjcVp5dWY5Zkh4Z3c1UEhCUQ?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-21T10:13:08-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-476"
       ]
     },
     {
@@ -593,17 +615,6 @@
       ]
     },
     {
-      "titulo": "PRF prende motorista embriagado dirigindo em zigue-zague na BR-153 - Agora No Vale",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXM0ajc2RWphcXBQUHBGbEVRaHNkMzU2dTg0dGNreWZVQTQzYUQ3dGlvdmYxNWlhWmRQMEFQRmZxbWR4ajFTa3E0blpxbndfTGFPQmJzZzY0dkZUcldRV3M5d2dReVNHU2sxV00yZHNFTUhraW14ZUt0b1NpRzBHQTN5TG9mV2ZuWVVvQWJKSmNvRE9XekUyaXZ6ODdnMjNkZDU2bTdR?oc=5",
-      "fonte": "Agora No Vale",
-      "publicado_em": "2026-12-21T07:24:05-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Bebê de sete meses é ejetada durante capotamento de caminhão-tanque na BR-476 - CGN",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU1B0S05RejBhal90WVR1QjJIUDhmZHdiUXoyRnF0RUlfNVZ6cW81ODFqS0pwQ01icWlNdl9xVGZQOVMzZXRKUUtNNVZ0Q2RmMmhjclEtX3pSTEJvekZ0VGlWLUJPMExkbW5VNEdLRlNPT09KUXZJNjA4XzMxbGNmai1XbEl1X3FJNXYwNE1SVnNwWlR0WWljcW9qRm94ZkVtUDRrUmU3M3ZQU3RGUXI0WUlB?oc=5",
       "fonte": "CGN",
@@ -813,17 +824,6 @@
       ]
     },
     {
-      "titulo": "Caminhão tomba na BR-376 em Mauá da Serra - CGN",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVGb3JlelZMdXpjVXpGUDEtWVBKQnlWTEVxZjV6bHNLR3FRT3o1dkhHMmFLdzlSWWIyNWxLYW9oX1Y2T2hQajE1N0dlbm45dFJTRzVTa3NlbjBfQmZwNFVCWW5OdEVYcy0ta1VTUF9zc3M3eXRKNmU5eWRWNk91b3FR?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-20T15:14:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-381 deixa uma pessoa morta em São Gonçalo - Correio do Povo Penedo",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSFNTV3cyUmlCdmlEYUU4bnRjZW5tTUxnV1pLdVRVZkdib2hhMHo5MExwaW9vMmRiNzlZTGpNYlFyNHM3MEdHc05JZEFCZllDTU1FRXJGMEd2a05wc2hBaDVfZXBQMk1XcnVvVElOajJITFQ2LU5kRmNNYWczazRMcUtwZW9ZeTdlWmlSdDdWN29zd3I4STdnYXJpYzktM2xrSkN4RXBhWHJvUHM?oc=5",
       "fonte": "Correio do Povo Penedo",
@@ -887,17 +887,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carreta pega fogo e interdita BR-101 na divisa do Paraná com SC - Tribuna do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRld6MkJJdF9NYWxpNnlhY1dycWpRUFhDT0ZwVTdRdFpOd0lkQ1FWZmlQTXRGdHd2VDZZdVlsYllra1k1S1pjQk1kbmFrQWdTcGhrc0NaeElmS3hiQjlkZGQ5akZFcTI2R3dYMzFERkViLURSbUhEV2kwZ29qb0RHckZFcEJlMXRYM2Y4dklhWnN1eGUwZWV0ZWcyUkliR21NMTFyYk83TjREZmYza1HSAbMBQVVfeXFMTTRlUS1OMlNVYXF3T3dvdUQtMl9UaVNjYzJ1ZmM0SE9Ybjg2bWJNLUwtTzlWV1BWOG14QXIxN1BzaFFJdDNYRldvazd3anlMWmNjdkRSb0k0NUg0OVpzTlVyLTBwWGhVOUVENXdXLTk3MTIyVG5PUnpmTXVvOXo3SnYyVWhTLUQ4MmU5eDZ3OF9HcFkwTHBMcXk4SUJzWDJyQ2FyNFY0aUdFVGhoRS1PSUVEU2M?oc=5",
-      "fonte": "Tribuna do Paraná",
-      "publicado_em": "2026-12-20T14:31:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
