@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-21T08:23:27.691177-03:00",
+  "atualizado_em": "2026-12-21T08:28:08.617038-03:00",
   "estatisticas": {
-    "critico": 31,
+    "critico": 32,
     "alto": 24,
-    "medio": 2,
-    "baixo": 16
+    "medio": 1,
+    "baixo": 14
   },
   "itens": [
     {
@@ -30,17 +30,6 @@
       ]
     },
     {
-      "titulo": "PRF prende motorista embriagado dirigindo em zigue-zague na BR-153 - Agora No Vale",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXM0ajc2RWphcXBQUHBGbEVRaHNkMzU2dTg0dGNreWZVQTQzYUQ3dGlvdmYxNWlhWmRQMEFQRmZxbWR4ajFTa3E0blpxbndfTGFPQmJzZzY0dkZUcldRV3M5d2dReVNHU2sxV00yZHNFTUhraW14ZUt0b1NpRzBHQTN5TG9mV2ZuWVVvQWJKSmNvRE9XekUyaXZ6ODdnMjNkZDU2bTdR?oc=5",
-      "fonte": "Agora No Vale",
-      "publicado_em": "2026-12-21T07:23:44-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Bebê de sete meses é ejetada durante capotamento de caminhão-tanque na BR-476 - CGN",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU1B0S05RejBhal90WVR1QjJIUDhmZHdiUXoyRnF0RUlfNVZ6cW81ODFqS0pwQ01icWlNdl9xVGZQOVMzZXRKUUtNNVZ0Q2RmMmhjclEtX3pSTEJvekZ0VGlWLUJPMExkbW5VNEdLRlNPT09KUXZJNjA4XzMxbGNmai1XbEl1X3FJNXYwNE1SVnNwWlR0WWljcW9qRm94ZkVtUDRrUmU3M3ZQU3RGUXI0WUlB?oc=5",
       "fonte": "CGN",
@@ -49,17 +38,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Carro capota, derruba poste e deixa mãe e filhos feridos na BR-369 - Tarobá",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVGVWWTl5Xy12U0o1dHJBS3RTUm9tVEJrcGVRV1p3TVlncXMyOW9mYzdfMWYtcWNOM2paZ0VsRWh0b01NMm5LY0dKaDZyQTJZLWRjRDVtWTVDWlc4QzJ5Ui1mZUYtUldveVpLek9FN3NUc0JYX0JFYnBuZG1MZzVxbTMtZ1VKcWRDd24xZVctMXhfWU5GR0Zvcmp5Rk9aSHcza0V6T2dB?oc=5",
-      "fonte": "Tarobá",
-      "publicado_em": "2026-12-21T06:56:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
       ]
     },
     {
@@ -181,6 +159,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-116 deixa um morto e três feridos graves em Capão do Leão - Agora RS",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaEF0d3ZUWXZGMDJDNzRjRmM0ZWZSaXloYzBhQ0dPaHB4aDFVb21JNWpEWjVRTE5aUjVkS0xyckRaNFlKWWgzYUVTclh1dTh6SHQtNXEtQ3B5c0FsVlJEbjJmZW9hQXR0V1dJdjZDQmNhUFczT2pLMFBQMC1LaHhxaXlrbHNhWDV5akJLM2gtWQ?oc=5",
+      "fonte": "Agora RS",
+      "publicado_em": "2026-12-20T17:53:22-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -456,17 +445,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Caminhão tomba e provoca congestionamento na BR-116, em Jaguaribe - O Estado CE",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZDhtdU9yeUQ2elp1UWxSOWV5TjVZcmE3TDUtZi1oeUFBN0xBSXd1d18wRlJOMXBhVWJFaEdKaXJHQTEzaTNaWndQTGJqcEFOMkhkZDN5akdHUktRam5WY1owdHNGZmxvamhwa2twb1ZyWEFIaE9LZGJaUGhFb3Z0YVZQbW4xWU10X3hzaGxlMy1DeC16SGNtWGhDQ0s?oc=5",
-      "fonte": "O Estado CE",
-      "publicado_em": "2026-12-20T14:13:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
