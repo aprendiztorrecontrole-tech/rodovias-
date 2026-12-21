@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-21T13:05:21.946310-03:00",
+  "atualizado_em": "2026-12-21T13:11:48.425233-03:00",
   "estatisticas": {
-    "critico": 34,
+    "critico": 33,
     "alto": 25,
     "medio": 6,
-    "baixo": 20
+    "baixo": 23
   },
   "itens": [
     {
@@ -93,17 +93,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Motorista de 51 anos morre em colisão frontal com caminhão de botijões de gás na BR-277, em Guarapuava - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDF5VmhYcFNaZzRreWhMb0Y1dHplekZFU2poVlZKMUw2S2M3Wkk5MV8tZ2N2bVdqbVZpbHFURVEzaEJtXzliN0djbS1CVXp2cWgzSG44WGx6U3FTS1Z4dzNpbnQ5TTdtNTFiY3h6aGR1XzBBS2hLQ20yQ3hyc2czWWpES0o?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-21T12:15:17-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -604,6 +593,17 @@
       ]
     },
     {
+      "titulo": "PRF prende motorista embriagado dirigindo em zigue-zague na BR-153 - Agora No Vale",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXM0ajc2RWphcXBQUHBGbEVRaHNkMzU2dTg0dGNreWZVQTQzYUQ3dGlvdmYxNWlhWmRQMEFQRmZxbWR4ajFTa3E0blpxbndfTGFPQmJzZzY0dkZUcldRV3M5d2dReVNHU2sxV00yZHNFTUhraW14ZUt0b1NpRzBHQTN5TG9mV2ZuWVVvQWJKSmNvRE9XekUyaXZ6ODdnMjNkZDU2bTdR?oc=5",
+      "fonte": "Agora No Vale",
+      "publicado_em": "2026-12-21T07:24:05-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Bebê de sete meses é ejetada durante capotamento de caminhão-tanque na BR-476 - CGN",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU1B0S05RejBhal90WVR1QjJIUDhmZHdiUXoyRnF0RUlfNVZ6cW81ODFqS0pwQ01icWlNdl9xVGZQOVMzZXRKUUtNNVZ0Q2RmMmhjclEtX3pSTEJvekZ0VGlWLUJPMExkbW5VNEdLRlNPT09KUXZJNjA4XzMxbGNmai1XbEl1X3FJNXYwNE1SVnNwWlR0WWljcW9qRm94ZkVtUDRrUmU3M3ZQU3RGUXI0WUlB?oc=5",
       "fonte": "CGN",
@@ -678,6 +678,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Batida frontal entre carros deixa três pessoas feridas na BR-277 - Portal Costa Oeste",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRjh0eGZDQm9OQ3BzR3VVODBfVXF6dVdudXVMNUVhWlJ3NTB0c0V0NEFHNDJYV1dabEpwbzB1amlQZjVKTTY0SFFNaHdLTnBMcVVYTXNmRFlEb2lwSGNpbjd5ZnhuV0REVmV0YW1fQTBBekdyZGxTUFpIcjZyTHF0bDhZamdrd3doMFFZSC1jQzllUGJPMzRaT1JtUGJwSmtXaFd6WXI0VHZ4QUVISDJfenhxZkhMNHR3M1ZvSHRhMFl6cnlWN2g3bmpabm9lSUlhNkJpUNIB2gFBVV95cUxOV0xRRmNLM3FDeHhjWG84eU95eDRMLW1ySlZ0cEpTenZveGJRSElhN3lGREZfNXYtN0lSbVg1NzZrRVpOdkNnTVI4VGN2UktwU0cxMl9VR1JGYVRqWW9OYzktUkdqcGlwN3RZTmo2YmVaYWJ1b0JXQWJOVlNBVER1ZmZrU0hfcjdjY0hrN19ralhqdVY0UjE2NzI3OUtfLWZ4R0UxR0l3V2pZV1ZTeUtKVDhzTmszRmZ4Q2FHXzNHOEJPdnZEVUUwT2JLbDhEdEd0dW1RUlJuVVBoZw?oc=5",
+      "fonte": "Portal Costa Oeste",
+      "publicado_em": "2026-12-20T18:29:56-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -876,6 +887,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carreta pega fogo e interdita BR-101 na divisa do Paraná com SC - Tribuna do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRld6MkJJdF9NYWxpNnlhY1dycWpRUFhDT0ZwVTdRdFpOd0lkQ1FWZmlQTXRGdHd2VDZZdVlsYllra1k1S1pjQk1kbmFrQWdTcGhrc0NaeElmS3hiQjlkZGQ5akZFcTI2R3dYMzFERkViLURSbUhEV2kwZ29qb0RHckZFcEJlMXRYM2Y4dklhWnN1eGUwZWV0ZWcyUkliR21NMTFyYk83TjREZmYza1HSAbMBQVVfeXFMTTRlUS1OMlNVYXF3T3dvdUQtMl9UaVNjYzJ1ZmM0SE9Ybjg2bWJNLUwtTzlWV1BWOG14QXIxN1BzaFFJdDNYRldvazd3anlMWmNjdkRSb0k0NUg0OVpzTlVyLTBwWGhVOUVENXdXLTk3MTIyVG5PUnpmTXVvOXo3SnYyVWhTLUQ4MmU5eDZ3OF9HcFkwTHBMcXk4SUJzWDJyQ2FyNFY0aUdFVGhoRS1PSUVEU2M?oc=5",
+      "fonte": "Tribuna do Paraná",
+      "publicado_em": "2026-12-20T14:31:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
