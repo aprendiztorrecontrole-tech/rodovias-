@@ -1,12 +1,45 @@
 {
-  "atualizado_em": "2026-12-21T09:28:02.376649-03:00",
+  "atualizado_em": "2026-12-21T09:32:40.144362-03:00",
   "estatisticas": {
     "critico": 33,
-    "alto": 30,
-    "medio": 0,
-    "baixo": 13
+    "alto": 29,
+    "medio": 1,
+    "baixo": 15
   },
   "itens": [
+    {
+      "titulo": "Obras de duplicação alteram tráfego na BR-153 em Santo Antônio da Platina - Portal da Cidade - Jacarezinho / PR",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLS1GMkVRMTdyNHFzTmtia2xjMW1MYmhRcHpIU0ZMR3ZrdjhSRDFvNW5PdDJUUGY1QkNKMWxjbEZCT0UxZVV4UDRNeENtd3pFaWZZcGpRWnoyWkxtb3BNM0RCRnBYZ1ZmWDFnRXFZWnlkS2RHbTlnd0pUQUUwVnFNbFJmQ0xwSjdSSG9xS2JnMl9vejhYdzhoaV81bThsd1VXUjBKdzlKZ3RaOU82V1FqdnZrMlZ3NFBZeThlSnc1eXB6elg1bUxwX2toWVE0QQ?oc=5",
+      "fonte": "Portal da Cidade - Jacarezinho / PR",
+      "publicado_em": "2026-12-21T09:29:06-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro e ônibus na BR-116 deixa adolescente de 14 anos em estado gravíssimo na Grande Curitiba - Litorânea",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHNhcFR4cUxjeHE4dVd0OEFydkdqX0RZWnRoekxUdWRienktWEZTVm9iQzZsWmhEdVhJa2tEMGMwbmZYLXp3TjdZZ3NnZ1oyYm85WmJ0MWwwWXhsVWc0N1VaeEU3aHZYYWRQTjVGMWFCZkk0TmI3Z1FFTl9vakM5VUpRZU84Xy1ZZEo5d1lIZUU1akhzOHBndi1jUkJ0ZTFsZWJMRkktblI3N1dHbXpuRERiM1RMNVc5cXA5N2dnVnFodUpKbGQyUHRB?oc=5",
+      "fonte": "Litorânea",
+      "publicado_em": "2026-12-21T09:27:03-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-116 em São José dos Pinhais: carro bate em ônibus, capota e adolescente de 14 anos fica em estado gravíssimo - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUWpuWXVKRDBGbElMWEx1S0tJaVFESE9DeEJhUDREZUp1QUxZNHVyREFaclZXR0FCSDhHdmVEclRMVi0tT3ZpcWIyanNMZFlHS0FqRF9seE1EbWgteUhFbnVtZkRmMGZGSnlKVXFuajF6X1RpOEVIOWRWU2JjVGRqNnQ4SHJrcXN5OEd3?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-21T09:26:12-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Acidente fatal na Rodovia Anhanguera, em Porto Ferreira, envolve veículo com placas de Limeira - Repórter Naressi",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVHI5NkhRcjhXM0ZsNFkyMWtTdGRnWWdoWGJWWi1udG5XMmNLWHdqSS13cXRvXy1ScVVSVzVfMUQ3WjZiT2lnaWJYN0pvRzFBZWxnX01EQXg3VTBZdUNCQkU5ZjVRb05BcTZBSU9fenQtekc2dzk1NWZHbm40MXg4N1BrWmowSUZBZlcwQXJITWFMc3NDaUlhbzhiU1Juek02MktFNXA3X0lFOUtBTzdkYk9GSExhM1RjN3ZEXzZuczdMRXZyUTh3NXRrZ0RnQUJEeloyVGdlck0?oc=5",
@@ -56,17 +89,6 @@
       "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQWUVoQWV2WmtpTnQwLXp5VmtkUHpyT1phWDhlMXJqeUIxOTNjSzAtTnAwNk5WU09iTXhock9zOUpqU2dXTktneVFESDFkSTJIVXZEVkR1LVk5eXdWbWZYelk0UnUxV3Jxc2VZUU43ZVFXUlFqLWUyTkx6UzEyQkhjRGNPOWlzUUp2Vjd6bV9IZ3BBOGpodm95U0dFV3lqY0ZhN2dCYWROXzRodjl4UkxCN0dnMTdRM3ItMGxJYW8zaUpyOEZUbkF5dTBfcUtiRXFQSmZ6bGZFQ2ZULTFvTUlOb05jZ0Jma3I0ajNHckFvNFFKRGYyanFnOUplOUJXb01kc0xmdEx4VS0wVVJ2V3IwOHpDWUtSdUtRWGRyTTJhSGxlejF10gGqAkFVX3lxTE5UbUxleGs0UGl5WVdwa0FRZGYxdE40STdLNFp1VVc2TG5oUW9xRDBGYW1GcnNDVlRIeFN6ekdYVXhxaDlwMGk0SjJTNDNtY3c4RExnMU1rdTRDYmU1RXUxeEhCWWU4b0QxN3k1X0hOWlZqcjE2cDBVZ25TQ3FwcGtUdW05a1RSNGNHZGgzam4zU1VJYVJJVXpMMDFWc0NFalJTODVYd004RDA1QXd2dWYzS3c4TElFWkZhRDBNU1VBSks0ZXQwWFMwZEx4NW9WQzROWW5GSzBIX2xIald4eWpjTHNxVVlxT0NhR3pGNlZXOTVzRGxHMFpaVXl2N0hzNGJtLWFNRUdhRV8tLXBPMEpBQzBtbmJ5U0t3NW1yRWgxd2RQUnJRN3UzOWc?oc=5",
       "fonte": "Diário do Transporte",
       "publicado_em": "2026-12-21T09:01:40-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Dutra terá último bloqueio do ano para detonação de rochas na Serra das Araras - G1",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRXMwYWZKWTd4Q1ZrT3ROM2xoMTVhYzF2TWctOWx6WVROSDhCOFFFeEZFT2tza3hzLWxqQ2RMMElLazdlazRvUE4yWlB3SUc0WmhfeFNBa2o2TWlHemt0S243b0xvS19USHNRbDRmWUVwN1lRSVdRZngwTlJIWXQ5cGMtbTJJT2FJcXJicHBfaDZyNmZyTDZScU9wX0pkMm1NWTUwQk9kUXA2Y2tIQnBQSWRabDJ2SEY4d1ZKYzVaVkxMdjRoZW5iVUpnbDRpaWFoM3g3TktxNk9WaXdldmZiV1YzQXrSAfMBQVVfeXFMT0FuNHdYUWFweVhjMnhCVDIyMXp2YWVHWWtKMzdBaHdZS1NQSFNMVUdQcDJQVm5yVTNuY1VhWS00R01hYVRlZ0RKZDJhV1dWdGdpQUl1bXIxbFNxNm90N21fOGNsS2dkUGF0a2dwb3dSWVBwRUIxaENLMFlOdUQtZXU5dUd3SFRzd0pvbmhXQzNxUE85cUVNOTJ2OE9DX1QyeDhpQXEyQWl5d0IzWENwZEp2OVplMktzV3k1cUNabzhMR3NXelVxTXBlSDBQZlQ2NXBoZ3E4a0Jsc3pzNTJTVlpoQ1hyVXZJMUxfNjk3amN3d01N?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-21T09:00:23-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -305,17 +327,6 @@
       ]
     },
     {
-      "titulo": "Caminhões batem na BR-153, deixam um ferido e causam interdição temporária na pista – GS Notícias - Portal Gilberto Silva",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYkNDS0tWYUV0Y3lwOWVCUGNuNDg1LXZnT2I4engzSGhKMFR4MHE5YkNVSC1YYW1xTDdyRlA4dWNMS2FKb0dsWXFkOFFrcFFaOHRRTVVfZmw5WlJQZ2ZDRF8zMDdEMTJXc2tYb1dXT19PZ2szSUhnUFhSSi00ZnA5QVVVbWtzVlVlb2t0dV91T1dReUtMSzAyRlJKVnUySEhNQThYcmR2THlCRk9nUjA3cHh6SFpVSUNHakxaODU5SjFaY0Q5c3QyWQ?oc=5",
-      "fonte": "Portal Gilberto Silva",
-      "publicado_em": "2026-12-20T21:28:46-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Colisão na BR-381 deixa um morto em São Gonçalo do Rio Abaixo - Diário do Estado",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFBydGJYQWhwYzJCWjNkeVdRLW50ODdBZHY5S3haWnBMLVF1MFdST0I4WVVDcW9adERSWlFKVE94WGJtUDYwdlBVbXhkNjcwRHQ2WkpKZ3REdm9zbzNSU2J2ZV93eVRsaXpYckRYWEdQTEs4UXk3cV9QU3N0NEVnLThLRWFRV3lyZTlZRlBUVVdOeWlzS3RJY3BR?oc=5",
       "fonte": "Diário do Estado",
@@ -357,6 +368,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Batida frontal entre carros deixa três pessoas feridas na BR-277 - Portal Costa Oeste",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRjh0eGZDQm9OQ3BzR3VVODBfVXF6dVdudXVMNUVhWlJ3NTB0c0V0NEFHNDJYV1dabEpwbzB1amlQZjVKTTY0SFFNaHdLTnBMcVVYTXNmRFlEb2lwSGNpbjd5ZnhuV0REVmV0YW1fQTBBekdyZGxTUFpIcjZyTHF0bDhZamdrd3doMFFZSC1jQzllUGJPMzRaT1JtUGJwSmtXaFd6WXI0VHZ4QUVISDJfenhxZkhMNHR3M1ZvSHRhMFl6cnlWN2g3bmpabm9lSUlhNkJpUNIB2gFBVV95cUxOV0xRRmNLM3FDeHhjWG84eU95eDRMLW1ySlZ0cEpTenZveGJRSElhN3lGREZfNXYtN0lSbVg1NzZrRVpOdkNnTVI4VGN2UktwU0cxMl9VR1JGYVRqWW9OYzktUkdqcGlwN3RZTmo2YmVaYWJ1b0JXQWJOVlNBVER1ZmZrU0hfcjdjY0hrN19ralhqdVY0UjE2NzI3OUtfLWZ4R0UxR0l3V2pZV1ZTeUtKVDhzTmszRmZ4Q2FHXzNHOEJPdnZEVUUwT2JLbDhEdEd0dW1RUlJuVVBoZw?oc=5",
+      "fonte": "Portal Costa Oeste",
+      "publicado_em": "2026-12-20T18:29:56-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -657,17 +679,6 @@
       ]
     },
     {
-      "titulo": "Tombamento de caminhão causa bloqueio na BR-116, em Jaguaribe - O POVO",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVVVLUkR4ZHZTT3BuWWhJazg4akgydXlENFZBZFBlbkFVVzhpNjhnMWU0YzRCTHNOcXRBRy1kWWE2NXY5ZlRNdzhmLTE4NkVMbnhKelV4UklaMXNxMERMUlBNd1N3dl9zUFBvRUlabGl1dGVRTWplWURtS05qc29QN2NmZXA1dTRqZF9mYkpaU3lzSWRCUXpmbVBsMDlDVS1ab2RPdU0yNjZ5SmVRWm5DWHNOVEc2OUJINGhuNWdGcVVWbzJn?oc=5",
-      "fonte": "O POVO",
-      "publicado_em": "2026-12-20T13:20:14-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente entre carro e carreta deixa um morto na BR-381, em São Gonçalo do Rio Abaixo - Por Dentro de Minas",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUjFZcm5teXVVcjlGX1RXYVh3UHQxNlJJWDNxNUJGSk9vMG9pcExwVVRQLU1MM2NVZEdrd0daUW4wekxtdmVJNm1OMGRsbmZ2b2ZFWklaV2x6RWw4dWJoVGk3WXl1VC1pY2d6aTByeTNscFdQZVNmUVRSWGJFNV8wc01lSTg4X3VqR0loN2Fncm9ZMTdJeHpia2tucnE4OENkcm02T0QtWUVxTEExV3hBN3hnam9DcGdkTzhLLU5TMTlTcm1DaU91SUNvb0RQZGY5bmNFNThqbkY?oc=5",
       "fonte": "Por Dentro de Minas",
@@ -687,6 +698,17 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Família busca arrecadar R$ 25 mil para traslado de vítimas da BR-376 - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb08zVThra1A2QlR4WUM0bjladURTNVdkS05KanBWRElZSnd3WWZOdkRYdmlDdlg0ZXVENGRwT3RBZW5TWDF6cWRPc1I4X2xPdTZILUdPXzlwLVVob05FOXN6QUNfTFpCYll4XzhKMmMzN0RTQnV2Q1g5Y3ItWEZYcDRSUkcxRUJtWkx4ZG5yc0pMdE53THQ3MjFmb1ZzeVVSTVlEQVJsMXVvZ1V5Qjl1azZBcFlHZDVQU1FB0gHGAUFVX3lxTFBrM29WWmpYNVVOcXJwSm1ocWU5RE1rRWc5dndGMm5QQU85WHBFWFBLc1JuUzhldFg1QV9VM21WSGlLZGFHczdGSGtmejJqaGd1ZDJoQ3hWdlEwSzgzaU0wMlI0UzVEaGZmRW5USjdDR1ZsdW1BRVg1WnRrb0RDcm5EbmhXOFYyMnBxOEl3M1pYVHpaRVUxWW5qWHRLQVJqRzByZC1scm1fN0ZsNFlHOVItdU93RERzZi1wLVlJb25GdEtnUVdnZw?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-20T12:04:34-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
