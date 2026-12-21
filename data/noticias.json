@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-21T18:59:46.795795-03:00",
+  "atualizado_em": "2026-12-21T19:07:56.177457-03:00",
   "estatisticas": {
-    "critico": 25,
-    "alto": 15,
+    "critico": 23,
+    "alto": 14,
     "medio": 11,
-    "baixo": 30
+    "baixo": 32
   },
   "itens": [
     {
@@ -118,17 +118,6 @@
       ]
     },
     {
-      "titulo": "Ônibus com mais de 50 pessoas tomba na BR-153 - O Popular",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTlBcTM0b2d3aXZGVjdlYU80cnZCM09kQkEzOF9MalFTSHp5Y3plOHpzM1E4MG5wQ01GNlJWWVFxOG9VanNKdmk2UHJSRGtuZHdKSzZXQkN5THRwVkI3WlRRUTJsbjlLUFQzU09scUxtOGtRd2dHQmhmdk9pSGh3blB3ZkpJRjVyOXBuZUljcGg?oc=5",
-      "fonte": "O Popular",
-      "publicado_em": "2026-12-21T16:33:55-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Doblò fica pendurado em guincho após acidente na Anhanguera - eLimeira",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmN6S2tsQTJBSGxlRWxKd0JFTEczZkdDMVhFR2hWUk85Y0FrcW5LOFJ4QWFlV29ZVUNEQ282ako5eWV5bzBacnk2WVo2TkdlRG9seHg0TEt5SVloT2xRMlA4V1dxX3M2MkY5TzJSSTRmc0M2S2RpSlMtMG9MZVVhMF8zOUVROXFFbXI2aUFTUHBpdWVPZ1Awcnc2ZjZ2dlBJdzFZ?oc=5",
       "fonte": "eLimeira",
@@ -148,6 +137,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Ônibus tomba na BR-153 em Rialma e deixa 11 feridos - O Hoje",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa19WYjJTSkJUam00ZGtEQTRSeVQxRi15UGl3OHh0WWdxRWhXU19kbU10UGJmQjM5TFBKc1ZzOXZKLUY2eEZKU2oxSzcwaXluZUwxcENOalNSLWdCYUpoM1JXWTRNMkxuLVd5RWdoa2o1QmZYbm81QkJzcE1CYlVaY29GVFJxZmdJ?oc=5",
+      "fonte": "O Hoje",
+      "publicado_em": "2026-12-21T15:55:14-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -426,6 +426,17 @@
       ]
     },
     {
+      "titulo": "Ônibus com mais de 50 pessoas tomba na BR-153 - O Popular",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTlBcTM0b2d3aXZGVjdlYU80cnZCM09kQkEzOF9MalFTSHp5Y3plOHpzM1E4MG5wQ01GNlJWWVFxOG9VanNKdmk2UHJSRGtuZHdKSzZXQkN5THRwVkI3WlRRUTJsbjlLUFQzU09scUxtOGtRd2dHQmhmdk9pSGh3blB3ZkpJRjVyOXBuZUljcGg?oc=5",
+      "fonte": "O Popular",
+      "publicado_em": "2026-12-21T12:47:49-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Colisão traseira entre Chevette e carreta deixa cinco feridos na PR-151, em Jaguariaíva - P1 News",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMlItQ01yaThaOHprQWtrdXpiamozX0NaLWVpYWJmeW9hNGFsbzBZS0ZteUt4WWRmU0p1eldBT3h4V0dRSnd3cTFha0IzbHV4VU5FMlI1Y2IySHd0RVg5dTc2VDBYd21NeFJmSU9ldEtqZDVObVc4LTI4YVowZUtiaTJzQWRZQ1RNMjlNQ2duel8zM3RjS1FCME9sVlBKZl80SUE2Y0FBSG02V0wtSzhoZnJrcHhERFlZdFE?oc=5",
       "fonte": "P1 News",
@@ -566,17 +577,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Condutor inabilitado sofre graves ferimentos após queda de moto e atropelamento na BR-376 - CGN",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaTdqRlQzRndTZ1c4WXA3WmxiMnVvd1p3N3Axa0VLaE5KTHVId2t4emNUVHpiNks1Qm5VM0hwWFJOUzNicGRJTEJkVk1zOEhDRTB0cTBtOHNPWWpVZTZGcTRCVjRDZHpZMzgxcTdoM3U3MktqRGxRQXI4X1lUYUtoVm8wOFQzTzRjcElSOS16UUJSZURHeFozTXlRc3dVYTRVV0NhLXUzZmV5LU54dFFETjFuNm1nSWdyS1pPamFlZDF4UQ?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-21T11:43:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -802,17 +802,6 @@
       ]
     },
     {
-      "titulo": "Tombamento de ônibus na BR-153 deixa 12 feridos próximo a Nova Glória - Jornal Opção",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOTFXd3VXYnZZT1ZreGRmSk56QV9pbGt4c2N3RkswZ3RiRXlKYWZidFFDRGFHWFRBSC1pdnVCdHZFempPaEFMazE2YkFKWmtLakZNb0dkZ0J3Wnd6Vzh0NXg4S1hHVGtwaUdGMGhfZnI1WVcxQjRZUENZZENpZ2g4RU9vR2lFMWlqWW1Na0d3RlphWElRVkhERnB6SXFlWlNoQXVYYi1YX0FnQVRtVmhSemtCbVpXZkp0TmZfVXczNV9icE0?oc=5",
-      "fonte": "Jornal Opção",
-      "publicado_em": "2026-12-21T08:32:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Motorista fica ferido em colisão lateral entre Strada e Frontier na PR-151, em Palmeira - P1 News",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXRXdjdjWlpoNm1JQk5ROUwzbi14Q2FLc19yVXBLczA0Q0J5T0hQaTZrQXluc09XQ1Y1aFhqa0JHOFpVeXdsNXhtYXlGa3I0ZDBaRDlLaUZXcmdvVXRvSlJQSXI4bkxBcHUtaUxtZ0swb0drc0pLdUhCQjdzOEFLd3VMV0hwUTZVWVdTWGY4Wm0zZFhMZEhxWFd4aS1ydVNzUGZLenVNeGE5NkFzTW4wSThOYU1jbGQ2LUE?oc=5",
       "fonte": "P1 News",
@@ -821,17 +810,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Tragédia na BR-376: família arrecada R$ 28 mil para levar ao Acre corpos de casal e filhos mortos no Paraná - GMC Online",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd1JhOXloZjBWQ3VhbHJvUzV3ZkR0dUdrNEdIR1dtU1V4SDRHR0d4TWZaYmVRaW1lRko3MTBFMF9odFBod1JQZDFRRVhCd2lrSDJJemtRTFB1Z0pPZ096dzl2LURGLWNHRDNrSFhQa3JqZkRMaks4TDY3bllsNlh1UmlDU1czSUpVRm1GandPREhVUmJySkwxU2t3OC0tYndDdERtUjAta2hvenBZT2pER1EzdVByR29FeTZWbGFQSXAzaHBaX0pLZmNYMlI0ak8xSVZhU1hmbnZib2xlVE9aONIB5gFBVV95cUxQaDVULVpiQ3FheVRvUHlXX2xyTG10MXZNRHpOQ1cxbEtFSllaUk05ZW5nS0RHQTZlN2YyRTZOUU55WHRGNWxxeHpEQnhDeU9DUTJSbXJDTkNmNUFBMGNNaTJ4U2xlRVpGcURicV84LVZKMlNWNUpKU3kta1RIQ0FzWlYxVWY4WC1ZMTFwdkdSam12OTVBdThrTmViNnhLLXhwRTBBYklkVTYwNVdqdGV0VFhDMV9kY1Nmc2ExQm44V1lhTXdaWWhJanZGbFk1dG0yR1ZkUjV1aUdwT0E5ODVobnpKaDBHUQ?oc=5",
-      "fonte": "GMC Online",
-      "publicado_em": "2026-12-21T08:24:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -865,6 +843,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Carro capota, derruba poste e deixa mãe e filhos feridos na BR-369 - Tarobá",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVGVWWTl5Xy12U0o1dHJBS3RTUm9tVEJrcGVRV1p3TVlncXMyOW9mYzdfMWYtcWNOM2paZ0VsRWh0b01NMm5LY0dKaDZyQTJZLWRjRDVtWTVDWlc4QzJ5Ui1mZUYtUldveVpLek9FN3NUc0JYX0JFYnBuZG1MZzVxbTMtZ1VKcWRDd24xZVctMXhfWU5GR0Zvcmp5Rk9aSHcza0V6T2dB?oc=5",
+      "fonte": "Tarobá",
+      "publicado_em": "2026-12-21T06:56:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
