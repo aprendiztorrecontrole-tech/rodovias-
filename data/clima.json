@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T22:25:35.856334-03:00",
+  "atualizado_em": "2026-12-20T22:29:45.239891-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -308,6 +308,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Jacareí",
+      "uf": "SP",
+      "temp": 22.9,
+      "sensacao": 25.7,
+      "umidade": 88,
+      "chuva_mm": 0.0,
+      "vento_kmh": 10.3,
+      "codigo": 2,
+      "condicao": "Parcialmente nublado",
+      "icone": "⛅",
+      "max": 31.4,
+      "min": 20.3,
+      "prob_chuva": 83,
+      "chuva_prevista_mm": 2.1,
+      "vento_max": 21.7,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
       "cidade": "Guararema",
       "uf": "SP",
       "temp": 21.9,
@@ -377,24 +395,6 @@
       "prob_chuva": 88,
       "chuva_prevista_mm": 2.0,
       "vento_max": 19.4,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Betim",
-      "uf": "MG",
-      "temp": 22.5,
-      "sensacao": 26.3,
-      "umidade": 94,
-      "chuva_mm": 0.0,
-      "vento_kmh": 6.1,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 30.8,
-      "min": 19.7,
-      "prob_chuva": 87,
-      "chuva_prevista_mm": 3.9,
-      "vento_max": 8.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     }
   ]
