@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-20T21:17:44.504645-03:00",
+  "atualizado_em": "2026-12-20T22:24:57.703085-03:00",
   "estatisticas": {
     "critico": 28,
     "alto": 23,
     "medio": 0,
-    "baixo": 14
+    "baixo": 13
   },
   "itens": [
+    {
+      "titulo": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaldubXhBMHh3SzJweXFSOFhDc3JDTEVYZV83MGc0ZzFhb1J0M2xPNVNsQlJLdkh1dmFhRjlnTHZYS01FYUJCcXNpU184VURTY21WZTcyOE1sc28tVG0xYlllcFhrUVpfRnVER2hBX0dIbjVWT2JFWHNFMUkxdkcxZWxHRFBWUzhCN3IxcllHWGcyaVd3ZXRsZGFjaEUwVXJOVTFHWENESmVVbS1pTF8zZFRrX0FBTFAxaHQ0Yncwdjc?oc=5",
+      "fonte": "O Diário de Teresópolis",
+      "publicado_em": "2026-12-20T21:34:49-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Colisão na BR-381 deixa um morto em São Gonçalo do Rio Abaixo - Diário do Estado",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFBydGJYQWhwYzJCWjNkeVdRLW50ODdBZHY5S3haWnBMLVF1MFdST0I4WVVDcW9adERSWlFKVE94WGJtUDYwdlBVbXhkNjcwRHQ2WkpKZ3REdm9zbzNSU2J2ZV93eVRsaXpYckRYWEdQTEs4UXk3cV9QU3N0NEVnLThLRWFRV3lyZTlZRlBUVVdOeWlzS3RJY3BR?oc=5",
+      "fonte": "Diário do Estado",
+      "publicado_em": "2026-12-20T20:13:19-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Colisão entre carro e carreta deixa uma pessoa morta na BR-381 - Conexão 424",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX2VEd1pYRHBoUVhDR0xSWkpLUWdtNlRmcXRJVUoyVzJQSTF1RF9XMFdiTFdrNkdYVDZReGM5LXpwYmtoMWJINjVOclhGWGlkWDBWWk5IZlFRR0kxRmNYcldnR0RqYmhSanM0UTk1VWdxUHFOckhwQmUzNWNXb2pVaWhVRTlhZUw2MkwxSi1qS2gwVi00dzFHX29SWm4xb1lsYzJoaw?oc=5",
@@ -36,17 +58,6 @@
       "publicado_em": "2026-12-20T19:00:00-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaldubXhBMHh3SzJweXFSOFhDc3JDTEVYZV83MGc0ZzFhb1J0M2xPNVNsQlJLdkh1dmFhRjlnTHZYS01FYUJCcXNpU184VURTY21WZTcyOE1sc28tVG0xYlllcFhrUVpfRnVER2hBX0dIbjVWT2JFWHNFMUkxdkcxZWxHRFBWUzhCN3IxcllHWGcyaVd3ZXRsZGFjaEUwVXJOVTFHWENESmVVbS1pTF8zZFRrX0FBTFAxaHQ0Yncwdjc?oc=5",
-      "fonte": "O Diário de Teresópolis",
-      "publicado_em": "2026-12-20T18:30:09-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
@@ -148,17 +159,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Mulher morre em acidente entre carreta e carro na BR-153, no Paraná - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGlIMng1NXdfNU85eWdRdWhyMHFSX3UxUkFVUWp5M0NGckNzT2RneVdwWk1BbmZERFAyc2paOGRfWmZxUWI4UTVBZTNIZEFVQW9JZTNNTGNEdkxBN0NJNGx2dkNfMkpfbkhMd011RTdRNVJuVkc1QUpzZjc5WldPbEU2REFZRm9ueW4tT2Y1ZmdkM0ZNUF9xMVBpUU1sblp5X01kQTF3cUV4Uk1DWUE?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-20T15:49:28-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -393,12 +393,12 @@
       ]
     },
     {
-      "titulo": "Família busca arrecadar R$ 25 mil para traslado de vítimas da BR-376 - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb08zVThra1A2QlR4WUM0bjladURTNVdkS05KanBWRElZSnd3WWZOdkRYdmlDdlg0ZXVENGRwT3RBZW5TWDF6cWRPc1I4X2xPdTZILUdPXzlwLVVob05FOXN6QUNfTFpCYll4XzhKMmMzN0RTQnV2Q1g5Y3ItWEZYcDRSUkcxRUJtWkx4ZG5yc0pMdE53THQ3MjFmb1ZzeVVSTVlEQVJsMXVvZ1V5Qjl1azZBcFlHZDVQU1FB0gHGAUFVX3lxTFBrM29WWmpYNVVOcXJwSm1ocWU5RE1rRWc5dndGMm5QQU85WHBFWFBLc1JuUzhldFg1QV9VM21WSGlLZGFHczdGSGtmejJqaGd1ZDJoQ3hWdlEwSzgzaU0wMlI0UzVEaGZmRW5USjdDR1ZsdW1BRVg1WnRrb0RDcm5EbmhXOFYyMnBxOEl3M1pYVHpaRVUxWW5qWHRLQVJqRzByZC1scm1fN0ZsNFlHOVItdU93RERzZi1wLVlJb25GdEtnUVdnZw?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-20T12:04:34-03:00",
+      "titulo": "PRF atende grave acidente de trânsito com 04 óbitos na BR-376, em Ortigueira - Jornal Repórter do Vale",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUx6M2FrVUJTa2FBZkZNM2dOLVNfVVZPQjR3czgwYm1LRkhZN3dtX3ZkMmt1VlEwTFFsZmRfM3BMZVZBMlROUXlSUDI2bUZjX3lWRjVyNnVIaHYwdFB4MFBTNlFZLTdaSEEzNjBWdjdsNU9NS1R6OGZYZ2xIcTkwOHFocE1ITGFrNDJ0ekRqaklCdV9iTnBwcEdvOXY0YmtGOGZlbHlrRWhraS1ZREE?oc=5",
+      "fonte": "Jornal Repórter do Vale",
+      "publicado_em": "2026-12-20T12:18:08-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "critico",
       "eixos": [
         "BR-376"
       ]
@@ -709,17 +709,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Moradora de Ipatinga é a vítima fatal do acidente que interditou a BR-381 nesta segunda (14) - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQekJ5MERLcl93dDEyc0pJZkdUWXJXSUtQQXM1V0xBczltVlg0NEcxQXBBUUJxWi10QjFGSVJ1WUZ6UExQS21JMS0yNGF0bUhoYnJSTnVKZDBRT3hTMTBrc01sRHdOOFUtci1CWmluOU8tSUM1WDZFcDJodm9NUFh3alRZS09TNEE4S3l3WmpNVjNYdDFBSFNoVHdMTVdmQS1zc3JkdzJqbDl2QU5oZkRFOVkwYWQ3UFZwQWVqZm9PLTY?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-19T21:53:46-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
