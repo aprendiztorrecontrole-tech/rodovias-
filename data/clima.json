@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T20:17:40.713525-03:00",
+  "atualizado_em": "2026-12-21T20:21:15.633867-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -308,6 +308,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Jacareí",
+      "uf": "SP",
+      "temp": 24.4,
+      "sensacao": 28.1,
+      "umidade": 87,
+      "chuva_mm": 0.0,
+      "vento_kmh": 8.7,
+      "codigo": 1,
+      "condicao": "Predominantemente limpo",
+      "icone": "🌤️",
+      "max": 32.6,
+      "min": 20.7,
+      "prob_chuva": 98,
+      "chuva_prevista_mm": 3.8,
+      "vento_max": 10.6,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Guararema",
       "uf": "SP",
       "temp": 23.4,
@@ -324,24 +342,6 @@
       "chuva_prevista_mm": 3.8,
       "vento_max": 13.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Candiota",
-      "uf": "RS",
-      "temp": 27.6,
-      "sensacao": 32.1,
-      "umidade": 72,
-      "chuva_mm": 0.0,
-      "vento_kmh": 3.3,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 33.7,
-      "min": 20.7,
-      "prob_chuva": 82,
-      "chuva_prevista_mm": 1.7,
-      "vento_max": 14.2,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Esteio",
