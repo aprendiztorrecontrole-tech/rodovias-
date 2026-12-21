@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-21T16:14:38.165988-03:00",
+  "atualizado_em": "2026-12-21T16:21:25.527299-03:00",
   "estatisticas": {
-    "critico": 27,
-    "alto": 18,
+    "critico": 28,
+    "alto": 17,
     "medio": 8,
-    "baixo": 29
+    "baixo": 30
   },
   "itens": [
+    {
+      "titulo": "Motociclista bate na lateral de caminhão de coleta de lixo e morre na BR-153 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbklxYUhQcXFGckpKMnFGb2tjcWtMZzFtTklaekdnVWJ2T0Q4cGF1bzhwaThFb3dKVlFsTFpIUWV4MWMzdlFxbW93b2dHZ3NJQlFnbmlYdC0tWmx2UkFLVDU5eVpjR1Q4RkMtdFFjeU1MWjcxQkFxZ1JCSS11Zm4xVk9PMlVWOGJTQlRfNDNzcEczV2o4aUpyMWNtbmx4RXU4SjVpRUthYkhpb1Q4VzZhdV9IQmg1OHJEcTh0YXhSdVdwbU5xdGhHT2VLay1kWF9u0gHfAUFVX3lxTFB4SS1WR2JsLUlDOTkwNXdmUG5GYzdObVZQcS03TTFyemw2clktR2RhUGRPMlB1RDhMWWMxalNiNHhsbmx2UlFNT0Q5LUZ1MEY4VlJxZmp3RDdOcUNmU0ROVmZvSFBwSGszRmhvbjc4Y0VJVmxVRlR4aEREYnFyTmwtVHQ0NWpZVkFnMlUxTXRrczRQX3U2bG5lZTBFeVNLMUl6QnR4NjljUzlheDZSVUp6dTkwbmotMC1jZmRxMEhjNjVNUzJIbFg5cDNsNUw5VzVHQlBnUUZlM3d0NGxmMFU?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-21T15:51:09-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "BR-376 tem faixas liberadas após obras de novo viaduto em Ponta Grossa - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOHhKci1ibVRBQnNOaGJ2Wl9uR1RYY0Z6Mkg0eGRPa1dya3NEV1lxYTdyYVVHQWQtb1VCbTQ3aVpic1pXeDNmb0FLUFNkb2txNEU4OVdFQzNnSk5vblZCeWpVNmVIUUREOVAxbnBsWlFXRXJxdXZZdWxQSEo0eHAtQzV4WnhrRE54aC1icWJtVVhSYjAtT2c?oc=5",
@@ -16,17 +27,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas nesta segunda-feira - O Diário de Teresópolis",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaldubXhBMHh3SzJweXFSOFhDc3JDTEVYZV83MGc0ZzFhb1J0M2xPNVNsQlJLdkh1dmFhRjlnTHZYS01FYUJCcXNpU184VURTY21WZTcyOE1sc28tVG0xYlllcFhrUVpfRnVER2hBX0dIbjVWT2JFWHNFMUkxdkcxZWxHRFBWUzhCN3IxcllHWGcyaVd3ZXRsZGFjaEUwVXJOVTFHWENESmVVbS1pTF8zZFRrX0FBTFAxaHQ0Yncwdjc?oc=5",
-      "fonte": "O Diário de Teresópolis",
-      "publicado_em": "2026-12-21T15:42:22-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -107,17 +107,6 @@
       ]
     },
     {
-      "titulo": "Vídeo: Homem morre após acidente na BR-153 | Vídeos JA 1ª Edição - TO - G1",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObzZVNzZmdWx0dnk1X0dpU1FFV3RFcThEVEpoOG8wQzUySWhVN2poS2F4ZWpxeTBzdVJrTThPcHdrR21nMkFDMzNKQmtuNm5zMGJKR3NQZlF5aklIUGRkQjkwZHJMSmtJcHd0ZHJrVnZWdnF1ZElQMWZjMGUzMHJDdDRzeDllQnRPaThlZkhQZWNESXYxWTRKZ19OdFRwRFd2OF9ocS1BeTJmZVE3aHgtN2V3?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-21T14:43:42-03:00",
-      "resumo": "TO",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "BR-376 recebe serviços de manutenção em Paranavaí e cidades da região - Portal da Cidade - Paranavaí / PR",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT2dfelZEUnFkNm5CcVU4SWlJa2kwcGliNUo4TXNpaUJqMUJvVVdZdEcwd1BHdEM5bXJfbUlBVkg1cTdDV1lDQU8xTi1XMHJmY0d3emhfNTdBY1BRV3dWUTU2OUNxdFRGRWRLeGxmODJoWFhZTVVsdU1UbEluOUE1UXZPdmJCUnRIUmtSZE82WUJ6YV9MUVl3M0RYZE8wVl92bE8ydk9MaDZ1bWVvRWtrSjR3TDVFX0ZNSWRYM2wwOHJnbzZKRkE?oc=5",
       "fonte": "Portal da Cidade - Paranavaí / PR",
@@ -184,17 +173,6 @@
       ]
     },
     {
-      "titulo": "Carro capota e derruba poste na BR-369 entre Londrina e Ibiporã; mãe e filhos ficam feridos - Rádio Paiquerê FM 98.9",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUHozZ2c0a2xCYkI1WXplYXNoZXRSMmRkRm9UZWpKeHU2UllKaW9wN3hieXVMN2VHSjJma282UTNaUXJ6QzdvYi1HWTRKQWdjdVB2MG1FaHN5cDJScWlHSXZ6azd6aDJYT3NLbWR6eEtnTzduRzdSanpmeTR2Nl9KdXZ1Rkw5VDhpdlR1aUMxd2VlVFhHdzFUVm9HNkRLU1dDcXVERkZWY1U4cmtWMmdNQlhlczFZN0pJ?oc=5",
-      "fonte": "Rádio Paiquerê FM 98.9",
-      "publicado_em": "2026-12-21T14:23:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "PRF prevê interdição total da BR-277 em Palmeira nesta terça-feira - aRede - aRede",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbjIxVUVvdU5rUUU1UVB5SXI1eEUzbElsOEJUSlVNbk9tZWJDYkVhbV9ZZnpUdk5OSlFDbjRmMFlRSmRKT3JjcTQwb2h0RU1VSVY5ZnlDT0NHVGFoMTZTMUlsZjR3QmpXQzN1VlUwZXRtVUhpd3FNcGctZ1JvUHYybGlWZTc4N1VTZ0VjdjNxbGZnZ09Cd1o3cDVyX0xtcGh5Z3I5MVVpMFpwUdIBsgFBVV95cUxNZlE4QzYyTnlUVW5WYWQzQWZyQWFGZ2JsSkVqMThhdDFRbkIyZDMwRDEyU3EwZU9EcWF1RWtQN3lhS2V6REdwaFo5eFVSV1Y5aVdVV2FJeGRqejBXLXh1Vnlfc1Z4Q2Z5NVlTNkJNcVNuNGtzMUVzQ3hNUTUwZE1ZbWVaRHU5WGk5UDdHRVZXTlJ0cDZqa3A2dUM1a0g5MGxCSzRuZjFuRWlpaVdRRjRlM2F3?oc=5",
       "fonte": "aRede",
@@ -247,17 +225,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Ônibus tomba com mais de 50 passageiros após motorista passar mal, na BR-153 - G1",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGY0dU84Zmx2YWJaMGJ6Y3lYTFVJd2RYZUFXQ09QQmcwdFBMS0duR09pakFlMDc1alBXMm1mT2o1ZEZhR3l0RHNnNlRQNjRxUV9SaVpBTU5oWGxHN1NiRjdWYjhlT2hIMy1NOU95WS1UVE94RlAwTEo0WXpLQ0Npc2lpdE1vWVo4MVZyQ2R3UklDdm1oLUl4UHNMU29QWkhWNjZiRHJ1RWZmSmwzd3BxZEtTZ9IBwgFBVV95cUxOXzdzTmcxdVEzTGUtcTd2T1prNDRlb2VDdFVlNE9KbHZ4VTduUC1VMXV6WmVMeTVoSlh1aUtfbHpjcnpkV01Kd2lSczl0R2IzWDBHajhWVHdsbFpZblRkVDMxYVFuT3dvandCT2FUcUdHY2lqeXBVRC1lQk0wNUlNamNGTXg1MVFZQ24za2FmYnppUktzRjdOQnFxelJDbG9HLTdGbWlsRjdHR2xMUnl3ZTZpYWJRMUNHRkMyeXZnNzlkQQ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-21T13:43:53-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -382,6 +349,17 @@
       ]
     },
     {
+      "titulo": "Caminhão pega fogo na BR-101, em Joinville, e causa filas nos dois sentidos - TopElegance",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbDNLbGtFUjRRRTR3N2FkVVFRT3k2WVh1NmxPVWM3LUhSYnNvd2xIR2c4b1AxMkJHblFOdHo4YlI0MnFQaTh6eW9ULXhSVU1rYnAzSjFxUC13Sk8xaFh6NXdPam5jUWJWeElmbENaQzlpeERDUFVXRlRrQkR4Q01EWGxLam5Od0hkQVBOZnV3by10MDl6Njk4Q3dSOGN1TE9IcWFjZ2tOUlY0cDBjSXV1MG1wRQ?oc=5",
+      "fonte": "TopElegance",
+      "publicado_em": "2026-12-21T11:58:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "Colisão frontal entre automóvel e caminhão deixa um morto na BR-277, em Guarapuava - SOT",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOXzhIMzZBMTU0d2pCT1lpTG5pTXBndVdzU0JMZDFrZEdCVGllR1BvcnByQVh3dUFsU3IwVmk2emJodUNvcFNwTWZSeDAtc2FqdmdtNVBEXzR4VjRoOXlJTms1THRPWWxWMFpjbGxTejAwOTVQd29CSGtSOG50UmhDRXlPbjh5VjRGSnFEQWNsTWhrMXh4RXFaRmNqMGlPcDJDcjBZbzh5b0RfcjhtM3FOZ0VkWVI?oc=5",
       "fonte": "SOT",
@@ -459,6 +437,17 @@
       ]
     },
     {
+      "titulo": "Ônibus que seguia de Goiânia para Belém tomba na BR-153; três pessoas estão em estado grave - Mais Goiás",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTzNaempPY0pOcUlpX1l3V1BqRXpncXFBTDA4SGIyZ1RjR0pxLVRycEdudHdOMmVoREhaQUhvZE1vN01CNG9zVHBBblZEYkhHQzZIWnJfelY0RmNaRDdfMEhHWnpWX19jdUxhN0l2YTF0bXh6djlTdU5YSXIyTFhsRFNnUzRNSTNyVnp6cWxzeGhjdTFyb0xRVjdDWjlyUWJROTFOaXViSWR0VFBxQkhUMUhIODRNZklZbHJmQWt3VFdTQQ?oc=5",
+      "fonte": "Mais Goiás",
+      "publicado_em": "2026-12-21T11:39:18-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Batida lateral na PR-151 em Palmeira deixa um ferido leve no sábado - Gazeta de Palmeira",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHU0RHJsNERVbXA5NWNrSzdUZHl2cnpyMWJESjNtdkdJcHNyLXlkY2g3MFNVMHZiUUZIQXR1bUtXRVY5WExYdW9tUXZKZHRuejNxZkVJSmc3Q0R6OGlhdEtfcW9HV3B6Q2RIeGpnRy1BSWQ3NTI4RTVCcW5HOHhQZlFPeFo5OXBvYnVIMmQyeGFmMm94RU4xSnVReU14SjN6LVVVSmNEWEtWTnljVDZWM3FTRQ?oc=5",
       "fonte": "Gazeta de Palmeira",
@@ -481,17 +470,6 @@
       ]
     },
     {
-      "titulo": "Caminhões batem na BR-153, deixam um ferido e causam interdição temporária na pista - Portal do Amaral",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2FFY1JfcWdlRElHcGJmUUJ3S3g4Ry1jRHFQbVYtQjhUV3k5NlRFTjZaUjhhTHVJelk0bkp0RDJaclQzVVhjUkN4a0dqekV2TndraDhRNEN0ZG5HZldlVklJcjV4S0k1VFUyaEtwbDhDQzhPZU9HS1lPdl9pcjhTdnlYYnA1UVBMeGZHS0oxZE9XSUlDQy1IdE1UV0F2Z1RQQkw1LUF4VTdVYlpWSjhNQUtrVQ?oc=5",
-      "fonte": "Portal do Amaral",
-      "publicado_em": "2026-12-21T11:01:54-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Gestante fica ferida após carro capotar na BR-381, em Oliveira - Últimas Notícias",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOallHWWE4VlN5WXJhOTh4QWdZUUhKUVJXYk1PTHRlbDF2U0lyRnhHSWQ0ZG4xa2RET3hTZFFJNU90WUQxckVpdno4NmxXYVpobGFXcGpRQmJWeUNPU3hlT2F4VkpJYnRULUFFcm1PSGs5NWR4cDE2cWVJNDhjV01CdmxzbHkxSmpSZ28yUW9HYkQ1c3kyMlhFd1hrcjFWU3RIbUxz?oc=5",
       "fonte": "Últimas Notícias",
@@ -511,6 +489,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente em Cascavel na BR-116 deixa duas pessoas mortas - G1",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcE1JeDYtejZReHNQR0tfM2NpaFFLNmdEQmFzeTlOS1ZDaVg0Mlc2R1hxOWlYeUJia3V3RmNnS203UUs3QUhqZGMzZzFwNnFveWd0XzhRT0lGU3FTZlVEOS1qdzFRbHpkekhHVmlvSFlxNWM5djFHYUdNbXBkOTU1b1dqd0U1WDhOakRuOVZRTllVZjV3YmFLa0t0UGZ2UkhTangtUDZNZzc4alZEWWVDaFJFT1JrMkNCY1c5WUJlUzFUaTRYWk1Z0gHWAUFVX3lxTE1sRHFibmxxUzZjYXAyckpOVGNJNXloMXF5SkdoUXFKMEtDcUdfeTVzTDVSRXpJR1RHLVZ4Rnpkd3NRT1NCSkdWNF9zOW9uQmNFZUFDcklwcTYzbDNXUnZYWEpnSnpzcTdhdWJ5Yk1iNWc4eEljakd3eUs4cTBBVTlWaXR1NWRLdWo4TjUtb0hld1VJbXVwQkhTRWRzTnhzUjFJb0w2eDExVXN2azJlcDZqUGdvNy1CM0szTk9mUFpZUURmSzdYVFM5Wnd5WEs4YS15ekF4dlE?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-21T10:00:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -579,6 +568,17 @@
       "eixos": [
         "BR-153",
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Família de Nova Serrana morre em acidente durante viagem de férias na BR-116 - Rádio Santa Cruz FM",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOER6Y2RGMUVDMjBRQ0R5eDMzTGVrOEU4dGlCdGNreXJDX2hVdldJTTQ4MXdnbmp0R19DQlFBWlVPQ2lGZlo3RWdHRHNfNXcyOTAtMWJOdTNnbXAzcGRBZmJreS1Qa1oxZlJVRldLQk82NjdTbHhOeHVKZHRBOFVWMkFRemluTkx1TWNDbWtxN19TTUZsUDZHSmFVSjdjWmJlSmk5Z1lmRlB5dnNDNW41WndtLV9DU1ZVTHVMMUdPQkxJM3ZrSUZsTUw0dUlmVEItQ1d6aQ?oc=5",
+      "fonte": "Rádio Santa Cruz FM",
+      "publicado_em": "2026-12-21T09:35:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -843,6 +843,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Batida frontal entre carros deixa três pessoas feridas na BR-277 - Portal Costa Oeste",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRjh0eGZDQm9OQ3BzR3VVODBfVXF6dVdudXVMNUVhWlJ3NTB0c0V0NEFHNDJYV1dabEpwbzB1amlQZjVKTTY0SFFNaHdLTnBMcVVYTXNmRFlEb2lwSGNpbjd5ZnhuV0REVmV0YW1fQTBBekdyZGxTUFpIcjZyTHF0bDhZamdrd3doMFFZSC1jQzllUGJPMzRaT1JtUGJwSmtXaFd6WXI0VHZ4QUVISDJfenhxZkhMNHR3M1ZvSHRhMFl6cnlWN2g3bmpabm9lSUlhNkJpUNIB2gFBVV95cUxOV0xRRmNLM3FDeHhjWG84eU95eDRMLW1ySlZ0cEpTenZveGJRSElhN3lGREZfNXYtN0lSbVg1NzZrRVpOdkNnTVI4VGN2UktwU0cxMl9VR1JGYVRqWW9OYzktUkdqcGlwN3RZTmo2YmVaYWJ1b0JXQWJOVlNBVER1ZmZrU0hfcjdjY0hrN19ralhqdVY0UjE2NzI3OUtfLWZ4R0UxR0l3V2pZV1ZTeUtKVDhzTmszRmZ4Q2FHXzNHOEJPdnZEVUUwT2JLbDhEdEd0dW1RUlJuVVBoZw?oc=5",
+      "fonte": "Portal Costa Oeste",
+      "publicado_em": "2026-12-20T18:29:56-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
