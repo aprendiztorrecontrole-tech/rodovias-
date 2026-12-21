@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T03:30:43.667811-03:00",
+  "atualizado_em": "2026-12-21T03:35:56.266375-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -35,6 +35,24 @@
       "prob_chuva": 87,
       "chuva_prevista_mm": 1.6,
       "vento_max": 9.8,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Paranaguá",
+      "uf": "PR",
+      "temp": 22.6,
+      "sensacao": 27.2,
+      "umidade": 99,
+      "chuva_mm": 0.0,
+      "vento_kmh": 4.2,
+      "codigo": 45,
+      "condicao": "Nevoeiro",
+      "icone": "🌫️",
+      "max": 29.4,
+      "min": 22.1,
+      "prob_chuva": 99,
+      "chuva_prevista_mm": 1.1,
+      "vento_max": 13.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
