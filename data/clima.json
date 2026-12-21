@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T08:38:13.492763-03:00",
+  "atualizado_em": "2026-12-21T08:42:53.695693-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -326,6 +326,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Guararema",
+      "uf": "SP",
+      "temp": 24.6,
+      "sensacao": 29.4,
+      "umidade": 84,
+      "chuva_mm": 0.0,
+      "vento_kmh": 3.3,
+      "codigo": 1,
+      "condicao": "Predominantemente limpo",
+      "icone": "🌤️",
+      "max": 31.8,
+      "min": 19.3,
+      "prob_chuva": 98,
+      "chuva_prevista_mm": 4.7,
+      "vento_max": 11.7,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Candiota",
       "uf": "RS",
       "temp": 27.6,
@@ -359,24 +377,6 @@
       "prob_chuva": 14,
       "chuva_prevista_mm": 0.0,
       "vento_max": 15.9,
-      "alerta": null
-    },
-    {
-      "cidade": "Itajaí",
-      "uf": "SC",
-      "temp": 26.7,
-      "sensacao": 30.8,
-      "umidade": 77,
-      "chuva_mm": 0.0,
-      "vento_kmh": 6.9,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 31.9,
-      "min": 22.3,
-      "prob_chuva": 48,
-      "chuva_prevista_mm": 0.5,
-      "vento_max": 15.1,
       "alerta": null
     },
     {

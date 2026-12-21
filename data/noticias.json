@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-21T08:37:35.154319-03:00",
+  "atualizado_em": "2026-12-21T08:42:17.776551-03:00",
   "estatisticas": {
     "critico": 31,
-    "alto": 24,
-    "medio": 2,
+    "alto": 25,
+    "medio": 1,
     "baixo": 15
   },
   "itens": [
+    {
+      "titulo": "Carro teria invadido pista contrária antes de acidente que deixou um morto e três feridos na BR-116 - GZH",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPWVM2SXRHX0lkT2tYRG5BMjVLOG1fSGFDY0pWZnpLWHNOZTF2T2dBb2QwbkR1bXF3RzE4ZVFMSWJCTC01OGpUVGpFV1FXNUVIdHVSNmFvVG5YTXRHY2pmdDhwUTY4Y2lfaWswLTViRnFKN0c5MGswZTU0RjZ0RUdmakxSNW9vTWs0eld4NjRQTXVXTk4tWmNaSnVsWWtKZk1BUHhkSjBzNkxabm1sTU5MR0ZGOERiaHFna1F2RjJxX1Ftb3AxTkJTYXBIbWRHT0NsVE95SE5pc0ZEU0lqQTIzR01BeDMxdFFuZWk0cDVuN2pzVS0yY1FKeWN4SjBvZVlkU0VEbzNwM0xJUnNTdEI4UFNKRmI5V21qaTZpbGVTMUJ3UQ?oc=5",
+      "fonte": "GZH",
+      "publicado_em": "2026-12-21T08:38:20-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Tombamento de ônibus na BR-153 deixa 12 feridos próximo a Nova Glória - Jornal Opção",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOTFXd3VXYnZZT1ZreGRmSk56QV9pbGt4c2N3RkswZ3RiRXlKYWZidFFDRGFHWFRBSC1pdnVCdHZFempPaEFMazE2YkFKWmtLakZNb0dkZ0J3Wnd6Vzh0NXg4S1hHVGtwaUdGMGhfZnI1WVcxQjRZUENZZENpZ2g4RU9vR2lFMWlqWW1Na0d3RlphWElRVkhERnB6SXFlWlNoQXVYYi1YX0FnQVRtVmhSemtCbVpXZkp0TmZfVXczNV9icE0?oc=5",
@@ -470,17 +481,6 @@
       ]
     },
     {
-      "titulo": "Caminhão tomba e provoca congestionamento na BR-116, em Jaguaribe - O Estado CE",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZDhtdU9yeUQ2elp1UWxSOWV5TjVZcmE3TDUtZi1oeUFBN0xBSXd1d18wRlJOMXBhVWJFaEdKaXJHQTEzaTNaWndQTGJqcEFOMkhkZDN5akdHUktRam5WY1owdHNGZmxvamhwa2twb1ZyWEFIaE9LZGJaUGhFb3Z0YVZQbW4xWU10X3hzaGxlMy1DeC16SGNtWGhDQ0s?oc=5",
-      "fonte": "O Estado CE",
-      "publicado_em": "2026-12-20T14:13:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Carro desgovernado bate em caminhão, cai sobre outro e mata motorista na BR-101; condutor e passageira ficam feridos - G1",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONGFFdnFSV1VOdnpQOFFrNURDYk5EYWNvZzZZajFXNVBkRndTcm9CcG12QVJqNV9TcjNoSFhjYnpXbkZvcjlPaGVpUUhRVnlaNXF1R1o5ZVZIZmVrV01IeHdfVDFab2VXeXZoYlRPTzhsWHdTdzBFS1R6eU5USlh5ZHBwLWJjUDZiVnFwendTMU9kRFZJX0hpQUZKRUlQSkMzZThNTVk1Zi1TRElTUDBLQ09NMi0tQ3FRRkJCMjNqSUFEVjDSAdIBQVVfeXFMTnk3UXFkeE42N0JxZEhoMkRVUzNoRnBnQzRBaTkzZkU1ZHgxVUVZdUVFUF9yeGVseHIyU2JoTkF4SFl5bGZSLUJ2Qk93Tl9VdllxekVDdUNQaTl0T1hpTEliMDNwajN3TWhROFVTcnVLZzBlODFZZjRPLWVaUGlCMzE4NHlQcUJoTVk3cUJncWg2R0Fmc2pYeFE4VWYxeE83U0hRWHhSWlBVOU1mOGlXdlhWU0UxWl96Yk1QaHAtTENKQlFvYnVkTWg2T1Fac1kySEt3?oc=5",
       "fonte": "G1",
@@ -756,6 +756,17 @@
       ]
     },
     {
+      "titulo": "Carreta de soja tomba em Mauá da Serra: motorista é levado a Apucarana e PRF trabalha no destombamento na BR-376 - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xSFlRZEdqQ0ZhNTNzVGtwTl9wV1ZxSzExRkE2VXBBd0hHRm1DZkZWdmY4WVlXZ2w0OFVjN2xxNW5oX3B3TjJOR3hMLXdGcXQxNUgySUdXR0Z5T0QyNk5objJvaE1QSjRCN3ZXYUFjU2ozSDFHZzhWSEdGcw?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-20T09:16:04-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Carreta com carga de soja tomba na BR-376 em Mauá da Serra - Cambira Notícias",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdzFhcU1LbUxmZUpDSXJrdEtKNV9VR2tOMHcwLU9lR3dSbktLSkN1cmZGR2NybGJ5SmJycTByU3JqTWY4bnRtWjFxUTZmWXlzemx1dWRJNmhRRjc0ZXM5bWlPYVNPV2xockxYS1BKNzFhbkRnelJNU21UODZVbGFvTlFBUGFyYXNUdmItMHU1bU9QYmUy?oc=5",
       "fonte": "Cambira Notícias",
@@ -786,17 +797,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Identificados pai, mãe e filhos que morreram em acidente na BR-376 - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaGJyT3dNUnA1WmZrbkJDY3k5MExwWTRtZ0xBOE5zWEd6N29mLWh3VzZ4UDNfUTV0bm1CaFNERmhfakNQQmlNc3BYcnpzNFlzYTZNSTdWakVxRThDOXRYOE5rV01zRENfUTZlYm5VNWNoU3h1UXVsRFVyYXQwZGtPMEZNdjZjc3NqenNIWVExT1JLRlZBME5sV2RpX1VYeENmbkZlYm9TeHhXRDM2?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-20T08:37:52-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
