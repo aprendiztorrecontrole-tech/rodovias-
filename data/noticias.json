@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-21T04:59:02.983125-03:00",
+  "atualizado_em": "2026-12-21T05:00:49.528425-03:00",
   "estatisticas": {
-    "critico": 30,
+    "critico": 29,
     "alto": 24,
     "medio": 1,
-    "baixo": 14
+    "baixo": 15
   },
   "itens": [
     {
@@ -27,17 +27,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Idosa morre em colisão entre carro e carreta na BR-153, em Conselheiro Mairinck - Portal Cantagalo",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSFFxNzZGdEc5d2EtR2cyS1FGMl9WOE0yMW41S2p6STJ1bEZGdkdxdmEwa1AyRlBfRkYyNE5YamVqZzNtTWVRNWN1VzBWcFRrVmRfN3ZIV1Z2UkdtMnZoMk5NcHBHbFRwOFJFelVDM2d0S3FPelNZdE9sWEwyWWRrWHROUjZjOWdpamxMek9hYkl3N0NzSWQzX2tTMFFXa2k4TUtBSHdtaTFqVjU5Vm9zNG9KcDR6SDNw?oc=5",
-      "fonte": "Portal Cantagalo",
-      "publicado_em": "2026-12-20T22:00:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -632,6 +621,17 @@
       "severidade": "baixo",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Carreta com soja tomba na BR-376 em Mauá da Serra; motorista é socorrido - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd3p5T1VkOHV3aDJwMlJYdUZkTjVpWlU1RDBuQWxmVlVFY0M3cE1iUVc4ZFJYclNlYUZEQlhJWmo0TUt5cHJPR1VUVllXVVBVZkxHckJvdXBKSTE2SFRTRDM5cFROU2R0MFFIVFlxM0VUc0x0QnNlbV80OVJ6RzFiaXpZTWloajZzaXdyckxRbzVKTHZWU0hkUWZMSlFoTy1OelFEM1BoQlFJcFRTQmM1RWdvb2dXcXkzR1NoYkg0czIzYThFNU9TZNIB0wFBVV95cUxORTQ1ZEJzTWxZMFo1Z0J0UThpV1M5S19ZbEdlMGRNTjVlUlVUbVpVdXBKWmFONWZhelY4blF5SmpTeGJ0WDVwU3ZNT05QZjN2RWlHeTNTR1ZFb2M3MGtsSHZra0lHRkJ0VVVObXExbTgzN3poR29wb1dOLWpWTWhfbUpuNng0X3ZreE54SE4tc3R6eWE0dkFfZkExUkVPMi1EbE9JLUNvVk5XWHRXSl9mdm5jSmtJZDVRN1p1aHh4WjRHNXVrb09qdXY2WnREYXlrMklZ?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-20T09:20:36-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
