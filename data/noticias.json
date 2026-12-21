@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-21T13:52:36.809713-03:00",
+  "atualizado_em": "2026-12-21T13:58:57.706594-03:00",
   "estatisticas": {
-    "critico": 33,
+    "critico": 36,
     "alto": 24,
     "medio": 6,
     "baixo": 25
@@ -9,7 +9,7 @@
   "itens": [
     {
       "titulo": "Batida frontal mata motorista na BR-277 em Guarapuava - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2RMcVVaUFIxSXMwUFQxcWsxOFJrN1QwT0c2TmZfcUhJZGtrSTFTbmNIS3lTU2dGaW9vZ19xUEs5SnpORDlEN2NLZ01NTmRjYmgxdVhLZ0V6Wm1QeGw4NEczRGRGWG1COEZmX2REdFdBUUdfXzV0RW14Y1NfV2dsMVh6NzLSAYoBQVVfeXFMT2cxX0tMTkNzc1cyYXhCcXdnYTBDclNVVG1vekpSeVRpVjZXeU9yNGdEM29SVVk3Y3ppU2NKcWNoWXA5cDlTSTVPQ2loUWFkMnVicTVkMHZtUjQ4RDJQVUU3UkVOWWlxWEV6aE9ZV0hWbDVJSzRvU0JxMXpKQVdCZDBDdU9sMUg1d2lB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2RMcVVaUFIxSXMwUFQxcWsxOFJrN1QwT0c2TmZfcUhJZGtrSTFTbmNIS3lTU2dGaW9vZ19xUEs5SnpORDlEN2NLZ01NTmRjYmgxdVhLZ0V6Wm1QeGw4NEczRGRGWG1COEZmX2REdFdBUUdfXzV0RW14Y1NfV2dsMVh6NzI?oc=5",
       "fonte": "Bem Paraná",
       "publicado_em": "2026-12-21T13:46:00-03:00",
       "resumo": "",
@@ -228,6 +228,17 @@
       ]
     },
     {
+      "titulo": "Condutor inabilitado sofre graves ferimentos após queda de moto e atropelamento na BR-376 - CGN",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaTdqRlQzRndTZ1c4WXA3WmxiMnVvd1p3N3Axa0VLaE5KTHVId2t4emNUVHpiNks1Qm5VM0hwWFJOUzNicGRJTEJkVk1zOEhDRTB0cTBtOHNPWWpVZTZGcTRCVjRDZHpZMzgxcTdoM3U3MktqRGxRQXI4X1lUYUtoVm8wOFQzTzRjcElSOS16UUJSZURHeFozTXlRc3dVYTRVV0NhLXUzZmV5LU54dFFETjFuNm1nSWdyS1pPamFlZDF4UQ?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-21T11:43:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Batida lateral na PR-151 em Palmeira deixa um ferido leve no sábado - Gazeta de Palmeira",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHU0RHJsNERVbXA5NWNrSzdUZHl2cnpyMWJESjNtdkdJcHNyLXlkY2g3MFNVMHZiUUZIQXR1bUtXRVY5WExYdW9tUXZKZHRuejNxZkVJSmc3Q0R6OGlhdEtfcW9HV3B6Q2RIeGpnRy1BSWQ3NTI4RTVCcW5HOHhQZlFPeFo5OXBvYnVIMmQyeGFmMm94RU4xSnVReU14SjN6LVVVSmNEWEtWTnljVDZWM3FTRQ?oc=5",
       "fonte": "Gazeta de Palmeira",
@@ -247,6 +258,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motorista morre em batida entre carro e caminhão na BR-277 - Tarobá",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXBuOEFxR3kzSVhMTXpjbG1MczFVei1KVGNfLXdhajJ5X1Y5UVB3TVV4d3RRT1ZHZ25lUVJIUkZyTV9lcm92OEhXR3FLbklaZHpwQlJzNnQwbGpNaTRRQlRFWlIxTGZxdk55d05TWGVrajdkTGp4elg2VllmUkJfQmVZOFlBMDl5R1F4Q05iNGFmTXZVajUwSmtDMmc?oc=5",
+      "fonte": "Tarobá",
+      "publicado_em": "2026-12-21T11:21:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -280,6 +302,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Caminhão-tanque capota na BR-476 e deixa família de quatro pessoas ferida - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPenlQU0FmZ2RLRkFfam9ESGNHdHU3OWJzcnFqbjc5S0EwYUlONXpRVWt0eXpGZ0ZueW12SlViYVpZN1ZCRHdJdm9RNVRIczMtQWdPc0ZmUVItQUJFUmZYSnFpTllVVm5jYlE3cmlwOHlMNDRfaHBma1pjenBMU3ZKbHR0clVmWE02aHozb3dlZW5ralNhTElMLVdjcVp5dWY5Zkh4Z3c1UEhCUQ?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-21T10:13:08-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-476"
       ]
     },
     {
@@ -692,6 +725,17 @@
       ]
     },
     {
+      "titulo": "Governo libera R$ 80 milhões para obras na BR-116, incluindo o trecho da morte; mais R$ 20 milhões são prometidos para 2027 - abc+",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWlNMaXAyU1Y1TWt5djBCRFJIMmZDOFA5aVFuZkR3cnBZeF9yRWhnbzZqTGtJYUxPUzIyMXozLUdYcnQwOHRyRHFqR2JzUm5mT0xtVk9hMHMyV3NiaXBUUXVsQVhpX2tDZW1uUlFqSkpOWGJsSHg2NjdCWU5aZDNfVHZiaXhBLW03UUpCMG5ncURZaXhvenljeng4TFJIZkxwbUdKMkdCdGFkMjJKWTZ1VUxlUFJONmdkYWI3RExSbl9mYnlWekVqcXFRZWpPZ1dadGtRQzNfNHIwMFhlWWNIWnhOSHBiQW5fWVMzdTJONkJaNmJ2NnVlb3MxYW1pZw?oc=5",
+      "fonte": "abc+",
+      "publicado_em": "2026-12-20T19:00:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Motociclista morre após colisão com carro na Rodovia dos Bandeirantes - RCA1",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnpoQzJWMHJPOHJnMFh2a0VOelFtMXZHZFFwSFJEdmRaZzFhTkoxOGR1bjBOc0VIRG8zNDAxV0p0Z1JZZ3VkN18yZS1fQXFXdkJORF9JQjMzVmE1N1pWMy1CbHdVNWZ4WDV1T0tMWHR1ZWlUb3ZCTXlCVnZ0SGZhQjJJLV8yX3ZGQUZrUnNOczZfVFU00gGUAUFVX3lxTE1OemhDMlYwck84cmcwWHZrRU56UW0xdkdkUXBIUkR2ZFpnMWFOSjE4ZHVuME5zRUhEbzM0MDFXSnRnUllndWQ3XzJlLV9BcVd2Qk5EX0lCMzNWYTU3WlYzLUJsd1U1ZnhYNXVPS0xYdHVlaVRvdkJNeUJWdnRIZmFCMkktXzJfdkZBRmtSc05zNl9UVTQ?oc=5",
       "fonte": "RCA1",
@@ -700,17 +744,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Batida frontal entre carros deixa três pessoas feridas na BR-277 - Portal Costa Oeste",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRjh0eGZDQm9OQ3BzR3VVODBfVXF6dVdudXVMNUVhWlJ3NTB0c0V0NEFHNDJYV1dabEpwbzB1amlQZjVKTTY0SFFNaHdLTnBMcVVYTXNmRFlEb2lwSGNpbjd5ZnhuV0REVmV0YW1fQTBBekdyZGxTUFpIcjZyTHF0bDhZamdrd3doMFFZSC1jQzllUGJPMzRaT1JtUGJwSmtXaFd6WXI0VHZ4QUVISDJfenhxZkhMNHR3M1ZvSHRhMFl6cnlWN2g3bmpabm9lSUlhNkJpUNIB2gFBVV95cUxOV0xRRmNLM3FDeHhjWG84eU95eDRMLW1ySlZ0cEpTenZveGJRSElhN3lGREZfNXYtN0lSbVg1NzZrRVpOdkNnTVI4VGN2UktwU0cxMl9VR1JGYVRqWW9OYzktUkdqcGlwN3RZTmo2YmVaYWJ1b0JXQWJOVlNBVER1ZmZrU0hfcjdjY0hrN19ralhqdVY0UjE2NzI3OUtfLWZ4R0UxR0l3V2pZV1ZTeUtKVDhzTmszRmZ4Q2FHXzNHOEJPdnZEVUUwT2JLbDhEdEd0dW1RUlJuVVBoZw?oc=5",
-      "fonte": "Portal Costa Oeste",
-      "publicado_em": "2026-12-20T18:29:56-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
