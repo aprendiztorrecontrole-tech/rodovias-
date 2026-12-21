@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T18:49:48.715994-03:00",
+  "atualizado_em": "2026-12-21T18:53:18.298587-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -272,24 +272,6 @@
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
-      "cidade": "Conchal",
-      "uf": "SP",
-      "temp": 26.4,
-      "sensacao": 32.0,
-      "umidade": 86,
-      "chuva_mm": 0.0,
-      "vento_kmh": 3.0,
-      "codigo": 1,
-      "condicao": "Predominantemente limpo",
-      "icone": "🌤️",
-      "max": 32.2,
-      "min": 20.9,
-      "prob_chuva": 71,
-      "chuva_prevista_mm": 2.5,
-      "vento_max": 10.5,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
-    },
-    {
       "cidade": "Cubatão",
       "uf": "SP",
       "temp": 27.0,
@@ -342,6 +324,24 @@
       "chuva_prevista_mm": 3.8,
       "vento_max": 13.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Candiota",
+      "uf": "RS",
+      "temp": 29.7,
+      "sensacao": 33.0,
+      "umidade": 61,
+      "chuva_mm": 0.0,
+      "vento_kmh": 7.8,
+      "codigo": 1,
+      "condicao": "Predominantemente limpo",
+      "icone": "🌤️",
+      "max": 33.7,
+      "min": 20.7,
+      "prob_chuva": 58,
+      "chuva_prevista_mm": 1.7,
+      "vento_max": 14.2,
+      "alerta": null
     },
     {
       "cidade": "Esteio",
