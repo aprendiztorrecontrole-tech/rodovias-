@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-21T16:52:24.757182-03:00",
+  "atualizado_em": "2026-12-21T16:57:22.542778-03:00",
   "estatisticas": {
-    "critico": 26,
-    "alto": 19,
+    "critico": 25,
+    "alto": 20,
     "medio": 9,
-    "baixo": 29
+    "baixo": 30
   },
   "itens": [
+    {
+      "titulo": "Motociclista cai e é atropelado por caminhão na BR-376, em Ponta Grossa - O Paraná",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMVljSDVPR251WE50TmlWVUdsaHFlXzVUb1hoaUlEdmFxMHJCQXBFR2dremRsS000dFp2eW5SUGowNjRYNUV1N0NEa3A4M2dlMVp4MGNJRTFUODB0cWlpOFFMYUNDOGp3dEF0QTNNTnYxbXM1MC1oLVJ0N2lLcW04WDliZ0JhZmVJX0RJX1lRQk5RR3M2cHdFazVwT2U4REFSbUJ1Q1pDZUFqVjdSWTJoTlplSXhNY2NRYnc?oc=5",
+      "fonte": "O Paraná",
+      "publicado_em": "2026-12-21T16:50:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Nova 381 realiza obras de manutenção em trechos da BR-381 até sábado - drd.com.br",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONUt6WWUycFFNOE4tQlZheFc2QWRFSkp1RGptMWY1RUlfWGs5UktOa3g1OU5VaEk2X19ScnluenJ5Mk15NnRWMFFScmQ5NC03bG5zTHRNYTBkMXltYVlBeWpCcHZ3em9zLVdRWktHUlo2eDlldkRrLUVJQTlDZGV2b08zWWpjeU85cE9LR1FxbmpjQQ?oc=5",
@@ -38,6 +49,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Doblò fica pendurado em guincho após acidente na Anhanguera - eLimeira",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmN6S2tsQTJBSGxlRWxKd0JFTEczZkdDMVhFR2hWUk85Y0FrcW5LOFJ4QWFlV29ZVUNEQ282ako5eWV5bzBacnk2WVo2TkdlRG9seHg0TEt5SVloT2xRMlA4V1dxX3M2MkY5TzJSSTRmc0M2S2RpSlMtMG9MZVVhMF8zOUVROXFFbXI2aUFTUHBpdWVPZ1Awcnc2ZjZ2dlBJdzFZ?oc=5",
+      "fonte": "eLimeira",
+      "publicado_em": "2026-12-21T16:32:39-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -295,7 +317,7 @@
     },
     {
       "titulo": "Batida frontal mata motorista na BR-277 em Guarapuava - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2RMcVVaUFIxSXMwUFQxcWsxOFJrN1QwT0c2TmZfcUhJZGtrSTFTbmNIS3lTU2dGaW9vZ19xUEs5SnpORDlEN2NLZ01NTmRjYmgxdVhLZ0V6Wm1QeGw4NEczRGRGWG1COEZmX2REdFdBUUdfXzV0RW14Y1NfV2dsMVh6NzI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2RMcVVaUFIxSXMwUFQxcWsxOFJrN1QwT0c2TmZfcUhJZGtrSTFTbmNIS3lTU2dGaW9vZ19xUEs5SnpORDlEN2NLZ01NTmRjYmgxdVhLZ0V6Wm1QeGw4NEczRGRGWG1COEZmX2REdFdBUUdfXzV0RW14Y1NfV2dsMVh6NzLSAYoBQVVfeXFMT2cxX0tMTkNzc1cyYXhCcXdnYTBDclNVVG1vekpSeVRpVjZXeU9yNGdEM29SVVk3Y3ppU2NKcWNoWXA5cDlTSTVPQ2loUWFkMnVicTVkMHZtUjQ4RDJQVUU3UkVOWWlxWEV6aE9ZV0hWbDVJSzRvU0JxMXpKQVdCZDBDdU9sMUg1d2lB?oc=5",
       "fonte": "Bem Paraná",
       "publicado_em": "2026-12-21T13:46:00-03:00",
       "resumo": "",
@@ -371,17 +393,6 @@
       ]
     },
     {
-      "titulo": "Motociclista fica gravemente ferido após cair na BR-376 e ser atropelado por caminhão - SOT",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZGtQYlY0XzI3b1pyemxYcW9qUzk0Qm9QaUlRWUNCZDRTaTd4aHZVTnJEbW9sV0JWQW9uQUMyTnlWNE9EX1RrcHNTSktMWVpVUE5lU2dJM2lHN0dTQWF6WURzMFJ4RHdDczVTTk1IRUxCaHF2RDNzcU9HRVAweUVOVU9TNEhBYTUyOXVMRHhDVE9iV0xwN3hwM0lZdTlPcU1NU0p1N3VtVlNqOVNqcC1ybTVLcTBLZGx1QkE?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-21T12:36:21-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "BR-101 teve 17 km de congestionamento em Itajaí após batida entre dois carros; veja os trechos - TopElegance",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDV3aS1FYkdzXzdYbG8yUGFrYUJUQ3VmMjlfTV9PeElSbW5iZjkxVmE5U09nMmRSOXJ4NGx3bExqZXNLUUpWejRqSFJZYlllc0Y5bHUtQXVGcW5lSmxfZjVIeXdpUTIxRjBSN3Jsa3VSdXYzeFdTdFhHTU12eDNqX0FKSUZsLS15UHp3Wi1XR2hyUHhkS3dGTzJISlR2a3BUWExJSzN0SER2M3FjUjV4aWFlSk9ESHdwVUltUkR1M2lOeWU0b3B6cEYzZmM?oc=5",
       "fonte": "TopElegance",
@@ -426,17 +437,6 @@
       ]
     },
     {
-      "titulo": "Motorista de 51 anos morre em colisão frontal com caminhão de botijões de gás na BR-277, em Guarapuava - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDF5VmhYcFNaZzRreWhMb0Y1dHplekZFU2poVlZKMUw2S2M3Wkk5MV8tZ2N2bVdqbVZpbHFURVEzaEJtXzliN0djbS1CVXp2cWgzSG44WGx6U3FTS1Z4dzNpbnQ5TTdtNTFiY3h6aGR1XzBBS2hLQ20yQ3hyc2czWWpES0o?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-21T12:15:17-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Bebê de sete meses é ejetado de caminhão após capotamento na BR-476 - Massa.com.br",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwb3VMY08wY0VjMjRBUXhFZzVYcjNyN0NQT0JUbVdYX1N6djN4dHJOSlR0MU1LR3JHNlQwOHc1Tkt1UV9xYWlPb0o0alVWNE5kZ0h4SVF0MlJvSkdhdFc2bEUtU2s2ZURNcmdCUk9BN0w?oc=5",
       "fonte": "Massa.com.br",
@@ -445,6 +445,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Caminhão pega fogo na BR-101, em Joinville, e causa filas nos dois sentidos - TopElegance",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbDNLbGtFUjRRRTR3N2FkVVFRT3k2WVh1NmxPVWM3LUhSYnNvd2xIR2c4b1AxMkJHblFOdHo4YlI0MnFQaTh6eW9ULXhSVU1rYnAzSjFxUC13Sk8xaFh6NXdPam5jUWJWeElmbENaQzlpeERDUFVXRlRrQkR4Q01EWGxLam5Od0hkQVBOZnV3by10MDl6Njk4Q3dSOGN1TE9IcWFjZ2tOUlY0cDBjSXV1MG1wRQ?oc=5",
+      "fonte": "TopElegance",
+      "publicado_em": "2026-12-21T11:58:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
@@ -737,7 +748,7 @@
     },
     {
       "titulo": "Homem de 51 anos morre em acidente entre carro e caminhão na BR-277, em Guarapuava - Catve",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUmtfWXdWMnFIUlRGZkJjX0s1bmJ6Mkg4T1c0alV4SkpwTDdzb0ZaLWhpR1NBMzQxZTRrX2tBQXlvX00yM3FjdklHak90VWdTQXVscmdfVGdzV1p2U25zUFN4RmppV0x5X3J6UEZRd0d3bEEwQ0JHU19acVlEYmItWXAtWWlUaE5sMHU1V09PYWVCUW9aU1dwMUk5c0RqSi03MGRFX2s4YjFjZHNDX0lnTUlaVVpMLWs?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90QmIwWkRpN185VjRvZExDUG1WMWp1amQ1SmdrS2doczdLNDZZMG15YU01TmV3Qm1WaHlPSHhQNWhNTXc0WGg2R1F1dw?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-21T08:37:48-03:00",
       "resumo": "",
