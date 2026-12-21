@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-21T07:56:56.309276-03:00",
+  "atualizado_em": "2026-12-21T08:23:27.691177-03:00",
   "estatisticas": {
-    "critico": 32,
+    "critico": 31,
     "alto": 24,
-    "medio": 1,
-    "baixo": 17
+    "medio": 2,
+    "baixo": 16
   },
   "itens": [
+    {
+      "titulo": "Família fica ferida em acidente entre carro e caminhão tanque na BR-476 - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNkJpYWRvSXpMM1g2ZFJlZTJWS1J3aTBMRExnR3VIbXBlWTVPTGViU3JuUzhIQ3Jnd2hBbXpJZXlDbmxTU1JiYllUejFLRXJXTlA4cDVkWlNUY1k4M1FtcnIxY1BaUHhKT1I4MGFCNEl2dGlqLW4xeVRISnRXcXdzMnhUd0pkaF94T3ItQ2lqeUZDM1VaQXNoZzd0OE1hSDdteUdqSWZn?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2026-12-21T07:34:45-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-476"
+      ]
+    },
     {
       "titulo": "Ossada humana é encontrada às margens da BR-277 em Laranjeiras do Sul - Portal Cantagalo",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNVUtakNhTzBoZGIxclZFYXZvWm1DLWV0RU8wRmoxTk41WHZOdk1ad2oxc2R4OUxtcWozSVJLdktDVHc4NEp2Q3NoelRFTWNOVUR0SmVkdWRnZGIweldkM0Etc0hheEEyZ2tIeXhqY0lKa2ZCYzBEUUg4eldoS0w0V040empJLTJkOF9kSUVDUHRuTVF5amFTYXVUeThOY0dHT2NnT29HZ05xUVZL?oc=5",
@@ -16,17 +27,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Família fica ferida em acidente entre carro e caminhão tanque na BR-476 - Band News FM Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNkJpYWRvSXpMM1g2ZFJlZTJWS1J3aTBMRExnR3VIbXBlWTVPTGViU3JuUzhIQ3Jnd2hBbXpJZXlDbmxTU1JiYllUejFLRXJXTlA4cDVkWlNUY1k4M1FtcnIxY1BaUHhKT1I4MGFCNEl2dGlqLW4xeVRISnRXcXdzMnhUd0pkaF94T3ItQ2lqeUZDM1VaQXNoZzd0OE1hSDdteUdqSWZn?oc=5",
-      "fonte": "Band News FM Curitiba",
-      "publicado_em": "2026-12-21T07:25:11-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-476"
       ]
     },
     {
@@ -52,6 +52,17 @@
       ]
     },
     {
+      "titulo": "Carro capota, derruba poste e deixa mãe e filhos feridos na BR-369 - Tarobá",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVGVWWTl5Xy12U0o1dHJBS3RTUm9tVEJrcGVRV1p3TVlncXMyOW9mYzdfMWYtcWNOM2paZ0VsRWh0b01NMm5LY0dKaDZyQTJZLWRjRDVtWTVDWlc4QzJ5Ui1mZUYtUldveVpLek9FN3NUc0JYX0JFYnBuZG1MZzVxbTMtZ1VKcWRDd24xZVctMXhfWU5GR0Zvcmp5Rk9aSHcza0V6T2dB?oc=5",
+      "fonte": "Tarobá",
+      "publicado_em": "2026-12-21T06:56:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaldubXhBMHh3SzJweXFSOFhDc3JDTEVYZV83MGc0ZzFhb1J0M2xPNVNsQlJLdkh1dmFhRjlnTHZYS01FYUJCcXNpU184VURTY21WZTcyOE1sc28tVG0xYlllcFhrUVpfRnVER2hBX0dIbjVWT2JFWHNFMUkxdkcxZWxHRFBWUzhCN3IxcllHWGcyaVd3ZXRsZGFjaEUwVXJOVTFHWENESmVVbS1pTF8zZFRrX0FBTFAxaHQ0Yncwdjc?oc=5",
       "fonte": "O Diário de Teresópolis",
@@ -60,6 +71,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Idosa morre em acidente durante ultrapassagem na BR-153 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTJrSzgyaVFWbVBVa0lsTUhYZFN2eVRBcUhHUW9ESGFKbHBSTEhPMlFRMzZxMWxtMTVSZUF2NWdsbTJhcU9oVVB0WWJ6c3VJQVcxR2tjZTBGbndHZXpOd0hSbzZPQ2RneHhXSWRoc09za3VKREZaQ05yMDg1VC1lbEF1dE4wVHBEU0EwQzU2U2Zfd1du?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-21T04:45:33-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -159,17 +181,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Batida frontal entre carros deixa três pessoas feridas na BR-277 - Portal Costa Oeste",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRjh0eGZDQm9OQ3BzR3VVODBfVXF6dVdudXVMNUVhWlJ3NTB0c0V0NEFHNDJYV1dabEpwbzB1amlQZjVKTTY0SFFNaHdLTnBMcVVYTXNmRFlEb2lwSGNpbjd5ZnhuV0REVmV0YW1fQTBBekdyZGxTUFpIcjZyTHF0bDhZamdrd3doMFFZSC1jQzllUGJPMzRaT1JtUGJwSmtXaFd6WXI0VHZ4QUVISDJfenhxZkhMNHR3M1ZvSHRhMFl6cnlWN2g3bmpabm9lSUlhNkJpUNIB2gFBVV95cUxOV0xRRmNLM3FDeHhjWG84eU95eDRMLW1ySlZ0cEpTenZveGJRSElhN3lGREZfNXYtN0lSbVg1NzZrRVpOdkNnTVI4VGN2UktwU0cxMl9VR1JGYVRqWW9OYzktUkdqcGlwN3RZTmo2YmVaYWJ1b0JXQWJOVlNBVER1ZmZrU0hfcjdjY0hrN19ralhqdVY0UjE2NzI3OUtfLWZ4R0UxR0l3V2pZV1ZTeUtKVDhzTmszRmZ4Q2FHXzNHOEJPdnZEVUUwT2JLbDhEdEd0dW1RUlJuVVBoZw?oc=5",
-      "fonte": "Portal Costa Oeste",
-      "publicado_em": "2026-12-20T18:29:56-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -448,6 +459,17 @@
       ]
     },
     {
+      "titulo": "Caminhão tomba e provoca congestionamento na BR-116, em Jaguaribe - O Estado CE",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZDhtdU9yeUQ2elp1UWxSOWV5TjVZcmE3TDUtZi1oeUFBN0xBSXd1d18wRlJOMXBhVWJFaEdKaXJHQTEzaTNaWndQTGJqcEFOMkhkZDN5akdHUktRam5WY1owdHNGZmxvamhwa2twb1ZyWEFIaE9LZGJaUGhFb3Z0YVZQbW4xWU10X3hzaGxlMy1DeC16SGNtWGhDQ0s?oc=5",
+      "fonte": "O Estado CE",
+      "publicado_em": "2026-12-20T14:13:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Carro desgovernado bate em caminhão, cai sobre outro e mata motorista na BR-101; condutor e passageira ficam feridos - G1",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONGFFdnFSV1VOdnpQOFFrNURDYk5EYWNvZzZZajFXNVBkRndTcm9CcG12QVJqNV9TcjNoSFhjYnpXbkZvcjlPaGVpUUhRVnlaNXF1R1o5ZVZIZmVrV01IeHdfVDFab2VXeXZoYlRPTzhsWHdTdzBFS1R6eU5USlh5ZHBwLWJjUDZiVnFwendTMU9kRFZJX0hpQUZKRUlQSkMzZThNTVk1Zi1TRElTUDBLQ09NMi0tQ3FRRkJCMjNqSUFEVjDSAdIBQVVfeXFMTnk3UXFkeE42N0JxZEhoMkRVUzNoRnBnQzRBaTkzZkU1ZHgxVUVZdUVFUF9yeGVseHIyU2JoTkF4SFl5bGZSLUJ2Qk93Tl9VdllxekVDdUNQaTl0T1hpTEliMDNwajN3TWhROFVTcnVLZzBlODFZZjRPLWVaUGlCMzE4NHlQcUJoTVk3cUJncWg2R0Fmc2pYeFE4VWYxeE83U0hRWHhSWlBVOU1mOGlXdlhWU0UxWl96Yk1QaHAtTENKQlFvYnVkTWg2T1Fac1kySEt3?oc=5",
       "fonte": "G1",
@@ -522,17 +544,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Família busca arrecadar R$ 25 mil para traslado de vítimas da BR-376 - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb08zVThra1A2QlR4WUM0bjladURTNVdkS05KanBWRElZSnd3WWZOdkRYdmlDdlg0ZXVENGRwT3RBZW5TWDF6cWRPc1I4X2xPdTZILUdPXzlwLVVob05FOXN6QUNfTFpCYll4XzhKMmMzN0RTQnV2Q1g5Y3ItWEZYcDRSUkcxRUJtWkx4ZG5yc0pMdE53THQ3MjFmb1ZzeVVSTVlEQVJsMXVvZ1V5Qjl1azZBcFlHZDVQU1FB0gHGAUFVX3lxTFBrM29WWmpYNVVOcXJwSm1ocWU5RE1rRWc5dndGMm5QQU85WHBFWFBLc1JuUzhldFg1QV9VM21WSGlLZGFHczdGSGtmejJqaGd1ZDJoQ3hWdlEwSzgzaU0wMlI0UzVEaGZmRW5USjdDR1ZsdW1BRVg1WnRrb0RDcm5EbmhXOFYyMnBxOEl3M1pYVHpaRVUxWW5qWHRLQVJqRzByZC1scm1fN0ZsNFlHOVItdU93RERzZi1wLVlJb25GdEtnUVdnZw?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-20T12:04:34-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -757,7 +768,7 @@
     },
     {
       "titulo": "Carga excedente provoca bloqueios temporários na BR-116 no Paraná - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tekt3V1dCZFJlYy1fZHRZUHNiSE0yY2ktall2d1NtMExrVDJnQzg4Y3RnMkt1cUNCaGNYTS1YakdscEZqVzRkd2FiOA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdk04ZDF2TmVKeFhQOXNrOU1VQ1BPZzJMWktfMm9mU3JiOWlwTUxzOVRBQURFUXdxbDFORVlGV25KbFQxVHd2dzNJWUpsbG50UHZvMEFqNW1aTFFxWXhaaVJJcndiNWQ1NW01LUY4M0ZYd1VoYklsV293VEhjZVlTQkk1U0FyeDNLUlZndlhTWDd2WkFnbFpzNGJEbkFKekxJckE?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-20T09:14:08-03:00",
       "resumo": "",
@@ -797,28 +808,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Homem de 63 anos morre atropelado na BR-277, em Campo Largo - Folha de Campo Largo",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaF90RGlUZXdJTy1uSVhfUjN1VHNOQlBWRFI5dlIwVldXbU50M252QzI2QlRnVm02ZUhTeV9sUkxSTGVReHpRRGlka1FHSlgtZkdiTGpNSl9WZ0ZEV3U1c3E0OGR2WUlLWk0yMWxtbDB2TF95bmZWSzZWQ25lb0oxRzh6TFFYMF85ZWpzZHVEelItaE5zc28ybUN2cVZOX001aXFsZXM5TjBwYTJxVUE?oc=5",
-      "fonte": "Folha de Campo Largo",
-      "publicado_em": "2026-12-20T08:09:20-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Homem morre e três pessoas ficam gravemente feridas em acidente entre carro, carreta e moto na BR 116 - A Hora do Sul",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNelU0Nm9ua0RKdVlJcVBJQ1QwTkVkWDJ5aERSSmtRN0tnODhCeS1SNTlEanhmT2o4MHRXZXdEM3JsbjA3bVFabVdZaG14ZklidDdkS2tTanM2UUROVWkxLUNSUjhSNWxTSENXUXZuRVVIOWRRRUV2Z1NHT2ZTa2YyR05yLTdhd3ZRYm9oRmlwLWlaSUx2ejFSOE9HMjFTYnBJNV95cHJzVzhVTnJYZFJoM3o4SWE4YmhCTHFiLWpUM3Q1OGlQeUJxOGliSkMyeURjT2lqdi0wT1N6SG9jeHVtcFp3?oc=5",
-      "fonte": "A Hora do Sul",
-      "publicado_em": "2026-12-20T08:00:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
