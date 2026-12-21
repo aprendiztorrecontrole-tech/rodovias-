@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-21T20:05:31.834916-03:00",
+  "atualizado_em": "2026-12-21T20:17:03.277684-03:00",
   "estatisticas": {
-    "critico": 26,
+    "critico": 25,
     "alto": 14,
     "medio": 13,
     "baixo": 31
@@ -52,17 +52,6 @@
       ]
     },
     {
-      "titulo": "Motociclista morre em colisão com carro na BR 101 em Sooretama - A Gazeta",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
-      "fonte": "A Gazeta",
-      "publicado_em": "2026-12-21T19:03:26-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
       "titulo": "BR-116 terá obras entre São Leopoldo e Novo Hamburgo durante a semana do Natal - Berlinda News",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmhHTjhNV3FURXAwTFFCVkpkLUtpNjBHUDFxUzJQaDJ1Wkppbjg0SHVNTklJeTh1VDJaMlBPOVcyY3VEN3ZQTlg1dWdVRkp2dEFIZFE1dVI4TElDeGUwRmZzTnNhX1hvWVptNTE5dnJlVEVIaHgwdjVNb1lHei1TalFpNmdDaTNsbDFyQ2UtWFpXQ0lXck43amw1MjI5MHRRckZlWFBiQ0dYSmZZ?oc=5",
       "fonte": "Berlinda News",
@@ -102,6 +91,17 @@
       "publicado_em": "2026-12-21T18:00:58-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Concessionária divulga horários de maior movimento na BR-277 durante os feriados - Diário dos Campos",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHlLWndNTjNoWDluc3pEVGhWd2FrUXlFeHFDSE9IQktHWml0X3dhYWJTd3hZbjhzbmpoWURpNnZKQzV5UEVLZVh6YV9tbnVfTkVRS0FSZlg2aG9QUk9ZWUNFWUFESF91TGcwSld6bC05YnlZaVBhU29iX3RBZzRhbWptbGxZSHYtS2pqNjFlS3dqWWpLakdMbEpmaVJSTTZHWmVmVUdHdlB5S3VrSm9n0gG0AUFVX3lxTE9yVEVYaG5sODdjakNaMnNxWm5MQXZFRmJwVWlYckJ6TVVuYzc1ZDdaOEtGZUdIWlhyM3dEa19yS0NCVU9yYXp5MW1kaEV4bUNkM3VrSFZjTnd5c3pncmR0UjFKS2dsY0JjY3Z4SmRaN1ZHR25YcFZJdFdHNnpJdzZMemx3UzR0WHkzMUtneGtrdVB0QjJwOEZZMkhkX2MwZk5ZNEhWSGtsVVRnTDdPbFZWbEhrUA?oc=5",
+      "fonte": "Diário dos Campos",
+      "publicado_em": "2026-12-21T17:42:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-277"
       ]
@@ -298,17 +298,6 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUndaT2huS0VTRUdmb3l6QnR2LXBWMndteDIyZ0I1QjRMUTR1OEstVDdsUVFnRWM3cGt3c05TR3B6ZUJlZmJEcWRFVEV0bXVuVk04TUJHSVc3Yl9kTzU3MDE2SkNpSGtjbEVIMVk1d3RNOTZfQXNXblA0S3A0OXhRVmplTGZNd1p1aF9nazZIWmhNV1U4WGo1Zk9EN0NxYXBBdHVDdlJkVEZDRVpGMWV6cnU5dHJYdTRjVVQzRy1WNA?oc=5",
       "fonte": "XV Curitiba",
       "publicado_em": "2026-12-21T14:46:44-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "BR-277 vai receber 730 mil veículos trafegando entre Curitiba e o Litoral no fim de ano - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOVppdFFIOWNFeHB4R2VpRTJtTkd5TDY3TXlqb2V2NENLLTlWc2pBNEhld01qWXdyX2RCTEwyOU5NVXBuZmNrX3NWQTBuQm5XcC1lWTlYNmlYTXQySlNocmhySGpxQ0NtQmxrUXNMNGY0THZOaGE5UWdSalFxcW1ScmVfdjBFWXhRbENyZGQ2UDdJRThRM2QyY2VUXzlXb0l2ZVJzc25YOU1UVUdMd0ZodWFiaTlaM0paVHhlRXFWYWJEamFjanUzOTdxbGdtQdIB0wFBVV95cUxQWnpnXzVBOGZaVmVUTUNEVDNXbkw1b056OHU4TTdHdUdubEtRdURPOENqQkcwMG8tWF9sN2hTODBPUktqQWJhTG5IUUQ2TjFxa205OTBYdHZfYmxuRkxVakYydmhiOEhnTFhSUzVsYURVeXJMRXZycGQtOExhU2FfVXh3dzhCV2dxRVI4WWtLNkhGeVJDMnlwRmpnY3VQcUZUTTN4QUhlZkNCVmdDNnZRVWFYbmh0VEhhbEhxTUhGbzJpRVFQNW4tQk9uVWgtZlhvVjBj?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-21T14:45:00-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
