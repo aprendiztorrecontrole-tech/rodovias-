@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-21T04:56:19.372973-03:00",
+  "atualizado_em": "2026-12-21T04:59:02.983125-03:00",
   "estatisticas": {
-    "critico": 35,
-    "alto": 22,
-    "medio": 0,
-    "baixo": 15
+    "critico": 30,
+    "alto": 24,
+    "medio": 1,
+    "baixo": 14
   },
   "itens": [
+    {
+      "titulo": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas na segunda-feira - O Diário de Teresópolis",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaldubXhBMHh3SzJweXFSOFhDc3JDTEVYZV83MGc0ZzFhb1J0M2xPNVNsQlJLdkh1dmFhRjlnTHZYS01FYUJCcXNpU184VURTY21WZTcyOE1sc28tVG0xYlllcFhrUVpfRnVER2hBX0dIbjVWT2JFWHNFMUkxdkcxZWxHRFBWUzhCN3IxcllHWGcyaVd3ZXRsZGFjaEUwVXJOVTFHWENESmVVbS1pTF8zZFRrX0FBTFAxaHQ0Yncwdjc?oc=5",
+      "fonte": "O Diário de Teresópolis",
+      "publicado_em": "2026-12-21T03:35:50-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Motociclista sofre ferimentos graves em acidente com caminhão na BR-277, em Paranaguá - Agora Litoral",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT1QyUUVlaTJ3eWhpWkwxc19FOWkwY1VOWThtVUxRb1lKYmFuR0wycHY3LVRzSEFSaTFYQ1lnaWpFd3JTR29oazNJQUJta3VCMVpldVVvZjBzR2NGUjlrVDVPR1RnTXpibU52dm8wYWNpbW40RVEyZHpKVUxpZGtNTnpDWl9Fa21nVU94Z2l0SjFQRTVuVkJQY0xBQ1dLa1ZGNzltS2FRa0pPcDZ6WW81OFlmNWhpZFRhZU01MlIyNVJ3dw?oc=5",
@@ -82,28 +93,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Batida frontal entre carros deixa três pessoas feridas na BR-277 - Portal Costa Oeste",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRjh0eGZDQm9OQ3BzR3VVODBfVXF6dVdudXVMNUVhWlJ3NTB0c0V0NEFHNDJYV1dabEpwbzB1amlQZjVKTTY0SFFNaHdLTnBMcVVYTXNmRFlEb2lwSGNpbjd5ZnhuV0REVmV0YW1fQTBBekdyZGxTUFpIcjZyTHF0bDhZamdrd3doMFFZSC1jQzllUGJPMzRaT1JtUGJwSmtXaFd6WXI0VHZ4QUVISDJfenhxZkhMNHR3M1ZvSHRhMFl6cnlWN2g3bmpabm9lSUlhNkJpUNIB2gFBVV95cUxOV0xRRmNLM3FDeHhjWG84eU95eDRMLW1ySlZ0cEpTenZveGJRSElhN3lGREZfNXYtN0lSbVg1NzZrRVpOdkNnTVI4VGN2UktwU0cxMl9VR1JGYVRqWW9OYzktUkdqcGlwN3RZTmo2YmVaYWJ1b0JXQWJOVlNBVER1ZmZrU0hfcjdjY0hrN19ralhqdVY0UjE2NzI3OUtfLWZ4R0UxR0l3V2pZV1ZTeUtKVDhzTmszRmZ4Q2FHXzNHOEJPdnZEVUUwT2JLbDhEdEd0dW1RUlJuVVBoZw?oc=5",
-      "fonte": "Portal Costa Oeste",
-      "publicado_em": "2026-12-20T18:29:56-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-116 deixa um morto e três feridos graves em Capão do Leão - Agora RS",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaEF0d3ZUWXZGMDJDNzRjRmM0ZWZSaXloYzBhQ0dPaHB4aDFVb21JNWpEWjVRTE5aUjVkS0xyckRaNFlKWWgzYUVTclh1dTh6SHQtNXEtQ3B5c0FsVlJEbjJmZW9hQXR0V1dJdjZDQmNhUFczT2pLMFBQMC1LaHhxaXlrbHNhWDV5akJLM2gtWQ?oc=5",
-      "fonte": "Agora RS",
-      "publicado_em": "2026-12-20T17:53:22-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -360,17 +349,6 @@
       ]
     },
     {
-      "titulo": "Família arrecada R$ 28 mil para traslado de mortos em acidente na BR-376 - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbUllTXpFR0JTN19DOFQ2dlVUMWVNb012SXI0TUM0Vi1jcjhaelNhX3FmMEw5eFlOQkRLSmFCSGw2TE1WRXVjTTJIWEFKMm9UZHBSMkZzZVRGdUF3VGhxZnpIYXVHakpkTnNwZWR0WFJyV1N1WTBPbndjMTdSWkxfckVvYjFkQ05ESlFEUnEzY2pBYW5Ea1BpeUhBZll0OXpnckVGeWh0Q2RJekN2NlpMOXZ6bS1aMjAwd2w0T0U3Q2XSAcsBQVVfeXFMUGkzSG42Qm5JenFSUHNycjV5anNRaEZwcFBHak9GOUlaOW0xSmdZVkJIYTBjaW5nOE5WcTZTQ1JsUWdaMXpHOEpJaTZ1QVJTVy11V0VPVGpCRlhSZWt5QW1wblZ6MkZpcGNfVjE3NWtXam5ubnpnOEdOYlU4VUJKQXRRY0VMY2EwZV9vMDMyVV83amlKcXdwc19GVy1qaUxWeWxCUDAxUkZ2d1I3ZG1tdTNqTmNOMHJOZDA2ZURmMktJWEIyVElGYTJFMWc?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-20T14:25:50-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Colisão entre dois caminhões deixa motorista ferido na BR-153, próximo a Talismã - Jornal Opção | Tocantins",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUnExVWtqN0ZmaUFnV3ZNSUhEejEwVzg2OWJLUGFKMW1OR0J3OFRHX3ZMOVlYNnRBQnB2cGpBNjdZU1JiQmg2NWxtM1lQamZQam9qNURDYXprN3dPSWFnZEVKVTFaQnM1Q0xRemxLQ3FTZ1BoMDhBb2NKMkhQTTBWRmhuX1Ixd2ZUNnNWeUh3R1ZrcTA2dzlxNGxDYUVKWXB5cUp1MDdfRzV3VmF5UGc1QWF3S1lfUDNEVTdqV1F6aVhuNl84ajhwUzhsYlpwdw?oc=5",
       "fonte": "Jornal Opção | Tocantins",
@@ -437,6 +415,28 @@
       ]
     },
     {
+      "titulo": "Tombamento de caminhão causa bloqueio na BR-116, em Jaguaribe - O POVO",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVVVLUkR4ZHZTT3BuWWhJazg4akgydXlENFZBZFBlbkFVVzhpNjhnMWU0YzRCTHNOcXRBRy1kWWE2NXY5ZlRNdzhmLTE4NkVMbnhKelV4UklaMXNxMERMUlBNd1N3dl9zUFBvRUlabGl1dGVRTWplWURtS05qc29QN2NmZXA1dTRqZF9mYkpaU3lzSWRCUXpmbVBsMDlDVS1ab2RPdU0yNjZ5SmVRWm5DWHNOVEc2OUJINGhuNWdGcVVWbzJn?oc=5",
+      "fonte": "O POVO",
+      "publicado_em": "2026-12-20T13:20:14-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Obras na BR-116: Pintura na pista gera alerta de retenção no Vale do Sinos; veja onde tem serviços nas rodovias do RS - abc+",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTTFUdjU3djY5czFjdXQzblJSaG5DWmtxVDRQN0ZxSU8tYVBQMGd4VFliUGN0RkZ6ZEZXT0ZyaHdpMGhueVFMNXRFZWJNWGluaEs2YTNKU0FqS0JpaXlsZ1V2V3dJWlotSTNtRXNBVXJHNURDT1NPcHhpSVY5b2toelM4bHRZaldBLVpoY0ZMSFR5RkFQaTBCdzJsUDQ2R3JuQnhjamFXR3VuT1FaeUJ2M2E2YVZFRmN3M25zY3hmbUNZVmdtUEd0bmVFZjNNVzVQTEhfMDFNUzhrYUpXSWVrZmJSWG0?oc=5",
+      "fonte": "abc+",
+      "publicado_em": "2026-12-20T13:04:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Acidente entre carro e carreta deixa um morto na BR-381, em São Gonçalo do Rio Abaixo - Por Dentro de Minas",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUjFZcm5teXVVcjlGX1RXYVh3UHQxNlJJWDNxNUJGSk9vMG9pcExwVVRQLU1MM2NVZEdrd0daUW4wekxtdmVJNm1OMGRsbmZ2b2ZFWklaV2x6RWw4dWJoVGk3WXl1VC1pY2d6aTByeTNscFdQZVNmUVRSWGJFNV8wc01lSTg4X3VqR0loN2Fncm9ZMTdJeHpia2tucnE4OENkcm02T0QtWUVxTEExV3hBN3hnam9DcGdkTzhLLU5TMTlTcm1DaU91SUNvb0RQZGY5bmNFNThqbkY?oc=5",
       "fonte": "Por Dentro de Minas",
@@ -456,17 +456,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "PRF atende grave acidente de trânsito com 04 óbitos na BR-376, em Ortigueira - Jornal Repórter do Vale",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUx6M2FrVUJTa2FBZkZNM2dOLVNfVVZPQjR3czgwYm1LRkhZN3dtX3ZkMmt1VlEwTFFsZmRfM3BMZVZBMlROUXlSUDI2bUZjX3lWRjVyNnVIaHYwdFB4MFBTNlFZLTdaSEEzNjBWdjdsNU9NS1R6OGZYZ2xIcTkwOHFocE1ITGFrNDJ0ekRqaklCdV9iTnBwcEdvOXY0YmtGOGZlbHlrRWhraS1ZREE?oc=5",
-      "fonte": "Jornal Repórter do Vale",
-      "publicado_em": "2026-12-20T12:18:08-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -635,17 +624,6 @@
       ]
     },
     {
-      "titulo": "Acidente envolvendo carro, carreta e motocicleta deixa um morto e três feridos na BR-116, em Capão do Leão - Jornal Tradição Regional",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZWhqZDV6LWZpeDdkT3pPWVU0SFZfYnlZeHVlRWJFOWRfdlhmV28wd2N5a2RwZG1jWHI0Rmg3M1dFZGtRQXNRTkh2WEgzZktpd3JXaEdnRWtEcXJxd0IwUTdLVHFDQTBJWk50eEFoTzItNTNfSUdUUzIyU0poWk53NWMySkdDdFlJa0NkZDBMQXBma1UzaVBaTUtZMTllM3lldXBBMzR6MDJLa0lBMlZHOFh3bU96ei1ROWJ5OGd6b0VzLWdlbkpSTENyY2dUYy1QckduRWt3NGFpUzlpUThoaFRseDFrQUhDb29GTDlZVlNsT3M?oc=5",
-      "fonte": "Jornal Tradição Regional",
-      "publicado_em": "2026-12-20T09:34:20-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Cinco pessoas ficam feridas após Chevette bater na traseira de caminhão na PR-151 - Catve",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KWk5ibWRvclNVMktNblFxNEdja2YzWnE4dGluVGVHaXpkVi1Ja0RjdjM3d2xHclR5c2VNZ2xiRmo2aHNfN2RKcVkxOA?oc=5",
       "fonte": "Catve",
@@ -764,17 +742,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Quatro pessoas da mesma família morrem em colisão na BR-116 entre Jampruca e Campanário - Diário Tribuna",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vNy1HUjZqcGJXTlM3cEJmWmw4Mk5iODJrT0Zoa3lyLXEwQlB2c3dwdFdmOExIMEdTdDN5Q3FEZU5oZ1Y2SDdna0FpQVJZZw?oc=5",
-      "fonte": "Diário Tribuna",
-      "publicado_em": "2026-12-20T07:22:30-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
