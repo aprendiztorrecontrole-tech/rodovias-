@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T21:01:12.980011-03:00",
+  "atualizado_em": "2026-12-20T21:06:41.963191-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -36,6 +36,24 @@
       "chuva_prevista_mm": 5.1,
       "vento_max": 12.7,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
+      "cidade": "Paranaguá",
+      "uf": "PR",
+      "temp": 24.5,
+      "sensacao": 29.6,
+      "umidade": 92,
+      "chuva_mm": 0.03,
+      "vento_kmh": 3.0,
+      "codigo": 51,
+      "condicao": "Chuvisco fraco",
+      "icone": "🌦️",
+      "max": 30.0,
+      "min": 23.1,
+      "prob_chuva": 94,
+      "chuva_prevista_mm": 0.3,
+      "vento_max": 17.0,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Balsa Nova",
@@ -359,24 +377,6 @@
       "prob_chuva": 98,
       "chuva_prevista_mm": 4.3,
       "vento_max": 12.0,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Itajaí",
-      "uf": "SC",
-      "temp": 23.4,
-      "sensacao": 27.4,
-      "umidade": 92,
-      "chuva_mm": 0.05,
-      "vento_kmh": 6.4,
-      "codigo": 51,
-      "condicao": "Chuvisco fraco",
-      "icone": "🌦️",
-      "max": 29.7,
-      "min": 21.4,
-      "prob_chuva": 88,
-      "chuva_prevista_mm": 2.0,
-      "vento_max": 19.4,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
