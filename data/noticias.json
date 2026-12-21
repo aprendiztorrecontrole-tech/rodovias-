@@ -1,12 +1,56 @@
 {
-  "atualizado_em": "2026-12-21T16:34:37.437372-03:00",
+  "atualizado_em": "2026-12-21T16:52:24.757182-03:00",
   "estatisticas": {
-    "critico": 24,
+    "critico": 26,
     "alto": 19,
-    "medio": 8,
-    "baixo": 28
+    "medio": 9,
+    "baixo": 29
   },
   "itens": [
+    {
+      "titulo": "Nova 381 realiza obras de manutenção em trechos da BR-381 até sábado - drd.com.br",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONUt6WWUycFFNOE4tQlZheFc2QWRFSkp1RGptMWY1RUlfWGs5UktOa3g1OU5VaEk2X19ScnluenJ5Mk15NnRWMFFScmQ5NC03bG5zTHRNYTBkMXltYVlBeWpCcHZ3em9zLVdRWktHUlo2eDlldkRrLUVJQTlDZGV2b08zWWpjeU85cE9LR1FxbmpjQQ?oc=5",
+      "fonte": "drd.com.br",
+      "publicado_em": "2026-12-21T16:49:34-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Veículo é destruído por incêndio na BR-381 - PORTAL CAMPO BELO",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWhQdjh4Q2UydHdSRWc2Smp1TkdsdGJEZXJsc3NKN2NsTFFSNDduQXdBUVBvbzRVdnFwaXFIZFVxXzR4TV9Idi0zcDUxeEMwZl9Cc1dDOFNBNmZXTmh1bVM1RGFLbVpFZFF4MDJjUG9WbHA2bkZSUDV0c3ZhcjF5RE1yczlDWEZNM2pGeFNn?oc=5",
+      "fonte": "PORTAL CAMPO BELO",
+      "publicado_em": "2026-12-21T16:45:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Ônibus com mais de 50 pessoas tomba na BR-153 - O Popular",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTlBcTM0b2d3aXZGVjdlYU80cnZCM09kQkEzOF9MalFTSHp5Y3plOHpzM1E4MG5wQ01GNlJWWVFxOG9VanNKdmk2UHJSRGtuZHdKSzZXQkN5THRwVkI3WlRRUTJsbjlLUFQzU09scUxtOGtRd2dHQmhmdk9pSGh3blB3ZkpJRjVyOXBuZUljcGg?oc=5",
+      "fonte": "O Popular",
+      "publicado_em": "2026-12-21T16:33:55-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Mais de 3 milhões de veículos devem passar pela Fernão Dias nas festas de fim de ano - Portal da Cidade - Pouso Alegre / MG",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSGFtVV91dnA0QUJvNFh1TThhYXlBUWNwOXB5elJFU2x3enBtNTNfUGdfa2NnV0I4bEtPbWRfOWZwMEs4LXlKb2xaRTZONjh2WktIVS1tXzFkLVptc3hqUXd6X04yaHNCMTRzTl9fSjZTNzlJNHQxSG5FN3BrQVdMTXJwc3RFVExYWVRQV29zVFZGRml0U1o5c213WndVdUMwclZWU2o5T1M5TlpjZTFlZUhweHpGWjB2YjRGN0xSM3VkOHNTdVlQSVRVQV90RFpwNklEOE0wMGVMUDIt?oc=5",
+      "fonte": "Portal da Cidade - Pouso Alegre / MG",
+      "publicado_em": "2026-12-21T16:25:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Motociclista bate na lateral de caminhão de coleta de lixo e morre na BR-153 - G1",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbklxYUhQcXFGckpKMnFGb2tjcWtMZzFtTklaekdnVWJ2T0Q4cGF1bzhwaThFb3dKVlFsTFpIUWV4MWMzdlFxbW93b2dHZ3NJQlFnbmlYdC0tWmx2UkFLVDU5eVpjR1Q4RkMtdFFjeU1MWjcxQkFxZ1JCSS11Zm4xVk9PMlVWOGJTQlRfNDNzcEczV2o4aUpyMWNtbmx4RXU4SjVpRUthYkhpb1Q4VzZhdV9IQmg1OHJEcTh0YXhSdVdwbU5xdGhHT2VLay1kWF9u0gHfAUFVX3lxTFB4SS1WR2JsLUlDOTkwNXdmUG5GYzdObVZQcS03TTFyemw2clktR2RhUGRPMlB1RDhMWWMxalNiNHhsbmx2UlFNT0Q5LUZ1MEY4VlJxZmp3RDdOcUNmU0ROVmZvSFBwSGszRmhvbjc4Y0VJVmxVRlR4aEREYnFyTmwtVHQ0NWpZVkFnMlUxTXRrczRQX3U2bG5lZTBFeVNLMUl6QnR4NjljUzlheDZSVUp6dTkwbmotMC1jZmRxMEhjNjVNUzJIbFg5cDNsNUw5VzVHQlBnUUZlM3d0NGxmMFU?oc=5",
@@ -195,6 +239,17 @@
       ]
     },
     {
+      "titulo": "Carro capota e derruba poste na BR-369 entre Londrina e Ibiporã; mãe e filhos ficam feridos - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUHozZ2c0a2xCYkI1WXplYXNoZXRSMmRkRm9UZWpKeHU2UllKaW9wN3hieXVMN2VHSjJma282UTNaUXJ6QzdvYi1HWTRKQWdjdVB2MG1FaHN5cDJScWlHSXZ6azd6aDJYT3NLbWR6eEtnTzduRzdSanpmeTR2Nl9KdXZ1Rkw5VDhpdlR1aUMxd2VlVFhHdzFUVm9HNkRLU1dDcXVERkZWY1U4cmtWMmdNQlhlczFZN0pJ?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-21T14:23:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "PRF prevê interdição total da BR-277 em Palmeira nesta terça-feira - aRede - aRede",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbjIxVUVvdU5rUUU1UVB5SXI1eEUzbElsOEJUSlVNbk9tZWJDYkVhbV9ZZnpUdk5OSlFDbjRmMFlRSmRKT3JjcTQwb2h0RU1VSVY5ZnlDT0NHVGFoMTZTMUlsZjR3QmpXQzN1VlUwZXRtVUhpd3FNcGctZ1JvUHYybGlWZTc4N1VTZ0VjdjNxbGZnZ09Cd1o3cDVyX0xtcGh5Z3I5MVVpMFpwUdIBsgFBVV95cUxNZlE4QzYyTnlUVW5WYWQzQWZyQWFGZ2JsSkVqMThhdDFRbkIyZDMwRDEyU3EwZU9EcWF1RWtQN3lhS2V6REdwaFo5eFVSV1Y5aVdVV2FJeGRqejBXLXh1Vnlfc1Z4Q2Z5NVlTNkJNcVNuNGtzMUVzQ3hNUTUwZE1ZbWVaRHU5WGk5UDdHRVZXTlJ0cDZqa3A2dUM1a0g5MGxCSzRuZjFuRWlpaVdRRjRlM2F3?oc=5",
       "fonte": "aRede",
@@ -247,6 +302,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Ônibus tomba com mais de 50 passageiros após motorista passar mal, na BR-153 - G1",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGY0dU84Zmx2YWJaMGJ6Y3lYTFVJd2RYZUFXQ09QQmcwdFBMS0duR09pakFlMDc1alBXMm1mT2o1ZEZhR3l0RHNnNlRQNjRxUV9SaVpBTU5oWGxHN1NiRjdWYjhlT2hIMy1NOU95WS1UVE94RlAwTEo0WXpLQ0Npc2lpdE1vWVo4MVZyQ2R3UklDdm1oLUl4UHNMU29QWkhWNjZiRHJ1RWZmSmwzd3BxZEtTZ9IBwgFBVV95cUxOXzdzTmcxdVEzTGUtcTd2T1prNDRlb2VDdFVlNE9KbHZ4VTduUC1VMXV6WmVMeTVoSlh1aUtfbHpjcnpkV01Kd2lSczl0R2IzWDBHajhWVHdsbFpZblRkVDMxYVFuT3dvandCT2FUcUdHY2lqeXBVRC1lQk0wNUlNamNGTXg1MVFZQ24za2FmYnppUktzRjdOQnFxelJDbG9HLTdGbWlsRjdHR2xMUnl3ZTZpYWJRMUNHRkMyeXZnNzlkQQ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-21T13:43:53-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -360,6 +426,17 @@
       ]
     },
     {
+      "titulo": "Motorista de 51 anos morre em colisão frontal com caminhão de botijões de gás na BR-277, em Guarapuava - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDF5VmhYcFNaZzRreWhMb0Y1dHplekZFU2poVlZKMUw2S2M3Wkk5MV8tZ2N2bVdqbVZpbHFURVEzaEJtXzliN0djbS1CVXp2cWgzSG44WGx6U3FTS1Z4dzNpbnQ5TTdtNTFiY3h6aGR1XzBBS2hLQ20yQ3hyc2czWWpES0o?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-21T12:15:17-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Bebê de sete meses é ejetado de caminhão após capotamento na BR-476 - Massa.com.br",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwb3VMY08wY0VjMjRBUXhFZzVYcjNyN0NQT0JUbVdYX1N6djN4dHJOSlR0MU1LR3JHNlQwOHc1Tkt1UV9xYWlPb0o0alVWNE5kZ0h4SVF0MlJvSkdhdFc2bEUtU2s2ZURNcmdCUk9BN0w?oc=5",
       "fonte": "Massa.com.br",
@@ -368,17 +445,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Caminhão pega fogo na BR-101, em Joinville, e causa filas nos dois sentidos - TopElegance",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbDNLbGtFUjRRRTR3N2FkVVFRT3k2WVh1NmxPVWM3LUhSYnNvd2xIR2c4b1AxMkJHblFOdHo4YlI0MnFQaTh6eW9ULXhSVU1rYnAzSjFxUC13Sk8xaFh6NXdPam5jUWJWeElmbENaQzlpeERDUFVXRlRrQkR4Q01EWGxLam5Od0hkQVBOZnV3by10MDl6Njk4Q3dSOGN1TE9IcWFjZ2tOUlY0cDBjSXV1MG1wRQ?oc=5",
-      "fonte": "TopElegance",
-      "publicado_em": "2026-12-21T11:58:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -489,17 +555,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Gestante fica ferida após carro capotar na BR-381, em Oliveira - Últimas Notícias",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOallHWWE4VlN5WXJhOTh4QWdZUUhKUVJXYk1PTHRlbDF2U0lyRnhHSWQ0ZG4xa2RET3hTZFFJNU90WUQxckVpdno4NmxXYVpobGFXcGpRQmJWeUNPU3hlT2F4VkpJYnRULUFFcm1PSGs5NWR4cDE2cWVJNDhjV01CdmxzbHkxSmpSZ28yUW9HYkQ1c3kyMlhFd1hrcjFWU3RIbUxz?oc=5",
-      "fonte": "Últimas Notícias",
-      "publicado_em": "2026-12-21T10:59:47-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -832,17 +887,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Batida frontal entre carros deixa três pessoas feridas na BR-277 - Portal Costa Oeste",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRjh0eGZDQm9OQ3BzR3VVODBfVXF6dVdudXVMNUVhWlJ3NTB0c0V0NEFHNDJYV1dabEpwbzB1amlQZjVKTTY0SFFNaHdLTnBMcVVYTXNmRFlEb2lwSGNpbjd5ZnhuV0REVmV0YW1fQTBBekdyZGxTUFpIcjZyTHF0bDhZamdrd3doMFFZSC1jQzllUGJPMzRaT1JtUGJwSmtXaFd6WXI0VHZ4QUVISDJfenhxZkhMNHR3M1ZvSHRhMFl6cnlWN2g3bmpabm9lSUlhNkJpUNIB2gFBVV95cUxOV0xRRmNLM3FDeHhjWG84eU95eDRMLW1ySlZ0cEpTenZveGJRSElhN3lGREZfNXYtN0lSbVg1NzZrRVpOdkNnTVI4VGN2UktwU0cxMl9VR1JGYVRqWW9OYzktUkdqcGlwN3RZTmo2YmVaYWJ1b0JXQWJOVlNBVER1ZmZrU0hfcjdjY0hrN19ralhqdVY0UjE2NzI3OUtfLWZ4R0UxR0l3V2pZV1ZTeUtKVDhzTmszRmZ4Q2FHXzNHOEJPdnZEVUUwT2JLbDhEdEd0dW1RUlJuVVBoZw?oc=5",
-      "fonte": "Portal Costa Oeste",
-      "publicado_em": "2026-12-20T18:29:56-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
