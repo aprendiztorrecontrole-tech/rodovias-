@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-21T19:30:22.571681-03:00",
+  "atualizado_em": "2026-12-21T19:31:40.282124-03:00",
   "estatisticas": {
-    "critico": 24,
+    "critico": 23,
     "alto": 14,
     "medio": 12,
-    "baixo": 30
+    "baixo": 28
   },
   "itens": [
     {
@@ -96,6 +96,17 @@
       ]
     },
     {
+      "titulo": "BR-376 tem faixa liberada após avanço das obras de viaduto em Ponta Grossa - Diário dos Campos",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQVE5YUlSM045Smdjc3NaU25za29wOVVHXzl1ZzdFR05kcWpTcmViTzNfZFlDMVdBY2tJeFJrQ3ZOVGt6clhCVWotRVpaTWotM2NwMjYxUHZOekwtMDNudDhGLWpFYkhUQnRHWnNkcDM4QnJjWmlkTDNxQlNOVFdLcUJHOXR1eXN1a3NrNnFzUEV3eENKMnRWNU5fUjBUM1NkSEVIZUQ0Smg4WU1lQlJz0gG0AUFVX3lxTE9QcnJPd184TlFpcGhzbXpKU0ctNy1YY2Z0c1hLYlZyN3BLdTIxLVNBdHp2V19fU2VzcFVNaWdjb0t1c2djb0o4VUNWeWFZa1VnM1V5Q1piUjJrb3ZmMHJiVVNYVVY3MU1JMm0zZnEwM1E2VXZnRUFPalFsTDkwemRaUHJXWkZSWmpQT0VBMHE0blUxdEdMVUR6blQzVVlYOWZiaW1mSWNNNzhuQUZCTUJjbndGVA?oc=5",
+      "fonte": "Diário dos Campos",
+      "publicado_em": "2026-12-21T17:13:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Colisão entre caminhão, caminhonete e SUV provoca congestionamento na Anhanguera,Sumaré - Portal da Cidade - Sumaré / SP",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUFlLVnVxZ0xYYUotbXdmblRySm9URlEzZ0xxaEFUWHl3NDlhYUxXblZzU0I4bnVUN2pUelJqcmZzTzVzWEdST0JOT1o2emdRNFVvQ2h6WFVfVVJmQTRyU1RQNmxBNWtPVG5fcVliTWFGNUVpa0RPOWhUQVNGQ0R6eU15cXdUWnhtaHlfczRqTVVoYXRwM0pMR0Z4ZUdraDYzaVNTV1l2MHQzeEtpWHBDeHVpdG1VTUFMWml0N1ZIM2EtemdhSmUyM0VSV3FBSHhaYjlhdkJLWUhFQQ?oc=5",
       "fonte": "Portal da Cidade - Sumaré / SP",
@@ -170,17 +181,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "BR-376 tem faixas liberadas após obras de novo viaduto em Ponta Grossa - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOHhKci1ibVRBQnNOaGJ2Wl9uR1RYY0Z6Mkg0eGRPa1dya3NEV1lxYTdyYVVHQWQtb1VCbTQ3aVpic1pXeDNmb0FLUFNkb2txNEU4OVdFQzNnSk5vblZCeWpVNmVIUUREOVAxbnBsWlFXRXJxdXZZdWxQSEo0eHAtQzV4WnhrRE54aC1icWJtVVhSYjAtT2c?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-21T15:44:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -338,32 +338,10 @@
       ]
     },
     {
-      "titulo": "BR-376 tem faixas liberadas após avanço de obra de R$ 160 milhões em Ponta Grossa - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa1lZQk1ZVEtETXZ0UHZjczNndU5JVU5DekxVZ2dqZ0JLQVFkQlBENTJfUUdUa1pRLTF6TjREX294Z0NRY0dQTmxzQkRHOVg0M0R3V0xrcHFHX2gxWllKZEdSRWZkNTB0UUdWU2FBQXBYeFFraVZHekx2RTJaQ0FEOFFJdnhsUHk1WXgxdWNmdUhZdU5xQVZzOWVQcXk4eElQcmRSY3JhNFpZUHd0ZGxuSVVtV29YOG9lM3U00gHDAUFVX3lxTFBySmZNTmVBWnJxUXh4WjREbkZWQ1Y2UnFuaGg0YUItWkl3cnJkTVZtQm9GLU90RDYzbEJ4YTZwcUdDd3pWSC05cEFOaWZibm4ySDhtSnFBYVFEN19pU1Zqc0ZVc1NQZ3dmTElmd0lfZjJSWG1XTndfODBjN0p6ZDVDeFM3cnJvSnFoLXNxWk40eVBTNm1UWDhGYVkxYWtvVnlfTHJFeDRUaXJmdGlKNEVnaWdlWUhFVUhRNERnd3FMVkV3QQ?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-21T14:06:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Motorista morre depois de bater de frente com caminhão em acidente na BR-277 - Banda B",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRFJJTFVsbWdiMmxqWGtXdzloNjloVmZBdVBaUXNVZHo4STBPS0VIbjRjOXpSbFBOd2FET1kwZ2g0am5XLXJ1X3B3NkI4Vkx6dy1mQVRXZFc4TXNvNmpjdjRUaFdQX3VMS09ibl9HLTNRWEc3LUNlbkpJTDlraEYwcXg2UVBwdGQ2NVk3U2pIemhnaU5KSWpuVndkUTfSAaIBQVVfeXFMT3A3elhTb1ZjNXFmU3plTFE5Uk1uTHAzV0RKWjBVbXVrY2o5X3Mtb2ZkVmVPV1RJNC1MbVlnc0lITjltTllFUFNJNGxaaXFiOUQ3b2dUbDNOMFV3aWNSRXJkUFk2RVhMa2dWbU9lZnMwbGhLRE16dmZ3SmtTUHkydjlEdlhrR2lydlpEcGlad3JVODBBRk5tczh1WWhmMThXUG9B?oc=5",
       "fonte": "Banda B",
       "publicado_em": "2026-12-21T14:04:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal entre automóvel e caminhão deixa um morto na BR-277, em Guarapuava - Correio do Cidadão",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVRHVHNSTU85YTMwamRWa09FVm5OdlFHbVdyRXZXZG1Ma1NWYk0wZklmQUVUMUJrZnpyNEFZUEtybEFnLUJ3eHBqeEhDbG5WWFJLWjB6SWZTbWtxaHMycVIxNERIM2xxUm9fdk5XZlBaaUtOVUljVkYwWmU1RmpZdGZqSzg5Q1VhRGY5cUhROGtrYUNCOE9QdFhXQmxta19BTGNsQ053QXItakFkOFZuemxua1FMLTZlUGs4cG91c1U1ZmVaMl8zOVJB?oc=5",
-      "fonte": "Correio do Cidadão",
-      "publicado_em": "2026-12-21T13:46:53-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -555,17 +533,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Motociclista fica gravemente ferido após cair e ser atropelado por caminhão na BR-376 em PG - Diário dos Campos",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONFE4bThIb2QxaEV1eWtOVHIxV2Vxb1E5Tl9MLWI0LUJUYmJXNzB5Rk5TT0YtaFdyLTR4ZXZkNWdZalhRc2RNMG56NEIyQk1lNkFJa1VlTGpJUWFxSWlFTzhyQ2lXNXNITHFMa0plS09QVV94WGpMVTJmdmdOQldncm1ZSEZ1YkVMVS1YWFFxWFpGaDhCZWV6OXlUNE92V3pDT3FDdWs4SzQ0VS1MaXRYMG9ScUR0Y1FKYUpJWU50Qy1EWnh0eWfSAcsBQVVfeXFMTWdUeExidGVjWVQ1bVpQcjNyMmVERzZubzhrb1dIbTUyM09DWTFLMVIyTVZManFWM3BCcXdvV2VYV1Rtb1FYTnpyTEVaa0M1NVl1Z2RPYkZOMElTOGlhQWplUFJjTTl1WjFCNEsxZzJOanpJR0ZPMVZxWGNhMXdRRWhnZXhlS2JIX1l3RFg3ODB0b09jb05UM2ZMeEQ5OHpYYm1EWm1IZGNqU1dxbzU1TUJFSlI3YnpPR0dvUE1WMENhRDd0QVM5TFV1X2s?oc=5",
-      "fonte": "Diário dos Campos",
-      "publicado_em": "2026-12-21T11:49:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
