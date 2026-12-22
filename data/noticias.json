@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-22T14:09:52.261799-03:00",
+  "atualizado_em": "2026-12-22T14:28:04.961817-03:00",
   "estatisticas": {
     "critico": 21,
     "alto": 21,
-    "medio": 9,
-    "baixo": 25
+    "medio": 10,
+    "baixo": 24
   },
   "itens": [
+    {
+      "titulo": "Funcionário de marca paranaense de sorvetes morre em acidente na BR-277 - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EVE9fUE91TFQzQUtyVUZCUEVXaVg5V2I2djI1U19nUW5mTmxwRUV6dFpzSDh4MTloam1UdHVKel9RdlF5WkZvdFJCQTBoWFllRjctRzhQSEd5Si1UMlNBaUplUlpaRnpyeFZSY0o0Sm9KZDdaSU50ZC14OFBRdGvSAYQBQVVfeXFMUHBka1g5dF9NaXFsVk5ZUm1VcDlwbkU2eW4xNFVpU200ejNBQU9vNzdyODE3S2sya3NGXzBQUHBxNmpUVmN5SERvcTliVlBrQkVXVEQ2SFo0NUUxd0ZkZ25JUmx6TEl2Yi1HR3B4NHhscTRvVzdaYzJNd2Rqa2xkWHliMkxH?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado_em": "2026-12-22T14:14:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "​Carro capota e cai em ribanceira com quatro pessoas na BR-369 no Norte Pioneiro - Portal da Cidade - Jacarezinho / PR",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOU1RlX2o1MTBtWXJwMVpyRW5IMnh0bHZxdkxaaDVPaUxXcXpkZURPcFRlX1lpTzlpYzdWYVZXOUo0WGZBNFBtQmg4c1pTUU52cUhzaHdRWVJ6dVZDd3NHU2k5NGNwV0VuODZPR1RUUm05cHotT2ZKaWNnQ19XUnhWUUlLMU95a0NIMkI0eEt6N0pEcnlZVkhSRGFkZDNkano4Q0lJSlpqb1Y4aUxCOG5EUWJLRXcxOXRRN3JoaUQ5bWFwLWVzcHhlNmJKOGhZTW40b09WRnNPUk8?oc=5",
@@ -27,17 +38,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carreta e barranco deixa dois mortos e um ferido grave na BR-101, na Bahia - G1",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTk5TldJSmlyRGlGRkFzbmpOYzdSZVd1UVRoNDlUYjU3N18zWEN5TGFSTXByaEVpMGxjVXZnanBocWFXNEMtdzFKc2hjdFV2OWVvNlhMYWVEUlJZa3BLOWFzdm5ReUI0WFd2bFY5RExiTTBRcFZsWXo1XzNiQUVodFdHOVFlSzJXcU5SUlg3OG9BVEZnN3ZQT1plTdIBqgFBVV95cUxOZG9ka05YZFVoSHMweHJ1TkN0aVl0Q0thNHZWSlQ5UFBkSDNvM3ZRMzhrNUhOaEFjSEpJWkxmeWFyQ3Z5ZzBLUUJCck5fajFPemZtSEdrcmg4dTlnM1A0V25kRHV5TFl6dWNTRi1wVkkyVmJGQkliZ2RYRGMwdnY4VkFiNTM3R01jUkRSV2pubzRuREE2V21OT0REUzNISHpURHcyeTc2cy0zZw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-22T12:32:51-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -150,6 +150,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Incêndio destrói caminhão de sorvetes na BR-381 em Itaguara, Bombeiros de Itaúna atuaram no local - Jornal S'passo",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMWE1S3lDSjgxRkswUWhMRGV4RE1wMUZpaG1xNkdVNll2a1V2OVl1am9ST2ktazEzaWRSdklIdDF4MmFZU19CQW9QbHI1M2d6a1MzVzhfXzNhNGpSU2NkTS1iVDFzYzBSWUF4eF9iVjhQeDZuRkJLMzZqYm5wa1pZSUd1Y1NUVW5SMU9NTjFSWEtMNl9YUld3emhoWFNSTzN1VjFKOGI4bV9GQ1MtVGZYR1Q1Z2VRMHJBS0w0enMzNl9MQUU?oc=5",
+      "fonte": "Jornal S'passo",
+      "publicado_em": "2026-12-22T10:10:43-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -275,6 +286,17 @@
       "eixos": [
         "BR-153",
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Via Dutra limita obras até janeiro; veja trechos afetados - Portal iG",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbDZTTFhNQ0VOOWszLXMtaXZqWkthVGJrd0dnNDlPQlFtVDRRbkhLWUhRcVNHRXg1MW5LUlprd2N1eVd0d2VTNVI4ekE2aUVLdG5qMmYyaDg1LVNTMmVENjloUG5NYmFUcDhVdW55MklfVkZrVThYSm5xVmUtRWtRcFZ4cXk0TzhydWNLaDJGbno4eWN0X3ZlRk5UOXowWk9YMFZKTGpQVdIBrAFBVV95cUxPNV9yNHM1TWh2RnpxZE05TW02Z21kcmpCZnNNN2o4RW8tVG1IZUFhWTFrejRlRGJUTk10ekNwa2ZPcEZOa1pCRUt3bVFRVzFjQ1IwYVNneDFFdGROcFpUUEZtZWgxMjVhcFcwYndMTFlYTkdqLUVqX0hUdk10d0JfZEZwTW5sUWg2YjctWUtvOUZYeXBBUl8xa05KQWVjTTVIcnhNSFYtdHNlX213?oc=5",
+      "fonte": "Portal iG",
+      "publicado_em": "2026-12-22T08:56:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -454,17 +476,6 @@
       ]
     },
     {
-      "titulo": "Motociclista morre em colisão na BR-116, em Inhapim - Diário de Caratinga",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHlEelpWOG8wamtiY292clh4NFRzaXZJT1MzY2QtbjlPRUhHaHEzM01xUzlnTFNXRjRyTnlVUTVqa1ZvRlFncDhHdkk0LVpwNzVOVXhnMFZJSHh6WlBER3NjVFp4eVZaMFhJZXZ5aVdUS2hPZHU0YmNna2pwMUlqRkR2ck5RbVl6cjVYV0doNWNoZy1hbENfMU5B?oc=5",
-      "fonte": "Diário de Caratinga",
-      "publicado_em": "2026-12-22T00:16:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Caminhão-tanque sai da pista e capota com família na BR-476 - Portal Cantagalo",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVWNtUkZzWU13Skk3M2wzaWpzcGZfb0FyN2YxVVdzZmpncTlVVW5nclNTT2Q2TjZSWDF3elVoS1B6aFh4QkdsQmRFYUFCWFNmempfbmh4WlRqTk1XT1FIbTdtMTJ6RXRYTlJkaGplczFud2pBclBpRjgwWVQ1SGthYkZTTW1BVDlOX2d3M0dGX0FYUEFnUVVuRzJFZXVpN1k?oc=5",
       "fonte": "Portal Cantagalo",
@@ -550,6 +561,28 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "BR-116 terá obras entre São Leopoldo e Novo Hamburgo durante a semana do Natal - Berlinda News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmhHTjhNV3FURXAwTFFCVkpkLUtpNjBHUDFxUzJQaDJ1Wkppbjg0SHVNTklJeTh1VDJaMlBPOVcyY3VEN3ZQTlg1dWdVRkp2dEFIZFE1dVI4TElDeGUwRmZzTnNhX1hvWVptNTE5dnJlVEVIaHgwdjVNb1lHei1TalFpNmdDaTNsbDFyQ2UtWFpXQ0lXck43amw1MjI5MHRRckZlWFBiQ0dYSmZZ?oc=5",
+      "fonte": "Berlinda News",
+      "publicado_em": "2026-12-21T18:57:21-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-116: Serra da Rio-Teresópolis ficará totalmente interditada por quatro horas nesta segunda-feira - O Diário de Teresópolis",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaldubXhBMHh3SzJweXFSOFhDc3JDTEVYZV83MGc0ZzFhb1J0M2xPNVNsQlJLdkh1dmFhRjlnTHZYS01FYUJCcXNpU184VURTY21WZTcyOE1sc28tVG0xYlllcFhrUVpfRnVER2hBX0dIbjVWT2JFWHNFMUkxdkcxZWxHRFBWUzhCN3IxcllHWGcyaVd3ZXRsZGFjaEUwVXJOVTFHWENESmVVbS1pTF8zZFRrX0FBTFAxaHQ0Yncwdjc?oc=5",
+      "fonte": "O Diário de Teresópolis",
+      "publicado_em": "2026-12-21T18:45:04-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -814,39 +847,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "BR-381 TERÁ OBRAS EM IPATINGA, FABRICIANO E TIMÓTEO DURANTE A SEMANA DE NATAL - MaisVip",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeVdkRGNLNHlfN1VJazdpQXdmUmFzZFlBU0NxSEZXWWh0MC1ONTZBUUJPblVlRzlZWWNsUVozdVVVaVY4a3FzWmV0X2RQMlhBNHk4dlJjTkp1UWxhVDRNREJ6UGpwbnlUWVJiRkZuQ1lCQnFmZnNSTGxZOE5LdWtzcXVHZno5QTc4U2VsbmFiZDA4emFqSWttbjZob090UGEwSUVoZkwyWFFicVQ1MmtQTXd6MGRtb1lr?oc=5",
-      "fonte": "MaisVip",
-      "publicado_em": "2026-12-21T14:25:45-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carro capota e derruba poste na BR-369 entre Londrina e Ibiporã; mãe e filhos ficam feridos - Rádio Paiquerê FM 98.9",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUHozZ2c0a2xCYkI1WXplYXNoZXRSMmRkRm9UZWpKeHU2UllKaW9wN3hieXVMN2VHSjJma282UTNaUXJ6QzdvYi1HWTRKQWdjdVB2MG1FaHN5cDJScWlHSXZ6azd6aDJYT3NLbWR6eEtnTzduRzdSanpmeTR2Nl9KdXZ1Rkw5VDhpdlR1aUMxd2VlVFhHdzFUVm9HNkRLU1dDcXVERkZWY1U4cmtWMmdNQlhlczFZN0pJ?oc=5",
-      "fonte": "Rádio Paiquerê FM 98.9",
-      "publicado_em": "2026-12-21T14:23:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "PRF prevê interdição total da BR-277 em Palmeira nesta terça-feira - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbjIxVUVvdU5rUUU1UVB5SXI1eEUzbElsOEJUSlVNbk9tZWJDYkVhbV9ZZnpUdk5OSlFDbjRmMFlRSmRKT3JjcTQwb2h0RU1VSVY5ZnlDT0NHVGFoMTZTMUlsZjR3QmpXQzN1VlUwZXRtVUhpd3FNcGctZ1JvUHYybGlWZTc4N1VTZ0VjdjNxbGZnZ09Cd1o3cDVyX0xtcGh5Z3I5MVVpMFpwUdIBsgFBVV95cUxNZlE4QzYyTnlUVW5WYWQzQWZyQWFGZ2JsSkVqMThhdDFRbkIyZDMwRDEyU3EwZU9EcWF1RWtQN3lhS2V6REdwaFo5eFVSV1Y5aVdVV2FJeGRqejBXLXh1Vnlfc1Z4Q2Z5NVlTNkJNcVNuNGtzMUVzQ3hNUTUwZE1ZbWVaRHU5WGk5UDdHRVZXTlJ0cDZqa3A2dUM1a0g5MGxCSzRuZjFuRWlpaVdRRjRlM2F3?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-21T14:13:16-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
