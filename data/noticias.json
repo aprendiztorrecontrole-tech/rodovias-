@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-22T18:07:05.155766-03:00",
+  "atualizado_em": "2026-12-22T18:11:02.222881-03:00",
   "estatisticas": {
-    "critico": 20,
-    "alto": 14,
+    "critico": 19,
+    "alto": 12,
     "medio": 8,
-    "baixo": 27
+    "baixo": 29
   },
   "itens": [
+    {
+      "titulo": "Saída de pista na BR-369 deixa uma mulher morta e três feridos em Cornélio Procópio - sot.inf.br",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOS11TEJPNEFaNG5EbDhtY2tEMGZkYmtfQjE0M1FPRkpTYzdwemN6WFB2dkhSMW5Ed2h3UW5aLVhhcTlhanlXelgwcHJ4cEZlRmo3SVBvS0VJdXV6Nk1qdWlvZmZIcndpdzhzdVhHbEV0SnV3YTBWWFhid1R6Vkg5cW9oWE5NMzJvMktzdGJhWHRDUS13aXVjRkRuVzRvRzZTekJSS3FaS28zNnBNNjhPZWxkREIxQ0E?oc=5",
+      "fonte": "sot.inf.br",
+      "publicado_em": "2026-12-22T18:05:37-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
+      ]
+    },
     {
       "titulo": "BR-381 terá obras em diferentes trechos entre Caeté e Governador Valadares nesta semana; confira - DeFato Online",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONkVDREhTNWRVVzR6WGs4SWZEcWk1N0FOYXM4b1R0ZU44Ri03c1Jick1TNi00N3g3ZkNUN3RWR3FrZENzbWFwU0gtZGlnS0tmTkZDSUwxcWhRNThNZGxBWDE2dmx2a2cxM3FkMzIyWGhEcWhFRTlaTzBWdHBJRU5tVzd5WU9JMzNLT1lSMWxlRnpmdWN2bzZRNGFMY0RHcThkV2hXajYxTDE5Ymd5R09UWjZUUVNSdGRHRG1uYUpqV2MyUQ?oc=5",
@@ -78,6 +89,17 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWRDUmlwWkZKaElOYV96ZDF5aDFpOHh4bmpQT25oLUVnbzltYkJXaE9jMl96bXQ0eWNIZ1c5SVZXRjBEbzJsS1ByNzJ0Tk1CelU3QllBTkZ2eUZ6NS1KWU9Td3laeXlPQTNqOTdsTm5NcEdmMnFTS1BiXy1COHVrb1ZSVGVXQ3N2c2ZNcWxldzhRUGJPSUJMa2JCUQ?oc=5",
       "fonte": "Jornal Ponta Grossa",
       "publicado_em": "2026-12-22T16:22:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Moradores de Palmeira entregam demandas à concessionária sobre duplicação da BR-277 - Diário dos Campos",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdWliMGVOS3pqMnllU1pOYmRsU3hrOV9OazRLMEdVa1dGb0UtR2lVVldqNGZoZVdHM2RJaFJTYWZjS0tPemhuMlo2VDJaSUN3MXhaRzhxMTM1MUZCZ2tzZGp4R2x2SWd3ejJobU01ZXhhMTAzQjBJVTVuc2RsZnkxaDRDdjJUdDZEZGVWT3BsYTdOM29YY2FTbGZxUjN1aVZCd0gzOEdtNk1saFBHdVJGaWtLTHpKamdQZGhiY9IBwgFBVV95cUxQVUFnekVwTEpzSmRVVFRtSlNaWjViWnBHeWhUdE5SQ3AxVnE1UTNKQm94TmtLUC1feDktUWl6Z1RsblRpaGsycDNQSHc1X0RBS2FLMWF1U05YeXh3YnU1WEdjMXJ5MmNUaFBudm9FTTJuUjVhSGZoSDBMVjJ6eW5CMnRnc3FLMFdWVGpWVmdvQUoyMU52SHFoMDFLYVVTN3JsR2p1SXhnRi1qN2J2Mm5mSHdYOUFERHdxdmRwY0wycDhldw?oc=5",
+      "fonte": "Diário dos Campos",
+      "publicado_em": "2026-12-22T15:44:37-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -484,17 +506,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre carro e moto deixa dois feridos e causa congestionamento na Anhanguera, em Sumaré - redeutv.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVnhORTNqNy1RSU9Mcm5pQTFVNDh1bWpDa1pyb1VmQUVBYzgxNHE0bUlOUlZxNVhpTFIwOFZKX1F2MVJVMjVsaGJmc19nMTJpeWZWNTc0RmdLN2RvNHowLU5YMUFmYkwyY1pTY1Y3X0ViN0NQSXlsZkVSYzlDYzRuckJpUHNIcDQxYTVweWpPbS1PcGFGMjd4eUxDVDVGQnJ2Nm9jbWtndGZtdDJqSkdSVU5rWTFGZUNLWmc?oc=5",
-      "fonte": "redeutv.com.br",
-      "publicado_em": "2026-12-22T08:20:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
       "titulo": "Motorista de 51 anos morre em colisão frontal com caminhão na BR-277 - GMC Online",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUm52SER2UHdCVThJajlNdXdZR3o3WjU1ZWxQV2xucGxITDZ4bDl1WjdhVTFVb25GTXFPRTlKMHB0LWk0R0dQUGdNSjlTLUl1ZWhVUVAyTEFWdk1xVmRQUzhMeWRMbGhHQzFyb0pEY2YteVkweWc5Mmc3Q252anVuTEVtcmx1dVlhcFpTVkZZa2lldHRGdUdDeEtMUTdQQWoxU1k1dFlXbTRaaEpPTk840gG0AUFVX3lxTFB4UXQ4VGFXYXVQV3NBQWxFOVIwUGFVb3FOZWltUjQ5TG53RlI0RWdvQ0JmNnF4aEw0a29zNEVVcGxuYWx3eHRVcEJGMURER0hFUUpmRnRFenFWenFDeE9zX3RDeHNIVUs2c2dfOFU2dno5SGZjd29aT25Oa0ZlYUxpTVdod25QaUJqMlM2SkRwYmpiSHJ3c3M3SnRSNmlyWVFaTTB3YnZJNjZzd1hpZ3RXblY1Ug?oc=5",
       "fonte": "GMC Online",
@@ -503,17 +514,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carro e moto deixa dois feridos e causa congestionamento na Rodovia Anhanguera, em Sumaré - Portal VV8",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUHkzU2FTREI3aDV3ZlN3TW9XQ1FWTzJaT295dWVmWURSVDdPRi1GSHlZWHozdGlSTGJTN2dmekF3bXpqVlpEc28zQ3lyNUFReWNfelRMM01iTzNpdzFRUXk1RXhMNXdnOTJreXFjcGdwaTVDcS1nZy1Rc3B4MHBsUHBSX0UwVmlLNXNzNDRWWUNoZVRZazNveXlSM1ZoTGdielNGOEFrRHBLNHl3QmRNNjJKSlBCNkdCem9pZGVxd3FvSXNxV05VbU9HX2hzQnpCSW96VVg2RmVPUQ?oc=5",
-      "fonte": "Portal VV8",
-      "publicado_em": "2026-12-22T08:09:55-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-330"
       ]
     },
     {
@@ -603,17 +603,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Ponte na PR-411 é liberada entre Morretes e Antonina - Jornal Ponta Grossa",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONW1QSkRLdEhJRktqUkJMQ1I0M2ZNUXctaHVad3QyalI3ZWQzb3ZHSUplcWdpSzRWSUtCXzdaajJtZjNMSmEyeWNncUZXU0l2WE9GZHVjSHl5QllfejhPVlFGcFZrZ2dkUHc2LUFlVzM4ZXlUTW0yeVpRTmRWdHFwa21oWFBGeC1NVFFqbGtkZGdXZEhYcTdSSHNoTWdHMWZ3ZmVEMDdvYw?oc=5",
-      "fonte": "Jornal Ponta Grossa",
-      "publicado_em": "2026-12-22T03:56:56-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-411"
       ]
     },
     {
