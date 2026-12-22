@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-22T08:03:20.577326-03:00",
+  "atualizado_em": "2026-12-22T08:11:52.216350-03:00",
   "estatisticas": {
     "critico": 26,
-    "alto": 16,
+    "alto": 17,
     "medio": 12,
     "baixo": 37
   },
   "itens": [
+    {
+      "titulo": "Acidente entre carro e moto deixa dois feridos e causa congestionamento na Anhanguera, em Sumaré - G1",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSERmSDcyRjU5TkRDdGhfVnBya09nMDFQZGo0a3RMNXYwUTUwYXRkX2wya3J0R2NfUUNnY29nNHBKX3VYZnJtVXJnRXdlZ1p4bV9xa3l4OHhLYmk4SnZQSGRtRXl2elJmN29FMGJ0d1o5Q1hQbWlDWGszQXBQZ0d0bS1RN3JITkgtRjZQS1A3dVpiTVhwVFotaUZLZTZ2UHFkeld4RXBES0NZSXV3cEIwcFhaNGVKQ3VyNW1kdzlQaEd4UkxacWZpREhyZ0lPMUZ6R2FNZjNmRTF3UlloTjVBdTdPTW1ncmNMaXpGaTdOSjhKaG9mMC1RRFBKeEx3d9IBjAJBVV95cUxQZGJDWUJZOXVYcm1rdG5xaGNNdFMzNmQ3QXRPNzNocHYtcURHc29RR3Z5dWtvVE9qY1UtcUtERi10Um1aMm9jRUdOYUpTV3JBZC0yZzhiM3B5eGZHajd2dHNfVWdZY1BxdXpRZnNUcVlmckJNLVJlUzlTbDQ0UWJLVlNmbzUxY2xJNlZpNFJDWXZ1LUlHZ29oTk1WcDF2VVZXVFh6dXhMNEJ1ZXRTWEQ3OXFqUnNvYmxPeHRoQ0hIRnQxblZmWUVFMjgxMTk3UTEtakpyemZ6RHc0ZVBXbGt5R0NfcV93a0lNZE5RLWZVdVFpNl9Gd0NwSjlqUDhYYTFUXzJGNjRLX0NHNWxT?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-22T08:04:16-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
+      "titulo": "BR-277 entre Curitiba e o Litoral deve receber mais de 730 mil veículos entre o Natal e o Ano Novo - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91WkRXd09KLWhRWmJfQTRWaXRpZGZNdndmNDREeGdmTWdzTmNsVGV1dzVLdnRVcl9hc1JJTWJHVFBfVzBySUEtNzhiekVhQjE2cHdtRU5BT0U5c1Y2SEpSakFWMmhoSWJobXI0QTFGWUVYdHpzeWdNZXg4el8?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-22T08:01:44-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "BR-277: Irati e Porto Amazonas esperam 518 mil passagens - Jornal Ponta Grossa",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZThBdmY1NzllWC15bGdDVGFNSnBOQ1RsanZMV1k2X1JuaDl1dVotX3ZqdlBMeTR3MTBrdVc1bVJWbkdjQmZmSUVSNFNLZFFlZS02VEwxamc2VU0xb2dDT1Z6VnBtWnJEU1RSZXJUaTl5Z2hUalpyeUczdlJPcU0yUlptOHRjMXhxTnZnbEJJYWFsYzZIbFBCTTNrMjh5QUl5ODJVQUZmblZzSnc?oc=5",
@@ -310,42 +332,9 @@
       "fonte": "Portal da Cidade - Sumaré / SP",
       "publicado_em": "2026-12-21T17:10:00-03:00",
       "resumo": "",
-      "severidade": "medio",
+      "severidade": "critico",
       "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Batida frontal mata motorista na BR-277 em Guarapuava - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGtieUQ1UGNyNHRocEdpYTZOTlJITFpEUkxHa3ZiTlE3MG8yR2JDS1oxNlBsLXY3Z2U5LXhWNmZwWXlhQktUdm9vNElMTjAtY1BSM1hSMjJEaWhfTi1HTS1wUjhNbGlCM2ktVnVPdjN2QzBVRm1HOEFSS0F5b1JVOVMzTkRDbWw1N1RIWm5YYV9jTkNOcWdyemwzMG9Zai1NUHfSAacBQVVfeXFMTmJiMUtCT0RZajZJSTQxYWp5aTl6ekZzQU92MEJzQ29wNU0xcThzUEdsOTdDR0RRdlJ4dXpPTnJGU0xLemNUd21OSjZYaU10SmNUNzM4VU05SVpodmdtSVNFazZ6em1ZMWhaQUpoMnB2YXRYNHhwMnFHNjlheUlZTWp5VWNPVGRibkQtVWQza1N1R01ITlRveno5TzVzNGpPSGtLY2lfd1U?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-21T17:05:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motociclista cai e é atropelado por caminhão na BR-376, em Ponta Grossa - O Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE90YUtYa0NGSWdjcWlWS0hSTFpmVnBTenFCdXJaYWFnbExxcE9pYU5QMkhqbFRrY19MLXZGRklrcDZUdDFPbU1R?oc=5",
-      "fonte": "O Paraná",
-      "publicado_em": "2026-12-21T16:50:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Nova 381 realiza obras de manutenção em trechos da BR-381 até sábado - drd.com.br",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONUt6WWUycFFNOE4tQlZheFc2QWRFSkp1RGptMWY1RUlfWGs5UktOa3g1OU5VaEk2X19ScnluenJ5Mk15NnRWMFFScmQ5NC03bG5zTHRNYTBkMXltYVlBeWpCcHZ3em9zLVdRWktHUlo2eDlldkRrLUVJQTlDZGV2b08zWWpjeU85cE9LR1FxbmpjQQ?oc=5",
-      "fonte": "drd.com.br",
-      "publicado_em": "2026-12-21T16:48:15-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
+        "SP-330"
       ]
     },
     {
@@ -412,17 +401,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Ônibus tomba na BR-153 em Rialma e deixa 11 feridos - O Hoje",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa19WYjJTSkJUam00ZGtEQTRSeVQxRi15UGl3OHh0WWdxRWhXU19kbU10UGJmQjM5TFBKc1ZzOXZKLUY2eEZKU2oxSzcwaXluZUwxcENOalNSLWdCYUpoM1JXWTRNMkxuLVd5RWdoa2o1QmZYbm81QkJzcE1CYlVaY29GVFJxZmdJ?oc=5",
-      "fonte": "O Hoje",
-      "publicado_em": "2026-12-21T15:55:14-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -967,25 +945,14 @@
       ]
     },
     {
-      "titulo": "Quatro pessoas da mesma família morrem em acidente na BR-116, em Minas - Vale 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnQ3dFBEUWI2MDZvaGlaRFdOU1RHaklqQmZhUkx1ZnhIUHJJWnNmYW9xSFdXZzVuV3ZNVXNPVzFaQm1CYnZ2ZWxOQ2JrWDNFX2E4YmRZbmRucldKM2dLVnJFNkpRUlBSeGFjSG1PTmhrMHBkVUFEdVhYV2ZZZXhRY0JTc19Oc3AtRnNUMFBZellMV3RuSk1hS2lIdGhrRm4zOHZndWVJQWdZQQ?oc=5",
-      "fonte": "Vale 24 Horas",
-      "publicado_em": "2026-12-21T09:00:35-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "ACIDENTE ENTRE DOIS CARROS E CARRETA NA BR-116 MATA QUATRO MORADORES DE NOVA SERRANA - www.radio96fmns.com.br",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa3hLb25YZ3VSWVd0SVVSTVBYSldaeEUtNUlVaEhPUHp5Vkx6VjZfSkdQd0xJeUJWZzJCWmktTk5Gazl3aExtc2xpQVRHV09zVEExa2oyWXZnclp2aG5UYnYxaGRlV3d6X3NUM054TjB4V2o2OFhzYk8td1pzN0xyZFRjOG1EMFg5OVNxN0NyeEpPVnctQ2JHTEVwTnM5VHpNeHlQendiUmNWX0V6ZVhhOFlMN1RJOWtHS2VPdEFkU2x6aEhfQWNn?oc=5",
-      "fonte": "www.radio96fmns.com.br",
-      "publicado_em": "2026-12-21T08:59:12-03:00",
+      "titulo": "Acidente fatal na Rodovia Anhanguera, em Porto Ferreira, envolve veículo com placas de Limeira - Repórter Naressi",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVHI5NkhRcjhXM0ZsNFkyMWtTdGRnWWdoWGJWWi1udG5XMmNLWHdqSS13cXRvXy1ScVVSVzVfMUQ3WjZiT2lnaWJYN0pvRzFBZWxnX01EQXg3VTBZdUNCQkU5ZjVRb05BcTZBSU9fenQtekc2dzk1NWZHbm40MXg4N1BrWmowSUZBZlcwQXJITWFMc3NDaUlhbzhiU1Juek02MktFNXA3X0lFOUtBTzdkYk9GSExhM1RjN3ZEXzZuczdMRXZyUTh3NXRrZ0RnQUJEeloyVGdlck0?oc=5",
+      "fonte": "Repórter Naressi",
+      "publicado_em": "2026-12-21T09:21:28-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
-        "BR-116"
+        "SP-330"
       ]
     },
     {
