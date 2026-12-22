@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-22T00:33:26.144031-03:00",
+  "atualizado_em": "2026-12-22T01:09:42.458056-03:00",
   "estatisticas": {
-    "critico": 22,
-    "alto": 16,
+    "critico": 24,
+    "alto": 15,
     "medio": 12,
     "baixo": 33
   },
   "itens": [
+    {
+      "titulo": "Violência do impacto destrói carro e mata motorista de 46 anos em acidente na BR-381, em Ipatinga - Jornal Bairros Net",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94YUdoRzY2Q2FIVVVUdl9kQVhHMlFfMFp5V09wOGZ2X0RiNXBzTmN1NVZVR3VUQTd4RWtDME5iRzJualRyOFR2OEMzUjBvQzd6bkRIMHh5Z1gwMlBWaVV1MGdNZk9Qc3BMa1E?oc=5",
+      "fonte": "Jornal Bairros Net",
+      "publicado_em": "2026-12-22T01:01:23-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre em colisão na BR-116, em Inhapim - Diário de Caratinga",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHlEelpWOG8wamtiY292clh4NFRzaXZJT1MzY2QtbjlPRUhHaHEzM01xUzlnTFNXRjRyTnlVUTVqa1ZvRlFncDhHdkk0LVpwNzVOVXhnMFZJSHh6WlBER3NjVFp4eVZaMFhJZXZ5aVdUS2hPZHU0YmNna2pwMUlqRkR2ck5RbVl6cjVYV0doNWNoZy1hbENfMU5B?oc=5",
+      "fonte": "Diário de Caratinga",
+      "publicado_em": "2026-12-22T00:16:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "BR-277 deve receber mais de 730 mil veículos entre Curitiba e o Litoral nas festas de fim de ano - Busão Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ0FRNl9GcGpLckk3Z3pxODZ1RHRKTEN1V204azlqVGROOW9Ebjd6VGZxNGVvazNyeE5RX25DY1NSV0xPWjI5MGRhN09mZG1wTURtVWdWODVYX2pNSS0xZUptd2wzaTd2clpHRUtWN2x1ZTFlclRsaGtqV29ndzZjV051OTh1UllaS21mdVJBbHJOUEFTSjRrWk5DYjFQdE9sNmxUblF6WU9yc0JfdlMwRy1TU3JCZ21Rc2pfS3pRLWs?oc=5",
@@ -140,6 +162,17 @@
       ]
     },
     {
+      "titulo": "Uma das rodovias mais bonitas do mundo fica em São Paulo e faz o carro \"flutuar\" sobre Serra do Mar, mas agora cobra o pedágio mais caro do Brasil por R$ 40,60 - São Paulo Secreto",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNblo0UjYzdWJrbU1yVHc1WWdDeWxtdVhTSEc0OUZMaU02czA3amZHbUtBREFhT2xSemFncjF5V2twdmVaTDhaaFgxeVJKZzRsNDUweFc1cjBiUy1ocXE5elVyY1RySFBVdFR3dTV3MUhkM25WUzY2RXZGSjYzMmxGcXlMSUQ2cm9aNjExZ2ZucjF2LUE3OEx1cUZOYVVydmM?oc=5",
+      "fonte": "São Paulo Secreto",
+      "publicado_em": "2026-12-21T18:32:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Homem de 51 anos morre após colisão frontal na rodovia BR-277 - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVXVHZUp0eExBekQ5cXc1b0RGbXo4bUNQa0JkNkkwVmlkeV95dG9Tanh4aDF2ZU5JTXEtSDZidHRyNzZpMTZQV1pDYnFZSlpSMzV5anozenQtUE80YzM3WUxVN1pxeVlMLUhPb2w1MlM4dkc3TlA2bGIxeEdtNE9tZldfUFZsUDB0Sm5wNGZIR0V3T043LWI2cVprbkRNelZCclJTV1NGTQ?oc=5",
       "fonte": "Marechal News",
@@ -214,17 +247,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Batida frontal mata motorista na BR-277 em Guarapuava - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGtieUQ1UGNyNHRocEdpYTZOTlJITFpEUkxHa3ZiTlE3MG8yR2JDS1oxNlBsLXY3Z2U5LXhWNmZwWXlhQktUdm9vNElMTjAtY1BSM1hSMjJEaWhfTi1HTS1wUjhNbGlCM2ktVnVPdjN2QzBVRm1HOEFSS0F5b1JVOVMzTkRDbWw1N1RIWm5YYV9jTkNOcWdyemwzMG9Zai1NUHfSAacBQVVfeXFMTmJiMUtCT0RZajZJSTQxYWp5aTl6ekZzQU92MEJzQ29wNU0xcThzUEdsOTdDR0RRdlJ4dXpPTnJGU0xLemNUd21OSjZYaU10SmNUNzM4VU05SVpodmdtSVNFazZ6em1ZMWhaQUpoMnB2YXRYNHhwMnFHNjlheUlZTWp5VWNPVGRibkQtVWQza1N1R01ITlRveno5TzVzNGpPSGtLY2lfd1U?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-21T17:05:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -338,10 +360,10 @@
       ]
     },
     {
-      "titulo": "BR-381 deve receber cerca de 1 milhão de veículos nas viagens de Natal e Ano Novo, informa concessionária - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR184SVdQcjBQaEtTYnJ5cEgtS0ZUMGYtenFyWkY5eEFiaGZSaDZPM3VWY0JETjZCMVBoQXRuSVotdjl0M0gtUUptRmVrRjl2dFVmamtZQ0QyT09UTHEzUmNjbWNnMjJpNWx2NjVaTU50WnZ6SERHcnJ0enYydjRHTGtvcGpPOGlTLURVazRBT2E3RTcwandnSzctV1IzcGhuNGJQd3hyU3A2ZFgwa1JpM3RIVjdHbHQ3T01LOGFYNlA4UExLV25mZFozLUV5X2hpeWJr?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-21T14:52:39-03:00",
+      "titulo": "BR-381 DEVE RECEBER CERCA DE 1 MILHÃO DE VEÍCULOS DURANTE AS FESTAS DE FIM DE ANO - MaisVip",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGNWODVjZTBlZ2hUaGJTNVZscUJZc0k5T3JkQzd5VUp1MS0wNzBTdHRwZEp1RUNwajBINTV3aExsWC0yUllxWm9wRXlHTFB0MThtOWJrTF9yLUppNEJvaWszbGM4ejYwb2J1WVo2N0kxSEhsV2psYURBSVJsbTRLN3R4ZklpVWJLQk4wQUc4NG5lNkFjV2NrQ3RXb0NOZVdSWDN1aFU0UlVOZF9seW8zbkloZ2FkYm9vMm43bi1EUQ?oc=5",
+      "fonte": "MaisVip",
+      "publicado_em": "2026-12-21T14:50:22-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -357,6 +379,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "BR-277 deve receber mais de 730 mil veículos entre Curitiba e o Litoral nas festas de fim de ano; saiba os horários de pico - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNDFoLXFnZUtnLTZYdHJRTW5BOTR2aUlzemxqX25rVGZMOVVRZzUzaGFUWjM1T0NDdjFlaEZFMFR6T2NUTmx4bXYwcG94LVNXVHFvdVJhOWtJdC0zbmIyNHcwXzFiQmlrbUptTzhKMFdESUM2Z19nR3ZWcEhVeTNzdVI2Vk9ial9DQlB0RVdmVGNHZl85VF9IZmRPNGlRbUtlU3p2cTZoYjRnZFlVT19WWGNOYmpDWW9XNWs3d2J0N1dWNzVLenZvU18zb0tGdzBlYktUaXJaTUppYWFKZHB4VA?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-21T14:36:36-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -379,6 +412,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "BR-381 TERÁ OBRAS EM IPATINGA, FABRICIANO E TIMÓTEO DURANTE A SEMANA DE NATAL - MaisVip",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeVdkRGNLNHlfN1VJazdpQXdmUmFzZFlBU0NxSEZXWWh0MC1ONTZBUUJPblVlRzlZWWNsUVozdVVVaVY4a3FzWmV0X2RQMlhBNHk4dlJjTkp1UWxhVDRNREJ6UGpwbnlUWVJiRkZuQ1lCQnFmZnNSTGxZOE5LdWtzcXVHZno5QTc4U2VsbmFiZDA4emFqSWttbjZob090UGEwSUVoZkwyWFFicVQ1MmtQTXd6MGRtb1lr?oc=5",
+      "fonte": "MaisVip",
+      "publicado_em": "2026-12-21T14:25:45-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -456,6 +500,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motorista de 51 anos morre em batida com caminhão na BR-277 - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdldHbzRCQndXTk95ckZMbHFTV0w3UGx5T3c2bjZia1MtWnFVZUdPRk93WUc5WHRsZVg1M002ZGVZTnRQSHhibnlkcmhBRENrX1dhc3h6VnJTTmdwekZBUHJkSnZwQlJLRzIyUll5NlFKMFdQLXhRT0JkYkZ3TkdGRWNPNTczZUxkUWtEbE84aHhzSW9GN19lSlhEQdIBowFBVV95cUxNM0hLSklURDh5U2FOV3plRFFaRU1qUjM5UHJScy1iMWlOel9saTBaVDhPeGZNUXFfd2pCX21sYlhPblVPYndNcUxlN2ktcG1IT1ZIaTd5STZhX2haR29EZVRtS2laT2VRajI4Zmc5bVc1U0FoamxWcHU5UmxsYzltLUlHZmp2ZjJkM0NwVGl5ZlVxQzROY3VocTlOazZaQW95aHBn?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-21T13:08:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -702,17 +757,6 @@
       ]
     },
     {
-      "titulo": "Gestante fica ferida após carro com família capotar na BR-381 - Tapiraímg TV",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFMwei1vVlZEVGkyUk1qZ1dWTjVIeWdWYkhLcWlUNWRONnZZSU9EQVAxTGVmaDhxWmFjb05IMUxEc2UydUl3bUJKOHU1cTh6bE1vVlZUMHFrR2QtSlRQYjlTNDZIT2NEbVZ1RTh5VGM1a3VuWUJ1RDRQOHB5R2hLTjFVTURwRmFTNTVicFhHb1dzakY0RTN3SGFKajc0MWdpOXhKb0FyZTYtdw?oc=5",
-      "fonte": "Tapiraímg TV",
-      "publicado_em": "2026-12-21T09:51:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Idosa morre em acidente durante ultrapassagem na BR-153 - Rádio Interativa FM 104,9",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZVMxMUE1U1MtVVVNbWszX0RYTDVqczk4LUhvRG9SdXY0SGpIUk5uODQyWTJ4WWI0UXZPT2hGSVQ0VXB4bkdpVnlCb2RCVy1PN0NLbDVnTk4teDZVMnJ6ODlqaDRrYVV4TEV5azZ2UldnRlFuSHFZck9rOHpzbFJ6U09jLWhDX1V1V1hhN3lXeW96bnRNRG1B?oc=5",
       "fonte": "Rádio Interativa FM 104,9",
@@ -758,17 +802,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre carro e ônibus na BR-116 deixa adolescente de 14 anos em estado gravíssimo na Grande Curitiba - Litorânea",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHNhcFR4cUxjeHE4dVd0OEFydkdqX0RZWnRoekxUdWRienktWEZTVm9iQzZsWmhEdVhJa2tEMGMwbmZYLXp3TjdZZ3NnZ1oyYm85WmJ0MWwwWXhsVWc0N1VaeEU3aHZYYWRQTjVGMWFCZkk0TmI3Z1FFTl9vakM5VUpRZU84Xy1ZZEo5d1lIZUU1akhzOHBndi1jUkJ0ZTFsZWJMRkktblI3N1dHbXpuRERiM1RMNVc5cXA5N2dnVnFodUpKbGQyUHRB?oc=5",
-      "fonte": "Litorânea",
-      "publicado_em": "2026-12-21T09:27:03-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente fatal na Rodovia Anhanguera, em Porto Ferreira, envolve veículo com placas de Limeira - Repórter Naressi",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVHI5NkhRcjhXM0ZsNFkyMWtTdGRnWWdoWGJWWi1udG5XMmNLWHdqSS13cXRvXy1ScVVSVzVfMUQ3WjZiT2lnaWJYN0pvRzFBZWxnX01EQXg3VTBZdUNCQkU5ZjVRb05BcTZBSU9fenQtekc2dzk1NWZHbm40MXg4N1BrWmowSUZBZlcwQXJITWFMc3NDaUlhbzhiU1Juek02MktFNXA3X0lFOUtBTzdkYk9GSExhM1RjN3ZEXzZuczdMRXZyUTh3NXRrZ0RnQUJEeloyVGdlck0?oc=5",
       "fonte": "Repórter Naressi",
@@ -777,17 +810,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Acidente entre ônibus de fretamento e carro deixa adolescente gravemente ferido na BR-116, em São José dos Pinhais (PR), na madrugada desta segunda-feira (21) - Diário do Transporte",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQWUVoQWV2WmtpTnQwLXp5VmtkUHpyT1phWDhlMXJqeUIxOTNjSzAtTnAwNk5WU09iTXhock9zOUpqU2dXTktneVFESDFkSTJIVXZEVkR1LVk5eXdWbWZYelk0UnUxV3Jxc2VZUU43ZVFXUlFqLWUyTkx6UzEyQkhjRGNPOWlzUUp2Vjd6bV9IZ3BBOGpodm95U0dFV3lqY0ZhN2dCYWROXzRodjl4UkxCN0dnMTdRM3ItMGxJYW8zaUpyOEZUbkF5dTBfcUtiRXFQSmZ6bGZFQ2ZULTFvTUlOb05jZ0Jma3I0ajNHckFvNFFKRGYyanFnOUplOUJXb01kc0xmdEx4VS0wVVJ2V3IwOHpDWUtSdUtRWGRyTTJhSGxlejF10gGqAkFVX3lxTE5UbUxleGs0UGl5WVdwa0FRZGYxdE40STdLNFp1VVc2TG5oUW9xRDBGYW1GcnNDVlRIeFN6ekdYVXhxaDlwMGk0SjJTNDNtY3c4RExnMU1rdTRDYmU1RXUxeEhCWWU4b0QxN3k1X0hOWlZqcjE2cDBVZ25TQ3FwcGtUdW05a1RSNGNHZGgzam4zU1VJYVJJVXpMMDFWc0NFalJTODVYd004RDA1QXd2dWYzS3c4TElFWkZhRDBNU1VBSks0ZXQwWFMwZEx4NW9WQzROWW5GSzBIX2xIald4eWpjTHNxVVlxT0NhR3pGNlZXOTVzRGxHMFpaVXl2N0hzNGJtLWFNRUdhRV8tLXBPMEpBQzBtbmJ5U0t3NW1yRWgxd2RQUnJRN3UzOWc?oc=5",
-      "fonte": "Diário do Transporte",
-      "publicado_em": "2026-12-21T09:01:40-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -909,17 +931,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Obras de duplicação alteram tráfego na BR-153 em Santo Antônio da Platina - Portal da Cidade - Jacarezinho / PR",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLS1GMkVRMTdyNHFzTmtia2xjMW1MYmhRcHpIU0ZMR3ZrdjhSRDFvNW5PdDJUUGY1QkNKMWxjbEZCT0UxZVV4UDRNeENtd3pFaWZZcGpRWnoyWkxtb3BNM0RCRnBYZ1ZmWDFnRXFZWnlkS2RHbTlnd0pUQUUwVnFNbFJmQ0xwSjdSSG9xS2JnMl9vejhYdzhoaV81bThsd1VXUjBKdzlKZ3RaOU82V1FqdnZrMlZ3NFBZeThlSnc1eXB6elg1bUxwX2toWVE0QQ?oc=5",
-      "fonte": "Portal da Cidade - Jacarezinho / PR",
-      "publicado_em": "2026-12-21T01:09:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
