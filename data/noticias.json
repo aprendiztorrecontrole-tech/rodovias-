@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-22T01:25:19.096128-03:00",
+  "atualizado_em": "2026-12-22T01:27:57.414975-03:00",
   "estatisticas": {
-    "critico": 24,
+    "critico": 23,
     "alto": 15,
     "medio": 12,
-    "baixo": 34
+    "baixo": 35
   },
   "itens": [
     {
@@ -16,6 +16,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Tamoios contará com operação especial para Natal e Ano Novo - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdVpmamJGSHlPc1lFWV9RTC1PRVRXZ0gzcnpnWk5HZ2NMRlVZbVVndHhtNXdqSmtXbFJRWjRxdG9HQ2dzZXdlakFKLXFmQ0dSVzdfNElwUHNxNVFGcFg2a3RRQXhzNWQ1S1dzSHd0aWo4VXF1aDcwSGs5dVlZaC0zQUQ3S0VCSmZ5YU1vSA?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-22T00:54:20-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-99"
       ]
     },
     {
@@ -261,6 +272,17 @@
       ]
     },
     {
+      "titulo": "Batida frontal mata motorista na BR-277 em Guarapuava - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGtieUQ1UGNyNHRocEdpYTZOTlJITFpEUkxHa3ZiTlE3MG8yR2JDS1oxNlBsLXY3Z2U5LXhWNmZwWXlhQktUdm9vNElMTjAtY1BSM1hSMjJEaWhfTi1HTS1wUjhNbGlCM2ktVnVPdjN2QzBVRm1HOEFSS0F5b1JVOVMzTkRDbWw1N1RIWm5YYV9jTkNOcWdyemwzMG9Zai1NUHfSAacBQVVfeXFMTmJiMUtCT0RZajZJSTQxYWp5aTl6ekZzQU92MEJzQ29wNU0xcThzUEdsOTdDR0RRdlJ4dXpPTnJGU0xLemNUd21OSjZYaU10SmNUNzM4VU05SVpodmdtSVNFazZ6em1ZMWhaQUpoMnB2YXRYNHhwMnFHNjlheUlZTWp5VWNPVGRibkQtVWQza1N1R01ITlRveno5TzVzNGpPSGtLY2lfd1U?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado_em": "2026-12-21T17:05:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motociclista cai e é atropelado por caminhão na BR-376, em Ponta Grossa - O Paraná",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE90YUtYa0NGSWdjcWlWS0hSTFpmVnBTenFCdXJaYWFnbExxcE9pYU5QMkhqbFRrY19MLXZGRklrcDZUdDFPbU1R?oc=5",
       "fonte": "O Paraná",
@@ -500,17 +522,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motorista de 51 anos morre em batida com caminhão na BR-277 - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdldHbzRCQndXTk95ckZMbHFTV0w3UGx5T3c2bjZia1MtWnFVZUdPRk93WUc5WHRsZVg1M002ZGVZTnRQSHhibnlkcmhBRENrX1dhc3h6VnJTTmdwekZBUHJkSnZwQlJLRzIyUll5NlFKMFdQLXhRT0JkYkZ3TkdGRWNPNTczZUxkUWtEbE84aHhzSW9GN19lSlhEQdIBowFBVV95cUxNM0hLSklURDh5U2FOV3plRFFaRU1qUjM5UHJScy1iMWlOel9saTBaVDhPeGZNUXFfd2pCX21sYlhPblVPYndNcUxlN2ktcG1IT1ZIaTd5STZhX2haR29EZVRtS2laT2VRajI4Zmc5bVc1U0FoamxWcHU5UmxsYzltLUlHZmp2ZjJkM0NwVGl5ZlVxQzROY3VocTlOazZaQW95aHBn?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-21T13:08:07-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -920,17 +931,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Carro capota, derruba poste e deixa mãe e filhos feridos na BR-369 - Tarobá",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVGVWWTl5Xy12U0o1dHJBS3RTUm9tVEJrcGVRV1p3TVlncXMyOW9mYzdfMWYtcWNOM2paZ0VsRWh0b01NMm5LY0dKaDZyQTJZLWRjRDVtWTVDWlc4QzJ5Ui1mZUYtUldveVpLek9FN3NUc0JYX0JFYnBuZG1MZzVxbTMtZ1VKcWRDd24xZVctMXhfWU5GR0Zvcmp5Rk9aSHcza0V6T2dB?oc=5",
-      "fonte": "Tarobá",
-      "publicado_em": "2026-12-21T06:56:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
       ]
     },
     {
