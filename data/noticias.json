@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-22T20:13:28.957096-03:00",
+  "atualizado_em": "2026-12-22T20:27:57.102157-03:00",
   "estatisticas": {
-    "critico": 20,
-    "alto": 16,
+    "critico": 19,
+    "alto": 18,
     "medio": 8,
     "baixo": 27
   },
   "itens": [
+    {
+      "titulo": "Acidente entre três caminhões e carro deixa feridos e provoca fila de 15 km na BR-277, no Litoral do Paraná - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQ1p5N3QwaUMzMUlrd1lzb05LcEgwY3FjOGFTdzkyYnZxdzY0dGtqeVdWSmw5WkEwcjRPYWU4TWpBX1NvQm40dzZMOW1sUFJwaWQ0RWZBUUV6NUlSVFk0Y0xLWjFEVzVuYlBfNklQZjlWV2lScURtV2lfdWtwN3JZZlY4T0VCdEowNzlRT0ZFSkhBa1dzMDllSDFKazdKWDhjT3c1UDUtbTJ2SkFRd0ZBVm5hcDJKa29KVGl0dHVKcmZLN1pwZk1vdGN0RWhwQkUxbENza3JqSVR4QjVpV3JGODBtMkZnTGfSAewBQVVfeXFMTjBGcTBFS0VoaVFJdkw3TDZ3M3ZoNHgwRG9wWTZ0NlFUQjc5YU9UdTFwVU5SaHJpSzRYd2FSZTVXLWNZTF9LalBGZHJGZnBXMjdjVXNvNUpQeHNDZjFLZGJwZkJELU5vZ2Q5MFExbmlTSnRMX2dUQU1LRDFwOXBTcWR1M0RjM25rTDMxSWlYcDZfRGRlRU9HeHVxZ2Q5OW4wdXNFVjFYYlZRNEFLaDJucEZSTURsRVo5alRGYXFkcnBNV2o2dy03UFZTSXFjRzFXdXBXejVVd3VuZ2txaW1jWWpEYkhaV2VLUWlWVVo?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado_em": "2026-12-22T20:16:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Acidente na BR-277 provoca fila de veículos até o km 50 - Band News FM Curitiba",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmlIbXlBdE85d1l3VGZobzlkZnpPcFFXbXAza2E5cExXaHA0UjhySklCc013bWlqbURtaFR4b3ZUM19PdnU0TW5VcmZtN1BPck5ueFA5V0Rqd3MwcWdaQWFxaGthLUIwX0Q0NkMtcXVmR1BMblk0dmdzZUNGMVdVcklzTUlZU1pkSl9BYVZMSkw?oc=5",
@@ -41,7 +52,7 @@
       ]
     },
     {
-      "titulo": "Acidente entre três caminhões e carro provoca interdição total da BR-277 em Morretes - Banda B",
+      "titulo": "Acidente entre três caminhões e carro provoca interdição na BR-277 em Morretes - Banda B",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2RyeFdiR05DRnlycmJsd1VhVUFjalJxRmxMVmtiRnlYVE4wR0hfSUdRQmFxalNuT0tIR0JvQW8zazdBZFhidTNhbkNkRWdBdDl2M3E1bHBpU09sbmZiS29PQUxPV1F3UU8yVjZMOTdsaF8xdXFzRzM3Ulhid2tOY3BWWElheXhtVXJXdjdQMlR0VU1lY19jcnp3cUxyV0V5V0dVdV91MkxaN0hvWEw0cFhCS1NaT0s4d09ncdIBwgFBVV95cUxPNkJrR3JHS3ZPUlcta3RaQkVoTUFodG56SmdZRXh3Z0tkTlowbFh4cmlSazRacVU2cXBReWxqQTZmUTlXbktYUVFiMmRkQWk0RHhhMjFOemdQejdQUGY5WlVYUDU5dVJLSFplci1UU1ZYN2FHel9SN2VMRkN4TVpPaUpFWkpoUWphNzdKNzNPbk9SZEwxOGtncG04MzlzMENZVkRkX044dG1KUnVhQWVIR0lhT2hGcXp4SWtxUHZMOWY0Zw?oc=5",
       "fonte": "Banda B",
       "publicado_em": "2026-12-22T19:28:00-03:00",
@@ -269,17 +280,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Funcionário de marca paranaense de sorvetes morre em acidente na BR-277 - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EVE9fUE91TFQzQUtyVUZCUEVXaVg5V2I2djI1U19nUW5mTmxwRUV6dFpzSDh4MTloam1UdHVKel9RdlF5WkZvdFJCQTBoWFllRjctRzhQSEd5Si1UMlNBaUplUlpaRnpyeFZSY0o0Sm9KZDdaSU50ZC14OFBRdGvSAYQBQVVfeXFMUHBka1g5dF9NaXFsVk5ZUm1VcDlwbkU2eW4xNFVpU200ejNBQU9vNzdyODE3S2sya3NGXzBQUHBxNmpUVmN5SERvcTliVlBrQkVXVEQ2SFo0NUUxd0ZkZ25JUmx6TEl2Yi1HR3B4NHhscTRvVzdaYzJNd2Rqa2xkWHliMkxH?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-22T14:14:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -613,6 +613,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro e moto deixa dois feridos e causa congestionamento na Rodovia Anhanguera, em Sumaré - Portal VV8",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUHkzU2FTREI3aDV3ZlN3TW9XQ1FWTzJaT295dWVmWURSVDdPRi1GSHlZWHozdGlSTGJTN2dmekF3bXpqVlpEc28zQ3lyNUFReWNfelRMM01iTzNpdzFRUXk1RXhMNXdnOTJreXFjcGdwaTVDcS1nZy1Rc3B4MHBsUHBSX0UwVmlLNXNzNDRWWUNoZVRZazNveXlSM1ZoTGdielNGOEFrRHBLNHl3QmRNNjJKSlBCNkdCem9pZGVxd3FvSXNxV05VbU9HX2hzQnpCSW96VVg2RmVPUQ?oc=5",
+      "fonte": "Portal VV8",
+      "publicado_em": "2026-12-22T08:09:55-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
