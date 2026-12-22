@@ -1,12 +1,45 @@
 {
-  "atualizado_em": "2026-12-22T03:50:23.815198-03:00",
+  "atualizado_em": "2026-12-22T04:19:52.902296-03:00",
   "estatisticas": {
     "critico": 25,
-    "alto": 16,
+    "alto": 17,
     "medio": 12,
-    "baixo": 34
+    "baixo": 33
   },
   "itens": [
+    {
+      "titulo": "Tráfego intenso na Via Dutra antes do Natal - Via Trolebus",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZTQzd0pNV3VMUEM3MHdfTjR2VUZXRlNMb2RHeTJWZWlwQmlId3N3U1hSajE0THJQbGdwemNWbnQtME1uOHFEcmJvQlQyaTBTUTdpczU1RGEway0xZ05XWnE5cjdhcnZONnYtNFRJaHRIbUdBQ1ltWnZtYWNlN1FxV1I3UmVEZw?oc=5",
+      "fonte": "Via Trolebus",
+      "publicado_em": "2026-12-22T04:08:02-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Fernão Dias: acidente fecha pista sentido BH - Via Trolebus",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORXV6akk2alJiM2hqOFBiaUhKc3VWUDFRelZja3FXTzlmMTZsVzBGelNMM2sxU253STI0ek1CbTlwQzNLckdkTjlTTzRkaHk5a25iUTlHZEdfb0l5cmxESEt0OW9IUFNJajFFY20zUm1vckxQLUFna1czNTBXOVJVdVZuTmp2dw?oc=5",
+      "fonte": "Via Trolebus",
+      "publicado_em": "2026-12-22T04:03:30-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Ponte na PR-411 é liberada entre Morretes e Antonina - Jornal Ponta Grossa",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONW1QSkRLdEhJRktqUkJMQ1I0M2ZNUXctaHVad3QyalI3ZWQzb3ZHSUplcWdpSzRWSUtCXzdaajJtZjNMSmEyeWNncUZXU0l2WE9GZHVjSHl5QllfejhPVlFGcFZrZ2dkUHc2LUFlVzM4ZXlUTW0yeVpRTmRWdHFwa21oWFBGeC1NVFFqbGtkZGdXZEhYcTdSSHNoTWdHMWZ3ZmVEMDdvYw?oc=5",
+      "fonte": "Jornal Ponta Grossa",
+      "publicado_em": "2026-12-22T03:56:56-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-411"
+      ]
+    },
     {
       "titulo": "BR-277 ao litoral deve superar 730 mil passagens - Jornal Ponta Grossa",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnJnVU4xUUxKS3BrVkpBcEZfa1BUWWpQUWx0YWZHT1R2SW5tcTg5SmN1UmlXbzlKTDN6b01GbjRuaFFtS0VjcGFXRVJPdXZwRVNnX0RMVHpoSFotcTZibXlYQzV4ZFUzVFVfQzZRc1hONE01S2pKZUZPcFdkaGlhOHp5NFFVLWRySzlfTUhVSlFCZ2NnUjJhNC1zR1N5dDAwdnc?oc=5",
@@ -262,9 +295,9 @@
     },
     {
       "titulo": "Batida frontal mata motorista na BR-277 em Guarapuava - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGtieUQ1UGNyNHRocEdpYTZOTlJITFpEUkxHa3ZiTlE3MG8yR2JDS1oxNlBsLXY3Z2U5LXhWNmZwWXlhQktUdm9vNElMTjAtY1BSM1hSMjJEaWhfTi1HTS1wUjhNbGlCM2ktVnVPdjN2QzBVRm1HOEFSS0F5b1JVOVMzTkRDbWw1N1RIWm5YYV9jTkNOcWdyemwzMG9Zai1NUHfSAacBQVVfeXFMTmJiMUtCT0RZajZJSTQxYWp5aTl6ekZzQU92MEJzQ29wNU0xcThzUEdsOTdDR0RRdlJ4dXpPTnJGU0xLemNUd21OSjZYaU10SmNUNzM4VU05SVpodmdtSVNFazZ6em1ZMWhaQUpoMnB2YXRYNHhwMnFHNjlheUlZTWp5VWNPVGRibkQtVWQza1N1R01ITlRveno5TzVzNGpPSGtLY2lfd1U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYmIxS0JPRFlqNklJNDFhanlpOXp6RnNBT3YwQnNDb3A1TTFxOHNQR2w5N0NHRFF2Unh1ek9OckZTTEt6Y1R3bU5KNlhpTXRKY1Q3MzhVTTlJWmh2Z21JU0VrNnp6bVkxaFpBSmgycHZhdFg0eHAycUc2OWF5SVlNanlVY09UZGJuRC1VZDNrU3VHTUhOVG96ejlPNXM0ak9Ia0tjaV93VdIBpwFBVV95cUxOYmIxS0JPRFlqNklJNDFhanlpOXp6RnNBT3YwQnNDb3A1TTFxOHNQR2w5N0NHRFF2Unh1ek9OckZTTEt6Y1R3bU5KNlhpTXRKY1Q3MzhVTTlJWmh2Z21JU0VrNnp6bVkxaFpBSmgycHZhdFg0eHAycUc2OWF5SVlNanlVY09UZGJuRC1VZDNrU3VHTUhOVG96ejlPNXM0ak9Ia0tjaV93VQ?oc=5",
       "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-21T17:05:00-03:00",
+      "publicado_em": "2026-12-21T17:05:08-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -316,17 +349,6 @@
       ]
     },
     {
-      "titulo": "Mais de 3 milhões de veículos devem passar pela Fernão Dias nas festas de fim de ano - Portal da Cidade - Pouso Alegre / MG",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSGFtVV91dnA0QUJvNFh1TThhYXlBUWNwOXB5elJFU2x3enBtNTNfUGdfa2NnV0I4bEtPbWRfOWZwMEs4LXlKb2xaRTZONjh2WktIVS1tXzFkLVptc3hqUXd6X04yaHNCMTRzTl9fSjZTNzlJNHQxSG5FN3BrQVdMTXJwc3RFVExYWVRQV29zVFZGRml0U1o5c213WndVdUMwclZWU2o5T1M5TlpjZTFlZUhweHpGWjB2YjRGN0xSM3VkOHNTdVlQSVRVQV90RFpwNklEOE0wMGVMUDIt?oc=5",
-      "fonte": "Portal da Cidade - Pouso Alegre / MG",
-      "publicado_em": "2026-12-21T16:25:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Motorista de 40 anos morre após acidente no km 225 da Rodovia Anhanguera - Porto Ferreira Hoje",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSDNDS3FldDRaNno4STVoQ0pQaWhRM3VqUVdrRzVzYjd6TWlXdGlFTWN5eGdwc1NQQTJfN2FzcEFoSHIzTkdoZXZiRWZ2YUVyU3c3SERMZFQxQmhVVjExMUJYWkVQaDlLVFhhV2pTckIzclZFajlHX3ZXS2NmY0ZYb05KM0pXZDBPcWhsWElZcnA4M0dxS2hIcHd4X3hFaTNWbHVIMnF5SGMtZ1V4d1V2Yjgwc2kyVkNTem1IZVVGVEdaOFFoNV82OA?oc=5",
       "fonte": "Porto Ferreira Hoje",
@@ -368,17 +390,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "BR-277 deve receber mais de 730 mil veículos entre Natal e Ano-Novo; veja a previsão por dia - JB Litoral",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdjVXUDQ0THNHMWthanFvanV6Q2FGaEdYOUZoOWFLSmNvSGVjQ2xidlNYR3dpQnVHT2JsRjRWVmFEdjhpc0FydFdpcFkzMWFzY0xiaHV1Q2d6Zk5Cb1dSRXhDamNpUmJxZzhBZDQyYmJMeXJUUFlJeWRWQVNtZ25KNGFoUVdxS0owUm52eUpPZ1lzSkpIUVdXeldxWmJkTXFTZk5qdzJGOExhQ1FrR0ZMNl9QaWRpUGwwc0hiblA3UzBQNDQ?oc=5",
-      "fonte": "JB Litoral",
-      "publicado_em": "2026-12-21T15:00:59-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -909,17 +920,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Tragédia na BR-376: família arrecada R$ 28 mil para levar ao Acre corpos de casal e filhos mortos no Paraná - GMC Online",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd1JhOXloZjBWQ3VhbHJvUzV3ZkR0dUdrNEdIR1dtU1V4SDRHR0d4TWZaYmVRaW1lRko3MTBFMF9odFBod1JQZDFRRVhCd2lrSDJJemtRTFB1Z0pPZ096dzl2LURGLWNHRDNrSFhQa3JqZkRMaks4TDY3bllsNlh1UmlDU1czSUpVRm1GandPREhVUmJySkwxU2t3OC0tYndDdERtUjAta2hvenBZT2pER1EzdVByR29FeTZWbGFQSXAzaHBaX0pLZmNYMlI0ak8xSVZhU1hmbnZib2xlVE9aONIB5gFBVV95cUxQaDVULVpiQ3FheVRvUHlXX2xyTG10MXZNRHpOQ1cxbEtFSllaUk05ZW5nS0RHQTZlN2YyRTZOUU55WHRGNWxxeHpEQnhDeU9DUTJSbXJDTkNmNUFBMGNNaTJ4U2xlRVpGcURicV84LVZKMlNWNUpKU3kta1RIQ0FzWlYxVWY4WC1ZMTFwdkdSam12OTVBdThrTmViNnhLLXhwRTBBYklkVTYwNVdqdGV0VFhDMV9kY1Nmc2ExQm44V1lhTXdaWWhJanZGbFk1dG0yR1ZkUjV1aUdwT0E5ODVobnpKaDBHUQ?oc=5",
-      "fonte": "GMC Online",
-      "publicado_em": "2026-12-21T08:24:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
