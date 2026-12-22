@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-22T12:16:26.291559-03:00",
+  "atualizado_em": "2026-12-22T12:17:10.987342-03:00",
   "estatisticas": {
-    "critico": 20,
-    "alto": 21,
-    "medio": 12,
-    "baixo": 30
+    "critico": 21,
+    "alto": 22,
+    "medio": 11,
+    "baixo": 29
   },
   "itens": [
     {
@@ -48,6 +48,19 @@
       "resumo": "",
       "severidade": "alto",
       "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Rodovias federais têm o maior número de acidentes desde 2018; BR-116, BR-101 e BR-153 lideram em gravidade - Blog do Caminhoneiro",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYm1UbGlVQnh4MkNZQldEbENkcUtDRjhoVElYS21vdjBwMzB6TVc5VU5JNU5fQWxOOXBwamNoNGZpbEY4MGdhX1hkMml3ZnpUQl9yT1lBeWhLUHZKdzNTWTBuOUpsZUUxd3hGN1I2SjZyZG54emtnWm9fOTAtMERfRWxyeUN6ekpsNWtnVWgzVGE2bEllb3NTdjBfQXVTeXJwQVM0aFFoZ3owaFcwdFktbzlKRXRMNmU4QUxIbjRGQmlMQW1Fd1pSTUxfVU5kRUNoOC1wakVwV19WVTJo?oc=5",
+      "fonte": "Blog do Caminhoneiro",
+      "publicado_em": "2026-12-22T10:34:39-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116",
+        "BR-101",
         "BR-153"
       ]
     },
@@ -149,17 +162,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Alívio no bolso: pedágios da BR-153/414/080 seguem sem aumento, mas reajuste ainda pode sair neste mês - Estradas",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPalZ6Qm5ZcXNnSHhhRDdyQUtLV3dsd1pzRmNPT3lQUUNuWEcwbko3Vlc1bER3bTJHUml3VmoyTU1sd1NjUmJZRGkyYUQ2U2JFaHJObmxlTFFlMmV6T3BBaDVaVS1JLXRqejB1c1FzR1Q3Q3d1dEltTU91SG5OcUMySmpXWU12MVpDT3BCLVJUVUpnSVJ0czUxdnducDMtcnhhcmJjdWxPRWc2TldjSHVFOVZHYkdTN21kanF1X2FjODVpZ0k?oc=5",
-      "fonte": "Estradas",
-      "publicado_em": "2026-12-22T09:52:42-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -671,6 +673,17 @@
       ]
     },
     {
+      "titulo": "Motociclista bate na lateral de caminhão de coleta de lixo e morre na BR-153 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbklxYUhQcXFGckpKMnFGb2tjcWtMZzFtTklaekdnVWJ2T0Q4cGF1bzhwaThFb3dKVlFsTFpIUWV4MWMzdlFxbW93b2dHZ3NJQlFnbmlYdC0tWmx2UkFLVDU5eVpjR1Q4RkMtdFFjeU1MWjcxQkFxZ1JCSS11Zm4xVk9PMlVWOGJTQlRfNDNzcEczV2o4aUpyMWNtbmx4RXU4SjVpRUthYkhpb1Q4VzZhdV9IQmg1OHJEcTh0YXhSdVdwbU5xdGhHT2VLay1kWF9u0gHfAUFVX3lxTFB4SS1WR2JsLUlDOTkwNXdmUG5GYzdObVZQcS03TTFyemw2clktR2RhUGRPMlB1RDhMWWMxalNiNHhsbmx2UlFNT0Q5LUZ1MEY4VlJxZmp3RDdOcUNmU0ROVmZvSFBwSGszRmhvbjc4Y0VJVmxVRlR4aEREYnFyTmwtVHQ0NWpZVkFnMlUxTXRrczRQX3U2bG5lZTBFeVNLMUl6QnR4NjljUzlheDZSVUp6dTkwbmotMC1jZmRxMEhjNjVNUzJIbFg5cDNsNUw5VzVHQlBnUUZlM3d0NGxmMFU?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-21T15:51:09-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Mãe e filhos ficam feridos após carro capotar, derrubar poste e parar com as rodas para cima na BR-369 - Prensa Mercosur",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb3pVM2FxMXREeEZBelF5TUFnVExTamRvekNrc3IwZ3diVmxoZ1hvRzhJa3Y1dThkZ09BTkZXMy1ZcWlyWlhIaERILUVndExwSklabVJIN0pPVWdISUdBM19DdWNGSVNhMHFMeUh2c0MyWndsaDgtb3EwcVhWdENTNEJUOFljSm5Sa0hLWUFhcDdlbjlDVmhuTG81Y3RjNk11X3ZLM2YxZ3RFbnNvTDZWRWdZcF9HVW9qZFNhMU1jSkJ2aWQwcF9sREdmR2dyZ3VsNUJpQ3ZWWQ?oc=5",
       "fonte": "Prensa Mercosur",
@@ -869,17 +882,6 @@
       ]
     },
     {
-      "titulo": "Ônibus com mais de 50 pessoas tomba na BR-153 - O Popular",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTlBcTM0b2d3aXZGVjdlYU80cnZCM09kQkEzOF9MalFTSHp5Y3plOHpzM1E4MG5wQ01GNlJWWVFxOG9VanNKdmk2UHJSRGtuZHdKSzZXQkN5THRwVkI3WlRRUTJsbjlLUFQzU09scUxtOGtRd2dHQmhmdk9pSGh3blB3ZkpJRjVyOXBuZUljcGg?oc=5",
-      "fonte": "O Popular",
-      "publicado_em": "2026-12-21T12:47:49-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Colisão traseira entre Chevette e carreta deixa cinco feridos na PR-151, em Jaguariaíva - P1 News",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMlItQ01yaThaOHprQWtrdXpiamozX0NaLWVpYWJmeW9hNGFsbzBZS0ZteUt4WWRmU0p1eldBT3h4V0dRSnd3cTFha0IzbHV4VU5FMlI1Y2IySHd0RVg5dTc2VDBYd21NeFJmSU9ldEtqZDVObVc4LTI4YVowZUtiaTJzQWRZQ1RNMjlNQ2duel8zM3RjS1FCME9sVlBKZl80SUE2Y0FBSG02V0wtSzhoZnJrcHhERFlZdFE?oc=5",
       "fonte": "P1 News",
@@ -902,6 +904,17 @@
       ]
     },
     {
+      "titulo": "Ônibus de turismo tomba na BR-153 e deixa pelo menos 11 feridos - Diário de Goiás",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGw5TkxMMkNyTEhOdTRnbWRha0VzZF9LSFRwdE51NzJBM0ZVQWFzR01VcVk5TnZjOExod2NPcDhoZ21qWVlWVDZDTXFKNTlxWDRJejdGdTdYcDF0ZDJsc3FlQ1ZUaUJIdFU1UnJadGFadmhITXpCb1EyRlJOakpjVFhUUXFKVXdoajZQUUxadnBHQllaTzVWU1RJa1pRMGRRbVE?oc=5",
+      "fonte": "Diário de Goiás",
+      "publicado_em": "2026-12-21T12:30:06-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Motociclista fica gravemente ferido após cair na BR-376 e ser atropelado por caminhão em PG - Em PG é Assim",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMjc1YURGVTNlMTdGMjRkbHIteDJLS240VWo4dUpybmxBaXNvem00QzA0amFhSVlIbkRSQ2VLcVFUUkVTZkppTjM2OWpGbllmRDl5NDAwbFRzZkYzcDF2d1NGQmx5bGlQcjVwUk5yNmpERWE5UWlhVTdIU3FqLTFTM0FGZklQWnFJc1hjamhjUnNQd29MZEVIZVd2bldjdw?oc=5",
       "fonte": "Em PG é Assim",
@@ -910,17 +923,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "BR-101 tem congestionamento de 17 km na região de Itajaí nesta segunda-feira - CLICSC",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWVBKcDVrcnhoazctZWNGdlpfbGwxWVFHcGRZQUtrYWtacHkzUExRMGd5MkwxS1kxRkFubXFxUXdSbWFzVmRMdnZRU2VhRVhnU093TGJqa2tTZkx6VC0wd0tydVI0RnE1dWtkMXo1ZWM2N1NWbmdTM2xqMXNwTFgzeUU0QUlaMGhnbUxCMG9NMmhRZw?oc=5",
-      "fonte": "CLICSC",
-      "publicado_em": "2026-12-21T12:16:31-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-101"
       ]
     }
   ]
