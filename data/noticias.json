@@ -1,12 +1,24 @@
 {
-  "atualizado_em": "2026-12-22T15:15:13.621221-03:00",
+  "atualizado_em": "2026-12-22T15:19:16.081164-03:00",
   "estatisticas": {
-    "critico": 22,
+    "critico": 21,
     "alto": 16,
     "medio": 11,
-    "baixo": 23
+    "baixo": 24
   },
   "itens": [
+    {
+      "titulo": "Acidente na BR-470 deixa três pessoas feridas em Bento Gonçalves - NB Notícias",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd1dVOXRMYkhmZmtMMF9MUk4xckFXUHRQTEFIVVVZbFpENWo2aUhWRDhTMWNwblRSN3pMSHBtSWNRNFZ0bmd3TkJBbW1xNUs4aUtCSXRvSWxNOVRONUdDelhoX1phclB3Y1B1MEdUaDM4dlRqaTIwM3JwWnZ3VWNkQ0kzakdDOURWN09rSlRnZ2o4ZWZfUS1BM19ydDcySnZPOTYwem5FZXRWb2RzMUE?oc=5",
+      "fonte": "NB Notícias",
+      "publicado_em": "2026-12-22T15:02:06-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-470",
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Médico anestesiologista natural de Irati morre em acidente na BR-376 - Folha de Irati",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVmhsUkM0c3U2eHQwYVRmdG9aOXJXb0w0T2lGX0c4RUUxVHlYQTdRLTAtUzB1WGdGamZ3N3p0elBUd3N4VURWM1JjSlRhemZWZE9oSjB0UTNGVVQ0c3Y0UXE1QUpoNlJ2bjN4d1VJVHZVTEhCMEhJTDF1M1NkUE5SSXU4aENNRlBERmdUYUp5YlB6TU1nUDRFSlA5Y2FGZw?oc=5",
@@ -38,17 +50,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Vendedor de empresa de sorvetes é a vítima de acidente na BR-277 e recebe homenagem - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmdSMDZGenFDbzVCa3RWRUV4SUlGTFRpdDc2MmRxTjBzSkVfVWhuekJYUXNBQ1ZIS3dIRy1QWE5UNkxlZVBKM0QxQm11bUtRVHN5TEN5elliek94UXVnbmZkT0xuUHBvLXFSVVVKYU00dnFqRTRPa1BRLTJub1NGTUZHN2U1ZnZiTHdfeXhaMDVwX0lpMldmcmtTdmNHQnpIODFHM2c0Skp2b0pY?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-22T14:28:47-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -96,17 +97,6 @@
       ]
     },
     {
-      "titulo": "Acidente entre carreta e barranco deixa dois mortos e um ferido grave na BR-101, na Bahia - G1",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTk5TldJSmlyRGlGRkFzbmpOYzdSZVd1UVRoNDlUYjU3N18zWEN5TGFSTXByaEVpMGxjVXZnanBocWFXNEMtdzFKc2hjdFV2OWVvNlhMYWVEUlJZa3BLOWFzdm5ReUI0WFd2bFY5RExiTTBRcFZsWXo1XzNiQUVodFdHOVFlSzJXcU5SUlg3OG9BVEZnN3ZQT1plTdIBqgFBVV95cUxOZG9ka05YZFVoSHMweHJ1TkN0aVl0Q0thNHZWSlQ5UFBkSDNvM3ZRMzhrNUhOaEFjSEpJWkxmeWFyQ3Z5ZzBLUUJCck5fajFPemZtSEdrcmg4dTlnM1A0V25kRHV5TFl6dWNTRi1wVkkyVmJGQkliZ2RYRGMwdnY4VkFiNTM3R01jUkRSV2pubzRuREE2V21OT0REUzNISHpURHcyeTc2cy0zZw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-22T12:32:51-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
       "titulo": "Batida entre carro e moto deixa dois feridos na Anhanguera, em Sumaré - Band",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEstZWp4YjlGY1Ixa1N3N3JQWVpocHB2Z256ZU5XclhUWGZqNzBMUTJyN0E3ekpkcFhyQTJweTNtOWJyX0tkUElsVWVzZ1RzSjRvbFdJV2JQaVdLa2s4YWp5d181M0JyNGpfLTNMX2dGUzFVTm4zcVNKdXFwd1E1WjJpQ1BJTE1zbVFudENVVVJnY1BXSVdUTl9KOVlyRUc2eGdFT0syYw?oc=5",
       "fonte": "Band",
@@ -115,6 +105,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "730 mil veículos devem passar pela BR-277 entre Curitiba e o Litoral no fim de ano - TVCI",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWnpxdmxtRFVzUWNBMHhkVTljRU8ydVZpVmFaUkFaMjhkTktxb2hHTHpnMGhWdlVVT0RSemZIeTgyNEl3NmZWRTRhU0FVT1dEbDNmRlFFOTNvSUQ1NnFxUkhERXhoU2NhYzQzVFEyMTFSZ2JjcVFMZTVfbmpiYUJuS0lSZEEzd3p4ZjZLTmFXbjFZamNhN1kweF9WWkRXWjZfX0t3ZjNyVzJ5S3dhSmdybTh3?oc=5",
+      "fonte": "TVCI",
+      "publicado_em": "2026-12-22T11:42:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -708,7 +709,7 @@
     },
     {
       "titulo": "Batida frontal mata motorista na BR-277 em Guarapuava - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGtieUQ1UGNyNHRocEdpYTZOTlJITFpEUkxHa3ZiTlE3MG8yR2JDS1oxNlBsLXY3Z2U5LXhWNmZwWXlhQktUdm9vNElMTjAtY1BSM1hSMjJEaWhfTi1HTS1wUjhNbGlCM2ktVnVPdjN2QzBVRm1HOEFSS0F5b1JVOVMzTkRDbWw1N1RIWm5YYV9jTkNOcWdyemwzMG9Zai1NUHfSAacBQVVfeXFMTmJiMUtCT0RZajZJSTQxYWp5aTl6ekZzQU92MEJzQ29wNU0xcThzUEdsOTdDR0RRdlJ4dXpPTnJGU0xLemNUd21OSjZYaU10SmNUNzM4VU05SVpodmdtSVNFazZ6em1ZMWhaQUpoMnB2YXRYNHhwMnFHNjlheUlZTWp5VWNPVGRibkQtVWQza1N1R01ITlRveno5TzVzNGpPSGtLY2lfd1U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORHhhbnBfaFBGeTVZbTlZeTdRazZNT2tIanlaMF85cVMybzZuVmxFZ2t2d0VuMG5HeXlLSFMyaTJKcW9MeGN6dUpoa1BmeWtMc0I2cGIzaXNSLTk2dThHOVhwUGhrR3VUTC1ZckZNRDV3d2p3aGhzUldPcmR6bTVGRmdpZm5wQ2tkRHNSaF9acXVFcVNYZGpDZG80SGl0YWtHTXd1bVpmNDg0QWJleXNyY01OR1VyUVJx0gG-AUFVX3lxTE00YU1zMUVjTUdJOGhvQ2owX2tUa0U1Zlk3QlByMkpsNXFUWmFZLUloN1pmT3pkTGxMRTdxSWRtZVBkLXp5ZGt1Q0lmdHctMGJ4UEVHSkl0R3hNc0d6YU93dXcxc0hGNjFxUFBCYWxMc1lnVkM2aVU5RGhUWGxVaFJ0OWVUUFNqY2ZMMEdGMjB0ajVERk41dEprdkIzTXZBbkd0a1FfZFNIemtWSWFzSlBnbzZEUS1IMnhDVnRUVFE?oc=5",
       "fonte": "Bem Paraná",
       "publicado_em": "2026-12-21T17:05:00-03:00",
       "resumo": "",
