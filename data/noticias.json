@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-22T11:55:38.225492-03:00",
+  "atualizado_em": "2026-12-22T12:16:26.291559-03:00",
   "estatisticas": {
-    "critico": 24,
-    "alto": 23,
+    "critico": 20,
+    "alto": 21,
     "medio": 12,
-    "baixo": 29
+    "baixo": 30
   },
   "itens": [
     {
@@ -48,19 +48,6 @@
       "resumo": "",
       "severidade": "alto",
       "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Rodovias federais têm o maior número de acidentes desde 2018; BR-116, BR-101 e BR-153 lideram em gravidade - Blog do Caminhoneiro",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYm1UbGlVQnh4MkNZQldEbENkcUtDRjhoVElYS21vdjBwMzB6TVc5VU5JNU5fQWxOOXBwamNoNGZpbEY4MGdhX1hkMml3ZnpUQl9yT1lBeWhLUHZKdzNTWTBuOUpsZUUxd3hGN1I2SjZyZG54emtnWm9fOTAtMERfRWxyeUN6ekpsNWtnVWgzVGE2bEllb3NTdjBfQXVTeXJwQVM0aFFoZ3owaFcwdFktbzlKRXRMNmU4QUxIbjRGQmlMQW1Fd1pSTUxfVU5kRUNoOC1wakVwV19WVTJo?oc=5",
-      "fonte": "Blog do Caminhoneiro",
-      "publicado_em": "2026-12-22T10:34:39-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116",
-        "BR-101",
         "BR-153"
       ]
     },
@@ -717,14 +704,14 @@
       ]
     },
     {
-      "titulo": "Homem de 51 anos morre após colisão frontal na rodovia BR-277 - CGN",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXNaX3FkdU10eEhLV1k2RG1jVlV2Vk5zUDdndGlOeVpXYlF4NUlUaUlJbllaZ2xoYWRxOEFURGRZVDdSMnlfRURVWVl0aUZlSVNPN3JLVWhGbG5aYTZ0WmVsZzY2cTZnQUg4TXdYemljS0djOFc0XzZELWROcnZNb0pHdGprUmt2bE51WkdsN096TnNLcW16eW9aeDQ?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-21T14:45:00-03:00",
+      "titulo": "BR-376 recebe serviços de manutenção em Paranavaí e cidades da região - Portal da Cidade - Paranavaí / PR",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT2dfelZEUnFkNm5CcVU4SWlJa2kwcGliNUo4TXNpaUJqMUJvVVdZdEcwd1BHdEM5bXJfbUlBVkg1cTdDV1lDQU8xTi1XMHJmY0d3emhfNTdBY1BRV3dWUTU2OUNxdFRGRWRLeGxmODJoWFhZTVVsdU1UbEluOUE1UXZPdmJCUnRIUmtSZE82WUJ6YV9MUVl3M0RYZE8wVl92bE8ydk9MaDZ1bWVvRWtrSjR3TDVFX0ZNSWRYM2wwOHJnbzZKRkE?oc=5",
+      "fonte": "Portal da Cidade - Paranavaí / PR",
+      "publicado_em": "2026-12-21T14:42:00-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "BR-277"
+        "BR-376"
       ]
     },
     {
@@ -882,6 +869,17 @@
       ]
     },
     {
+      "titulo": "Ônibus com mais de 50 pessoas tomba na BR-153 - O Popular",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTlBcTM0b2d3aXZGVjdlYU80cnZCM09kQkEzOF9MalFTSHp5Y3plOHpzM1E4MG5wQ01GNlJWWVFxOG9VanNKdmk2UHJSRGtuZHdKSzZXQkN5THRwVkI3WlRRUTJsbjlLUFQzU09scUxtOGtRd2dHQmhmdk9pSGh3blB3ZkpJRjVyOXBuZUljcGg?oc=5",
+      "fonte": "O Popular",
+      "publicado_em": "2026-12-21T12:47:49-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Colisão traseira entre Chevette e carreta deixa cinco feridos na PR-151, em Jaguariaíva - P1 News",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMlItQ01yaThaOHprQWtrdXpiamozX0NaLWVpYWJmeW9hNGFsbzBZS0ZteUt4WWRmU0p1eldBT3h4V0dRSnd3cTFha0IzbHV4VU5FMlI1Y2IySHd0RVg5dTc2VDBYd21NeFJmSU9ldEtqZDVObVc4LTI4YVowZUtiaTJzQWRZQ1RNMjlNQ2duel8zM3RjS1FCME9sVlBKZl80SUE2Y0FBSG02V0wtSzhoZnJrcHhERFlZdFE?oc=5",
       "fonte": "P1 News",
@@ -904,17 +902,6 @@
       ]
     },
     {
-      "titulo": "Ônibus de turismo tomba na BR-153 e deixa pelo menos 11 feridos - Diário de Goiás",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGw5TkxMMkNyTEhOdTRnbWRha0VzZF9LSFRwdE51NzJBM0ZVQWFzR01VcVk5TnZjOExod2NPcDhoZ21qWVlWVDZDTXFKNTlxWDRJejdGdTdYcDF0ZDJsc3FlQ1ZUaUJIdFU1UnJadGFadmhITXpCb1EyRlJOakpjVFhUUXFKVXdoajZQUUxadnBHQllaTzVWU1RJa1pRMGRRbVE?oc=5",
-      "fonte": "Diário de Goiás",
-      "publicado_em": "2026-12-21T12:30:06-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Motociclista fica gravemente ferido após cair na BR-376 e ser atropelado por caminhão em PG - Em PG é Assim",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMjc1YURGVTNlMTdGMjRkbHIteDJLS240VWo4dUpybmxBaXNvem00QzA0amFhSVlIbkRSQ2VLcVFUUkVTZkppTjM2OWpGbllmRDl5NDAwbFRzZkYzcDF2d1NGQmx5bGlQcjVwUk5yNmpERWE5UWlhVTdIU3FqLTFTM0FGZklQWnFJc1hjamhjUnNQd29MZEVIZVd2bldjdw?oc=5",
       "fonte": "Em PG é Assim",
@@ -934,50 +921,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Motorista de 51 anos morre em colisão frontal com caminhão de botijões de gás na BR-277, em Guarapuava - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDF5VmhYcFNaZzRreWhMb0Y1dHplekZFU2poVlZKMUw2S2M3Wkk5MV8tZ2N2bVdqbVZpbHFURVEzaEJtXzliN0djbS1CVXp2cWgzSG44WGx6U3FTS1Z4dzNpbnQ5TTdtNTFiY3h6aGR1XzBBS2hLQ20yQ3hyc2czWWpES0o?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-21T12:15:17-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Bebê de sete meses é ejetado de caminhão após capotamento na BR-476 - Massa.com.br",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwb3VMY08wY0VjMjRBUXhFZzVYcjNyN0NQT0JUbVdYX1N6djN4dHJOSlR0MU1LR3JHNlQwOHc1Tkt1UV9xYWlPb0o0alVWNE5kZ0h4SVF0MlJvSkdhdFc2bEUtU2s2ZURNcmdCUk9BN0w?oc=5",
-      "fonte": "Massa.com.br",
-      "publicado_em": "2026-12-21T12:05:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-476"
-      ]
-    },
-    {
-      "titulo": "Ponte da BR-376 fechada: qual é a rota oficial até Dourados? - A Crítica de Campo Grande",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzBpaTRMWDBtUFJ4Y3Y5ZGlxeWpnajVTcFlSTE5aMHNJZnlUY2pGa1RPWWNJVU1qMnpXdktCU1RmZWtURDhyWWhOMTEzb1V0V1VwbUQydm56TGxFOEE0cDFWMElNQy1INUpFU1ZIXzlra25hcUx1X0JqMlVwWmh3bXZXbFZReDhoalZJMUNQbm5fS21xQUdBNEo0ZHg?oc=5",
-      "fonte": "A Crítica de Campo Grande",
-      "publicado_em": "2026-12-21T11:56:53-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal entre automóvel e caminhão deixa um morto na BR-277, em Guarapuava - SOT",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOXzhIMzZBMTU0d2pCT1lpTG5pTXBndVdzU0JMZDFrZEdCVGllR1BvcnByQVh3dUFsU3IwVmk2emJodUNvcFNwTWZSeDAtc2FqdmdtNVBEXzR4VjRoOXlJTms1THRPWWxWMFpjbGxTejAwOTVQd29CSGtSOG50UmhDRXlPbjh5VjRGSnFEQWNsTWhrMXh4RXFaRmNqMGlPcDJDcjBZbzh5b0RfcjhtM3FOZ0VkWVI?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-21T11:56:04-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
