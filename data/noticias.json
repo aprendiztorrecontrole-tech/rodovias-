@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-22T02:43:15.788103-03:00",
+  "atualizado_em": "2026-12-22T02:55:55.606660-03:00",
   "estatisticas": {
-    "critico": 26,
-    "alto": 16,
-    "medio": 8,
-    "baixo": 35
+    "critico": 25,
+    "alto": 17,
+    "medio": 12,
+    "baixo": 33
   },
   "itens": [
     {
@@ -27,17 +27,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motorista morre e passageira fica gravemente ferida após carro bater em palmeira na BR-381, em Ipatinga - Plox",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYnJSQ1hXT1k5WndaeHo0XzNab3dBYjdIVHdCbE5salBWZ1NRVFpjTDdSQnB0MHJyQjhoQ1NZbEZTUzhTd2N4UHRURkdFdWs0SG54OEZoMmE0Rk9VZjdhQW9tLXd2S3hMa0VvLTl3VEZaMkFxWWhBbGhLLTVsdDRPTjhSV2Y5T29RVHhvc1g3YUFMelpheHdiaFhLUy1WNUZIMXhWLQ?oc=5",
-      "fonte": "Plox",
-      "publicado_em": "2026-12-21T23:14:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -85,17 +74,6 @@
       ]
     },
     {
-      "titulo": "Homem morre em acidente na BR-381 em Ipatinga - Portal Diário do Aço",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN1pqNmNCb1pLbGpHNFRMSkxxcnl1MWwwaTJ2OVhIUmtscTFlMjFNYTFlYTdVVXc2QlE0Sm9JOE5xbm1JUnhDaWRDOTlyMmIwWWsxT25aS1lYek5JOHBNQUQxeDRHTjRXRFJjbjRFZGVTY19kdUxkVzc4cUQwYzFZSHI1dnJxYUFyRjJzTV93UHVlV01vU3c?oc=5",
-      "fonte": "Portal Diário do Aço",
-      "publicado_em": "2026-12-21T21:11:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "\"Fazia todo mundo se sentir bem\": quem era o dono de casa de festas morto em acidente na BR-116 - GZH",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQX3hnaEkxTWZ0dW5NT3dWNWlSQmVpQjN5V0xINy1BWFA5OS1jXzk2RnRxZS1qYmpxWDVlMXNGQlZQc09iV3JnX2o4emd3N3g1WGNrWFZXQUNPbk9tY0lfakt6LWZta2tCREoteFZ1S1JTSFMwQWkzMXZyZ1EtdXJMVFJsRzFYY3YtQmRqN1FDMjhBVXlGNHNrSFNtZEx5aEhFN1JqclpJSmlmczNPQVN1VTBud0dzLWtuUlRUWGg3YU85WkVpMlZOb1U2T1JxbG1nNjZESkVTeUJXQm5ieG9CMFRDNEdRWGVaQVZ3NWJrbEFIMzhfNmU1ejdNd29ZWUMyR0h5dkRrVy1jYmZX?oc=5",
       "fonte": "GZH",
@@ -115,17 +93,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Quase 2 mil mortes na BR-381: médica alerta para erros no fim de ano - Por Dentro de Tudo",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbXpZQmJWTmJ1Y0xabTI1WkZOU0RBZDB2S2R5SWlwcHJkN3pBYmdkLTc0d0NuZkVJTlVpTnJITzlaaTB0WjRiWjRsa2hIbF91ZDZhMjk2cXdPLUQyVUtubXZ3SXdUQUMxZ1FmaFkyRG1LZmhzODdoRmlFX3R3eHRweEtkR2RRN0hUY0hQS01sWnpDTHZrd0M3azdOYndSOE9V?oc=5",
-      "fonte": "Por Dentro de Tudo",
-      "publicado_em": "2026-12-21T20:00:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -192,6 +159,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Obras na BR-381 provocam alterações no trânsito em Betim e outros trechos até o fim de dezembro - Portal Agita",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUVo4eXZGRUhic0RReXFyQ3dKeTVVdU5xaU9wUTdkY1BKSFVkNXdVMWYwbWdNSUkzUGo0WG9LcDl1ck4xMU41QUdvZjc5b3lyYUVFaF91WFBITXRFS291MWo0QS1NN216Qm1feUpfR2ZweHl2bjlWdTZhNnVkVDVGT1Y2d3RLVVk0U3BLbGpsaDV5clJXZDZBUjNnS1lvRWhlYUtxYURDVTVWc0ZhYmM5QU0yckQ0Q0JWRUswTTQyT2I?oc=5",
+      "fonte": "Portal Agita",
+      "publicado_em": "2026-12-21T18:35:40-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -283,17 +261,6 @@
       ]
     },
     {
-      "titulo": "Batida frontal mata motorista na BR-277 em Guarapuava - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYmIxS0JPRFlqNklJNDFhanlpOXp6RnNBT3YwQnNDb3A1TTFxOHNQR2w5N0NHRFF2Unh1ek9OckZTTEt6Y1R3bU5KNlhpTXRKY1Q3MzhVTTlJWmh2Z21JU0VrNnp6bVkxaFpBSmgycHZhdFg0eHAycUc2OWF5SVlNanlVY09UZGJuRC1VZDNrU3VHTUhOVG96ejlPNXM0ak9Ia0tjaV93VdIBpwFBVV95cUxOYmIxS0JPRFlqNklJNDFhanlpOXp6RnNBT3YwQnNDb3A1TTFxOHNQR2w5N0NHRFF2Unh1ek9OckZTTEt6Y1R3bU5KNlhpTXRKY1Q3MzhVTTlJWmh2Z21JU0VrNnp6bVkxaFpBSmgycHZhdFg0eHAycUc2OWF5SVlNanlVY09UZGJuRC1VZDNrU3VHTUhOVG96ejlPNXM0ak9Ia0tjaV93VQ?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-21T17:05:08-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Motociclista cai e é atropelado por caminhão na BR-376, em Ponta Grossa - O Paraná",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE90YUtYa0NGSWdjcWlWS0hSTFpmVnBTenFCdXJaYWFnbExxcE9pYU5QMkhqbFRrY19MLXZGRklrcDZUdDFPbU1R?oc=5",
       "fonte": "O Paraná",
@@ -302,6 +269,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Nova 381 realiza obras de manutenção em trechos da BR-381 até sábado - drd.com.br",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONUt6WWUycFFNOE4tQlZheFc2QWRFSkp1RGptMWY1RUlfWGs5UktOa3g1OU5VaEk2X19ScnluenJ5Mk15NnRWMFFScmQ5NC03bG5zTHRNYTBkMXltYVlBeWpCcHZ3em9zLVdRWktHUlo2eDlldkRrLUVJQTlDZGV2b08zWWpjeU85cE9LR1FxbmpjQQ?oc=5",
+      "fonte": "drd.com.br",
+      "publicado_em": "2026-12-21T16:48:15-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -393,6 +371,17 @@
       ]
     },
     {
+      "titulo": "Homem de 51 anos morre após colisão frontal na rodovia BR-277 - CGN",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXNaX3FkdU10eEhLV1k2RG1jVlV2Vk5zUDdndGlOeVpXYlF4NUlUaUlJbllaZ2xoYWRxOEFURGRZVDdSMnlfRURVWVl0aUZlSVNPN3JLVWhGbG5aYTZ0WmVsZzY2cTZnQUg4TXdYemljS0djOFc0XzZELWROcnZNb0pHdGprUmt2bE51WkdsN096TnNLcW16eW9aeDQ?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-21T14:45:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "BR-376 recebe serviços de manutenção em Paranavaí e cidades da região - Portal da Cidade - Paranavaí / PR",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT2dfelZEUnFkNm5CcVU4SWlJa2kwcGliNUo4TXNpaUJqMUJvVVdZdEcwd1BHdEM5bXJfbUlBVkg1cTdDV1lDQU8xTi1XMHJmY0d3emhfNTdBY1BRV3dWUTU2OUNxdFRGRWRLeGxmODJoWFhZTVVsdU1UbEluOUE1UXZPdmJCUnRIUmtSZE82WUJ6YV9MUVl3M0RYZE8wVl92bE8ydk9MaDZ1bWVvRWtrSjR3TDVFX0ZNSWRYM2wwOHJnbzZKRkE?oc=5",
       "fonte": "Portal da Cidade - Paranavaí / PR",
@@ -434,6 +423,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "BR-381 TERÁ OBRAS EM IPATINGA, FABRICIANO E TIMÓTEO DURANTE A SEMANA DE NATAL - MaisVip",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeVdkRGNLNHlfN1VJazdpQXdmUmFzZFlBU0NxSEZXWWh0MC1ONTZBUUJPblVlRzlZWWNsUVozdVVVaVY4a3FzWmV0X2RQMlhBNHk4dlJjTkp1UWxhVDRNREJ6UGpwbnlUWVJiRkZuQ1lCQnFmZnNSTGxZOE5LdWtzcXVHZno5QTc4U2VsbmFiZDA4emFqSWttbjZob090UGEwSUVoZkwyWFFicVQ1MmtQTXd6MGRtb1lr?oc=5",
+      "fonte": "MaisVip",
+      "publicado_em": "2026-12-21T14:25:45-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -511,6 +511,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motorista de 51 anos morre em batida com caminhão na BR-277 - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdldHbzRCQndXTk95ckZMbHFTV0w3UGx5T3c2bjZia1MtWnFVZUdPRk93WUc5WHRsZVg1M002ZGVZTnRQSHhibnlkcmhBRENrX1dhc3h6VnJTTmdwekZBUHJkSnZwQlJLRzIyUll5NlFKMFdQLXhRT0JkYkZ3TkdGRWNPNTczZUxkUWtEbE84aHhzSW9GN19lSlhEQdIBowFBVV95cUxNM0hLSklURDh5U2FOV3plRFFaRU1qUjM5UHJScy1iMWlOel9saTBaVDhPeGZNUXFfd2pCX21sYlhPblVPYndNcUxlN2ktcG1IT1ZIaTd5STZhX2haR29EZVRtS2laT2VRajI4Zmc5bVc1U0FoamxWcHU5UmxsYzltLUlHZmp2ZjJkM0NwVGl5ZlVxQzROY3VocTlOazZaQW95aHBn?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-21T13:08:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -690,17 +701,6 @@
       ]
     },
     {
-      "titulo": "Gestante fica ferida após carro capotar na BR-381, em Oliveira - Últimas Notícias",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOallHWWE4VlN5WXJhOTh4QWdZUUhKUVJXYk1PTHRlbDF2U0lyRnhHSWQ0ZG4xa2RET3hTZFFJNU90WUQxckVpdno4NmxXYVpobGFXcGpRQmJWeUNPU3hlT2F4VkpJYnRULUFFcm1PSGs5NWR4cDE2cWVJNDhjV01CdmxzbHkxSmpSZ28yUW9HYkQ1c3kyMlhFd1hrcjFWU3RIbUxz?oc=5",
-      "fonte": "Últimas Notícias",
-      "publicado_em": "2026-12-21T10:59:47-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "ANTT aprova pedágio sem cancela na BR-153 em Jacarezinho - Portal da Cidade - Jacarezinho / PR",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTnozWWxMUXRPbmhpV05vSlR4WFRLQzFMdy1tMUczSjNrLVBHSDFjWXM5OFkxOU8yVjJOX3NVaG1ZcE1IUmNVRFlCV0xpem5JdEZpOUxBZ0c2RlFvWTVMUTJYT1NVUk1idmRxSFQ0b2RlRFg0OERqLUtjZElnYXZlbmp3TElTS1VIMnBYZ1JJa1c4MlNUMXZnd2pSd1lrdkQ5cW5MR3JiWkhwNi1oZHMzZlhtVktSQkU?oc=5",
       "fonte": "Portal da Cidade - Jacarezinho / PR",
@@ -720,6 +720,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Obras na BR-381 atingem Ipatinga, Fabriciano, Timóteo e Antônio Dias nesta semana; veja regras para o Natal - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNGg2c2hRNlZHdENnMWpzY3NIdlppVWtZYVptc0x3QmNOSVZpSVRqaE1Eb3FFM1FRMFlsOEhiX1RPWDZXU3hpM2s5RnBQM0Znc1ZnVkpHLW1rUV9yS01fc09EaXJLQzZELWh1c2QxV1JvdFRjNjNMUjNnTi1iVmtMeDB5MmlQSHBobUYwT2FEMXl6SGd2TVN4akVta1hKSVBHRFFnZ0E2RTdUanFRQVRLT3NlYnZ0cmZUellhdm5JNXVVdTV0cmpYWUlGY29va3dJNW1F?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-21T10:07:38-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -810,6 +821,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro e ônibus na BR-116 deixa adolescente de 14 anos em estado gravíssimo na Grande Curitiba - Litorânea",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHNhcFR4cUxjeHE4dVd0OEFydkdqX0RZWnRoekxUdWRienktWEZTVm9iQzZsWmhEdVhJa2tEMGMwbmZYLXp3TjdZZ3NnZ1oyYm85WmJ0MWwwWXhsVWc0N1VaeEU3aHZYYWRQTjVGMWFCZkk0TmI3Z1FFTl9vakM5VUpRZU84Xy1ZZEo5d1lIZUU1akhzOHBndi1jUkJ0ZTFsZWJMRkktblI3N1dHbXpuRERiM1RMNVc5cXA5N2dnVnFodUpKbGQyUHRB?oc=5",
+      "fonte": "Litorânea",
+      "publicado_em": "2026-12-21T09:27:03-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
