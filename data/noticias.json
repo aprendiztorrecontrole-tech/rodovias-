@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-22T02:09:47.646979-03:00",
+  "atualizado_em": "2026-12-22T02:20:12.072084-03:00",
   "estatisticas": {
-    "critico": 23,
+    "critico": 24,
     "alto": 16,
     "medio": 12,
-    "baixo": 34
+    "baixo": 33
   },
   "itens": [
     {
@@ -261,17 +261,6 @@
       ]
     },
     {
-      "titulo": "Batida frontal mata motorista na BR-277 em Guarapuava - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYmIxS0JPRFlqNklJNDFhanlpOXp6RnNBT3YwQnNDb3A1TTFxOHNQR2w5N0NHRFF2Unh1ek9OckZTTEt6Y1R3bU5KNlhpTXRKY1Q3MzhVTTlJWmh2Z21JU0VrNnp6bVkxaFpBSmgycHZhdFg0eHAycUc2OWF5SVlNanlVY09UZGJuRC1VZDNrU3VHTUhOVG96ejlPNXM0ak9Ia0tjaV93VdIBpwFBVV95cUxOYmIxS0JPRFlqNklJNDFhanlpOXp6RnNBT3YwQnNDb3A1TTFxOHNQR2w5N0NHRFF2Unh1ek9OckZTTEt6Y1R3bU5KNlhpTXRKY1Q3MzhVTTlJWmh2Z21JU0VrNnp6bVkxaFpBSmgycHZhdFg0eHAycUc2OWF5SVlNanlVY09UZGJuRC1VZDNrU3VHTUhOVG96ejlPNXM0ak9Ia0tjaV93VQ?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-21T17:05:08-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Motociclista cai e é atropelado por caminhão na BR-376, em Ponta Grossa - O Paraná",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE90YUtYa0NGSWdjcWlWS0hSTFpmVnBTenFCdXJaYWFnbExxcE9pYU5QMkhqbFRrY19MLXZGRklrcDZUdDFPbU1R?oc=5",
       "fonte": "O Paraná",
@@ -511,6 +500,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motorista de 51 anos morre em batida com caminhão na BR-277 - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdldHbzRCQndXTk95ckZMbHFTV0w3UGx5T3c2bjZia1MtWnFVZUdPRk93WUc5WHRsZVg1M002ZGVZTnRQSHhibnlkcmhBRENrX1dhc3h6VnJTTmdwekZBUHJkSnZwQlJLRzIyUll5NlFKMFdQLXhRT0JkYkZ3TkdGRWNPNTczZUxkUWtEbE84aHhzSW9GN19lSlhEQdIBowFBVV95cUxNM0hLSklURDh5U2FOV3plRFFaRU1qUjM5UHJScy1iMWlOel9saTBaVDhPeGZNUXFfd2pCX21sYlhPblVPYndNcUxlN2ktcG1IT1ZIaTd5STZhX2haR29EZVRtS2laT2VRajI4Zmc5bVc1U0FoamxWcHU5UmxsYzltLUlHZmp2ZjJkM0NwVGl5ZlVxQzROY3VocTlOazZaQW95aHBn?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-21T13:08:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -813,10 +813,10 @@
       ]
     },
     {
-      "titulo": "Acidente entre carro e ônibus na BR-116 deixa adolescente de 14 anos em estado gravíssimo na Grande Curitiba - Litorânea",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHNhcFR4cUxjeHE4dVd0OEFydkdqX0RZWnRoekxUdWRienktWEZTVm9iQzZsWmhEdVhJa2tEMGMwbmZYLXp3TjdZZ3NnZ1oyYm85WmJ0MWwwWXhsVWc0N1VaeEU3aHZYYWRQTjVGMWFCZkk0TmI3Z1FFTl9vakM5VUpRZU84Xy1ZZEo5d1lIZUU1akhzOHBndi1jUkJ0ZTFsZWJMRkktblI3N1dHbXpuRERiM1RMNVc5cXA5N2dnVnFodUpKbGQyUHRB?oc=5",
-      "fonte": "Litorânea",
-      "publicado_em": "2026-12-21T09:27:03-03:00",
+      "titulo": "Acidente na BR-116 em São José dos Pinhais: carro bate em ônibus, capota e adolescente de 14 anos fica em estado gravíssimo - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUWpuWXVKRDBGbElMWEx1S0tJaVFESE9DeEJhUDREZUp1QUxZNHVyREFaclZXR0FCSDhHdmVEclRMVi0tT3ZpcWIyanNMZFlHS0FqRF9seE1EbWgteUhFbnVtZkRmMGZGSnlKVXFuajF6X1RpOEVIOWRWU2JjVGRqNnQ4SHJrcXN5OEd3?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-21T09:26:12-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
