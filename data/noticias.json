@@ -1,12 +1,25 @@
 {
-  "atualizado_em": "2026-12-22T10:33:52.830497-03:00",
+  "atualizado_em": "2026-12-22T10:40:45.122928-03:00",
   "estatisticas": {
     "critico": 24,
-    "alto": 20,
+    "alto": 21,
     "medio": 11,
     "baixo": 36
   },
   "itens": [
+    {
+      "titulo": "Rodovias federais têm o maior número de acidentes desde 2018; BR-116, BR-101 e BR-153 lideram em gravidade - Blog do Caminhoneiro",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYm1UbGlVQnh4MkNZQldEbENkcUtDRjhoVElYS21vdjBwMzB6TVc5VU5JNU5fQWxOOXBwamNoNGZpbEY4MGdhX1hkMml3ZnpUQl9yT1lBeWhLUHZKdzNTWTBuOUpsZUUxd3hGN1I2SjZyZG54emtnWm9fOTAtMERfRWxyeUN6ekpsNWtnVWgzVGE2bEllb3NTdjBfQXVTeXJwQVM0aFFoZ3owaFcwdFktbzlKRXRMNmU4QUxIbjRGQmlMQW1Fd1pSTUxfVU5kRUNoOC1wakVwV19WVTJo?oc=5",
+      "fonte": "Blog do Caminhoneiro",
+      "publicado_em": "2026-12-22T10:34:39-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116",
+        "BR-101",
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Acidente trava BR-153 em Santo Antônio (vídeo) - NPDiário",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KaVlvRDZ3eTBnWWhGNkNMOXZFZEMyRHNIYkJIODkyS2w3OEswT1g0amFkd3VmdGNHaEpranVrNElZRHFXWmlvMUpkeEV6NDFzX1FQWGJ4eEU5M0tTSmNwSUd4azc1eHlVSjVMWXFlcDI3T09HSEpJVUlMbHJfcWs?oc=5",
@@ -38,6 +51,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "VÍDEO: caminhão carregado de combustível tomba e interdita totalmente trecho da BR-101 na Bahia - Aratu On",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNGVtc3JTcFRjLXpnNTNFRHh2NWNSazZVLVNfRWloWVdzUVA5cGxsWV9IbEVFREFtZXhBWnlDU1kwZktBLVRGSFUwM3Vkd1Z1dFAxMzdSM2RqaWlsYmF0SjZiUXl5S2NqdFNCQmFHamU3T0tUMy1uRFI0WlVtODZtRlJnQ1Ytamh0djBPX0c5aTJvVFNmRVpVWVBIa0hJdUk2V1NtS1dJM3piMmYxOHlZTlVHUUdTbUpqaDdETmhuSjVSelJBMmZBTFAxSVFpZGg1Uk1waA?oc=5",
+      "fonte": "Aratu On",
+      "publicado_em": "2026-12-22T10:15:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
@@ -998,17 +1022,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "ANTT aprova pedágio sem cancela na BR-153 em Jacarezinho - Portal da Cidade - Jacarezinho / PR",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTnozWWxMUXRPbmhpV05vSlR4WFRLQzFMdy1tMUczSjNrLVBHSDFjWXM5OFkxOU8yVjJOX3NVaG1ZcE1IUmNVRFlCV0xpem5JdEZpOUxBZ0c2RlFvWTVMUTJYT1NVUk1idmRxSFQ0b2RlRFg0OERqLUtjZElnYXZlbmp3TElTS1VIMnBYZ1JJa1c4MlNUMXZnd2pSd1lrdkQ5cW5MR3JiWkhwNi1oZHMzZlhtVktSQkU?oc=5",
-      "fonte": "Portal da Cidade - Jacarezinho / PR",
-      "publicado_em": "2026-12-21T10:51:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
