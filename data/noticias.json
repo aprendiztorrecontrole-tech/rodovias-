@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-22T01:12:27.622870-03:00",
+  "atualizado_em": "2026-12-22T01:25:19.096128-03:00",
   "estatisticas": {
-    "critico": 22,
-    "alto": 17,
+    "critico": 24,
+    "alto": 15,
     "medio": 12,
     "baixo": 34
   },
@@ -38,6 +38,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Vai viajar? Veja horários de maior movimento na BR-381, que deve receber 602 mil veículos no Natal - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZjZSUnFtSlh6R2p5OE1rUmpJR0N0SW9Kamk5ODZuZTBXeGZkdkYtS2V0MTBXNGNPNy1CenlzOGltOFRzTDJqbnU2czRVeW82b3dVOHRvOWJDaGJKQko5NGNkYzIya09JLUxUdVJ1N3dHRm9QeGkyWVB0cDQ5TGc1OC00SmRDRE5LbzVsdExkb210S2taTjJGWXhjazJ4WDlpalJWcUxralB2VFAzRkhqWkdZa0dVRk80SGZQM3hWaWVKcWQyMGlvbFp6NTdTNEIxOGwyOU9LVWU?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-21T22:08:07-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -250,17 +261,6 @@
       ]
     },
     {
-      "titulo": "Batida frontal mata motorista na BR-277 em Guarapuava - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGtieUQ1UGNyNHRocEdpYTZOTlJITFpEUkxHa3ZiTlE3MG8yR2JDS1oxNlBsLXY3Z2U5LXhWNmZwWXlhQktUdm9vNElMTjAtY1BSM1hSMjJEaWhfTi1HTS1wUjhNbGlCM2ktVnVPdjN2QzBVRm1HOEFSS0F5b1JVOVMzTkRDbWw1N1RIWm5YYV9jTkNOcWdyemwzMG9Zai1NUHfSAacBQVVfeXFMTmJiMUtCT0RZajZJSTQxYWp5aTl6ekZzQU92MEJzQ29wNU0xcThzUEdsOTdDR0RRdlJ4dXpPTnJGU0xLemNUd21OSjZYaU10SmNUNzM4VU05SVpodmdtSVNFazZ6em1ZMWhaQUpoMnB2YXRYNHhwMnFHNjlheUlZTWp5VWNPVGRibkQtVWQza1N1R01ITlRveno5TzVzNGpPSGtLY2lfd1U?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-21T17:05:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Motociclista cai e é atropelado por caminhão na BR-376, em Ponta Grossa - O Paraná",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE90YUtYa0NGSWdjcWlWS0hSTFpmVnBTenFCdXJaYWFnbExxcE9pYU5QMkhqbFRrY19MLXZGRklrcDZUdDFPbU1R?oc=5",
       "fonte": "O Paraná",
@@ -371,17 +371,6 @@
       ]
     },
     {
-      "titulo": "BR-381 DEVE RECEBER CERCA DE 1 MILHÃO DE VEÍCULOS DURANTE AS FESTAS DE FIM DE ANO - MaisVip",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGNWODVjZTBlZ2hUaGJTNVZscUJZc0k5T3JkQzd5VUp1MS0wNzBTdHRwZEp1RUNwajBINTV3aExsWC0yUllxWm9wRXlHTFB0MThtOWJrTF9yLUppNEJvaWszbGM4ejYwb2J1WVo2N0kxSEhsV2psYURBSVJsbTRLN3R4ZklpVWJLQk4wQUc4NG5lNkFjV2NrQ3RXb0NOZVdSWDN1aFU0UlVOZF9seW8zbkloZ2FkYm9vMm43bi1EUQ?oc=5",
-      "fonte": "MaisVip",
-      "publicado_em": "2026-12-21T14:50:22-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "BR-376 recebe serviços de manutenção em Paranavaí e cidades da região - Portal da Cidade - Paranavaí / PR",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT2dfelZEUnFkNm5CcVU4SWlJa2kwcGliNUo4TXNpaUJqMUJvVVdZdEcwd1BHdEM5bXJfbUlBVkg1cTdDV1lDQU8xTi1XMHJmY0d3emhfNTdBY1BRV3dWUTU2OUNxdFRGRWRLeGxmODJoWFhZTVVsdU1UbEluOUE1UXZPdmJCUnRIUmtSZE82WUJ6YV9MUVl3M0RYZE8wVl92bE8ydk9MaDZ1bWVvRWtrSjR3TDVFX0ZNSWRYM2wwOHJnbzZKRkE?oc=5",
       "fonte": "Portal da Cidade - Paranavaí / PR",
@@ -459,17 +448,6 @@
       ]
     },
     {
-      "titulo": "Acidente envolvendo vários veículos é registrado em Mafra, na BR-116 - Jornal do Momento",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmlqb2V6NFlHeTZ2dnUtbTFsTGlSRlg2VlkzamZod1pQb1ZPVE5ON194enpKS0VRVWQzdE1BbWcwZGQtZjlSbUQwT01GUXFBU0tDX0VIVVQ3YXBOanhuU2taTEZrWHNPcWNxSTNlT0xRcmpqUkNQd25uN2lIeS1ESXk4QTJQbzFPZjRDY21GaHdqNnJ0SE4zRUhDcWl0dVRoQkpUdkhSUjZwTXlfZmc?oc=5",
-      "fonte": "Jornal do Momento",
-      "publicado_em": "2026-12-21T14:08:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Mais um trecho da BR-376 é liberado na interligação entre rodovias no Paraná - Bem Paraná",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SkFFYkZDcUpoaFFGZEV1ZHFFTzFtSjZGejdmX3MtTWpUUTZBU2FfdldBYXhWQkdpZWgzaXVDR3NPZm9yN01VSldadG12Z01zbzMweVloblNGd2FqajhJajRzNTR3Y2R3czhTdXdGT0lBVXNDR05r0gF8QVVfeXFMTkI0bkY4VGpYSjhtVHNOOENwLUdLbFhaMHN0ck5YRW1FblBEMTNCYzFRcVFaTjAzODd1UnVra0JYWWZXWEJydGJSeXJyMl9hQno2cjRWSVBoQ2M3NkZfcVdQMElHSlUybFNaMXRMVEprUm41a3NWYU8xSkVBSQ?oc=5",
       "fonte": "Bem Paraná",
@@ -522,6 +500,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motorista de 51 anos morre em batida com caminhão na BR-277 - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdldHbzRCQndXTk95ckZMbHFTV0w3UGx5T3c2bjZia1MtWnFVZUdPRk93WUc5WHRsZVg1M002ZGVZTnRQSHhibnlkcmhBRENrX1dhc3h6VnJTTmdwekZBUHJkSnZwQlJLRzIyUll5NlFKMFdQLXhRT0JkYkZ3TkdGRWNPNTczZUxkUWtEbE84aHhzSW9GN19lSlhEQdIBowFBVV95cUxNM0hLSklURDh5U2FOV3plRFFaRU1qUjM5UHJScy1iMWlOel9saTBaVDhPeGZNUXFfd2pCX21sYlhPblVPYndNcUxlN2ktcG1IT1ZIaTd5STZhX2haR29EZVRtS2laT2VRajI4Zmc5bVc1U0FoamxWcHU5UmxsYzltLUlHZmp2ZjJkM0NwVGl5ZlVxQzROY3VocTlOazZaQW95aHBn?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-21T13:08:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -824,12 +813,12 @@
       ]
     },
     {
-      "titulo": "Acidente entre ônibus de fretamento e carro deixa adolescente gravemente ferido na BR-116, em São José dos Pinhais (PR), na madrugada desta segunda-feira (21) - Diário do Transporte",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQWUVoQWV2WmtpTnQwLXp5VmtkUHpyT1phWDhlMXJqeUIxOTNjSzAtTnAwNk5WU09iTXhock9zOUpqU2dXTktneVFESDFkSTJIVXZEVkR1LVk5eXdWbWZYelk0UnUxV3Jxc2VZUU43ZVFXUlFqLWUyTkx6UzEyQkhjRGNPOWlzUUp2Vjd6bV9IZ3BBOGpodm95U0dFV3lqY0ZhN2dCYWROXzRodjl4UkxCN0dnMTdRM3ItMGxJYW8zaUpyOEZUbkF5dTBfcUtiRXFQSmZ6bGZFQ2ZULTFvTUlOb05jZ0Jma3I0ajNHckFvNFFKRGYyanFnOUplOUJXb01kc0xmdEx4VS0wVVJ2V3IwOHpDWUtSdUtRWGRyTTJhSGxlejF10gGqAkFVX3lxTE5UbUxleGs0UGl5WVdwa0FRZGYxdE40STdLNFp1VVc2TG5oUW9xRDBGYW1GcnNDVlRIeFN6ekdYVXhxaDlwMGk0SjJTNDNtY3c4RExnMU1rdTRDYmU1RXUxeEhCWWU4b0QxN3k1X0hOWlZqcjE2cDBVZ25TQ3FwcGtUdW05a1RSNGNHZGgzam4zU1VJYVJJVXpMMDFWc0NFalJTODVYd004RDA1QXd2dWYzS3c4TElFWkZhRDBNU1VBSks0ZXQwWFMwZEx4NW9WQzROWW5GSzBIX2xIald4eWpjTHNxVVlxT0NhR3pGNlZXOTVzRGxHMFpaVXl2N0hzNGJtLWFNRUdhRV8tLXBPMEpBQzBtbmJ5U0t3NW1yRWgxd2RQUnJRN3UzOWc?oc=5",
-      "fonte": "Diário do Transporte",
-      "publicado_em": "2026-12-21T09:01:40-03:00",
+      "titulo": "Quatro pessoas da mesma família morrem em acidente na BR-116, em Minas - Vale 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnQ3dFBEUWI2MDZvaGlaRFdOU1RHaklqQmZhUkx1ZnhIUHJJWnNmYW9xSFdXZzVuV3ZNVXNPVzFaQm1CYnZ2ZWxOQ2JrWDNFX2E4YmRZbmRucldKM2dLVnJFNkpRUlBSeGFjSG1PTmhrMHBkVUFEdVhYV2ZZZXhRY0JTc19Oc3AtRnNUMFBZellMV3RuSk1hS2lIdGhrRm4zOHZndWVJQWdZQQ?oc=5",
+      "fonte": "Vale 24 Horas",
+      "publicado_em": "2026-12-21T09:00:35-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
         "BR-116"
       ]
@@ -931,6 +920,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Carro capota, derruba poste e deixa mãe e filhos feridos na BR-369 - Tarobá",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVGVWWTl5Xy12U0o1dHJBS3RTUm9tVEJrcGVRV1p3TVlncXMyOW9mYzdfMWYtcWNOM2paZ0VsRWh0b01NMm5LY0dKaDZyQTJZLWRjRDVtWTVDWlc4QzJ5Ui1mZUYtUldveVpLek9FN3NUc0JYX0JFYnBuZG1MZzVxbTMtZ1VKcWRDd24xZVctMXhfWU5GR0Zvcmp5Rk9aSHcza0V6T2dB?oc=5",
+      "fonte": "Tarobá",
+      "publicado_em": "2026-12-21T06:56:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
