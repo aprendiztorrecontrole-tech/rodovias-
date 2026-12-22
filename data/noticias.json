@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-22T10:40:45.122928-03:00",
+  "atualizado_em": "2026-12-22T10:47:09.466845-03:00",
   "estatisticas": {
     "critico": 24,
-    "alto": 21,
+    "alto": 22,
     "medio": 11,
-    "baixo": 36
+    "baixo": 35
   },
   "itens": [
     {
@@ -29,6 +29,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Colisão deixa dois feridos na Anhanguera, em Sumaré - Zatum",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeVE1b0hwVnNHbWNUZUhJQTlQX05kZ2ZPa1NBR1JoYm1TWV9DNnJvMUhseDltSHBUdDN1WFF5d2RhX1lNbi1nN0kxODVuN0x4WXFKdTctOFdPSEduaXBkRVhaQ0JlSUtEMlA0QjFZMmJhLXBRc0xBN252YmFNMG1WRjVNOGVwMUcweXAtdHYzWlVUZGc?oc=5",
+      "fonte": "Zatum",
+      "publicado_em": "2026-12-22T10:25:16-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -1011,17 +1022,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motociclista cochila, bate no guard rail e é atropelado por caminhão na BR-376, em Ponta Grossa - D'Ponta News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQkNZSUtDZXFhWXFza1ZBWWxWY05nRnZPeWlJN2VqTHM4Y2tGYW5VeGVhMUd3Z1JieUIyX29qYldOQ0dSeWphdHdzQ01aajRaWk9xVU9wY0JNakVaMzA4UWJfYXlKeGlscnc3NnV5NjBjSXJCMTlqamVjOHhONEtReWVKaWRUd1owSlB4NHNGbHFLQzl2T093RmNSN0ZqaGFGOHhjX3pn?oc=5",
-      "fonte": "D'Ponta News",
-      "publicado_em": "2026-12-21T11:09:09-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
