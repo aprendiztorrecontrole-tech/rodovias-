@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-22T13:18:44.703784-03:00",
+  "atualizado_em": "2026-12-22T13:36:20.730518-03:00",
   "estatisticas": {
     "critico": 21,
-    "alto": 21,
-    "medio": 11,
-    "baixo": 27
+    "alto": 20,
+    "medio": 10,
+    "baixo": 24
   },
   "itens": [
     {
@@ -129,40 +129,6 @@
       ]
     },
     {
-      "titulo": "VÍDEO: caminhão carregado de combustível tomba e interdita totalmente trecho da BR-101 na Bahia - Aratu On",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNGVtc3JTcFRjLXpnNTNFRHh2NWNSazZVLVNfRWloWVdzUVA5cGxsWV9IbEVFREFtZXhBWnlDU1kwZktBLVRGSFUwM3Vkd1Z1dFAxMzdSM2RqaWlsYmF0SjZiUXl5S2NqdFNCQmFHamU3T0tUMy1uRFI0WlVtODZtRlJnQ1Ytamh0djBPX0c5aTJvVFNmRVpVWVBIa0hJdUk2V1NtS1dJM3piMmYxOHlZTlVHUUdTbUpqaDdETmhuSjVSelJBMmZBTFAxSVFpZGg1Uk1waA?oc=5",
-      "fonte": "Aratu On",
-      "publicado_em": "2026-12-22T10:15:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
-      "titulo": "Incêndio destrói caminhão de sorvetes na BR-381 em Itaguara, Bombeiros de Itaúna atuaram no local - Jornal S'passo",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMWE1S3lDSjgxRkswUWhMRGV4RE1wMUZpaG1xNkdVNll2a1V2OVl1am9ST2ktazEzaWRSdklIdDF4MmFZU19CQW9QbHI1M2d6a1MzVzhfXzNhNGpSU2NkTS1iVDFzYzBSWUF4eF9iVjhQeDZuRkJLMzZqYm5wa1pZSUd1Y1NUVW5SMU9NTjFSWEtMNl9YUld3emhoWFNSTzN1VjFKOGI4bV9GQ1MtVGZYR1Q1Z2VRMHJBS0w0enMzNl9MQUU?oc=5",
-      "fonte": "Jornal S'passo",
-      "publicado_em": "2026-12-22T10:10:43-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carreta com produto químico e caminhão com algodão pegam fogo na BR-163 em Jaraguari e Bandeirantes - Idest",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNXzJXNHcyVTV4VnRvWloxbldvMjdJNHJkNzU5Ynk3WGNNcUhKR1JIQlIxVzJQaUczZUtlazR1WjVIVS1GRXI4YlZtM2hsQ3hKX3Q0Nm0wckFuYXJaSHN4Umx1U3lxTzUzRnZ5OG14eVdWbjZBakp5d0RCdjV6VGt4ZGx3dDNYOFo0NTRiUEFoMmRYSDlmTFgyVWZDZS1sOHdFc3lvZV9CempELWI2YXBhdUxPcVRIUHJIV3dseDVseXZqX21VLU1SMU1B?oc=5",
-      "fonte": "Idest",
-      "publicado_em": "2026-12-22T10:02:06-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-163",
-        "SP-348"
-      ]
-    },
-    {
       "titulo": "Caminhão guincho provoca acidente com outros seis veículos e deixa 14 pessoas atendidas na BR-153, em Goiânia - ojornalismo",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN2RKM3Rzc2M0THlHU0NMb2NxYXAwbFN4ZHpkU3NzblVmRnZQaXdHU0JQc212OHZWVS0yZWY0M1J2dXFLaHc4S2JHRXJZRFAtUERkYllFUEV6MEFZc0pXZHdEUHdWOXZndnp4STlKcHJWLWJ5WlRfTjluanN6MXNVU0JQYmpZTld3S2tzOC1ZaThYalRicjRQN1B6VVRBUjFIUXdJbUpLUUpnTDZJRDJKQ1RDRllZNjNULUUtT1k4T0x5ZUJVN2RMODI1V2VTQkNjbU1aTzhhYWtZYkJ6VG9zTkIzd0NfQQ?oc=5",
       "fonte": "ojornalismo",
@@ -215,6 +181,17 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Homem morre atropelado por carreta na BR-381, próximo ao KM 494, na altura do Betim Industrial - O TEMPO Betim",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM0FaaUVJZkMwOVc3TF9laUhpd1NiWGhJV2tuUW9GOXRpV1dINmhkSjhzb1luQ0tPdU1jT3pHQjVlUWxLTHZkSlA5MHZaY0Y2Y3U0ektONFVWbExCZFhwdlN6cVhMelhrZVgxdzNXWnBOaW94Mk4zT1BnSmR0Sm45djYxbXJXSUNxMnVXLVVRRC05LUtKVUVqSk9BMUE5UHBKZ3JUWkw5d3RxZTZLa05sUkVWRk5OeHhIVmVDTDhPUEVBbDE4TVpQOFEzV3N2a1NqUEVQZENzNXBld9IB3wFBVV95cUxPcTViMEw1SmZtQ3Z3b1JtU09EX05rRXl3UkhJNjJTZ2xWZExuejh5dzdnS0Z4b2N5eGxsMHBBU3F2SVR0c1NHR003a3hVNkx0Yy11SklrMGlCRDdaX2NvTjFINlYxSlJTWFlyUlJiTHJaZ3BEcEotUy1GVk9uOEM1WmdkdEZfNnZualR2VUlrdk0wWVlwaERFMnA1anh4TFo0V2tTNHZHdXRSNHZCSFF0bUNpU0hFX1R3T2xDOENNdUNzS2dhVDZUQmJGcUF1ck1pYzdmUUcyajJVMW5NaTRj?oc=5",
+      "fonte": "O TEMPO Betim",
+      "publicado_em": "2026-12-22T09:22:19-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -452,17 +429,6 @@
       ]
     },
     {
-      "titulo": "Motociclista morre em colisão na BR-116, em Inhapim - Diário de Caratinga",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHlEelpWOG8wamtiY292clh4NFRzaXZJT1MzY2QtbjlPRUhHaHEzM01xUzlnTFNXRjRyTnlVUTVqa1ZvRlFncDhHdkk0LVpwNzVOVXhnMFZJSHh6WlBER3NjVFp4eVZaMFhJZXZ5aVdUS2hPZHU0YmNna2pwMUlqRkR2ck5RbVl6cjVYV0doNWNoZy1hbENfMU5B?oc=5",
-      "fonte": "Diário de Caratinga",
-      "publicado_em": "2026-12-22T00:16:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Caminhão-tanque sai da pista e capota com família na BR-476 - Portal Cantagalo",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVWNtUkZzWU13Skk3M2wzaWpzcGZfb0FyN2YxVVdzZmpncTlVVW5nclNTT2Q2TjZSWDF3elVoS1B6aFh4QkdsQmRFYUFCWFNmempfbmh4WlRqTk1XT1FIbTdtMTJ6RXRYTlJkaGplczFud2pBclBpRjgwWVQ1SGthYkZTTW1BVDlOX2d3M0dGX0FYUEFnUVVuRzJFZXVpN1k?oc=5",
       "fonte": "Portal Cantagalo",
@@ -683,6 +649,17 @@
       ]
     },
     {
+      "titulo": "Motociclista cai e é atropelado por caminhão na BR-376, em Ponta Grossa - O Paraná",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE90YUtYa0NGSWdjcWlWS0hSTFpmVnBTenFCdXJaYWFnbExxcE9pYU5QMkhqbFRrY19MLXZGRklrcDZUdDFPbU1R?oc=5",
+      "fonte": "O Paraná",
+      "publicado_em": "2026-12-21T16:50:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Nova 381 realiza obras de manutenção em trechos da BR-381 até sábado - drd.com.br",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONUt6WWUycFFNOE4tQlZheFc2QWRFSkp1RGptMWY1RUlfWGs5UktOa3g1OU5VaEk2X19ScnluenJ5Mk15NnRWMFFScmQ5NC03bG5zTHRNYTBkMXltYVlBeWpCcHZ3em9zLVdRWktHUlo2eDlldkRrLUVJQTlDZGV2b08zWWpjeU85cE9LR1FxbmpjQQ?oc=5",
       "fonte": "drd.com.br",
@@ -738,17 +715,6 @@
       ]
     },
     {
-      "titulo": "BR-376 tem faixas liberadas após obras de novo viaduto em Ponta Grossa - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOHhKci1ibVRBQnNOaGJ2Wl9uR1RYY0Z6Mkg0eGRPa1dya3NEV1lxYTdyYVVHQWQtb1VCbTQ3aVpic1pXeDNmb0FLUFNkb2txNEU4OVdFQzNnSk5vblZCeWpVNmVIUUREOVAxbnBsWlFXRXJxdXZZdWxQSEo0eHAtQzV4WnhrRE54aC1icWJtVVhSYjAtT2c?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-21T15:44:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Saiba quem era o homem que morreu em acidente entre moto e caminhão de lixo na BR-153 Araguaína - Araguaína Notícias",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSXAtNzFZcFRZbk9jb19QWm0zandwdWFjSmVGd0lfZDB1QWlib2tFTlJuc3NQQTE4SmtTSWg3VXRxaWdQeUFQajF5MDJ4NENVWWtSM3FsajZfZ3FDM3psMkNWUURuNWtRaUIxNWV1aWZhVWg2WU0zWmhucnI1Ynl4Z05HdFRteEZ2bGgwc0lZWUFrZkZncmFhMUd3Y2pxUkRLRlBmcU02UlpKcjVIRktoRWJjWG4xYm5tZEFhNGVqYURQVkgtemFEUlhkSXRzSTdWVS04M29WU0xJQQ?oc=5",
       "fonte": "Araguaína Notícias",
@@ -760,6 +726,17 @@
       ]
     },
     {
+      "titulo": "Homem de 51 anos morre após colisão frontal na rodovia BR-277 - CGN",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXNaX3FkdU10eEhLV1k2RG1jVlV2Vk5zUDdndGlOeVpXYlF4NUlUaUlJbllaZ2xoYWRxOEFURGRZVDdSMnlfRURVWVl0aUZlSVNPN3JLVWhGbG5aYTZ0WmVsZzY2cTZnQUg4TXdYemljS0djOFc0XzZELWROcnZNb0pHdGprUmt2bE51WkdsN096TnNLcW16eW9aeDQ?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-21T14:45:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motorista morre após carro invadir contramão e bater de frente com caminhão na BR-277 - aRede - aRede",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOVd1bnBTVzhPVEd5eU9OeURyMWJ6T2EtV1Y3S19xS18tZjdvLTdhOEp6Mi1yVjgyQ2hKYW1tcFNRdTBCcHZOTnhyMld4bE4xWEZId1Nyb01aVXZzbkdqVG4tS2FXeEFXelJFRmhRUTVDWHZhTWxqMUE1cGRZdF9hMlBleXFSendkZWJsRGF0LXNGLS1JRk1JLVFIYW9xc3FpNDFqVTNRX0RCY0k1MlYwZGxPSmJna1lIeWt6R25R0gHGAUFVX3lxTFA1bktwa2hVenVDamdoS1JfM1dDUG9Ncng0MGdjWDVNR1JOcU1wRnZLbVY3QkUyaDF0QmtWVWxqdjZNX1drcGdFRFc1endOUUxSc1BESlFIVEZiUVgzTENjWEMtbUYzdC1kaG9XcnVMTGFIT1hUUnByMDJSMVJvQno5eFRLampjNmNhVUl4OXZfbVhtcG9mSzlLbmFoSnNYcDFiNlZrSmdsLTd3YWluM1lUNlN1WnE0QmViall1bll4bGlTOENtZw?oc=5",
       "fonte": "aRede",
@@ -768,28 +745,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "BR-277 deve receber mais de 730 mil veículos entre Curitiba e o Litoral nas festas de fim de ano; saiba os horários de pico - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNDFoLXFnZUtnLTZYdHJRTW5BOTR2aUlzemxqX25rVGZMOVVRZzUzaGFUWjM1T0NDdjFlaEZFMFR6T2NUTmx4bXYwcG94LVNXVHFvdVJhOWtJdC0zbmIyNHcwXzFiQmlrbUptTzhKMFdESUM2Z19nR3ZWcEhVeTNzdVI2Vk9ial9DQlB0RVdmVGNHZl85VF9IZmRPNGlRbUtlU3p2cTZoYjRnZFlVT19WWGNOYmpDWW9XNWs3d2J0N1dWNzVLenZvU18zb0tGdzBlYktUaXJaTUppYWFKZHB4VA?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-21T14:36:36-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Remoção de caminhão tombado pode provocar bloqueios na BR-116, em São Marcos - Rádio Solaris",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZUtOcFhQaHlwekpyam1oc1REMUVMQXBDcVlwTmZ6OUJUOXl5VGN4YWRpcTdIam1OM0s5OC1VMFJXTHBZellCa2JBdjNHckhHSEZmOUhpZTNqNnIzcWZkM3lOMEJyaXpQRE5qT3BhZEFFdzZSby1BOTZxN0FiVWxmWVRqM1RXQXVOYlZaSDJqVUNKLVNvR2RyczJIVWFTNnctR2lxNXhvbw?oc=5",
-      "fonte": "Rádio Solaris",
-      "publicado_em": "2026-12-21T14:34:47-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -840,17 +795,6 @@
       "titulo": "Mais um trecho da BR-376 é liberado na interligação entre rodovias no Paraná - Bem Paraná",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SkFFYkZDcUpoaFFGZEV1ZHFFTzFtSjZGejdmX3MtTWpUUTZBU2FfdldBYXhWQkdpZWgzaXVDR3NPZm9yN01VSldadG12Z01zbzMweVloblNGd2FqajhJajRzNTR3Y2R3czhTdXdGT0lBVXNDR05r0gF8QVVfeXFMTkI0bkY4VGpYSjhtVHNOOENwLUdLbFhaMHN0ck5YRW1FblBEMTNCYzFRcVFaTjAzODd1UnVra0JYWWZXWEJydGJSeXJyMl9hQno2cjRWSVBoQ2M3NkZfcVdQMElHSlUybFNaMXRMVEprUm41a3NWYU8xSkVBSQ?oc=5",
       "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-21T14:06:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "BR-376 tem faixas liberadas após avanço de obra de R$ 160 milhões em Ponta Grossa - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa1lZQk1ZVEtETXZ0UHZjczNndU5JVU5DekxVZ2dqZ0JLQVFkQlBENTJfUUdUa1pRLTF6TjREX294Z0NRY0dQTmxzQkRHOVg0M0R3V0xrcHFHX2gxWllKZEdSRWZkNTB0UUdWU2FBQXBYeFFraVZHekx2RTJaQ0FEOFFJdnhsUHk1WXgxdWNmdUhZdU5xQVZzOWVQcXk4eElQcmRSY3JhNFpZUHd0ZGxuSVVtV29YOG9lM3U00gHDAUFVX3lxTFBySmZNTmVBWnJxUXh4WjREbkZWQ1Y2UnFuaGg0YUItWkl3cnJkTVZtQm9GLU90RDYzbEJ4YTZwcUdDd3pWSC05cEFOaWZibm4ySDhtSnFBYVFEN19pU1Zqc0ZVc1NQZ3dmTElmd0lfZjJSWG1XTndfODBjN0p6ZDVDeFM3cnJvSnFoLXNxWk40eVBTNm1UWDhGYVkxYWtvVnlfTHJFeDRUaXJmdGlKNEVnaWdlWUhFVUhRNERnd3FMVkV3QQ?oc=5",
-      "fonte": "aRede",
       "publicado_em": "2026-12-21T14:06:00-03:00",
       "resumo": "",
       "severidade": "baixo",
