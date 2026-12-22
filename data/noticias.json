@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-22T08:16:53.490554-03:00",
+  "atualizado_em": "2026-12-22T08:29:02.358161-03:00",
   "estatisticas": {
-    "critico": 27,
-    "alto": 16,
+    "critico": 26,
+    "alto": 19,
     "medio": 12,
-    "baixo": 38
+    "baixo": 37
   },
   "itens": [
     {
@@ -41,6 +41,17 @@
       ]
     },
     {
+      "titulo": "Acidente causa congestionamento de 7 km na Anhanguera - ACidade ON",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVRNN2ZLSjNXRnJGNnFZRFZTMFNFZlAyeWw3R2cwcmMwanBILUsxWXBuR2kyNXpwMHNYb1lwS3NNaXhyQVB5TU00WFlBczhCZVNndlY1TkVOcHo2QlI5TnNQRG9neC12X0lRVWZRODdqMGlwMG9JSDJTWTJhRUJMd29hbXp1cld1OW5YOC1tRmNfTjRUdUtudnkxQjJxSTRVTFJCZkRaVlhVSlUxSEtNUm9XWFcyWlA0NUHSAb8BQVVfeXFMT0w1VXNGZjhxR3VodDhGMGJKcGhuTTBtT2JTUlFBUm96VEJ0Yy1ReXV5WlcxdjdaNExDa25qak5mUjNxZWZTa0pIWkRxZi03b0xYSzZlMkdvenZQaFhMRVI0OTJMYTNsZ2RLbktJMnoyNjdnN0IwdjJBd1FDam16cnJtZ1lDellHQVBXOTYxSkJOdnh1YlNDa0ZrNEVXbEZMVHJLbjN6Z1FoOFFlVlFtUUtvbjBiTU0wbDRMeGV5MHc?oc=5",
+      "fonte": "ACidade ON",
+      "publicado_em": "2026-12-22T08:01:03-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
       "titulo": "BR-277: Irati e Porto Amazonas esperam 518 mil passagens - Jornal Ponta Grossa",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZThBdmY1NzllWC15bGdDVGFNSnBOQ1RsanZMV1k2X1JuaDl1dVotX3ZqdlBMeTR3MTBrdVc1bVJWbkdjQmZmSUVSNFNLZFFlZS02VEwxamc2VU0xb2dDT1Z6VnBtWnJEU1RSZXJUaTl5Z2hUalpyeUczdlJPcU0yUlptOHRjMXhxTnZnbEJJYWFsYzZIbFBCTTNrMjh5QUl5ODJVQUZmblZzSnc?oc=5",
       "fonte": "Jornal Ponta Grossa",
@@ -49,17 +60,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Tráfego intenso na Via Dutra antes do Natal - Via Trolebus",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZTQzd0pNV3VMUEM3MHdfTjR2VUZXRlNMb2RHeTJWZWlwQmlId3N3U1hSajE0THJQbGdwemNWbnQtME1uOHFEcmJvQlQyaTBTUTdpczU1RGEway0xZ05XWnE5cjdhcnZONnYtNFRJaHRIbUdBQ1ltWnZtYWNlN1FxV1I3UmVEZw?oc=5",
-      "fonte": "Via Trolebus",
-      "publicado_em": "2026-12-22T04:08:02-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -284,7 +284,7 @@
     },
     {
       "titulo": "Motociclista sofre politrauma e é levado de helicóptero ao Huop após acidente na BR-277 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPenh3ZndkZ0JfLXVvb24yT0JnMF92bmduc1FiclJNMWR0RTkyVTJYcVoxM1pldlRXZnAwLThOT0xad0RQcU9UaXE5a25oQ3F5S3k2aFQtN19aWmJHUFlKbElNajJNQk9iei01SkQzcEV5Y1hKVk5TZWVncGR6WTJLeUdqb2RISmtDOWVwaTFyQ1dtQS1yWTB0TlE5ZUwxczdXN0MxMGxGSjQ0a2FMYzFYVUF0Y0lCb19adG5DQnpJaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CZlJZQjdwTkJuRHd5NlF6M2ZCS0ZFc21oQXJtU2I4VzRWck01UmZyaEZDbHlxWlI2WkNFaUlzVXRiV0h6RXNKSGx6QQ?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-21T17:56:46-03:00",
       "resumo": "",
@@ -350,7 +350,7 @@
     },
     {
       "titulo": "Batida frontal mata motorista na BR-277 em Guarapuava - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORHhhbnBfaFBGeTVZbTlZeTdRazZNT2tIanlaMF85cVMybzZuVmxFZ2t2d0VuMG5HeXlLSFMyaTJKcW9MeGN6dUpoa1BmeWtMc0I2cGIzaXNSLTk2dThHOVhwUGhrR3VUTC1ZckZNRDV3d2p3aGhzUldPcmR6bTVGRmdpZm5wQ2tkRHNSaF9acXVFcVNYZGpDZG80SGl0YWtHTXd1bVpmNDg0QWJleXNyY01OR1VyUVJx0gG-AUFVX3lxTE00YU1zMUVjTUdJOGhvQ2owX2tUa0U1Zlk3QlByMkpsNXFUWmFZLUloN1pmT3pkTGxMRTdxSWRtZVBkLXp5ZGt1Q0lmdHctMGJ4UEVHSkl0R3hNc0d6YU93dXcxc0hGNjFxUFBCYWxMc1lnVkM2aVU5RGhUWGxVaFJ0OWVUUFNqY2ZMMEdGMjB0ajVERk41dEprdkIzTXZBbkd0a1FfZFNIemtWSWFzSlBnbzZEUS1IMnhDVnRUVFE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGtieUQ1UGNyNHRocEdpYTZOTlJITFpEUkxHa3ZiTlE3MG8yR2JDS1oxNlBsLXY3Z2U5LXhWNmZwWXlhQktUdm9vNElMTjAtY1BSM1hSMjJEaWhfTi1HTS1wUjhNbGlCM2ktVnVPdjN2QzBVRm1HOEFSS0F5b1JVOVMzTkRDbWw1N1RIWm5YYV9jTkNOcWdyemwzMG9Zai1NUHfSAacBQVVfeXFMTmJiMUtCT0RZajZJSTQxYWp5aTl6ekZzQU92MEJzQ29wNU0xcThzUEdsOTdDR0RRdlJ4dXpPTnJGU0xLemNUd21OSjZYaU10SmNUNzM4VU05SVpodmdtSVNFazZ6em1ZMWhaQUpoMnB2YXRYNHhwMnFHNjlheUlZTWp5VWNPVGRibkQtVWQza1N1R01ITlRveno5TzVzNGpPSGtLY2lfd1U?oc=5",
       "fonte": "Bem Paraná",
       "publicado_em": "2026-12-21T17:05:00-03:00",
       "resumo": "",
@@ -481,17 +481,6 @@
       ]
     },
     {
-      "titulo": "Motorista morre após carro invadir contramão e bater de frente com caminhão na BR-277 - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOVd1bnBTVzhPVEd5eU9OeURyMWJ6T2EtV1Y3S19xS18tZjdvLTdhOEp6Mi1yVjgyQ2hKYW1tcFNRdTBCcHZOTnhyMld4bE4xWEZId1Nyb01aVXZzbkdqVG4tS2FXeEFXelJFRmhRUTVDWHZhTWxqMUE1cGRZdF9hMlBleXFSendkZWJsRGF0LXNGLS1JRk1JLVFIYW9xc3FpNDFqVTNRX0RCY0k1MlYwZGxPSmJna1lIeWt6R25R0gHGAUFVX3lxTFA1bktwa2hVenVDamdoS1JfM1dDUG9Ncng0MGdjWDVNR1JOcU1wRnZLbVY3QkUyaDF0QmtWVWxqdjZNX1drcGdFRFc1endOUUxSc1BESlFIVEZiUVgzTENjWEMtbUYzdC1kaG9XcnVMTGFIT1hUUnByMDJSMVJvQno5eFRLampjNmNhVUl4OXZfbVhtcG9mSzlLbmFoSnNYcDFiNlZrSmdsLTd3YWluM1lUNlN1WnE0QmViall1bll4bGlTOENtZw?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-21T14:36:45-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "BR-277 deve receber mais de 730 mil veículos entre Curitiba e o Litoral nas festas de fim de ano; saiba os horários de pico - Portal Nosso Dia",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNDFoLXFnZUtnLTZYdHJRTW5BOTR2aUlzemxqX25rVGZMOVVRZzUzaGFUWjM1T0NDdjFlaEZFMFR6T2NUTmx4bXYwcG94LVNXVHFvdVJhOWtJdC0zbmIyNHcwXzFiQmlrbUptTzhKMFdESUM2Z19nR3ZWcEhVeTNzdVI2Vk9ial9DQlB0RVdmVGNHZl85VF9IZmRPNGlRbUtlU3p2cTZoYjRnZFlVT19WWGNOYmpDWW9XNWs3d2J0N1dWNzVLenZvU18zb0tGdzBlYktUaXJaTUppYWFKZHB4VA?oc=5",
       "fonte": "Portal Nosso Dia",
@@ -544,6 +533,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "PRF prevê interdição total da BR-277 em Palmeira nesta terça-feira - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbjIxVUVvdU5rUUU1UVB5SXI1eEUzbElsOEJUSlVNbk9tZWJDYkVhbV9ZZnpUdk5OSlFDbjRmMFlRSmRKT3JjcTQwb2h0RU1VSVY5ZnlDT0NHVGFoMTZTMUlsZjR3QmpXQzN1VlUwZXRtVUhpd3FNcGctZ1JvUHYybGlWZTc4N1VTZ0VjdjNxbGZnZ09Cd1o3cDVyX0xtcGh5Z3I5MVVpMFpwUdIBsgFBVV95cUxNZlE4QzYyTnlUVW5WYWQzQWZyQWFGZ2JsSkVqMThhdDFRbkIyZDMwRDEyU3EwZU9EcWF1RWtQN3lhS2V6REdwaFo5eFVSV1Y5aVdVV2FJeGRqejBXLXh1Vnlfc1Z4Q2Z5NVlTNkJNcVNuNGtzMUVzQ3hNUTUwZE1ZbWVaRHU5WGk5UDdHRVZXTlJ0cDZqa3A2dUM1a0g5MGxCSzRuZjFuRWlpaVdRRjRlM2F3?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-21T14:13:16-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -1030,6 +1030,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Motorista fica ferido em colisão lateral entre Strada e Frontier na PR-151, em Palmeira - P1 News",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXRXdjdjWlpoNm1JQk5ROUwzbi14Q2FLc19yVXBLczA0Q0J5T0hQaTZrQXluc09XQ1Y1aFhqa0JHOFpVeXdsNXhtYXlGa3I0ZDBaRDlLaUZXcmdvVXRvSlJQSXI4bkxBcHUtaUxtZ0swb0drc0pLdUhCQjdzOEFLd3VMV0hwUTZVWVdTWGY4Wm0zZFhMZEhxWFd4aS1ydVNzUGZLenVNeGE5NkFzTW4wSThOYU1jbGQ2LUE?oc=5",
+      "fonte": "P1 News",
+      "publicado_em": "2026-12-21T08:31:10-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
       ]
     }
   ]
