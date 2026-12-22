@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T04:32:41.152227-03:00",
+  "atualizado_em": "2026-12-22T04:41:44.258380-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -272,6 +272,24 @@
       "alerta": null
     },
     {
+      "cidade": "Conchal",
+      "uf": "SP",
+      "temp": 21.7,
+      "sensacao": 26.2,
+      "umidade": 99,
+      "chuva_mm": 0.0,
+      "vento_kmh": 1.6,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 33.0,
+      "min": 21.4,
+      "prob_chuva": 40,
+      "chuva_prevista_mm": 0.1,
+      "vento_max": 8.3,
+      "alerta": null
+    },
+    {
       "cidade": "Cubatão",
       "uf": "SP",
       "temp": 25.5,
@@ -342,24 +360,6 @@
       "chuva_prevista_mm": 12.4,
       "vento_max": 22.2,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
-    },
-    {
-      "cidade": "Esteio",
-      "uf": "RS",
-      "temp": 23.7,
-      "sensacao": 28.6,
-      "umidade": 96,
-      "chuva_mm": 0.0,
-      "vento_kmh": 5.0,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 33.4,
-      "min": 23.8,
-      "prob_chuva": 43,
-      "chuva_prevista_mm": 12.3,
-      "vento_max": 12.5,
-      "alerta": null
     },
     {
       "cidade": "Itajaí",
