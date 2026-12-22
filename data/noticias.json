@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-22T11:34:04.584765-03:00",
+  "atualizado_em": "2026-12-22T11:55:38.225492-03:00",
   "estatisticas": {
     "critico": 24,
-    "alto": 24,
+    "alto": 23,
     "medio": 12,
-    "baixo": 33
+    "baixo": 29
   },
   "itens": [
+    {
+      "titulo": "BR-277 e rodovias do Paraná ganham nove pontos de recarga para carros elétricos - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmFRejFqSjlmcEJLRzg1bzFOeHRuYmo4amdFRmdPaFI4a3pjWHpuT29hY2YxYWNNclEySHlWTmJ1elJxc1FXcDZobE1JMTN5R3h3MTQxUGk0RWtESENwaVc1NWJPaWE1RjNOZ0VIeDlqZU5PNG9RSGJDSGZ6WktMX0FmYVpXY1UxaVg2WFl2QmhLUU9TZUdXaVNFcVU5NmdubkNPaUxIRQ?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-22T11:41:55-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Vídeo mostra caminhoneiro com pé ao lado do volante antes de acidente fatal na BR-116 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX1B5Znd2a0hlUHFaaUV5d3hma3hnZ2g2NTFsQ0lYUndSN2U1MGVqdkFBRnJKRERaTTdVMjZYa0RzbVVnMGZVa05jclFWWF9jcFp3elJCTmRQM01PcnhxTDVEMlV4cktBNkZIZzNWTmdYX0R1LUJZVGtQNU80X2hFV0Rhc2hBa0l4V1g3WlJ2WHBmUldTUERRR2RESGJxZlZrV3lOX3cxdDRvczI5Ykp3ZzRmTkdYZ2RYRTJESEN0a9IBxAFBVV95cUxQbFdGNnZOdnZvX3dzWWNXUi03azRKcHcwelhmZjRacGp0QUFhRjZjZlkyWGZpWTZtc1NwbVFUNEFrbFBLbzJ5cWNuVUhVcnlYUXRnNDNNY2d2akY1RFdQbHJtSFpxLTZsUEV4SFMwTlo2Skhqb2Q2WWxZbE9jNVMtajZEWU94NUcydFNBOG5odVV0SnNYU3ZOWG1rbHdkU1lrYjhuMTRmdnNiVzdHU0dDdDdaNXhjc1EzMlNLWmdtWHA5VTBO?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-22T11:31:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Manhã de caos no Rodoanel: acidente com carretas e outras duas ocorrências travam trânsito - O Anhanguera",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSF9DOGlTZnQ3QWUxS19TbGgxSUM1bTM0aEZ1YUl2NlJuczlWRmE5Y3Q3TXlwTzZ4NVozaUJhN0NWcVlFZXhJZ0RGcnBSMmwxaFhrbXg5SmtRNzBJYkxZbUUxNkE2WkNsU0pEb19SanFabFZKX1RLYUVZNzktUmQ4clk5dmtBWUZudGdUaGktYk15YjVLQ25JQ0N1TUVqVmxLekVNeEJqRVk4Z21tMGR0cEt6UDR2bVY4b1BvTFhPME1GLXZuejRGcQ?oc=5",
@@ -84,6 +106,28 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Incêndio destrói caminhão de sorvetes na BR-381 em Itaguara, Bombeiros de Itaúna atuaram no local - Jornal S'passo",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMWE1S3lDSjgxRkswUWhMRGV4RE1wMUZpaG1xNkdVNll2a1V2OVl1am9ST2ktazEzaWRSdklIdDF4MmFZU19CQW9QbHI1M2d6a1MzVzhfXzNhNGpSU2NkTS1iVDFzYzBSWUF4eF9iVjhQeDZuRkJLMzZqYm5wa1pZSUd1Y1NUVW5SMU9NTjFSWEtMNl9YUld3emhoWFNSTzN1VjFKOGI4bV9GQ1MtVGZYR1Q1Z2VRMHJBS0w0enMzNl9MQUU?oc=5",
+      "fonte": "Jornal S'passo",
+      "publicado_em": "2026-12-22T10:10:43-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Obras devolvem aos motoristas mais de 8 km de pista dupla na BR-381/MG - www.gov.br",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWTNFbnhPV0E3RDJmQ19XNTlKTjRJam42YWdIV2F5Wll1c1VsdjdaS2RYRG9GTEt0TktDQ1hTT1RYQ3RNVjBFMVYzaVRqMHRvUllHc3ljVjd1M2prX0FQZThwWFRnVW82Rk5DR3Q3Wi1ubmdzalpUN182VWswa2dnYkJGaTFheXNKUzl3YVFuV245VlNaOHlNWXBWVXZwZ01HSzFrbTJCUEh0a1lCLWdyWnV5RWp3RUxmdDVHa3dORU11RnBBOHA3LTJxUQ?oc=5",
+      "fonte": "www.gov.br",
+      "publicado_em": "2026-12-22T10:07:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -178,17 +222,6 @@
       ]
     },
     {
-      "titulo": "Nova 381 restringe obras e amplia equipes para facilitar viagens de fim de ano na BR-381 - Vale 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHJxRzM5X0JUNG1ua0hUS0NOaTZkdjV0NjdSN0xfbng2Z2ZKZ0ttSm5UcEpqaXNvSHd2Y080dm9PdmUyWEVPM2kwZkQyRjZFeDdNREIxd3FOVWRzTmxPMjFfM1EyN2c0cUhOOVZPRjdtU3lZbEZhQUFRSDBpNHJWcHY0VElkMndvVVQ4VEUyTFByR0xCcExGa18yZGJpSXlWOFduVzBmYldDMDNtXy1UckgtMWc3UTJzOU1z?oc=5",
-      "fonte": "Vale 24 Horas",
-      "publicado_em": "2026-12-22T09:01:50-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Via Dutra limita obras até janeiro; veja trechos afetados - Portal iG",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbDZTTFhNQ0VOOWszLXMtaXZqWkthVGJrd0dnNDlPQlFtVDRRbkhLWUhRcVNHRXg1MW5LUlprd2N1eVd0d2VTNVI4ekE2aUVLdG5qMmYyaDg1LVNTMmVENjloUG5NYmFUcDhVdW55MklfVkZrVThYSm5xVmUtRWtRcFZ4cXk0TzhydWNLaDJGbno4eWN0X3ZlRk5UOXowWk9YMFZKTGpQVdIBrAFBVV95cUxPNV9yNHM1TWh2RnpxZE05TW02Z21kcmpCZnNNN2o4RW8tVG1IZUFhWTFrejRlRGJUTk10ekNwa2ZPcEZOa1pCRUt3bVFRVzFjQ1IwYVNneDFFdGROcFpUUEZtZWgxMjVhcFcwYndMTFlYTkdqLUVqX0hUdk10d0JfZEZwTW5sUWg2YjctWUtvOUZYeXBBUl8xa05KQWVjTTVIcnhNSFYtdHNlX213?oc=5",
       "fonte": "Portal iG",
@@ -219,17 +252,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carro e moto deixa dois feridos e causa congestionamento na Anhanguera, em Sumaré - redeutv.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVnhORTNqNy1RSU9Mcm5pQTFVNDh1bWpDa1pyb1VmQUVBYzgxNHE0bUlOUlZxNVhpTFIwOFZKX1F2MVJVMjVsaGJmc19nMTJpeWZWNTc0RmdLN2RvNHowLU5YMUFmYkwyY1pTY1Y3X0ViN0NQSXlsZkVSYzlDYzRuckJpUHNIcDQxYTVweWpPbS1PcGFGMjd4eUxDVDVGQnJ2Nm9jbWtndGZtdDJqSkdSVU5rWTFGZUNLWmc?oc=5",
-      "fonte": "redeutv.com.br",
-      "publicado_em": "2026-12-22T08:20:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-330"
       ]
     },
     {
@@ -706,14 +728,14 @@
       ]
     },
     {
-      "titulo": "BR-376 recebe serviços de manutenção em Paranavaí e cidades da região - Portal da Cidade - Paranavaí / PR",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT2dfelZEUnFkNm5CcVU4SWlJa2kwcGliNUo4TXNpaUJqMUJvVVdZdEcwd1BHdEM5bXJfbUlBVkg1cTdDV1lDQU8xTi1XMHJmY0d3emhfNTdBY1BRV3dWUTU2OUNxdFRGRWRLeGxmODJoWFhZTVVsdU1UbEluOUE1UXZPdmJCUnRIUmtSZE82WUJ6YV9MUVl3M0RYZE8wVl92bE8ydk9MaDZ1bWVvRWtrSjR3TDVFX0ZNSWRYM2wwOHJnbzZKRkE?oc=5",
-      "fonte": "Portal da Cidade - Paranavaí / PR",
-      "publicado_em": "2026-12-21T14:42:00-03:00",
+      "titulo": "Motorista morre após carro invadir contramão e bater de frente com caminhão na BR-277 - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOVd1bnBTVzhPVEd5eU9OeURyMWJ6T2EtV1Y3S19xS18tZjdvLTdhOEp6Mi1yVjgyQ2hKYW1tcFNRdTBCcHZOTnhyMld4bE4xWEZId1Nyb01aVXZzbkdqVG4tS2FXeEFXelJFRmhRUTVDWHZhTWxqMUE1cGRZdF9hMlBleXFSendkZWJsRGF0LXNGLS1JRk1JLVFIYW9xc3FpNDFqVTNRX0RCY0k1MlYwZGxPSmJna1lIeWt6R25R0gHGAUFVX3lxTFA1bktwa2hVenVDamdoS1JfM1dDUG9Ncng0MGdjWDVNR1JOcU1wRnZLbVY3QkUyaDF0QmtWVWxqdjZNX1drcGdFRFc1endOUUxSc1BESlFIVEZiUVgzTENjWEMtbUYzdC1kaG9XcnVMTGFIT1hUUnByMDJSMVJvQno5eFRLampjNmNhVUl4OXZfbVhtcG9mSzlLbmFoSnNYcDFiNlZrSmdsLTd3YWluM1lUNlN1WnE0QmViall1bll4bGlTOENtZw?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-21T14:36:45-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "critico",
       "eixos": [
-        "BR-376"
+        "BR-277"
       ]
     },
     {
@@ -871,17 +893,6 @@
       ]
     },
     {
-      "titulo": "Motociclista fica gravemente ferido após cair na BR-376 e ser atropelado por caminhão - SOT",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZGtQYlY0XzI3b1pyemxYcW9qUzk0Qm9QaUlRWUNCZDRTaTd4aHZVTnJEbW9sV0JWQW9uQUMyTnlWNE9EX1RrcHNTSktMWVpVUE5lU2dJM2lHN0dTQWF6WURzMFJ4RHdDczVTTk1IRUxCaHF2RDNzcU9HRVAweUVOVU9TNEhBYTUyOXVMRHhDVE9iV0xwN3hwM0lZdTlPcU1NU0p1N3VtVlNqOVNqcC1ybTVLcTBLZGx1QkE?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-21T12:36:21-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "BR-101 teve 17 km de congestionamento em Itajaí após batida entre dois carros; veja os trechos - TopElegance",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDV3aS1FYkdzXzdYbG8yUGFrYUJUQ3VmMjlfTV9PeElSbW5iZjkxVmE5U09nMmRSOXJ4NGx3bExqZXNLUUpWejRqSFJZYlllc0Y5bHUtQXVGcW5lSmxfZjVIeXdpUTIxRjBSN3Jsa3VSdXYzeFdTdFhHTU12eDNqX0FKSUZsLS15UHp3Wi1XR2hyUHhkS3dGTzJISlR2a3BUWExJSzN0SER2M3FjUjV4aWFlSk9ESHdwVUltUkR1M2lOeWU0b3B6cEYzZmM?oc=5",
       "fonte": "TopElegance",
@@ -967,72 +978,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carro de família e ônibus na BR-116 deixa adolescente em estado gravíssimo, na Grande Curitiba - 98FM Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWUplbGloNm5ubmIzaE1fd2R1c1lFcGZySjExdndzTVJveENPVkVJUUd4QWR6REcxTE0wd2MtdWNWRV9XT042SUJnUFYzWjk1QTVrZDdjM2ZGNGtNUElNbVNYSjh6RWQwcXVmaFlKaGROTlNCWTRuWUpTNzEybnRWXzlSVW5GZDQ0SlpLRzBlVFE4R0dJUnhxZ0o3Y0J6ZzFpZVlmMXEtcHdPT1FJSTZzaWpFQ3VpR3pqclc0SWN6d0FVVGsta1ZheE1CMDNJWWF0UjJ0SFI5UENzZkU5ck5F?oc=5",
-      "fonte": "98FM Curitiba",
-      "publicado_em": "2026-12-21T11:55:35-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Batida lateral na PR-151 em Palmeira deixa um ferido leve no sábado - Gazeta de Palmeira",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHU0RHJsNERVbXA5NWNrSzdUZHl2cnpyMWJESjNtdkdJcHNyLXlkY2g3MFNVMHZiUUZIQXR1bUtXRVY5WExYdW9tUXZKZHRuejNxZkVJSmc3Q0R6OGlhdEtfcW9HV3B6Q2RIeGpnRy1BSWQ3NTI4RTVCcW5HOHhQZlFPeFo5OXBvYnVIMmQyeGFmMm94RU4xSnVReU14SjN6LVVVSmNEWEtWTnljVDZWM3FTRQ?oc=5",
-      "fonte": "Gazeta de Palmeira",
-      "publicado_em": "2026-12-21T11:53:46-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Caminhão-tanque capota na BR-476, na Lapa, e deixa quatro pessoas da mesma família feridas - P1 News",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZGQtdmVGUl9QODZyUERiTWdma0ZFeEFLdkhlNVZvY0ZyNnhfRzBNUnphV0ZUc3N5aFJqX0t3eXkza0xLZHJoVU5JZ2VjRnBQc1IxZXhJajJHd01Ibk8tdEJrQnIxRXlFXzBCVUZXUE8yaVFkektKdmFtNl9MR25ySXNuRzc1eWF5eWdwTnJ2WEFvTEp6Z0RTTkNKY21TYW1wRUNvUTYtaElRb0lvTldRWTN0aEVCV1BuTzBwWg?oc=5",
-      "fonte": "P1 News",
-      "publicado_em": "2026-12-21T11:50:30-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-476"
-      ]
-    },
-    {
-      "titulo": "Homem de 51 anos morre após colisão entre carro e caminhão na BR-277, em Guarapuava - D'Ponta News",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcnFjNExXS1VKY2VINkRDUDJKNFZCM0VQRGhTYUdKRFFlT3JELXMwVDM5U09md2NfN2lzaVk3R0NjTjZPdVNRLTAzdkEyanVyaWpCbzFaRGJxTUQ4RnNaeTk2dHF0c0lxbDhuUFQxSjlsNFkzN3pEVDRGYlRsWkRrOTA4ZnNpZjBxLTI1VERJS2lpak1GaEF5UXR2VEJaQkYxRlV4d01RSHEzNGRHTVU0eUpHNkxsTVdmZmJqU21rX1NlOWNOYV9iNmt3?oc=5",
-      "fonte": "D'Ponta News",
-      "publicado_em": "2026-12-21T11:43:20-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Quatro pessoas da mesma família morrem em acidente envolvendo dois carros e uma carreta na BR-116 em Jampruca - drd.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZXBuektTb0FkZXMtRWhnTGRFbDVkLXg5d0t1Uzh0bkRFcm9aZTRmRVY4WG55b0lLd25lMVhuUGJLOEllcmdPLWpXVUhpR1VzTDhtbXRZa2toakJPY2dTM0hmcFl0cWFfTnFnRWZyUGNZN2JNd1JyX1A3am85TVAwYzNPMGhEM3NPbEZpdTZCbXZ5XzV2M3N3S2Y4ejMtMmFiM0VGSVp6c01YbFNlbzN3aC1zbXhHOUNiNzN1cjN4eW82YmtlUExlVQ?oc=5",
-      "fonte": "drd.com.br",
-      "publicado_em": "2026-12-21T11:43:07-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motociclista fica gravemente ferido após cair e ser atropelado por caminhão na BR-376, em Ponta Grossa - P1 News",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNkc2NWFxcVdRZW1JWnFZdTBYR3hPa01tY0dLQWFqMzQ5cXdKd3RzYWxXLUZQbHREb2VSUkxSOEE2MDllWmwzMGV5blpyeVRFcjJ4Y3Z4b3lDNWxzMHJZbW5FR0VyRnpOMkxCeVViZlpib1RTTm5DZFF3S3ZKTVBaX3RoQ2ItUGFHWlJmbjNZRVlWMTJqZm05WU14WDhfSHZJTktfcGZLTHB5dDc2Q1RFaVBrWFlSaDFrb2lpTmJnQ2JYeXpvVWR5bE5LX2RGdw?oc=5",
-      "fonte": "P1 News",
-      "publicado_em": "2026-12-21T11:40:33-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
