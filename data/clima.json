@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T16:23:45.901461-03:00",
+  "atualizado_em": "2026-12-22T16:25:14.036327-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -326,21 +326,21 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Candiota",
-      "uf": "RS",
-      "temp": 30.7,
-      "sensacao": 33.8,
-      "umidade": 61,
+      "cidade": "Guararema",
+      "uf": "SP",
+      "temp": 27.5,
+      "sensacao": 31.6,
+      "umidade": 70,
       "chuva_mm": 0.0,
-      "vento_kmh": 12.7,
+      "vento_kmh": 4.9,
       "codigo": 3,
       "condicao": "Encoberto",
       "icone": "☁️",
-      "max": 31.1,
-      "min": 23.3,
-      "prob_chuva": 86,
-      "chuva_prevista_mm": 8.1,
-      "vento_max": 19.3,
+      "max": 30.3,
+      "min": 20.1,
+      "prob_chuva": 96,
+      "chuva_prevista_mm": 4.1,
+      "vento_max": 11.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
