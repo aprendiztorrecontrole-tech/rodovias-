@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-22T18:00:44.487685-03:00",
+  "atualizado_em": "2026-12-22T18:07:05.155766-03:00",
   "estatisticas": {
-    "critico": 18,
+    "critico": 20,
     "alto": 14,
-    "medio": 9,
-    "baixo": 28
+    "medio": 8,
+    "baixo": 27
   },
   "itens": [
     {
@@ -27,6 +27,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Idosa morre após acidente na BR-369 em Cornélio Procópio - Bonde",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY1ZOdGdNOXoyS3J4SnlXNVVXTC15MzNqTHZ6d0g3M0RSbkhVb0QtUnotNVhIdGtNVTliRmQzd29hUV9kR2hRd2taSE1ZZ1htQmpLMjdKdmdPNVRHZFNBUlVfaVM2bmVQSlc4bFB0V1VIOFpKMG40M2ZPakJjMFBZYi1XUmVhM1M1eFZJNUdHTEZvQUlGQk1GeEJIOHJPRUU?oc=5",
+      "fonte": "Bonde",
+      "publicado_em": "2026-12-22T17:25:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -67,17 +78,6 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWRDUmlwWkZKaElOYV96ZDF5aDFpOHh4bmpQT25oLUVnbzltYkJXaE9jMl96bXQ0eWNIZ1c5SVZXRjBEbzJsS1ByNzJ0Tk1CelU3QllBTkZ2eUZ6NS1KWU9Td3laeXlPQTNqOTdsTm5NcEdmMnFTS1BiXy1COHVrb1ZSVGVXQ3N2c2ZNcWxldzhRUGJPSUJMa2JCUQ?oc=5",
       "fonte": "Jornal Ponta Grossa",
       "publicado_em": "2026-12-22T16:22:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Moradores de Palmeira entregam demandas à concessionária sobre duplicação da BR-277 - Diário dos Campos",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdWliMGVOS3pqMnllU1pOYmRsU3hrOV9OazRLMEdVa1dGb0UtR2lVVldqNGZoZVdHM2RJaFJTYWZjS0tPemhuMlo2VDJaSUN3MXhaRzhxMTM1MUZCZ2tzZGp4R2x2SWd3ejJobU01ZXhhMTAzQjBJVTVuc2RsZnkxaDRDdjJUdDZEZGVWT3BsYTdOM29YY2FTbGZxUjN1aVZCd0gzOEdtNk1saFBHdVJGaWtLTHpKamdQZGhiY9IBwgFBVV95cUxQVUFnekVwTEpzSmRVVFRtSlNaWjViWnBHeWhUdE5SQ3AxVnE1UTNKQm94TmtLUC1feDktUWl6Z1RsblRpaGsycDNQSHc1X0RBS2FLMWF1U05YeXh3YnU1WEdjMXJ5MmNUaFBudm9FTTJuUjVhSGZoSDBMVjJ6eW5CMnRnc3FLMFdWVGpWVmdvQUoyMU52SHFoMDFLYVVTN3JsR2p1SXhnRi1qN2J2Mm5mSHdYOUFERHdxdmRwY0wycDhldw?oc=5",
-      "fonte": "Diário dos Campos",
-      "publicado_em": "2026-12-22T15:44:37-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -148,17 +148,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Rodovia Presidente Dutra tem congestionamento em São José dos Campos na tarde desta terça-feira (22) - Costa Norte",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM2tVWWVfZE5KNkFaUmcweDhpTTFGVmx5WnpHalBpTzV6ZlhFSmszRU43ZFltWFVQVGY0ZlFSRlN3ZFVlUjB4OW5ONnBGbFJiaVRyYzdLVzkxcHc3emEyOHo0WEtuMEhBb2NxYWdGdUp6eDBWbnU4QVV1bjZyaDdnSHhVMjlkNXFxY3JnNG5vVFBRMTRkQ2RWWHl1a2pLbHFLa25xT2NMeGthYUYyOVFscmdFeTZHX2VaeTEtLUhTOTNsMl9YRlhNM3RTbmVwVlY2akxaT0poa1RnTDJ2TnN2RDBPWE1kUdIB6wFBVV95cUxOelptWlZ4anFVdU55YUc1UGpvNDVBRE9nUl9nc0xWSEVRUVE4c0xiQUl1NVhkVTM2UlFIb1FkMm9faDFsdUNlMmJuMVNDMHBQRkN0enVFOVlBWUlQMjVpTG1zZFZzWktWRmVVZHVsVGNHRzNFNWVkamVqWGNJRXhYU05tOE5nZ0dmZFRiOWgtYWw2QWt3V0Y4bF8xX296X1B3QnY3Zzh1TmpENk40UUtjZ2V5WTNWRjVUU0FnZWdhQTE1bW43bENRSjBnbkc4aDNvbmduSXdJdXdHOHNZSFpNSzJiQ1ZPakR6d0hN?oc=5",
-      "fonte": "Costa Norte",
-      "publicado_em": "2026-12-22T14:37:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -713,6 +702,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Colisão entre caminhões na BR-116, em Mafra, deixa motorista preso às ferragens - Canoinhas Online",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOVpMVHNkTFZxa2ljalBOQmJhUkdQblRpNTZ2LXdmOFZrR1J6Q2lQWnd2MEJMZDR4QjEyODI5Y1Z5QkpSbmtIVmFWN2dROHVFa1Njci1mWGQ3SDVQQkxhczgwczg3SWhRcVBmdnFYb3E1WTMxb1RHMjdGemdGMGRZZFEtdjhJTlpZeEdTQnVCVHp4MHRDMEJtVE85YzlabDQyRkF5ZVQ1TUZjQzMySWtpbThfSWwxTWdDZDdnN2VR?oc=5",
+      "fonte": "Canoinhas Online",
+      "publicado_em": "2026-12-21T19:48:46-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {

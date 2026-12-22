@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T18:01:21.106144-03:00",
+  "atualizado_em": "2026-12-22T18:07:10.459574-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -341,6 +341,24 @@
       "prob_chuva": 96,
       "chuva_prevista_mm": 4.1,
       "vento_max": 11.0,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Candiota",
+      "uf": "RS",
+      "temp": 29.9,
+      "sensacao": 33.1,
+      "umidade": 65,
+      "chuva_mm": 0.0,
+      "vento_kmh": 13.7,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 31.1,
+      "min": 23.3,
+      "prob_chuva": 86,
+      "chuva_prevista_mm": 8.1,
+      "vento_max": 19.3,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
