@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-22T09:30:45.854747-03:00",
+  "atualizado_em": "2026-12-22T09:51:03.545994-03:00",
   "estatisticas": {
-    "critico": 27,
-    "alto": 16,
-    "medio": 12,
-    "baixo": 36
+    "critico": 26,
+    "alto": 17,
+    "medio": 11,
+    "baixo": 29
   },
   "itens": [
+    {
+      "titulo": "Carreta tomba em Itatiba e colisão trava trânsito na Anhanguera - sampi.net.br",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ1BjZllOUWNtaWJKWE55UnB0MENMX0Nxam90eU5CX0drQzJnYmZ6X2tCV2VReklCbnhrYkJrSWRGVThaU3lpMGFWTmRrMm1RWWJNTEJ6S00yOTRTbTlGWEhiZlh3d1J5NEFGUUlyVDVPc29NTGNLYm82RE51VDlFV040ODQxTW5hNF8wMVRLRjUtZnhKM3JjWW1yWW1ETmV3UV9KTk5xaFUxSVlvbVI2WXpBTm80VkZtS2dnWG5EUHZIUzZZUHc?oc=5",
+      "fonte": "sampi.net.br",
+      "publicado_em": "2026-12-22T09:25:10-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-330"
+      ]
+    },
     {
       "titulo": "Sete veículos e 14 pessoas envolvidas: o que provocou acidente na BR-153, em Goiânia? - Mais Goiás",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWFNkQmpBOS1BS1pJQlFFRjZwc05EMzJYdVFqUHRUTTlTQlRXdlBQdzZ0ZWVFTHFmcmtCMmlmZEZCRnVHZ2ZyU2RIU2JZQ2M5MkJ0TUdDajdwckF4TmdWSXVjMzE3V2dQZ2l0WEVncHYtMnA4TFlPbk5SRmlEQW5uXzM4TE1uXzF5ZEN1NFNra1hhVVplS0dhSnJfZFAxclFzYXVNa0hVRE50dlhJOWVJdXM5X2J0R0tlMnBJd2l4ajY3QTl3SWc?oc=5",
@@ -87,17 +98,6 @@
       ]
     },
     {
-      "titulo": "BR-277 entre Curitiba e o Litoral deve receber mais de 730 mil veículos entre o Natal e o Ano Novo - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91WkRXd09KLWhRWmJfQTRWaXRpZGZNdndmNDREeGdmTWdzTmNsVGV1dzVLdnRVcl9hc1JJTWJHVFBfVzBySUEtNzhiekVhQjE2cHdtRU5BT0U5c1Y2SEpSakFWMmhoSWJobXI0QTFGWUVYdHpzeWdNZXg4el8?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-22T08:01:44-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente causa congestionamento de 7 km na Anhanguera - ACidade ON",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVRNN2ZLSjNXRnJGNnFZRFZTMFNFZlAyeWw3R2cwcmMwanBILUsxWXBuR2kyNXpwMHNYb1lwS3NNaXhyQVB5TU00WFlBczhCZVNndlY1TkVOcHo2QlI5TnNQRG9neC12X0lRVWZRODdqMGlwMG9JSDJTWTJhRUJMd29hbXp1cld1OW5YOC1tRmNfTjRUdUtudnkxQjJxSTRVTFJCZkRaVlhVSlUxSEtNUm9XWFcyWlA0NUHSAb8BQVVfeXFMT0w1VXNGZjhxR3VodDhGMGJKcGhuTTBtT2JTUlFBUm96VEJ0Yy1ReXV5WlcxdjdaNExDa25qak5mUjNxZWZTa0pIWkRxZi03b0xYSzZlMkdvenZQaFhMRVI0OTJMYTNsZ2RLbktJMnoyNjdnN0IwdjJBd1FDam16cnJtZ1lDellHQVBXOTYxSkJOdnh1YlNDa0ZrNEVXbEZMVHJLbjN6Z1FoOFFlVlFtUUtvbjBiTU0wbDRMeGV5MHc?oc=5",
       "fonte": "ACidade ON",
@@ -117,6 +117,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Tráfego intenso na Via Dutra antes do Natal - Via Trolebus",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZTQzd0pNV3VMUEM3MHdfTjR2VUZXRlNMb2RHeTJWZWlwQmlId3N3U1hSajE0THJQbGdwemNWbnQtME1uOHFEcmJvQlQyaTBTUTdpczU1RGEway0xZ05XWnE5cjdhcnZONnYtNFRJaHRIbUdBQ1ltWnZtYWNlN1FxV1I3UmVEZw?oc=5",
+      "fonte": "Via Trolebus",
+      "publicado_em": "2026-12-22T04:08:02-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -142,17 +153,6 @@
       ]
     },
     {
-      "titulo": "BR-277 ao litoral deve superar 730 mil passagens - Jornal Ponta Grossa",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnJnVU4xUUxKS3BrVkpBcEZfa1BUWWpQUWx0YWZHT1R2SW5tcTg5SmN1UmlXbzlKTDN6b01GbjRuaFFtS0VjcGFXRVJPdXZwRVNnX0RMVHpoSFotcTZibXlYQzV4ZFUzVFVfQzZRc1hONE01S2pKZUZPcFdkaGlhOHp5NFFVLWRySzlfTUhVSlFCZ2NnUjJhNC1zR1N5dDAwdnc?oc=5",
-      "fonte": "Jornal Ponta Grossa",
-      "publicado_em": "2026-12-22T03:02:14-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Violência do impacto destrói carro e mata motorista de 46 anos em acidente na BR-381, em Ipatinga - Jornal Bairros Net",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94YUdoRzY2Q2FIVVVUdl9kQVhHMlFfMFp5V09wOGZ2X0RiNXBzTmN1NVZVR3VUQTd4RWtDME5iRzJualRyOFR2OEMzUjBvQzd6bkRIMHh5Z1gwMlBWaVV1MGdNZk9Qc3BMa1E?oc=5",
       "fonte": "Jornal Bairros Net",
@@ -161,6 +161,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "BR-376 tem todas as faixas liberadas no km 494 em PG - Jornal Ponta Grossa",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYVV4LTl2b2stZTUyZlUwSjVmM2o5Q2ZqcVlrUUdGSnlrdnlXRXBMdWtPZlJmWklTdjVGaGJnVDYwa3VtenRxWWRrRHVzYXRwTHJDYU5EcVlPbGxsRFE3VXlWelFSMzQtNzJzYTI4WXI2ZVY0S09xSm8xMzl4eDRaZ3B1aU50X3ctRGR6RHRSMi1ZLUhyTVBGZkp2dVZONWdXXzhIbGpsSQ?oc=5",
+      "fonte": "Jornal Ponta Grossa",
+      "publicado_em": "2026-12-22T00:39:35-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -252,28 +263,6 @@
       ]
     },
     {
-      "titulo": "Natal e Ano Novo devem movimentar BR-277, com mais de 730 mil veículos entre Curitiba e Litoral; veja os dias de maior movimento - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMEF3V2RranQwNnlVWDVwQWh6TkF3WEtPa0dNUlNfNG82Ukhub3JRZGtDUFlJbGVfX0pIem1NaDd6WXJUMk5wVjlQVnZVNnRraTVScVlaV2YtcGFSN3VCRFZXTEw1VGVBeGpVdDJkZGZMUWYyWFpWdzZJQ29wZmNYcWpyQVA5X2UtXzV1OW03N0k2RlhJUi1MWEFWNXA0NDNSaWtvNE5SelQyMmlfbXZiMl9SSWhFRkZuS2JaNHpSUlA3NjhsSThlSm9Ia0pkcmREVjQtSkJYV2Iydm9JWElxbGNvdm9qOC03c1RpY3FaZkVKM0tr0gH6AUFVX3lxTE5zeEh0T0RZcnJmOFVNMkg2akpVdEhMVlRPOXpJWnFSMWNZdHlaRndqOW1IZVNwODJpd0FSUl8tS2JjOWFsRGNPZ2ZUb3dOQVhSRVBEOU5NVm1VWGYtd25fek01LWpqYk93MklESWZfOU9mSi1FazFmclVWWV9PaGt4WHk0Rkl5QVdYZGw0d2JhVGVCUU9pUjR3REpUaHVUM2d5M3ZhM3gydGRkV081MmNyOW9sTjUycFZ0TVktd1hCRktKVU9UaFlyYTh4WDNfak9zanptSjg3RERSdllvTmJEWG1obmplRWpJOFdGeE5WeWd2NG1LQU1Xd2c?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-21T19:24:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Mais de 730 mil veículos devem passar pela BR-277 entre Curitiba e o Litoral nas festas de fim de ano - Correio do Litoral",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeXh5SF9mLXE4bTQ0NGpJcmlLbl9IbzBBcEIyNnp2eHZ3ZkdBLXhIakNfd2xWem5SMjZ1Q2pYMEttWFlQbDUyV2NvMnVUUzVZVF9HWEt5akdsWVZ4ODhCSUk1UDdsVktRQjVKamprMzNoTjFzdkI3TFlVc0lsYzJMMWk3a1BoWU1wVHlFam5aa1IwN1FIeHdMYmFzTW9yRG9kYkV2bDVYRjl6aGZFSUZ5a0xObXZMbFpzNWJmRkh2Z3FCTFpJWkUzbW5fUmM3ZXBwRWQ5NVFXTXQ?oc=5",
-      "fonte": "Correio do Litoral",
-      "publicado_em": "2026-12-21T19:09:34-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Rodovia Fernão Dias (BR-381) tem obras no pavimento em Minas e São Paulo nas próximas semanas - Estradas",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLU5SX0FMUWpMNHNNVXpHcHhsNGcyLU15alV2R3FYY0haZUtuNkxVMS1rbFdwTEllUUdGcDFDeEtHVkREUFdlamxKSVp0SjhzVjhFUDE5aDRlbHR2SDhNdUhlOFVCRkhQMVJYOENEVlNleVlOM29DTDVqUmV5Z0xBWXhXS2VPVHB5RjRBeWFKN1dOb1JjR2xyb0VEUVhVcDl5RVo2U0VDQWFudUZQbXo4Y1NnZmphYXc?oc=5",
       "fonte": "Estradas",
@@ -351,17 +340,6 @@
       ]
     },
     {
-      "titulo": "Concessionária divulga horários de maior movimento na BR-277 durante os feriados - Diário dos Campos",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHlLWndNTjNoWDluc3pEVGhWd2FrUXlFeHFDSE9IQktHWml0X3dhYWJTd3hZbjhzbmpoWURpNnZKQzV5UEVLZVh6YV9tbnVfTkVRS0FSZlg2aG9QUk9ZWUNFWUFESF91TGcwSld6bC05YnlZaVBhU29iX3RBZzRhbWptbGxZSHYtS2pqNjFlS3dqWWpLakdMbEpmaVJSTTZHWmVmVUdHdlB5S3VrSm9n0gG0AUFVX3lxTE9yVEVYaG5sODdjakNaMnNxWm5MQXZFRmJwVWlYckJ6TVVuYzc1ZDdaOEtGZUdIWlhyM3dEa19yS0NCVU9yYXp5MW1kaEV4bUNkM3VrSFZjTnd5c3pncmR0UjFKS2dsY0JjY3Z4SmRaN1ZHR25YcFZJdFdHNnpJdzZMemx3UzR0WHkzMUtneGtrdVB0QjJwOEZZMkhkX2MwZk5ZNEhWSGtsVVRnTDdPbFZWbEhrUA?oc=5",
-      "fonte": "Diário dos Campos",
-      "publicado_em": "2026-12-21T17:42:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Família se envolve em capotamento; mulher grávida fica ferida na BR-381 - PORTAL CAMPO BELO",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOby1faUp0dEpCd2REbWNzdHJDUHA5eU1oVDhURTBhZjQ3a1Zhcmw5NU12MEdTVVgtZVBZVFZVNE5iNTFYTDltOHpIRll2SzVnWFMxYUlrUWF0VFN2QWlkVUo5RXRzSXhHQ2JMN3dKRVdOSkM3clk5bUd3VzExSXY4ZVdpYUtIUmJoWXlzZVl3aVY1SkdadWVnVWxVLUVmRlVsLVZSSnhuWVdiM3NQVEJfdlhhUQ?oc=5",
       "fonte": "PORTAL CAMPO BELO",
@@ -370,17 +348,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Movimento na BR-277 deve ficar 60% maior neste fim de ano - Band News FM Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRU5XVElRZ0tUeVNQblYtTC1nemh6clNPbWxKZV9KTGx5TDNNRVBPbDVuc0FmUlhnZ0l4TnM1eGdSQkdIbGtxSVFPNUNJZndIQnVaVG9uNzlDR3ItTDlqNm14UklJQ21rLXRsbkVVSDY4Z1ZBZVBXbENsU1RfdVFSb0p5MDJNd2l6RXFHRG1UdDRmQQ?oc=5",
-      "fonte": "Band News FM Curitiba",
-      "publicado_em": "2026-12-21T17:13:11-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -407,9 +374,9 @@
     },
     {
       "titulo": "Batida frontal mata motorista na BR-277 em Guarapuava - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYmIxS0JPRFlqNklJNDFhanlpOXp6RnNBT3YwQnNDb3A1TTFxOHNQR2w5N0NHRFF2Unh1ek9OckZTTEt6Y1R3bU5KNlhpTXRKY1Q3MzhVTTlJWmh2Z21JU0VrNnp6bVkxaFpBSmgycHZhdFg0eHAycUc2OWF5SVlNanlVY09UZGJuRC1VZDNrU3VHTUhOVG96ejlPNXM0ak9Ia0tjaV93VdIBpwFBVV95cUxOYmIxS0JPRFlqNklJNDFhanlpOXp6RnNBT3YwQnNDb3A1TTFxOHNQR2w5N0NHRFF2Unh1ek9OckZTTEt6Y1R3bU5KNlhpTXRKY1Q3MzhVTTlJWmh2Z21JU0VrNnp6bVkxaFpBSmgycHZhdFg0eHAycUc2OWF5SVlNanlVY09UZGJuRC1VZDNrU3VHTUhOVG96ejlPNXM0ak9Ia0tjaV93VQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGtieUQ1UGNyNHRocEdpYTZOTlJITFpEUkxHa3ZiTlE3MG8yR2JDS1oxNlBsLXY3Z2U5LXhWNmZwWXlhQktUdm9vNElMTjAtY1BSM1hSMjJEaWhfTi1HTS1wUjhNbGlCM2ktVnVPdjN2QzBVRm1HOEFSS0F5b1JVOVMzTkRDbWw1N1RIWm5YYV9jTkNOcWdyemwzMG9Zai1NUHfSAacBQVVfeXFMTmJiMUtCT0RZajZJSTQxYWp5aTl6ekZzQU92MEJzQ29wNU0xcThzUEdsOTdDR0RRdlJ4dXpPTnJGU0xLemNUd21OSjZYaU10SmNUNzM4VU05SVpodmdtSVNFazZ6em1ZMWhaQUpoMnB2YXRYNHhwMnFHNjlheUlZTWp5VWNPVGRibkQtVWQza1N1R01ITlRveno5TzVzNGpPSGtLY2lfd1U?oc=5",
       "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-21T17:05:08-03:00",
+      "publicado_em": "2026-12-21T17:05:00-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -538,17 +505,6 @@
       ]
     },
     {
-      "titulo": "BR-277 deve receber mais de 730 mil veículos entre Curitiba e o Litoral nas festas de fim de ano; saiba os horários de pico - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNDFoLXFnZUtnLTZYdHJRTW5BOTR2aUlzemxqX25rVGZMOVVRZzUzaGFUWjM1T0NDdjFlaEZFMFR6T2NUTmx4bXYwcG94LVNXVHFvdVJhOWtJdC0zbmIyNHcwXzFiQmlrbUptTzhKMFdESUM2Z19nR3ZWcEhVeTNzdVI2Vk9ial9DQlB0RVdmVGNHZl85VF9IZmRPNGlRbUtlU3p2cTZoYjRnZFlVT19WWGNOYmpDWW9XNWs3d2J0N1dWNzVLenZvU18zb0tGdzBlYktUaXJaTUppYWFKZHB4VA?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-21T14:36:36-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Remoção de caminhão tombado pode provocar bloqueios na BR-116, em São Marcos - Rádio Solaris",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZUtOcFhQaHlwekpyam1oc1REMUVMQXBDcVlwTmZ6OUJUOXl5VGN4YWRpcTdIam1OM0s5OC1VMFJXTHBZellCa2JBdjNHckhHSEZmOUhpZTNqNnIzcWZkM3lOMEJyaXpQRE5qT3BhZEFFdzZSby1BOTZxN0FiVWxmWVRqM1RXQXVOYlZaSDJqVUNKLVNvR2RyczJIVWFTNnctR2lxNXhvbw?oc=5",
       "fonte": "Rádio Solaris",
@@ -670,14 +626,14 @@
       ]
     },
     {
-      "titulo": "Ônibus que saiu de Goiânia tomba na BR-153, em Rialma, e deixa 11 feridos - Diário da Manhã",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObFBzN3RjemQ1UC1HWnFiQ1VFUk5ESkJKV3FEbUNpRFVxbmVHX0s3RDdNeTRHMXZXWTdHOGFiQk51U2EyX2JUMDRnSkVyVERPOVd3WFJGSW1sdGZqQ3ZndzFkam80TW0zRHhtWlpkaUtYcUZsQlhPbXpDMTJ2T2RfTmhyQXBORHJqRHFqUW9rd2hQUXp2ak1wbnEwMTdHNnhubnY0QTFTcw?oc=5",
-      "fonte": "Diário da Manhã",
-      "publicado_em": "2026-12-21T13:00:00-03:00",
+      "titulo": "Motorista de 51 anos morre em batida com caminhão na BR-277 - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdldHbzRCQndXTk95ckZMbHFTV0w3UGx5T3c2bjZia1MtWnFVZUdPRk93WUc5WHRsZVg1M002ZGVZTnRQSHhibnlkcmhBRENrX1dhc3h6VnJTTmdwekZBUHJkSnZwQlJLRzIyUll5NlFKMFdQLXhRT0JkYkZ3TkdGRWNPNTczZUxkUWtEbE84aHhzSW9GN19lSlhEQdIBowFBVV95cUxNM0hLSklURDh5U2FOV3plRFFaRU1qUjM5UHJScy1iMWlOel9saTBaVDhPeGZNUXFfd2pCX21sYlhPblVPYndNcUxlN2ktcG1IT1ZIaTd5STZhX2haR29EZVRtS2laT2VRajI4Zmc5bVc1U0FoamxWcHU5UmxsYzltLUlHZmp2ZjJkM0NwVGl5ZlVxQzROY3VocTlOazZaQW95aHBn?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-21T13:08:07-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "critico",
       "eixos": [
-        "BR-153"
+        "BR-277"
       ]
     },
     {
@@ -890,17 +846,6 @@
       ]
     },
     {
-      "titulo": "ANTT aprova pedágio sem cancela na BR-153 em Jacarezinho - Portal da Cidade - Jacarezinho / PR",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTnozWWxMUXRPbmhpV05vSlR4WFRLQzFMdy1tMUczSjNrLVBHSDFjWXM5OFkxOU8yVjJOX3NVaG1ZcE1IUmNVRFlCV0xpem5JdEZpOUxBZ0c2RlFvWTVMUTJYT1NVUk1idmRxSFQ0b2RlRFg0OERqLUtjZElnYXZlbmp3TElTS1VIMnBYZ1JJa1c4MlNUMXZnd2pSd1lrdkQ5cW5MR3JiWkhwNi1oZHMzZlhtVktSQkU?oc=5",
-      "fonte": "Portal da Cidade - Jacarezinho / PR",
-      "publicado_em": "2026-12-21T10:51:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Motorista é preso por embriaguez após dirigir na contramão na BR-153, entre SC e RS - Éder Luiz Notícias",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUjIxcFBoNG4xOVJaa1JaTzh3SUgtS1RycmtlRFJvdDVISUgzNHdubXQxaG1HbTFabWxSOTZMaVh0b2tPTW11REEzR0dnQ2VpNEhrR3FzQ09adVZXXzh2cUNkOGFCNjFaY09fZWlzeFh1N243OFV5bFVYdW5KckxTc0NYcjFWY3JoY2t1MFVSbDdvQzY4eWRZck96YUtzSUdwOWVsS2s4RF80ZFl1b1pQV3lNLTZMd9IBuwFBVV95cUxOQ0h6d0x6NUJJNS0tcnZUb1lHM25QUzVKUjlrNkU3QldEdjB1TE1Pd0RfOFY5UmxUakJBTWdxY1RwSmF0Zm1uTHk3SjByc0JiRHpTNzd0V09QTnM5SV9oU1Zwd1FXM1NqcWlpMTdXdU9NdzlYVGI0MEVTZUxhTklIVm5rQ1V6X0luWE9CclpaT0xoWHJFU2FFNk1QTlRuTFNvVkZLQS1WTFhmOUZGYXRuVEo4SlJ0Qjg1b3BZ?oc=5",
       "fonte": "Éder Luiz Notícias",
@@ -976,40 +921,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Idosa morre em acidente durante ultrapassagem na BR-153 - Rádio Interativa FM 104,9",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZVMxMUE1U1MtVVVNbWszX0RYTDVqczk4LUhvRG9SdXY0SGpIUk5uODQyWTJ4WWI0UXZPT2hGSVQ0VXB4bkdpVnlCb2RCVy1PN0NLbDVnTk4teDZVMnJ6ODlqaDRrYVV4TEV5azZ2UldnRlFuSHFZck9rOHpzbFJ6U09jLWhDX1V1V1hhN3lXeW96bnRNRG1B?oc=5",
-      "fonte": "Rádio Interativa FM 104,9",
-      "publicado_em": "2026-12-21T09:48:16-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "EPR amplia BR-153 no Norte Pioneiro e faz obras na BR-369 nesta segunda-feira - Tá No Site",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaFZaa1RmUGhiRFF1ZW9pQ0VfdER6M1FVamlHQ3hoZ0MyWHhTMHlzaXNUVEwzQ095TFBoN1J4Tmx6akt3NGhjMlZSRmtUcHFIa3pSTWYzQmVKYXBUb2hEN2U5V091QTB0N0hlSmU4QjZtM2FiSWo4eGpJQ01kQlJPTjFZbzFrWTE4OFI1aDZLZmNVMTRzY3pEU3phOVRwTzFyb1oySFBCOFZibElXUVpYdDd2VVZ6dGpoUmxHcGNtM0c?oc=5",
-      "fonte": "Tá No Site",
-      "publicado_em": "2026-12-21T09:44:31-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-153",
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre após colisão com carro na Rodovia dos Bandeirantes, em Campinas ‹ - O Regional.net",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUUJQa3BpakVSLXBKNDBvSnd3ZnQ1NmxNcUw4WDNaaTJRMThvRXJEcE4zSWFib1hvR0VzTDNHWWd2dDMwQXhGa2cxbUV6VHBfTWRtRGlmTV9YZUtYSW5pN1paRzBSSFlFc2N1Y3dJN014TkthZnhfekFlRnR0OEdWZ0ctWWhzT2l1bzNzSWU0TXRrVUxybEFKUzJ2UXA1ZlE5ZjdrNFhsNnpSN2NKLVhF?oc=5",
-      "fonte": "O Regional.net",
-      "publicado_em": "2026-12-21T09:32:05-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
       ]
     }
   ]
