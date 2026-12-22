@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-22T09:03:37.592050-03:00",
+  "atualizado_em": "2026-12-22T09:16:34.849782-03:00",
   "estatisticas": {
-    "critico": 28,
-    "alto": 17,
+    "critico": 27,
+    "alto": 16,
     "medio": 11,
-    "baixo": 38
+    "baixo": 39
   },
   "itens": [
     {
@@ -104,17 +104,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Ponte na PR-411 é liberada entre Morretes e Antonina - Jornal Ponta Grossa",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONW1QSkRLdEhJRktqUkJMQ1I0M2ZNUXctaHVad3QyalI3ZWQzb3ZHSUplcWdpSzRWSUtCXzdaajJtZjNMSmEyeWNncUZXU0l2WE9GZHVjSHl5QllfejhPVlFGcFZrZ2dkUHc2LUFlVzM4ZXlUTW0yeVpRTmRWdHFwa21oWFBGeC1NVFFqbGtkZGdXZEhYcTdSSHNoTWdHMWZ3ZmVEMDdvYw?oc=5",
-      "fonte": "Jornal Ponta Grossa",
-      "publicado_em": "2026-12-22T03:56:56-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-411"
       ]
     },
     {
@@ -525,6 +514,17 @@
       ]
     },
     {
+      "titulo": "Motorista morre após carro invadir contramão e bater de frente com caminhão na BR-277 - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOVd1bnBTVzhPVEd5eU9OeURyMWJ6T2EtV1Y3S19xS18tZjdvLTdhOEp6Mi1yVjgyQ2hKYW1tcFNRdTBCcHZOTnhyMld4bE4xWEZId1Nyb01aVXZzbkdqVG4tS2FXeEFXelJFRmhRUTVDWHZhTWxqMUE1cGRZdF9hMlBleXFSendkZWJsRGF0LXNGLS1JRk1JLVFIYW9xc3FpNDFqVTNRX0RCY0k1MlYwZGxPSmJna1lIeWt6R25R0gHGAUFVX3lxTFA1bktwa2hVenVDamdoS1JfM1dDUG9Ncng0MGdjWDVNR1JOcU1wRnZLbVY3QkUyaDF0QmtWVWxqdjZNX1drcGdFRFc1endOUUxSc1BESlFIVEZiUVgzTENjWEMtbUYzdC1kaG9XcnVMTGFIT1hUUnByMDJSMVJvQno5eFRLampjNmNhVUl4OXZfbVhtcG9mSzlLbmFoSnNYcDFiNlZrSmdsLTd3YWluM1lUNlN1WnE0QmViall1bll4bGlTOENtZw?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-21T14:36:45-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "BR-277 deve receber mais de 730 mil veículos entre Curitiba e o Litoral nas festas de fim de ano; saiba os horários de pico - Portal Nosso Dia",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNDFoLXFnZUtnLTZYdHJRTW5BOTR2aUlzemxqX25rVGZMOVVRZzUzaGFUWjM1T0NDdjFlaEZFMFR6T2NUTmx4bXYwcG94LVNXVHFvdVJhOWtJdC0zbmIyNHcwXzFiQmlrbUptTzhKMFdESUM2Z19nR3ZWcEhVeTNzdVI2Vk9ial9DQlB0RVdmVGNHZl85VF9IZmRPNGlRbUtlU3p2cTZoYjRnZFlVT19WWGNOYmpDWW9XNWs3d2J0N1dWNzVLenZvU18zb0tGdzBlYktUaXJaTUppYWFKZHB4VA?oc=5",
       "fonte": "Portal Nosso Dia",
@@ -577,17 +577,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "PRF prevê interdição total da BR-277 em Palmeira nesta terça-feira - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbjIxVUVvdU5rUUU1UVB5SXI1eEUzbElsOEJUSlVNbk9tZWJDYkVhbV9ZZnpUdk5OSlFDbjRmMFlRSmRKT3JjcTQwb2h0RU1VSVY5ZnlDT0NHVGFoMTZTMUlsZjR3QmpXQzN1VlUwZXRtVUhpd3FNcGctZ1JvUHYybGlWZTc4N1VTZ0VjdjNxbGZnZ09Cd1o3cDVyX0xtcGh5Z3I5MVVpMFpwUdIBsgFBVV95cUxNZlE4QzYyTnlUVW5WYWQzQWZyQWFGZ2JsSkVqMThhdDFRbkIyZDMwRDEyU3EwZU9EcWF1RWtQN3lhS2V6REdwaFo5eFVSV1Y5aVdVV2FJeGRqejBXLXh1Vnlfc1Z4Q2Z5NVlTNkJNcVNuNGtzMUVzQ3hNUTUwZE1ZbWVaRHU5WGk5UDdHRVZXTlJ0cDZqa3A2dUM1a0g5MGxCSzRuZjFuRWlpaVdRRjRlM2F3?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-21T14:13:16-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -767,17 +756,6 @@
       ]
     },
     {
-      "titulo": "Motorista de 51 anos morre em colisão frontal com caminhão de botijões de gás na BR-277, em Guarapuava - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDF5VmhYcFNaZzRreWhMb0Y1dHplekZFU2poVlZKMUw2S2M3Wkk5MV8tZ2N2bVdqbVZpbHFURVEzaEJtXzliN0djbS1CVXp2cWgzSG44WGx6U3FTS1Z4dzNpbnQ5TTdtNTFiY3h6aGR1XzBBS2hLQ20yQ3hyc2czWWpES0o?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-21T12:15:17-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Bebê de sete meses é ejetado de caminhão após capotamento na BR-476 - Massa.com.br",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwb3VMY08wY0VjMjRBUXhFZzVYcjNyN0NQT0JUbVdYX1N6djN4dHJOSlR0MU1LR3JHNlQwOHc1Tkt1UV9xYWlPb0o0alVWNE5kZ0h4SVF0MlJvSkdhdFc2bEUtU2s2ZURNcmdCUk9BN0w?oc=5",
       "fonte": "Massa.com.br",
@@ -881,6 +859,17 @@
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTzNaempPY0pOcUlpX1l3V1BqRXpncXFBTDA4SGIyZ1RjR0pxLVRycEdudHdOMmVoREhaQUhvZE1vN01CNG9zVHBBblZEYkhHQzZIWnJfelY0RmNaRDdfMEhHWnpWX19jdUxhN0l2YTF0bXh6djlTdU5YSXIyTFhsRFNnUzRNSTNyVnp6cWxzeGhjdTFyb0xRVjdDWjlyUWJROTFOaXViSWR0VFBxQkhUMUhIODRNZklZbHJmQWt3VFdTQQ?oc=5",
       "fonte": "Mais Goiás",
       "publicado_em": "2026-12-21T11:39:18-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "PRF apreende motocicleta com chassi adulterado e sem QR Code na placa na BR-153 - Região Noroeste",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOei0zVXJPX25wc1hDWW5rLTY1aGRSUHR3cFlDaHZBcE9tbElHbWRhQy0tMjNpbHBjdUVFSWpXd2l1TG9HUlRGMEw0Ti1KMGdSQk5xQXhEbFV6RmpBaGtOOWFmTUMtTkoxQUdydzRyX1NLT3hydkZTMW9XUVlJRks5VHVaaENjOEdZT0pKNGN2WWpzaWZzTVdJdjBZTmpKelk5a05PR2MxN3kxdkU?oc=5",
+      "fonte": "Região Noroeste",
+      "publicado_em": "2026-12-21T11:31:00-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
