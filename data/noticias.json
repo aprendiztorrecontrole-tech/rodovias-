@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-22T14:37:49.368286-03:00",
+  "atualizado_em": "2026-12-22T14:44:06.873506-03:00",
   "estatisticas": {
-    "critico": 20,
+    "critico": 17,
     "alto": 18,
     "medio": 10,
-    "baixo": 24
+    "baixo": 27
   },
   "itens": [
     {
@@ -27,6 +27,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Caminhonete fica destruída após bater em caminhão na BR-153 na região - Gazeta de Rio Preto",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFhXdVJlSUJ4QV94Q3FRZldNRVdKU0pGNEk0UVNpVEJsZ3YzdHo4czQ1d0RHMl9qd20tZ01HWlNKSkRfTkMtTTV1UEpvcV9aSy1jb1Z1Ymd2MFZmNDB2NkxYbnM4bk5YZDN1U0RnZk84MkNSMGxvRDNwOXBEb1U1QlZJMks1U01fckpjeDNRZThCdHREcWl0QXV6Wk1jUXV4R2xoN3JGd1VSdw?oc=5",
+      "fonte": "Gazeta de Rio Preto",
+      "publicado_em": "2026-12-22T13:17:49-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -150,17 +161,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Incêndio destrói caminhão de sorvetes na BR-381 em Itaguara, Bombeiros de Itaúna atuaram no local - Jornal S'passo",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMWE1S3lDSjgxRkswUWhMRGV4RE1wMUZpaG1xNkdVNll2a1V2OVl1am9ST2ktazEzaWRSdklIdDF4MmFZU19CQW9QbHI1M2d6a1MzVzhfXzNhNGpSU2NkTS1iVDFzYzBSWUF4eF9iVjhQeDZuRkJLMzZqYm5wa1pZSUd1Y1NUVW5SMU9NTjFSWEtMNl9YUld3emhoWFNSTzN1VjFKOGI4bV9GQ1MtVGZYR1Q1Z2VRMHJBS0w0enMzNl9MQUU?oc=5",
-      "fonte": "Jornal S'passo",
-      "publicado_em": "2026-12-22T10:10:43-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -374,6 +374,17 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Homem fica gravemente ferido após queda de moto na BR-376 em Apucarana - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZFBTT2pUWmNqczZKOXFITGxvbko1aVIwRjZBUHZYMlNiUFJoTmRlNlFtTkJyLUItR0xiejJvTHc1bzBWZTRxaTFQUlU0cWNWQUxrdE5FOUNPSk1LU1JnUDBaNHlNQUVqOWt0endKNVJOSGRnRkRZU00xLUFXbDV1RG00R0pQY0tPNG8tLW5sS1ZUOHBVZGQ2QmZsWUM3SmxHb2dTYUdaSEJMTjJ3Q21IUXlrc0ZWVHVCdnFoTm1LWk5HdzDSAc4BQVVfeXFMTi1XU2JDdGJpS1ZGS0lQd2hxR0hGMks0MG9GekdxeUpSX1BESTRPQ1BaSnpkNG03V2VvNWdMbmFEMHJ4eF9GOF9hS1RGUHFMalJIeUxwamM2T1JnV2dFYV9UVXN5Z1hPaHNOQ3pzdGNaWG91UVNkWkxUNlp2WGVIUmI5T3FrcHpneURHY00zMmtyNlpYWDBZLVpvbHhBb2I5X0ZiZnl2eHJVVW5ybUQzeFp4R21GcldwRTB1SjlveWRuYzRFdUJ6VXR0d29TM0E?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-22T07:20:20-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -675,9 +686,9 @@
     },
     {
       "titulo": "Batida frontal mata motorista na BR-277 em Guarapuava - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGtieUQ1UGNyNHRocEdpYTZOTlJITFpEUkxHa3ZiTlE3MG8yR2JDS1oxNlBsLXY3Z2U5LXhWNmZwWXlhQktUdm9vNElMTjAtY1BSM1hSMjJEaWhfTi1HTS1wUjhNbGlCM2ktVnVPdjN2QzBVRm1HOEFSS0F5b1JVOVMzTkRDbWw1N1RIWm5YYV9jTkNOcWdyemwzMG9Zai1NUHfSAacBQVVfeXFMTmJiMUtCT0RZajZJSTQxYWp5aTl6ekZzQU92MEJzQ29wNU0xcThzUEdsOTdDR0RRdlJ4dXpPTnJGU0xLemNUd21OSjZYaU10SmNUNzM4VU05SVpodmdtSVNFazZ6em1ZMWhaQUpoMnB2YXRYNHhwMnFHNjlheUlZTWp5VWNPVGRibkQtVWQza1N1R01ITlRveno5TzVzNGpPSGtLY2lfd1U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYmIxS0JPRFlqNklJNDFhanlpOXp6RnNBT3YwQnNDb3A1TTFxOHNQR2w5N0NHRFF2Unh1ek9OckZTTEt6Y1R3bU5KNlhpTXRKY1Q3MzhVTTlJWmh2Z21JU0VrNnp6bVkxaFpBSmgycHZhdFg0eHAycUc2OWF5SVlNanlVY09UZGJuRC1VZDNrU3VHTUhOVG96ejlPNXM0ak9Ia0tjaV93VdIBpwFBVV95cUxOYmIxS0JPRFlqNklJNDFhanlpOXp6RnNBT3YwQnNDb3A1TTFxOHNQR2w5N0NHRFF2Unh1ek9OckZTTEt6Y1R3bU5KNlhpTXRKY1Q3MzhVTTlJWmh2Z21JU0VrNnp6bVkxaFpBSmgycHZhdFg0eHAycUc2OWF5SVlNanlVY09UZGJuRC1VZDNrU3VHTUhOVG96ejlPNXM0ak9Ia0tjaV93VQ?oc=5",
       "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-21T17:05:00-03:00",
+      "publicado_em": "2026-12-21T17:05:08-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -773,36 +784,26 @@
       ]
     },
     {
-      "titulo": "Saiba quem era o homem que morreu em acidente entre moto e caminhão de lixo na BR-153 Araguaína - Araguaína Notícias",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSXAtNzFZcFRZbk9jb19QWm0zandwdWFjSmVGd0lfZDB1QWlib2tFTlJuc3NQQTE4SmtTSWg3VXRxaWdQeUFQajF5MDJ4NENVWWtSM3FsajZfZ3FDM3psMkNWUURuNWtRaUIxNWV1aWZhVWg2WU0zWmhucnI1Ynl4Z05HdFRteEZ2bGgwc0lZWUFrZkZncmFhMUd3Y2pxUkRLRlBmcU02UlpKcjVIRktoRWJjWG4xYm5tZEFhNGVqYURQVkgtemFEUlhkSXRzSTdWVS04M29WU0xJQQ?oc=5",
-      "fonte": "Araguaína Notícias",
-      "publicado_em": "2026-12-21T15:35:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Homem de 51 anos morre após colisão frontal na rodovia BR-277 - CGN",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXNaX3FkdU10eEhLV1k2RG1jVlV2Vk5zUDdndGlOeVpXYlF4NUlUaUlJbllaZ2xoYWRxOEFURGRZVDdSMnlfRURVWVl0aUZlSVNPN3JLVWhGbG5aYTZ0WmVsZzY2cTZnQUg4TXdYemljS0djOFc0XzZELWROcnZNb0pHdGprUmt2bE51WkdsN096TnNLcW16eW9aeDQ?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-21T14:45:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "BR-376 recebe serviços de manutenção em Paranavaí e cidades da região - Portal da Cidade - Paranavaí / PR",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT2dfelZEUnFkNm5CcVU4SWlJa2kwcGliNUo4TXNpaUJqMUJvVVdZdEcwd1BHdEM5bXJfbUlBVkg1cTdDV1lDQU8xTi1XMHJmY0d3emhfNTdBY1BRV3dWUTU2OUNxdFRGRWRLeGxmODJoWFhZTVVsdU1UbEluOUE1UXZPdmJCUnRIUmtSZE82WUJ6YV9MUVl3M0RYZE8wVl92bE8ydk9MaDZ1bWVvRWtrSjR3TDVFX0ZNSWRYM2wwOHJnbzZKRkE?oc=5",
-      "fonte": "Portal da Cidade - Paranavaí / PR",
-      "publicado_em": "2026-12-21T14:42:00-03:00",
+      "titulo": "Arteris prevê 4,07 milhões de veículos na BR-376 e na BR-101 no fim de ano - Litorânea",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNalltWEVoV3IxdGtPTDhmLVV1NXB0endEMWhmdDZJaEQ4R0tHWXZnS0NrN05rcy1CSEpoX01yZ21BNmZqU3ExY1NCTzlKSVRwbWtaclhIcmF5cDZManhoOE0wc3ZGNGJVYXNwVGVYZFROMV9fbmNiUjloVUctZk1MV0hjVEhFODA3UzZZVDJHSVdGV0VVZk83OFduZ2I?oc=5",
+      "fonte": "Litorânea",
+      "publicado_em": "2026-12-21T14:52:14-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
-        "BR-376"
+        "BR-376",
+        "BR-101"
+      ]
+    },
+    {
+      "titulo": "BR-381 DEVE RECEBER CERCA DE 1 MILHÃO DE VEÍCULOS DURANTE AS FESTAS DE FIM DE ANO - MaisVip",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGNWODVjZTBlZ2hUaGJTNVZscUJZc0k5T3JkQzd5VUp1MS0wNzBTdHRwZEp1RUNwajBINTV3aExsWC0yUllxWm9wRXlHTFB0MThtOWJrTF9yLUppNEJvaWszbGM4ejYwb2J1WVo2N0kxSEhsV2psYURBSVJsbTRLN3R4ZklpVWJLQk4wQUc4NG5lNkFjV2NrQ3RXb0NOZVdSWDN1aFU0UlVOZF9seW8zbkloZ2FkYm9vMm43bi1EUQ?oc=5",
+      "fonte": "MaisVip",
+      "publicado_em": "2026-12-21T14:50:22-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     }
   ]
