@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-22T14:50:00.314495-03:00",
+  "atualizado_em": "2026-12-22T14:51:47.238737-03:00",
   "estatisticas": {
     "critico": 18,
     "alto": 16,
-    "medio": 10,
+    "medio": 11,
     "baixo": 26
   },
   "itens": [
@@ -161,6 +161,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Obras devolvem aos motoristas mais de 8 km de pista dupla na BR-381/MG - www.gov.br",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWTNFbnhPV0E3RDJmQ19XNTlKTjRJam42YWdIV2F5Wll1c1VsdjdaS2RYRG9GTEt0TktDQ1hTT1RYQ3RNVjBFMVYzaVRqMHRvUllHc3ljVjd1M2prX0FQZThwWFRnVW82Rk5DR3Q3Wi1ubmdzalpUN182VWswa2dnYkJGaTFheXNKUzl3YVFuV245VlNaOHlNWXBWVXZwZ01HSzFrbTJCUEh0a1lCLWdyWnV5RWp3RUxmdDVHa3dORU11RnBBOHA3LTJxUQ?oc=5",
+      "fonte": "www.gov.br",
+      "publicado_em": "2026-12-22T10:07:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -773,14 +784,15 @@
       ]
     },
     {
-      "titulo": "BR-381 DEVE RECEBER CERCA DE 1 MILHÃO DE VEÍCULOS DURANTE AS FESTAS DE FIM DE ANO - MaisVip",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGNWODVjZTBlZ2hUaGJTNVZscUJZc0k5T3JkQzd5VUp1MS0wNzBTdHRwZEp1RUNwajBINTV3aExsWC0yUllxWm9wRXlHTFB0MThtOWJrTF9yLUppNEJvaWszbGM4ejYwb2J1WVo2N0kxSEhsV2psYURBSVJsbTRLN3R4ZklpVWJLQk4wQUc4NG5lNkFjV2NrQ3RXb0NOZVdSWDN1aFU0UlVOZF9seW8zbkloZ2FkYm9vMm43bi1EUQ?oc=5",
-      "fonte": "MaisVip",
-      "publicado_em": "2026-12-21T14:50:22-03:00",
+      "titulo": "Arteris prevê 4,07 milhões de veículos na BR-376 e na BR-101 no fim de ano - Litorânea",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNalltWEVoV3IxdGtPTDhmLVV1NXB0endEMWhmdDZJaEQ4R0tHWXZnS0NrN05rcy1CSEpoX01yZ21BNmZqU3ExY1NCTzlKSVRwbWtaclhIcmF5cDZManhoOE0wc3ZGNGJVYXNwVGVYZFROMV9fbmNiUjloVUctZk1MV0hjVEhFODA3UzZZVDJHSVdGV0VVZk83OFduZ2I?oc=5",
+      "fonte": "Litorânea",
+      "publicado_em": "2026-12-21T14:52:14-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
-        "BR-381"
+        "BR-376",
+        "BR-101"
       ]
     }
   ]
