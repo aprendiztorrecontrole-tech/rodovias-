@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T01:10:18.950853-03:00",
+  "atualizado_em": "2026-12-22T01:13:06.843551-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -254,24 +254,6 @@
       "alerta": null
     },
     {
-      "cidade": "Paulínia",
-      "uf": "SP",
-      "temp": 23.6,
-      "sensacao": 27.7,
-      "umidade": 89,
-      "chuva_mm": 0.0,
-      "vento_kmh": 5.0,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 32.6,
-      "min": 22.6,
-      "prob_chuva": 37,
-      "chuva_prevista_mm": 0.2,
-      "vento_max": 8.4,
-      "alerta": null
-    },
-    {
       "cidade": "Conchal",
       "uf": "SP",
       "temp": 23.2,
@@ -341,6 +323,24 @@
       "prob_chuva": 71,
       "chuva_prevista_mm": 0.7,
       "vento_max": 11.2,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
+      "cidade": "Candiota",
+      "uf": "RS",
+      "temp": 26.1,
+      "sensacao": 28.8,
+      "umidade": 75,
+      "chuva_mm": 0.0,
+      "vento_kmh": 12.0,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 31.9,
+      "min": 23.7,
+      "prob_chuva": 69,
+      "chuva_prevista_mm": 12.4,
+      "vento_max": 22.2,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
