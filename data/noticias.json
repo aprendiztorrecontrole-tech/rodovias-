@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-22T19:23:29.731170-03:00",
+  "atualizado_em": "2026-12-22T19:29:00.362986-03:00",
   "estatisticas": {
     "critico": 21,
     "alto": 14,
     "medio": 7,
-    "baixo": 27
+    "baixo": 26
   },
   "itens": [
     {
@@ -86,7 +86,7 @@
     },
     {
       "titulo": "Vídeo! Empresário é fechado por carreta, tomba carro e fica preso dentro de veículo na BR-376 - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWFRYZDNiaU94alpaQ0ppUlVaZV91Zzh1bEx1TFZsOVdPOHVPV2JmQXpBMHNxX3ZqenpyQkFHWGVxVjZILXU2U0kxcGstSmpIb1o5dzdReVoySjR5ZkdDcFZTNVVGTUx2WWJ4YTF0MFVWTkg4MGZZemJjT0VvaTgxblZSWjZOSVBGRjQ0SXNEWThxSXdDLW9tS3d3ZjlTb0l4MmNTZHlGeUtQZXh4eld4V3F5RFRUdDEt?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWFRYZDNiaU94alpaQ0ppUlVaZV91Zzh1bEx1TFZsOVdPOHVPV2JmQXpBMHNxX3ZqenpyQkFHWGVxVjZILXU2U0kxcGstSmpIb1o5dzdReVoySjR5ZkdDcFZTNVVGTUx2WWJ4YTF0MFVWTkg4MGZZemJjT0VvaTgxblZSWjZOSVBGRjQ0SXNEWThxSXdDLW9tS3d3ZjlTb0l4MmNTZHlGeUtQZXh4eld4V3F5RFRUdDEt0gG-AUFVX3lxTE41YXRVaGV0WTdxaVNjZS1XS1pyamZ5dmFiQnczWEY0OE90aFF6YWhJdUVEdlRRR2VLWUQzSjhtOEZRMzlFbVUwTHo3U0x2ai0zalVvNUJteHR3TVB4NFpUNUhqLUgzSWJZTlFUMDVLeFQ1MFhYV0lTbTRrR3RKYVd4U0ZlaWpVR2RaeTI0LVZtMm9tVFQtWTVDdGozYWJiT2lCNkxpcTUtUTFUQmVlREdRSVVaRkEtV2cydXhEU1E?oc=5",
       "fonte": "Banda B",
       "publicado_em": "2026-12-22T17:08:00-03:00",
       "resumo": "",
@@ -280,17 +280,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Bebê de sete meses sobrevive após ser ejetado de caminhão na BR-476 - JMais",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV1ZGVG1IVkZZc05ZN3daT3pGZm9yMXdKOGppRVJSMUp4NEgtcHk4Sk5oMUdrc2Z0bzZCelVKWGRMVmtGYl83Y0FITjF4Z3kyQXZiVURVamtTbTRWbi1VQlFTQkJuUU5NSkJ3ZUZCWnFjZWRzMTNnM3FncFNMbF9XV0dONDRwVjJhTURsZlpuX1Zpa3RmOUxNYQ?oc=5",
-      "fonte": "JMais",
-      "publicado_em": "2026-12-22T12:06:19-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-476"
       ]
     },
     {
@@ -738,6 +727,17 @@
       ]
     },
     {
+      "titulo": "BR-277 deve receber mais de 730 mil veículos entre Curitiba e o Litoral nas festas de fim de ano - Busão Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ0FRNl9GcGpLckk3Z3pxODZ1RHRKTEN1V204azlqVGROOW9Ebjd6VGZxNGVvazNyeE5RX25DY1NSV0xPWjI5MGRhN09mZG1wTURtVWdWODVYX2pNSS0xZUptd2wzaTd2clpHRUtWN2x1ZTFlclRsaGtqV29ndzZjV051OTh1UllaS21mdVJBbHJOUEFTSjRrWk5DYjFQdE9sNmxUblF6WU9yc0JfdlMwRy1TU3JCZ21Rc2pfS3pRLWs?oc=5",
+      "fonte": "Busão Curitiba",
+      "publicado_em": "2026-12-21T22:55:38-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Homem de 51 anos morto em acidente na BR-277 é identificado - aRede - aRede",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNenF3ZTFUMTBsYm1kWGtMb181THhnV0lXeFJOVzZEb1RNb0tSRXhRWHY4TUNadFV2eHRGSVFyOVVObXQ1MTIyT2VoQ2ZGdUVrdzhBQUdKakxiWnhNNFkxSk9PdVdoZ3YwTjlGSGc3MzloWVpWUEstMENvN0JRY0EycGMydXZNOHZFTG90UDBKY0hWWGI4TkJ1SmxnQdIBowFBVV95cUxNSXlpbHp5eFNyeFlNdncyNEF4SHpyX1duc2tXTk9Sd1djSDZqQ20xaURrTEZyTWNNQk1NVWcyNTVZWUlQSjdaUG96RXNCVmZCdnFrUjNuWGxUMjNycWRDdHZUWnNKNElXbF9Ia2I3ckY2dy05enVHNGFGMmFBZW5zdWdiVmxiM3BCNF96NENndUVuWC0zUmE3NmhtMXZlbm1wanh3?oc=5",
       "fonte": "aRede",
@@ -757,17 +757,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Natal e Ano Novo devem movimentar BR-277, com mais de 730 mil veículos entre Curitiba e Litoral; veja os dias de maior movimento - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMEF3V2RranQwNnlVWDVwQWh6TkF3WEtPa0dNUlNfNG82Ukhub3JRZGtDUFlJbGVfX0pIem1NaDd6WXJUMk5wVjlQVnZVNnRraTVScVlaV2YtcGFSN3VCRFZXTEw1VGVBeGpVdDJkZGZMUWYyWFpWdzZJQ29wZmNYcWpyQVA5X2UtXzV1OW03N0k2RlhJUi1MWEFWNXA0NDNSaWtvNE5SelQyMmlfbXZiMl9SSWhFRkZuS2JaNHpSUlA3NjhsSThlSm9Ia0pkcmREVjQtSkJYV2Iydm9JWElxbGNvdm9qOC03c1RpY3FaZkVKM0tr0gH6AUFVX3lxTE5zeEh0T0RZcnJmOFVNMkg2akpVdEhMVlRPOXpJWnFSMWNZdHlaRndqOW1IZVNwODJpd0FSUl8tS2JjOWFsRGNPZ2ZUb3dOQVhSRVBEOU5NVm1VWGYtd25fek01LWpqYk93MklESWZfOU9mSi1FazFmclVWWV9PaGt4WHk0Rkl5QVdYZGw0d2JhVGVCUU9pUjR3REpUaHVUM2d5M3ZhM3gydGRkV081MmNyOW9sTjUycFZ0TVktd1hCRktKVU9UaFlyYTh4WDNfak9zanptSjg3RERSdllvTmJEWG1obmplRWpJOFdGeE5WeWd2NG1LQU1Xd2c?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-21T19:24:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]

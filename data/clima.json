@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T19:24:05.879406-03:00",
+  "atualizado_em": "2026-12-22T19:29:05.670235-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -378,6 +378,24 @@
       "chuva_prevista_mm": 19.6,
       "vento_max": 18.4,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
+      "cidade": "Itajaí",
+      "uf": "SC",
+      "temp": 26.7,
+      "sensacao": 34.1,
+      "umidade": 97,
+      "chuva_mm": 0.0,
+      "vento_kmh": 0.6,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 30.9,
+      "min": 24.6,
+      "prob_chuva": 41,
+      "chuva_prevista_mm": 3.8,
+      "vento_max": 14.0,
+      "alerta": null
     },
     {
       "cidade": "Betim",
