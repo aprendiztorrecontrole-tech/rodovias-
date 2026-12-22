@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-21T23:40:08.234032-03:00",
+  "atualizado_em": "2026-12-21T23:45:13.990678-03:00",
   "estatisticas": {
     "critico": 23,
     "alto": 15,
     "medio": 13,
-    "baixo": 32
+    "baixo": 31
   },
   "itens": [
     {
@@ -27,6 +27,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Homem de 51 anos morto em acidente na BR-277 é identificado - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNenF3ZTFUMTBsYm1kWGtMb181THhnV0lXeFJOVzZEb1RNb0tSRXhRWHY4TUNadFV2eHRGSVFyOVVObXQ1MTIyT2VoQ2ZGdUVrdzhBQUdKakxiWnhNNFkxSk9PdVdoZ3YwTjlGSGc3MzloWVpWUEstMENvN0JRY0EycGMydXZNOHZFTG90UDBKY0hWWGI4TkJ1SmxnQdIBowFBVV95cUxNSXlpbHp5eFNyeFlNdncyNEF4SHpyX1duc2tXTk9Sd1djSDZqQ20xaURrTEZyTWNNQk1NVWcyNTVZWUlQSjdaUG96RXNCVmZCdnFrUjNuWGxUMjNycWRDdHZUWnNKNElXbF9Ia2I3ckY2dy05enVHNGFGMmFBZW5zdWdiVmxiM3BCNF96NENndUVuWC0zUmE3NmhtMXZlbm1wanh3?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-21T21:12:43-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -305,17 +316,6 @@
       ]
     },
     {
-      "titulo": "BR-381 deve receber cerca de 1 milhão de veículos nas viagens de Natal e Ano Novo, informa concessionária - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR184SVdQcjBQaEtTYnJ5cEgtS0ZUMGYtenFyWkY5eEFiaGZSaDZPM3VWY0JETjZCMVBoQXRuSVotdjl0M0gtUUptRmVrRjl2dFVmamtZQ0QyT09UTHEzUmNjbWNnMjJpNWx2NjVaTU50WnZ6SERHcnJ0enYydjRHTGtvcGpPOGlTLURVazRBT2E3RTcwandnSzctV1IzcGhuNGJQd3hyU3A2ZFgwa1JpM3RIVjdHbHQ3T01LOGFYNlA4UExLV25mZFozLUV5X2hpeWJr?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-21T14:52:39-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "BR-381 DEVE RECEBER CERCA DE 1 MILHÃO DE VEÍCULOS DURANTE AS FESTAS DE FIM DE ANO - MaisVip",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGNWODVjZTBlZ2hUaGJTNVZscUJZc0k5T3JkQzd5VUp1MS0wNzBTdHRwZEp1RUNwajBINTV3aExsWC0yUllxWm9wRXlHTFB0MThtOWJrTF9yLUppNEJvaWszbGM4ejYwb2J1WVo2N0kxSEhsV2psYURBSVJsbTRLN3R4ZklpVWJLQk4wQUc4NG5lNkFjV2NrQ3RXb0NOZVdSWDN1aFU0UlVOZF9seW8zbkloZ2FkYm9vMm43bi1EUQ?oc=5",
       "fonte": "MaisVip",
@@ -335,17 +335,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Motorista morre após carro invadir contramão e bater de frente com caminhão na BR-277 - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOVd1bnBTVzhPVEd5eU9OeURyMWJ6T2EtV1Y3S19xS18tZjdvLTdhOEp6Mi1yVjgyQ2hKYW1tcFNRdTBCcHZOTnhyMld4bE4xWEZId1Nyb01aVXZzbkdqVG4tS2FXeEFXelJFRmhRUTVDWHZhTWxqMUE1cGRZdF9hMlBleXFSendkZWJsRGF0LXNGLS1JRk1JLVFIYW9xc3FpNDFqVTNRX0RCY0k1MlYwZGxPSmJna1lIeWt6R25R0gHGAUFVX3lxTFA1bktwa2hVenVDamdoS1JfM1dDUG9Ncng0MGdjWDVNR1JOcU1wRnZLbVY3QkUyaDF0QmtWVWxqdjZNX1drcGdFRFc1endOUUxSc1BESlFIVEZiUVgzTENjWEMtbUYzdC1kaG9XcnVMTGFIT1hUUnByMDJSMVJvQno5eFRLampjNmNhVUl4OXZfbVhtcG9mSzlLbmFoSnNYcDFiNlZrSmdsLTd3YWluM1lUNlN1WnE0QmViall1bll4bGlTOENtZw?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-21T14:36:45-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
