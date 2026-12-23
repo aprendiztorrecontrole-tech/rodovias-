@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-23T12:46:29.496967-03:00",
+  "atualizado_em": "2026-12-23T12:50:08.448728-03:00",
   "estatisticas": {
-    "critico": 13,
-    "alto": 14,
+    "critico": 14,
+    "alto": 16,
     "medio": 4,
-    "baixo": 19
+    "baixo": 17
   },
   "itens": [
     {
@@ -53,6 +53,17 @@
       ]
     },
     {
+      "titulo": "Jovem de 20 anos morre após acidente entre moto e caminhão na BR-101 - Portal TN Sul",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVk0yR045eldRXzAxLUxtNWV4UnNXNkE0dWFDRlYtelpwUElucWt1RzRqVkVrY0ZIRVl6cDQwMVFqMDVOMjlrMG9aa3JoUWFzRkRhQXgxS3pXbkJPSk1VNVAyc0hRdVVkTHVFR2l4djI4YWk0SEkwZkFoZFhpSy1wQ1hqeWx2cEpOMlBHWW1XRVBBMTV5MllKTnN3c2xuLU0?oc=5",
+      "fonte": "Portal TN Sul",
+      "publicado_em": "2026-12-23T11:00:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "Ex-técnico do Goiás sofre acidente na BR-277, no Paraná - O Hoje",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGRUTzNSM0lhTHRRa210cXhfM1VIQnhrSFh3cDNiTHRXQ3VwanZwSWRpZ3NRaXAtM0pCZDMwc0lDQ2dOY3FWMnNYOTQyTzRZdDRDNnFxWS04NjNTSlpfVTNLVzBOUFFyU3QySU1PRVVacmlDMl9GeWJyTUFXY1d4aUE0cm1KeGY0cXhCNQ?oc=5",
       "fonte": "O Hoje",
@@ -61,6 +72,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente entre moto e caminhão mata jovem de 20 anos na BR-101, em Joinville - NSC Total",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFZBU0RvcTRwZEl5QmF0VWlnd2dDMElGLXl1U0NOTmwyS2RtSVphTDZ5WnNFbG9LaUxqTll1dFZ1QXlDeUdZY2hIbmtKRDNWeDFiS00wVWR1dGtodndQcUlZVUhpOTdGWXNjYUJmUmh6WTdTbXVPZ0hsU21LMDB2clFoZ3ZZNTJZR2hfa3k2WG96UTlzSDNEVkk2TkdyUFUwUDQzRGZQd295em1UNTM1YUd3?oc=5",
+      "fonte": "NSC Total",
+      "publicado_em": "2026-12-23T10:17:24-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
@@ -116,17 +138,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "PRF flagra Land Rover a 186 km/h na BR 153 em Rio Preto - Gazeta de Rio Preto",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbnFBTERUM2N1bmRLa1pWbFF1dUtJVF81U1Z0OGZBcW14S0U0bWJOb0hPUHk1VnhWU1ZQbkdrZjBhWThVZjVQUFNMR0xDYTFrNEJyUFBWa3MyZHFYY19LSFQwb3pxdFhMMDNPTkN0ODFIYTlORHEwRjRHUU1nUUxmd2puS0Vxb0djQTBic3ZfVzk5eE1IOGdJ?oc=5",
-      "fonte": "Gazeta de Rio Preto",
-      "publicado_em": "2026-12-23T09:27:30-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -262,6 +273,17 @@
       ]
     },
     {
+      "titulo": "Acidente entre três caminhões e carro deixa feridos e provoca fila de 15 km na BR-277, no Litoral do Paraná - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQ1p5N3QwaUMzMUlrd1lzb05LcEgwY3FjOGFTdzkyYnZxdzY0dGtqeVdWSmw5WkEwcjRPYWU4TWpBX1NvQm40dzZMOW1sUFJwaWQ0RWZBUUV6NUlSVFk0Y0xLWjFEVzVuYlBfNklQZjlWV2lScURtV2lfdWtwN3JZZlY4T0VCdEowNzlRT0ZFSkhBa1dzMDllSDFKazdKWDhjT3c1UDUtbTJ2SkFRd0ZBVm5hcDJKa29KVGl0dHVKcmZLN1pwZk1vdGN0RWhwQkUxbENza3JqSVR4QjVpV3JGODBtMkZnTGfSAewBQVVfeXFMTjBGcTBFS0VoaVFJdkw3TDZ3M3ZoNHgwRG9wWTZ0NlFUQjc5YU9UdTFwVU5SaHJpSzRYd2FSZTVXLWNZTF9LalBGZHJGZnBXMjdjVXNvNUpQeHNDZjFLZGJwZkJELU5vZ2Q5MFExbmlTSnRMX2dUQU1LRDFwOXBTcWR1M0RjM25rTDMxSWlYcDZfRGRlRU9HeHVxZ2Q5OW4wdXNFVjFYYlZRNEFLaDJucEZSTURsRVo5alRGYXFkcnBNV2o2dy03UFZTSXFjRzFXdXBXejVVd3VuZ2txaW1jWWpEYkhaV2VLUWlWVVo?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado_em": "2026-12-22T20:16:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Ex-técnico do Coritiba, Mozart se envolve em acidente com caminhões na BR-277 - Band News FM Curitiba",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmlIbXlBdE85d1l3VGZobzlkZnpPcFFXbXAza2E5cExXaHA0UjhySklCc013bWlqbURtaFR4b3ZUM19PdnU0TW5VcmZtN1BPck5ueFA5V0Rqd3MwcWdaQWFxaGthLUIwX0Q0NkMtcXVmR1BMblk0dmdzZUNGMVdVcklzTUlZU1pkSl9BYVZMSkw?oc=5",
       "fonte": "Band News FM Curitiba",
@@ -303,17 +325,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Confira os destaques do Jornal Anhanguera 2ª Edição desta terça-feira(22) - G1",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObUctSUVBenBzOWpCV3RyS0hKUkdHZzRnSXoxRzcwSlN1bTNkUzVsZE9xRmVVNFItX192QllkUWNZX2pZc1l5LXZoVzliRXhNd1FaTGtDOHlNa2VkUzgyXzJ2YWFLU2lZM2c1ZDZnWk9EZVpOakFJUmw5MXc2VVktTEloelkwYnozZzJ3MGhrTXJmOFlZY0ZCMy1fZTJnWFYzRU1HMThEU0t3QjFKWWVRdVQtdE9WMXViQUdZZmJFbl9CY2NCczh4OTdWNUVVbUFudTA3X1Q5S1LSAecBQVVfeXFMT1lOVF9WdzdhWkY3aDlmdEp2YXZlLVdjLUVVZ2ZKTV95bmJyUVNCRUdBQW8tcmJDajVPYS03ajVTc2VZcnFxRUU1RGN5WXFyb0ctVVlHMGt5M1R3NWZrQ0dqMGw0RmVRLTJDa2NmRjJDQzNzdnJPN0tfN2FTREpCaEVQdEYwTzVkbFpwT3laajViQ19VTWwwaW04SVJNQjVYS3FvNmxtN0plTW9Ebm1zNnk3dlZUa2FYMWdyMDNfeGxSRW5mbHRNY285YURHaEdfOWF4cXhibHdKWHdMZ2l2V2JSRzVncDA0?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-22T19:19:12-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
       ]
     },
     {
