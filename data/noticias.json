@@ -1,12 +1,24 @@
 {
-  "atualizado_em": "2026-12-23T11:45:52.570771-03:00",
+  "atualizado_em": "2026-12-23T11:55:45.760244-03:00",
   "estatisticas": {
-    "critico": 13,
-    "alto": 15,
+    "critico": 14,
+    "alto": 17,
     "medio": 4,
-    "baixo": 18
+    "baixo": 17
   },
   "itens": [
+    {
+      "titulo": "Atenção na estrada: BR-277 e BR-476 terão restrição de bloqueios a partir desta quarta-feira - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JalM5WVhXZ01fZWQ2dHZ0RXg5OXdkbU8tZWRmTEJfS0FNdno0VGtFMjhIVHRLZzdTbWhuR2tWcGlHWXZGMmlaQ28wVmtldkVUUjJ2MXBnS1NiaW5pNzNRWDVDNGY3OHNTTUdRX01rc1pnSHdWUnZfLdIBfkFVX3lxTE15N2lyRTVoVHBfZFVEZDJGYmZiTjU1SU8xRnRNWVJPNVpuWlNmejFwUFFJeFFYN0ltanVOS3RKNTJUcHNNaUJoeF9xRkNWdlIxWk1JX3VHX01zajBfWmZGYm5FOE55WDFhNXo2TU5HVXVIR2h3aWxzTGxVUXZJdw?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-23T11:48:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277",
+        "BR-476"
+      ]
+    },
     {
       "titulo": "BR-277 tem fluxo moderado e deve receber 37 mil veículos nesta quarta-feira - XV Curitiba",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVZIUmZoeWlWX1ZoLWpKMC1kUWNfcFBQMUJ4Vm5UcFBJR2ZXUlpsRmxvSjMyLTBqQnFTLTRVWFh5UXo0VDF2ZUQwRWJ0OEpMclgtZm1lbWp4bGZpMFZwdWhZZDFxb1RxbU0wN0hvdzd1eG9ydC1vLTdyVGlkT1hOSmJWYW4tWm93UUxvd0VCc2o5NDJhSFN3eWthalYyMlZHM2NrSg?oc=5",
@@ -82,6 +94,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Jovem de 20 anos morre após queda de moto e atropelamento na BR-101 - Visor Notícias",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX1I1YnowaVkycEJfQ0ZUU2Nsd1VONG1icEJRdmJmYk8zYlVUOXlDVWs1b2JTaVFFUDF3Zi1VYlZKTlVGUUxfVXFJSjBhREZZc0phanJ1QkcxSEhEOTlWbERaaVZlZk1zNGFTdXZ5SDN5UmVqYXdvNFpPSV9IbFBzNjBkcEo1alhPX0IwZnFWaExYdw?oc=5",
+      "fonte": "Visor Notícias",
+      "publicado_em": "2026-12-23T09:43:12-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
@@ -181,6 +204,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Via Dutra: acidente fecha pista sentido Rio - Via Trolebus",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXlGX1JXU1p0ay1MMXJGYThFNFR1YnVWa1lXdVBGQWtRa3NYa0FHS2hVVjBSOVA2VXdGVkRrTUZveDFxaXU0YVhVX3JEYklhUHI4TXRtNm5ZcVJhX2pEU2xXVjZ5a1docnVKNFNTbjJ6WGRaVFBSR3RpT29VQ3lfWlYxOUs?oc=5",
+      "fonte": "Via Trolebus",
+      "publicado_em": "2026-12-23T05:51:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -291,17 +325,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Confira os destaques do Jornal Anhanguera 2ª Edição desta terça-feira(22) - G1",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObUctSUVBenBzOWpCV3RyS0hKUkdHZzRnSXoxRzcwSlN1bTNkUzVsZE9xRmVVNFItX192QllkUWNZX2pZc1l5LXZoVzliRXhNd1FaTGtDOHlNa2VkUzgyXzJ2YWFLU2lZM2c1ZDZnWk9EZVpOakFJUmw5MXc2VVktTEloelkwYnozZzJ3MGhrTXJmOFlZY0ZCMy1fZTJnWFYzRU1HMThEU0t3QjFKWWVRdVQtdE9WMXViQUdZZmJFbl9CY2NCczh4OTdWNUVVbUFudTA3X1Q5S1LSAecBQVVfeXFMT1lOVF9WdzdhWkY3aDlmdEp2YXZlLVdjLUVVZ2ZKTV95bmJyUVNCRUdBQW8tcmJDajVPYS03ajVTc2VZcnFxRUU1RGN5WXFyb0ctVVlHMGt5M1R3NWZrQ0dqMGw0RmVRLTJDa2NmRjJDQzNzdnJPN0tfN2FTREpCaEVQdEYwTzVkbFpwT3laajViQ19VTWwwaW04SVJNQjVYS3FvNmxtN0plTW9Ebm1zNnk3dlZUa2FYMWdyMDNfeGxSRW5mbHRNY285YURHaEdfOWF4cXhibHdKWHdMZ2l2V2JSRzVncDA0?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-22T19:19:12-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
       ]
     },
     {
