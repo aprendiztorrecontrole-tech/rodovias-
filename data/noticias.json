@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-23T06:57:04.349669-03:00",
+  "atualizado_em": "2026-12-23T07:18:00.965706-03:00",
   "estatisticas": {
-    "critico": 16,
+    "critico": 17,
     "alto": 19,
     "medio": 9,
     "baixo": 20
   },
   "itens": [
+    {
+      "titulo": "Idosa morre em acidente na BR 369 em Cornélio Procópio Pr na manhã de terça-feira - Blog do Chaguinhas",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeVlmd0pUZU5CRkxXbWJaaUhtYmRzbVdDRVhZdm1hYjNqYnZGWm0taGlkdVNpVERiNXBrS0d5WDBmYVVLQjl2Y3NlWUthTlMzYWt6c283b09ZUzF1ay1SZDhIR2Qxd2hScDJ2ZnlBeFRyNFBNTGRFc1k3djBGZ1FnY0dZXzVGWHBnMV9UMA?oc=5",
+      "fonte": "Blog do Chaguinhas",
+      "publicado_em": "2026-12-23T07:11:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
     {
       "titulo": "Fernão Dias tem pista Sul interditada em MG - Via Trolebus",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcDhZOXY1MDBva0lwc2YxMnAweE9jNTNwd0RIaXJkUkRTOGVWdzROd1FVbDVUcTYybjQwMFY4dEczdzZkcVV1UHpfOUhXRVpXck1ZeGROQzBwWVJuOEE2TWNuUDhQT1Y4eDJjdF9WQ2toZHZIQjhtY0pVZVd5RGxXcVo0QURqUQ?oc=5",
@@ -137,6 +148,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Na tarde desta terça-feira (22), a Rodovia Presidente Dutra (BR-116) apresentava trânsito tranquilo nos dois sentidos — São Paulo e Rio de Janeiro — na altura do km 213, em Guarulhos (SP). Apesar da fluidez, a concessionária RioSP projeta a circulação de 1.789.216 veículos durante o feriado de Natal.\n\nOs horários de maior movimento estão previstos para quarta-feira (23), das 6h às 8h e das 16h às 17h. No retorno, na segunda-feira (28), os períodos de pico devem ocorrer das 6h às 9h e das 15h às 17h.\n\nAs condições do tempo também exigem atenção: Guarulhos está sob alerta amarelo de tempestades do Instituto Nacional de Meteorologia (INMET), com previsão de chuva forte, rajadas de vento de até 60 km/h e pancadas de chuva nesta terça-feira. A orientação é planejar a viagem com antecedência e redobrar os cuidados sob chuva.\n\nCréditos: @Portal Cumbica e Região - Guarulhos (ig) | @Portal Cumbica e Região - Guarulhos (fb) | @Portal Cumbica e Região - Guarulhos (yt) | | myhood - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdmJvaVJ6d2JORzFWY2dhekNWTzZ0bGRsSE03aV9TRjFHVWJJbUZlSm5iRXg2STZibWgzeWFVOUhjWWx2VVZCZnNVdEFEb1Ytdy1CNmNiXy1tSERvVHR0OEt5bHExdERnbzJycjB3Mi1MR3V6c3JfaFYxSXg5RV8waHhtbTlINC1xYXc3YVFyTzBwaGE2c25xRE5BX3I4d05Ld29NcDhESjJtMC1RdWpvZlUzU3o5ZnE1OXAtaDI4TjVEUzhsMzk2WkZBczdhMThxQUQ1cjh3Qk00cl9rY05lMlFBLTc?oc=5",
+      "fonte": "Facebook",
+      "publicado_em": "2026-12-22T18:50:31-03:00",
+      "resumo": "Guarulhos (ig) | @Portal Cumbica e Região - Guarulhos (fb) | @Portal Cumbica e Região - Guarulhos (yt) | | myhood",
+      "severidade": "medio",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -327,17 +349,6 @@
       ]
     },
     {
-      "titulo": "Condenado a mais de 10 anos é preso em posto na BR-277 - BOL",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHEyQURkdk5DRHl1VFVuaHRDLUtCVk9wdEl2NzljcUtMbXFMV2ZQY1JQY3hjQ3VSNE9YX0hNY2laR3NfTjE1c19vNzdHaGZTSWtwQ0UzNkxyMmJMNFpmU1NuWkxocFhlZEVfcVctQmJsc1d5UzVqRkhhNi1kUzBWLW5PejZ1aWtOQkxqWFdwdGxDSFI5emZ4N1pmTE56Mnp6OXNkdFJDZ3I1cUFEMnfSAa4BQVVfeXFMTXRxMkFEZHZOQ0R5dVRVbmh0Qy1LQlZPcHRJdjc5Y3FLTG1xTFdmUGNSUGN4Y0N1UjRPWF9ITWNpWkdzX04xNXNfbzc3R2hmU0lrcENFMzZMcjJiTDRaZlNTblpMaHBYZWRFX3FXLUJibHNXeVM1akZIYTYtZFMwVi1uT3o2dWlrTkJMalhXcHRsQ0hSOXpmeDdaZkxOejJ6ejlzZHRSQ2dyNXFBRDJ3?oc=5",
-      "fonte": "BOL",
-      "publicado_em": "2026-12-22T12:52:04-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Natal e Ano Novo devem lotar a BR-277 com mais de 730 mil veículos; veja os dias de maior movimento - Ric.com.br",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUJGcHBpTDRJMmxQY2NrZUs1OGRMM1FTRkpnX1JINEdWSUVJZVdCS2lkV080dEJtVXpLMmFxQXZaVEZRQWFvX09NSGk0b1hXdXFOU1M0bmk4ZmJyYklMZDhZMEhNdE11R2NFcFROOXlkMzIzRC14NkhiYkxuTDkwSUtqQ0ZOZTJRTDZFelBvbmNUSHZwenJ0bGEwbTQ?oc=5",
       "fonte": "Ric.com.br",
@@ -445,6 +456,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "ANTT aprova pedágio eletrônico sem cancela na BR-153 em Jacarezinho - CBN Londrina",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRW5KMUN2REk3LWRRX3c1UnhMaGlSNExkdnk0eU54eHl5WG5WTWlzOGg2SjdpcTlVZEI2d1p4WkdlNk9TOXZSdW5sT19HTlg4X3BJYXlOT0F4TEpsVkRuTUpjYktTVU5kRDVCZ3BJNXhWSGRlODNzSEhNNFhMV3F6NkVoNjdJNHdyZ25ZQkdIM2poTXBCb0JSUElHSFVkb0I0X3ZLYThR?oc=5",
+      "fonte": "CBN Londrina",
+      "publicado_em": "2026-12-22T10:39:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -624,17 +646,6 @@
       "eixos": [
         "BR-153",
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Via Dutra limita obras até janeiro; veja trechos afetados - Portal iG",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbDZTTFhNQ0VOOWszLXMtaXZqWkthVGJrd0dnNDlPQlFtVDRRbkhLWUhRcVNHRXg1MW5LUlprd2N1eVd0d2VTNVI4ekE2aUVLdG5qMmYyaDg1LVNTMmVENjloUG5NYmFUcDhVdW55MklfVkZrVThYSm5xVmUtRWtRcFZ4cXk0TzhydWNLaDJGbno4eWN0X3ZlRk5UOXowWk9YMFZKTGpQVdIBrAFBVV95cUxPNV9yNHM1TWh2RnpxZE05TW02Z21kcmpCZnNNN2o4RW8tVG1IZUFhWTFrejRlRGJUTk10ekNwa2ZPcEZOa1pCRUt3bVFRVzFjQ1IwYVNneDFFdGROcFpUUEZtZWgxMjVhcFcwYndMTFlYTkdqLUVqX0hUdk10d0JfZEZwTW5sUWg2YjctWUtvOUZYeXBBUl8xa05KQWVjTTVIcnhNSFYtdHNlX213?oc=5",
-      "fonte": "Portal iG",
-      "publicado_em": "2026-12-22T08:56:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
