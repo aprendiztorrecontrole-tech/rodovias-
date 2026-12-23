@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-22T23:03:57.510711-03:00",
+  "atualizado_em": "2026-12-22T23:23:48.743253-03:00",
   "estatisticas": {
     "critico": 17,
     "alto": 18,
-    "medio": 9,
-    "baixo": 25
+    "medio": 10,
+    "baixo": 24
   },
   "itens": [
     {
@@ -239,6 +239,17 @@
       ]
     },
     {
+      "titulo": "Homem é encontrado morto próximo ao distrito de União Bandeirantes - Portal Guajará",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX25DZlRyQVZmMjlmOWVHT3lsSFVuN0Vna0xXMjFKMzhDdkhDNy1jVVVWaU44LWRJcnpUR29IT3hzMTA1RlRhR2xoUFRpVXVSVWtHRDdZaHRac3VIb1U2WkxiM2JEOG54VUtIWS1Ia25HZXE0b1R5NmdxT1VSdlp3M2NRV05wTjlJRGY1TlZMdl9HTlJaZVpseDhEcXRRZlRyN2xmbTRJSjBWZw?oc=5",
+      "fonte": "Portal Guajará",
+      "publicado_em": "2026-12-22T15:16:35-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
       "titulo": "Médico anestesiologista natural de Irati morre em acidente na BR-376 - Folha de Irati",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVmhsUkM0c3U2eHQwYVRmdG9aOXJXb0w0T2lGX0c4RUUxVHlYQTdRLTAtUzB1WGdGamZ3N3p0elBUd3N4VURWM1JjSlRhemZWZE9oSjB0UTNGVVQ0c3Y0UXE1QUpoNlJ2bjN4d1VJVHZVTEhCMEhJTDF1M1NkUE5SSXU4aENNRlBERmdUYUp5YlB6TU1nUDRFSlA5Y2FGZw?oc=5",
       "fonte": "Folha de Irati",
@@ -371,17 +382,6 @@
       ]
     },
     {
-      "titulo": "Motorista morre após carro bater contra palmeira na BR-381 em Ipatinga - drd.com.br",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTC11SWJFbG9RWEhKSENKSVRjeHdrTHlyam84d1E5ek40LWtZNU4xR1JaRjNjb2Y4ZEloSVZxdG5PR3RmNXdDaWJPajF2cE9JbDBSRXNHN3lraUlnNk9jS2lLS3JSM3pMREVGdlRDVjktMXBYaGdwRzlscHhuSnV0eTFRSVJobE5rTlhOWmxFZWd6RGQt?oc=5",
-      "fonte": "drd.com.br",
-      "publicado_em": "2026-12-22T11:10:05-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Manhã de caos no Rodoanel: acidente com carretas e outras duas ocorrências travam trânsito - O Anhanguera",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSF9DOGlTZnQ3QWUxS19TbGgxSUM1bTM0aEZ1YUl2NlJuczlWRmE5Y3Q3TXlwTzZ4NVozaUJhN0NWcVlFZXhJZ0RGcnBSMmwxaFhrbXg5SmtRNzBJYkxZbUUxNkE2WkNsU0pEb19SanFabFZKX1RLYUVZNzktUmQ4clk5dmtBWUZudGdUaGktYk15YjVLQ25JQ0N1TUVqVmxLekVNeEJqRVk4Z21tMGR0cEt6UDR2bVY4b1BvTFhPME1GLXZuejRGcQ?oc=5",
       "fonte": "O Anhanguera",
@@ -467,6 +467,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Obras devolvem aos motoristas mais de 8 km de pista dupla na BR-381/MG - www.gov.br",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWTNFbnhPV0E3RDJmQ19XNTlKTjRJam42YWdIV2F5Wll1c1VsdjdaS2RYRG9GTEt0TktDQ1hTT1RYQ3RNVjBFMVYzaVRqMHRvUllHc3ljVjd1M2prX0FQZThwWFRnVW82Rk5DR3Q3Wi1ubmdzalpUN182VWswa2dnYkJGaTFheXNKUzl3YVFuV245VlNaOHlNWXBWVXZwZ01HSzFrbTJCUEh0a1lCLWdyWnV5RWp3RUxmdDVHa3dORU11RnBBOHA3LTJxUQ?oc=5",
+      "fonte": "www.gov.br",
+      "publicado_em": "2026-12-22T10:07:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -756,17 +767,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Gestante sofre ferimentos leves após carro capotar na BR-381, em trecho entre Oliveira e Santo Antônio do Amparo - BH 24 Horas",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdmlKZUxEX1ZKOVgwTzRkYjBiZXpadnJfZHFUckRkOFRaalBlOW9ONlFhRzlxTGowWlJSTGJOUXFPdzdVZTRRdFdkeFJ3QkFmeDhWTjlGTmR6WUNtU21jVkM1M0R4VnZrOHN1UVhteGtxSW8xLVdRQ0lXVHBkOXBpR0o1X0o5TXVvZ3p6SzljZWxBcHlpVE5XeWY1RDFVZUJVb2VTUHdPYkE5MWVPZGZkLTFReGxnaFl0M1dCUm5MT3BkSE80SHlkY08xLUxzTEE3eHhLdF9aRnZWUkpUSE5CREFMaVhqTHI0NHVfVlBoOUZkbkJjSDg0emhBNA?oc=5",
-      "fonte": "BH 24 Horas",
-      "publicado_em": "2026-12-21T23:09:05-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
