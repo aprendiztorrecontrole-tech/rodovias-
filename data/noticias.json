@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-22T23:23:48.743253-03:00",
+  "atualizado_em": "2026-12-22T23:33:57.336496-03:00",
   "estatisticas": {
     "critico": 17,
-    "alto": 18,
+    "alto": 19,
     "medio": 10,
     "baixo": 24
   },
@@ -25,6 +25,17 @@
       "publicado_em": "2026-12-22T21:02:00-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente com três caminhões e carro bloqueia BR-277 no sentido Litoral do Paraná - G1",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdl9qLWItaE5Dd1ZPTjlKbXphR01TNXlMZjVPSUd3WU1jUlkwM20yR1Y3Zm1NcHNpOUJkSHZCUkc4SFkwVDdXR1JDSmN5d28yZ2hqdXF5TmphRmxOaTFKbTJzZGFoazZCel9EUEpiOWQ3S0tWVDdDZ2FxS1JDZVpKLVV0Y21pQ2RXNUVvMTdkLTVRSmVta1pGbXRPS0tmSnBTSmJ1anJ2dG43RlRBOFI4ejZ6QmcyQ0hOQ2R3aG5MNW5vREZsV1UyRjh4bFB6V3BwQ1BwbGdWTmpZTEdISTF0VUgzTkJpX3lYYU90c9IB-wFBVV95cUxPUlFvRDVNZkdyYVRfbElyWWwtSS1maWdVeUR6YWVqWk1HYl9CRHNhUFRSVDUzZEI4cnlLSFlKMHBRaXdIa0FDZGs5Z2tFQlQ4MHljX3FwMFBYUm1iQ2wtQnFpX1J5ak5KSVplYWtrQjVSM2N5cmQ3MlhkS2FsWW5FRTJWY3RWcklSLTduVFg2aFROaFkwWE5zSExKNmI5dDFuaHZNQkw4ejdXakZMR1FyRjlNUWdwSlJxUm44ZkozOXBRYXIxel9FdElVazBOMTRUTklwclpvYU5lRkFzaTctZXZMZmplT3lLWFR0QWk4ZHd6bFVfcm5vS3BDMA?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-22T20:38:29-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
