@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T10:01:23.876819-03:00",
+  "atualizado_em": "2026-12-23T10:10:06.416217-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -362,24 +362,6 @@
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
-      "cidade": "Esteio",
-      "uf": "RS",
-      "temp": 27.1,
-      "sensacao": 30.5,
-      "umidade": 79,
-      "chuva_mm": 0.2,
-      "vento_kmh": 15.3,
-      "codigo": 53,
-      "condicao": "Chuvisco",
-      "icone": "🌦️",
-      "max": 34.4,
-      "min": 24.0,
-      "prob_chuva": 29,
-      "chuva_prevista_mm": 1.3,
-      "vento_max": 18.4,
-      "alerta": null
-    },
-    {
       "cidade": "Itajaí",
       "uf": "SC",
       "temp": 33.5,
@@ -395,6 +377,24 @@
       "prob_chuva": 37,
       "chuva_prevista_mm": 0.0,
       "vento_max": 14.0,
+      "alerta": null
+    },
+    {
+      "cidade": "Betim",
+      "uf": "MG",
+      "temp": 29.4,
+      "sensacao": 33.6,
+      "umidade": 49,
+      "chuva_mm": 0.0,
+      "vento_kmh": 6.2,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 32.3,
+      "min": 22.0,
+      "prob_chuva": 6,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 12.8,
       "alerta": null
     }
   ]

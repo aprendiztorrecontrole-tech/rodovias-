@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-23T10:00:47.215386-03:00",
+  "atualizado_em": "2026-12-23T10:09:30.190498-03:00",
   "estatisticas": {
     "critico": 16,
-    "alto": 18,
-    "medio": 6,
-    "baixo": 23
+    "alto": 15,
+    "medio": 5,
+    "baixo": 21
   },
   "itens": [
     {
@@ -38,28 +38,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Colisão traseira entre quatro veículos provoca congestionamento na Via Dutra em Taubaté - AgoraVale",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaHZzcklsMkF0QW12VGZvcVJ3UWFRZDhmcXp3TXpEV0RpREpCNlJnZF9RSkZFOVp2dHJQVGtBcHZpbEdXeU5BYXJuWHBITnZULW5HT3dQWElHN0FEd1dBWXFvYmhjb3ZSNTJETTFnamxOU2tEQ3hPRmk3aEtmNXpNdGJJRTk5MnR5cE5JdVlxRk82cERleG1jQ0Z0R0drTVBfbDdBdU0zMEhZUFpHNDhnSkJBUnFjcTh2dzRXc25kblNJQURvN0VpZlR3?oc=5",
-      "fonte": "AgoraVale",
-      "publicado_em": "2026-12-23T08:51:15-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente entre caminhão, moto e carro deixa uma pessoa morta na Dutra, em Santa Isabel - G1",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMy1sRjFuazg5enFsNnBjbklxS3dBQVZDNDdaYU1ZcFQ1UVRvVHduSFZpNVhZUnd1MFlYSWpGZkNUTVJPQ1JuSGRDUU9qR21JZWk1Y0VsYWktdGpXOW05blRWRFRyREU1dFh6LXJOVUItNTdUTlg5NW02bWFtQTIwbHVQX3oxTDdaVEFzTGJQT1NyOXplYnpKck02aktmV2JpcVg4LU9ycEZnVEU1NHV1LU9lck1pcWh6bmdzd3hQTVZVVzNpbERaVTZHV05CTnBTTmNFZlp3VVNmWUVMN01kYmNZUHF0SUtjbnI3QtIB-wFBVV95cUxQdnBhWTNUS0JHU2RHTzhnUm5LMkhvRE1hTFhBbVo2dU02RnJqd1RnNjhYc0JvMEFGRVVDZWFRRmpQdnFEc1JjNDZaclVyY1RhNkJnaDg3SUw3eklhUUNGSG5IeHdWeExKNEx2OHFkVkwxLUlJZlVZNDlxcE5LbHNMcC1GS1BrSjdVN3JweHlTWmt6RFZ0NzhiQ1A4S19pS1RpbVBETzdoTGJpS3ctbGNKNW9jdEtmXzhhcXphNlVwSm1Uc01mV0FHMnBDZWthSG5fdl9fc2NOYm5rSUxWeW5vUVdTZ0NtMVVJOTgzeUh1OFVKRGpxQXkyMFFoYw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-23T08:24:56-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -159,17 +137,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Técnico do Mirassol, Mozart sofre acidente na BR-277, no Paraná - Tribuna do Sertão",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR01vT1N0cjhiZV9EVW43WkFFQ3FlWnNSRVAyV2ZYazhhck01SVBGbEQxMEtCclpqbFBRZUR0S2djUEU2a0ZLaEl6ajhkb3A2YTdscXRBNWxDVWdtdzhfMjFUTmcxZmM3ZzZTb09aX2FBYVgxZXZVZUczSnUwbTdzWjhPcVBhMElhTlFDQ21PQXhIWm5vb0ZVdUl1eHFBdFk3aWtkTGw4VVg1T09JYkJtS084YmhfU1k3SkhuSTN4QjZIUQ?oc=5",
-      "fonte": "Tribuna do Sertão",
-      "publicado_em": "2026-12-22T21:32:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -666,28 +633,6 @@
       "publicado_em": "2026-12-22T10:10:43-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Bebê de sete meses sobrevive após ser ejetado de caminhão na BR-476, na Lapa - Portal RDX",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSW9PbTRFSDMxTXB3dWJNLVRFU3pwUVVRdURDVDQ3MHJQX3ZBUHp1VVhlVHpaM2h6MHZFMHA3M2NNMmZvNEZSRFQxZTNCcl90X18zajRtTkRncXFmSGFNcjNVcjgwZkF6RkRQeGxmVURQZk9CV2dVMElKV2RCVXhmSXVhQ1ZBeDVycDdMbWh6SzVGNnJUUkFoZVJnOGM3cllCcFF2QlBZUURsdUFJ?oc=5",
-      "fonte": "Portal RDX",
-      "publicado_em": "2026-12-22T10:08:26-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-476"
-      ]
-    },
-    {
-      "titulo": "Obras devolvem aos motoristas mais de 8 km de pista dupla na BR-381/MG - www.gov.br",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWTNFbnhPV0E3RDJmQ19XNTlKTjRJam42YWdIV2F5Wll1c1VsdjdaS2RYRG9GTEt0TktDQ1hTT1RYQ3RNVjBFMVYzaVRqMHRvUllHc3ljVjd1M2prX0FQZThwWFRnVW82Rk5DR3Q3Wi1ubmdzalpUN182VWswa2dnYkJGaTFheXNKUzl3YVFuV245VlNaOHlNWXBWVXZwZ01HSzFrbTJCUEh0a1lCLWdyWnV5RWp3RUxmdDVHa3dORU11RnBBOHA3LTJxUQ?oc=5",
-      "fonte": "www.gov.br",
-      "publicado_em": "2026-12-22T10:07:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
       "eixos": [
         "BR-381"
       ]
