@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-23T00:25:38.614758-03:00",
+  "atualizado_em": "2026-12-23T00:42:15.180064-03:00",
   "estatisticas": {
-    "critico": 16,
-    "alto": 19,
+    "critico": 17,
+    "alto": 18,
     "medio": 10,
-    "baixo": 22
+    "baixo": 21
   },
   "itens": [
     {
@@ -129,17 +129,6 @@
       ]
     },
     {
-      "titulo": "PRF recupera carro roubado durante fiscalização na BR-116, em Fazenda Rio Grande - SOT",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmREVHVRM0lzZ3BvMGVkNk5faVF3b1hQcTlBOFBjb2puOHM0SE1XQUNjSE1BenktZDRpcy1YR1VUM2FET0stTTVoSk0zREdrTmdhdkZLSURoSXppZW9UWHc1TVZYMEpkOHNPTWlNUm5GcEpadzJmUi1ZWHE3NEhCS0ZFOHlSOF9fWDQwdGNvelhvTThINlBRSWxxRDZVVzdhSVpBLTdHazkyOTJzS1NweU53?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-22T18:27:23-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "BR-381 terá obras em diferentes trechos entre Caeté e Governador Valadares nesta semana; confira - DeFato Online",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONkVDREhTNWRVVzR6WGs4SWZEcWk1N0FOYXM4b1R0ZU44Ri03c1Jick1TNi00N3g3ZkNUN3RWR3FrZENzbWFwU0gtZGlnS0tmTkZDSUwxcWhRNThNZGxBWDE2dmx2a2cxM3FkMzIyWGhEcWhFRTlaTzBWdHBJRU5tVzd5WU9JMzNLT1lSMWxlRnpmdWN2bzZRNGFMY0RHcThkV2hXajYxTDE5Ymd5R09UWjZUUVNSdGRHRG1uYUpqV2MyUQ?oc=5",
       "fonte": "DeFato Online",
@@ -236,6 +225,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Homem é encontrado morto próximo ao distrito de União Bandeirantes - Portal Guajará",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX25DZlRyQVZmMjlmOWVHT3lsSFVuN0Vna0xXMjFKMzhDdkhDNy1jVVVWaU44LWRJcnpUR29IT3hzMTA1RlRhR2xoUFRpVXVSVWtHRDdZaHRac3VIb1U2WkxiM2JEOG54VUtIWS1Ia25HZXE0b1R5NmdxT1VSdlp3M2NRV05wTjlJRGY1TlZMdl9HTlJaZVpseDhEcXRRZlRyN2xmbTRJSjBWZw?oc=5",
+      "fonte": "Portal Guajará",
+      "publicado_em": "2026-12-22T15:16:35-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
@@ -734,17 +734,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "BR-376 tem todas as faixas liberadas no km 494 em PG - Jornal Ponta Grossa",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYVV4LTl2b2stZTUyZlUwSjVmM2o5Q2ZqcVlrUUdGSnlrdnlXRXBMdWtPZlJmWklTdjVGaGJnVDYwa3VtenRxWWRrRHVzYXRwTHJDYU5EcVlPbGxsRFE3VXlWelFSMzQtNzJzYTI4WXI2ZVY0S09xSm8xMzl4eDRaZ3B1aU50X3ctRGR6RHRSMi1ZLUhyTVBGZkp2dVZONWdXXzhIbGpsSQ?oc=5",
-      "fonte": "Jornal Ponta Grossa",
-      "publicado_em": "2026-12-22T00:39:35-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
