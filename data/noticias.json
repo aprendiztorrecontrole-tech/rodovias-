@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T15:22:49.795860-03:00",
+  "atualizado_em": "2026-12-23T15:44:44.147553-03:00",
   "estatisticas": {
     "critico": 12,
     "alto": 17,
@@ -7,6 +7,17 @@
     "baixo": 16
   },
   "itens": [
+    {
+      "titulo": "Movimento pressiona governo por acordo de reassentamento na BR-381 - Carta de Notícias",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYktISkJ6ZDdxeTZOZC1IM21CYmVaTUhJeGVPZkxlemJ4dHFUdHVxR0tEcHpBVl80dlJtVFR6N24xVzhlVDVxcFlTSXJXLTdjYm9iUXl3OUd1T01Mckp0WWJKcUZUNkRyZUpRVXdGdkpMUVJCc3VIYXhhWk1YeWdsczlScjk4STRQckJ0aFhETjY5M0p2blVEWGRBZU02LVdhNl92bmtEN3EzU3FpSUdHLTBoVkpQSjVk?oc=5",
+      "fonte": "Carta de Notícias",
+      "publicado_em": "2026-12-23T15:24:49-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Bloqueios suspensos na BR-277, na BR-373 e na BR-476 até 3 de janeiro para as festas de fim de ano - Folha de Curitiba",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11VXhqZlA5QUtxRjlFXzdpWTdMY2FXNVVpUUF2b2VsVHZLUkhzVkdYajJlUmpvNngtbllhVWZ4RlNjbDB0OEVncEdQZWxBb21Mc3pJUks0eFluRXZoUXVKS0U3N3ZXNzlEOUdoNkJzTE9VOGM?oc=5",
@@ -69,7 +80,7 @@
       "titulo": "Família procura cachorro que desapareceu após acidente na Fernão Dias - Terra do Mandu",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT3RRWWZVcFhhMS1Nb01wM21ZcVhqSWZXMUdOQjV3N3RScTBFdVpoTllsQ0Q4Y3NMNGhjVFdIYmRXLTh1VU90eWNabU9HN1pjcU5tMElYeEM5VWFtTk5qdFFlNkJFMEt1amNrVUZtTGROUXNzd1c1NmNxU2NmX1M5ckQya3ZGbVJiWWx3WWVRWGYyR19tc3dZeEN4Sm93Qk44R2tiRjZiOVlBam5BTHJWZUswNk1YRkFWN3Fv?oc=5",
       "fonte": "Terra do Mandu",
-      "publicado_em": "2026-12-23T13:28:13-03:00",
+      "publicado_em": "2026-12-23T13:28:02-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -108,6 +119,17 @@
       "eixos": [
         "BR-277",
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Motiva Minas_SP realiza recuperação do pavimento na Fernão Dias em dezembro - Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeS16bTVHYm85bExfcmZYWVNEOWdtcTkzcFZlYk5LcGhySjk3aTdPeUw1elVJX053YXY2TFlRZ1FfV3ZkOEVhZjJscE5PMHhzUnRzR0xYbVgzbXBLSElzRXlhOHpCSmlMbDBnRVpkN2x4dW9MZThkZUZPQmpPWUg3bjFZTFJGbG9BZVE?oc=5",
+      "fonte": "Mobilidade Sampa",
+      "publicado_em": "2026-12-23T11:39:30-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -320,6 +342,17 @@
       ]
     },
     {
+      "titulo": "Via Dutra: acidente fecha pista sentido Rio - Via Trolebus",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXlGX1JXU1p0ay1MMXJGYThFNFR1YnVWa1lXdVBGQWtRa3NYa0FHS2hVVjBSOVA2VXdGVkRrTUZveDFxaXU0YVhVX3JEYklhUHI4TXRtNm5ZcVJhX2pEU2xXVjZ5a1docnVKNFNTbjJ6WGRaVFBSR3RpT29VQ3lfWlYxOUs?oc=5",
+      "fonte": "Via Trolebus",
+      "publicado_em": "2026-12-23T05:51:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Fernão Dias tem pista Sul interditada em MG - Via Trolebus",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcDhZOXY1MDBva0lwc2YxMnAweE9jNTNwd0RIaXJkUkRTOGVWdzROd1FVbDVUcTYybjQwMFY4dEczdzZkcVV1UHpfOUhXRVpXck1ZeGROQzBwWVJuOEE2TWNuUDhQT1Y4eDJjdF9WQ2toZHZIQjhtY0pVZVd5RGxXcVo0QURqUQ?oc=5",
       "fonte": "Via Trolebus",
@@ -361,17 +394,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Acidente entre três caminhões e carro deixa feridos e provoca fila de 15 km na BR-277, no Litoral do Paraná - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQ1p5N3QwaUMzMUlrd1lzb05LcEgwY3FjOGFTdzkyYnZxdzY0dGtqeVdWSmw5WkEwcjRPYWU4TWpBX1NvQm40dzZMOW1sUFJwaWQ0RWZBUUV6NUlSVFk0Y0xLWjFEVzVuYlBfNklQZjlWV2lScURtV2lfdWtwN3JZZlY4T0VCdEowNzlRT0ZFSkhBa1dzMDllSDFKazdKWDhjT3c1UDUtbTJ2SkFRd0ZBVm5hcDJKa29KVGl0dHVKcmZLN1pwZk1vdGN0RWhwQkUxbENza3JqSVR4QjVpV3JGODBtMkZnTGfSAewBQVVfeXFMTjBGcTBFS0VoaVFJdkw3TDZ3M3ZoNHgwRG9wWTZ0NlFUQjc5YU9UdTFwVU5SaHJpSzRYd2FSZTVXLWNZTF9LalBGZHJGZnBXMjdjVXNvNUpQeHNDZjFLZGJwZkJELU5vZ2Q5MFExbmlTSnRMX2dUQU1LRDFwOXBTcWR1M0RjM25rTDMxSWlYcDZfRGRlRU9HeHVxZ2Q5OW4wdXNFVjFYYlZRNEFLaDJucEZSTURsRVo5alRGYXFkcnBNV2o2dy03UFZTSXFjRzFXdXBXejVVd3VuZ2txaW1jWWpEYkhaV2VLUWlWVVo?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-22T20:16:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -452,17 +474,6 @@
       ]
     },
     {
-      "titulo": "Caminhão com combustível tomba e interdita trecho da BR-101 - Jornal Correio",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdThyQXJTRDNTd1JFRDJGU3l4MnlEVldJYlNHWHVKVFlsTGpoRFQzSWVsc2Foc1NIX1doRmJwR3h5dGE0VDE0RlNSRXpqa1V4Nk8yRy1zOV93eEY3NzBZN1JTeFFSNW9JSnJmUExKNHBUYWJHTTFUZlBqZ2o5M2JBdms0SHJHTVhaUG1JTWpzakFyYTl0bTVTdHdVZlRaUkZmR3Nja0R6SQ?oc=5",
-      "fonte": "Jornal Correio",
-      "publicado_em": "2026-12-22T17:43:35-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
       "titulo": "Idosa morre após acidente na BR-369 em Cornélio Procópio - Bonde",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY1ZOdGdNOXoyS3J4SnlXNVVXTC15MzNqTHZ6d0g3M0RSbkhVb0QtUnotNVhIdGtNVTliRmQzd29hUV9kR2hRd2taSE1ZZ1htQmpLMjdKdmdPNVRHZFNBUlVfaVM2bmVQSlc4bFB0V1VIOFpKMG40M2ZPakJjMFBZYi1XUmVhM1M1eFZJNUdHTEZvQUlGQk1GeEJIOHJPRUU?oc=5",
       "fonte": "Bonde",
@@ -538,17 +549,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "BR-116: Dnit adia prazo para conclusão de passagens inferiores em construção em Novo Hamburgo - abc+",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb0VwTnBjeEVscUgyMUI0eExfUWJ5dHNiRm5oZnZUZTJ2OHNrR3ZXcnI3dFZwS3pjWVFNNkVZblk5d1VZY19qTUplSHJPdnlKSEJBVmZ1dGN3REgya3dkeEhJbUxnZW1mRk5QT05lbmJNVzljMklGZnN1UEdBMkFLSExieFVZVjJjME02Y2Q3S0haWFFLOS1FbzZ3QUZIS3pYQ09UQVpJc01fLWMwRDVZMmoxQTRtc195MEt5TVVqTVJwZw?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-22T15:39:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
