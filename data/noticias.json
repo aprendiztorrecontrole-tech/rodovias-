@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-23T09:10:18.664052-03:00",
+  "atualizado_em": "2026-12-23T09:27:46.023178-03:00",
   "estatisticas": {
-    "critico": 17,
+    "critico": 16,
     "alto": 16,
     "medio": 6,
     "baixo": 23
@@ -115,6 +115,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Técnico do Mirassol, Mozart sofre acidente na BR-277, no Paraná - Tribuna do Sertão",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR01vT1N0cjhiZV9EVW43WkFFQ3FlWnNSRVAyV2ZYazhhck01SVBGbEQxMEtCclpqbFBRZUR0S2djUEU2a0ZLaEl6ajhkb3A2YTdscXRBNWxDVWdtdzhfMjFUTmcxZmM3ZzZTb09aX2FBYVgxZXZVZUczSnUwbTdzWjhPcVBhMElhTlFDQ21PQXhIWm5vb0ZVdUl1eHFBdFk3aWtkTGw4VVg1T09JYkJtS084YmhfU1k3SkhuSTN4QjZIUQ?oc=5",
+      "fonte": "Tribuna do Sertão",
+      "publicado_em": "2026-12-22T21:32:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -247,6 +258,18 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Motorista relata espera de mais de uma hora em pare e siga na BR-163, onde carreta com carga de algodão tombou em Bandeirantes - Idest",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVzJhTHliNF92RjFMdFY4eFlwUWxyc3l0NXBLVURlb2VDaTZWNDBGVF9xY2U2eGU4UVFJLVZWV1ZEd3ROSTZzOUxqR1dvUTZVdWZIcDRzWThUVjFDM2xLMXV2djA3eHdTcXVveXUtaUxnWEZjakthei1TOWh4cFpvNElXczBrTEFNVDlnMkwyMjkxMmZ3M1dSVi1JZVR2amtYVmN3YWxwUHg2eDBQZWVZc3Q4OVNiXzR4NXN4dGliOUZhWEc2Ymp0WC1xdFE1NlJ1M3Q2Q01QYXMwWTJiMHpKS21fVW5IZUd6Nno5NQ?oc=5",
+      "fonte": "Idest",
+      "publicado_em": "2026-12-22T17:23:57-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-163",
+        "SP-348"
       ]
     },
     {
@@ -654,39 +677,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Carreta tomba em Itatiba e colisão trava trânsito na Anhanguera - sampi.net.br",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ1BjZllOUWNtaWJKWE55UnB0MENMX0Nxam90eU5CX0drQzJnYmZ6X2tCV2VReklCbnhrYkJrSWRGVThaU3lpMGFWTmRrMm1RWWJNTEJ6S00yOTRTbTlGWEhiZlh3d1J5NEFGUUlyVDVPc29NTGNLYm82RE51VDlFV040ODQxTW5hNF8wMVRLRjUtZnhKM3JjWW1yWW1ETmV3UV9KTk5xaFUxSVlvbVI2WXpBTm80VkZtS2dnWG5EUHZIUzZZUHc?oc=5",
-      "fonte": "sampi.net.br",
-      "publicado_em": "2026-12-22T09:25:10-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Homem morre atropelado por carreta na BR-381, próximo ao KM 494, na altura do Betim Industrial - O TEMPO Betim",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM0FaaUVJZkMwOVc3TF9laUhpd1NiWGhJV2tuUW9GOXRpV1dINmhkSjhzb1luQ0tPdU1jT3pHQjVlUWxLTHZkSlA5MHZaY0Y2Y3U0ektONFVWbExCZFhwdlN6cVhMelhrZVgxdzNXWnBOaW94Mk4zT1BnSmR0Sm45djYxbXJXSUNxMnVXLVVRRC05LUtKVUVqSk9BMUE5UHBKZ3JUWkw5d3RxZTZLa05sUkVWRk5OeHhIVmVDTDhPUEVBbDE4TVpQOFEzV3N2a1NqUEVQZENzNXBld9IB3wFBVV95cUxPcTViMEw1SmZtQ3Z3b1JtU09EX05rRXl3UkhJNjJTZ2xWZExuejh5dzdnS0Z4b2N5eGxsMHBBU3F2SVR0c1NHR003a3hVNkx0Yy11SklrMGlCRDdaX2NvTjFINlYxSlJTWFlyUlJiTHJaZ3BEcEotUy1GVk9uOEM1WmdkdEZfNnZualR2VUlrdk0wWVlwaERFMnA1anh4TFo0V2tTNHZHdXRSNHZCSFF0bUNpU0hFX1R3T2xDOENNdUNzS2dhVDZUQmJGcUF1ck1pYzdmUUcyajJVMW5NaTRj?oc=5",
-      "fonte": "O TEMPO Betim",
-      "publicado_em": "2026-12-22T09:22:19-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Sete veículos e 14 pessoas envolvidas: o que provocou acidente na BR-153, em Goiânia? - Mais Goiás",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWFNkQmpBOS1BS1pJQlFFRjZwc05EMzJYdVFqUHRUTTlTQlRXdlBQdzZ0ZWVFTHFmcmtCMmlmZEZCRnVHZ2ZyU2RIU2JZQ2M5MkJ0TUdDajdwckF4TmdWSXVjMzE3V2dQZ2l0WEVncHYtMnA4TFlPbk5SRmlEQW5uXzM4TE1uXzF5ZEN1NFNra1hhVVplS0dhSnJfZFAxclFzYXVNa0hVRE50dlhJOWVJdXM5X2J0R0tlMnBJd2l4ajY3QTl3SWc?oc=5",
-      "fonte": "Mais Goiás",
-      "publicado_em": "2026-12-22T09:21:55-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
