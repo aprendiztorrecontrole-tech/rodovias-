@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T20:39:24.905992-03:00",
+  "atualizado_em": "2026-12-23T20:43:35.759475-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -234,6 +234,24 @@
       "chuva_prevista_mm": 0.3,
       "vento_max": 7.6,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Piracicaba",
+      "uf": "SP",
+      "temp": 27.7,
+      "sensacao": 32.5,
+      "umidade": 77,
+      "chuva_mm": 0.0,
+      "vento_kmh": 5.6,
+      "codigo": 2,
+      "condicao": "Parcialmente nublado",
+      "icone": "⛅",
+      "max": 33.1,
+      "min": 21.7,
+      "prob_chuva": 22,
+      "chuva_prevista_mm": 0.2,
+      "vento_max": 9.5,
+      "alerta": null
     },
     {
       "cidade": "Paulínia",
