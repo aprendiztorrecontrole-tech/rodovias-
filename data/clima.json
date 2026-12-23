@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T07:18:38.374662-03:00",
+  "atualizado_em": "2026-12-23T07:23:31.263079-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -308,6 +308,24 @@
       "alerta": null
     },
     {
+      "cidade": "Jacareí",
+      "uf": "SP",
+      "temp": 23.0,
+      "sensacao": 27.7,
+      "umidade": 94,
+      "chuva_mm": 0.0,
+      "vento_kmh": 1.8,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 32.9,
+      "min": 21.0,
+      "prob_chuva": 55,
+      "chuva_prevista_mm": 1.9,
+      "vento_max": 9.5,
+      "alerta": null
+    },
+    {
       "cidade": "Guararema",
       "uf": "SP",
       "temp": 22.4,
@@ -377,24 +395,6 @@
       "prob_chuva": 12,
       "chuva_prevista_mm": 8.7,
       "vento_max": 14.7,
-      "alerta": null
-    },
-    {
-      "cidade": "Betim",
-      "uf": "MG",
-      "temp": 25.0,
-      "sensacao": 26.7,
-      "umidade": 67,
-      "chuva_mm": 0.0,
-      "vento_kmh": 9.4,
-      "codigo": 1,
-      "condicao": "Predominantemente limpo",
-      "icone": "🌤️",
-      "max": 32.7,
-      "min": 22.4,
-      "prob_chuva": 0,
-      "chuva_prevista_mm": 0.0,
-      "vento_max": 13.9,
       "alerta": null
     }
   ]
