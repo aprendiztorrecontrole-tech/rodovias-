@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-23T04:34:12.707903-03:00",
+  "atualizado_em": "2026-12-23T04:41:33.875611-03:00",
   "estatisticas": {
-    "critico": 16,
-    "alto": 18,
-    "medio": 10,
-    "baixo": 22
+    "critico": 17,
+    "alto": 19,
+    "medio": 9,
+    "baixo": 20
   },
   "itens": [
     {
@@ -206,28 +206,6 @@
       ]
     },
     {
-      "titulo": "BR-116: Dnit adia prazo para conclusão de passagens inferiores em construção em Novo Hamburgo - abc+",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb0VwTnBjeEVscUgyMUI0eExfUWJ5dHNiRm5oZnZUZTJ2OHNrR3ZXcnI3dFZwS3pjWVFNNkVZblk5d1VZY19qTUplSHJPdnlKSEJBVmZ1dGN3REgya3dkeEhJbUxnZW1mRk5QT05lbmJNVzljMklGZnN1UEdBMkFLSExieFVZVjJjME02Y2Q3S0haWFFLOS1FbzZ3QUZIS3pYQ09UQVpJc01fLWMwRDVZMmoxQTRtc195MEt5TVVqTVJwZw?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-22T15:39:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Sinistro na BR-369 em Cornélio Procópio deixa uma mulher morta e três feridos - CGN",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeTJfeWhOTW9LdFBWdC0wUmpNVWpNc3V1MFlpUzJtLXc1S3JaSnZMemZ1N2llMzFtTU1XNEVWQWZ4bzZyNG5zMTNTeFlGWGVlbktmdTA1OGFmVktNQzE1SHcweUpZRmxFWDNpTk11cFZXbXVyN3NSQXZoVUxVVGxSSnVxcDhtRVoweHRRaUthb0x2NFpiMER2aFZVdzFteWlIZWNFZVpjYU5QdmlubUhyOGxn?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-22T15:21:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "Homem é encontrado morto próximo ao distrito de União Bandeirantes - Portal Guajará",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX25DZlRyQVZmMjlmOWVHT3lsSFVuN0Vna0xXMjFKMzhDdkhDNy1jVVVWaU44LWRJcnpUR29IT3hzMTA1RlRhR2xoUFRpVXVSVWtHRDdZaHRac3VIb1U2WkxiM2JEOG54VUtIWS1Ia25HZXE0b1R5NmdxT1VSdlp3M2NRV05wTjlJRGY1TlZMdl9HTlJaZVpseDhEcXRRZlRyN2xmbTRJSjBWZw?oc=5",
       "fonte": "Portal Guajará",
@@ -327,6 +305,17 @@
       ]
     },
     {
+      "titulo": "Condenado a mais de 10 anos é preso em posto na BR-277 - BOL",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHEyQURkdk5DRHl1VFVuaHRDLUtCVk9wdEl2NzljcUtMbXFMV2ZQY1JQY3hjQ3VSNE9YX0hNY2laR3NfTjE1c19vNzdHaGZTSWtwQ0UzNkxyMmJMNFpmU1NuWkxocFhlZEVfcVctQmJsc1d5UzVqRkhhNi1kUzBWLW5PejZ1aWtOQkxqWFdwdGxDSFI5emZ4N1pmTE56Mnp6OXNkdFJDZ3I1cUFEMnfSAa4BQVVfeXFMTXRxMkFEZHZOQ0R5dVRVbmh0Qy1LQlZPcHRJdjc5Y3FLTG1xTFdmUGNSUGN4Y0N1UjRPWF9ITWNpWkdzX04xNXNfbzc3R2hmU0lrcENFMzZMcjJiTDRaZlNTblpMaHBYZWRFX3FXLUJibHNXeVM1akZIYTYtZFMwVi1uT3o2dWlrTkJMalhXcHRsQ0hSOXpmeDdaZkxOejJ6ejlzZHRSQ2dyNXFBRDJ3?oc=5",
+      "fonte": "BOL",
+      "publicado_em": "2026-12-22T12:52:04-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Natal e Ano Novo devem lotar a BR-277 com mais de 730 mil veículos; veja os dias de maior movimento - Ric.com.br",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUJGcHBpTDRJMmxQY2NrZUs1OGRMM1FTRkpnX1JINEdWSUVJZVdCS2lkV080dEJtVXpLMmFxQXZaVEZRQWFvX09NSGk0b1hXdXFOU1M0bmk4ZmJyYklMZDhZMEhNdE11R2NFcFROOXlkMzIzRC14NkhiYkxuTDkwSUtqQ0ZOZTJRTDZFelBvbmNUSHZwenJ0bGEwbTQ?oc=5",
       "fonte": "Ric.com.br",
@@ -382,17 +371,6 @@
       ]
     },
     {
-      "titulo": "Mais de 730 mil veículos devem passar pela BR-277 entre Curitiba e o Litoral nas festas de fim de ano - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTXZRaW83VVVtWTBfcTUzYmpCelVseVg3MmVjb1ZXN1k4SUxtQmJESnlxWjNSa0N6MzNzVnlicDBWR2RCOW5SYlY3WmNVMy1uTUtvZ3BIaVE4SHhxdENVMm1sTjN3WEkxSTdqeXJkOU9SQmctTzQwRkNGUVZRWl9KU2NHZS1zM093bVl0VVIzUFpkRjJmbHdLaG9BT0pmVXpWdElwcXdVc2R1TkdWOC1nS1luWThUTVJsNDJQNElzRVB6b2ZXOE9YeTF5Wlk4QQ?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-22T11:26:31-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Motorista morre após carro bater contra palmeira na BR-381 em Ipatinga - drd.com.br",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTC11SWJFbG9RWEhKSENKSVRjeHdrTHlyam84d1E5ek40LWtZNU4xR1JaRjNjb2Y4ZEloSVZxdG5PR3RmNXdDaWJPajF2cE9JbDBSRXNHN3lraUlnNk9jS2lLS3JSM3pMREVGdlRDVjktMXBYaGdwRzlscHhuSnV0eTFRSVJobE5rTlhOWmxFZWd6RGQt?oc=5",
       "fonte": "drd.com.br",
@@ -444,6 +422,19 @@
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Rodovias federais têm o maior número de acidentes desde 2018; BR-116, BR-101 e BR-153 lideram em gravidade - Blog do Caminhoneiro",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYm1UbGlVQnh4MkNZQldEbENkcUtDRjhoVElYS21vdjBwMzB6TVc5VU5JNU5fQWxOOXBwamNoNGZpbEY4MGdhX1hkMml3ZnpUQl9yT1lBeWhLUHZKdzNTWTBuOUpsZUUxd3hGN1I2SjZyZG54emtnWm9fOTAtMERfRWxyeUN6ekpsNWtnVWgzVGE2bEllb3NTdjBfQXVTeXJwQVM0aFFoZ3owaFcwdFktbzlKRXRMNmU4QUxIbjRGQmlMQW1Fd1pSTUxfVU5kRUNoOC1wakVwV19WVTJo?oc=5",
+      "fonte": "Blog do Caminhoneiro",
+      "publicado_em": "2026-12-22T10:34:39-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116",
+        "BR-101",
         "BR-153"
       ]
     },
@@ -627,17 +618,6 @@
       ]
     },
     {
-      "titulo": "Via Dutra limita obras até janeiro; veja trechos afetados - Portal iG",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbDZTTFhNQ0VOOWszLXMtaXZqWkthVGJrd0dnNDlPQlFtVDRRbkhLWUhRcVNHRXg1MW5LUlprd2N1eVd0d2VTNVI4ekE2aUVLdG5qMmYyaDg1LVNTMmVENjloUG5NYmFUcDhVdW55MklfVkZrVThYSm5xVmUtRWtRcFZ4cXk0TzhydWNLaDJGbno4eWN0X3ZlRk5UOXowWk9YMFZKTGpQVdIBrAFBVV95cUxPNV9yNHM1TWh2RnpxZE05TW02Z21kcmpCZnNNN2o4RW8tVG1IZUFhWTFrejRlRGJUTk10ekNwa2ZPcEZOa1pCRUt3bVFRVzFjQ1IwYVNneDFFdGROcFpUUEZtZWgxMjVhcFcwYndMTFlYTkdqLUVqX0hUdk10d0JfZEZwTW5sUWg2YjctWUtvOUZYeXBBUl8xa05KQWVjTTVIcnhNSFYtdHNlX213?oc=5",
-      "fonte": "Portal iG",
-      "publicado_em": "2026-12-22T08:56:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Motorista de 46 anos morre após carro rodar na pista e bater em palmeira na BR-381, em Ipatinga - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLW1tWGg2RDQyZnFnVHFPak5YOHhfT3Q0UHBIWmdXQ2l1RE5oWHdwdHFSUmU1UXVjc2paamxoclJSbHdXaTJNMnczNzBkY1BsYjZvZ004cVlPWldpOXg0SXpNYV8xeWtRc2ZsRldkX1FTWW51XzBpeVh0WmFKeUY5YW5sMVNJOWllX1FWZUJBWFZGQjA1QVdCOEgzdzMyUVZJd0Z1a2FQUXNLTHZCaVFic2RlOWlYbEZPQ1QtUjBlQ2xxaXlwS1E?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -712,6 +692,17 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Motorista fica preso às ferragens após colisão entre caminhões na BR-116, em Mafra | - O JANELÃO",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzdRMnA4SlN1TWY2WFJyNGxpZFduaHJTT2RjWnJyQ25JbTBZdl9yN0h2R01pMVVGUmVRcHRpTHFlYnVRVWxwbVUxbC1Bc28zRDEyZENCM1JSX2x1cGc0Wkd0c1ZYWGVsUDVPVkNWS0NJSHY0RDlVeVQ0SkxidUxpWDNTOEVFdTJsTHhBaW5KMzgycVAwSWdzT3RsVUR5X0NWVld4dUhCZEVMc3pTNWFn?oc=5",
+      "fonte": "O JANELÃO",
+      "publicado_em": "2026-12-22T06:53:16-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
