@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-23T15:01:38.782744-03:00",
+  "atualizado_em": "2026-12-23T15:08:33.860414-03:00",
   "estatisticas": {
-    "critico": 15,
-    "alto": 16,
-    "medio": 2,
-    "baixo": 15
+    "critico": 13,
+    "alto": 15,
+    "medio": 4,
+    "baixo": 16
   },
   "itens": [
+    {
+      "titulo": "BR-277 recebe 16 km de terceira faixa por sentido no acesso ao litoral do Paraná - garagem 360",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3AzRXZHcXBHWkNtWDlGRDBLd1BZNkxUcjMzMG9SZGY2b2plUHl0TV8tYUhTMWJBUTBsd25oTXBTYnQ4eDZEX3gyOHZjVi1rZ08xclJlNzlHdFItYmt2cHZIZVlEQ1dxZkcyaEhmaUkyVXlVYkppVXl0a1ZxQTVBb0k4cWc3ZURoRnRCUUYwb3JCeVJmenRUNlVudWh6b3NVdjRmYVA1TG9WNjg?oc=5",
+      "fonte": "garagem 360",
+      "publicado_em": "2026-12-23T14:48:45-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "BR-277 e BR-476 têm bloqueios programados suspensos até 3 de janeiro - Massa.com.br",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdEFfbmV3ZlhXNF9kWUhiNDYtZC1CSFFsMkMwaDNuQ2dxYWpRcUZvRExmdm1yN1BkY3g4YUFQQl9TVnVkeUpSTkRTWXFZTGZqeEtldkozUUlyOV9EWGg5c2lkZ1BaUkJtbjVMZHJEVE9zYUlZQ05ZODItbFhSQkNCSg?oc=5",
@@ -17,6 +28,17 @@
       "eixos": [
         "BR-277",
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "BR-277 registra movimento moderado em direção ao Litoral nesta quarta-feira; veja fluxo - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYUl0UGdWdGt5UjIzVFR0UTZFNnRLdjNXMnpEZVktS0JyakVlT3Q2XzBwUGdSTFVaMGxSdGZfaUZZcFNQbGNPNk5mR3dlSjFubkRzLXdFSGk5VGNPbjJ1cWpEZGlFMkVwM3JxX1JQWHNnMVlOemJCUXhRaFN3NmpTbzVfWmQyZWo0N296RnIxa20yTk5wNWRmWWptaEdvNFZiQXdjZ1RlUzhzdl9weXdBMGwyZy05TmUxdFFZaXdJVGZiaG9iV0s1etIBzgFBVV95cUxPczEza1NBSVMtNWdvWHRIcHo3aDNFbWE3OXNlZzFKSjFlQTZUTDE5TEJYZTBzNmUtX0NYMk52bFNTaDRFTHVPQkwxTDNIZWQxLWhXdFVXeUt4aVk3Wmh0Z0tvX0lZbUVWV1hFcXJhZWtlVFdlSDBXOUhZel9DME9aa0VEU3lubHgzWWFuSF92aDZoR053X1pkaVNlVDFTMG1UdHp0b21JemE0ZU05MDdzYzZVYjJlVTRWQy0za3RKWV9wc29QUVgzcHFPaWRaUQ?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-23T14:18:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -76,6 +98,17 @@
       ]
     },
     {
+      "titulo": "BR-277 tem fluxo moderado e deve receber 37 mil veículos nesta quarta-feira - XV Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVZIUmZoeWlWX1ZoLWpKMC1kUWNfcFBQMUJ4Vm5UcFBJR2ZXUlpsRmxvSjMyLTBqQnFTLTRVWFh5UXo0VDF2ZUQwRWJ0OEpMclgtZm1lbWp4bGZpMFZwdWhZZDFxb1RxbU0wN0hvdzd1eG9ydC1vLTdyVGlkT1hOSmJWYW4tWm93UUxvd0VCc2o5NDJhSFN3eWthalYyMlZHM2NrSg?oc=5",
+      "fonte": "XV Curitiba",
+      "publicado_em": "2026-12-23T11:17:49-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Jovem de 20 anos morre após acidente entre moto e caminhão na BR-101 - Portal TN Sul",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVk0yR045eldRXzAxLUxtNWV4UnNXNkE0dWFDRlYtelpwUElucWt1RzRqVkVrY0ZIRVl6cDQwMVFqMDVOMjlrMG9aa3JoUWFzRkRhQXgxS3pXbkJPSk1VNVAyc0hRdVVkTHVFR2l4djI4YWk0SEkwZkFoZFhpSy1wQ1hqeWx2cEpOMlBHWW1XRVBBMTV5MllKTnN3c2xuLU0?oc=5",
       "fonte": "Portal TN Sul",
@@ -98,17 +131,6 @@
       ]
     },
     {
-      "titulo": "Mulher desmaia após colisão entre dois carros na BR-381, em Ipatinga - vox97.com.br",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRFc0MFVCMTdGRTZmdXVjLVRkcmhubWVQRk9GWU1mRkxJTUN0OGFwTEl2UUNQZlNGM2djM085N1hHOU5SY3ktc0ZfczhMRktlRm1Wa1F5QnE3azROUkVWbS1IXzVMMFp2VDNUT2s0ZExxMmpsYlBQaWdqb3JpRl9hX2dISzZVMjA2cmw4RG91YktONlNVZHNMVU10b1pwTXhyb3dCcQ?oc=5",
-      "fonte": "vox97.com.br",
-      "publicado_em": "2026-12-23T10:41:49-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Acidente entre moto e caminhão mata jovem de 20 anos na BR-101, em Joinville - NSC Total",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFZBU0RvcTRwZEl5QmF0VWlnd2dDMElGLXl1U0NOTmwyS2RtSVphTDZ5WnNFbG9LaUxqTll1dFZ1QXlDeUdZY2hIbmtKRDNWeDFiS00wVWR1dGtodndQcUlZVUhpOTdGWXNjYUJmUmh6WTdTbXVPZ0hsU21LMDB2clFoZ3ZZNTJZR2hfa3k2WG96UTlzSDNEVkk2TkdyUFUwUDQzRGZQd295em1UNTM1YUd3?oc=5",
       "fonte": "NSC Total",
@@ -117,6 +139,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "BR-153 terá pedágio eletrônico Free Flow em Jacarezinho - PortalJNN",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYWNENFdYVDlNNDBIaFM0SWYxWUJ5Uk10TlVYTjc5QzRITzJscUJtY0ttVC10ZG9OR1NzMlJCNzlLSDVJNjZRX2JZaE9Wajg2WnBISVNSd1VfdFZRNE5qU2s0dmJCcEwtamNwWnNpTVZtaGpNOEhITmFXZmYxdmp5TFdKMHlnQkVDY2lYa3ZaSHZ0TERj?oc=5",
+      "fonte": "PortalJNN",
+      "publicado_em": "2026-12-23T10:13:24-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -197,17 +230,6 @@
       ]
     },
     {
-      "titulo": "PRF flagra Land Rover a 186 km/h na BR 153 em Rio Preto - Gazeta de Rio Preto",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbnFBTERUM2N1bmRLa1pWbFF1dUtJVF81U1Z0OGZBcW14S0U0bWJOb0hPUHk1VnhWU1ZQbkdrZjBhWThVZjVQUFNMR0xDYTFrNEJyUFBWa3MyZHFYY19LSFQwb3pxdFhMMDNPTkN0ODFIYTlORHEwRjRHUU1nUUxmd2puS0Vxb0djQTBic3ZfVzk5eE1IOGdJ?oc=5",
-      "fonte": "Gazeta de Rio Preto",
-      "publicado_em": "2026-12-23T09:27:30-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Incêndio em caminhão interdita BR-381 e gera congestionamento na saída para o feriado - Vale 24 Horas",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa2xDLTBXS2U1VWQtejZHaERKMnhXamtJd3VoNTVFRG1BX1d2N094N0M5bDhLSFlMR0Y5dGRXUEVJUDRuVXFEcW8taVZwOE9fcEswUmNjd2dZdlhwVEgzWGFVTDBwNWtNSUFDRUZudENXVm5GTlRUWEFyUlB3anBGN3BMZ0tfb3hyUm45b0dBNjY3dG00QXVTY3lMTDMwWEdnUkc5NnBmNUkyUk1URTZQUGMyc1NaWkdlM29hbW16ckJmamc?oc=5",
       "fonte": "Vale 24 Horas",
@@ -223,17 +245,6 @@
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZlBHbHVqZUJXNVNLQnY2bUtIeTU3NWYxV1h0UV9hSnpCdEN0ejhKcUxKZC1ONDM0ZGtvdTluTXcyYXVrNjhRZi1UZ2NnNWVWY3M1TDZlQng0bTU1eU9NOTBIRkd3TXBsV0JyWEowb0sxWW8waFlBM3RudjVzdEVTa2x3cXJKbHJFYk9nS0VXN3BudHRuMkJYdzdya0stblFrek42cWtRbEY3M3prdTJzQzduMTFOZmlEMVg5RG8yWElxQWVt?oc=5",
       "fonte": "Diário de Suzano",
       "publicado_em": "2026-12-23T09:12:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente entre caminhão, moto e carro deixa uma pessoa morta na Dutra, em Santa Isabel - G1",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMy1sRjFuazg5enFsNnBjbklxS3dBQVZDNDdaYU1ZcFQ1UVRvVHduSFZpNVhZUnd1MFlYSWpGZkNUTVJPQ1JuSGRDUU9qR21JZWk1Y0VsYWktdGpXOW05blRWRFRyREU1dFh6LXJOVUItNTdUTlg5NW02bWFtQTIwbHVQX3oxTDdaVEFzTGJQT1NyOXplYnpKck02aktmV2JpcVg4LU9ycEZnVEU1NHV1LU9lck1pcWh6bmdzd3hQTVZVVzNpbERaVTZHV05CTnBTTmNFZlp3VVNmWUVMN01kYmNZUHF0SUtjbnI3QtIB-wFBVV95cUxQdnBhWTNUS0JHU2RHTzhnUm5LMkhvRE1hTFhBbVo2dU02RnJqd1RnNjhYc0JvMEFGRVVDZWFRRmpQdnFEc1JjNDZaclVyY1RhNkJnaDg3SUw3eklhUUNGSG5IeHdWeExKNEx2OHFkVkwxLUlJZlVZNDlxcE5LbHNMcC1GS1BrSjdVN3JweHlTWmt6RFZ0NzhiQ1A4S19pS1RpbVBETzdoTGJpS3ctbGNKNW9jdEtmXzhhcXphNlVwSm1Uc01mV0FHMnBDZWthSG5fdl9fc2NOYm5rSUxWeW5vUVdTZ0NtMVVJOTgzeUh1OFVKRGpxQXkyMFFoYw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-23T08:24:56-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -315,6 +326,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "BR-277 deve receber 730 mil veículos entre Curitiba e o Litoral neste fim de ano - Associação das Emissoras de Radiodifusão do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVm1DMHVERUljTW9GTWwtOW4tRGkzQy1aNHloalBIUnJjM1VicUZaQnRZMEd4OTFYV1IwNTFGYnlWa2ZXVkZHWkFKdERVTFVSdUtaeng5cEd3czNXMl9GdWUyYWtaY09UMTBfSzJxY20zWlREbU5LNG5hSFRqbzBocFVNblBnTExEenFBZmRySkxfa1BjZUsyMnlvMkxfbW41NE1kclE5U0hHSDVUd3g4?oc=5",
+      "fonte": "Associação das Emissoras de Radiodifusão do Paraná",
+      "publicado_em": "2026-12-23T00:51:51-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -506,17 +528,6 @@
       ]
     },
     {
-      "titulo": "Sinistro na BR-369 em Cornélio Procópio deixa uma mulher morta e três feridos - CGN",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeTJfeWhOTW9LdFBWdC0wUmpNVWpNc3V1MFlpUzJtLXc1S3JaSnZMemZ1N2llMzFtTU1XNEVWQWZ4bzZyNG5zMTNTeFlGWGVlbktmdTA1OGFmVktNQzE1SHcweUpZRmxFWDNpTk11cFZXbXVyN3NSQXZoVUxVVGxSSnVxcDhtRVoweHRRaUthb0x2NFpiMER2aFZVdzFteWlIZWNFZVpjYU5QdmlubUhyOGxn?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-22T15:21:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "Homem é encontrado morto próximo ao distrito de União Bandeirantes - Portal Guajará",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX25DZlRyQVZmMjlmOWVHT3lsSFVuN0Vna0xXMjFKMzhDdkhDNy1jVVVWaU44LWRJcnpUR29IT3hzMTA1RlRhR2xoUFRpVXVSVWtHRDdZaHRac3VIb1U2WkxiM2JEOG54VUtIWS1Ia25HZXE0b1R5NmdxT1VSdlp3M2NRV05wTjlJRGY1TlZMdl9HTlJaZVpseDhEcXRRZlRyN2xmbTRJSjBWZw?oc=5",
       "fonte": "Portal Guajará",
@@ -525,17 +536,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Médico anestesiologista natural de Irati morre em acidente na BR-376 - Folha de Irati",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVmhsUkM0c3U2eHQwYVRmdG9aOXJXb0w0T2lGX0c4RUUxVHlYQTdRLTAtUzB1WGdGamZ3N3p0elBUd3N4VURWM1JjSlRhemZWZE9oSjB0UTNGVVQ0c3Y0UXE1QUpoNlJ2bjN4d1VJVHZVTEhCMEhJTDF1M1NkUE5SSXU4aENNRlBERmdUYUp5YlB6TU1nUDRFSlA5Y2FGZw?oc=5",
-      "fonte": "Folha de Irati",
-      "publicado_em": "2026-12-22T15:01:41-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
