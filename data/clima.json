@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T07:23:31.263079-03:00",
+  "atualizado_em": "2026-12-23T07:28:09.272352-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -53,24 +53,6 @@
       "prob_chuva": 46,
       "chuva_prevista_mm": 2.6,
       "vento_max": 17.9,
-      "alerta": null
-    },
-    {
-      "cidade": "Balsa Nova",
-      "uf": "PR",
-      "temp": 23.9,
-      "sensacao": 27.6,
-      "umidade": 88,
-      "chuva_mm": 0.0,
-      "vento_kmh": 7.7,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 32.1,
-      "min": 20.0,
-      "prob_chuva": 27,
-      "chuva_prevista_mm": 0.5,
-      "vento_max": 14.5,
       "alerta": null
     },
     {
@@ -395,6 +377,24 @@
       "prob_chuva": 12,
       "chuva_prevista_mm": 8.7,
       "vento_max": 14.7,
+      "alerta": null
+    },
+    {
+      "cidade": "Betim",
+      "uf": "MG",
+      "temp": 25.0,
+      "sensacao": 26.7,
+      "umidade": 67,
+      "chuva_mm": 0.0,
+      "vento_kmh": 9.4,
+      "codigo": 1,
+      "condicao": "Predominantemente limpo",
+      "icone": "🌤️",
+      "max": 32.7,
+      "min": 22.4,
+      "prob_chuva": 0,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 13.9,
       "alerta": null
     }
   ]
