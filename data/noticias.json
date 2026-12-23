@@ -1,12 +1,25 @@
 {
-  "atualizado_em": "2026-12-23T15:18:34.725535-03:00",
+  "atualizado_em": "2026-12-23T15:22:49.795860-03:00",
   "estatisticas": {
     "critico": 12,
-    "alto": 16,
+    "alto": 17,
     "medio": 4,
     "baixo": 16
   },
   "itens": [
+    {
+      "titulo": "Bloqueios suspensos na BR-277, na BR-373 e na BR-476 até 3 de janeiro para as festas de fim de ano - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11VXhqZlA5QUtxRjlFXzdpWTdMY2FXNVVpUUF2b2VsVHZLUkhzVkdYajJlUmpvNngtbllhVWZ4RlNjbDB0OEVncEdQZWxBb21Mc3pJUks0eFluRXZoUXVKS0U3N3ZXNzlEOUdoNkJzTE9VOGM?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-23T15:14:48-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277",
+        "BR-373",
+        "BR-476"
+      ]
+    },
     {
       "titulo": "BR-277 recebe 16 km de terceira faixa por sentido no acesso ao litoral do Paraná - garagem 360",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3AzRXZHcXBHWkNtWDlGRDBLd1BZNkxUcjMzMG9SZGY2b2plUHl0TV8tYUhTMWJBUTBsd25oTXBTYnQ4eDZEX3gyOHZjVi1rZ08xclJlNzlHdFItYmt2cHZIZVlEQ1dxZkcyaEhmaUkyVXlVYkppVXl0a1ZxQTVBb0k4cWc3ZURoRnRCUUYwb3JCeVJmenRUNlVudWh6b3NVdjRmYVA1TG9WNjg?oc=5",
@@ -252,17 +265,6 @@
       ]
     },
     {
-      "titulo": "Colisão traseira entre quatro veículos provoca congestionamento na Via Dutra em Taubaté - AgoraVale",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaHZzcklsMkF0QW12VGZvcVJ3UWFRZDhmcXp3TXpEV0RpREpCNlJnZF9RSkZFOVp2dHJQVGtBcHZpbEdXeU5BYXJuWHBITnZULW5HT3dQWElHN0FEd1dBWXFvYmhjb3ZSNTJETTFnamxOU2tEQ3hPRmk3aEtmNXpNdGJJRTk5MnR5cE5JdVlxRk82cERleG1jQ0Z0R0drTVBfbDdBdU0zMEhZUFpHNDhnSkJBUnFjcTh2dzRXc25kblNJQURvN0VpZlR3?oc=5",
-      "fonte": "AgoraVale",
-      "publicado_em": "2026-12-23T09:01:14-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "BR-381: caminhão pega fogo e fecha os dois sentidos da rodovia em Caeté, na Grande BH - Rádio Itatiaia",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ1U1eW4tTHBEN0ctODZLUjRrRmdVbG5NTjFqY29ocVB6N2UyYlFWc1EwNEtKTE1XckVTeWNud0hqMmYtOWpvLTUyZjlMbXhnM0FPamxCSUZBUXlVcE1ZZUZieVNGSnRvR0YyWHhINTdQNDlkLV9GQTAybWx1aldVUnpfOWZLRFpLTHlMd09KR2pKY1c2MEptYmJINTVBODU5N0lDTTg2R3pGcF9NdVBPckF6dUZfVjZ0Z3dreTAwaFUwbGJLN2JyaTZR?oc=5",
       "fonte": "Rádio Itatiaia",
@@ -318,17 +320,6 @@
       ]
     },
     {
-      "titulo": "Via Dutra: acidente fecha pista sentido Rio - Via Trolebus",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXlGX1JXU1p0ay1MMXJGYThFNFR1YnVWa1lXdVBGQWtRa3NYa0FHS2hVVjBSOVA2VXdGVkRrTUZveDFxaXU0YVhVX3JEYklhUHI4TXRtNm5ZcVJhX2pEU2xXVjZ5a1docnVKNFNTbjJ6WGRaVFBSR3RpT29VQ3lfWlYxOUs?oc=5",
-      "fonte": "Via Trolebus",
-      "publicado_em": "2026-12-23T05:51:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Fernão Dias tem pista Sul interditada em MG - Via Trolebus",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcDhZOXY1MDBva0lwc2YxMnAweE9jNTNwd0RIaXJkUkRTOGVWdzROd1FVbDVUcTYybjQwMFY4dEczdzZkcVV1UHpfOUhXRVpXck1ZeGROQzBwWVJuOEE2TWNuUDhQT1Y4eDJjdF9WQ2toZHZIQjhtY0pVZVd5RGxXcVo0QURqUQ?oc=5",
       "fonte": "Via Trolebus",
@@ -337,17 +328,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "BR-277 deve receber 730 mil veículos entre Curitiba e o Litoral neste fim de ano - Associação das Emissoras de Radiodifusão do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVm1DMHVERUljTW9GTWwtOW4tRGkzQy1aNHloalBIUnJjM1VicUZaQnRZMEd4OTFYV1IwNTFGYnlWa2ZXVkZHWkFKdERVTFVSdUtaeng5cEd3czNXMl9GdWUyYWtaY09UMTBfSzJxY20zWlREbU5LNG5hSFRqbzBocFVNblBnTExEenFBZmRySkxfa1BjZUsyMnlvMkxfbW41NE1kclE5U0hHSDVUd3g4?oc=5",
-      "fonte": "Associação das Emissoras de Radiodifusão do Paraná",
-      "publicado_em": "2026-12-23T00:51:51-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -370,6 +350,28 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente trava BR-153 em S. Antônio (vídeo) - NPDiário",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeVlPaFE0dnd3Q1p6TUhiVGNRQ1BXbnN4cEF1S240Qm5nWjJiV2RIR09aN3NTdkdFRkhOazZqeDlJeTdDVVBxVUoxQV9lV015M2R5OVl6MzdaRkZUM0M0MTNKenZxZHRsX05mb2h0dFFKTi1wWTloN3ROanQ4SF9sNnRFdWw?oc=5",
+      "fonte": "NPDiário",
+      "publicado_em": "2026-12-22T20:20:19-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Acidente entre três caminhões e carro deixa feridos e provoca fila de 15 km na BR-277, no Litoral do Paraná - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQ1p5N3QwaUMzMUlrd1lzb05LcEgwY3FjOGFTdzkyYnZxdzY0dGtqeVdWSmw5WkEwcjRPYWU4TWpBX1NvQm40dzZMOW1sUFJwaWQ0RWZBUUV6NUlSVFk0Y0xLWjFEVzVuYlBfNklQZjlWV2lScURtV2lfdWtwN3JZZlY4T0VCdEowNzlRT0ZFSkhBa1dzMDllSDFKazdKWDhjT3c1UDUtbTJ2SkFRd0ZBVm5hcDJKa29KVGl0dHVKcmZLN1pwZk1vdGN0RWhwQkUxbENza3JqSVR4QjVpV3JGODBtMkZnTGfSAewBQVVfeXFMTjBGcTBFS0VoaVFJdkw3TDZ3M3ZoNHgwRG9wWTZ0NlFUQjc5YU9UdTFwVU5SaHJpSzRYd2FSZTVXLWNZTF9LalBGZHJGZnBXMjdjVXNvNUpQeHNDZjFLZGJwZkJELU5vZ2Q5MFExbmlTSnRMX2dUQU1LRDFwOXBTcWR1M0RjM25rTDMxSWlYcDZfRGRlRU9HeHVxZ2Q5OW4wdXNFVjFYYlZRNEFLaDJucEZSTURsRVo5alRGYXFkcnBNV2o2dy03UFZTSXFjRzFXdXBXejVVd3VuZ2txaW1jWWpEYkhaV2VLUWlWVVo?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado_em": "2026-12-22T20:16:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -536,6 +538,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "BR-116: Dnit adia prazo para conclusão de passagens inferiores em construção em Novo Hamburgo - abc+",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb0VwTnBjeEVscUgyMUI0eExfUWJ5dHNiRm5oZnZUZTJ2OHNrR3ZXcnI3dFZwS3pjWVFNNkVZblk5d1VZY19qTUplSHJPdnlKSEJBVmZ1dGN3REgya3dkeEhJbUxnZW1mRk5QT05lbmJNVzljMklGZnN1UEdBMkFLSExieFVZVjJjME02Y2Q3S0haWFFLOS1FbzZ3QUZIS3pYQ09UQVpJc01fLWMwRDVZMmoxQTRtc195MEt5TVVqTVJwZw?oc=5",
+      "fonte": "abc+",
+      "publicado_em": "2026-12-22T15:39:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     }
   ]
