@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-23T03:23:21.181136-03:00",
+  "atualizado_em": "2026-12-23T03:36:15.629981-03:00",
   "estatisticas": {
-    "critico": 19,
+    "critico": 17,
     "alto": 18,
-    "medio": 9,
-    "baixo": 22
+    "medio": 10,
+    "baixo": 21
   },
   "itens": [
     {
@@ -327,17 +327,6 @@
       ]
     },
     {
-      "titulo": "Condenado a mais de 10 anos é preso em posto na BR-277 - BOL",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHEyQURkdk5DRHl1VFVuaHRDLUtCVk9wdEl2NzljcUtMbXFMV2ZQY1JQY3hjQ3VSNE9YX0hNY2laR3NfTjE1c19vNzdHaGZTSWtwQ0UzNkxyMmJMNFpmU1NuWkxocFhlZEVfcVctQmJsc1d5UzVqRkhhNi1kUzBWLW5PejZ1aWtOQkxqWFdwdGxDSFI5emZ4N1pmTE56Mnp6OXNkdFJDZ3I1cUFEMnfSAa4BQVVfeXFMTXRxMkFEZHZOQ0R5dVRVbmh0Qy1LQlZPcHRJdjc5Y3FLTG1xTFdmUGNSUGN4Y0N1UjRPWF9ITWNpWkdzX04xNXNfbzc3R2hmU0lrcENFMzZMcjJiTDRaZlNTblpMaHBYZWRFX3FXLUJibHNXeVM1akZIYTYtZFMwVi1uT3o2dWlrTkJMalhXcHRsQ0hSOXpmeDdaZkxOejJ6ejlzZHRSQ2dyNXFBRDJ3?oc=5",
-      "fonte": "BOL",
-      "publicado_em": "2026-12-22T12:52:04-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Natal e Ano Novo devem lotar a BR-277 com mais de 730 mil veículos; veja os dias de maior movimento - Ric.com.br",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUJGcHBpTDRJMmxQY2NrZUs1OGRMM1FTRkpnX1JINEdWSUVJZVdCS2lkV080dEJtVXpLMmFxQXZaVEZRQWFvX09NSGk0b1hXdXFOU1M0bmk4ZmJyYklMZDhZMEhNdE11R2NFcFROOXlkMzIzRC14NkhiYkxuTDkwSUtqQ0ZOZTJRTDZFelBvbmNUSHZwenJ0bGEwbTQ?oc=5",
       "fonte": "Ric.com.br",
@@ -393,17 +382,6 @@
       ]
     },
     {
-      "titulo": "Mais de 730 mil veículos devem passar pela BR-277 entre Curitiba e o Litoral nas festas de fim de ano - Folha de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTXZRaW83VVVtWTBfcTUzYmpCelVseVg3MmVjb1ZXN1k4SUxtQmJESnlxWjNSa0N6MzNzVnlicDBWR2RCOW5SYlY3WmNVMy1uTUtvZ3BIaVE4SHhxdENVMm1sTjN3WEkxSTdqeXJkOU9SQmctTzQwRkNGUVZRWl9KU2NHZS1zM093bVl0VVIzUFpkRjJmbHdLaG9BT0pmVXpWdElwcXdVc2R1TkdWOC1nS1luWThUTVJsNDJQNElzRVB6b2ZXOE9YeTF5Wlk4QQ?oc=5",
-      "fonte": "Folha de Curitiba",
-      "publicado_em": "2026-12-22T11:26:31-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Motorista morre após carro bater contra palmeira na BR-381 em Ipatinga - drd.com.br",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTC11SWJFbG9RWEhKSENKSVRjeHdrTHlyam84d1E5ek40LWtZNU4xR1JaRjNjb2Y4ZEloSVZxdG5PR3RmNXdDaWJPajF2cE9JbDBSRXNHN3lraUlnNk9jS2lLS3JSM3pMREVGdlRDVjktMXBYaGdwRzlscHhuSnV0eTFRSVJobE5rTlhOWmxFZWd6RGQt?oc=5",
       "fonte": "drd.com.br",
@@ -445,6 +423,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "ANTT aprova pedágio eletrônico sem cancela na BR-153 em Jacarezinho - CBN Londrina",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRW5KMUN2REk3LWRRX3c1UnhMaGlSNExkdnk0eU54eHl5WG5WTWlzOGg2SjdpcTlVZEI2d1p4WkdlNk9TOXZSdW5sT19HTlg4X3BJYXlOT0F4TEpsVkRuTUpjYktTVU5kRDVCZ3BJNXhWSGRlODNzSEhNNFhMV3F6NkVoNjdJNHdyZ25ZQkdIM2poTXBCb0JSUElHSFVkb0I0X3ZLYThR?oc=5",
+      "fonte": "CBN Londrina",
+      "publicado_em": "2026-12-22T10:39:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -500,17 +489,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Incêndio destrói caminhão de sorvetes na BR-381 em Itaguara, Bombeiros de Itaúna atuaram no local - Jornal S'passo",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMWE1S3lDSjgxRkswUWhMRGV4RE1wMUZpaG1xNkdVNll2a1V2OVl1am9ST2ktazEzaWRSdklIdDF4MmFZU19CQW9QbHI1M2d6a1MzVzhfXzNhNGpSU2NkTS1iVDFzYzBSWUF4eF9iVjhQeDZuRkJLMzZqYm5wa1pZSUd1Y1NUVW5SMU9NTjFSWEtMNl9YUld3emhoWFNSTzN1VjFKOGI4bV9GQ1MtVGZYR1Q1Z2VRMHJBS0w0enMzNl9MQUU?oc=5",
-      "fonte": "Jornal S'passo",
-      "publicado_em": "2026-12-22T10:10:43-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -615,6 +593,17 @@
       ]
     },
     {
+      "titulo": "Nova 381 restringe obras e amplia equipes para facilitar viagens de fim de ano na BR-381 - Vale 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHJxRzM5X0JUNG1ua0hUS0NOaTZkdjV0NjdSN0xfbng2Z2ZKZ0ttSm5UcEpqaXNvSHd2Y080dm9PdmUyWEVPM2kwZkQyRjZFeDdNREIxd3FOVWRzTmxPMjFfM1EyN2c0cUhOOVZPRjdtU3lZbEZhQUFRSDBpNHJWcHY0VElkMndvVVQ4VEUyTFByR0xCcExGa18yZGJpSXlWOFduVzBmYldDMDNtXy1UckgtMWc3UTJzOU1z?oc=5",
+      "fonte": "Vale 24 Horas",
+      "publicado_em": "2026-12-22T09:01:50-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Obras de ampliação avançam na BR-153 e BR-369 nesta terça-feira - PortalJNN",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMlJNMHNqZ3hQbVlHcHpkRFo1U1VJeFQyNEFQTXZEZEhJQWgtYl9jRGlBVWdiWWFvWTY0WFdVYkVlc2d3R0liSnMxQ184eEluVkFienBiRnVTaXZidUkwNk50eUVVZkI2WTVmUWtXWU8zR2VzLUwwZlp1eGZCZ2JMbkpyS21nRmlzR3JYaXVYdXg3bGktVVd6QmNFblE?oc=5",
       "fonte": "PortalJNN",
@@ -701,17 +690,6 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Motorista fica preso às ferragens após colisão entre caminhões na BR-116, em Mafra | - O JANELÃO",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzdRMnA4SlN1TWY2WFJyNGxpZFduaHJTT2RjWnJyQ25JbTBZdl9yN0h2R01pMVVGUmVRcHRpTHFlYnVRVWxwbVUxbC1Bc28zRDEyZENCM1JSX2x1cGc0Wkd0c1ZYWGVsUDVPVkNWS0NJSHY0RDlVeVQ0SkxidUxpWDNTOEVFdTJsTHhBaW5KMzgycVAwSWdzT3RsVUR5X0NWVld4dUhCZEVMc3pTNWFn?oc=5",
-      "fonte": "O JANELÃO",
-      "publicado_em": "2026-12-22T06:53:16-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
