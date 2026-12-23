@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-23T08:09:46.586157-03:00",
+  "atualizado_em": "2026-12-23T08:17:56.490695-03:00",
   "estatisticas": {
     "critico": 17,
-    "alto": 17,
+    "alto": 18,
     "medio": 9,
     "baixo": 22
   },
   "itens": [
+    {
+      "titulo": "Carro pega fogo após bater contra poste em rua lateral da BR-116 - Jornal NH",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUUZNeWVJWmtwdUVkYWRmVjVPTTdYbjJFbU9JYmwtdVBYenpIeXVmZndPeEtpZGFhRWhST0t3amJPZkJfa08zazgxc2tmYVN3bWRnYVF4OHgxa1dlT195aS0zMlBRTXRsam5MTm1nd1dWelp0WVRESGJYcGRpZVZxQktRdEs1bl9jV1VwdkVacUozUDVhZFVkamc0NVcxbzFHdC1LZmI2c2VvMFhrMW9KX25iWVdIMDA3MHBIX2xYWFJncHRrWWZuNnJOc19PREdmM1hLcWVXX2Q0RVNXemR0cXc1QXQ?oc=5",
+      "fonte": "Jornal NH",
+      "publicado_em": "2026-12-23T08:11:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Via Araucária aproxima comunidade e apresenta melhorias previstas para a BR-277 em Palmeira - Gazeta de Palmeira",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZU9uLUR1VnRwMGRZZGpuUUg0NHlHWEhpc2ZKX1JuTHZWNTBHdE0ySTQtSmRFeUJyaXdCTXc3Q3ZuVXRFa2dsa3Z6R2hWT25TbE9HSlNFc0E1MW5xR2hPN0JhRmJaclg5S0E3bkRUXzBrX2h5SW5RRTdNNmhEWjZieGtoTUtmRkdZYUdoYnlqdENaTTFlenlrMzRaVEpmbEpHY3U1dks5Qm5xMWp4eGRHcHpZR1ZqaEw2dGhQMHVHWTZ0cWVPNU5TbGRid0lYbGFzdjJ2Vg?oc=5",
@@ -111,6 +122,17 @@
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQ1p5N3QwaUMzMUlrd1lzb05LcEgwY3FjOGFTdzkyYnZxdzY0dGtqeVdWSmw5WkEwcjRPYWU4TWpBX1NvQm40dzZMOW1sUFJwaWQ0RWZBUUV6NUlSVFk0Y0xLWjFEVzVuYlBfNklQZjlWV2lScURtV2lfdWtwN3JZZlY4T0VCdEowNzlRT0ZFSkhBa1dzMDllSDFKazdKWDhjT3c1UDUtbTJ2SkFRd0ZBVm5hcDJKa29KVGl0dHVKcmZLN1pwZk1vdGN0RWhwQkUxbENza3JqSVR4QjVpV3JGODBtMkZnTGfSAewBQVVfeXFMTjBGcTBFS0VoaVFJdkw3TDZ3M3ZoNHgwRG9wWTZ0NlFUQjc5YU9UdTFwVU5SaHJpSzRYd2FSZTVXLWNZTF9LalBGZHJGZnBXMjdjVXNvNUpQeHNDZjFLZGJwZkJELU5vZ2Q5MFExbmlTSnRMX2dUQU1LRDFwOXBTcWR1M0RjM25rTDMxSWlYcDZfRGRlRU9HeHVxZ2Q5OW4wdXNFVjFYYlZRNEFLaDJucEZSTURsRVo5alRGYXFkcnBNV2o2dy03UFZTSXFjRzFXdXBXejVVd3VuZ2txaW1jWWpEYkhaV2VLUWlWVVo?oc=5",
       "fonte": "Bem Paraná",
       "publicado_em": "2026-12-22T20:16:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Ex-técnico do Coritiba, Mozart se envolve em acidente com caminhões na BR-277 - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmlIbXlBdE85d1l3VGZobzlkZnpPcFFXbXAza2E5cExXaHA0UjhySklCc013bWlqbURtaFR4b3ZUM19PdnU0TW5VcmZtN1BPck5ueFA5V0Rqd3MwcWdaQWFxaGthLUIwX0Q0NkMtcXVmR1BMblk0dmdzZUNGMVdVcklzTUlZU1pkSl9BYVZMSkw?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2026-12-22T20:05:07-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -261,17 +283,6 @@
       ]
     },
     {
-      "titulo": "BR-116: Dnit adia prazo para conclusão de passagens inferiores em construção em Novo Hamburgo - abc+",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb0VwTnBjeEVscUgyMUI0eExfUWJ5dHNiRm5oZnZUZTJ2OHNrR3ZXcnI3dFZwS3pjWVFNNkVZblk5d1VZY19qTUplSHJPdnlKSEJBVmZ1dGN3REgya3dkeEhJbUxnZW1mRk5QT05lbmJNVzljMklGZnN1UEdBMkFLSExieFVZVjJjME02Y2Q3S0haWFFLOS1FbzZ3QUZIS3pYQ09UQVpJc01fLWMwRDVZMmoxQTRtc195MEt5TVVqTVJwZw?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-22T15:39:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Sinistro na BR-369 em Cornélio Procópio deixa uma mulher morta e três feridos - CGN",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeTJfeWhOTW9LdFBWdC0wUmpNVWpNc3V1MFlpUzJtLXc1S3JaSnZMemZ1N2llMzFtTU1XNEVWQWZ4bzZyNG5zMTNTeFlGWGVlbktmdTA1OGFmVktNQzE1SHcweUpZRmxFWDNpTk11cFZXbXVyN3NSQXZoVUxVVGxSSnVxcDhtRVoweHRRaUthb0x2NFpiMER2aFZVdzFteWlIZWNFZVpjYU5QdmlubUhyOGxn?oc=5",
       "fonte": "CGN",
@@ -371,10 +382,10 @@
       ]
     },
     {
-      "titulo": "Condenado a mais de 10 anos é preso em posto na BR-277 - BOL",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHEyQURkdk5DRHl1VFVuaHRDLUtCVk9wdEl2NzljcUtMbXFMV2ZQY1JQY3hjQ3VSNE9YX0hNY2laR3NfTjE1c19vNzdHaGZTSWtwQ0UzNkxyMmJMNFpmU1NuWkxocFhlZEVfcVctQmJsc1d5UzVqRkhhNi1kUzBWLW5PejZ1aWtOQkxqWFdwdGxDSFI5emZ4N1pmTE56Mnp6OXNkdFJDZ3I1cUFEMnfSAa4BQVVfeXFMTXRxMkFEZHZOQ0R5dVRVbmh0Qy1LQlZPcHRJdjc5Y3FLTG1xTFdmUGNSUGN4Y0N1UjRPWF9ITWNpWkdzX04xNXNfbzc3R2hmU0lrcENFMzZMcjJiTDRaZlNTblpMaHBYZWRFX3FXLUJibHNXeVM1akZIYTYtZFMwVi1uT3o2dWlrTkJMalhXcHRsQ0hSOXpmeDdaZkxOejJ6ejlzZHRSQ2dyNXFBRDJ3?oc=5",
-      "fonte": "BOL",
-      "publicado_em": "2026-12-22T12:52:04-03:00",
+      "titulo": "Movimento na BR-277 deve aumentar 60% durante as festas de fim de ano - HojePR",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZWNmQjJOUTdkM3ZzOThyOW9DdFlZczR2b2tGWkU1OVE0SjlyZkYySDNkeUFfSl8yenF3aVpzQVc1YmJJalpFc2V3N2RfUEZ4c2ExX19vX2ozRlh3eFhSMmgwN1d1eS05ZVF2enBSUV9seUFwV3NaakxGVEliSEZGS0NJOVhCUTJfbER6anZoN2dEdw?oc=5",
+      "fonte": "HojePR",
+      "publicado_em": "2026-12-22T13:14:36-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -382,10 +393,10 @@
       ]
     },
     {
-      "titulo": "Natal e Ano Novo devem lotar a BR-277 com mais de 730 mil veículos; veja os dias de maior movimento - Ric.com.br",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUJGcHBpTDRJMmxQY2NrZUs1OGRMM1FTRkpnX1JINEdWSUVJZVdCS2lkV080dEJtVXpLMmFxQXZaVEZRQWFvX09NSGk0b1hXdXFOU1M0bmk4ZmJyYklMZDhZMEhNdE11R2NFcFROOXlkMzIzRC14NkhiYkxuTDkwSUtqQ0ZOZTJRTDZFelBvbmNUSHZwenJ0bGEwbTQ?oc=5",
-      "fonte": "Ric.com.br",
-      "publicado_em": "2026-12-22T12:19:23-03:00",
+      "titulo": "Condenado a mais de 10 anos é preso em posto na BR-277 - BOL",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHEyQURkdk5DRHl1VFVuaHRDLUtCVk9wdEl2NzljcUtMbXFMV2ZQY1JQY3hjQ3VSNE9YX0hNY2laR3NfTjE1c19vNzdHaGZTSWtwQ0UzNkxyMmJMNFpmU1NuWkxocFhlZEVfcVctQmJsc1d5UzVqRkhhNi1kUzBWLW5PejZ1aWtOQkxqWFdwdGxDSFI5emZ4N1pmTE56Mnp6OXNkdFJDZ3I1cUFEMnfSAa4BQVVfeXFMTXRxMkFEZHZOQ0R5dVRVbmh0Qy1LQlZPcHRJdjc5Y3FLTG1xTFdmUGNSUGN4Y0N1UjRPWF9ITWNpWkdzX04xNXNfbzc3R2hmU0lrcENFMzZMcjJiTDRaZlNTblpMaHBYZWRFX3FXLUJibHNXeVM1akZIYTYtZFMwVi1uT3o2dWlrTkJMalhXcHRsQ0hSOXpmeDdaZkxOejJ6ejlzZHRSQ2dyNXFBRDJ3?oc=5",
+      "fonte": "BOL",
+      "publicado_em": "2026-12-22T12:52:04-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -715,10 +726,10 @@
       ]
     },
     {
-      "titulo": "Acidente entre carro e moto deixa dois feridos e causa congestionamento na Rodovia Anhanguera, em Sumaré - Portal VV8",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUHkzU2FTREI3aDV3ZlN3TW9XQ1FWTzJaT295dWVmWURSVDdPRi1GSHlZWHozdGlSTGJTN2dmekF3bXpqVlpEc28zQ3lyNUFReWNfelRMM01iTzNpdzFRUXk1RXhMNXdnOTJreXFjcGdwaTVDcS1nZy1Rc3B4MHBsUHBSX0UwVmlLNXNzNDRWWUNoZVRZazNveXlSM1ZoTGdielNGOEFrRHBLNHl3QmRNNjJKSlBCNkdCem9pZGVxd3FvSXNxV05VbU9HX2hzQnpCSW96VVg2RmVPUQ?oc=5",
-      "fonte": "Portal VV8",
-      "publicado_em": "2026-12-22T08:09:55-03:00",
+      "titulo": "Acidente entre carro e moto deixa dois feridos e causa congestionamento na Anhanguera, em Sumaré - redeutv.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVnhORTNqNy1RSU9Mcm5pQTFVNDh1bWpDa1pyb1VmQUVBYzgxNHE0bUlOUlZxNVhpTFIwOFZKX1F2MVJVMjVsaGJmc19nMTJpeWZWNTc0RmdLN2RvNHowLU5YMUFmYkwyY1pTY1Y3X0ViN0NQSXlsZkVSYzlDYzRuckJpUHNIcDQxYTVweWpPbS1PcGFGMjd4eUxDVDVGQnJ2Nm9jbWtndGZtdDJqSkdSVU5rWTFGZUNLWmc?oc=5",
+      "fonte": "redeutv.com.br",
+      "publicado_em": "2026-12-22T08:20:00-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
