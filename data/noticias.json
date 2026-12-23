@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-23T09:02:37.579174-03:00",
+  "atualizado_em": "2026-12-23T09:08:25.909808-03:00",
   "estatisticas": {
-    "critico": 16,
+    "critico": 17,
     "alto": 17,
-    "medio": 7,
-    "baixo": 23
+    "medio": 6,
+    "baixo": 24
   },
   "itens": [
     {
@@ -371,6 +371,17 @@
       ]
     },
     {
+      "titulo": "VÍDEO: Caminhão sai da pista e colide contra árvores na BR-153, na Serra do Cachimbo - Rádio Rural",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQVpwVzE5TnNSZXV6T3puNFcxTFdoXzNZYjl1aENyNGdHcEhqVFBlUnB1S1VDNW5na2lUSEFWbFJFNS0tM2ZCUldud1FIQUUwWVJIODB4MVM0QnNneHBvMDNSM2w4NThSNVJjQVB2ZnYteTdmdWhwTFN1b2VsbTM4akg5ZnB6OFRIX1oxZDR6bGVlWlVuNjhGbTRoVDRhNnVjeXNxdlNDVERqR3piaERNQkl5bVdVYXZHamRKMDhldThXU0hPVEE?oc=5",
+      "fonte": "Rádio Rural",
+      "publicado_em": "2026-12-22T13:57:52-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "​Carro capota e cai em ribanceira com quatro pessoas na BR-369 no Norte Pioneiro - Portal da Cidade - Jacarezinho / PR",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOU1RlX2o1MTBtWXJwMVpyRW5IMnh0bHZxdkxaaDVPaUxXcXpkZURPcFRlX1lpTzlpYzdWYVZXOUo0WGZBNFBtQmg4c1pTUU52cUhzaHdRWVJ6dVZDd3NHU2k5NGNwV0VuODZPR1RUUm05cHotT2ZKaWNnQ19XUnhWUUlLMU95a0NIMkI0eEt6N0pEcnlZVkhSRGFkZDNkano4Q0lJSlpqb1Y4aUxCOG5EUWJLRXcxOXRRN3JoaUQ5bWFwLWVzcHhlNmJKOGhZTW40b09WRnNPUk8?oc=5",
       "fonte": "Portal da Cidade - Jacarezinho / PR",
@@ -520,6 +531,17 @@
       "publicado_em": "2026-12-22T10:53:44-03:00",
       "resumo": "",
       "severidade": "medio",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Identificado motorista morto após carro subir no canteiro e bater em palmeira na BR-381, em Ipatinga - Vale 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObkNNb1RqbzNUTU14dnpNaHRGY2VxWF9KWV9XQWhiQVA1aGxVZzExaGdnR3hUYUp3OUFiMVFtdy1fR2IzQzBOTGpwZnc4SlpBbU9HeXE5NEFZQU42dS14NEhtTmhmM0hZaWN5Z1ZreXpORG0wX1p6SHdTOElLekNPOGVnX3VGc2lCSV8tZmZtMWV3ck9HdzY5WWF0NlJrdDk2WWdDNzB6QmphMUFVMEtUYkFDOUpKTHRJVlZPaXJ1VkVJX1JtOXc?oc=5",
+      "fonte": "Vale 24 Horas",
+      "publicado_em": "2026-12-22T10:47:33-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-381"
       ]
@@ -687,19 +709,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Obras na BR-153, BR-369 e BR-277 seguem nesta terça-feira; veja os trechos - Portal da Cidade - Jacarezinho / PR",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQVE3a1M3ZHVBTzB0N3NSck9OalBmSTFnRjYxZG5jZnJ3eVJldHhITXdFR0d1VzNWZFdTcUJYU0tadHhDcWRsMndOVlhpN1YxaENkLVk5MGFZTXJXZ05sQnFaYk5GY2NJd3BoX1pyX296b29icXM2LW9BYTY1MlBfS2lQZXZPVml0WTlNWGI1d19BNFV6M0Y0QnRFSGsyS2VHOEpPZlNtRnZpTU4wS3VfVzlUUUEyVk5IY3pkMmQ2cWp3RGZVaWwwNFFOc1E?oc=5",
-      "fonte": "Portal da Cidade - Jacarezinho / PR",
-      "publicado_em": "2026-12-22T09:08:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-153",
-        "BR-369",
-        "BR-277"
       ]
     }
   ]
