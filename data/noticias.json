@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-23T20:08:16.338740-03:00",
+  "atualizado_em": "2026-12-23T20:24:01.793153-03:00",
   "estatisticas": {
     "critico": 12,
-    "alto": 17,
+    "alto": 15,
     "medio": 2,
     "baixo": 15
   },
@@ -86,17 +86,6 @@
       ]
     },
     {
-      "titulo": "Homem fica ferido após carro sair da pista e cair em ribanceira na BR-376, em Califórnia - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcWRGRmpGZFVlaTJ6QVY2YWVaN3B4cWZPVTd5MUgyLUt1SDVGNUZXeW1hdFdWdzFFOEtxeW9FaWVvMjlNU0pOeG9TbHRId1RpbHl4SXlCdWNHZVc3cEFQUmNES2pxR25LOVBNaW9KNU5ySzNuMzlQS0dJZHhlNFh4WFhwWFZVZDhuSEZLX0RDTEh6d1lmNEh1RmF1YjNLaDF5cDU2UGh3Wk5QdHRXX1dlRm5JMnhYREF0YUpyQzRuS0lFWnRFeU56YXBDUkxqc3dwNVQ4dTg0T1lJQUh5YWfSAegBQVVfeXFMT3BJeWw4Mk9XbUFOZkZiZGFEWFhlUzBQYk9rTGZ0RnQyRkxsNXRuOTE2dU85NEVYYVdNVmRTNVhVZWRHRDRjRDBMOE5FLS1nYVFZSU9NODRPdV9pUm9pRXpWVnJQUTNrWWdpM3YzeTBaQmhVUWhyZ0FfMnd1UnBtbFlieTF3MXhyOVFfU0JJRTQzOHFzS1o0MmIwUVdsdjNuRzBPaXFIUVZsNTRxLUNOT2ZkcWZ0bUppRXpEMzZEMHJjNkw2RlhCRzBpNWhRWlJiSURBMm82cllVTkx4eE5pcUd3QXRkcjhsSA?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-23T15:53:35-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Movimento pressiona governo por acordo de reassentamento na BR-381 - Carta de Notícias",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUXpZdDd5eTNEN3hNRVY5S3Y1dVFqR3Nnby1yX21QbEdpWlgzdWZEdFVSaW0wcWpwU1dSRnluWXJyMFdtOF9mN0NTZ3cwaHdKd0VmRlV4M2ZWMUlKTEhKQ2lZNW44VGVSMVcwLVZBMVVtN1libE9SYjR2NkJXcW9lZkFDbUdsZTktMkQ1SDY3WEZULURham1RZGlkLTd4WWVtZjNxV1ZiQmFsc243Ql9IdWtyYw?oc=5",
       "fonte": "Carta de Notícias",
@@ -152,6 +141,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Homem fica ferido após carro sair da pista e cair em ribanceira na BR-376, em Califórnia - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcWRGRmpGZFVlaTJ6QVY2YWVaN3B4cWZPVTd5MUgyLUt1SDVGNUZXeW1hdFdWdzFFOEtxeW9FaWVvMjlNU0pOeG9TbHRId1RpbHl4SXlCdWNHZVc3cEFQUmNES2pxR25LOVBNaW9KNU5ySzNuMzlQS0dJZHhlNFh4WFhwWFZVZDhuSEZLX0RDTEh6d1lmNEh1RmF1YjNLaDF5cDU2UGh3Wk5QdHRXX1dlRm5JMnhYREF0YUpyQzRuS0lFWnRFeU56YXBDUkxqc3dwNVQ4dTg0T1lJQUh5YWfSAegBQVVfeXFMT3BJeWw4Mk9XbUFOZkZiZGFEWFhlUzBQYk9rTGZ0RnQyRkxsNXRuOTE2dU85NEVYYVdNVmRTNVhVZWRHRDRjRDBMOE5FLS1nYVFZSU9NODRPdV9pUm9pRXpWVnJQUTNrWWdpM3YzeTBaQmhVUWhyZ0FfMnd1UnBtbFlieTF3MXhyOVFfU0JJRTQzOHFzS1o0MmIwUVdsdjNuRzBPaXFIUVZsNTRxLUNOT2ZkcWZ0bUppRXpEMzZEMHJjNkw2RlhCRzBpNWhRWlJiSURBMm82cllVTkx4eE5pcUd3QXRkcjhsSA?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-23T14:16:58-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -495,28 +495,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Técnico do Mirassol, Mozart sofre acidente na BR-277, no Paraná - Tribuna do Sertão",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR01vT1N0cjhiZV9EVW43WkFFQ3FlWnNSRVAyV2ZYazhhck01SVBGbEQxMEtCclpqbFBRZUR0S2djUEU2a0ZLaEl6ajhkb3A2YTdscXRBNWxDVWdtdzhfMjFUTmcxZmM3ZzZTb09aX2FBYVgxZXZVZUczSnUwbTdzWjhPcVBhMElhTlFDQ21PQXhIWm5vb0ZVdUl1eHFBdFk3aWtkTGw4VVg1T09JYkJtS084YmhfU1k3SkhuSTN4QjZIUQ?oc=5",
-      "fonte": "Tribuna do Sertão",
-      "publicado_em": "2026-12-22T21:32:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente trava BR-153 em S. Antônio (vídeo) - NPDiário",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeVlPaFE0dnd3Q1p6TUhiVGNRQ1BXbnN4cEF1S240Qm5nWjJiV2RIR09aN3NTdkdFRkhOazZqeDlJeTdDVVBxVUoxQV9lV015M2R5OVl6MzdaRkZUM0M0MTNKenZxZHRsX05mb2h0dFFKTi1wWTloN3ROanQ4SF9sNnRFdWw?oc=5",
-      "fonte": "NPDiário",
-      "publicado_em": "2026-12-22T20:20:19-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
