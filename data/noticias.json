@@ -1,17 +1,51 @@
 {
-  "atualizado_em": "2026-12-23T15:57:54.477892-03:00",
+  "atualizado_em": "2026-12-23T16:23:14.782446-03:00",
   "estatisticas": {
-    "critico": 12,
-    "alto": 17,
-    "medio": 3,
-    "baixo": 15
+    "critico": 13,
+    "alto": 16,
+    "medio": 4,
+    "baixo": 14
   },
   "itens": [
     {
+      "titulo": "Acompanhamento tático de 36 km termina em capotamento e apreensão de maconha na BR-369 - CGN",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUhPb3g4cnJiN0Jaa0xpWVA1bTFQLUdPc3RmUEdqZGlwd3I1WEtRSmFrVGlzb0RDbnJwaHctY2o5cEZ0QS1ONFdFUGJpbkxQdVNtR1FTZ25RRk1sWDBzdllWTEo4VkZwRXh6ZlZ3OHJPRTgzRW9qNVgySExuTjdUbGpaR09hRWI4Skd3WFRIUWZEOWFlQjI5WlZuOFFQeUItWTAwWTlLUFRHa0pYOXpsLXNlT21oYktPay1VV0ZB?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-23T16:19:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
+      "titulo": "Plano dos Campos Gerais prioriza BR-376 e PR-151 - Jornal Ponta Grossa",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcG0xRmtXLUt4aEtGOWJycDJERms2QnBGVXZjZ3V1WGNwbnptVkR2QjJhU2tteHNKVEk1WWVNVlRGVDhpNjhlM1FCUjIxdy1fMDByQzZkMklvLVpWTFA1WjRTZ2Q2SmNrLUhQN28wOWdQcnc4UkJaMU5ycVpYTkFzQlR5VEo1eFlDNjN4OTJJb1Z0b2t3cjJyWHpYUE9FVDh5MWc?oc=5",
+      "fonte": "Jornal Ponta Grossa",
+      "publicado_em": "2026-12-23T16:16:50-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376",
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Idosa morre em acidente na BR-369 - cornelionoticias.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iNlJ4NEVxTkJrVzMyUEF4WlhRNWc1V01xMWN0ak0zbUYxdkhFT3VWNHAyV2E4MGVxTFVncmZzQmtFaGFWS0k2MjFWWXZOaWY4UHdwTVl1NkNOUnVRN1FTdE9R?oc=5",
+      "fonte": "cornelionoticias.com.br",
+      "publicado_em": "2026-12-23T15:56:08-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "Movimento pressiona governo por acordo de reassentamento na BR-381 - Carta de Notícias",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYktISkJ6ZDdxeTZOZC1IM21CYmVaTUhJeGVPZkxlemJ4dHFUdHVxR0tEcHpBVl80dlJtVFR6N24xVzhlVDVxcFlTSXJXLTdjYm9iUXl3OUd1T01Mckp0WWJKcUZUNkRyZUpRVXdGdkpMUVJCc3VIYXhhWk1YeWdsczlScjk4STRQckJ0aFhETjY5M0p2blVEWGRBZU02LVdhNl92bmtEN3EzU3FpSUdHLTBoVkpQSjVk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUXpZdDd5eTNEN3hNRVY5S3Y1dVFqR3Nnby1yX21QbEdpWlgzdWZEdFVSaW0wcWpwU1dSRnluWXJyMFdtOF9mN0NTZ3cwaHdKd0VmRlV4M2ZWMUlKTEhKQ2lZNW44VGVSMVcwLVZBMVVtN1libE9SYjR2NkJXcW9lZkFDbUdsZTktMkQ1SDY3WEZULURham1RZGlkLTd4WWVtZjNxV1ZiQmFsc243Ql9IdWtyYw?oc=5",
       "fonte": "Carta de Notícias",
-      "publicado_em": "2026-12-23T15:24:49-03:00",
+      "publicado_em": "2026-12-23T15:24:19-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -29,6 +63,17 @@
         "BR-277",
         "BR-373",
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Rodovia Presidente Dutra tem pontos de tráfego intenso em quatro trechos nesta quarta (23) - Costa Norte",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORHF4OGt4THY5ZWlScGVkRzJOalRkUVpMNmtsVzA4LTFPWmF6VWRZYTc4bFUzTjlENDI5cTRGNUdlbHgzenYzN2lvVkJEQUliVnhkbTBDdlh4WHJWNHh5SVRzSUc4U1d0czROUDVDRWFsZWtDT2RoOUpCRk9TNE9pV3FtUnN1YUpTTWR4c0o2dnR2cHRVQi1nY2xWREdMaWw2NEJvTUdQQTl6UlRTWFU2cEpIbEZWbDZ1NGdPY2Z1b0NXUHhCNlJIRGUtU2hRZ2s1cHNwRXhaM1PSAd4BQVVfeXFMTnJwU3dZVDBrX1l6bVd6aVllQ3FDNmVlYmdSOVFiVW1DcGlWNkxVQVFUU1JGN25iQk02TTJKRXc5WDBiNWtTZWN0cHR3dTBmYkpSQUZrUlREMnRkQjI5TjZWUWFJeWNLa3FiOV9NcWtTMVpnM0hISXd3OERfSU91U0tzWFYtSC1tQ1ZyOThxeTdXck5pbHl0clFvWjlmZjg5akNIc0E5UlVsNE04OVFjRUJscE5yQzVNWDNfQWxWME1PR1VaTWhlWlFrVmlxSUt1WTJZQkxIZTg5cXcyVXpn?oc=5",
+      "fonte": "Costa Norte",
+      "publicado_em": "2026-12-23T15:05:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -63,17 +108,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Homem fica ferido após carro sair da pista e cair em ribanceira na BR-369, em Califórnia - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQnFfWWwyT1FMTGxNRzRjQ0dWbktvTU5hYThwdVg2SEVRV0lWeWpma2xnUVo0VFdsMFd5dENYZ25KSlRMZWxPWHZPRzl2SEtxakthd3NTMW43ZU80alpQUFczYkt5VTBpcll1ZkRFYVE5OWI3czFVclNINHZOTGZ5RTgzUkh0VmZCUnBNd3M1eGZGV1Q5Q0hiQ3hIUWNrRmdOTDl0UzhiOGtIV3V4R2tiUXFsVTZZS0hURXI2NEZCLW5zWVdoNHJXeVFtc0FlNGJKZFVGRGRLMTRvNlQ5MHfSAegBQVVfeXFMTVhRNzhaY0xrbFJLTWc4X3Q1Tjh4MHpXa0dmOURMZGVtUVlOV1hqSE5wMTN3TW9MT1AwSlZINnJXaS1rcE1GS0NhT2RRb1E0eWFqTDZuUWZ2ZEJJbnFkdTlkaDdaSjRxREFIeWpMNmZncVJ5a1pmdTIxdFJBSkIxWVVidWxTenFJamNoNk1kalFKWmw4RDNGSDF2cnFnMlB3M0QwaW5hd0VxaVBiVWlNbGVkV01OeXFUNkF4dkJBVWx1clVjTDNKVFRTUmdTNWF5b2N0QXdCVmpZUzRCSThSOUMyQ0tCVVlpdw?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-23T14:16:58-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
       ]
     },
     {
@@ -130,6 +164,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "BR-277 tem fluxo moderado e deve receber 37 mil veículos nesta quarta-feira - XV Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVZIUmZoeWlWX1ZoLWpKMC1kUWNfcFBQMUJ4Vm5UcFBJR2ZXUlpsRmxvSjMyLTBqQnFTLTRVWFh5UXo0VDF2ZUQwRWJ0OEpMclgtZm1lbWp4bGZpMFZwdWhZZDFxb1RxbU0wN0hvdzd1eG9ydC1vLTdyVGlkT1hOSmJWYW4tWm93UUxvd0VCc2o5NDJhSFN3eWthalYyMlZHM2NrSg?oc=5",
+      "fonte": "XV Curitiba",
+      "publicado_em": "2026-12-23T11:17:49-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -386,17 +431,6 @@
       ]
     },
     {
-      "titulo": "Ex-técnico do Coritiba, Mozart se envolve em acidente com caminhões na BR-277 - Band News FM Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmlIbXlBdE85d1l3VGZobzlkZnpPcFFXbXAza2E5cExXaHA0UjhySklCc013bWlqbURtaFR4b3ZUM19PdnU0TW5VcmZtN1BPck5ueFA5V0Rqd3MwcWdaQWFxaGthLUIwX0Q0NkMtcXVmR1BMblk0dmdzZUNGMVdVcklzTUlZU1pkSl9BYVZMSkw?oc=5",
-      "fonte": "Band News FM Curitiba",
-      "publicado_em": "2026-12-22T20:05:07-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente envolvendo quatro veículos deixa feridos e provoca congestionamento na BR-277 - Tribuna do Paraná",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeFVCYnVlckNJWHFjQkpHcWRqQlc1QkQzWGFpdzFxZmNiX2FwUU1rV19BelJiYlN3Ylo1NjhfMWFCeGJIY1RoajdEQmZxZ21NRS1nS215eG5CZWNNVHZ1ckp6Q0lDSkhZWTY5RnNoM2lKR3BvY2pPMDQ2d3FFUWVVTXBVLXBPY1dOQWp3RGVObkZqSWlxNnBNbEUzQ0ZaMXBMakMzbVNBY3A3YW9Qbzc2Z0NzbWtMTjZNeVFhbFM3UdIBxAFBVV95cUxQNmJHb09BQ1F5VkJsS3EwUFY0ZUVwc2Z5TVl3d3pJREsxYmZ2QWtmTS1JQWY0OGJBZnF6b2c5TGVlNkx1dHVDMkpqN3NjOUJLZ0E1RmZiY3puRzdjck9TME5kUXBKel9pUE5jLURpckVvMHpuY1BMTlZWUWdlZjl1NEhHajZfRzlCdDV3Unk4cEl2MkpiN0JHT3BISERRd3hZcktEX0tXbHQwT2kzMm1sUTdyX09yelNCZ2JhOHhBMnZud1Zr?oc=5",
       "fonte": "Tribuna do Paraná",
@@ -412,17 +446,6 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWXVhUy10ZE9Ec0huVHVGb2d2UHhrYTh5RFBlOWdvSkVjdXluV2xZU3ZoTl9GM2t5d1VlaTFpajBYQThqeU1UckFxaXZUdFh3WDd0YU0wcGlrODRwMmNPbFBsWkdaZXMwX202bUJza2M1cXVTcUxmZUhZSC1YWl9JRmFpWk1ZRHgySGZKUXNncWJLcnZXd1VXRVUwNi1Ba3RvbEQ1X1FFaHdFbEtrQ28wYTRRYXdZcEp4VUZQcg?oc=5",
       "fonte": "CBN Curitiba",
       "publicado_em": "2026-12-22T19:35:39-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente entre três caminhões e carro provoca interdição na BR-277 em Morretes - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2RyeFdiR05DRnlycmJsd1VhVUFjalJxRmxMVmtiRnlYVE4wR0hfSUdRQmFxalNuT0tIR0JvQW8zazdBZFhidTNhbkNkRWdBdDl2M3E1bHBpU09sbmZiS29PQUxPV1F3UU8yVjZMOTdsaF8xdXFzRzM3Ulhid2tOY3BWWElheXhtVXJXdjdQMlR0VU1lY19jcnp3cUxyV0V5V0dVdV91MkxaN0hvWEw0cFhCS1NaT0s4d09ncdIBwgFBVV95cUxPNkJrR3JHS3ZPUlcta3RaQkVoTUFodG56SmdZRXh3Z0tkTlowbFh4cmlSazRacVU2cXBReWxqQTZmUTlXbktYUVFiMmRkQWk0RHhhMjFOemdQejdQUGY5WlVYUDU5dVJLSFplci1UU1ZYN2FHel9SN2VMRkN4TVpPaUpFWkpoUWphNzdKNzNPbk9SZEwxOGtncG04MzlzMENZVkRkX044dG1KUnVhQWVIR0lhT2hGcXp4SWtxUHZMOWY0Zw?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-22T19:28:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -505,28 +528,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Duplicação da BR-277 em Palmeira alcança 73% - Jornal Ponta Grossa",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRWRDUmlwWkZKaElOYV96ZDF5aDFpOHh4bmpQT25oLUVnbzltYkJXaE9jMl96bXQ0eWNIZ1c5SVZXRjBEbzJsS1ByNzJ0Tk1CelU3QllBTkZ2eUZ6NS1KWU9Td3laeXlPQTNqOTdsTm5NcEdmMnFTS1BiXy1COHVrb1ZSVGVXQ3N2c2ZNcWxldzhRUGJPSUJMa2JCUQ?oc=5",
-      "fonte": "Jornal Ponta Grossa",
-      "publicado_em": "2026-12-22T16:22:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Unopar Anhanguera Assis anuncia bolsas para Enfermagem e Terapia Ocupacional - Assiscity",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNGVhcl94MjNLOHZrbUdkTDNpeE1GeVlHZnlXYnpqdzh3dThSeGZSd0FVUXJsVVl0TEVsT1hQV0stZnVmaFR3Nmh0a2w1X00zZUg3bkJaRmxzVDBCXzRITkVHaVBwSzgyLWhEbVlZZU5pNEo2c0ZfcUk0X2xoZVRCaWFDRF9veXdTSUh3S0xfODFRZw?oc=5",
-      "fonte": "Assiscity",
-      "publicado_em": "2026-12-22T16:04:52-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
       ]
     }
   ]
