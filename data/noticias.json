@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-23T11:00:06.259013-03:00",
+  "atualizado_em": "2026-12-23T11:08:01.154562-03:00",
   "estatisticas": {
-    "critico": 14,
-    "alto": 16,
+    "critico": 15,
+    "alto": 15,
     "medio": 3,
     "baixo": 21
   },
   "itens": [
+    {
+      "titulo": "Jovem de 20 anos morre após acidente entre moto e caminhão na BR-101 - Portal TN Sul",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVk0yR045eldRXzAxLUxtNWV4UnNXNkE0dWFDRlYtelpwUElucWt1RzRqVkVrY0ZIRVl6cDQwMVFqMDVOMjlrMG9aa3JoUWFzRkRhQXgxS3pXbkJPSk1VNVAyc0hRdVVkTHVFR2l4djI4YWk0SEkwZkFoZFhpSy1wQ1hqeWx2cEpOMlBHWW1XRVBBMTV5MllKTnN3c2xuLU0?oc=5",
+      "fonte": "Portal TN Sul",
+      "publicado_em": "2026-12-23T11:00:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
+      ]
+    },
     {
       "titulo": "Ex-técnico do Goiás sofre acidente na BR-277, no Paraná - O Hoje",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGRUTzNSM0lhTHRRa210cXhfM1VIQnhrSFh3cDNiTHRXQ3VwanZwSWRpZ3NRaXAtM0pCZDMwc0lDQ2dOY3FWMnNYOTQyTzRZdDRDNnFxWS04NjNTSlpfVTNLVzBOUFFyU3QySU1PRVVacmlDMl9GeWJyTUFXY1d4aUE0cm1KeGY0cXhCNQ?oc=5",
@@ -41,9 +52,9 @@
       ]
     },
     {
-      "titulo": "Acidente com Mozart na BR-277: o que se sabe sobre a colisão em Morretes - www.band.com.br",
+      "titulo": "Acidente com Mozart na BR-277: o que se sabe sobre a colisão em Morretes - Band",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORkpUUTVFaVNtUnNmT0FyYmdmWVVxOUhjeWQzc2JIQzdkU042VDR2U1pVdXhMVEEyWjVqenMzX0hhbTA2ZUlfcDlENGNHeDJ3WEJQZVJSbktvRk1taC1XWEhvYzZUNENfNzRLZ1JRV0VFUTNMOGlBeUFxdXBVR0xyb2NJMlZDQWxVU3dDdHdETk5QbjZQaDA4YkJ2akJNS3B3ZWl4MENFNmZvanM?oc=5",
-      "fonte": "www.band.com.br",
+      "fonte": "Band",
       "publicado_em": "2026-12-23T09:50:56-03:00",
       "resumo": "",
       "severidade": "critico",
@@ -214,6 +225,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Acidente entre três caminhões e carro deixa feridos e provoca fila de 15 km na BR-277, no Litoral do Paraná - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQ1p5N3QwaUMzMUlrd1lzb05LcEgwY3FjOGFTdzkyYnZxdzY0dGtqeVdWSmw5WkEwcjRPYWU4TWpBX1NvQm40dzZMOW1sUFJwaWQ0RWZBUUV6NUlSVFk0Y0xLWjFEVzVuYlBfNklQZjlWV2lScURtV2lfdWtwN3JZZlY4T0VCdEowNzlRT0ZFSkhBa1dzMDllSDFKazdKWDhjT3c1UDUtbTJ2SkFRd0ZBVm5hcDJKa29KVGl0dHVKcmZLN1pwZk1vdGN0RWhwQkUxbENza3JqSVR4QjVpV3JGODBtMkZnTGfSAewBQVVfeXFMTjBGcTBFS0VoaVFJdkw3TDZ3M3ZoNHgwRG9wWTZ0NlFUQjc5YU9UdTFwVU5SaHJpSzRYd2FSZTVXLWNZTF9LalBGZHJGZnBXMjdjVXNvNUpQeHNDZjFLZGJwZkJELU5vZ2Q5MFExbmlTSnRMX2dUQU1LRDFwOXBTcWR1M0RjM25rTDMxSWlYcDZfRGRlRU9HeHVxZ2Q5OW4wdXNFVjFYYlZRNEFLaDJucEZSTURsRVo5alRGYXFkcnBNV2o2dy03UFZTSXFjRzFXdXBXejVVd3VuZ2txaW1jWWpEYkhaV2VLUWlWVVo?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado_em": "2026-12-22T20:16:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -449,17 +471,6 @@
       ]
     },
     {
-      "titulo": "BR-376 deve ter aumento no movimento de veículos no fim de ano - G1",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQXzNGRDZqbW1QY3Y4ZVZURjdMM25CVENOX3U4MVkxd3F0bzc3WWMwN0tnQVVVV2M2aDZ1aGgzOE54TC1BUmttZWVHSmMyR1pTSWFyOEw5RjJqM1pBd1JLRHRGTjUyV3U3OVY2REx0Si1QTVF2eDd4NTZ5X1k5M2ZKdHNDQ2dUOWRvYm0xaHlBdTJROW5TRnplUEJPelZVaFVVdmdsVG16ak9qTGlTM0QzeVg2bVV4MV9KVGRzM3BhSVFmY3BkV2VwQkZEQm0xOUl6QVJ5eTF2dkF2amRVY0tYclRVY0pnbFN1MGfSAfgBQVVfeXFMT3o0ZG00OHdnUVdudW9HUlBjb3pETl9hYUltY0ZnTEtpOGxzRXhyVnZNOVh2b2FDekliRjF6clpxY1JKSWhRWjRDWkdzSl91bG9MUk5zLXg1SUtEX0JrVXdMbkEwMXNhN3VRZTJEbWx1eFhlQnBXYm1TcFpwODh5eU9IdGI0SFpaMTFDTFJIQWgxNXJFeklSMW83YjVZSmRYd3ZTVS1EUGlEXzcwekszeU9fVzR1MnpoRVJfM2dwdGE0NVFKOXAxUk9oNGQ0QUpjeDZmT1Zjd2k3U2dDV1JvTE5xdU1fWnFjLVl1Y1UyUHE2ZXg3NVowZHQ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-22T14:25:25-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "VÍDEO: Caminhão sai da pista e colide contra árvores na BR-153, na Serra do Cachimbo - Rádio Rural",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQVpwVzE5TnNSZXV6T3puNFcxTFdoXzNZYjl1aENyNGdHcEhqVFBlUnB1S1VDNW5na2lUSEFWbFJFNS0tM2ZCUldud1FIQUUwWVJIODB4MVM0QnNneHBvMDNSM2w4NThSNVJjQVB2ZnYteTdmdWhwTFN1b2VsbTM4akg5ZnB6OFRIX1oxZDR6bGVlWlVuNjhGbTRoVDRhNnVjeXNxdlNDVERqR3piaERNQkl5bVdVYXZHamRKMDhldThXU0hPVEE?oc=5",
       "fonte": "Rádio Rural",
@@ -508,6 +519,17 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZWNmQjJOUTdkM3ZzOThyOW9DdFlZczR2b2tGWkU1OVE0SjlyZkYySDNkeUFfSl8yenF3aVpzQVc1YmJJalpFc2V3N2RfUEZ4c2ExX19vX2ozRlh3eFhSMmgwN1d1eS05ZVF2enBSUV9seUFwV3NaakxGVEliSEZGS0NJOVhCUTJfbER6anZoN2dEdw?oc=5",
       "fonte": "HojePR",
       "publicado_em": "2026-12-22T13:14:36-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Condenado a mais de 10 anos é preso em posto na BR-277 - BOL",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHEyQURkdk5DRHl1VFVuaHRDLUtCVk9wdEl2NzljcUtMbXFMV2ZQY1JQY3hjQ3VSNE9YX0hNY2laR3NfTjE1c19vNzdHaGZTSWtwQ0UzNkxyMmJMNFpmU1NuWkxocFhlZEVfcVctQmJsc1d5UzVqRkhhNi1kUzBWLW5PejZ1aWtOQkxqWFdwdGxDSFI5emZ4N1pmTE56Mnp6OXNkdFJDZ3I1cUFEMnfSAa4BQVVfeXFMTXRxMkFEZHZOQ0R5dVRVbmh0Qy1LQlZPcHRJdjc5Y3FLTG1xTFdmUGNSUGN4Y0N1UjRPWF9ITWNpWkdzX04xNXNfbzc3R2hmU0lrcENFMzZMcjJiTDRaZlNTblpMaHBYZWRFX3FXLUJibHNXeVM1akZIYTYtZFMwVi1uT3o2dWlrTkJMalhXcHRsQ0hSOXpmeDdaZkxOejJ6ejlzZHRSQ2dyNXFBRDJ3?oc=5",
+      "fonte": "BOL",
+      "publicado_em": "2026-12-22T12:52:04-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -578,28 +600,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Manhã de caos no Rodoanel: acidente com carretas e outras duas ocorrências travam trânsito - O Anhanguera",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSF9DOGlTZnQ3QWUxS19TbGgxSUM1bTM0aEZ1YUl2NlJuczlWRmE5Y3Q3TXlwTzZ4NVozaUJhN0NWcVlFZXhJZ0RGcnBSMmwxaFhrbXg5SmtRNzBJYkxZbUUxNkE2WkNsU0pEb19SanFabFZKX1RLYUVZNzktUmQ4clk5dmtBWUZudGdUaGktYk15YjVLQ25JQ0N1TUVqVmxLekVNeEJqRVk4Z21tMGR0cEt6UDR2bVY4b1BvTFhPME1GLXZuejRGcQ?oc=5",
-      "fonte": "O Anhanguera",
-      "publicado_em": "2026-12-22T11:06:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Criança e mulher são resgatadas após acidente na BR-153 - R7",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNlM1cnlZX2dXdEpiNWdpamd4YzFvLV9IZkFQTmlFUkR2b0RjcWt4T0Q2UEhaOHNPWG9taTItT21ra09kdkptaGxKX1p1dzBtTXNVcTJJd1JNQkNNRFVpUXd4RUs4YzRLVkQ1SC1ZM1JfWVdLd0I3dnBSUk8zem5GT2xPemtqeElTXzhPcmlqaXVlQXBnNUxRN2tQdw?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2026-12-22T11:01:47-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
