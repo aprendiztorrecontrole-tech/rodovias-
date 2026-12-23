@@ -1,12 +1,35 @@
 {
-  "atualizado_em": "2026-12-23T14:38:13.262148-03:00",
+  "atualizado_em": "2026-12-23T14:59:03.365297-03:00",
   "estatisticas": {
     "critico": 15,
-    "alto": 17,
-    "medio": 5,
-    "baixo": 15
+    "alto": 15,
+    "medio": 4,
+    "baixo": 16
   },
   "itens": [
+    {
+      "titulo": "BR-277 recebe 16 km de terceira faixa por sentido no acesso ao litoral do Paraná - garagem 360",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3AzRXZHcXBHWkNtWDlGRDBLd1BZNkxUcjMzMG9SZGY2b2plUHl0TV8tYUhTMWJBUTBsd25oTXBTYnQ4eDZEX3gyOHZjVi1rZ08xclJlNzlHdFItYmt2cHZIZVlEQ1dxZkcyaEhmaUkyVXlVYkppVXl0a1ZxQTVBb0k4cWc3ZURoRnRCUUYwb3JCeVJmenRUNlVudWh6b3NVdjRmYVA1TG9WNjg?oc=5",
+      "fonte": "garagem 360",
+      "publicado_em": "2026-12-23T14:48:45-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "BR-277 e BR-476 têm bloqueios programados suspensos até 3 de janeiro - Massa.com.br",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdEFfbmV3ZlhXNF9kWUhiNDYtZC1CSFFsMkMwaDNuQ2dxYWpRcUZvRExmdm1yN1BkY3g4YUFQQl9TVnVkeUpSTkRTWXFZTGZqeEtldkozUUlyOV9EWGg5c2lkZ1BaUkJtbjVMZHJEVE9zYUlZQ05ZODItbFhSQkNCSg?oc=5",
+      "fonte": "Massa.com.br",
+      "publicado_em": "2026-12-23T14:39:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277",
+        "BR-476"
+      ]
+    },
     {
       "titulo": "BR-277 registra movimento moderado em direção ao Litoral nesta quarta-feira; veja fluxo - Banda B",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYUl0UGdWdGt5UjIzVFR0UTZFNnRLdjNXMnpEZVktS0JyakVlT3Q2XzBwUGdSTFVaMGxSdGZfaUZZcFNQbGNPNk5mR3dlSjFubkRzLXdFSGk5VGNPbjJ1cWpEZGlFMkVwM3JxX1JQWHNnMVlOemJCUXhRaFN3NmpTbzVfWmQyZWo0N296RnIxa20yTk5wNWRmWWptaEdvNFZiQXdjZ1RlUzhzdl9weXdBMGwyZy05TmUxdFFZaXdJVGZiaG9iV0s1etIBzgFBVV95cUxPczEza1NBSVMtNWdvWHRIcHo3aDNFbWE3OXNlZzFKSjFlQTZUTDE5TEJYZTBzNmUtX0NYMk52bFNTaDRFTHVPQkwxTDNIZWQxLWhXdFVXeUt4aVk3Wmh0Z0tvX0lZbUVWV1hFcXJhZWtlVFdlSDBXOUhZel9DME9aa0VEU3lubHgzWWFuSF92aDZoR053X1pkaVNlVDFTMG1UdHp0b21JemE0ZU05MDdzYzZVYjJlVTRWQy0za3RKWV9wc29QUVgzcHFPaWRaUQ?oc=5",
@@ -218,21 +241,21 @@
       ]
     },
     {
+      "titulo": "Incêndio em caminhão interdita BR-381 e gera congestionamento na saída para o feriado - Vale 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa2xDLTBXS2U1VWQtejZHaERKMnhXamtJd3VoNTVFRG1BX1d2N094N0M5bDhLSFlMR0Y5dGRXUEVJUDRuVXFEcW8taVZwOE9fcEswUmNjd2dZdlhwVEgzWGFVTDBwNWtNSUFDRUZudENXVm5GTlRUWEFyUlB3anBGN3BMZ0tfb3hyUm45b0dBNjY3dG00QXVTY3lMTDMwWEdnUkc5NnBmNUkyUk1URTZQUGMyc1NaWkdlM29hbW16ckJmamc?oc=5",
+      "fonte": "Vale 24 Horas",
+      "publicado_em": "2026-12-23T09:24:11-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Acidente entre carro, caminhão e moto deixa uma pessoa morta na Dutra - Diário de Suzano",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZlBHbHVqZUJXNVNLQnY2bUtIeTU3NWYxV1h0UV9hSnpCdEN0ejhKcUxKZC1ONDM0ZGtvdTluTXcyYXVrNjhRZi1UZ2NnNWVWY3M1TDZlQng0bTU1eU9NOTBIRkd3TXBsV0JyWEowb0sxWW8waFlBM3RudjVzdEVTa2x3cXJKbHJFYk9nS0VXN3BudHRuMkJYdzdya0stblFrek42cWtRbEY3M3prdTJzQzduMTFOZmlEMVg5RG8yWElxQWVt?oc=5",
       "fonte": "Diário de Suzano",
       "publicado_em": "2026-12-23T09:12:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Colisão traseira entre quatro veículos provoca congestionamento na Via Dutra em Taubaté - AgoraVale",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaHZzcklsMkF0QW12VGZvcVJ3UWFRZDhmcXp3TXpEV0RpREpCNlJnZF9RSkZFOVp2dHJQVGtBcHZpbEdXeU5BYXJuWHBITnZULW5HT3dQWElHN0FEd1dBWXFvYmhjb3ZSNTJETTFnamxOU2tEQ3hPRmk3aEtmNXpNdGJJRTk5MnR5cE5JdVlxRk82cERleG1jQ0Z0R0drTVBfbDdBdU0zMEhZUFpHNDhnSkJBUnFjcTh2dzRXc25kblNJQURvN0VpZlR3?oc=5",
-      "fonte": "AgoraVale",
-      "publicado_em": "2026-12-23T08:51:15-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -317,17 +340,6 @@
       ]
     },
     {
-      "titulo": "BR-277 deve receber 730 mil veículos entre Curitiba e o Litoral neste fim de ano - Associação das Emissoras de Radiodifusão do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVm1DMHVERUljTW9GTWwtOW4tRGkzQy1aNHloalBIUnJjM1VicUZaQnRZMEd4OTFYV1IwNTFGYnlWa2ZXVkZHWkFKdERVTFVSdUtaeng5cEd3czNXMl9GdWUyYWtaY09UMTBfSzJxY20zWlREbU5LNG5hSFRqbzBocFVNblBnTExEenFBZmRySkxfa1BjZUsyMnlvMkxfbW41NE1kclE5U0hHSDVUd3g4?oc=5",
-      "fonte": "Associação das Emissoras de Radiodifusão do Paraná",
-      "publicado_em": "2026-12-23T00:51:51-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Mozart, técnico do Mirassol, sofre acidente na BR-277 - folhadepatrocinio.com",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsUFBNeEFjMUw4QW9Ea1VZM2ZjdllYbEYxSzhRWFNlVTdZem1tZ2d3MnVHdncxMlhDX2ZNTzZ4b3gyVWNNcW53SEkyZHJrUFZxNm44bWJ2RUNhX2NtU2RFeEJRN2xQNEdKNGh1a2VYcmhENTA1UGgw?oc=5",
       "fonte": "folhadepatrocinio.com",
@@ -347,28 +359,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente trava BR-153 em S. Antônio (vídeo) - NPDiário",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeVlPaFE0dnd3Q1p6TUhiVGNRQ1BXbnN4cEF1S240Qm5nWjJiV2RIR09aN3NTdkdFRkhOazZqeDlJeTdDVVBxVUoxQV9lV015M2R5OVl6MzdaRkZUM0M0MTNKenZxZHRsX05mb2h0dFFKTi1wWTloN3ROanQ4SF9sNnRFdWw?oc=5",
-      "fonte": "NPDiário",
-      "publicado_em": "2026-12-22T20:20:19-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Acidente entre três caminhões e carro deixa feridos e provoca fila de 15 km na BR-277, no Litoral do Paraná - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQ1p5N3QwaUMzMUlrd1lzb05LcEgwY3FjOGFTdzkyYnZxdzY0dGtqeVdWSmw5WkEwcjRPYWU4TWpBX1NvQm40dzZMOW1sUFJwaWQ0RWZBUUV6NUlSVFk0Y0xLWjFEVzVuYlBfNklQZjlWV2lScURtV2lfdWtwN3JZZlY4T0VCdEowNzlRT0ZFSkhBa1dzMDllSDFKazdKWDhjT3c1UDUtbTJ2SkFRd0ZBVm5hcDJKa29KVGl0dHVKcmZLN1pwZk1vdGN0RWhwQkUxbENza3JqSVR4QjVpV3JGODBtMkZnTGfSAewBQVVfeXFMTjBGcTBFS0VoaVFJdkw3TDZ3M3ZoNHgwRG9wWTZ0NlFUQjc5YU9UdTFwVU5SaHJpSzRYd2FSZTVXLWNZTF9LalBGZHJGZnBXMjdjVXNvNUpQeHNDZjFLZGJwZkJELU5vZ2Q5MFExbmlTSnRMX2dUQU1LRDFwOXBTcWR1M0RjM25rTDMxSWlYcDZfRGRlRU9HeHVxZ2Q5OW4wdXNFVjFYYlZRNEFLaDJucEZSTURsRVo5alRGYXFkcnBNV2o2dy03UFZTSXFjRzFXdXBXejVVd3VuZ2txaW1jWWpEYkhaV2VLUWlWVVo?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-22T20:16:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -538,6 +528,17 @@
       ]
     },
     {
+      "titulo": "BR-116: Dnit adia prazo para conclusão de passagens inferiores em construção em Novo Hamburgo - abc+",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb0VwTnBjeEVscUgyMUI0eExfUWJ5dHNiRm5oZnZUZTJ2OHNrR3ZXcnI3dFZwS3pjWVFNNkVZblk5d1VZY19qTUplSHJPdnlKSEJBVmZ1dGN3REgya3dkeEhJbUxnZW1mRk5QT05lbmJNVzljMklGZnN1UEdBMkFLSExieFVZVjJjME02Y2Q3S0haWFFLOS1FbzZ3QUZIS3pYQ09UQVpJc01fLWMwRDVZMmoxQTRtc195MEt5TVVqTVJwZw?oc=5",
+      "fonte": "abc+",
+      "publicado_em": "2026-12-22T15:39:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Homem é encontrado morto próximo ao distrito de União Bandeirantes - Portal Guajará",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX25DZlRyQVZmMjlmOWVHT3lsSFVuN0Vna0xXMjFKMzhDdkhDNy1jVVVWaU44LWRJcnpUR29IT3hzMTA1RlRhR2xoUFRpVXVSVWtHRDdZaHRac3VIb1U2WkxiM2JEOG54VUtIWS1Ia25HZXE0b1R5NmdxT1VSdlp3M2NRV05wTjlJRGY1TlZMdl9HTlJaZVpseDhEcXRRZlRyN2xmbTRJSjBWZw?oc=5",
       "fonte": "Portal Guajará",
@@ -557,28 +558,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Obras na BR-381 alteram trânsito em Betim e outros trechos até 30 de dezembro - Impactto News",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkNmU09GNUJmTkdXdGcwU3g3dWk2SmtqVENzZFFxRk9QcFVPZzM5YVF0alk3dWUzNzFiTFZWeFM2STA3UjB5MWdvNEpUZHlXdkFCYy1DOTBPVUdSQ3lKNW10QUhaOUR0djZ2MTA0UzJValdOTG92WmhFWGNfZkJlZ1hEdnN0S3MyQmhMcGRwMHduQ3NTNXdQalY5UFZ3U0RNZ3VoR1J1NlZnZVR0dEhEYnoyeXVfYU9RcGlWb1JR?oc=5",
-      "fonte": "Impactto News",
-      "publicado_em": "2026-12-22T14:54:51-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Mulher morre e três pessoas ficam feridas em acidente na BR-369, em Cornélio Procópio - Rádio Paiquerê FM 98.9",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXdxaWRpam5QRWVEN2FtSFRIMldyTHpOV0NENy0tUGNvQWk1TjhfcHdId1EtSndzTFB2a3dIeXhEWXZlOTJ4M2x2VWNLWl9YdVVmeEpuRkZZMU1aclIzc1JfbGg0XzUxRF9qZVpVam1ZbXdvOGphdjZuWWpMZW5YZjEtemljWS1yZ0IzQ212QWtJX3pqenJDN0IwbmVpMktBb2NwYXFNU1ZqcG9WbEVMbw?oc=5",
-      "fonte": "Rádio Paiquerê FM 98.9",
-      "publicado_em": "2026-12-22T14:52:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
       ]
     }
   ]
