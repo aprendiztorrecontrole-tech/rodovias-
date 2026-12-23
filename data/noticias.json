@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-23T18:33:54.371550-03:00",
+  "atualizado_em": "2026-12-23T18:40:38.519558-03:00",
   "estatisticas": {
     "critico": 11,
-    "alto": 20,
+    "alto": 19,
     "medio": 3,
-    "baixo": 14
+    "baixo": 15
   },
   "itens": [
     {
@@ -152,6 +152,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "ANTT autoriza dois pontos de pesagem dinâmica na BR-376 - Jornal Ponta Grossa",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZVBLR1ZINzFOVE4tSjV0NnRuOVd1c1RONHA3Slltc2dvbnYtVnNvQWo5cDY2d0dqRExBZzB3N1FJZy1hS3Q1RzJQQXRBMF9id21aX1laY3ItY3RpcVJSaVpoZms0WTlwRTBrN1VRZ0xyQ3RBNmtvazFTVUE1a3ZuTUZfT1JxbmtNU2NsY3htYkpsODVJeFpNZXM4WGt4WVFCbGM1ZXRrWDlEWUE?oc=5",
+      "fonte": "Jornal Ponta Grossa",
+      "publicado_em": "2026-12-23T12:38:46-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -483,17 +494,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Ex-técnico do Coritiba, Mozart se envolve em acidente com caminhões na BR-277 - Band News FM Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmlIbXlBdE85d1l3VGZobzlkZnpPcFFXbXAza2E5cExXaHA0UjhySklCc013bWlqbURtaFR4b3ZUM19PdnU0TW5VcmZtN1BPck5ueFA5V0Rqd3MwcWdaQWFxaGthLUIwX0Q0NkMtcXVmR1BMblk0dmdzZUNGMVdVcklzTUlZU1pkSl9BYVZMSkw?oc=5",
-      "fonte": "Band News FM Curitiba",
-      "publicado_em": "2026-12-22T20:05:07-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
