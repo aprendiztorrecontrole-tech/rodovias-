@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T03:18:34.922393-03:00",
+  "atualizado_em": "2026-12-23T03:23:59.030939-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -326,24 +326,6 @@
       "alerta": null
     },
     {
-      "cidade": "Guararema",
-      "uf": "SP",
-      "temp": 20.6,
-      "sensacao": 24.7,
-      "umidade": 100,
-      "chuva_mm": 0.0,
-      "vento_kmh": 0.4,
-      "codigo": 45,
-      "condicao": "Nevoeiro",
-      "icone": "🌫️",
-      "max": 32.5,
-      "min": 20.1,
-      "prob_chuva": 69,
-      "chuva_prevista_mm": 0.5,
-      "vento_max": 11.1,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
-    },
-    {
       "cidade": "Candiota",
       "uf": "RS",
       "temp": 23.7,
@@ -377,6 +359,24 @@
       "prob_chuva": 36,
       "chuva_prevista_mm": 5.0,
       "vento_max": 15.1,
+      "alerta": null
+    },
+    {
+      "cidade": "Itajaí",
+      "uf": "SC",
+      "temp": 24.4,
+      "sensacao": 30.3,
+      "umidade": 100,
+      "chuva_mm": 0.0,
+      "vento_kmh": 3.2,
+      "codigo": 45,
+      "condicao": "Nevoeiro",
+      "icone": "🌫️",
+      "max": 35.5,
+      "min": 24.1,
+      "prob_chuva": 12,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 15.0,
       "alerta": null
     },
     {
