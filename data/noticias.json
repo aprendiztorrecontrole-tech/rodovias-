@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-23T11:58:50.978926-03:00",
+  "atualizado_em": "2026-12-23T12:20:19.167097-03:00",
   "estatisticas": {
-    "critico": 13,
-    "alto": 17,
+    "critico": 14,
+    "alto": 16,
     "medio": 4,
-    "baixo": 17
+    "baixo": 18
   },
   "itens": [
+    {
+      "titulo": "Técnico Mozart sofre acidente na BR-277 a caminho de Morretes para o fim de ano - 180graus",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbU1uVXVfMV9jR3ZvaTBpNWlpU2F5WS1iNmFrUzhMSUhEZDR5SktyeFFIRkJKbW9qVjgzeHhPSWRIQlg1Z0ZvSHpqOFVyUkhzcmlydGV0ZWhvQmNfT1k4d3FoUlRaeGlIdWd1X1k5N2ZGeXZMWkxWaWZGNzViU0pKOWNBWGl6ZGlPSy1hR2ZDeTdDMkkxZVRLS0pDWVJRbDFJMTVVcWJyVnVreVl4RThR?oc=5",
+      "fonte": "180graus",
+      "publicado_em": "2026-12-23T11:55:24-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Atenção na estrada: BR-277 e BR-476 terão restrição de bloqueios a partir desta quarta-feira - Banda B",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JalM5WVhXZ01fZWQ2dHZ0RXg5OXdkbU8tZWRmTEJfS0FNdno0VGtFMjhIVHRLZzdTbWhuR2tWcGlHWXZGMmlaQ28wVmtldkVUUjJ2MXBnS1NiaW5pNzNRWDVDNGY3OHNTTUdRX01rc1pnSHdWUnZfLdIBfkFVX3lxTE15N2lyRTVoVHBfZFVEZDJGYmZiTjU1SU8xRnRNWVJPNVpuWlNmejFwUFFJeFFYN0ltanVOS3RKNTJUcHNNaUJoeF9xRkNWdlIxWk1JX3VHX01zajBfWmZGYm5FOE55WDFhNXo2TU5HVXVIR2h3aWxzTGxVUXZJdw?oc=5",
@@ -105,6 +116,28 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Caminhão tomba na BR-116 em Camaquã - Rádio Acústica FM",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONnRhb0ZGdVIyQ19sUkwtQ3dMamtTUE40ajFVQ1B0eWVWanJHbUxPZzk1a1lCOERodmFvbDZub3UtaDRxczIyU2Ntc1RoVmhhT1cxUXJ1RTFTczNYM3h1cVlOSWhxaS1YdlBJNlRteXdDLXhlczNUcXpLSFlSeDQ4MV9iczFFVXZrMGJOTHY3UDdJdw?oc=5",
+      "fonte": "Rádio Acústica FM",
+      "publicado_em": "2026-12-23T09:30:57-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro, caminhão e moto deixa uma pessoa morta na Dutra - Diário de Suzano",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZlBHbHVqZUJXNVNLQnY2bUtIeTU3NWYxV1h0UV9hSnpCdEN0ejhKcUxKZC1ONDM0ZGtvdTluTXcyYXVrNjhRZi1UZ2NnNWVWY3M1TDZlQng0bTU1eU9NOTBIRkd3TXBsV0JyWEowb0sxWW8waFlBM3RudjVzdEVTa2x3cXJKbHJFYk9nS0VXN3BudHRuMkJYdzdya0stblFrek42cWtRbEY3M3prdTJzQzduMTFOZmlEMVg5RG8yWElxQWVt?oc=5",
+      "fonte": "Diário de Suzano",
+      "publicado_em": "2026-12-23T09:12:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -218,17 +251,6 @@
       ]
     },
     {
-      "titulo": "Técnico Mozart, do Mirassol, sofre acidente de trânsito na BR-277, no Paraná - Portal Leo Dias",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWF9sQ25WM1RsamY3WjRBMlJ0aHBaY0VGVkZ4OXhFdGNldm5CcVJSa2V0SExxWGJDaVFadWdHOG5ZVjJFdF94RGFJcDNBU3RlYmVLUllfRXpzdjBHcjdtRFQ5NEREYzJRTXNPc1hXeElnMUlwUm1QeGN2VUdOODdHWHpIeTNhdkNZQk9qWDN3VmY3NlhUSzJUdVNHOW5QLWMzUHJNcjdzejJ5VnBa0gGyAUFVX3lxTE9scmZ3MDgzd2ZxdUZPaXhnSm5rRVpzY1hNY2dGSjdJZjRialFPMS0xQ1U3VGNLUTFWOVRvNGluWGVMN1p1dEVmZmMzOHItMmhFNkNVSUxFSC1WSUd4WHNOQ09EOTl6ZkhJZEtteUZSdGpXa0hGN1kzUmZxMFp4VGJIVzFwVDFiVlc5LWJQM1lnWlUzM1d4al9NSTlzV1EySTJ4dzRBTmZqZ2Jkd1lXakxxZ2c?oc=5",
-      "fonte": "Portal Leo Dias",
-      "publicado_em": "2026-12-23T00:27:43-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Mozart, técnico do Mirassol, sofre acidente na BR-277 - folhadepatrocinio.com",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsUFBNeEFjMUw4QW9Ea1VZM2ZjdllYbEYxSzhRWFNlVTdZem1tZ2d3MnVHdncxMlhDX2ZNTzZ4b3gyVWNNcW53SEkyZHJrUFZxNm44bWJ2RUNhX2NtU2RFeEJRN2xQNEdKNGh1a2VYcmhENTA1UGgw?oc=5",
       "fonte": "folhadepatrocinio.com",
@@ -248,17 +270,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente trava BR-153 em S. Antônio (vídeo) - NPDiário",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeVlPaFE0dnd3Q1p6TUhiVGNRQ1BXbnN4cEF1S240Qm5nWjJiV2RIR09aN3NTdkdFRkhOazZqeDlJeTdDVVBxVUoxQV9lV015M2R5OVl6MzdaRkZUM0M0MTNKenZxZHRsX05mb2h0dFFKTi1wWTloN3ROanQ4SF9sNnRFdWw?oc=5",
-      "fonte": "NPDiário",
-      "publicado_em": "2026-12-22T20:20:19-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -314,17 +325,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Confira os destaques do Jornal Anhanguera 2ª Edição desta terça-feira(22) - G1",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObUctSUVBenBzOWpCV3RyS0hKUkdHZzRnSXoxRzcwSlN1bTNkUzVsZE9xRmVVNFItX192QllkUWNZX2pZc1l5LXZoVzliRXhNd1FaTGtDOHlNa2VkUzgyXzJ2YWFLU2lZM2c1ZDZnWk9EZVpOakFJUmw5MXc2VVktTEloelkwYnozZzJ3MGhrTXJmOFlZY0ZCMy1fZTJnWFYzRU1HMThEU0t3QjFKWWVRdVQtdE9WMXViQUdZZmJFbl9CY2NCczh4OTdWNUVVbUFudTA3X1Q5S1LSAecBQVVfeXFMT1lOVF9WdzdhWkY3aDlmdEp2YXZlLVdjLUVVZ2ZKTV95bmJyUVNCRUdBQW8tcmJDajVPYS03ajVTc2VZcnFxRUU1RGN5WXFyb0ctVVlHMGt5M1R3NWZrQ0dqMGw0RmVRLTJDa2NmRjJDQzNzdnJPN0tfN2FTREpCaEVQdEYwTzVkbFpwT3laajViQ19VTWwwaW04SVJNQjVYS3FvNmxtN0plTW9Ebm1zNnk3dlZUa2FYMWdyMDNfeGxSRW5mbHRNY285YURHaEdfOWF4cXhibHdKWHdMZ2l2V2JSRzVncDA0?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-22T19:19:12-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
       ]
     },
     {
@@ -505,6 +505,17 @@
       ]
     },
     {
+      "titulo": "BR-376 deve ter aumento no movimento de veículos no fim de ano - G1",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQXzNGRDZqbW1QY3Y4ZVZURjdMM25CVENOX3U4MVkxd3F0bzc3WWMwN0tnQVVVV2M2aDZ1aGgzOE54TC1BUmttZWVHSmMyR1pTSWFyOEw5RjJqM1pBd1JLRHRGTjUyV3U3OVY2REx0Si1QTVF2eDd4NTZ5X1k5M2ZKdHNDQ2dUOWRvYm0xaHlBdTJROW5TRnplUEJPelZVaFVVdmdsVG16ak9qTGlTM0QzeVg2bVV4MV9KVGRzM3BhSVFmY3BkV2VwQkZEQm0xOUl6QVJ5eTF2dkF2amRVY0tYclRVY0pnbFN1MGfSAfgBQVVfeXFMT3o0ZG00OHdnUVdudW9HUlBjb3pETl9hYUltY0ZnTEtpOGxzRXhyVnZNOVh2b2FDekliRjF6clpxY1JKSWhRWjRDWkdzSl91bG9MUk5zLXg1SUtEX0JrVXdMbkEwMXNhN3VRZTJEbWx1eFhlQnBXYm1TcFpwODh5eU9IdGI0SFpaMTFDTFJIQWgxNXJFeklSMW83YjVZSmRYd3ZTVS1EUGlEXzcwekszeU9fVzR1MnpoRVJfM2dwdGE0NVFKOXAxUk9oNGQ0QUpjeDZmT1Zjd2k3U2dDV1JvTE5xdU1fWnFjLVl1Y1UyUHE2ZXg3NVowZHQ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-22T14:25:25-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "VÍDEO: Caminhão sai da pista e colide contra árvores na BR-153, na Serra do Cachimbo - Rádio Rural",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQVpwVzE5TnNSZXV6T3puNFcxTFdoXzNZYjl1aENyNGdHcEhqVFBlUnB1S1VDNW5na2lUSEFWbFJFNS0tM2ZCUldud1FIQUUwWVJIODB4MVM0QnNneHBvMDNSM2w4NThSNVJjQVB2ZnYteTdmdWhwTFN1b2VsbTM4akg5ZnB6OFRIX1oxZDR6bGVlWlVuNjhGbTRoVDRhNnVjeXNxdlNDVERqR3piaERNQkl5bVdVYXZHamRKMDhldThXU0hPVEE?oc=5",
       "fonte": "Rádio Rural",
@@ -560,14 +571,14 @@
       ]
     },
     {
-      "titulo": "Batida entre carro e moto deixa dois feridos na Anhanguera, em Sumaré - Band",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEstZWp4YjlGY1Ixa1N3N3JQWVpocHB2Z256ZU5XclhUWGZqNzBMUTJyN0E3ekpkcFhyQTJweTNtOWJyX0tkUElsVWVzZ1RzSjRvbFdJV2JQaVdLa2s4YWp5d181M0JyNGpfLTNMX2dGUzFVTm4zcVNKdXFwd1E1WjJpQ1BJTE1zbVFudENVVVJnY1BXSVdUTl9KOVlyRUc2eGdFT0syYw?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-22T12:15:19-03:00",
+      "titulo": "Condenado a mais de 10 anos é preso em posto na BR-277 - BOL",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHEyQURkdk5DRHl1VFVuaHRDLUtCVk9wdEl2NzljcUtMbXFMV2ZQY1JQY3hjQ3VSNE9YX0hNY2laR3NfTjE1c19vNzdHaGZTSWtwQ0UzNkxyMmJMNFpmU1NuWkxocFhlZEVfcVctQmJsc1d5UzVqRkhhNi1kUzBWLW5PejZ1aWtOQkxqWFdwdGxDSFI5emZ4N1pmTE56Mnp6OXNkdFJDZ3I1cUFEMnfSAa4BQVVfeXFMTXRxMkFEZHZOQ0R5dVRVbmh0Qy1LQlZPcHRJdjc5Y3FLTG1xTFdmUGNSUGN4Y0N1UjRPWF9ITWNpWkdzX04xNXNfbzc3R2hmU0lrcENFMzZMcjJiTDRaZlNTblpMaHBYZWRFX3FXLUJibHNXeVM1akZIYTYtZFMwVi1uT3o2dWlrTkJMalhXcHRsQ0hSOXpmeDdaZkxOejJ6ejlzZHRSQ2dyNXFBRDJ3?oc=5",
+      "fonte": "BOL",
+      "publicado_em": "2026-12-22T12:52:04-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
-        "SP-330"
+        "BR-277"
       ]
     }
   ]
