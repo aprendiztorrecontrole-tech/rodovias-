@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T11:56:23.762783-03:00",
+  "atualizado_em": "2026-12-23T11:58:57.181371-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -396,6 +396,24 @@
       "chuva_prevista_mm": 0.0,
       "vento_max": 14.0,
       "alerta": "Calor extremo — verifique pneus, freios e temperatura do motor"
+    },
+    {
+      "cidade": "Betim",
+      "uf": "MG",
+      "temp": 31.4,
+      "sensacao": 36.4,
+      "umidade": 40,
+      "chuva_mm": 0.0,
+      "vento_kmh": 2.0,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 32.3,
+      "min": 22.0,
+      "prob_chuva": 6,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 12.8,
+      "alerta": null
     }
   ]
 }
