@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-24T12:12:55.853721-03:00",
+  "atualizado_em": "2026-12-24T12:22:54.873582-03:00",
   "estatisticas": {
     "critico": 6,
     "alto": 6,
-    "medio": 1,
-    "baixo": 16
+    "medio": 2,
+    "baixo": 15
   },
   "itens": [
     {
@@ -60,6 +60,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Obras na BR-153 preservam grafismos históricos da Pedra Criminosa em Jacarezinho - PortalJNN",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRFZIMVpNWkpmNzM5cGpLRnNXWVhFTDREZTYyNEZqNmc0TWR2THJqWWZ3T3ExVUNLMmNWa05KU3RUTGJ6MVBxZEZtZER5T3A4NWJFTjFuYTFqUEpjWEJtTHZROTNsaVMzZzEyZjlPVlJ3SWsyU1VoREl2X29wWFRaX3gyeFZZcTVoTXRBQ1VuS0U5RmhGSXllaVFFMUF0X3dDTVBsNTBCdDJtU3RXd09pa3FxQzNWZw?oc=5",
+      "fonte": "PortalJNN",
+      "publicado_em": "2026-12-24T10:30:48-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -317,17 +328,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Batida traseira entre Cruze e Jetta é registrada na BR-277 em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMzRfckY1TVU0dG1nZzl4RjhZMHVjMFFybHdnZE5abFNUN0Z0V2YwU3BNZ29OOVcteEtrdC1DX0Y0c09ndHF5UjczNXQyUmswd0xaRzZqNjJ3V1NZMkFjVzB1bFdEd2x4N2ZFWXl3b2Z0RkdlelhOczdmNEM5d3NxdjhDdGdlQzJtU1VVRmZIZXpBTm5aZTROYnE4RGc1d2hYNnpEczhZOC0?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-23T12:20:30-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
