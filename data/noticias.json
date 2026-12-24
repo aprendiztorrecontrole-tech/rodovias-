@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-24T19:59:16.069705-03:00",
+  "atualizado_em": "2026-12-24T20:16:43.854440-03:00",
   "estatisticas": {
-    "critico": 14,
-    "alto": 18,
-    "medio": 5,
-    "baixo": 11
+    "critico": 17,
+    "alto": 17,
+    "medio": 4,
+    "baixo": 13
   },
   "itens": [
     {
@@ -96,6 +96,17 @@
       ]
     },
     {
+      "titulo": "Motociclista morre em acidente com carro na BR-476, em Araucária - Catve",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVJKV0V2WVpMWHpvQVA0ajNUdzBoT2tOdkJsanc4OGE3NXdrb3dqdjhDaDBteTVVam1zWkpOcGlKZDFTd0kyWXdtVTVRc2ZnY3JXY3BHMTFMM2NhdzlsQnlwNWhXSjBtbGZvUnNTNlZkYjVyR0lmSkpFcUFGRHZxNGRZdTBaYmUxbEs2UzN6cldBRjUzSFdhTFpyTEhYUWs?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-24T17:03:16-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-476"
+      ]
+    },
+    {
       "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277, em Matelândia - RRMAIS",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSk9MN1UxQm8xdGtBQU5SaWFrTGxEdXdiMXRiTFp0Q0F6YVBUR3BGUTRzalJOMXlsWXZWR2JTZzVaMG9abjg0YlBzdDFTZkhCdXJfLVpDLWVOQXdqNXpheEx6c0t1RUsyRENNQlFIc0hCVXFSbWJ1dVdjdlU2UG44VWQtd1c2cmZkaGFiakpSczJQaTNMTFlTZmRoNE0zeVpDSnNMRzBKLTQyZUVEMWttRFdBYTJJUC1C?oc=5",
       "fonte": "RRMAIS",
@@ -104,6 +115,28 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Família sofre acidente e veículo cai em ribanceira na BR-277 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRVVtRHphT3dDWnNXMy1Hek12U2VrNkY1NTRnWERuV0JTUGVDcllvMkVVOHpmT3hsSElLWGxLa19xeVRwcnFuV1RBaUtqSGNDdl9YaTZTLWtIT0NmNTFBSnE0UGs2ZWxBVGRQNV95UTJmc0N2V3R1RjY1Q1NKcmthVGw1c3FOdnQxZGJEdEd3OGwxY1l0c0t2YkF5WEYzcGNhalE?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-24T16:59:06-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-153 deixa motociclista morto em Paraíso do Tocantins - G1",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYkhXaTREd2l6RVNsdXpreFVScmdOOXFvUlBteFRfLU1ZY1VIay1SUjVNWDVnTUkydUhXNEk4RjJGN0ctWVJ0UW8zeVlEWmlPMVVtY1E3aERMTG4zRHBvT3pBUHdVNlRXdmJVZTkxd2daeGNZVXFPVFUwRGttRDJqRHVnWGRzekZwV2cxUERrc0dsNnJ2dEtSZ25weDgtQmphcmJ0Y2hkMzN3X0t4dGdsRWNPYXdna1QxUVdQXzcwUlJqWGJWMlROaFF4ekgwNDF1YVlGZGtkdXZHVVFn0gHrAUFVX3lxTE5jc1pEdGpDdUlVUU9MNjlHb2Z3U2lLY3BDUjJxcnZrX1FsZE9paTdhS0tHOUZsdkZZRUxzX2xnUk8ybXZ6Rm0tM2M1c1p0bVBGNkkxaXVOSmxLWXFYX1BRRDFvcjBoUG1QUEx2T0ZYbXZsZWx2NTZKNWlSVlMyVTVGWVhWRzdiNDZCVEVyR2stNm9IcWJOQTdZYnlPVTY5SnZKU2prVjctNEFRMXZJN3NfRlluMUlJTzFSQ1FKaFNtRkNDUkJsUlN3QUx6X1R3MmVlQkJkZFlmMTZERFA0dTg5a181dFRGdnlDOUU?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-24T16:54:32-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -148,17 +181,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Obras na BR-153 no Tocantins só vão até as 16h na véspera de Natal - Surgiu",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MQkVzX3hIRzV1RFdNcHhWOE1IaE16Q0dmaWs4OVRkR3pfaTQ2NFdtZFBCMHNiX1VURkRWeXRaeF9FemhDNXJvZmYyOVpGMkdKR2UybV9zWjlzNmdYMGFrY0h2UVhtOXVtMjB1dlo4SThiRG1SV0g2VjNB?oc=5",
-      "fonte": "Surgiu",
-      "publicado_em": "2026-12-24T16:41:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -217,6 +239,17 @@
       ]
     },
     {
+      "titulo": "Colisão frontal mata uma pessoa e interdita BR-277 no Paraná nesta véspera de Natal - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPczhLUXRLTmI3cDhHTVEzUUZQYmI2WE9jZEFzUVhwdXU1bGtVWjFtc0FDNC1oYXdhMzk4a1NoVjQ0U1h4WFJPMHA2MVdndTBDSksxd2VhTDQ4NExjakJ5Z1JKbHhNbUQ2OWFQdkVScWdJR3EwZlBRTTJhZjAyX2xmVUh2RWRpMGZLeUhEbXZlWHQxQ29MOXk2MWtuMXV3Q3JLS1Fuc3h3dllNV0FEYnlwMGVmUnhzcDhzQW0wRXdXM2pzWWlMNVlnR01iSmZpZHVx0gHbAUFVX3lxTE1STTg0eXVZTnphcUJWTm40MUhzR2plQlRWWjJaRDRoUTRuS3JyM0kyWm5aaURmb1lhWFpRUDRqMERsc0VPWmk5Q292bWMyYTRya3lSWlhYVmxEY1RzejNLNkF4d0FyOGtfZWpyejFYdm9qUVI2a2tScGlVemdybVAtVHVUbDZfQlQ0Y1RnaHBZaS1TOW9mWXcyc1lFZHdCU2RXSHRVemt4UXJIYlFHeFM1VGVwVFp4bXRONVZoZFlPVWNHeVF6alVwd0VtYmtrWS13aTZKaWY5dzRmdw?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-24T15:09:21-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Homens que morreram em acidente na BR-116 envolvendo empresário que 'voou' sobre duna no Ceará são irmãos - G1",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU2JTUkNHV0RwQUFfdGV1UVc2cjlKR1hGUWhXWWFfWDladUVSWHQxZkpjQWJaN0gtU1JrX1F2RGJhQVR5Yy0xQkczVGw0SzBXc1NteHR3QldyUGNyQ1dyZ2ZDNkFsNndfaDZsTG15Zk12VktqcTFwRFU4UVNTRzVmeU96SDkyOXExQmRzOThraXdjMmtuUWlsYUEycU41OENPLXY0QkRCX2lhVDRXMVlHRFB4cU1LTV8wYWRla0FENUU5amhpZFVuMNIB1wFBVV95cUxQei0wOW04T0htYXFndUFrb1hETUtBZmdhR1BkUGJZS2tDOGJWYkMzSjJrMmZoNUdxWXBSNGFNZnlKQXQwYnpGR0tYLWw5cERpNEp0MGdZYkhtNmFvQ1p3WDZzbTJFSVBxZ2p3T1BQN1hvVEowMW5ZMnJnT1VOdFIxUXdjTDVUQXk5LW5UNXdOWUZvZkNkYnNfN1lWOUNZcGdzbXlQdldfZkdZUk01ek1ENXBfeGdhYkdWcVNJajYtMHhpdkFfZ0dGajl1MHJpb2pfOVdQU01Ebw?oc=5",
       "fonte": "G1",
@@ -250,17 +283,6 @@
       ]
     },
     {
-      "titulo": "Grave acidente entre carros interdita BR-277 em Matelândia nesta Véspera de Natal - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcjV5RkgwakZBd2xvTkxmdFozdnJDM3hVOUJZMmhPbGkyREE4SXBtRGt6dDk5N3RaUmNET1poX3NBeE1OQzQyUjc1aGZVb3otcGV1TnlZaXp4Vk5aM0hvaXlNNUs3MzVSSEdUcG1URWl6bHRvYmJCWjREUUt4Y0FIVkstSmx0ZGkxOFR4dHFBMktfT0wyc2xxeF9BT2I2eWVkTDAtb202TzZwSW5mM3lXaXNpUHlweWlLYmQzX1Fhd0xEQQ?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-24T14:46:46-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "BR-277 com interdição total no dia de Natal após capotamento entre Curitiba e Litoral - Tribuna do Paraná",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT21BWnk3MDVTTG1HSXM1NE5meEZWN3RsUXVYeFhBX3NDc2h3Y3paZEp4NFRCSGhkMFdReXp0b3czSERNLVpJQVo2eXJsd0tWT3hCT0cyVWpWSmZKdkx3THJRaHo5NzhLRllaSkVqN2VBbjIzX0c5V0gxLTk1bTgwTmlxZE9JVXowRkZtZWNrTGxOLS1FU1HSAZsBQVVfeXFMTzZoV0hoZDROYThCTXZhblBLVmxWNVdBTFdOdE5PcFdkTThlQXp0ekFUTlcyVUk0UTcyT0w0V0NkTUpvLTU3MUJsZkJucnpER0tRUnNxMHBESjIzcW5LWVJMRXVyaVMtR1UtbFN6c2VGRkVvWmVkcllYd2Q2NjdidlV5R3ZuTTB3b25hdzNJQTNvQmdrNnVfUnVyQzA?oc=5",
       "fonte": "Tribuna do Paraná",
@@ -278,6 +300,17 @@
       "publicado_em": "2026-12-24T14:09:09-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Trânsito intenso na BR-381 em BH nesta quinta-feira de Natal - Conexão 424",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcC1qN3V0dWRZdGtRR3FXN3dMNkNRTy1nUUtMbTZKTnNpaEdVak1hdmUwRUlKdGI2Qm1GQ2RNMi1rcnhGRG40N3dCQW03Ymo1Vkd3SXVqVlU0VlBib1UwVkNnUnBRclVCNTlPNXRoRGhDWkNUTGlJLUYwSXcxNmlKNXBvZUx4TUNmYms3QUttb1UwS2dwbWpoag?oc=5",
+      "fonte": "Conexão 424",
+      "publicado_em": "2026-12-24T14:07:33-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-381"
       ]
@@ -360,28 +393,6 @@
       ]
     },
     {
-      "titulo": "Jovem de Rialma morre após dias internada em Uruaçu, vítima de acidente na BR-153 - JORNAL DO VALE",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWQ3RG1zakpkeWo2S25pWEVycVBxTW56S1pDT0N3Y2JsVTFCNmhHR0g0dzNxUzZhRFY0NHJrTXRQdU50WVM0Z1R0cUloVHZUU2d3b2ZUQ1RWX1N3dDEwc0UtbjZtT0hGVU9mQWpVQ1JKTkQtVi1mR3huTlBVczVpSnZrdHRjZDB6dUk2cWpaLTBvTEhCcG1pZEhxTFdYT0trT3BLS0ZBVEZJdw?oc=5",
-      "fonte": "JORNAL DO VALE",
-      "publicado_em": "2026-12-24T12:32:29-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Acidente com pelo menos três veículos deixa uma pessoa morta na BR-277, em Matelândia - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1hIUmNnclZhRGFSUGUxRVFGNjdOS3FaVy1EUV9EbjM5dFd1SzgwNEFYdFJnWUUtRUZ0emJybng2cnFudUpIc1ljaGgyeWl5YlJaTzdxaUQyZnBkSFByZWVBREJldFpNTU9lbG5abHI1SXdLYmpXY1lQd1V0NUktM1Yyd0ZVQlBLazU2VEF1LWtYN0RtNFNpZ1BYLXlneTZ6bDNZWllkNXlva2hEdlpwSmV6QzlkZzZOZDc4?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-24T12:26:50-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente aconteceu no km 495 da BR-153 - G1",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNFBzLUpaNE1Pc2FlQWhSa2xueTFQampGTndKbFdwc3ZGX0tSSzNhM1lvX0czRWhQUDkzNEZjb2lZRzRDaV92MlZRUmJZa2xoOEN1TGxEZC1vUmRRMElVVmtuYldtakgxa3Bjem1VX0pKUUxDOENMN1ZidU9GV2NSR0h1UTBrMlBwMzNHTUlicExlZDkyZ1B6OdIBpwFBVV95cUxNMThHanpuUzN2eldsYzRscUFqZ1lTNFJiUkRDN0xjOFloZVNWS0lVMHltZWpyVXdDQUlLRXFjQVZUQUhSeldoTHNySDA5UlhEZms4ekJ4R0VKS211ZndhZEFXVkliZjNSMFBwNFl3VXd0b0o2QTJ6MmtRZkNZSDFyTklKQkhyOUttMXdFTmkxTkpHX1ctLWhhVGtKVnV0QV9IQS0wb0w2QQ?oc=5",
       "fonte": "G1",
@@ -415,6 +426,17 @@
       ]
     },
     {
+      "titulo": "Motociclista morre após batida com caminhão na BR-153, em Paraíso - Jornal do Tocantins",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQnpEU3FQN0JITzRxMk9qNEhGcFZHTktwNndkUFJpZ0pqZXoxdFI3dlBGWjBOUVZVbjNKRjdxWWZYUm5vczhwR2lUUkl0ZkFlbEc4UkNLa2VOdnU0dHFzVHR4QnlReFFFMnFxVEhpUF9jSWx4YW95a2Z5YlpNQXMxcWFZVEJvU0dNdVJaYkhmZnJzeDhuaGpkY1M1ZE5XanZUQUZvbG1nMEdfYzJjUVVCNlM2VEFBNU1TdEdn?oc=5",
+      "fonte": "Jornal do Tocantins",
+      "publicado_em": "2026-12-24T12:05:45-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Empresário Valécio Granjeiro se envolve em acidente fatal na BR-116 - Diário do Estado",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZFkycmszZ0s5UUtMSHZHWTFDdkNUNVdxOG8wU0FqNkRzVmx2eDdTdklVeERqQlBTQ013OGNrcExBaXNkeS1iYkl3bWdxX1BHN3dTLWtLbVBJUDBmTFZfZ180UDN5TE93b2JBak1PQ0NWWU9pZ2FKV05HSUphMk5zazJNSUdhb2tBT19kSlMwRE9HTWVUM3Frdkk2YUZycFowdVE?oc=5",
       "fonte": "Diário do Estado",
@@ -423,17 +445,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre após batida com caminhão na BR-153, em Paraíso - Jornal do Tocantins",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQnpEU3FQN0JITzRxMk9qNEhGcFZHTktwNndkUFJpZ0pqZXoxdFI3dlBGWjBOUVZVbjNKRjdxWWZYUm5vczhwR2lUUkl0ZkFlbEc4UkNLa2VOdnU0dHFzVHR4QnlReFFFMnFxVEhpUF9jSWx4YW95a2Z5YlpNQXMxcWFZVEJvU0dNdVJaYkhmZnJzeDhuaGpkY1M1ZE5XanZUQUZvbG1nMEdfYzJjUVVCNlM2VEFBNU1TdEdn?oc=5",
-      "fonte": "Jornal do Tocantins",
-      "publicado_em": "2026-12-24T12:03:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -492,6 +503,17 @@
       ]
     },
     {
+      "titulo": "PRF flagra carro clonado sendo transportado em carreta na Via Dutra, em Itatiaia - G1",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV2lKMWluYlRCd2NKQWp2Vk9HQkNleksxUmxpdUhjNDE4LTk0V1FSRnBnR1dMeHNybGNNMjRGZ1hkMXhuUEt0YW55RmxBRGxIRjljYUw1OFlJYjlWbGlOQ0p6aXltV3V0czJfMGt3c3pDd2lIaVM5WmNDb0dqVTZ6VWdLU3VTOVRkNGZMQy1DMGpKRktVeUNNOGNwcVB0M0NqU1FHeFEwYWhzZFYzWnVmYXBFREE4cWZ6YU5yWGtB0gHMAUFVX3lxTE10NW83aUtaaXdQUXczY2VXVUduWnNNcWUzZ2JKUDdOcGYxa2tWR2c3YWYwQ3BUWi1Gczc1SnhBdEZraG5PSzV3aDBiOC03U0NVU1VNLUNDZkZtRlRjT0JuMkZ2Q1FrVzdNcWs1b1VFS0xYazNGa1puQnp1VWVJY0JXclVVX0tBMzI5WUd6b2JpWXE5SHlJb2pDQUlPWlp6OHV0WXpGa1RVNGttcHBfeVN0Uk83Y3NfODZjaGxHald6elJzeHF6STA4Mld2bw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-24T09:50:50-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Fim de ano: Mais de 730 mil veículos devem passar pela BR-277 entre Curitiba e o Litoral - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQVVCY0xhbm43a1BwM25SeTIyMFdkTTZtWnZUeFBJQUFvQnpUcGhFWmFpS3BpWXlXaXN5V004NjBPcElkSGN2SVlZX2pZU3dNbWVEWFRNZ3NGMFpkY0ROTUFkd0ZEb1l1b1dGNGNfNTRkVnVvUHZGWVRuY2RzNV9KTlB0RXVWaUJwWnpRQi0yUTdvNUVtMWJMT0ZoQm9KOGgtejR4NkViMm96azZiMjNXTnpFZw?oc=5",
       "fonte": "BNT - Boca no Trombone",
@@ -500,6 +522,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Um motociclista morreu na manhã desta quinta-feira (24) após uma colisão entre uma motocicleta e um caminhão na BR-153, em Paraíso do Tocantins. O acidente aconteceu no trecho entre os postos Milena e Interlagos, conforme relatos iniciais. Saiba mais - Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90NndJSXQ0eVdUNlM4TU9wamY3YzQzMnlmaHhSdEdzTUl1Skk0cll4T1k4M2RLTk5YWE44eXV2OTFtcl9kalpsdHcwd3N5dDFZZWc?oc=5",
+      "fonte": "Instagram",
+      "publicado_em": "2026-12-24T08:04:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
