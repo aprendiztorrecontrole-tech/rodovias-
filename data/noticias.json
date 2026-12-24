@@ -1,21 +1,43 @@
 {
-  "atualizado_em": "2026-12-24T12:30:47.401763-03:00",
+  "atualizado_em": "2026-12-24T13:04:56.431330-03:00",
   "estatisticas": {
-    "critico": 7,
-    "alto": 6,
+    "critico": 6,
+    "alto": 8,
     "medio": 1,
-    "baixo": 16
+    "baixo": 18
   },
   "itens": [
     {
-      "titulo": "Colisão entre dois caminhões provoca fila na BR-277, em São Luiz do Purunã - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaGNwbEtXWGNvQ3gwNmc5emZVS1hsY2YtcnJmcjIweXo5eFFmWDVobFlIdVNUeTNjUXA2ZUx0cmJQMTNvbUx2V1NfZHpHWkJkT2dhSV9YQ296NklWanVOTnprTURJSVdoY0VqcEk5c1pNeWg0TkNRVUJkd29hbUIydjI5ZnVuWE1ETFZoUkc2TkJWQUhfbm1FVWtLSHlKallH?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-24T12:10:14-03:00",
+      "titulo": "Estradas do Paraná no Natal: BR-376 tem fluxo 73% maior e bloqueios por acidente no Litoral - Tribuna do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTM5ZnFDYURraFRHOVVraHBYcUZKR3kta2ttdGFLMnJoTHlMb01kcnI4d2xqdkdqc0w3MVFMeE9ZUGdkcktQSlFUejlzOXU1Y3B1NVpoTkVjcUNkUFNrS2NXUjdRU3BYVlhaQWdqUnZndk9mZWx1UWNLbGYzUWh0bngtTHB4bEJ1Y2FmZ2FFWndHUEZpUDJTTmh2WXdCTzDSAaQBQVVfeXFMTVA0ajdBTnVienowemcwQWtTM1pucjdvMjRmRmFteFpFNGVrMmsyREdXWDNJTkpyMzlaZU9vY3V2RHZOQ3I3VUJraF9aRTY4Sm90ZkprQ01EVXpQN3g4WWJ2WlFMcGRXTVRnYURxZl9VeW1KVFJpZ3FtTmVGMnJsWTZfc1JrUTRLdW9nMC1zLXlCa1AzVl9XMjk4djYxR0xSRVpkMDY?oc=5",
+      "fonte": "Tribuna do Paraná",
+      "publicado_em": "2026-12-24T12:52:00-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
       "eixos": [
-        "BR-277"
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Homem é atropelado por viatura da Polícia Civil em pedágio da Rodovia Anhanguera - Portal VV8",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbnZEWU5nYVd6N2JPR21MdmpQTVIwaVA4NkZaSVQtTGtRVGJNcTg4VU1xblQzYVVGXzJXd3JXN2lQOUJHejM1cmY5Y1FUb0ZBYk1SdUo4V3JiQXJKa29KTEYxd1BiZE1EY21PQ1V3djdzT243cmcxdVBOV200aWE2ZnNUdkF1bjloamNUbjFULW5GcktIRzI1bVRReXFGQ1FSR0Y3UEgzZEJWQ0VlSmlFdXRaeWJpaDRxTGRJ?oc=5",
+      "fonte": "Portal VV8",
+      "publicado_em": "2026-12-24T12:51:36-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
+      "titulo": "Acidente aconteceu no km 495 da BR-153 - G1",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNFBzLUpaNE1Pc2FlQWhSa2xueTFQampGTndKbFdwc3ZGX0tSSzNhM1lvX0czRWhQUDkzNEZjb2lZRzRDaV92MlZRUmJZa2xoOEN1TGxEZC1vUmRRMElVVmtuYldtakgxa3Bjem1VX0pKUUxDOENMN1ZidU9GV2NSR0h1UTBrMlBwMzNHTUlicExlZDkyZ1B6OdIBpwFBVV95cUxNMThHanpuUzN2eldsYzRscUFqZ1lTNFJiUkRDN0xjOFloZVNWS0lVMHltZWpyVXdDQUlLRXFjQVZUQUhSeldoTHNySDA5UlhEZms4ekJ4R0VKS211ZndhZEFXVkliZjNSMFBwNFl3VXd0b0o2QTJ6MmtRZkNZSDFyTklKQkhyOUttMXdFTmkxTkpHX1ctLWhhVGtKVnV0QV9IQS0wb0w2QQ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-24T12:16:42-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -71,17 +93,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Engavetamento na BR-277 em São Luiz do Purunã causa fila de 9 km - Litorânea",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMl9EbVFKRnQ3V1RrQTgtQ2lCZnRyOFYxalFGdFEtclp0ejAtcFpQS0thNm16OEY0cE5zaHZZNGdpNFBqU0dadTdGRVdHcFk0RlpOMjliMmkyd2xwM3ktT1pfQVBjTjY1Mzh1ZUM3YU1FZEJtQWY0aEZuYm42LVQyeGtyX0NXV0IzWUlRVWdpbw?oc=5",
-      "fonte": "Litorânea",
-      "publicado_em": "2026-12-24T10:32:35-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -159,6 +170,28 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "PRF encontra motor de carro roubado em veículo abordado na BR-277 - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWVsRGZWRUtzUEE4T3Z3d3lMSnFOeU5LUklfSk4xVXBEVmEybGE3cm1LSGNaZHB0bmRSdVJINkFkeFBWWXZ5b0RqeEdSWGxaNVYyUVRPZnJJQUoxMF9yckw0bkFrdWNRNGxaUXJKVVZVa3hhRkNqZUI2Q3FFbDlXUWpKa3lGQUM5dHg1WkY5V1RnMVhCSXYtUGk3b0F1bGFUajU1b2hkSFJnNU5P?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-24T06:54:28-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Briga entre patrão e funcionário termina com dois feridos em borracharia na BR-277, em Cascavel - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOalZuNUFwTTFreHhCeWJzMlpVQUVqUVBxbnVqeXRhYk44NXR0VkVDbWRwemdjMTBDanRwb3Q0dWk4WUlnMDhZdUEtNVhFSVFzcTZjZnExazVxd2lNZFhfZ051WHg4V2ZiWE5XSXpldVBRcHduTXJJQVFULW0xRVJ5U0dNZ3BiTXo5RDZwVWRmU2xaaU90Q0dQOG1uRmpsYktCN3NqSkFPX2VpY3hMbTVlaWlLUzdZTkNiTW5WN3RWRm56ZzJBdy1ibXFDQXl6WlNENUdz?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-24T06:44:15-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
