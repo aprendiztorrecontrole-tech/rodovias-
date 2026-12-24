@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-24T14:46:46.871276-03:00",
+  "atualizado_em": "2026-12-24T14:54:05.581382-03:00",
   "estatisticas": {
     "critico": 7,
-    "alto": 7,
-    "medio": 2,
-    "baixo": 21
+    "alto": 8,
+    "medio": 3,
+    "baixo": 20
   },
   "itens": [
+    {
+      "titulo": "Grave acidente entre carros interdita BR-277 em Matelândia nesta Véspera de Natal - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcjV5RkgwakZBd2xvTkxmdFozdnJDM3hVOUJZMmhPbGkyREE4SXBtRGt6dDk5N3RaUmNET1poX3NBeE1OQzQyUjc1aGZVb3otcGV1TnlZaXp4Vk5aM0hvaXlNNUs3MzVSSEdUcG1URWl6bHRvYmJCWjREUUt4Y0FIVkstSmx0ZGkxOFR4dHFBMktfT0wyc2xxeF9BT2I2eWVkTDAtb202TzZwSW5mM3lXaXNpUHlweWlLYmQzX1Fhd0xEQQ?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-24T14:46:46-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Véspera de Natal registra movimento intenso sentido interior na BR-277 - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOE1panNaM2J2MlFUbkNSRUZuNkRyV2xJRzdXbWxlWk9ZV0hHclhRT2N5d3RSc0xxX1MyV2xIWFVENHZzbmk0bmdTbG1KWl9ZNldqMjVhejVQWFFGbVhhMjdCcVRDUGRBWmZjM0QwcFpQWXlCbzd3R1JHYXQtc0ZkT09fRnRCWHF2MlJ0QnBpcnNYWlJIMUtzQ0pIZmt6d3AxamRBN0N5OFNxWkFYNFHSAbYBQVVfeXFMT0Q1YkVoWWM0elFpbEhZQ29FMnNETnlmU1FlcWNXQmJwQmZ2MzItU3hSV3FkS25PWnBXbC1TZXZIc1hPNXg3NVJybjdWZFotV1VRd2Y5STNjRUxuNHVIM1l5Z1NiZWV6M3k2aEpmaFhrcm1TZmFmMFJtdzJqUEFQclRFZ3dvUmFrX3lLcnh5MlU0Q183MzRSdDNxUXpnZTNwNkJnMmp4S01tWXdHY3lKTnBwMlh1bFE?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-24T14:20:14-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Presente de Natal: Cão que desapareceu após acidente na Fernão Dias reencontra família - Terra do Mandu",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSkhidzkzN3gydDV5OEVmTkFsQXU0OGVCYk9wQlBjcjViaF9COVBESjRlMzhlM1NBZFZRelRoMWZQdE56S2JMeXBXc0RKeTM4aEE5R3pObVBPRmRzUHhKSFVoT0Fvb2pTQzZld2lUQnVyQVNDdUpEUFl1b2pUUk1lYURuR0lNaHNORDB3MmRBM0R0OWxzbkhEYW56bjdlUUs3QUpHZWtlTktza1FYRmZiQnRmaVU1Z2NsRXRuQ0Ywdnlrdzktc191eFpid3dtd0t0?oc=5",
@@ -30,14 +52,14 @@
       ]
     },
     {
-      "titulo": "Acidente entre caminhões provoca fila na BR-277 - G1",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQnpVTE1VMWJvdVFHNm9fMHFORElnMUJGeHo3MHh6cGhIcjFSSUwyRzdIUDJwQzFfZlUyY0pET3Y5MmlLUG12RTNrZE1KR2wtQXpVUHlMd25sb2dpLXJnTEltcW4xSU9jcDNYQlZrcUR1STBPT2Rta0llMUxsQzVYY0pmeWRlZHZyVDAzTDBMNzNKQlZod0tpcjNpTTFzT2x3VG5YNlEzbm1zd1RUb1pFWE1DTlhYRVFLTzROdFl1bXBJZ0pscWptdVFTWktSNEVuVkRoajhR0gHkAUFVX3lxTE10Tl8ySWoxWFB1dlBvZ0dDa2lzTFNqQ3diRU1sMHpnQzd1WHlvV2diN0xRLW1GNEl5QWVEdEVzaDRtVUdUODYwcktUWERzdzNDWUh2b2o5a3JaYno3bXVJWUNBM0ZrRXBFOUNndmpHeWc5dGs1dFFRWHBndWptQWhUcXZCNFF2MkppdWZIT0VpdXRQQ25ENU01RmNSYzUxTlBWVkdyeFlVLTNfV0RETEdnS0tzcWZJWW54NmhGVF9QeTBCaUtPbHVxVEVGQ0dXeVFXVVJNTnV0TURhVTFmT1FjdHA5Ug?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-24T13:49:42-03:00",
+      "titulo": "Obras na BR-381 atingem Ipatinga, Fabriciano, Timóteo e Antônio Dias nesta semana; veja regras para o Natal - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNGg2c2hRNlZHdENnMWpzY3NIdlppVWtZYVptc0x3QmNOSVZpSVRqaE1Eb3FFM1FRMFlsOEhiX1RPWDZXU3hpM2s5RnBQM0Znc1ZnVkpHLW1rUV9yS01fc09EaXJLQzZELWh1c2QxV1JvdFRjNjNMUjNnTi1iVmtMeDB5MmlQSHBobUYwT2FEMXl6SGd2TVN4akVta1hKSVBHRFFnZ0E2RTdUanFRQVRLT3NlYnZ0cmZUellhdm5JNXVVdTV0cmpYWUlGY29va3dJNW1F?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-24T13:48:25-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "medio",
       "eixos": [
-        "BR-277"
+        "BR-381"
       ]
     },
     {
@@ -104,6 +126,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Acidente entre caminhões provoca fila na BR-277 - G1",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNHZrTk1rWWRiZmFYNmRiT2pzTUdkNWxCR3NDRnM3M3JOSkV5OVpYRDF0S1M4T1JBSnBnWHZRdHRhNkxpd09Oei1vWE1ESkZfUzlkNTFnZlE0NVVjWkNMdGVvblY2V2x1c1A2Y1p3Y0xwRE9IYmJYdXpTbkxzcW5ONFpqQ2tXN0Rndko3ZFhCLWt6cld5bEpMSDZiZnAyS2VPQ0JVSGdzOTkxaEFjZlVYLVJnajY0cmJReGVpWF9VY9IBzgFBVV95cUxNVmhwdU1Wc1lodU1nN3YzTHRSR1dWMmh2bUpLZC0xTVF2NEQtM0xQY2ZuYmZiUFRLWEJzV3JLam9HSlJHOW9uS0JpQXlKR3BYck9kazBNYTd6b0JtU3Fma0JDRG1WQmhTcHhYeENSbExGcDJ3N1BSWGNmdlpTY1Y1NEtDTzQ2M2Z0VlZ4TjFYNUJQWi1Lc3ZxanFGRm9KbUhPVGtZbHdhOS1yU0lVZWlSNElPdXZnOUx0TElWWDlxMUJJTGo4bVYtU2NlZ1ktUQ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-24T12:07:52-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -250,17 +283,6 @@
       ]
     },
     {
-      "titulo": "Year-end: Over 730 thousand vehicles should pass through BR-277 between Curitiba and the Coast - bntonline.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkphdmdPeU5zUWRZVGgzT0VBZUdPRDVhYjRyaEZMUExTaFduRTFlQTFxMHU5VklTN09Tcm1nNlJKMElQNUpKNG1TR3FQX0p4OFcyS3dWdzhubU1zQ05JbXdGYlA3ODhuZXE5eFlqVFdZYThrSWFQemZ5QTA2YnNkZl9LUGdrclBPaUlaTl9hNXBPNGxaZ2kwM3RmVDI0OUVsZFFHTUdaYzh0T0czRGptRWFnVDNpcEo5M1FoT0VFUkFyY0xibndQVA?oc=5",
-      "fonte": "bntonline.com.br",
-      "publicado_em": "2026-12-24T09:07:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Um motociclista morreu na manhã desta quinta-feira (24) após uma colisão entre uma motocicleta e um caminhão na BR-153, em Paraíso do Tocantins. O acidente aconteceu no trecho entre os postos Milena e Interlagos, conforme relatos iniciais. Saiba mais - Instagram",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90NndJSXQ0eVdUNlM4TU9wamY3YzQzMnlmaHhSdEdzTUl1Skk0cll4T1k4M2RLTk5YWE44eXV2OTFtcl9kalpsdHcwd3N5dDFZZWc?oc=5",
       "fonte": "Instagram",
@@ -280,17 +302,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Briga entre patrão e funcionário termina com dois feridos em borracharia na BR-277, em Cascavel - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOalZuNUFwTTFreHhCeWJzMlpVQUVqUVBxbnVqeXRhYk44NXR0VkVDbWRwemdjMTBDanRwb3Q0dWk4WUlnMDhZdUEtNVhFSVFzcTZjZnExazVxd2lNZFhfZ051WHg4V2ZiWE5XSXpldVBRcHduTXJJQVFULW0xRVJ5U0dNZ3BiTXo5RDZwVWRmU2xaaU90Q0dQOG1uRmpsYktCN3NqSkFPX2VpY3hMbTVlaWlLUzdZTkNiTW5WN3RWRm56ZzJBdy1ibXFDQXl6WlNENUdz?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-24T06:44:15-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
