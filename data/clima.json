@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T00:32:33.982289-03:00",
+  "atualizado_em": "2026-12-24T00:35:35.301540-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -106,6 +106,24 @@
       "min": 20.2,
       "prob_chuva": 20,
       "chuva_prevista_mm": 0.2,
+      "vento_max": 15.9,
+      "alerta": null
+    },
+    {
+      "cidade": "Lapa",
+      "uf": "PR",
+      "temp": 22.8,
+      "sensacao": 25.4,
+      "umidade": 87,
+      "chuva_mm": 0.0,
+      "vento_kmh": 10.5,
+      "codigo": 2,
+      "condicao": "Parcialmente nublado",
+      "icone": "⛅",
+      "max": 31.1,
+      "min": 21.4,
+      "prob_chuva": 20,
+      "chuva_prevista_mm": 0.0,
       "vento_max": 15.9,
       "alerta": null
     },
@@ -342,24 +360,6 @@
       "chuva_prevista_mm": 31.8,
       "vento_max": 24.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Esteio",
-      "uf": "RS",
-      "temp": 25.1,
-      "sensacao": 30.3,
-      "umidade": 88,
-      "chuva_mm": 0.0,
-      "vento_kmh": 2.1,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 36.6,
-      "min": 23.6,
-      "prob_chuva": 68,
-      "chuva_prevista_mm": 7.0,
-      "vento_max": 21.7,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Itajaí",
