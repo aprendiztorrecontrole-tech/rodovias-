@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-24T05:40:38.291604-03:00",
+  "atualizado_em": "2026-12-24T06:21:34.723852-03:00",
   "estatisticas": {
     "critico": 10,
-    "alto": 14,
+    "alto": 13,
     "medio": 2,
     "baixo": 15
   },
   "itens": [
+    {
+      "titulo": "Técnico Mozart sofre acidente na BR-277 mas não se feriu - Paraná Portal",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzF4X0lnUjE0ME1ZZ0E5TFJxOXpqUWhYRHpBb2s2c2U4ZnQyYkN1UWJGT0ZpcHVIMjR4QmdibzQ5Q0hQbXFGc0lvc1Y1U3Z6blg3Q1JUUXctWHU3cGVZZ2xoT3FRSk9WblItYTJOTEVGaVRISVlEeVJYWlVpclFwbkJSRENGRnJOUzhmZklYWVVmTmtTMHFRZVdUTQ?oc=5",
+      "fonte": "Paraná Portal",
+      "publicado_em": "2026-12-24T05:59:13-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Vai pegar a BR-101 no Natal? PRF reforça fiscalização e faz alerta aos motoristas - Agora Floripa",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONENHamhaR1g1aWhWNndRQURsTEp1amdtOWEyV2g0QjBWemF2T1RhQmMtRUh1bDhaTXFad0l0VjNndW1DT2xFbU5QdThnLWVFb01IUVJRQzZQU3R0MWlVZ0VkMG1BM3FJUmo2WGVKZnA0RTB3N2FJdEF1aFBJbmg2UHpFREZwS0l6QWV1eXloanB5TGdTS0oxQVNzUTJBa1BwNUdDaEM5WXAxcXJETGc?oc=5",
+      "fonte": "Agora Floripa",
+      "publicado_em": "2026-12-23T21:12:28-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-101"
+      ]
+    },
     {
       "titulo": "Adolescente de 16 anos morre atingida por reboque na BR-290, em Eldorado do Sul - Agora RS",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVV90VFpfeHVWdUtQZmF0Q3NNVEdGbDVVOEMydXE0MmdmTTlQaDNBc212SFlhR1BDeHEtcnZ5T0dQOV9RRThMaERnN0MwU1JvZWd6TkF3ZGg3MTJ5MUVNY0VVbUNWODlXVjBzd1NRc3Z2X0JTTzNWcGJpODlCOEpVb3BMa3dmd2lBYUNuSGV1Q1VtUktBSURqSUlRbWQ?oc=5",
@@ -166,17 +188,6 @@
       ]
     },
     {
-      "titulo": "ANTT autoriza dois pontos de pesagem dinâmica na BR-376 - Jornal Ponta Grossa",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZVBLR1ZINzFOVE4tSjV0NnRuOVd1c1RONHA3Slltc2dvbnYtVnNvQWo5cDY2d0dqRExBZzB3N1FJZy1hS3Q1RzJQQXRBMF9id21aX1laY3ItY3RpcVJSaVpoZms0WTlwRTBrN1VRZ0xyQ3RBNmtvazFTVUE1a3ZuTUZfT1JxbmtNU2NsY3htYkpsODVJeFpNZXM4WGt4WVFCbGM1ZXRrWDlEWUE?oc=5",
-      "fonte": "Jornal Ponta Grossa",
-      "publicado_em": "2026-12-23T12:37:40-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Técnico Mozart sofre acidente na BR-277 a caminho de Morretes para o fim de ano - 180graus",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbU1uVXVfMV9jR3ZvaTBpNWlpU2F5WS1iNmFrUzhMSUhEZDR5SktyeFFIRkJKbW9qVjgzeHhPSWRIQlg1Z0ZvSHpqOFVyUkhzcmlydGV0ZWhvQmNfT1k4d3FoUlRaeGlIdWd1X1k5N2ZGeXZMWkxWaWZGNzViU0pKOWNBWGl6ZGlPSy1hR2ZDeTdDMkkxZVRLS0pDWVJRbDFJMTVVcWJyVnVreVl4RThR?oc=5",
       "fonte": "180graus",
@@ -197,6 +208,17 @@
       "eixos": [
         "BR-277",
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Motiva Minas_SP realiza recuperação do pavimento na Fernão Dias em dezembro - Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeS16bTVHYm85bExfcmZYWVNEOWdtcTkzcFZlYk5LcGhySjk3aTdPeUw1elVJX053YXY2TFlRZ1FfV3ZkOEVhZjJscE5PMHhzUnRzR0xYbVgzbXBLSElzRXlhOHpCSmlMbDBnRVpkN2x4dW9MZThkZUZPQmpPWUg3bjFZTFJGbG9BZVE?oc=5",
+      "fonte": "Mobilidade Sampa",
+      "publicado_em": "2026-12-23T11:39:30-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -366,17 +388,6 @@
       ]
     },
     {
-      "titulo": "Colisão traseira entre quatro veículos provoca congestionamento na Via Dutra em Taubaté - AgoraVale",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaHZzcklsMkF0QW12VGZvcVJ3UWFRZDhmcXp3TXpEV0RpREpCNlJnZF9RSkZFOVp2dHJQVGtBcHZpbEdXeU5BYXJuWHBITnZULW5HT3dQWElHN0FEd1dBWXFvYmhjb3ZSNTJETTFnamxOU2tEQ3hPRmk3aEtmNXpNdGJJRTk5MnR5cE5JdVlxRk82cERleG1jQ0Z0R0drTVBfbDdBdU0zMEhZUFpHNDhnSkJBUnFjcTh2dzRXc25kblNJQURvN0VpZlR3?oc=5",
-      "fonte": "AgoraVale",
-      "publicado_em": "2026-12-23T09:01:14-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente entre caminhão, moto e carro deixa uma pessoa morta na Dutra, em Santa Isabel - G1",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMy1sRjFuazg5enFsNnBjbklxS3dBQVZDNDdaYU1ZcFQ1UVRvVHduSFZpNVhZUnd1MFlYSWpGZkNUTVJPQ1JuSGRDUU9qR21JZWk1Y0VsYWktdGpXOW05blRWRFRyREU1dFh6LXJOVUItNTdUTlg5NW02bWFtQTIwbHVQX3oxTDdaVEFzTGJQT1NyOXplYnpKck02aktmV2JpcVg4LU9ycEZnVEU1NHV1LU9lck1pcWh6bmdzd3hQTVZVVzNpbERaVTZHV05CTnBTTmNFZlp3VVNmWUVMN01kYmNZUHF0SUtjbnI3QtIB-wFBVV95cUxQdnBhWTNUS0JHU2RHTzhnUm5LMkhvRE1hTFhBbVo2dU02RnJqd1RnNjhYc0JvMEFGRVVDZWFRRmpQdnFEc1JjNDZaclVyY1RhNkJnaDg3SUw3eklhUUNGSG5IeHdWeExKNEx2OHFkVkwxLUlJZlVZNDlxcE5LbHNMcC1GS1BrSjdVN3JweHlTWmt6RFZ0NzhiQ1A4S19pS1RpbVBETzdoTGJpS3ctbGNKNW9jdEtmXzhhcXphNlVwSm1Uc01mV0FHMnBDZWthSG5fdl9fc2NOYm5rSUxWeW5vUVdTZ0NtMVVJOTgzeUh1OFVKRGpxQXkyMFFoYw?oc=5",
       "fonte": "G1",
@@ -440,28 +451,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Via Dutra: acidente fecha pista sentido Rio - Via Trolebus",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXlGX1JXU1p0ay1MMXJGYThFNFR1YnVWa1lXdVBGQWtRa3NYa0FHS2hVVjBSOVA2VXdGVkRrTUZveDFxaXU0YVhVX3JEYklhUHI4TXRtNm5ZcVJhX2pEU2xXVjZ5a1docnVKNFNTbjJ6WGRaVFBSR3RpT29VQ3lfWlYxOUs?oc=5",
-      "fonte": "Via Trolebus",
-      "publicado_em": "2026-12-23T05:51:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Fernão Dias tem pista Sul interditada em MG - Via Trolebus",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcDhZOXY1MDBva0lwc2YxMnAweE9jNTNwd0RIaXJkUkRTOGVWdzROd1FVbDVUcTYybjQwMFY4dEczdzZkcVV1UHpfOUhXRVpXck1ZeGROQzBwWVJuOEE2TWNuUDhQT1Y4eDJjdF9WQ2toZHZIQjhtY0pVZVd5RGxXcVo0QURqUQ?oc=5",
-      "fonte": "Via Trolebus",
-      "publicado_em": "2026-12-23T05:45:03-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
