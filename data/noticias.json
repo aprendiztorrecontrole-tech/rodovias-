@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-24T17:07:32.785209-03:00",
+  "atualizado_em": "2026-12-24T17:17:48.223791-03:00",
   "estatisticas": {
-    "critico": 9,
-    "alto": 13,
+    "critico": 10,
+    "alto": 14,
     "medio": 4,
-    "baixo": 12
+    "baixo": 11
   },
   "itens": [
+    {
+      "titulo": "APUCARANA – Acidente na BR-369 deixa seis vítimas, entre elas três crianças - blog do berimbau",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdGw5cHBKUnVaTTBxeG96V0x6VXh0cDlyZmoyZmY0OWZBajNFY1ViR3A2c3JhWGR3dVVWNGZrS1BYNjBFU1k4aHZjaTlqSjZnNnFEd0tWM0dvV2s3MEhOSEtMUWlJQTB2Ump4WW5NS0V0b21QbnhpZGVtMjBlYThkQ0tDVTJBb0tja2FfeUlvaVZEVFdkNEJQMV9md1ZoX3RRUUE?oc=5",
+      "fonte": "blog do berimbau",
+      "publicado_em": "2026-12-24T17:12:57-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
+      ]
+    },
     {
       "titulo": "Capotamento na BR-277 deixa três vítimas e interdita pista em Paranaguá - SOT",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX0poQ2NiZnktd3kzdUVReWhEUW9MeDMtQ0t4a2UzZ19VWTU4eEJfdmtiMEtSQUdlTjIxYzZoVjE0TV9TZlR4YVg2aUZwRlRDV2N3a1M1b090RExKRi1GWU9aX0pxXzVxT3diakU1d1ZKTFd0T1Rmd1d1Y3kxLWNVWjhld29MbEJxV1RHaVVNX0p2WXA0XzFNRmtHZ3NrSzlNS0ZIY0I4bw?oc=5",
@@ -144,6 +155,17 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT21BWnk3MDVTTG1HSXM1NE5meEZWN3RsUXVYeFhBX3NDc2h3Y3paZEp4NFRCSGhkMFdReXp0b3czSERNLVpJQVo2eXJsd0tWT3hCT0cyVWpWSmZKdkx3THJRaHo5NzhLRllaSkVqN2VBbjIzX0c5V0gxLTk1bTgwTmlxZE9JVXowRkZtZWNrTGxOLS1FU1HSAZsBQVVfeXFMTzZoV0hoZDROYThCTXZhblBLVmxWNVdBTFdOdE5PcFdkTThlQXp0ekFUTlcyVUk0UTcyT0w0V0NkTUpvLTU3MUJsZkJucnpER0tRUnNxMHBESjIzcW5LWVJMRXVyaVMtR1UtbFN6c2VGRkVvWmVkcllYd2Q2NjdidlV5R3ZuTTB3b25hdzNJQTNvQmdrNnVfUnVyQzA?oc=5",
       "fonte": "Tribuna do Paraná",
       "publicado_em": "2026-12-24T14:42:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Vítima fica gravemente ferida em capotamento na BR-277, em Paranaguá - TVCI",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT01ZWnFCdERJczRZY0tSY3lvUml2OGxTR0VZcnV4Q3VQU3JScDRETW9WbmRQZkJ0ZnhibmRqMFIycjFsVV9iNUVtVFRMS3hJSWV1MlFORkpuZi1jMThuZTBkLVFsdFB6b1VCTGZ2Y2VqNHJjcm9SMmdqVWI3UGpQaUJiZkpnMnFZVF9RTWZCMXBDZkZ0Z1NXTWxGb3ZGZw?oc=5",
+      "fonte": "TVCI",
+      "publicado_em": "2026-12-24T14:21:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -313,17 +335,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Dois são presos em ambulância com identificação adulterada na BR-381 - Estado de Minas",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU3h6QWxHUERKMGhLeXpXVXJRQ0J2YlYxd25vaFZfZmtBRVVmbDBXMGE5Vl9aMGFzSGt5UFZxd0pYaHE4b05qdm5nNTZUS2J6RGJabWhRbHphRk4zOTJmR0wwRnR5WlhrNFFnRUE5djJCYmhHbkhWOF9QdkNldlNQTkttLWhmQUxGZ3JibF84YWV3anFDc2tOc2RUVWlGeDJ1YTJXQUlIQk1LZ1NQRG9lUXVnMXNqT3cxQmx30gHAAUFVX3lxTE4zcEFMSHFvWndGenRQckhGVDlBRjJQLWJKc0h6aVJVWWM3NHhNckdjSzk5SGtRdmdGbUs4dGhBNFI1cUxaSkhpS0R3dmZKcEZTNUZOT2FaNEttQXVWLTJLM1Fpalltcko5ay1VQnR5UHVYdXFGdWlTejNoMEVIS1FDOERRRG9OVGRmM1VtTHpXb2N6czJ0ZlBvbzdvOG16NDE3TkcyaDF6N3ZseTNpRzRIanhWdzVoYmRzTzdWcWhibg?oc=5",
-      "fonte": "Estado de Minas",
-      "publicado_em": "2026-12-24T10:40:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
