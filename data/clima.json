@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T21:21:52.977165-03:00",
+  "atualizado_em": "2026-12-23T21:27:35.000799-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -344,6 +344,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Candiota",
+      "uf": "RS",
+      "temp": 23.5,
+      "sensacao": 27.1,
+      "umidade": 96,
+      "chuva_mm": 0.03,
+      "vento_kmh": 11.9,
+      "codigo": 51,
+      "condicao": "Chuvisco fraco",
+      "icone": "🌦️",
+      "max": 25.7,
+      "min": 21.2,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 25.3,
+      "vento_max": 22.0,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Esteio",
       "uf": "RS",
       "temp": 27.0,
@@ -359,24 +377,6 @@
       "prob_chuva": 51,
       "chuva_prevista_mm": 1.9,
       "vento_max": 20.0,
-      "alerta": null
-    },
-    {
-      "cidade": "Itajaí",
-      "uf": "SC",
-      "temp": 27.1,
-      "sensacao": 34.8,
-      "umidade": 97,
-      "chuva_mm": 0.0,
-      "vento_kmh": 1.1,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 37.0,
-      "min": 25.0,
-      "prob_chuva": 33,
-      "chuva_prevista_mm": 1.2,
-      "vento_max": 14.9,
       "alerta": null
     },
     {
