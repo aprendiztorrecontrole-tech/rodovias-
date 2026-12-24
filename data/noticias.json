@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-24T10:52:09.558504-03:00",
+  "atualizado_em": "2026-12-24T11:17:39.337003-03:00",
   "estatisticas": {
-    "critico": 7,
+    "critico": 6,
     "alto": 7,
     "medio": 2,
-    "baixo": 17
+    "baixo": 18
   },
   "itens": [
+    {
+      "titulo": "Nova 381 prevê circulação de 1 milhão de veículos na BR-381 durante as festas de fim de ano - drd.com.br",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOEJNOXVIc0JKTnJORnVuZ3lwYUs3V3dSLXduX2lmcV9FZ1VxWmJPTExWRWdXVEduLW5Sc05wQUJ6NUFMNzJVcTNKakJQQ01XU0tQSnNUaHlwMlRxM0w2Z0hVZGJ1R0laT0djUEFCVnRXY1l1X3pVcG8yNEdVNlIxamJTSHRRSUtRcVROT0pQelZvN2x5blJyM3hmMGktN1FETnl3V0syQjV4TG5MSHZxbg?oc=5",
+      "fonte": "drd.com.br",
+      "publicado_em": "2026-12-24T11:13:21-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Dois são presos em ambulância com identificação adulterada na BR-381 - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU3h6QWxHUERKMGhLeXpXVXJRQ0J2YlYxd25vaFZfZmtBRVVmbDBXMGE5Vl9aMGFzSGt5UFZxd0pYaHE4b05qdm5nNTZUS2J6RGJabWhRbHphRk4zOTJmR0wwRnR5WlhrNFFnRUE5djJCYmhHbkhWOF9QdkNldlNQTkttLWhmQUxGZ3JibF84YWV3anFDc2tOc2RUVWlGeDJ1YTJXQUlIQk1LZ1NQRG9lUXVnMXNqT3cxQmx30gHAAUFVX3lxTE4zcEFMSHFvWndGenRQckhGVDlBRjJQLWJKc0h6aVJVWWM3NHhNckdjSzk5SGtRdmdGbUs4dGhBNFI1cUxaSkhpS0R3dmZKcEZTNUZOT2FaNEttQXVWLTJLM1Fpalltcko5ay1VQnR5UHVYdXFGdWlTejNoMEVIS1FDOERRRG9OVGRmM1VtTHpXb2N6czJ0ZlBvbzdvOG16NDE3TkcyaDF6N3ZseTNpRzRIanhWdzVoYmRzTzdWcWhibg?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-24T10:40:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Polícia investiga localização de corpo em área rural de Nova Bandeirantes - notícia infoco",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcjZpa0N4UjdFUEREb004Um1IYlZoM2l5MkZudlRoenFOcXNFTkJVYW5NNEZMVk5WWWtYNWRyUWc4aDhna3JwWEFqTHZDaHphTDdDajhyQVNZN1lGXzlWRjF5RDRtT09aYml5eWVuSUFQeU8yOHZuQ3RIM1l3YzI3OHhfdldqTy1Hb0dVTHBrWlZfaUFSQmhrMzVRSnkzOUNfUlZ6X3dvRXBOZl9BNzQyQUpQcFdiTG9JSldXLQ?oc=5",
@@ -16,17 +38,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-348"
-      ]
-    },
-    {
-      "titulo": "Engavetamento na BR-277 em São Luiz do Purunã causa fila de 9 km - Litorânea",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMl9EbVFKRnQ3V1RrQTgtQ2lCZnRyOFYxalFGdFEtclp0ejAtcFpQS0thNm16OEY0cE5zaHZZNGdpNFBqU0dadTdGRVdHcFk0RlpOMjliMmkyd2xwM3ktT1pfQVBjTjY1Mzh1ZUM3YU1FZEJtQWY0aEZuYm42LVQyeGtyX0NXV0IzWUlRVWdpbw?oc=5",
-      "fonte": "Litorânea",
-      "publicado_em": "2026-12-24T10:32:35-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -115,6 +126,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Vai pegar a BR-101 no Natal? PRF reforça fiscalização e faz alerta aos motoristas - Agora Floripa",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONENHamhaR1g1aWhWNndRQURsTEp1amdtOWEyV2g0QjBWemF2T1RhQmMtRUh1bDhaTXFad0l0VjNndW1DT2xFbU5QdThnLWVFb01IUVJRQzZQU3R0MWlVZ0VkMG1BM3FJUmo2WGVKZnA0RTB3N2FJdEF1aFBJbmg2UHpFREZwS0l6QWV1eXloanB5TGdTS0oxQVNzUTJBa1BwNUdDaEM5WXAxcXJETGc?oc=5",
+      "fonte": "Agora Floripa",
+      "publicado_em": "2026-12-23T21:12:28-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
@@ -217,6 +239,17 @@
         "BR-277",
         "BR-373",
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Rodovia Presidente Dutra tem pontos de tráfego intenso em quatro trechos nesta quarta (23) - Costa Norte",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORHF4OGt4THY5ZWlScGVkRzJOalRkUVpMNmtsVzA4LTFPWmF6VWRZYTc4bFUzTjlENDI5cTRGNUdlbHgzenYzN2lvVkJEQUliVnhkbTBDdlh4WHJWNHh5SVRzSUc4U1d0czROUDVDRWFsZWtDT2RoOUpCRk9TNE9pV3FtUnN1YUpTTWR4c0o2dnR2cHRVQi1nY2xWREdMaWw2NEJvTUdQQTl6UlRTWFU2cEpIbEZWbDZ1NGdPY2Z1b0NXUHhCNlJIRGUtU2hRZ2s1cHNwRXhaM1PSAd4BQVVfeXFMTnJwU3dZVDBrX1l6bVd6aVllQ3FDNmVlYmdSOVFiVW1DcGlWNkxVQVFUU1JGN25iQk02TTJKRXc5WDBiNWtTZWN0cHR3dTBmYkpSQUZrUlREMnRkQjI5TjZWUWFJeWNLa3FiOV9NcWtTMVpnM0hISXd3OERfSU91U0tzWFYtSC1tQ1ZyOThxeTdXck5pbHl0clFvWjlmZjg5akNIc0E5UlVsNE04OVFjRUJscE5yQzVNWDNfQWxWME1PR1VaTWhlWlFrVmlxSUt1WTJZQkxIZTg5cXcyVXpn?oc=5",
+      "fonte": "Costa Norte",
+      "publicado_em": "2026-12-23T15:05:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -332,17 +365,6 @@
       ]
     },
     {
-      "titulo": "Caminhão e carro colidem na BR-381, em Ipatinga - vox97.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdEVjYW1KQk52TXN3RUNUYm9JT3dLV1FsSnU3eFlySE04RG8tV2JsQzlsZ1ZxWXZQRlFyN0ZzRndfRGNiRGF6ZGtGNXdfLVJGVE9RR3RMcDY3Yjg3SE9OeXRNc0EwanNxUERUWjd1LUlkSnNyT1cxWEdWVHoyNk1oTWVnUXl3bUZC?oc=5",
-      "fonte": "vox97.com.br",
-      "publicado_em": "2026-12-23T11:31:58-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "BR-277 tem fluxo moderado e deve receber 37 mil veículos nesta quarta-feira - XV Curitiba",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVZIUmZoeWlWX1ZoLWpKMC1kUWNfcFBQMUJ4Vm5UcFBJR2ZXUlpsRmxvSjMyLTBqQnFTLTRVWFh5UXo0VDF2ZUQwRWJ0OEpMclgtZm1lbWp4bGZpMFZwdWhZZDFxb1RxbU0wN0hvdzd1eG9ydC1vLTdyVGlkT1hOSmJWYW4tWm93UUxvd0VCc2o5NDJhSFN3eWthalYyMlZHM2NrSg?oc=5",
       "fonte": "XV Curitiba",
@@ -351,28 +373,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Jovem de 20 anos morre após acidente entre moto e caminhão na BR-101 - Portal TN Sul",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVk0yR045eldRXzAxLUxtNWV4UnNXNkE0dWFDRlYtelpwUElucWt1RzRqVkVrY0ZIRVl6cDQwMVFqMDVOMjlrMG9aa3JoUWFzRkRhQXgxS3pXbkJPSk1VNVAyc0hRdVVkTHVFR2l4djI4YWk0SEkwZkFoZFhpSy1wQ1hqeWx2cEpOMlBHWW1XRVBBMTV5MllKTnN3c2xuLU0?oc=5",
-      "fonte": "Portal TN Sul",
-      "publicado_em": "2026-12-23T11:00:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
-      "titulo": "Acidente entre moto e caminhão mata jovem de 20 anos na BR-101, em Joinville - ecxonline.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY2NmZFZOSVVOMEl2WllzLW52emluem5mOXBnTzNKZndTcVJPN2Z2Nks1dWpVcEZHeW1pUlFpcVB5X3RLTk1IaGllbHRHZ1V0LU9meERRR2hiY1MxYVhIRVd2eUNDNDQ3X3hTOU5aLUFLX2l4VUVFNURpVkluYmZoaWg1UGFyN1lBeF83Wlc4U211Vzg5RlVLdC1vc1VfdDM4V1A0?oc=5",
-      "fonte": "ecxonline.com.br",
-      "publicado_em": "2026-12-23T10:57:35-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
       ]
     }
   ]
