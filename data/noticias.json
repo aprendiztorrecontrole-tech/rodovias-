@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-24T18:25:02.350959-03:00",
+  "atualizado_em": "2026-12-24T18:41:20.375889-03:00",
   "estatisticas": {
-    "critico": 13,
-    "alto": 16,
+    "critico": 14,
+    "alto": 17,
     "medio": 5,
-    "baixo": 12
+    "baixo": 11
   },
   "itens": [
+    {
+      "titulo": "Mulher morre em acidente envolvendo Porsche e Chevrolet na PR-423 - O Popular do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ3U3UnR0SThtZGpraGQ4YnhocTg1cTNNQ3MwTy1oMDdENW01SVRWTDFkRTVrRWdyWmU5QVJUQThSWG5zdG9DQmFvcFgyZml3aVdhX2gtVjVrRGkxeHlKZW5TTGlXMXRHanZFOXg0UVNxcVR3MTM2Zng5bXljTnFTWlllV0JfR1JCa1Vzb3hvR0ZDdS1PYnNz?oc=5",
+      "fonte": "O Popular do Paraná",
+      "publicado_em": "2026-12-24T18:34:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-423"
+      ]
+    },
     {
       "titulo": "Acidente na BR-369 em Apucarana deixa seis feridos - Nova Era News",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3lJa1BLaXMxamtENmVSRVdaRnJNcVg3d2FLQTN6VmstQjBYR2lxSVgxTXI3ckh2OGRkRnFDNjZnaDlRSmJuMF8xaWtxM2NLZ094WVA2R2ZpYV9heGJGOU9rRXRXYnFTWXRQRWZ0N0xWU3U4ZlR3Y2RzVTFLV0RCU2xEdTk?oc=5",
@@ -74,17 +85,6 @@
       ]
     },
     {
-      "titulo": "Acidente na BR-153 deixa motociclista morto em Paraíso do Tocantins - G1",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYkhXaTREd2l6RVNsdXpreFVScmdOOXFvUlBteFRfLU1ZY1VIay1SUjVNWDVnTUkydUhXNEk4RjJGN0ctWVJ0UW8zeVlEWmlPMVVtY1E3aERMTG4zRHBvT3pBUHdVNlRXdmJVZTkxd2daeGNZVXFPVFUwRGttRDJqRHVnWGRzekZwV2cxUERrc0dsNnJ2dEtSZ25weDgtQmphcmJ0Y2hkMzN3X0t4dGdsRWNPYXdna1QxUVdQXzcwUlJqWGJWMlROaFF4ekgwNDF1YVlGZGtkdXZHVVFn0gHrAUFVX3lxTE5jc1pEdGpDdUlVUU9MNjlHb2Z3U2lLY3BDUjJxcnZrX1FsZE9paTdhS0tHOUZsdkZZRUxzX2xnUk8ybXZ6Rm0tM2M1c1p0bVBGNkkxaXVOSmxLWXFYX1BRRDFvcjBoUG1QUEx2T0ZYbXZsZWx2NTZKNWlSVlMyVTVGWVhWRzdiNDZCVEVyR2stNm9IcWJOQTdZYnlPVTY5SnZKU2prVjctNEFRMXZJN3NfRlluMUlJTzFSQ1FKaFNtRkNDUkJsUlN3QUx6X1R3MmVlQkJkZFlmMTZERFA0dTg5a181dFRGdnlDOUU?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-24T16:54:32-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Capotamento na BR-277 deixa três vítimas e interdita pista em Paranaguá - SOT",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX0poQ2NiZnktd3kzdUVReWhEUW9MeDMtQ0t4a2UzZ19VWTU4eEJfdmtiMEtSQUdlTjIxYzZoVjE0TV9TZlR4YVg2aUZwRlRDV2N3a1M1b090RExKRi1GWU9aX0pxXzVxT3diakU1d1ZKTFd0T1Rmd1d1Y3kxLWNVWjhld29MbEJxV1RHaVVNX0p2WXA0XzFNRmtHZ3NrSzlNS0ZIY0I4bw?oc=5",
       "fonte": "SOT",
@@ -97,7 +97,7 @@
     },
     {
       "titulo": "Acidente na BR-369 deixa seis vítimas, entre elas três crianças, em Apucarana - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaXNDdl93a3BLUjd0dGFGTTl0NjFYZDVWbEVzcHB1RDJBR2FxOWNBYUZsWDQ4TEZNSkNHdWNoekhjdFRmU2dzcEdhR0RNN2FwUXI2dlJmVEZXTmpmUlhaRmRjXy11TVlQblVrYzRJc3lLOGhQRXh6U3ZoaW1HTFVqX2lXMFpqeVFnYmY2dUFGektWcDhiZHZQa0tJb2FuYU1mUHphbXdmSF9VdGJZYi1ja3FjMkt3SkU5NFVBcktkRC1JNVoyTTJYNE530gHUAUFVX3lxTFB5alZBdExFRHN2MzFNMzJhdjhIMkpCM1VNakhmbmN5QXM5SGJFV3paYXEzNlM1ZTN6SmxESGVjYWNkSzAyT0lwS0M1eWtSekFUdGZzVklpT05lV1BNcmlSRExYRl9rbjF0clpRX0dYRmlVTWUxVTBNendlVXE3bE9nMEh2a1ctX0lfaHp3UHJ4ZTduNnJUVFdRcFhIMmtiU205dlJuRkdCWFRTRGNNOTVfUzFQY1dMbWdqLWJrUXNOejU5bEZ6NEdodGJhbG1zaTJPT0dQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaXNDdl93a3BLUjd0dGFGTTl0NjFYZDVWbEVzcHB1RDJBR2FxOWNBYUZsWDQ4TEZNSkNHdWNoekhjdFRmU2dzcEdhR0RNN2FwUXI2dlJmVEZXTmpmUlhaRmRjXy11TVlQblVrYzRJc3lLOGhQRXh6U3ZoaW1HTFVqX2lXMFpqeVFnYmY2dUFGektWcDhiZHZQa0tJb2FuYU1mUHphbXdmSF9VdGJZYi1ja3FjMkt3SkU5NFVBcktkRC1JNVoyTTJYNE53?oc=5",
       "fonte": "TNOnline",
       "publicado_em": "2026-12-24T16:50:32-03:00",
       "resumo": "",
@@ -338,6 +338,17 @@
       ]
     },
     {
+      "titulo": "Jovem de Rialma morre após dias internada em Uruaçu, vítima de acidente na BR-153 - JORNAL DO VALE",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWQ3RG1zakpkeWo2S25pWEVycVBxTW56S1pDT0N3Y2JsVTFCNmhHR0g0dzNxUzZhRFY0NHJrTXRQdU50WVM0Z1R0cUloVHZUU2d3b2ZUQ1RWX1N3dDEwc0UtbjZtT0hGVU9mQWpVQ1JKTkQtVi1mR3huTlBVczVpSnZrdHRjZDB6dUk2cWpaLTBvTEhCcG1pZEhxTFdYT0trT3BLS0ZBVEZJdw?oc=5",
+      "fonte": "JORNAL DO VALE",
+      "publicado_em": "2026-12-24T12:32:29-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Acidente com pelo menos três veículos deixa uma pessoa morta na BR-277, em Matelândia - Catve",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1hIUmNnclZhRGFSUGUxRVFGNjdOS3FaVy1EUV9EbjM5dFd1SzgwNEFYdFJnWUUtRUZ0emJybng2cnFudUpIc1ljaGgyeWl5YlJaTzdxaUQyZnBkSFByZWVBREJldFpNTU9lbG5abHI1SXdLYmpXY1lQd1V0NUktM1Yyd0ZVQlBLazU2VEF1LWtYN0RtNFNpZ1BYLXlneTZ6bDNZWllkNXlva2hEdlpwSmV6QzlkZzZOZDc4?oc=5",
       "fonte": "Catve",
@@ -379,6 +390,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Empresário Valécio Granjeiro se envolve em acidente fatal na BR-116 - Diário do Estado",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZFkycmszZ0s5UUtMSHZHWTFDdkNUNVdxOG8wU0FqNkRzVmx2eDdTdklVeERqQlBTQ013OGNrcExBaXNkeS1iYkl3bWdxX1BHN3dTLWtLbVBJUDBmTFZfZ180UDN5TE93b2JBak1PQ0NWWU9pZ2FKV05HSUphMk5zazJNSUdhb2tBT19kSlMwRE9HTWVUM3Frdkk2YUZycFowdVE?oc=5",
+      "fonte": "Diário do Estado",
+      "publicado_em": "2026-12-24T12:03:28-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -500,17 +522,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-290"
-      ]
-    },
-    {
-      "titulo": "Movimento Pró-Vidas pressiona governo federal por acordo de reassentamento na BR-381 ainda em 2026 - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQXJ2d21SS01LRnp1Y2c5MGhkazZaVklmUF96OWZRUm5SR24xQWtPcUROZkRQZGhlUkd2R05VUTdlSXlvcHdaSmJEa1pIM01qZVpTaFBaSXc3WkFGYTkxZDBsTExkZHdZX1dYYXloV2ZUcUxJZm9YbnA2aFVLSEltTnpYLUJKZEFnSHhRdTFOQko3eW1oZjc1OEZOUXZnWTRvUmY3bzBhcVg1Wk5lX3NIeFVFYnVzcC1wMmJLczVXX1NiakdpWjJDYm5pb3JrUmJEWFE?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-23T18:31:15-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
