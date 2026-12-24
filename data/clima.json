@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T14:05:31.837633-03:00",
+  "atualizado_em": "2026-12-24T14:10:45.616980-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -290,6 +290,24 @@
       "alerta": null
     },
     {
+      "cidade": "Cubatão",
+      "uf": "SP",
+      "temp": 35.2,
+      "sensacao": 43.5,
+      "umidade": 56,
+      "chuva_mm": 0.0,
+      "vento_kmh": 4.8,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 35.8,
+      "min": 27.0,
+      "prob_chuva": 31,
+      "chuva_prevista_mm": 0.1,
+      "vento_max": 9.3,
+      "alerta": "Calor extremo — verifique pneus, freios e temperatura do motor"
+    },
+    {
       "cidade": "Jacareí",
       "uf": "SP",
       "temp": 34.3,
@@ -305,24 +323,6 @@
       "prob_chuva": 56,
       "chuva_prevista_mm": 1.5,
       "vento_max": 13.0,
-      "alerta": null
-    },
-    {
-      "cidade": "Guararema",
-      "uf": "SP",
-      "temp": 34.3,
-      "sensacao": 38.5,
-      "umidade": 40,
-      "chuva_mm": 0.0,
-      "vento_kmh": 6.6,
-      "codigo": 1,
-      "condicao": "Predominantemente limpo",
-      "icone": "🌤️",
-      "max": 34.3,
-      "min": 20.0,
-      "prob_chuva": 62,
-      "chuva_prevista_mm": 0.3,
-      "vento_max": 6.9,
       "alerta": null
     },
     {
