@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-24T18:41:20.375889-03:00",
+  "atualizado_em": "2026-12-24T18:56:07.325415-03:00",
   "estatisticas": {
-    "critico": 14,
+    "critico": 13,
     "alto": 17,
     "medio": 5,
     "baixo": 11
@@ -16,6 +16,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-423"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-277 deixa uma pessoa morta e outras feridas em Matelândia - oestenoticias.com.br",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGlyVFg1VE1yRVhQTW9Kb2tGMC1saVNaU2hjdDJ0Q1hOcEpoaERGUVp2UlNsNTdIMDh0VVNqN0tGbmF0VE9GdkRNTDYyWDhVcF9OdzJzcnJQRVNSTldTeV9ZWWY0VEx1RGF6UndtUmR2UlM0NzQxOUE5QTd2SHFzOHdCZVRvYWViS0VTRkFaLTl1cDVsdFhrZEpiZzVRdEZIZmtwR29yQmRNNG5QR2M3WFlYVmc?oc=5",
+      "fonte": "oestenoticias.com.br",
+      "publicado_em": "2026-12-24T18:25:32-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -97,7 +108,7 @@
     },
     {
       "titulo": "Acidente na BR-369 deixa seis vítimas, entre elas três crianças, em Apucarana - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaXNDdl93a3BLUjd0dGFGTTl0NjFYZDVWbEVzcHB1RDJBR2FxOWNBYUZsWDQ4TEZNSkNHdWNoekhjdFRmU2dzcEdhR0RNN2FwUXI2dlJmVEZXTmpmUlhaRmRjXy11TVlQblVrYzRJc3lLOGhQRXh6U3ZoaW1HTFVqX2lXMFpqeVFnYmY2dUFGektWcDhiZHZQa0tJb2FuYU1mUHphbXdmSF9VdGJZYi1ja3FjMkt3SkU5NFVBcktkRC1JNVoyTTJYNE53?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaXNDdl93a3BLUjd0dGFGTTl0NjFYZDVWbEVzcHB1RDJBR2FxOWNBYUZsWDQ4TEZNSkNHdWNoekhjdFRmU2dzcEdhR0RNN2FwUXI2dlJmVEZXTmpmUlhaRmRjXy11TVlQblVrYzRJc3lLOGhQRXh6U3ZoaW1HTFVqX2lXMFpqeVFnYmY2dUFGektWcDhiZHZQa0tJb2FuYU1mUHphbXdmSF9VdGJZYi1ja3FjMkt3SkU5NFVBcktkRC1JNVoyTTJYNE530gHUAUFVX3lxTFB5alZBdExFRHN2MzFNMzJhdjhIMkpCM1VNakhmbmN5QXM5SGJFV3paYXEzNlM1ZTN6SmxESGVjYWNkSzAyT0lwS0M1eWtSekFUdGZzVklpT05lV1BNcmlSRExYRl9rbjF0clpRX0dYRmlVTWUxVTBNendlVXE3bE9nMEh2a1ctX0lfaHp3UHJ4ZTduNnJUVFdRcFhIMmtiU205dlJuRkdCWFRTRGNNOTVfUzFQY1dMbWdqLWJrUXNOejU5bEZ6NEdodGJhbG1zaTJPT0dQ?oc=5",
       "fonte": "TNOnline",
       "publicado_em": "2026-12-24T16:50:32-03:00",
       "resumo": "",
@@ -393,17 +404,6 @@
       ]
     },
     {
-      "titulo": "Empresário Valécio Granjeiro se envolve em acidente fatal na BR-116 - Diário do Estado",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZFkycmszZ0s5UUtMSHZHWTFDdkNUNVdxOG8wU0FqNkRzVmx2eDdTdklVeERqQlBTQ013OGNrcExBaXNkeS1iYkl3bWdxX1BHN3dTLWtLbVBJUDBmTFZfZ180UDN5TE93b2JBak1PQ0NWWU9pZ2FKV05HSUphMk5zazJNSUdhb2tBT19kSlMwRE9HTWVUM3Frdkk2YUZycFowdVE?oc=5",
-      "fonte": "Diário do Estado",
-      "publicado_em": "2026-12-24T12:03:28-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Motociclista morre após batida com caminhão na BR-153, em Paraíso - Jornal do Tocantins",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQnpEU3FQN0JITzRxMk9qNEhGcFZHTktwNndkUFJpZ0pqZXoxdFI3dlBGWjBOUVZVbjNKRjdxWWZYUm5vczhwR2lUUkl0ZkFlbEc4UkNLa2VOdnU0dHFzVHR4QnlReFFFMnFxVEhpUF9jSWx4YW95a2Z5YlpNQXMxcWFZVEJvU0dNdVJaYkhmZnJzeDhuaGpkY1M1ZE5XanZUQUZvbG1nMEdfYzJjUVVCNlM2VEFBNU1TdEdn?oc=5",
       "fonte": "Jornal do Tocantins",
@@ -511,17 +511,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Adolescente de 16 anos morre atingida por reboque na BR-290, em Eldorado do Sul - Agora RS",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVV90VFpfeHVWdUtQZmF0Q3NNVEdGbDVVOEMydXE0MmdmTTlQaDNBc212SFlhR1BDeHEtcnZ5T0dQOV9RRThMaERnN0MwU1JvZWd6TkF3ZGg3MTJ5MUVNY0VVbUNWODlXVjBzd1NRc3Z2X0JTTzNWcGJpODlCOEpVb3BMa3dmd2lBYUNuSGV1Q1VtUktBSURqSUlRbWQ?oc=5",
-      "fonte": "Agora RS",
-      "publicado_em": "2026-12-23T18:43:39-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-290"
       ]
     }
   ]
