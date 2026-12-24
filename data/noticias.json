@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-24T17:46:45.834362-03:00",
+  "atualizado_em": "2026-12-24T18:01:09.282360-03:00",
   "estatisticas": {
     "critico": 12,
-    "alto": 14,
+    "alto": 15,
     "medio": 4,
-    "baixo": 12
+    "baixo": 11
   },
   "itens": [
+    {
+      "titulo": "Acidente na BR-369 em Apucarana deixa seis feridos - Nova Era News",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3lJa1BLaXMxamtENmVSRVdaRnJNcVg3d2FLQTN6VmstQjBYR2lxSVgxTXI3ckh2OGRkRnFDNjZnaDlRSmJuMF8xaWtxM2NLZ094WVA2R2ZpYV9heGJGOU9rRXRXYnFTWXRQRWZ0N0xWU3U4ZlR3Y2RzVTFLV0RCU2xEdTk?oc=5",
+      "fonte": "Nova Era News",
+      "publicado_em": "2026-12-24T17:59:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
+      ]
+    },
     {
       "titulo": "Acidente na BR-369, em Apucarana, deixa seis pessoas feridas, entre elas três crianças - Jornal Repórter do Vale",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV2k4OTdBLUkzalljRFhpREFQbUUyaFBjQzdrQmZVWW53ZjVwNFNXR1d4SXhCWmIzelllYlA5YlZVa0VMMTRIRWlNeWRiU2MzLVlKQ1ZlSER4dWZBcERTeFRrbU9fU0k4QUJjYnBZc2I2RHp2TzBvcV9lemN5VFQ0eGRIUTdtaXU2VFFzUmFydjBwbnNjNVJyaXhYdlBmQnRydEotLW5MMTJXdk5wTXBqMDJmSjQyYmNE?oc=5",
@@ -85,17 +96,6 @@
       ]
     },
     {
-      "titulo": "Colisão contra anteparo (guard-rail) deixa seis pessoas feridas, entre elas três crianças, na BR-369 em Apucarana - Canal 38",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ3JBN0xBQWdrOW1yNWZBMVJaZTMxMWswYWFXWFJUOFZqWjl6OXg1VXVOUHVxWllaRVJrT2NsWTJvbm1RWDl5alJDSkIwVTAzX2JDajlNNWhmT3BWTHhyYXY0dW1KOWRVcmt0ZnZlQ0xkek9tTlFyaEJoeWRlVzV3cVl4cGx4WlgwdEM4OHZwckloOVM1Ry1ySEhqMzJaMFFycWJ3dlVQTG9VTlpHWEZyNFZWQ1ZIc1dIeFRHM1p0LWFVTkpoTzFXbElZcGVIdw?oc=5",
-      "fonte": "Canal 38",
-      "publicado_em": "2026-12-24T16:43:09-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "Mulher morre e três ficam feridos em batida frontal entre Porsche e Onix na PR-423, em Araucária - Folha de Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SeUQtOHdMc1I1eHZGZDRjeDVfY2lYUTZjcERsR0c3c2NKb2s3ZXFGVnQ1TXJVREx6M2N3YnY5QUU5czBTTnRrdk14ZFVJZjFnRFdQeXd5cHlVdDg2OG9fS3NxeXJ1SVE5aXBlNFRDdXZURl90dGFvMU9R?oc=5",
       "fonte": "Folha de Curitiba",
@@ -104,6 +104,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-423"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-277 deixa uma pessoa morta e outras feridas em Matelândia - Educadora AM 630 - A rádio povo!",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWExlaHRjdV9DVUhTLVNEQzI1WVgtblkzZXdkQXBoVDE2VFRPTF9BSGJsZmJ5Yjk5b3hPMW05X21BaXdfQ3gwaEVzekZadlctdklzWkxyM3hBSXZNUWNNQTVMdVhhVDJkQktCWWJHdU9qNkVqS2QyR0phZEdsTUxTNzN6eG5SR3FSWjlZRWhBdF9XZExtVWNfUWFURG5UZmZKTVlad3FnTV9Qd1BXcXVlby1iMWRnQ2I2MDNfZ1JodDNFSzdLRUE?oc=5",
+      "fonte": "Educadora AM 630 - A rádio povo!",
+      "publicado_em": "2026-12-24T15:34:43-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -135,17 +146,6 @@
       "publicado_em": "2026-12-24T15:19:37-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Grave acidente entre carros interdita BR-277 em Matelândia - Educadora AM 630 - A rádio povo!",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQklQVEM3anZqN0duX2FHM29JYmltM1lTcVZNdUhLOTFqOTFwX2xOWF92R1hzTC1WR1pRZWx1cE5SY2gxQ1g5NnZ1azNVbmt0TjBlc2JUQ3p1QVl6VG9OOEh0bmE5elBGenpjY2k3cUctT0o5M2p0Y2FVN0lIQjhsa1ZINzl1Mzh6OTFReDhQcFBoaFI3VWdJTU5NNzRfcWVremo0cm02VmI5ZUduNFJXRmp4QQ?oc=5",
-      "fonte": "Educadora AM 630 - A rádio povo!",
-      "publicado_em": "2026-12-24T15:19:32-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
@@ -206,6 +206,17 @@
       ]
     },
     {
+      "titulo": "BR-277 deve receber 25 mil veículos nesta véspera de Natal entre Curitiba e Litoral - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLTdNX0p2OV9jdElGWi05cVNYVHBxeXBUV0xtcXY5ai1uWHY3blVkZUlTSXRyQUFTRTJpbGF0UmVzYTk5Y3dpb1psVnR5eHRaWlhjb1VmQVpMWEt0cU1WTmZUR1J6M2VwY1VKR0tIVXRNMTVmY0lxWTV0amdwdzUwMjdjT0NoSGFVcGtyOWxMVEJSRi1UZW5Mc2lHZWp0dy1Xc1drYmx0YXMzTV9GY2dmV3hVYWdKcXhTZ21tTw?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-24T14:20:54-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Presente de Natal: Cão que desapareceu após acidente na Fernão Dias reencontra família - Terra do Mandu",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSkhidzkzN3gydDV5OEVmTkFsQXU0OGVCYk9wQlBjcjViaF9COVBESjRlMzhlM1NBZFZRelRoMWZQdE56S2JMeXBXc0RKeTM4aEE5R3pObVBPRmRzUHhKSFVoT0Fvb2pTQzZld2lUQnVyQVNDdUpEUFl1b2pUUk1lYURuR0lNaHNORDB3MmRBM0R0OWxzbkhEYW56bjdlUUs3QUpHZWtlTktza1FYRmZiQnRmaVU1Z2NsRXRuQ0Ywdnlrdzktc191eFpid3dtd0t0?oc=5",
       "fonte": "Terra do Mandu",
@@ -225,17 +236,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Acidente entre caminhões provoca fila na BR-277 - G1",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQnpVTE1VMWJvdVFHNm9fMHFORElnMUJGeHo3MHh6cGhIcjFSSUwyRzdIUDJwQzFfZlUyY0pET3Y5MmlLUG12RTNrZE1KR2wtQXpVUHlMd25sb2dpLXJnTEltcW4xSU9jcDNYQlZrcUR1STBPT2Rta0llMUxsQzVYY0pmeWRlZHZyVDAzTDBMNzNKQlZod0tpcjNpTTFzT2x3VG5YNlEzbm1zd1RUb1pFWE1DTlhYRVFLTzROdFl1bXBJZ0pscWptdVFTWktSNEVuVkRoajhR0gHkAUFVX3lxTE10Tl8ySWoxWFB1dlBvZ0dDa2lzTFNqQ3diRU1sMHpnQzd1WHlvV2diN0xRLW1GNEl5QWVEdEVzaDRtVUdUODYwcktUWERzdzNDWUh2b2o5a3JaYno3bXVJWUNBM0ZrRXBFOUNndmpHeWc5dGs1dFFRWHBndWptQWhUcXZCNFF2MkppdWZIT0VpdXRQQ25ENU01RmNSYzUxTlBWVkdyeFlVLTNfV0RETEdnS0tzcWZJWW54NmhGVF9QeTBCaUtPbHVxVEVGQ0dXeVFXVVJNTnV0TURhVTFmT1FjdHA5Ug?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-24T13:49:42-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -327,14 +327,25 @@
       ]
     },
     {
-      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de quinta-feira, 24 de dezembro de 2026 - G1",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2tWOURRc2FXeTh6MjE2SkdrWGNGRXFOSzZvdXRQbXBfYzhZeHlPQnZfRFlQR1JVaVFzdU9VNGxiU054a1k2Q0w4ZWhMTFN1cWhRd3lMWFd4ZllJMnhsRU10YlpnSGNBNXBfRUlCQlJZRkNwQW1wb0JjeGdKX2s4RkhnRS1mclJCeWV1TkVVc0JmY3RJZ2ppb0EzbHppOWdxb3pVWVZYN1pESVNtRGprM1NBSW9IZWktQ3pGNUdTYmZMWEl0?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-24T12:07:15-03:00",
+      "titulo": "Região: Carreta pegou fogo após acidente na BR-116 - Notícias VCA",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObi1IaFFjeFY2VFN1OWZEYjAzbVRDTm1FSDFtRGtuYURoZkdVdEIwVXBqT3FybllxQkUwaUgxTC1CTG5BTS1yLTI1Y1VTbEF2MjBIckJ1WEVYR1hIZXRnQjFheFpGWVZLUzFreE5sY0taOW4yMnpPR0VwWGROZjVZTm1pTXQ3dFA4cjlrb3E4ZmVNUQ?oc=5",
+      "fonte": "Notícias VCA",
+      "publicado_em": "2026-12-24T12:15:32-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "alto",
       "eixos": [
-        "SP-330"
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente entre caminhões provoca fila na BR-277 - G1",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNHZrTk1rWWRiZmFYNmRiT2pzTUdkNWxCR3NDRnM3M3JOSkV5OVpYRDF0S1M4T1JBSnBnWHZRdHRhNkxpd09Oei1vWE1ESkZfUzlkNTFnZlE0NVVjWkNMdGVvblY2V2x1c1A2Y1p3Y0xwRE9IYmJYdXpTbkxzcW5ONFpqQ2tXN0Rndko3ZFhCLWt6cld5bEpMSDZiZnAyS2VPQ0JVSGdzOTkxaEFjZlVYLVJnajY0cmJReGVpWF9VY9IBzgFBVV95cUxNVmhwdU1Wc1lodU1nN3YzTHRSR1dWMmh2bUpLZC0xTVF2NEQtM0xQY2ZuYmZiUFRLWEJzV3JLam9HSlJHOW9uS0JpQXlKR3BYck9kazBNYTd6b0JtU3Fma0JDRG1WQmhTcHhYeENSbExGcDJ3N1BSWGNmdlpTY1Y1NEtDTzQ2M2Z0VlZ4TjFYNUJQWi1Lc3ZxanFGRm9KbUhPVGtZbHdhOS1yU0lVZWlSNElPdXZnOUx0TElWWDlxMUJJTGo4bVYtU2NlZ1ktUQ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-24T12:07:52-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -407,17 +418,6 @@
       "titulo": "Fim de ano: Mais de 730 mil veículos devem passar pela BR-277 entre Curitiba e o Litoral - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQVVCY0xhbm43a1BwM25SeTIyMFdkTTZtWnZUeFBJQUFvQnpUcGhFWmFpS3BpWXlXaXN5V004NjBPcElkSGN2SVlZX2pZU3dNbWVEWFRNZ3NGMFpkY0ROTUFkd0ZEb1l1b1dGNGNfNTRkVnVvUHZGWVRuY2RzNV9KTlB0RXVWaUJwWnpRQi0yUTdvNUVtMWJMT0ZoQm9KOGgtejR4NkViMm96azZiMjNXTnpFZw?oc=5",
       "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-24T09:07:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Year-end: Over 730 thousand vehicles should pass through BR-277 between Curitiba and the Coast - bntonline.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkphdmdPeU5zUWRZVGgzT0VBZUdPRDVhYjRyaEZMUExTaFduRTFlQTFxMHU5VklTN09Tcm1nNlJKMElQNUpKNG1TR3FQX0p4OFcyS3dWdzhubU1zQ05JbXdGYlA3ODhuZXE5eFlqVFdZYThrSWFQemZ5QTA2YnNkZl9LUGdrclBPaUlaTl9hNXBPNGxaZ2kwM3RmVDI0OUVsZFFHTUdaYzh0T0czRGptRWFnVDNpcEo5M1FoT0VFUkFyY0xibndQVA?oc=5",
-      "fonte": "bntonline.com.br",
       "publicado_em": "2026-12-24T09:07:00-03:00",
       "resumo": "",
       "severidade": "baixo",
