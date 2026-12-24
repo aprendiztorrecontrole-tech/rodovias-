@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-23T22:38:13.163072-03:00",
+  "atualizado_em": "2026-12-23T22:44:11.112993-03:00",
   "estatisticas": {
-    "critico": 11,
-    "alto": 15,
+    "critico": 10,
+    "alto": 16,
     "medio": 2,
     "baixo": 16
   },
@@ -107,17 +107,6 @@
         "BR-277",
         "BR-373",
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Rodovia Presidente Dutra tem pontos de tráfego intenso em quatro trechos nesta quarta (23) - Costa Norte",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORHF4OGt4THY5ZWlScGVkRzJOalRkUVpMNmtsVzA4LTFPWmF6VWRZYTc4bFUzTjlENDI5cTRGNUdlbHgzenYzN2lvVkJEQUliVnhkbTBDdlh4WHJWNHh5SVRzSUc4U1d0czROUDVDRWFsZWtDT2RoOUpCRk9TNE9pV3FtUnN1YUpTTWR4c0o2dnR2cHRVQi1nY2xWREdMaWw2NEJvTUdQQTl6UlRTWFU2cEpIbEZWbDZ1NGdPY2Z1b0NXUHhCNlJIRGUtU2hRZ2s1cHNwRXhaM1PSAd4BQVVfeXFMTnJwU3dZVDBrX1l6bVd6aVllQ3FDNmVlYmdSOVFiVW1DcGlWNkxVQVFUU1JGN25iQk02TTJKRXc5WDBiNWtTZWN0cHR3dTBmYkpSQUZrUlREMnRkQjI5TjZWUWFJeWNLa3FiOV9NcWtTMVpnM0hISXd3OERfSU91U0tzWFYtSC1tQ1ZyOThxeTdXck5pbHl0clFvWjlmZjg5akNIc0E5UlVsNE04OVFjRUJscE5yQzVNWDNfQWxWME1PR1VaTWhlWlFrVmlxSUt1WTJZQkxIZTg5cXcyVXpn?oc=5",
-      "fonte": "Costa Norte",
-      "publicado_em": "2026-12-23T15:05:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -322,17 +311,6 @@
       ]
     },
     {
-      "titulo": "Tragédia na BR-101: jovem morre atropelada após cair de moto em Joinville - TVBV ONLINE",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOEpnRUxvdzVwU3EtdXV4cTBiZUcwcmQxemxxRU5HTVh0Y2VSc1p6LVhmaTQ4aERuYlZyNnZJWlotMnhVQjYyaDdibng1b2FrYmQ0R0ZrandBc3RSaTVBcWhqcGRFS2o1b0ZFRUdYS0JSajRycXJsQjhsVGtrUnFNSUJXenNsMEl5ZXdfSWR4OHI4VjdUZmtCaEE4b3Vjdw?oc=5",
-      "fonte": "TVBV ONLINE",
-      "publicado_em": "2026-12-23T09:44:52-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
       "titulo": "Bebê de sete meses sobrevive após ser ejetado de caminhão na BR-476 - Portal da Cidade - União da Vitória / PR",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeWUtTmRjcjZST1lwN1MyeHJmTUNCeXhjeGlXU1FKV1ZRNXB3b25VVjYxeXdXQzVjNFdwbDc0SHdETk43d0FSWVVzdDJHeVdoNElLNEVZUkRjN19rLTZ0YkpqNEw2Y1BVYk1YNmgtX2hBUDQxdDFNSlZyaUlKRkhjSUZDV2JCLW5GNFBwU3lzb2piV0hPSDBlZ0l4R1puRjJqV2kyN2J3X3FXM2loUWl2WEVPQXgwRmdzbUIwWmhnTk80ZC1RTzljbm1B?oc=5",
       "fonte": "Portal da Cidade - União da Vitória / PR",
@@ -374,6 +352,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Colisão traseira entre quatro veículos provoca congestionamento na Via Dutra em Taubaté - AgoraVale",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaHZzcklsMkF0QW12VGZvcVJ3UWFRZDhmcXp3TXpEV0RpREpCNlJnZF9RSkZFOVp2dHJQVGtBcHZpbEdXeU5BYXJuWHBITnZULW5HT3dQWElHN0FEd1dBWXFvYmhjb3ZSNTJETTFnamxOU2tEQ3hPRmk3aEtmNXpNdGJJRTk5MnR5cE5JdVlxRk82cERleG1jQ0Z0R0drTVBfbDdBdU0zMEhZUFpHNDhnSkJBUnFjcTh2dzRXc25kblNJQURvN0VpZlR3?oc=5",
+      "fonte": "AgoraVale",
+      "publicado_em": "2026-12-23T09:01:14-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -473,6 +462,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "BR-277 deve receber 730 mil veículos entre Curitiba e o Litoral neste fim de ano - Associação das Emissoras de Radiodifusão do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVm1DMHVERUljTW9GTWwtOW4tRGkzQy1aNHloalBIUnJjM1VicUZaQnRZMEd4OTFYV1IwNTFGYnlWa2ZXVkZHWkFKdERVTFVSdUtaeng5cEd3czNXMl9GdWUyYWtaY09UMTBfSzJxY20zWlREbU5LNG5hSFRqbzBocFVNblBnTExEenFBZmRySkxfa1BjZUsyMnlvMkxfbW41NE1kclE5U0hHSDVUd3g4?oc=5",
+      "fonte": "Associação das Emissoras de Radiodifusão do Paraná",
+      "publicado_em": "2026-12-23T00:51:51-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
