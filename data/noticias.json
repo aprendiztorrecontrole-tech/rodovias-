@@ -1,12 +1,45 @@
 {
-  "atualizado_em": "2026-12-24T16:33:03.578173-03:00",
+  "atualizado_em": "2026-12-24T16:57:58.472425-03:00",
   "estatisticas": {
-    "critico": 9,
-    "alto": 11,
+    "critico": 10,
+    "alto": 13,
     "medio": 4,
-    "baixo": 16
+    "baixo": 14
   },
   "itens": [
+    {
+      "titulo": "Capotamento na BR-277 deixa três vítimas e interdita pista em Paranaguá - SOT",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX0poQ2NiZnktd3kzdUVReWhEUW9MeDMtQ0t4a2UzZ19VWTU4eEJfdmtiMEtSQUdlTjIxYzZoVjE0TV9TZlR4YVg2aUZwRlRDV2N3a1M1b090RExKRi1GWU9aX0pxXzVxT3diakU1d1ZKTFd0T1Rmd1d1Y3kxLWNVWjhld29MbEJxV1RHaVVNX0p2WXA0XzFNRmtHZ3NrSzlNS0ZIY0I4bw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-24T16:54:23-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-369 deixa seis vítimas, entre elas três crianças, em Apucarana - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaXNDdl93a3BLUjd0dGFGTTl0NjFYZDVWbEVzcHB1RDJBR2FxOWNBYUZsWDQ4TEZNSkNHdWNoekhjdFRmU2dzcEdhR0RNN2FwUXI2dlJmVEZXTmpmUlhaRmRjXy11TVlQblVrYzRJc3lLOGhQRXh6U3ZoaW1HTFVqX2lXMFpqeVFnYmY2dUFGektWcDhiZHZQa0tJb2FuYU1mUHphbXdmSF9VdGJZYi1ja3FjMkt3SkU5NFVBcktkRC1JNVoyTTJYNE530gHUAUFVX3lxTFB5alZBdExFRHN2MzFNMzJhdjhIMkpCM1VNakhmbmN5QXM5SGJFV3paYXEzNlM1ZTN6SmxESGVjYWNkSzAyT0lwS0M1eWtSekFUdGZzVklpT05lV1BNcmlSRExYRl9rbjF0clpRX0dYRmlVTWUxVTBNendlVXE3bE9nMEh2a1ctX0lfaHp3UHJ4ZTduNnJUVFdRcFhIMmtiU205dlJuRkdCWFRTRGNNOTVfUzFQY1dMbWdqLWJrUXNOejU5bEZ6NEdodGJhbG1zaTJPT0dQ?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-24T16:50:32-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
+      "titulo": "Colisão contra anteparo (guard-rail) deixa seis pessoas feridas, entre elas três crianças, na BR-369 em Apucarana - Canal 38",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ3JBN0xBQWdrOW1yNWZBMVJaZTMxMWswYWFXWFJUOFZqWjl6OXg1VXVOUHVxWllaRVJrT2NsWTJvbm1RWDl5alJDSkIwVTAzX2JDajlNNWhmT3BWTHhyYXY0dW1KOWRVcmt0ZnZlQ0xkek9tTlFyaEJoeWRlVzV3cVl4cGx4WlgwdEM4OHZwckloOVM1Ry1ySEhqMzJaMFFycWJ3dlVQTG9VTlpHWEZyNFZWQ1ZIc1dIeFRHM1p0LWFVTkpoTzFXbElZcGVIdw?oc=5",
+      "fonte": "Canal 38",
+      "publicado_em": "2026-12-24T16:43:09-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
+      ]
+    },
     {
       "titulo": "Mulher morre e três ficam feridos em batida frontal entre Porsche e Onix na PR-423, em Araucária - Folha de Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SeUQtOHdMc1I1eHZGZDRjeDVfY2lYUTZjcERsR0c3c2NKb2s3ZXFGVnQ1TXJVREx6M2N3YnY5QUU5czBTTnRrdk14ZFVJZjFnRFdQeXd5cHlVdDg2OG9fS3NxeXJ1SVE5aXBlNFRDdXZURl90dGFvMU9R?oc=5",
@@ -305,17 +338,6 @@
       ]
     },
     {
-      "titulo": "Polícia investiga localização de corpo em área rural de Nova Bandeirantes - notícia infoco",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcjZpa0N4UjdFUEREb004Um1IYlZoM2l5MkZudlRoenFOcXNFTkJVYW5NNEZMVk5WWWtYNWRyUWc4aDhna3JwWEFqTHZDaHphTDdDajhyQVNZN1lGXzlWRjF5RDRtT09aYml5eWVuSUFQeU8yOHZuQ3RIM1l3YzI3OHhfdldqTy1Hb0dVTHBrWlZfaUFSQmhrMzVRSnkzOUNfUlZ6X3dvRXBOZl9BNzQyQUpQcFdiTG9JSldXLQ?oc=5",
-      "fonte": "notícia infoco",
-      "publicado_em": "2026-12-24T10:34:16-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
       "titulo": "Obras na BR-153 preservam grafismos históricos da Pedra Criminosa em Jacarezinho - PortalJNN",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRFZIMVpNWkpmNzM5cGpLRnNXWVhFTDREZTYyNEZqNmc0TWR2THJqWWZ3T3ExVUNLMmNWa05KU3RUTGJ6MVBxZEZtZER5T3A4NWJFTjFuYTFqUEpjWEJtTHZROTNsaVMzZzEyZjlPVlJ3SWsyU1VoREl2X29wWFRaX3gyeFZZcTVoTXRBQ1VuS0U5RmhGSXllaVFFMUF0X3dDTVBsNTBCdDJtU3RXd09pa3FxQzNWZw?oc=5",
       "fonte": "PortalJNN",
@@ -434,17 +456,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Mais de 730 mil veículos devem passar pela BR-277 entre Curitiba e o Litoral nas festas de fim de ano - Folha do Litoral",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVlJMcUFDSWttTjFHc2RRdXJWWDI4UmVmbW5RbkdWbURJeS16UWF1SlFVNWpzOVRrODlZcFFwX1NoNFdGRUlONkNUa2VzNk1Da3daTDVtTzhJSGhJLTRBVTVkTURrY3gtdTNLa2FTZW8ydkdYbVlBbTNMaFFqQ2JYYjJ6dlhfSjdtOW5MQnJ5NXFiRWMtdTBxaFE0SERIakVPSjVMVzBrNThGUTBuTGVkSTFralVWMXBGbTlZMGcwOWpPZElXbVhjNnNNMU5yUHloOUN6WmNfZnZEOHQ2TFluWWF1eGMwdw?oc=5",
-      "fonte": "Folha do Litoral",
-      "publicado_em": "2026-12-23T16:54:17-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
