@@ -1,12 +1,45 @@
 {
-  "atualizado_em": "2026-12-24T17:17:48.223791-03:00",
+  "atualizado_em": "2026-12-24T17:32:31.034360-03:00",
   "estatisticas": {
-    "critico": 10,
-    "alto": 14,
+    "critico": 12,
+    "alto": 15,
     "medio": 4,
     "baixo": 11
   },
   "itens": [
+    {
+      "titulo": "Acidente na BR-369, em Apucarana, deixa seis pessoas feridas, entre elas três crianças - Jornal Repórter do Vale",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV2k4OTdBLUkzalljRFhpREFQbUUyaFBjQzdrQmZVWW53ZjVwNFNXR1d4SXhCWmIzelllYlA5YlZVa0VMMTRIRWlNeWRiU2MzLVlKQ1ZlSER4dWZBcERTeFRrbU9fU0k4QUJjYnBZc2I2RHp2TzBvcV9lemN5VFQ0eGRIUTdtaXU2VFFzUmFydjBwbnNjNVJyaXhYdlBmQnRydEotLW5MMTJXdk5wTXBqMDJmSjQyYmNE?oc=5",
+      "fonte": "Jornal Repórter do Vale",
+      "publicado_em": "2026-12-24T17:25:57-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
+      "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277 - Diário do Sudoeste",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeXdQMldGWXhpcDl6b3BfNHdzakhXZDJfQnJrcHpmcjRGb1lLRHF0WkgxOEZ5MEJzZVdLVlFXR1lpX2RXUjNHQlRzcnIta0s5MHJiVVlraXFKcERpNXlVNi1hQ3B0MHNBQmp5a3ZvU3Bldk05MnBhclNqNGsxUEppQ3pRS3VnTmEwNGJMaA?oc=5",
+      "fonte": "Diário do Sudoeste",
+      "publicado_em": "2026-12-24T17:16:58-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Pai e filho de 10 anos morrem em batida frontal com três carros na BR-277, em Matelândia - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42YTRkcm1lTGVpSlNIM1dLUHRFa0RoUmZkMm9Id2JUU295c3BDNWJ2SXJ4R3ZHS3hYb2hndjdObjVxb2VETjhxM1FRdm9PS0Z4YTZ1Q3EzdUo0VXNrSXM3RUhTMlZPMHZYVmplaDhuSXdiWURIMXJj?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-24T17:14:46-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "APUCARANA – Acidente na BR-369 deixa seis vítimas, entre elas três crianças - blog do berimbau",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdGw5cHBKUnVaTTBxeG96V0x6VXh0cDlyZmoyZmY0OWZBajNFY1ViR3A2c3JhWGR3dVVWNGZrS1BYNjBFU1k4aHZjaTlqSjZnNnFEd0tWM0dvV2s3MEhOSEtMUWlJQTB2Ump4WW5NS0V0b21QbnhpZGVtMjBlYThkQ0tDVTJBb0tja2FfeUlvaVZEVFdkNEJQMV9md1ZoX3RRUUE?oc=5",
@@ -16,6 +49,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277, em Matelândia - RRMAIS",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSk9MN1UxQm8xdGtBQU5SaWFrTGxEdXdiMXRiTFp0Q0F6YVBUR3BGUTRzalJOMXlsWXZWR2JTZzVaMG9abjg0YlBzdDFTZkhCdXJfLVpDLWVOQXdqNXpheEx6c0t1RUsyRENNQlFIc0hCVXFSbWJ1dVdjdlU2UG44VWQtd1c2cmZkaGFiakpSczJQaTNMTFlTZmRoNE0zeVpDSnNMRzBKLTQyZUVEMWttRFdBYTJJUC1C?oc=5",
+      "fonte": "RRMAIS",
+      "publicado_em": "2026-12-24T17:00:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -60,17 +104,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-423"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-277 deixa uma pessoa morta e outras feridas em Matelândia - Educadora AM 630 - A rádio povo!",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWExlaHRjdV9DVUhTLVNEQzI1WVgtblkzZXdkQXBoVDE2VFRPTF9BSGJsZmJ5Yjk5b3hPMW05X21BaXdfQ3gwaEVzekZadlctdklzWkxyM3hBSXZNUWNNQTVMdVhhVDJkQktCWWJHdU9qNkVqS2QyR0phZEdsTUxTNzN6eG5SR3FSWjlZRWhBdF9XZExtVWNfUWFURG5UZmZKTVlad3FnTV9Qd1BXcXVlby1iMWRnQ2I2MDNfZ1JodDNFSzdLRUE?oc=5",
-      "fonte": "Educadora AM 630 - A rádio povo!",
-      "publicado_em": "2026-12-24T15:34:43-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -155,17 +188,6 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT21BWnk3MDVTTG1HSXM1NE5meEZWN3RsUXVYeFhBX3NDc2h3Y3paZEp4NFRCSGhkMFdReXp0b3czSERNLVpJQVo2eXJsd0tWT3hCT0cyVWpWSmZKdkx3THJRaHo5NzhLRllaSkVqN2VBbjIzX0c5V0gxLTk1bTgwTmlxZE9JVXowRkZtZWNrTGxOLS1FU1HSAZsBQVVfeXFMTzZoV0hoZDROYThCTXZhblBLVmxWNVdBTFdOdE5PcFdkTThlQXp0ekFUTlcyVUk0UTcyT0w0V0NkTUpvLTU3MUJsZkJucnpER0tRUnNxMHBESjIzcW5LWVJMRXVyaVMtR1UtbFN6c2VGRkVvWmVkcllYd2Q2NjdidlV5R3ZuTTB3b25hdzNJQTNvQmdrNnVfUnVyQzA?oc=5",
       "fonte": "Tribuna do Paraná",
       "publicado_em": "2026-12-24T14:42:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Vítima fica gravemente ferida em capotamento na BR-277, em Paranaguá - TVCI",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT01ZWnFCdERJczRZY0tSY3lvUml2OGxTR0VZcnV4Q3VQU3JScDRETW9WbmRQZkJ0ZnhibmRqMFIycjFsVV9iNUVtVFRMS3hJSWV1MlFORkpuZi1jMThuZTBkLVFsdFB6b1VCTGZ2Y2VqNHJjcm9SMmdqVWI3UGpQaUJiZkpnMnFZVF9RTWZCMXBDZkZ0Z1NXTWxGb3ZGZw?oc=5",
-      "fonte": "TVCI",
-      "publicado_em": "2026-12-24T14:21:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -291,6 +313,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Região: Carreta pegou fogo após acidente na BR-116 - Notícias VCA",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObi1IaFFjeFY2VFN1OWZEYjAzbVRDTm1FSDFtRGtuYURoZkdVdEIwVXBqT3FybllxQkUwaUgxTC1CTG5BTS1yLTI1Y1VTbEF2MjBIckJ1WEVYR1hIZXRnQjFheFpGWVZLUzFreE5sY0taOW4yMnpPR0VwWGROZjVZTm1pTXQ3dFA4cjlrb3E4ZmVNUQ?oc=5",
+      "fonte": "Notícias VCA",
+      "publicado_em": "2026-12-24T12:15:32-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
