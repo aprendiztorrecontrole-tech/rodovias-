@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-24T18:15:47.938936-03:00",
+  "atualizado_em": "2026-12-24T18:17:50.471359-03:00",
   "estatisticas": {
-    "critico": 12,
-    "alto": 16,
+    "critico": 11,
+    "alto": 17,
     "medio": 5,
-    "baixo": 11
+    "baixo": 12
   },
   "itens": [
     {
@@ -168,6 +168,17 @@
       "publicado_em": "2026-12-24T15:19:37-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Grave acidente entre carros interdita BR-277 em Matelândia - Educadora AM 630 - A rádio povo!",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQklQVEM3anZqN0duX2FHM29JYmltM1lTcVZNdUhLOTFqOTFwX2xOWF92R1hzTC1WR1pRZWx1cE5SY2gxQ1g5NnZ1azNVbmt0TjBlc2JUQ3p1QVl6VG9OOEh0bmE5elBGenpjY2k3cUctT0o5M2p0Y2FVN0lIQjhsa1ZINzl1Mzh6OTFReDhQcFBoaFI3VWdJTU5NNzRfcWVremo0cm02VmI5ZUduNFJXRmp4QQ?oc=5",
+      "fonte": "Educadora AM 630 - A rádio povo!",
+      "publicado_em": "2026-12-24T15:19:32-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
@@ -371,6 +382,17 @@
       ]
     },
     {
+      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de quinta-feira, 24 de dezembro de 2026 - G1",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2tWOURRc2FXeTh6MjE2SkdrWGNGRXFOSzZvdXRQbXBfYzhZeHlPQnZfRFlQR1JVaVFzdU9VNGxiU054a1k2Q0w4ZWhMTFN1cWhRd3lMWFd4ZllJMnhsRU10YlpnSGNBNXBfRUlCQlJZRkNwQW1wb0JjeGdKX2s4RkhnRS1mclJCeWV1TkVVc0JmY3RJZ2ppb0EzbHppOWdxb3pVWVZYN1pESVNtRGprM1NBSW9IZWktQ3pGNUdTYmZMWEl0?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-24T12:07:15-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
       "titulo": "Motociclista morre após batida com caminhão na BR-153, em Paraíso - Jornal do Tocantins",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQnpEU3FQN0JITzRxMk9qNEhGcFZHTktwNndkUFJpZ0pqZXoxdFI3dlBGWjBOUVZVbjNKRjdxWWZYUm5vczhwR2lUUkl0ZkFlbEc4UkNLa2VOdnU0dHFzVHR4QnlReFFFMnFxVEhpUF9jSWx4YW95a2Z5YlpNQXMxcWFZVEJvU0dNdVJaYkhmZnJzeDhuaGpkY1M1ZE5XanZUQUZvbG1nMEdfYzJjUVVCNlM2VEFBNU1TdEdn?oc=5",
       "fonte": "Jornal do Tocantins",
@@ -415,17 +437,6 @@
       ]
     },
     {
-      "titulo": "Colisão entre dois caminhões provoca fila na BR-277 - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdG5rd2RoT3lLSEhMZkhEUkhnRWdEVzY3N0lrbnFiNHppbUs5VlFpeDNnUXJLVVFfbHhIY1ZXRk94ckxWcmE1SE56UzBLa1FCV09BQU5iWXBtMXU1OWo2U21ZQ2VqbW9ldnd1aWVSNUFVX194ei0xNEE5OUI1bnRHMWs1UWo0dkNkTW5Ca0hRbFTSAZgBQVVfeXFMUHRrcjZNcVo0VTMyUVJ6QUttcFBoelZGcVY3Z29DUFNZYkI5cmlsR24wZ3FMTHlWQXYxS0NnOXZlOXVySDdBQlNjcFJ1a3FoWC16a0l4UmRKQ1Bub0o3ZG5zYm92NWJRR1B6eU9mV0piZUVXMnNqQ0JxMUF3Q0JFLUtHdW9DM3hHNU5PVnFRSXdfbWNkcUg3LXU?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-24T10:21:34-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Km 24 da BR-153 é o trecho com mais acidentes em Jacarezinho, mostram dados da PRF - Portal da Cidade - Jacarezinho / PR",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZGZKQnZJUkFOLUg1azhreTJXTHd2UXFUdmlWUEVMc0daYWFURFl3ZUwxdXdhdVptaC1LbEpWSjZPSEE3TEU2MndNSC1LbFlNRVJQOVFQdXNFR3V5ekhaUHZBYjB1cmtaRFZNSFJkelhDTjJsbzJFM3d0LTZNTHpwMG02eS1taDNsNUhTZ1d5WDRPR05vQU9CNlh1ZGNyYTRzbTBCemdrTzFYQm01dU1DQ2w4cmZMNVMzbHNqNnRkUWRDQm1rYklXWjNrY3VoS0M0THE1Nl9UOGtXV2c?oc=5",
       "fonte": "Portal da Cidade - Jacarezinho / PR",
@@ -459,6 +470,17 @@
       ]
     },
     {
+      "titulo": "Carro capota na BR-116, em Jaguaquara, e motorista sofre escoriações - Blog do Valente",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY25qN1ZqWW5Zb3pWblhaNS1DMUVubW5WTHhHNU5ZOWlybjBSS2l2cmUwQ3ZMb2NPMDNRcWdtTkFtWllGY3Z1Qi0zOVZ5RlFTeWJGUHpaM2hGaFNTdG9vaUFhYWJ4NzNWQ01xc0NNZ2lRQmFhcDFONUxfcFl1TEpBdENydjZSZDBScjNuTzl6XzJ4QjBPbHVfYml4UTRZR0dOYkxLWlNnMmFXaDFjcm5n?oc=5",
+      "fonte": "Blog do Valente",
+      "publicado_em": "2026-12-24T06:27:17-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Técnico Mozart sofre acidente na BR-277 mas não se feriu - Paraná Portal",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzF4X0lnUjE0ME1ZZ0E5TFJxOXpqUWhYRHpBb2s2c2U4ZnQyYkN1UWJGT0ZpcHVIMjR4QmdibzQ5Q0hQbXFGc0lvc1Y1U3Z6blg3Q1JUUXctWHU3cGVZZ2xoT3FRSk9WblItYTJOTEVGaVRISVlEeVJYWlVpclFwbkJSRENGRnJOUzhmZklYWVVmTmtTMHFRZVdUTQ?oc=5",
       "fonte": "Paraná Portal",
@@ -478,17 +500,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-290"
-      ]
-    },
-    {
-      "titulo": "Movimento Pró-Vidas pressiona governo federal por acordo de reassentamento na BR-381 ainda em 2026 - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQXJ2d21SS01LRnp1Y2c5MGhkazZaVklmUF96OWZRUm5SR24xQWtPcUROZkRQZGhlUkd2R05VUTdlSXlvcHdaSmJEa1pIM01qZVpTaFBaSXc3WkFGYTkxZDBsTExkZHdZX1dYYXloV2ZUcUxJZm9YbnA2aFVLSEltTnpYLUJKZEFnSHhRdTFOQko3eW1oZjc1OEZOUXZnWTRvUmY3bzBhcVg1Wk5lX3NIeFVFYnVzcC1wMmJLczVXX1NiakdpWjJDYm5pb3JrUmJEWFE?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-23T18:31:15-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
