@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T23:34:51.257459-03:00",
+  "atualizado_em": "2026-12-23T23:38:13.671889-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -218,24 +218,6 @@
       "alerta": null
     },
     {
-      "cidade": "São José dos Campos",
-      "uf": "SP",
-      "temp": 24.0,
-      "sensacao": 28.3,
-      "umidade": 89,
-      "chuva_mm": 0.0,
-      "vento_kmh": 4.8,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 33.8,
-      "min": 20.0,
-      "prob_chuva": 98,
-      "chuva_prevista_mm": 0.2,
-      "vento_max": 9.4,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Piracicaba",
       "uf": "SP",
       "temp": 26.1,
@@ -341,6 +323,24 @@
       "prob_chuva": 96,
       "chuva_prevista_mm": 2.0,
       "vento_max": 11.7,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Candiota",
+      "uf": "RS",
+      "temp": 22.7,
+      "sensacao": 24.3,
+      "umidade": 90,
+      "chuva_mm": 0.0,
+      "vento_kmh": 18.1,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 25.7,
+      "min": 21.2,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 21.9,
+      "vento_max": 22.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
