@@ -1,12 +1,56 @@
 {
-  "atualizado_em": "2026-12-24T10:29:08.406561-03:00",
+  "atualizado_em": "2026-12-24T10:43:23.592269-03:00",
   "estatisticas": {
-    "critico": 6,
-    "alto": 8,
+    "critico": 7,
+    "alto": 7,
     "medio": 2,
-    "baixo": 14
+    "baixo": 17
   },
   "itens": [
+    {
+      "titulo": "Polícia investiga localização de corpo em área rural de Nova Bandeirantes - notícia infoco",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcjZpa0N4UjdFUEREb004Um1IYlZoM2l5MkZudlRoenFOcXNFTkJVYW5NNEZMVk5WWWtYNWRyUWc4aDhna3JwWEFqTHZDaHphTDdDajhyQVNZN1lGXzlWRjF5RDRtT09aYml5eWVuSUFQeU8yOHZuQ3RIM1l3YzI3OHhfdldqTy1Hb0dVTHBrWlZfaUFSQmhrMzVRSnkzOUNfUlZ6X3dvRXBOZl9BNzQyQUpQcFdiTG9JSldXLQ?oc=5",
+      "fonte": "notícia infoco",
+      "publicado_em": "2026-12-24T10:34:16-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
+      "titulo": "Engavetamento na BR-277 em São Luiz do Purunã causa fila de 9 km - Litorânea",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMl9EbVFKRnQ3V1RrQTgtQ2lCZnRyOFYxalFGdFEtclp0ejAtcFpQS0thNm16OEY0cE5zaHZZNGdpNFBqU0dadTdGRVdHcFk0RlpOMjliMmkyd2xwM3ktT1pfQVBjTjY1Mzh1ZUM3YU1FZEJtQWY0aEZuYm42LVQyeGtyX0NXV0IzWUlRVWdpbw?oc=5",
+      "fonte": "Litorânea",
+      "publicado_em": "2026-12-24T10:32:35-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Colisão entre dois caminhões provoca fila na BR-277 - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdG5rd2RoT3lLSEhMZkhEUkhnRWdEVzY3N0lrbnFiNHppbUs5VlFpeDNnUXJLVVFfbHhIY1ZXRk94ckxWcmE1SE56UzBLa1FCV09BQU5iWXBtMXU1OWo2U21ZQ2VqbW9ldnd1aWVSNUFVX194ei0xNEE5OUI1bnRHMWs1UWo0dkNkTW5Ca0hRbFTSAZgBQVVfeXFMUHRrcjZNcVo0VTMyUVJ6QUttcFBoelZGcVY3Z29DUFNZYkI5cmlsR24wZ3FMTHlWQXYxS0NnOXZlOXVySDdBQlNjcFJ1a3FoWC16a0l4UmRKQ1Bub0o3ZG5zYm92NWJRR1B6eU9mV0piZUVXMnNqQ0JxMUF3Q0JFLUtHdW9DM3hHNU5PVnFRSXdfbWNkcUg3LXU?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-24T10:21:34-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Km 24 da BR-153 é o trecho com mais acidentes em Jacarezinho, mostram dados da PRF - Portal da Cidade - Jacarezinho / PR",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZGZKQnZJUkFOLUg1azhreTJXTHd2UXFUdmlWUEVMc0daYWFURFl3ZUwxdXdhdVptaC1LbEpWSjZPSEE3TEU2MndNSC1LbFlNRVJQOVFQdXNFR3V5ekhaUHZBYjB1cmtaRFZNSFJkelhDTjJsbzJFM3d0LTZNTHpwMG02eS1taDNsNUhTZ1d5WDRPR05vQU9CNlh1ZGNyYTRzbTBCemdrTzFYQm01dU1DQ2w4cmZMNVMzbHNqNnRkUWRDQm1rYklXWjNrY3VoS0M0THE1Nl9UOGtXV2c?oc=5",
+      "fonte": "Portal da Cidade - Jacarezinho / PR",
+      "publicado_em": "2026-12-24T10:00:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Rodovia do Café tem movimento intenso entre Curitiba e o interior do Paraná; há fila em São Luiz do Purunã - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRy1iVHZHZkRCRldERk1lMlphUlpMYzlsUk1WUzBlU1ZPUzNyOWJqaUZHYV9maUYyUFlYa3VhTmItMzZPVEZJNFA4T3N2cHN4aW5hM2tBSjlfdm0wVjVtNlhrMndQeVpmV1RES0lpOUxqcFdaNmFnOERVVHVkOG16bFp6aEdLWjZTeGhkc2NxQ0hzUFZXZkNrUUFKaEJrWmtrY2x4VjFPOV9IdlotbVAwenZLbWtmNklKUlNlQ1gtV3VXZXBfWG1fVXBONU1kT0d5b0Y4RnRFXzhNZw?oc=5",
@@ -288,6 +332,17 @@
       ]
     },
     {
+      "titulo": "Caminhão e carro colidem na BR-381, em Ipatinga - vox97.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdEVjYW1KQk52TXN3RUNUYm9JT3dLV1FsSnU3eFlySE04RG8tV2JsQzlsZ1ZxWXZQRlFyN0ZzRndfRGNiRGF6ZGtGNXdfLVJGVE9RR3RMcDY3Yjg3SE9OeXRNc0EwanNxUERUWjd1LUlkSnNyT1cxWEdWVHoyNk1oTWVnUXl3bUZC?oc=5",
+      "fonte": "vox97.com.br",
+      "publicado_em": "2026-12-23T11:31:58-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "BR-277 tem fluxo moderado e deve receber 37 mil veículos nesta quarta-feira - XV Curitiba",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWVZIUmZoeWlWX1ZoLWpKMC1kUWNfcFBQMUJ4Vm5UcFBJR2ZXUlpsRmxvSjMyLTBqQnFTLTRVWFh5UXo0VDF2ZUQwRWJ0OEpMclgtZm1lbWp4bGZpMFZwdWhZZDFxb1RxbU0wN0hvdzd1eG9ydC1vLTdyVGlkT1hOSmJWYW4tWm93UUxvd0VCc2o5NDJhSFN3eWthalYyMlZHM2NrSg?oc=5",
       "fonte": "XV Curitiba",
@@ -310,32 +365,10 @@
       ]
     },
     {
-      "titulo": "Acidente entre moto e caminhão mata jovem de 20 anos na BR-101, em Joinville - ecxonline.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY2NmZFZOSVVOMEl2WllzLW52emluem5mOXBnTzNKZndTcVJPN2Z2Nks1dWpVcEZHeW1pUlFpcVB5X3RLTk1IaGllbHRHZ1V0LU9meERRR2hiY1MxYVhIRVd2eUNDNDQ3X3hTOU5aLUFLX2l4VUVFNURpVkluYmZoaWg1UGFyN1lBeF83Wlc4U211Vzg5RlVLdC1vc1VfdDM4V1A0?oc=5",
-      "fonte": "ecxonline.com.br",
-      "publicado_em": "2026-12-23T10:57:35-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
       "titulo": "Ex-técnico do Goiás sofre acidente na BR-277, no Paraná - O Hoje",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGRUTzNSM0lhTHRRa210cXhfM1VIQnhrSFh3cDNiTHRXQ3VwanZwSWRpZ3NRaXAtM0pCZDMwc0lDQ2dOY3FWMnNYOTQyTzRZdDRDNnFxWS04NjNTSlpfVTNLVzBOUFFyU3QySU1PRVVacmlDMl9GeWJyTUFXY1d4aUE0cm1KeGY0cXhCNQ?oc=5",
       "fonte": "O Hoje",
       "publicado_em": "2026-12-23T10:50:52-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "LIVRAMENTO! Técnico Mozart, do Mirassol, se envolve em acidente na BR-277 e tem apenas danos materiais - Rádio Ilha do Mel FM",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWZEYXVqXzkydXA5enhKYklaWlpOdGJHdTB6TGlHVmNOeWFWTHhzRHZOWjhjVl95dXpTZUV4VDU4QmR3YWUtWXd5WjdnLVZKSnQxWENrN0tWc2pCc0QxMDdOUlVyU3VHNVQxNmtxNHVTYXo3d2tNOXVPRzIzUXNOU1QtS05Wc1ZtMVRFd2sxOXV1eG5JeG9XMU5ETFdIWVZvam1lN0RqcWZWWGdhUWVfZlUwQnBQa2hZS2xHTXFOS0ZpaGNrRmc?oc=5",
-      "fonte": "Rádio Ilha do Mel FM",
-      "publicado_em": "2026-12-23T10:33:39-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
