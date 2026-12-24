@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-24T17:33:19.054881-03:00",
+  "atualizado_em": "2026-12-24T17:40:57.035772-03:00",
   "estatisticas": {
     "critico": 12,
     "alto": 15,
     "medio": 4,
-    "baixo": 11
+    "baixo": 12
   },
   "itens": [
     {
@@ -113,6 +113,17 @@
       "publicado_em": "2026-12-24T15:25:00-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "PR-423"
+      ]
+    },
+    {
+      "titulo": "Car Accident Leaves One Dead and Vehicle on Fire on PR-423 - bntonline.com.br",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3ZXYXZnM0dzS0tnMHBtamJxVUU4b1AyS0tmQllKdDZLS3Q4dU1oQzNnWHVfMHQtX1BBNlNGS1Jkbk9iY0JCUWNzNlpZWlpheGE4ZVBENTIyRWRVMjNCT0RXcVJvRkZHS3lVcTZEaUcxZUNzTXFFNHJLdl84bzVEaHQ5bUdXSG5TaTZHQV9qR1p2cjhsYnlYVHZR?oc=5",
+      "fonte": "bntonline.com.br",
+      "publicado_em": "2026-12-24T15:25:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "PR-423"
       ]
