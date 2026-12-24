@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-24T08:24:18.410837-03:00",
+  "atualizado_em": "2026-12-24T08:29:03.217460-03:00",
   "estatisticas": {
     "critico": 9,
-    "alto": 13,
+    "alto": 12,
     "medio": 2,
-    "baixo": 14
+    "baixo": 15
   },
   "itens": [
     {
@@ -16,6 +16,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Saída para o Natal tem trânsito intenso na BR-381, em BH; veja vídeo - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMFdWOUJpVTdORHlWZUJYNjBrUjFFMDZENW9fN3hMcGI3cU91TGVsVkRsMDNWTzFleVRlZVpRaC1aSmYyWFAySDBsTkpKTjBSeW1MdERURjRiNW9Qd09BY180Q1BrMUNtMGhKb2xWRHNFMllRNGNfZGZoM19ibHdqRk9ZRVU2alpzWFZhTnpNa0hnT1o4WmxuYUJmVEZYNDNQaWFmX042NWVtTUVOaXR0WE5YZw?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-24T07:41:11-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -416,17 +427,6 @@
       "publicado_em": "2026-12-23T08:40:04-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente entre caminhão, moto e carro deixa uma pessoa morta na Dutra, em Santa Isabel - G1",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMy1sRjFuazg5enFsNnBjbklxS3dBQVZDNDdaYU1ZcFQ1UVRvVHduSFZpNVhZUnd1MFlYSWpGZkNUTVJPQ1JuSGRDUU9qR21JZWk1Y0VsYWktdGpXOW05blRWRFRyREU1dFh6LXJOVUItNTdUTlg5NW02bWFtQTIwbHVQX3oxTDdaVEFzTGJQT1NyOXplYnpKck02aktmV2JpcVg4LU9ycEZnVEU1NHV1LU9lck1pcWh6bmdzd3hQTVZVVzNpbERaVTZHV05CTnBTTmNFZlp3VVNmWUVMN01kYmNZUHF0SUtjbnI3QtIB-wFBVV95cUxQdnBhWTNUS0JHU2RHTzhnUm5LMkhvRE1hTFhBbVo2dU02RnJqd1RnNjhYc0JvMEFGRVVDZWFRRmpQdnFEc1JjNDZaclVyY1RhNkJnaDg3SUw3eklhUUNGSG5IeHdWeExKNEx2OHFkVkwxLUlJZlVZNDlxcE5LbHNMcC1GS1BrSjdVN3JweHlTWmt6RFZ0NzhiQ1A4S19pS1RpbVBETzdoTGJpS3ctbGNKNW9jdEtmXzhhcXphNlVwSm1Uc01mV0FHMnBDZWthSG5fdl9fc2NOYm5rSUxWeW5vUVdTZ0NtMVVJOTgzeUh1OFVKRGpxQXkyMFFoYw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-23T08:24:56-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-116"
       ]
