@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T08:12:09.392530-03:00",
+  "atualizado_em": "2026-12-24T08:14:15.130668-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -272,24 +272,6 @@
       "alerta": null
     },
     {
-      "cidade": "Conchal",
-      "uf": "SP",
-      "temp": 26.2,
-      "sensacao": 30.6,
-      "umidade": 77,
-      "chuva_mm": 0.0,
-      "vento_kmh": 3.8,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 34.1,
-      "min": 21.0,
-      "prob_chuva": 55,
-      "chuva_prevista_mm": 0.6,
-      "vento_max": 7.1,
-      "alerta": null
-    },
-    {
       "cidade": "Cubatão",
       "uf": "SP",
       "temp": 32.5,
@@ -324,6 +306,24 @@
       "chuva_prevista_mm": 1.7,
       "vento_max": 7.9,
       "alerta": null
+    },
+    {
+      "cidade": "Guararema",
+      "uf": "SP",
+      "temp": 25.2,
+      "sensacao": 29.8,
+      "umidade": 82,
+      "chuva_mm": 0.0,
+      "vento_kmh": 1.5,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 34.2,
+      "min": 19.9,
+      "prob_chuva": 81,
+      "chuva_prevista_mm": 1.5,
+      "vento_max": 11.0,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Candiota",
