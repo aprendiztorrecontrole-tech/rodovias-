@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-23T23:06:54.815225-03:00",
+  "atualizado_em": "2026-12-23T23:25:46.882813-03:00",
   "estatisticas": {
-    "critico": 10,
+    "critico": 9,
     "alto": 17,
     "medio": 2,
-    "baixo": 16
+    "baixo": 17
   },
   "itens": [
     {
@@ -208,6 +208,17 @@
       "eixos": [
         "BR-277",
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Motorista fica ferido após carro capotar na Serra do Mutum, na BR-116 - Mídia Bahia",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUWpXLUxzd0lET0h6UVRJWFdYcFg2dzRVMGdEN0V0bkZ0ekZXY2p4NmhWckVVU19ROU53bmhfZ1JYaFk2clVCWV9KZ3BaVl9EZE5Md3JQSVRPanVieTNXdFhmT3JiN3RSOS1ibWttQjJHOUdGNEU5dklZNF83bWVSX25vUmc1Z3dGV3BXblpXN3J6bVBPckdYVWFyUQ?oc=5",
+      "fonte": "Mídia Bahia",
+      "publicado_em": "2026-12-23T11:19:43-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -495,17 +506,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Corpos de casal e filhos mortos em acidente na BR-376, no Paraná, devem chegar ao Acre nesta terça-feira (22) - AcreNews",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdnRHeWl0RjllX3lIMTZxWHJmQXJSN2NwZWE5bHFESERHcXVFQWw1VGQ3elpMc0o0SkRMUkdRdS1WUDV4c0k5Z1YxNHhIcW5LVWNWb0pMbTB2RlNNOGpla2VxZUNKcTlqVURfZGZRTW1aM0lQbEpRWF8xQlJUNmhwS1JYdl9LYWVrQWZ4R0h0NktoczY2dElvenBPNHpJZkxhaFhPcWlCN2hMZU1RMjB6TGtrb3V0QTE0RURqYmxXU085UDNaYW9ickd3?oc=5",
-      "fonte": "AcreNews",
-      "publicado_em": "2026-12-22T23:14:36-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
