@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T23:38:13.671889-03:00",
+  "atualizado_em": "2026-12-23T23:45:10.856833-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -72,24 +72,6 @@
       "chuva_prevista_mm": 1.1,
       "vento_max": 15.6,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
-    },
-    {
-      "cidade": "Contenda",
-      "uf": "PR",
-      "temp": 22.5,
-      "sensacao": 25.3,
-      "umidade": 88,
-      "chuva_mm": 0.0,
-      "vento_kmh": 9.2,
-      "codigo": 2,
-      "condicao": "Parcialmente nublado",
-      "icone": "⛅",
-      "max": 31.4,
-      "min": 19.7,
-      "prob_chuva": 58,
-      "chuva_prevista_mm": 0.2,
-      "vento_max": 16.6,
-      "alerta": null
     },
     {
       "cidade": "Campo Largo",
@@ -216,6 +198,24 @@
       "chuva_prevista_mm": 0.1,
       "vento_max": 11.4,
       "alerta": null
+    },
+    {
+      "cidade": "São José dos Campos",
+      "uf": "SP",
+      "temp": 24.0,
+      "sensacao": 28.3,
+      "umidade": 89,
+      "chuva_mm": 0.0,
+      "vento_kmh": 4.8,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 33.8,
+      "min": 20.0,
+      "prob_chuva": 98,
+      "chuva_prevista_mm": 0.2,
+      "vento_max": 9.4,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Piracicaba",
@@ -377,24 +377,6 @@
       "prob_chuva": 33,
       "chuva_prevista_mm": 0.1,
       "vento_max": 12.2,
-      "alerta": null
-    },
-    {
-      "cidade": "Betim",
-      "uf": "MG",
-      "temp": 24.0,
-      "sensacao": 24.5,
-      "umidade": 58,
-      "chuva_mm": 0.0,
-      "vento_kmh": 8.1,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 32.0,
-      "min": 22.0,
-      "prob_chuva": 10,
-      "chuva_prevista_mm": 0.1,
-      "vento_max": 11.4,
       "alerta": null
     }
   ]
