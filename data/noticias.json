@@ -1,12 +1,45 @@
 {
-  "atualizado_em": "2026-12-24T15:21:45.205635-03:00",
+  "atualizado_em": "2026-12-24T15:38:42.158134-03:00",
   "estatisticas": {
-    "critico": 9,
-    "alto": 9,
-    "medio": 4,
+    "critico": 11,
+    "alto": 11,
+    "medio": 3,
     "baixo": 16
   },
   "itens": [
+    {
+      "titulo": "Acidente na BR-277 deixa uma pessoa morta e outras feridas em Matelândia - Educadora AM 630 - A rádio povo!",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWExlaHRjdV9DVUhTLVNEQzI1WVgtblkzZXdkQXBoVDE2VFRPTF9BSGJsZmJ5Yjk5b3hPMW05X21BaXdfQ3gwaEVzekZadlctdklzWkxyM3hBSXZNUWNNQTVMdVhhVDJkQktCWWJHdU9qNkVqS2QyR0phZEdsTUxTNzN6eG5SR3FSWjlZRWhBdF9XZExtVWNfUWFURG5UZmZKTVlad3FnTV9Qd1BXcXVlby1iMWRnQ2I2MDNfZ1JodDNFSzdLRUE?oc=5",
+      "fonte": "Educadora AM 630 - A rádio povo!",
+      "publicado_em": "2026-12-24T15:34:43-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carros deixa um morto e veículo pega fogo na PR-423 - BNT - Boca no Trombone",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CSlE0U21wd09UUGdzak03QlJMRFZnR0ZBOG9zQXVFbUdRN3ozOXVOZ2dRMFItcEExWU5TMlBEVkFOaTNCQUt6VkVrMFVLX1ZweTVBWjhsQXlaVWlRSjgxbEdwQkVxQkNm?oc=5",
+      "fonte": "BNT - Boca no Trombone",
+      "publicado_em": "2026-12-24T15:25:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-423"
+      ]
+    },
+    {
+      "titulo": "Capotamento na BR-277 em Paranaguá deixa três feridos, um em estado grave - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSkVsY2k0UVIxTFN0MW4ySlJOdm5CSG4yOWpIZVRtNzZUN1ItMXl2MFNUVjdHTTFEXzJ3WjdvMlpyVUJEdW9QTUpPa1dLbnAyQjR5X0NYODRuUXZjTUFoQ19ORloyRF9JRmJtekRiblZOakUzYWlLY3E0STRvYTh5ZTVPUkQ5RzZZdTVFMWxpWDBCNFMxaFh6S19KNjdhMmhaZktIWFlvREF2eXB4R0dzajVmMDZDZw?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-24T15:19:37-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Grave acidente entre carros interdita BR-277 em Matelândia - Educadora AM 630 - A rádio povo!",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQklQVEM3anZqN0duX2FHM29JYmltM1lTcVZNdUhLOTFqOTFwX2xOWF92R1hzTC1WR1pRZWx1cE5SY2gxQ1g5NnZ1azNVbmt0TjBlc2JUQ3p1QVl6VG9OOEh0bmE5elBGenpjY2k3cUctT0o5M2p0Y2FVN0lIQjhsa1ZINzl1Mzh6OTFReDhQcFBoaFI3VWdJTU5NNzRfcWVremo0cm02VmI5ZUduNFJXRmp4QQ?oc=5",
@@ -85,17 +118,6 @@
       ]
     },
     {
-      "titulo": "Vítima fica gravemente ferida em capotamento na BR-277, em Paranaguá - TVCI",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT01ZWnFCdERJczRZY0tSY3lvUml2OGxTR0VZcnV4Q3VQU3JScDRETW9WbmRQZkJ0ZnhibmRqMFIycjFsVV9iNUVtVFRMS3hJSWV1MlFORkpuZi1jMThuZTBkLVFsdFB6b1VCTGZ2Y2VqNHJjcm9SMmdqVWI3UGpQaUJiZkpnMnFZVF9RTWZCMXBDZkZ0Z1NXTWxGb3ZGZw?oc=5",
-      "fonte": "TVCI",
-      "publicado_em": "2026-12-24T14:21:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Presente de Natal: Cão que desapareceu após acidente na Fernão Dias reencontra família - Terra do Mandu",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSkhidzkzN3gydDV5OEVmTkFsQXU0OGVCYk9wQlBjcjViaF9COVBESjRlMzhlM1NBZFZRelRoMWZQdE56S2JMeXBXc0RKeTM4aEE5R3pObVBPRmRzUHhKSFVoT0Fvb2pTQzZld2lUQnVyQVNDdUpEUFl1b2pUUk1lYURuR0lNaHNORDB3MmRBM0R0OWxzbkhEYW56bjdlUUs3QUpHZWtlTktza1FYRmZiQnRmaVU1Z2NsRXRuQ0Ywdnlrdzktc191eFpid3dtd0t0?oc=5",
       "fonte": "Terra do Mandu",
@@ -115,17 +137,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Obras na BR-381 atingem Ipatinga, Fabriciano, Timóteo e Antônio Dias nesta semana; veja regras para o Natal - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNGg2c2hRNlZHdENnMWpzY3NIdlppVWtZYVptc0x3QmNOSVZpSVRqaE1Eb3FFM1FRMFlsOEhiX1RPWDZXU3hpM2s5RnBQM0Znc1ZnVkpHLW1rUV9yS01fc09EaXJLQzZELWh1c2QxV1JvdFRjNjNMUjNnTi1iVmtMeDB5MmlQSHBobUYwT2FEMXl6SGd2TVN4akVta1hKSVBHRFFnZ0E2RTdUanFRQVRLT3NlYnZ0cmZUellhdm5JNXVVdTV0cmpYWUlGY29va3dJNW1F?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-24T13:48:25-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -170,6 +181,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Acidente com pelo menos três veículos deixa uma pessoa morta na BR-277, em Matelândia - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1hIUmNnclZhRGFSUGUxRVFGNjdOS3FaVy1EUV9EbjM5dFd1SzgwNEFYdFJnWUUtRUZ0emJybng2cnFudUpIc1ljaGgyeWl5YlJaTzdxaUQyZnBkSFByZWVBREJldFpNTU9lbG5abHI1SXdLYmpXY1lQd1V0NUktM1Yyd0ZVQlBLazU2VEF1LWtYN0RtNFNpZ1BYLXlneTZ6bDNZWllkNXlva2hEdlpwSmV6QzlkZzZOZDc4?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-24T12:26:50-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -327,6 +349,17 @@
       ]
     },
     {
+      "titulo": "Um motociclista morreu na manhã desta quinta-feira (24) após uma colisão entre uma motocicleta e um caminhão na BR-153, em Paraíso do Tocantins. O acidente aconteceu no trecho entre os postos Milena e Interlagos, conforme relatos iniciais. Saiba mais - Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90NndJSXQ0eVdUNlM4TU9wamY3YzQzMnlmaHhSdEdzTUl1Skk0cll4T1k4M2RLTk5YWE44eXV2OTFtcl9kalpsdHcwd3N5dDFZZWc?oc=5",
+      "fonte": "Instagram",
+      "publicado_em": "2026-12-24T08:04:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Saída para o Natal tem trânsito intenso na BR-381, em BH; veja vídeo - Rádio Itatiaia",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMFdWOUJpVTdORHlWZUJYNjBrUjFFMDZENW9fN3hMcGI3cU91TGVsVkRsMDNWTzFleVRlZVpRaC1aSmYyWFAySDBsTkpKTjBSeW1MdERURjRiNW9Qd09BY180Q1BrMUNtMGhKb2xWRHNFMllRNGNfZGZoM19ibHdqRk9ZRVU2alpzWFZhTnpNa0hnT1o4WmxuYUJmVEZYNDNQaWFmX042NWVtTUVOaXR0WE5YZw?oc=5",
       "fonte": "Rádio Itatiaia",
@@ -368,6 +401,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Duplicação da BR-116 corre risco de novo atraso por corte no orçamento - A Hora do Sul",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN0Z5MGo2V1BMMEt5TUVfZGxNamhuX3k5RTZtUmxUQm5wUUw2SHRQdENfSWxyNERRa25rWF9teWdNRjRmVEtwU3psOTNXT0ZGQ2dFSEJieG5HdHlxcUVuaUhlVjVNR2I1OWYzX3hzcjM0OGVnWFkxT0tYQmQtUGVBZTJDQ2dHZ2FBOWU1OHZsd1lEV0haTkl1VmFmaGdGaEFmMjdrRmJVdUxSSE1CbE0xTmZabk5kQzZjcEE?oc=5",
+      "fonte": "A Hora do Sul",
+      "publicado_em": "2026-12-23T17:04:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -413,17 +457,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Movimento pressiona governo por acordo de reassentamento na BR-381 - Carta de Notícias",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUXpZdDd5eTNEN3hNRVY5S3Y1dVFqR3Nnby1yX21QbEdpWlgzdWZEdFVSaW0wcWpwU1dSRnluWXJyMFdtOF9mN0NTZ3cwaHdKd0VmRlV4M2ZWMUlKTEhKQ2lZNW44VGVSMVcwLVZBMVVtN1libE9SYjR2NkJXcW9lZkFDbUdsZTktMkQ1SDY3WEZULURham1RZGlkLTd4WWVtZjNxV1ZiQmFsc243Ql9IdWtyYw?oc=5",
-      "fonte": "Carta de Notícias",
-      "publicado_em": "2026-12-23T15:24:19-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
