@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-24T08:06:26.838204-03:00",
+  "atualizado_em": "2026-12-24T08:11:31.640720-03:00",
   "estatisticas": {
-    "critico": 7,
+    "critico": 9,
     "alto": 12,
     "medio": 2,
-    "baixo": 12
+    "baixo": 14
   },
   "itens": [
+    {
+      "titulo": "Um motociclista morreu na manhã desta quinta-feira (24) após uma colisão entre uma motocicleta e um caminhão na BR-153, em Paraíso do Tocantins. O acidente aconteceu no trecho entre os postos Milena e Interlagos, conforme relatos iniciais. Saiba mais - Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90NndJSXQ0eVdUNlM4TU9wamY3YzQzMnlmaHhSdEdzTUl1Skk0cll4T1k4M2RLTk5YWE44eXV2OTFtcl9kalpsdHcwd3N5dDFZZWc?oc=5",
+      "fonte": "Instagram",
+      "publicado_em": "2026-12-24T08:04:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Técnico Mozart sofre acidente na BR-277 mas não se feriu - Paraná Portal",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzF4X0lnUjE0ME1ZZ0E5TFJxOXpqUWhYRHpBb2s2c2U4ZnQyYkN1UWJGT0ZpcHVIMjR4QmdibzQ5Q0hQbXFGc0lvc1Y1U3Z6blg3Q1JUUXctWHU3cGVZZ2xoT3FRSk9WblItYTJOTEVGaVRISVlEeVJYWlVpclFwbkJSRENGRnJOUzhmZklYWVVmTmtTMHFRZVdUTQ?oc=5",
@@ -19,14 +30,14 @@
       ]
     },
     {
-      "titulo": "Vai pegar a BR-101 no Natal? PRF reforça fiscalização e faz alerta aos motoristas - Agora Floripa",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONENHamhaR1g1aWhWNndRQURsTEp1amdtOWEyV2g0QjBWemF2T1RhQmMtRUh1bDhaTXFad0l0VjNndW1DT2xFbU5QdThnLWVFb01IUVJRQzZQU3R0MWlVZ0VkMG1BM3FJUmo2WGVKZnA0RTB3N2FJdEF1aFBJbmg2UHpFREZwS0l6QWV1eXloanB5TGdTS0oxQVNzUTJBa1BwNUdDaEM5WXAxcXJETGc?oc=5",
-      "fonte": "Agora Floripa",
-      "publicado_em": "2026-12-23T21:12:28-03:00",
+      "titulo": "Adolescente de 16 anos morre atingida por reboque na BR-290, em Eldorado do Sul - Agora RS",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVV90VFpfeHVWdUtQZmF0Q3NNVEdGbDVVOEMydXE0MmdmTTlQaDNBc212SFlhR1BDeHEtcnZ5T0dQOV9RRThMaERnN0MwU1JvZWd6TkF3ZGg3MTJ5MUVNY0VVbUNWODlXVjBzd1NRc3Z2X0JTTzNWcGJpODlCOEpVb3BMa3dmd2lBYUNuSGV1Q1VtUktBSURqSUlRbWQ?oc=5",
+      "fonte": "Agora RS",
+      "publicado_em": "2026-12-23T18:43:39-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
-        "BR-101"
+        "BR-290"
       ]
     },
     {
@@ -355,6 +366,17 @@
       ]
     },
     {
+      "titulo": "Caminhão tomba na BR-116 em Camaquã - Rádio Acústica FM",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONnRhb0ZGdVIyQ19sUkwtQ3dMamtTUE40ajFVQ1B0eWVWanJHbUxPZzk1a1lCOERodmFvbDZub3UtaDRxczIyU2Ntc1RoVmhhT1cxUXJ1RTFTczNYM3h1cVlOSWhxaS1YdlBJNlRteXdDLXhlczNUcXpLSFlSeDQ4MV9iczFFVXZrMGJOTHY3UDdJdw?oc=5",
+      "fonte": "Rádio Acústica FM",
+      "publicado_em": "2026-12-23T09:30:57-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Incêndio em caminhão interdita BR-381 e gera congestionamento na saída para o feriado - Vale 24 Horas",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa2xDLTBXS2U1VWQtejZHaERKMnhXamtJd3VoNTVFRG1BX1d2N094N0M5bDhLSFlMR0Y5dGRXUEVJUDRuVXFEcW8taVZwOE9fcEswUmNjd2dZdlhwVEgzWGFVTDBwNWtNSUFDRUZudENXVm5GTlRUWEFyUlB3anBGN3BMZ0tfb3hyUm45b0dBNjY3dG00QXVTY3lMTDMwWEdnUkc5NnBmNUkyUk1URTZQUGMyc1NaWkdlM29hbW16ckJmamc?oc=5",
       "fonte": "Vale 24 Horas",
@@ -363,6 +385,28 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Brasil — Carro pega fogo após bater contra poste em rua lateral da BR-116 - Prensa Mercosur",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUUxVXd2NjVOd3F4a3lNMllYRk9KVjdQWEs3a0tkMDVtRDdjcUFqQTM5UDBSVnBqZ3RSekxxNXlEQWtIdGJGbE1SOEhlcW1TQTRrNG1RRDRPc0FkZF9aaHNQMzdyNzNiQURrWVk0VzJGLTllN1I5ZlF5WlptaWJGNm9rOXpheVk1ZFN3a05tdHk1dzZCeUJQdlFMS203T1ZUS2NuQjBFczNIT2RCWUE0?oc=5",
+      "fonte": "Prensa Mercosur",
+      "publicado_em": "2026-12-23T08:40:04-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente entre caminhão, moto e carro deixa uma pessoa morta na Dutra, em Santa Isabel - G1",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMy1sRjFuazg5enFsNnBjbklxS3dBQVZDNDdaYU1ZcFQ1UVRvVHduSFZpNVhZUnd1MFlYSWpGZkNUTVJPQ1JuSGRDUU9qR21JZWk1Y0VsYWktdGpXOW05blRWRFRyREU1dFh6LXJOVUItNTdUTlg5NW02bWFtQTIwbHVQX3oxTDdaVEFzTGJQT1NyOXplYnpKck02aktmV2JpcVg4LU9ycEZnVEU1NHV1LU9lck1pcWh6bmdzd3hQTVZVVzNpbERaVTZHV05CTnBTTmNFZlp3VVNmWUVMN01kYmNZUHF0SUtjbnI3QtIB-wFBVV95cUxQdnBhWTNUS0JHU2RHTzhnUm5LMkhvRE1hTFhBbVo2dU02RnJqd1RnNjhYc0JvMEFGRVVDZWFRRmpQdnFEc1JjNDZaclVyY1RhNkJnaDg3SUw3eklhUUNGSG5IeHdWeExKNEx2OHFkVkwxLUlJZlVZNDlxcE5LbHNMcC1GS1BrSjdVN3JweHlTWmt6RFZ0NzhiQ1A4S19pS1RpbVBETzdoTGJpS3ctbGNKNW9jdEtmXzhhcXphNlVwSm1Uc01mV0FHMnBDZWthSG5fdl9fc2NOYm5rSUxWeW5vUVdTZ0NtMVVJOTgzeUh1OFVKRGpxQXkyMFFoYw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-23T08:24:56-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
