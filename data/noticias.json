@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-24T06:21:34.723852-03:00",
+  "atualizado_em": "2026-12-24T06:28:16.713607-03:00",
   "estatisticas": {
     "critico": 10,
-    "alto": 13,
+    "alto": 12,
     "medio": 2,
-    "baixo": 15
+    "baixo": 16
   },
   "itens": [
     {
@@ -16,17 +16,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Vai pegar a BR-101 no Natal? PRF reforça fiscalização e faz alerta aos motoristas - Agora Floripa",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONENHamhaR1g1aWhWNndRQURsTEp1amdtOWEyV2g0QjBWemF2T1RhQmMtRUh1bDhaTXFad0l0VjNndW1DT2xFbU5QdThnLWVFb01IUVJRQzZQU3R0MWlVZ0VkMG1BM3FJUmo2WGVKZnA0RTB3N2FJdEF1aFBJbmg2UHpFREZwS0l6QWV1eXloanB5TGdTS0oxQVNzUTJBa1BwNUdDaEM5WXAxcXJETGc?oc=5",
-      "fonte": "Agora Floripa",
-      "publicado_em": "2026-12-23T21:12:28-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -185,6 +174,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "ANTT autoriza dois pontos de pesagem dinâmica na BR-376 - Jornal Ponta Grossa",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZVBLR1ZINzFOVE4tSjV0NnRuOVd1c1RONHA3Slltc2dvbnYtVnNvQWo5cDY2d0dqRExBZzB3N1FJZy1hS3Q1RzJQQXRBMF9id21aX1laY3ItY3RpcVJSaVpoZms0WTlwRTBrN1VRZ0xyQ3RBNmtvazFTVUE1a3ZuTUZfT1JxbmtNU2NsY3htYkpsODVJeFpNZXM4WGt4WVFCbGM1ZXRrWDlEWUE?oc=5",
+      "fonte": "Jornal Ponta Grossa",
+      "publicado_em": "2026-12-23T12:37:40-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
