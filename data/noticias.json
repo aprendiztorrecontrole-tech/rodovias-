@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-24T15:47:05.974770-03:00",
+  "atualizado_em": "2026-12-24T16:14:37.323246-03:00",
   "estatisticas": {
-    "critico": 10,
+    "critico": 9,
     "alto": 11,
     "medio": 4,
-    "baixo": 16
+    "baixo": 15
   },
   "itens": [
     {
@@ -47,17 +47,6 @@
       "publicado_em": "2026-12-24T15:19:32-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal mata uma pessoa e interdita BR-277 no Paraná nesta véspera de Natal - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPczhLUXRLTmI3cDhHTVEzUUZQYmI2WE9jZEFzUVhwdXU1bGtVWjFtc0FDNC1oYXdhMzk4a1NoVjQ0U1h4WFJPMHA2MVdndTBDSksxd2VhTDQ4NExjakJ5Z1JKbHhNbUQ2OWFQdkVScWdJR3EwZlBRTTJhZjAyX2xmVUh2RWRpMGZLeUhEbXZlWHQxQ29MOXk2MWtuMXV3Q3JLS1Fuc3h3dllNV0FEYnlwMGVmUnhzcDhzQW0wRXdXM2pzWWlMNVlnR01iSmZpZHVx0gHbAUFVX3lxTE1STTg0eXVZTnphcUJWTm40MUhzR2plQlRWWjJaRDRoUTRuS3JyM0kyWm5aaURmb1lhWFpRUDRqMERsc0VPWmk5Q292bWMyYTRya3lSWlhYVmxEY1RzejNLNkF4d0FyOGtfZWpyejFYdm9qUVI2a2tScGlVemdybVAtVHVUbDZfQlQ0Y1RnaHBZaS1TOW9mWXcyc1lFZHdCU2RXSHRVemt4UXJIYlFHeFM1VGVwVFp4bXRONVZoZFlPVWNHeVF6alVwd0VtYmtrWS13aTZKaWY5dzRmdw?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-24T15:09:21-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-277"
       ]
@@ -118,6 +107,17 @@
       ]
     },
     {
+      "titulo": "Vítima fica gravemente ferida em capotamento na BR-277, em Paranaguá - TVCI",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT01ZWnFCdERJczRZY0tSY3lvUml2OGxTR0VZcnV4Q3VQU3JScDRETW9WbmRQZkJ0ZnhibmRqMFIycjFsVV9iNUVtVFRMS3hJSWV1MlFORkpuZi1jMThuZTBkLVFsdFB6b1VCTGZ2Y2VqNHJjcm9SMmdqVWI3UGpQaUJiZkpnMnFZVF9RTWZCMXBDZkZ0Z1NXTWxGb3ZGZw?oc=5",
+      "fonte": "TVCI",
+      "publicado_em": "2026-12-24T14:21:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Presente de Natal: Cão que desapareceu após acidente na Fernão Dias reencontra família - Terra do Mandu",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSkhidzkzN3gydDV5OEVmTkFsQXU0OGVCYk9wQlBjcjViaF9COVBESjRlMzhlM1NBZFZRelRoMWZQdE56S2JMeXBXc0RKeTM4aEE5R3pObVBPRmRzUHhKSFVoT0Fvb2pTQzZld2lUQnVyQVNDdUpEUFl1b2pUUk1lYURuR0lNaHNORDB3MmRBM0R0OWxzbkhEYW56bjdlUUs3QUpHZWtlTktza1FYRmZiQnRmaVU1Z2NsRXRuQ0Ywdnlrdzktc191eFpid3dtd0t0?oc=5",
       "fonte": "Terra do Mandu",
@@ -137,6 +137,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Acidente entre caminhões provoca fila na BR-277 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQnpVTE1VMWJvdVFHNm9fMHFORElnMUJGeHo3MHh6cGhIcjFSSUwyRzdIUDJwQzFfZlUyY0pET3Y5MmlLUG12RTNrZE1KR2wtQXpVUHlMd25sb2dpLXJnTEltcW4xSU9jcDNYQlZrcUR1STBPT2Rta0llMUxsQzVYY0pmeWRlZHZyVDAzTDBMNzNKQlZod0tpcjNpTTFzT2x3VG5YNlEzbm1zd1RUb1pFWE1DTlhYRVFLTzROdFl1bXBJZ0pscWptdVFTWktSNEVuVkRoajhR0gHkAUFVX3lxTE10Tl8ySWoxWFB1dlBvZ0dDa2lzTFNqQ3diRU1sMHpnQzd1WHlvV2diN0xRLW1GNEl5QWVEdEVzaDRtVUdUODYwcktUWERzdzNDWUh2b2o5a3JaYno3bXVJWUNBM0ZrRXBFOUNndmpHeWc5dGs1dFFRWHBndWptQWhUcXZCNFF2MkppdWZIT0VpdXRQQ25ENU01RmNSYzUxTlBWVkdyeFlVLTNfV0RETEdnS0tzcWZJWW54NmhGVF9QeTBCaUtPbHVxVEVGQ0dXeVFXVVJNTnV0TURhVTFmT1FjdHA5Ug?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-24T13:49:42-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -214,17 +225,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Acidente entre caminhões provoca fila na BR-277 - G1",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNHZrTk1rWWRiZmFYNmRiT2pzTUdkNWxCR3NDRnM3M3JOSkV5OVpYRDF0S1M4T1JBSnBnWHZRdHRhNkxpd09Oei1vWE1ESkZfUzlkNTFnZlE0NVVjWkNMdGVvblY2V2x1c1A2Y1p3Y0xwRE9IYmJYdXpTbkxzcW5ONFpqQ2tXN0Rndko3ZFhCLWt6cld5bEpMSDZiZnAyS2VPQ0JVSGdzOTkxaEFjZlVYLVJnajY0cmJReGVpWF9VY9IBzgFBVV95cUxNVmhwdU1Wc1lodU1nN3YzTHRSR1dWMmh2bUpLZC0xTVF2NEQtM0xQY2ZuYmZiUFRLWEJzV3JLam9HSlJHOW9uS0JpQXlKR3BYck9kazBNYTd6b0JtU3Fma0JDRG1WQmhTcHhYeENSbExGcDJ3N1BSWGNmdlpTY1Y1NEtDTzQ2M2Z0VlZ4TjFYNUJQWi1Lc3ZxanFGRm9KbUhPVGtZbHdhOS1yU0lVZWlSNElPdXZnOUx0TElWWDlxMUJJTGo4bVYtU2NlZ1ktUQ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-24T12:07:52-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -324,17 +324,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "PRF flagra carro clonado sendo transportado em carreta na Via Dutra, em Itatiaia - G1",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV2lKMWluYlRCd2NKQWp2Vk9HQkNleksxUmxpdUhjNDE4LTk0V1FSRnBnR1dMeHNybGNNMjRGZ1hkMXhuUEt0YW55RmxBRGxIRjljYUw1OFlJYjlWbGlOQ0p6aXltV3V0czJfMGt3c3pDd2lIaVM5WmNDb0dqVTZ6VWdLU3VTOVRkNGZMQy1DMGpKRktVeUNNOGNwcVB0M0NqU1FHeFEwYWhzZFYzWnVmYXBFREE4cWZ6YU5yWGtB0gHMAUFVX3lxTE10NW83aUtaaXdQUXczY2VXVUduWnNNcWUzZ2JKUDdOcGYxa2tWR2c3YWYwQ3BUWi1Gczc1SnhBdEZraG5PSzV3aDBiOC03U0NVU1VNLUNDZkZtRlRjT0JuMkZ2Q1FrVzdNcWs1b1VFS0xYazNGa1puQnp1VWVJY0JXclVVX0tBMzI5WUd6b2JpWXE5SHlJb2pDQUlPWlp6OHV0WXpGa1RVNGttcHBfeVN0Uk83Y3NfODZjaGxHald6elJzeHF6STA4Mld2bw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-24T09:50:50-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -446,17 +435,6 @@
       "eixos": [
         "BR-376",
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Idosa morre em acidente na BR-369 - cornelionoticias.com.br",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iNlJ4NEVxTkJrVzMyUEF4WlhRNWc1V01xMWN0ak0zbUYxdkhFT3VWNHAyV2E4MGVxTFVncmZzQmtFaGFWS0k2MjFWWXZOaWY4UHdwTVl1NkNOUnVRN1FTdE9R?oc=5",
-      "fonte": "cornelionoticias.com.br",
-      "publicado_em": "2026-12-23T15:56:08-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
       ]
     }
   ]
