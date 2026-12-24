@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T14:42:46.676534-03:00",
+  "atualizado_em": "2026-12-24T14:44:39.741421-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -306,24 +306,6 @@
       "chuva_prevista_mm": 0.1,
       "vento_max": 9.3,
       "alerta": "Calor extremo — verifique pneus, freios e temperatura do motor"
-    },
-    {
-      "cidade": "Jacareí",
-      "uf": "SP",
-      "temp": 33.0,
-      "sensacao": 37.3,
-      "umidade": 50,
-      "chuva_mm": 0.23,
-      "vento_kmh": 10.8,
-      "codigo": 95,
-      "condicao": "Tempestade",
-      "icone": "⛈️",
-      "max": 34.5,
-      "min": 21.0,
-      "prob_chuva": 56,
-      "chuva_prevista_mm": 1.5,
-      "vento_max": 13.0,
-      "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
     },
     {
       "cidade": "Guararema",
