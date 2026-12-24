@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-24T04:21:25.928629-03:00",
+  "atualizado_em": "2026-12-24T04:31:16.175900-03:00",
   "estatisticas": {
     "critico": 11,
-    "alto": 15,
-    "medio": 2,
-    "baixo": 15
+    "alto": 14,
+    "medio": 3,
+    "baixo": 12
   },
   "itens": [
     {
@@ -41,17 +41,6 @@
       ]
     },
     {
-      "titulo": "Duplicação da BR-116 corre risco de novo atraso por corte no orçamento - A Hora do Sul",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN0Z5MGo2V1BMMEt5TUVfZGxNamhuX3k5RTZtUmxUQm5wUUw2SHRQdENfSWxyNERRa25rWF9teWdNRjRmVEtwU3psOTNXT0ZGQ2dFSEJieG5HdHlxcUVuaUhlVjVNR2I1OWYzX3hzcjM0OGVnWFkxT0tYQmQtUGVBZTJDQ2dHZ2FBOWU1OHZsd1lEV0haTkl1VmFmaGdGaEFmMjdrRmJVdUxSSE1CbE0xTmZabk5kQzZjcEE?oc=5",
-      "fonte": "A Hora do Sul",
-      "publicado_em": "2026-12-23T17:04:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Mais de 730 mil veículos devem passar pela BR-277 entre Curitiba e o Litoral nas festas de fim de ano - Folha do Litoral",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVlJMcUFDSWttTjFHc2RRdXJWWDI4UmVmbW5RbkdWbURJeS16UWF1SlFVNWpzOVRrODlZcFFwX1NoNFdGRUlONkNUa2VzNk1Da3daTDVtTzhJSGhJLTRBVTVkTURrY3gtdTNLa2FTZW8ydkdYbVlBbTNMaFFqQ2JYYjJ6dlhfSjdtOW5MQnJ5NXFiRWMtdTBxaFE0SERIakVPSjVMVzBrNThGUTBuTGVkSTFralVWMXBGbTlZMGcwOWpPZElXbVhjNnNNMU5yUHloOUN6WmNfZnZEOHQ2TFluWWF1eGMwdw?oc=5",
       "fonte": "Folha do Litoral",
@@ -71,18 +60,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Plano dos Campos Gerais prioriza BR-376 e PR-151 - Jornal Ponta Grossa",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcG0xRmtXLUt4aEtGOWJycDJERms2QnBGVXZjZ3V1WGNwbnptVkR2QjJhU2tteHNKVEk1WWVNVlRGVDhpNjhlM1FCUjIxdy1fMDByQzZkMklvLVpWTFA1WjRTZ2Q2SmNrLUhQN28wOWdQcnc4UkJaMU5ycVpYTkFzQlR5VEo1eFlDNjN4OTJJb1Z0b2t3cjJyWHpYUE9FVDh5MWc?oc=5",
-      "fonte": "Jornal Ponta Grossa",
-      "publicado_em": "2026-12-23T16:16:50-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376",
-        "PR-151"
       ]
     },
     {
@@ -174,17 +151,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "ANTT autoriza dois pontos de pesagem dinâmica na BR-376 - Jornal Ponta Grossa",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZVBLR1ZINzFOVE4tSjV0NnRuOVd1c1RONHA3Slltc2dvbnYtVnNvQWo5cDY2d0dqRExBZzB3N1FJZy1hS3Q1RzJQQXRBMF9id21aX1laY3ItY3RpcVJSaVpoZms0WTlwRTBrN1VRZ0xyQ3RBNmtvazFTVUE1a3ZuTUZfT1JxbmtNU2NsY3htYkpsODVJeFpNZXM4WGt4WVFCbGM1ZXRrWDlEWUE?oc=5",
-      "fonte": "Jornal Ponta Grossa",
-      "publicado_em": "2026-12-23T12:37:40-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -322,6 +288,17 @@
       ]
     },
     {
+      "titulo": "BR-277 tem alto fluxo no pedágio de São José dos Pinhais rumo ao litoral - Litorânea",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd0xLRnVOam5MdFlDYkVSVUlmbXU1TkJ0NW5JS0xSejIwdVMwbEozZ3hONG5TZ2ZLNDI1b1kxNEMxYU8wbVlJbXBaaV9sVkpSSkZpNG5UcjBCNnlhaVBXQi1OeDFnQ1dnQ0pXSmw3RnVhcklLRWVsWk1nemxWMDdxZHIySGM3TFkxVVUzTkRfaFNLYU42N0lIOG1n?oc=5",
+      "fonte": "Litorânea",
+      "publicado_em": "2026-12-23T09:57:35-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Acidente com Mozart na BR-277: o que se sabe sobre a colisão em Morretes - Band",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORkpUUTVFaVNtUnNmT0FyYmdmWVVxOUhjeWQzc2JIQzdkU042VDR2U1pVdXhMVEEyWjVqenMzX0hhbTA2ZUlfcDlENGNHeDJ3WEJQZVJSbktvRk1taC1XWEhvYzZUNENfNzRLZ1JRV0VFUTNMOGlBeUFxdXBVR0xyb2NJMlZDQWxVU3dDdHdETk5QbjZQaDA4YkJ2akJNS3B3ZWl4MENFNmZvanM?oc=5",
       "fonte": "Band",
@@ -385,17 +362,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Colisão traseira entre quatro veículos provoca congestionamento na Via Dutra em Taubaté - AgoraVale",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaHZzcklsMkF0QW12VGZvcVJ3UWFRZDhmcXp3TXpEV0RpREpCNlJnZF9RSkZFOVp2dHJQVGtBcHZpbEdXeU5BYXJuWHBITnZULW5HT3dQWElHN0FEd1dBWXFvYmhjb3ZSNTJETTFnamxOU2tEQ3hPRmk3aEtmNXpNdGJJRTk5MnR5cE5JdVlxRk82cERleG1jQ0Z0R0drTVBfbDdBdU0zMEhZUFpHNDhnSkJBUnFjcTh2dzRXc25kblNJQURvN0VpZlR3?oc=5",
-      "fonte": "AgoraVale",
-      "publicado_em": "2026-12-23T09:01:14-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
