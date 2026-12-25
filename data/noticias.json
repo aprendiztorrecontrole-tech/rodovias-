@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-25T14:02:20.309017-03:00",
+  "atualizado_em": "2026-12-25T14:03:42.530005-03:00",
   "estatisticas": {
-    "critico": 31,
-    "alto": 12,
+    "critico": 29,
+    "alto": 11,
     "medio": 1,
     "baixo": 5
   },
@@ -127,17 +127,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Jovem que sofreu acidente na BR-153 morre após mais de duas semanas internada - Portal 6",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR2JmTDloTHZRZ0syQU1TM3ZkeFRJeVF6bkNfU3QzUFZockxabVlhVkZfVXkyVklJQzdzaUljNjFLSzBPTFlwcHFSb2IwVnJhNFNfbmNfdjJZZHBCQXY5ZXJIRzVkOU9TQ2p0S3cxYjJJRW9JYkFmWm5POEVOb24yRm1tRTlqMzZnMkhpNzlpeUZqUDBYRzJKUDhFUURYeWNfZUtrNHJsZlVzTmV6MklwS0ZR?oc=5",
-      "fonte": "Portal 6",
-      "publicado_em": "2026-12-25T09:34:03-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -521,6 +510,17 @@
       "publicado_em": "2026-12-24T14:31:00-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "BR-277 deve receber 25 mil veículos nesta véspera de Natal entre Curitiba e Litoral - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLTdNX0p2OV9jdElGWi05cVNYVHBxeXBUV0xtcXY5ai1uWHY3blVkZUlTSXRyQUFTRTJpbGF0UmVzYTk5Y3dpb1psVnR5eHRaWlhjb1VmQVpMWEt0cU1WTmZUR1J6M2VwY1VKR0tIVXRNMTVmY0lxWTV0amdwdzUwMjdjT0NoSGFVcGtyOWxMVEJSRi1UZW5Mc2lHZWp0dy1Xc1drYmx0YXMzTV9GY2dmV3hVYWdKcXhTZ21tTw?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-24T14:20:54-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-277"
       ]
