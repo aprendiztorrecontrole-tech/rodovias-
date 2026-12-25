@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-25T16:58:44.862347-03:00",
+  "atualizado_em": "2026-12-25T17:08:12.924598-03:00",
   "estatisticas": {
-    "critico": 28,
+    "critico": 27,
     "alto": 5,
     "medio": 0,
-    "baixo": 5
+    "baixo": 7
   },
   "itens": [
     {
@@ -207,6 +207,17 @@
       ]
     },
     {
+      "titulo": "PRF resgata cachorro idoso que caminhava pela BR-153 em Rio Preto - Gazeta do Interior",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNajV4S0dpNDV2LVZfSGxIRWFlSURTbi1mVXFpWlBsZThLMjZPNGpyMDlOQVc4SXFtVExFZTkwMHlpTzlDdVFYeUFWUjlwTWFDeThlRFRsaXY2eHYyZHBZemRYQ0xicG5LbjVkRTA3SmtwSWc3cFprd19oVTV1anRBQkNRUUJ4ZmE0TWNUVkFLUF9teDRFRlFCZ3VfRWdfTWxOWTMza3BR?oc=5",
+      "fonte": "Gazeta do Interior",
+      "publicado_em": "2026-12-25T09:53:51-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Identificados pai e filho que morreram em acidente na BR-277 em Matelândia - SOT",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcVJTRWk5dHpHM3Q3a0JJdW1Hd1B3akdIdnlwWnpoMUwtLXV2VHctZ1NtdFdYVzREazd0dEFHRjJwV09IWEQzVkQ4SUU1bk13VV92Y0Z5MnZnMHdEd19scnRSSkJZV3hlYlZlMW9Jbmp6czltZW1FNTl3ems5TmxSeG80WkdrYVZhYm8tT3BheTNXbjl3YktEc0RCOTNzdy15aUN6NzdLZWdMZ0k?oc=5",
       "fonte": "SOT",
@@ -292,6 +303,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carro em alta velocidade capota e lança ocupantes para fora na BR-153, em Anápolis - Portal 6",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGVMUUdXcXM1aGZEMWY5bWNHR29nMThDWEtXRm40T25PS3BLXzNGNGxaUzdlUXh0ZjZEVjRjNGVFa2g5Z3RTWWtuQXdQemFSSHV2V0NMQTFtSnFfZTJXUGQxNUhqSVExMGRFU21EZWVDVzFrSlZmYXVHMUNYbzU5WXNndWljNnBBak9MclRXX1lGZXNEc1RsMHhla3Z3UVItWGdyVTRCSjFRbXJBR2pyR1VRc1NoMWs?oc=5",
+      "fonte": "Portal 6",
+      "publicado_em": "2026-12-24T21:28:45-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -413,17 +435,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre em acidente com carro na BR-476, em Araucária - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mVEt5ZEVMbUFRSWpQVjR0QnlEeTdFLTI2dzVydjNyR3ZIajNQRlFjaWU0ZDlvSVNCa0NyZEIwcWdlNl80cWZEU3YxUQ?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-24T17:03:16-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-476"
       ]
     }
   ]
