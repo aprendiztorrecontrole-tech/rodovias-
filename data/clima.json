@@ -1,6 +1,24 @@
 {
-  "atualizado_em": "2026-12-25T10:18:30.976575-03:00",
+  "atualizado_em": "2026-12-25T10:22:55.744878-03:00",
   "cidades": [
+    {
+      "cidade": "Araucária",
+      "uf": "PR",
+      "temp": 30.4,
+      "sensacao": 36.4,
+      "umidade": 57,
+      "chuva_mm": 0.0,
+      "vento_kmh": 4.1,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 32.0,
+      "min": 20.0,
+      "prob_chuva": 71,
+      "chuva_prevista_mm": 3.2,
+      "vento_max": 16.2,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
     {
       "cidade": "Curitiba",
       "uf": "PR",
