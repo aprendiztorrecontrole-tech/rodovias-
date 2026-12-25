@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-25T17:43:42.902702-03:00",
+  "atualizado_em": "2026-12-25T18:09:35.450610-03:00",
   "estatisticas": {
     "critico": 23,
-    "alto": 4,
+    "alto": 3,
     "medio": 0,
-    "baixo": 6
+    "baixo": 10
   },
   "itens": [
+    {
+      "titulo": "Criança de 2 anos é resgatada de carro trancado na BR-376; vídeo - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb1VyV05WRlFtYVR3dHgzdmRRSEMzMEYyTTNEb1M2VUNRLWZvQm9oVlBZdWNSS2JIdXpHOUFmTVJtMnNXYV9CV0MzY2tkTG9EcTVOZERnV0JubWRmcFVXbTJyRXJad2EwZ0tHeGNRVnpiSUkwX2RmSG5reTkxZ1ZnbFBDcEJQZmYyUFNWR0NYb2NCT21mcmhXS1JyZi1SaVRBWU4wMXZEMHJWVERuUkprYlc2dVJsQdIBwAFBVV95cUxPUjFWeGljVS1Lb0VpcTVvbFFNeHp3U3haODZDOWp5SDczZGg3U0RRci1RMUF2WlBvOVpUbEIzR1lzTGVseENQQ2V0NTlLZlJFM29ZaWxaTXc0dy1mMC13SHdPOWc5c2NrREdnZUNCbUE3QWJqVjZSRFpZUVdXWElFNDlTZEc2ZlViNEJ1bDA0TEwzRVh5UGo4eTJkNTUtSEc0V2VtOTBBQ1Q0dFk4YUFGcGY5NG15bG9lbTR4anhtZFQ?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-25T17:54:18-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Região: Caminhão caiu na ribanceira na BR-116 - Notícias VCA",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWS1NUHNkNnhnMGYyWXlyYTVoUkw5TnJ6Ylh5c1NaUDJCRTFjV1ZVaUdwYkp6aUNUdmNVbFBZMTBvUmcxYnRHc0xtYWpXQ0pLcDE0N3JJWUtRbHVMRkVFcm16SFRvUm01RFhrMnpsR0ZtaTJzVTJPVXNzSXc0QUNIYWNYamNEWHAyQ3RBNklR?oc=5",
@@ -16,6 +27,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Caminhão é interceptado pela PM na BR-381 após disputa comercial entre vendedor e comprador - Portal Diário do Aço",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTUplR2JzWHMwSlMwMWtyNmVXRzNjbWVJRnFWUDB1R3pkeGtlX2EwcU5uX2ZvS0M0RVF3S1ZtcEZtc2tiREtaa01LamJBQjEyQUVIaVVjanRlN25RWGIwLWZoa3FXZElucmJJRzQwNURwR283SDU4dXZIZzB1RkNELV9GN2ZCcm5vYUctQ0FQc0RBSmlrQ19BTmxYcUNOTEQzLVcwTXN5QWJnZFd3YWpxMTFUajFxelFIdHVFRU5nZ1Zmc0d5Z0JlcjRva096elBlRDFr?oc=5",
+      "fonte": "Portal Diário do Aço",
+      "publicado_em": "2026-12-25T16:30:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -284,6 +306,17 @@
       ]
     },
     {
+      "titulo": "Menina de 2 anos fica presa em carro e é resgatada na BR-376 - Agora Litoral",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeG5iMTUxQ2E2UWhIV25ZOS1hcERqQkdRR2dKOENIWHlQNE00bklSaVEyNWZMLVVETlMwRkw3alFVUXdfRVAxN0NsdFZ2Y3F6OTRSV0t6QXFGVjVHelJFQTd4ZHBTaUdzM05oVzdlR1dmdWJyM2w3b2pVNlFMUFF2V1lLal8xbGw4SzkxaEVKMlExS0MzNFZDTmdGN3BnYldHQkdRZ0NMMW9CZ0ljaGd4WW1IRzQ1emtpWG1GRW5reTVLNnhTdGpN?oc=5",
+      "fonte": "Agora Litoral",
+      "publicado_em": "2026-12-25T06:31:35-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Motociclista morre após colisão com BYD na BR-476 em Araucária - Agora Litoral",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPelJOMVpGY0Y0TVM0MDNIUkJoY2dhaU0zcUpPSFlHd204OEZJd1RSZ2JmQVJsQTl1c0NiT2lpUmowaGd0UElwcDFtbXNzTVdoUHM1QjRKbl9nQk5QRmFadG1LTGNDeEx4VHhaeC1OcWIzZ2VyWTNwX1lKRndmNER1RnB5bzJtb0FKWm8teVA3bm1uQkFNb2F2YjZOeGR3Y1dLeXB6LXI3UTZIVDQ3eTNMekpIMThhT1hNdEMzU0ZqVDQ0RGlVSkdGOFc3d2VzdVNZQ1RnVXl2SDZCeS1RdkN1eGtWM1BxWnlnVVNVMDNR?oc=5",
       "fonte": "Agora Litoral",
@@ -295,14 +328,14 @@
       ]
     },
     {
-      "titulo": "Motorista de 46 anos morre após carro rodar na pista e bater em palmeira na BR-381, em Ipatinga - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLW1tWGg2RDQyZnFnVHFPak5YOHhfT3Q0UHBIWmdXQ2l1RE5oWHdwdHFSUmU1UXVjc2paamxoclJSbHdXaTJNMnczNzBkY1BsYjZvZ004cVlPWldpOXg0SXpNYV8xeWtRc2ZsRldkX1FTWW51XzBpeVh0WmFKeUY5YW5sMVNJOWllX1FWZUJBWFZGQjA1QVdCOEgzdzMyUVZJd0Z1a2FQUXNLTHZCaVFic2RlOWlYbEZPQ1QtUjBlQ2xxaXlwS1E?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-25T05:12:56-03:00",
+      "titulo": "Carro em alta velocidade capota e lança ocupantes para fora na BR-153, em Anápolis - Portal 6",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGVMUUdXcXM1aGZEMWY5bWNHR29nMThDWEtXRm40T25PS3BLXzNGNGxaUzdlUXh0ZjZEVjRjNGVFa2g5Z3RTWWtuQXdQemFSSHV2V0NMQTFtSnFfZTJXUGQxNUhqSVExMGRFU21EZWVDVzFrSlZmYXVHMUNYbzU5WXNndWljNnBBak9MclRXX1lGZXNEc1RsMHhla3Z3UVItWGdyVTRCSjFRbXJBR2pyR1VRc1NoMWs?oc=5",
+      "fonte": "Portal 6",
+      "publicado_em": "2026-12-24T21:28:45-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "BR-381"
+        "BR-153"
       ]
     },
     {
@@ -339,6 +372,17 @@
       ]
     },
     {
+      "titulo": "Tragédia na BR-290: jogador da base do Grêmio fica ferido após acidente que matou sua namorada - NB Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdGNRamV1YXphX2tXRjExVjl0NURUQWZkWlZPc1c5aUF3TzVGdzBvajBHeU41dDhjTFlISEc2aDZ0QUJOQVNJQ2Fwc3hKZlRGVEFXYjYyZWE2cGg5QVJ1OFI3eWZkWTQ0bVpSVWFIb0h4d0RNSmJ5NDZHOTZfVmIzaXFrN0dXU1Qxd205dl92Q1NWRXI4TzhTV3dhaGtHZ3JfNHRXenJ5WFFGcW9pQ2ZyUXNGZHUwNW9PbjVtWlpHWUF2NXBtUVRQT2g1aXA5WGszdllyTg?oc=5",
+      "fonte": "NB Notícias",
+      "publicado_em": "2026-12-24T19:54:40-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-290"
+      ]
+    },
+    {
       "titulo": "Carro bate em defensa metálica na BR-369, em Apucarana, e seis pessoas ficam feridas, entre elas três crianças - Folha de Curitiba",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONHljTWgyWTdjTk1JMkt4TFhmSzNLUDMtWmZmbUxwY1VpWXJtRkRPN29QQTdEY1Z0VEQ1R3VMNERnMkRUMGxEY1VtYXp4NEFzc3E2N2JtUkFWUmFhQWNNcHEydTFsMmROdGV5QkQ1N1UwV0F3djE2WWxHR05pazlHMngyVlNuaTA0ZU9DZQ?oc=5",
       "fonte": "Folha de Curitiba",
@@ -358,17 +402,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-423"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-369 em Apucarana deixa seis feridos - Nova Era News",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3lJa1BLaXMxamtENmVSRVdaRnJNcVg3d2FLQTN6VmstQjBYR2lxSVgxTXI3ckh2OGRkRnFDNjZnaDlRSmJuMF8xaWtxM2NLZ094WVA2R2ZpYV9heGJGOU9rRXRXYnFTWXRQRWZ0N0xWU3U4ZlR3Y2RzVTFLV0RCU2xEdTk?oc=5",
-      "fonte": "Nova Era News",
-      "publicado_em": "2026-12-24T17:59:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-369"
       ]
     }
   ]
