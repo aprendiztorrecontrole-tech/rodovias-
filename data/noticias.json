@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-25T07:28:19.355623-03:00",
+  "atualizado_em": "2026-12-25T07:48:56.048715-03:00",
   "estatisticas": {
     "critico": 19,
-    "alto": 17,
-    "medio": 1,
-    "baixo": 15
+    "alto": 18,
+    "medio": 4,
+    "baixo": 11
   },
   "itens": [
     {
@@ -38,28 +38,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "BR-381 deve receber cerca de 1 milhão de veículos nas viagens de Natal e Ano Novo, informa concessionária - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR184SVdQcjBQaEtTYnJ5cEgtS0ZUMGYtenFyWkY5eEFiaGZSaDZPM3VWY0JETjZCMVBoQXRuSVotdjl0M0gtUUptRmVrRjl2dFVmamtZQ0QyT09UTHEzUmNjbWNnMjJpNWx2NjVaTU50WnZ6SERHcnJ0enYydjRHTGtvcGpPOGlTLURVazRBT2E3RTcwandnSzctV1IzcGhuNGJQd3hyU3A2ZFgwa1JpM3RIVjdHbHQ3T01LOGFYNlA4UExLV25mZFozLUV5X2hpeWJr?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-25T00:39:51-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carro em alta velocidade capota e lança ocupantes para fora na BR-153, em Anápolis - Portal 6",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGVMUUdXcXM1aGZEMWY5bWNHR29nMThDWEtXRm40T25PS3BLXzNGNGxaUzdlUXh0ZjZEVjRjNGVFa2g5Z3RTWWtuQXdQemFSSHV2V0NMQTFtSnFfZTJXUGQxNUhqSVExMGRFU21EZWVDVzFrSlZmYXVHMUNYbzU5WXNndWljNnBBak9MclRXX1lGZXNEc1RsMHhla3Z3UVItWGdyVTRCSjFRbXJBR2pyR1VRc1NoMWs?oc=5",
-      "fonte": "Portal 6",
-      "publicado_em": "2026-12-24T21:28:45-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -184,6 +162,17 @@
       ]
     },
     {
+      "titulo": "Pai e filho de 10 anos morrem em batida frontal com três carros na BR-277, em Matelândia - Folha de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42YTRkcm1lTGVpSlNIM1dLUHRFa0RoUmZkMm9Id2JUU295c3BDNWJ2SXJ4R3ZHS3hYb2hndjdObjVxb2VETjhxM1FRdm9PS0Z4YTZ1Q3EzdUo0VXNrSXM3RUhTMlZPMHZYVmplaDhuSXdiWURIMXJj?oc=5",
+      "fonte": "Folha de Curitiba",
+      "publicado_em": "2026-12-24T17:14:46-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motociclista morre em acidente com carro na BR-476, em Araucária - Catve",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVJKV0V2WVpMWHpvQVA0ajNUdzBoT2tOdkJsanc4OGE3NXdrb3dqdjhDaDBteTVVam1zWkpOcGlKZDFTd0kyWXdtVTVRc2ZnY3JXY3BHMTFMM2NhdzlsQnlwNWhXSjBtbGZvUnNTNlZkYjVyR0lmSkpFcUFGRHZxNGRZdTBaYmUxbEs2UzN6cldBRjUzSFdhTFpyTEhYUWs?oc=5",
       "fonte": "Catve",
@@ -196,7 +185,7 @@
     },
     {
       "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277, em Matelândia - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSk9MN1UxQm8xdGtBQU5SaWFrTGxEdXdiMXRiTFp0Q0F6YVBUR3BGUTRzalJOMXlsWXZWR2JTZzVaMG9abjg0YlBzdDFTZkhCdXJfLVpDLWVOQXdqNXpheEx6c0t1RUsyRENNQlFIc0hCVXFSbWJ1dVdjdlU2UG44VWQtd1c2cmZkaGFiakpSczJQaTNMTFlTZmRoNE0zeVpDSnNMRzBKLTQyZUVEMWttRFdBYTJJUC1C?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZm4xQVNFLTRxNnZtRlAxMlItbnljakxHallwZlduX2Q4V2RoQ25MbXFEQy1nNndrOXRGclZ3TzZPRi1OenpscVIxcFh4YzZ3X2xYUEtNZ0JPWDNrdkxQYi1iRVBTNmluMXczMWFyMVF4NGJHR3lQUjNzMHl0ekg4aXMwa08zWkhRYWhwNnZKeGpWRUIzblYwXy0yTnRpSEw1Mmx4a2hrbw?oc=5",
       "fonte": "RRMAIS",
       "publicado_em": "2026-12-24T17:00:00-03:00",
       "resumo": "",
@@ -258,6 +247,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Obras na BR-153 no Tocantins só vão até as 16h na véspera de Natal - Surgiu",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MQkVzX3hIRzV1RFdNcHhWOE1IaE16Q0dmaWs4OVRkR3pfaTQ2NFdtZFBCMHNiX1VURkRWeXRaeF9FemhDNXJvZmYyOVpGMkdKR2UybV9zWjlzNmdYMGFrY0h2UVhtOXVtMjB1dlo4SThiRG1SV0g2VjNB?oc=5",
+      "fonte": "Surgiu",
+      "publicado_em": "2026-12-24T16:41:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -415,25 +415,14 @@
       ]
     },
     {
-      "titulo": "Motoristas enfrentam excesso quantidade de buracos na BR-376 - CBN Londrina",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdjBNQlF5RENfTmRyVWtWRUhDU09XdTFnNWFEajBwTUlTZnhkWTBLUFJNY2ZfcXJCbVhvdHM2SEtxY1d5RUFfb0hpMzRpSFotaXNadmJTSGpCQU1lVVd3aXVEM0luWnNTYXBpYkhZMk9wVV96QWdaRHIzWVBGVFhGaFFGbWx6QUZaRFhlWTVVQmZkRk10X201MXVfbm8?oc=5",
-      "fonte": "CBN Londrina",
-      "publicado_em": "2026-12-24T13:05:00-03:00",
+      "titulo": "​Pedra Criminosa é preservada durante obras de duplicação da BR-153 em Jacarezinho - Portal da Cidade - Jacarezinho / PR",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYktmanpLRmxJbTdhTHJIb2VzLUFhQXB6TE5MLWhWcGxaT2Z4YzdMdDhrOTR2OEF2VEhfLTJNcmZSRUJhbEV6RVRSWS1wbHp0MlZxcUJ6bkUtRFV1cFZxc1pwN1BxTUVRNEtnZ1o0NlFYZkVPY3FCbTkxNHpPalhseE5kQkhyZngtN1EyUVE5VEVJb21QeVNISm1FLTVMZDRPTDdKNzlwTnlxWjFQX2Y0QjdmM2h4UVA4c1RFVVE5WldGRnN6RmZkQUstalBUaTdzUzBTMHFFcXM?oc=5",
+      "fonte": "Portal da Cidade - Jacarezinho / PR",
+      "publicado_em": "2026-12-24T12:57:00-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "medio",
       "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Urgente: Carreta sofre pane e pega fogo na manhã desta quinta-feira na BR-116. Tráfego em uma das pistas foi interrompido - Vitória da Conquista Notícias",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNektxa1lwT0dtakZXNmFiaWhxY0l3andsTlRfaS1CNy1qR1RQT2preFZhT0RzOUYwVnNYVV9JcklONFlIcHhEWHhrMUpmM1E2X0JvemNSQmY4SHgwV0pqYTRrRVVFYzZVbHprM1ZUanFQaFRXVHphOUN0OEZaalYwc2xpbkNuT0xvWlcwcThNUC1oWXdVU3BGVDFNWXc3YVZ0b2ZQclhxYUlZX1k2ZUNuRUxjaXNtLWh4NnlGQ0UxV2JRdXN2T3RuUU10UERJaVpCbU9yYWw4ZzhaSl9BUmFNMW4zUllvdUZBTkRwRXBLb0lhNHAxMTZQclFWXzVXalhZMjcxZERyVUNPU1Fu?oc=5",
-      "fonte": "Vitória da Conquista Notícias",
-      "publicado_em": "2026-12-24T12:57:33-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
+        "BR-153"
       ]
     },
     {
@@ -456,17 +445,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Jovem de Rialma morre após dias internada em Uruaçu, vítima de acidente na BR-153 - JORNAL DO VALE",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWQ3RG1zakpkeWo2S25pWEVycVBxTW56S1pDT0N3Y2JsVTFCNmhHR0g0dzNxUzZhRFY0NHJrTXRQdU50WVM0Z1R0cUloVHZUU2d3b2ZUQ1RWX1N3dDEwc0UtbjZtT0hGVU9mQWpVQ1JKTkQtVi1mR3huTlBVczVpSnZrdHRjZDB6dUk2cWpaLTBvTEhCcG1pZEhxTFdYT0trT3BLS0ZBVEZJdw?oc=5",
-      "fonte": "JORNAL DO VALE",
-      "publicado_em": "2026-12-24T12:32:29-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -547,6 +525,28 @@
       ]
     },
     {
+      "titulo": "Dois são presos em ambulância com identificação adulterada na BR-381 - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU3h6QWxHUERKMGhLeXpXVXJRQ0J2YlYxd25vaFZfZmtBRVVmbDBXMGE5Vl9aMGFzSGt5UFZxd0pYaHE4b05qdm5nNTZUS2J6RGJabWhRbHphRk4zOTJmR0wwRnR5WlhrNFFnRUE5djJCYmhHbkhWOF9QdkNldlNQTkttLWhmQUxGZ3JibF84YWV3anFDc2tOc2RUVWlGeDJ1YTJXQUlIQk1LZ1NQRG9lUXVnMXNqT3cxQmx30gHAAUFVX3lxTE4zcEFMSHFvWndGenRQckhGVDlBRjJQLWJKc0h6aVJVWWM3NHhNckdjSzk5SGtRdmdGbUs4dGhBNFI1cUxaSkhpS0R3dmZKcEZTNUZOT2FaNEttQXVWLTJLM1Fpalltcko5ay1VQnR5UHVYdXFGdWlTejNoMEVIS1FDOERRRG9OVGRmM1VtTHpXb2N6czJ0ZlBvbzdvOG16NDE3TkcyaDF6N3ZseTNpRzRIanhWdzVoYmRzTzdWcWhibg?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-24T10:40:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Obras na BR-153 preservam grafismos históricos da Pedra Criminosa em Jacarezinho - PortalJNN",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRFZIMVpNWkpmNzM5cGpLRnNXWVhFTDREZTYyNEZqNmc0TWR2THJqWWZ3T3ExVUNLMmNWa05KU3RUTGJ6MVBxZEZtZER5T3A4NWJFTjFuYTFqUEpjWEJtTHZROTNsaVMzZzEyZjlPVlJ3SWsyU1VoREl2X29wWFRaX3gyeFZZcTVoTXRBQ1VuS0U5RmhGSXllaVFFMUF0X3dDTVBsNTBCdDJtU3RXd09pa3FxQzNWZw?oc=5",
+      "fonte": "PortalJNN",
+      "publicado_em": "2026-12-24T10:30:48-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Sensação de 47°C e BR-277 movimentada; confira a previsão do tempo e o trânsito nas estradas do Litoral - JB Litoral",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQemlTX2VUNzliemZITjFZZUZSSDBwUVZxdGV2RTQ0X19xRnhzWlhnU1kyZ3FEZHpqeGFPaHp4VVdwMDdFQmRuYzBMR3h4WFVUdjJoSG1FSmNZNDgtdDVPSXYyYldWSEV2WWFiSGtBeDR3Q3lLLTlrWWlaZ1ZLczRGZS1mc0ppZkNJUTZQYXpqRUgwOHpHZkVvQjNlbXR1bXZ3N0RLdklpdWZGLVJUUG5UQXdxQzF6N1JwMENSbVl5c2ZlLWd5YldHbnNKem9jLXpYVmc?oc=5",
       "fonte": "JB Litoral",
@@ -558,6 +558,17 @@
       ]
     },
     {
+      "titulo": "Km 24 da BR-153 é o trecho com mais acidentes em Jacarezinho, mostram dados da PRF - Portal da Cidade - Jacarezinho / PR",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZGZKQnZJUkFOLUg1azhreTJXTHd2UXFUdmlWUEVMc0daYWFURFl3ZUwxdXdhdVptaC1LbEpWSjZPSEE3TEU2MndNSC1LbFlNRVJQOVFQdXNFR3V5ekhaUHZBYjB1cmtaRFZNSFJkelhDTjJsbzJFM3d0LTZNTHpwMG02eS1taDNsNUhTZ1d5WDRPR05vQU9CNlh1ZGNyYTRzbTBCemdrTzFYQm01dU1DQ2w4cmZMNVMzbHNqNnRkUWRDQm1rYklXWjNrY3VoS0M0THE1Nl9UOGtXV2c?oc=5",
+      "fonte": "Portal da Cidade - Jacarezinho / PR",
+      "publicado_em": "2026-12-24T10:00:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Fim de ano: Mais de 730 mil veículos devem passar pela BR-277 entre Curitiba e o Litoral - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQVVCY0xhbm43a1BwM25SeTIyMFdkTTZtWnZUeFBJQUFvQnpUcGhFWmFpS3BpWXlXaXN5V004NjBPcElkSGN2SVlZX2pZU3dNbWVEWFRNZ3NGMFpkY0ROTUFkd0ZEb1l1b1dGNGNfNTRkVnVvUHZGWVRuY2RzNV9KTlB0RXVWaUJwWnpRQi0yUTdvNUVtMWJMT0ZoQm9KOGgtejR4NkViMm96azZiMjNXTnpFZw?oc=5",
       "fonte": "BNT - Boca no Trombone",
@@ -566,17 +577,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Saída para o Natal tem trânsito intenso na BR-381, em BH; veja vídeo - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMFdWOUJpVTdORHlWZUJYNjBrUjFFMDZENW9fN3hMcGI3cU91TGVsVkRsMDNWTzFleVRlZVpRaC1aSmYyWFAySDBsTkpKTjBSeW1MdERURjRiNW9Qd09BY180Q1BrMUNtMGhKb2xWRHNFMllRNGNfZGZoM19ibHdqRk9ZRVU2alpzWFZhTnpNa0hnT1o4WmxuYUJmVEZYNDNQaWFmX042NWVtTUVOaXR0WE5YZw?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-24T07:41:11-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
