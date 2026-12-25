@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T08:00:39.345523-03:00",
+  "atualizado_em": "2026-12-25T08:05:07.045019-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -14,10 +14,10 @@
       "icone": "☀️",
       "max": 31.4,
       "min": 20.6,
-      "prob_chuva": 45,
+      "prob_chuva": 71,
       "chuva_prevista_mm": 1.6,
       "vento_max": 11.2,
-      "alerta": null
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Curitiba",
@@ -32,10 +32,10 @@
       "icone": "☀️",
       "max": 33.1,
       "min": 21.1,
-      "prob_chuva": 58,
+      "prob_chuva": 76,
       "chuva_prevista_mm": 5.6,
       "vento_max": 9.2,
-      "alerta": null
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Paranaguá",
@@ -50,7 +50,7 @@
       "icone": "☀️",
       "max": 32.1,
       "min": 25.3,
-      "prob_chuva": 10,
+      "prob_chuva": 47,
       "chuva_prevista_mm": 3.1,
       "vento_max": 11.0,
       "alerta": null
@@ -68,10 +68,10 @@
       "icone": "☀️",
       "max": 31.7,
       "min": 21.1,
-      "prob_chuva": 40,
+      "prob_chuva": 75,
       "chuva_prevista_mm": 2.0,
       "vento_max": 11.1,
-      "alerta": null
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Contenda",
@@ -86,7 +86,7 @@
       "icone": "☀️",
       "max": 31.1,
       "min": 20.5,
-      "prob_chuva": 33,
+      "prob_chuva": 49,
       "chuva_prevista_mm": 1.6,
       "vento_max": 13.0,
       "alerta": null
@@ -104,10 +104,10 @@
       "icone": "☀️",
       "max": 31.3,
       "min": 20.7,
-      "prob_chuva": 45,
+      "prob_chuva": 71,
       "chuva_prevista_mm": 1.8,
       "vento_max": 9.0,
-      "alerta": null
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Lapa",
@@ -122,7 +122,7 @@
       "icone": "🌤️",
       "max": 31.0,
       "min": 20.4,
-      "prob_chuva": 43,
+      "prob_chuva": 63,
       "chuva_prevista_mm": 1.4,
       "vento_max": 11.5,
       "alerta": null
@@ -140,7 +140,7 @@
       "icone": "🌤️",
       "max": 32.0,
       "min": 20.7,
-      "prob_chuva": 33,
+      "prob_chuva": 49,
       "chuva_prevista_mm": 1.2,
       "vento_max": 12.8,
       "alerta": null
@@ -158,7 +158,7 @@
       "icone": "☀️",
       "max": 31.9,
       "min": 20.8,
-      "prob_chuva": 16,
+      "prob_chuva": 55,
       "chuva_prevista_mm": 1.3,
       "vento_max": 12.6,
       "alerta": null
@@ -176,7 +176,7 @@
       "icone": "☀️",
       "max": 31.1,
       "min": 20.4,
-      "prob_chuva": 25,
+      "prob_chuva": 40,
       "chuva_prevista_mm": 0.8,
       "vento_max": 13.8,
       "alerta": null
@@ -194,7 +194,7 @@
       "icone": "☀️",
       "max": 33.0,
       "min": 21.1,
-      "prob_chuva": 20,
+      "prob_chuva": 39,
       "chuva_prevista_mm": 0.3,
       "vento_max": 9.9,
       "alerta": null
@@ -212,7 +212,7 @@
       "icone": "☀️",
       "max": 35.0,
       "min": 25.8,
-      "prob_chuva": 25,
+      "prob_chuva": 39,
       "chuva_prevista_mm": 1.0,
       "vento_max": 9.1,
       "alerta": null
@@ -230,7 +230,7 @@
       "icone": "☀️",
       "max": 34.1,
       "min": 21.3,
-      "prob_chuva": 37,
+      "prob_chuva": 24,
       "chuva_prevista_mm": 0.5,
       "vento_max": 6.9,
       "alerta": null
@@ -248,10 +248,10 @@
       "icone": "🌤️",
       "max": 33.5,
       "min": 21.8,
-      "prob_chuva": 29,
+      "prob_chuva": 96,
       "chuva_prevista_mm": 1.1,
       "vento_max": 10.5,
-      "alerta": null
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Paulínia",
@@ -266,10 +266,10 @@
       "icone": "☀️",
       "max": 33.3,
       "min": 22.5,
-      "prob_chuva": 29,
+      "prob_chuva": 84,
       "chuva_prevista_mm": 1.5,
       "vento_max": 12.3,
-      "alerta": null
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Conchal",
@@ -284,10 +284,10 @@
       "icone": "☀️",
       "max": 34.4,
       "min": 21.6,
-      "prob_chuva": 53,
+      "prob_chuva": 71,
       "chuva_prevista_mm": 6.5,
       "vento_max": 23.9,
-      "alerta": null
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Cubatão",
@@ -320,7 +320,7 @@
       "icone": "☀️",
       "max": 34.1,
       "min": 21.3,
-      "prob_chuva": 37,
+      "prob_chuva": 24,
       "chuva_prevista_mm": 0.3,
       "vento_max": 8.2,
       "alerta": null
@@ -338,10 +338,28 @@
       "icone": "☀️",
       "max": 33.8,
       "min": 19.7,
-      "prob_chuva": 49,
+      "prob_chuva": 29,
       "chuva_prevista_mm": 0.5,
       "vento_max": 8.4,
       "alerta": null
+    },
+    {
+      "cidade": "Candiota",
+      "uf": "RS",
+      "temp": 22.1,
+      "sensacao": 25.6,
+      "umidade": 96,
+      "chuva_mm": 0.03,
+      "vento_kmh": 7.8,
+      "codigo": 51,
+      "condicao": "Chuvisco fraco",
+      "icone": "🌦️",
+      "max": 29.8,
+      "min": 20.8,
+      "prob_chuva": 98,
+      "chuva_prevista_mm": 20.5,
+      "vento_max": 26.0,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Esteio",
