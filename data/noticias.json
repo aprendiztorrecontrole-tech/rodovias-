@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-25T09:19:20.346026-03:00",
+  "atualizado_em": "2026-12-25T09:22:07.025177-03:00",
   "estatisticas": {
     "critico": 23,
-    "alto": 18,
+    "alto": 17,
     "medio": 4,
-    "baixo": 10
+    "baixo": 9
   },
   "itens": [
     {
@@ -162,17 +162,6 @@
       ]
     },
     {
-      "titulo": "Ultrapassagem proibida pode ter provocado acidente que matou pai e filho na BR-277 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jYkhpMDcydm9USU94NFpzMURyZm9ISGZiUUNCUG1JUm1TSWsxRGt5VGdZWlRRUC1qUFdOaW0wV0JQYXZvSW5VYV96cw?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-24T17:31:11-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-369, em Apucarana, deixa seis pessoas feridas, entre elas três crianças - Jornal Repórter do Vale",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV2k4OTdBLUkzalljRFhpREFQbUUyaFBjQzdrQmZVWW53ZjVwNFNXR1d4SXhCWmIzelllYlA5YlZVa0VMMTRIRWlNeWRiU2MzLVlKQ1ZlSER4dWZBcERTeFRrbU9fU0k4QUJjYnBZc2I2RHp2TzBvcV9lemN5VFQ0eGRIUTdtaXU2VFFzUmFydjBwbnNjNVJyaXhYdlBmQnRydEotLW5MMTJXdk5wTXBqMDJmSjQyYmNE?oc=5",
       "fonte": "Jornal Repórter do Vale",
@@ -228,17 +217,6 @@
       ]
     },
     {
-      "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277, em Matelândia - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSk9MN1UxQm8xdGtBQU5SaWFrTGxEdXdiMXRiTFp0Q0F6YVBUR3BGUTRzalJOMXlsWXZWR2JTZzVaMG9abjg0YlBzdDFTZkhCdXJfLVpDLWVOQXdqNXpheEx6c0t1RUsyRENNQlFIc0hCVXFSbWJ1dVdjdlU2UG44VWQtd1c2cmZkaGFiakpSczJQaTNMTFlTZmRoNE0zeVpDSnNMRzBKLTQyZUVEMWttRFdBYTJJUC1C?oc=5",
-      "fonte": "RRMAIS",
-      "publicado_em": "2026-12-24T17:00:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Família sofre acidente e veículo cai em ribanceira na BR-277 - Catve",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeTRPdUdWZ1d6cTZHMEtrWVNmdC13Nl9pb1l0bExwbWp1cm9mazRNX01wNndRbk5BbG1DVzRwZDhUemctUFlPSy1DeXJYVEJFMG5IN2JwTVQwRGRudXA3SUV6ejNYUFRGNXJralIxdWVzM1B2Z21SZldBYjVQdko4WUpoMzYtenhxb3NNZ3R4aDdWM05sc1pnRi01VQ?oc=5",
       "fonte": "Catve",
@@ -258,6 +236,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Capotamento na BR-277 deixa três vítimas e interdita pista em Paranaguá - SOT",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX0poQ2NiZnktd3kzdUVReWhEUW9MeDMtQ0t4a2UzZ19VWTU4eEJfdmtiMEtSQUdlTjIxYzZoVjE0TV9TZlR4YVg2aUZwRlRDV2N3a1M1b090RExKRi1GWU9aX0pxXzVxT3diakU1d1ZKTFd0T1Rmd1d1Y3kxLWNVWjhld29MbEJxV1RHaVVNX0p2WXA0XzFNRmtHZ3NrSzlNS0ZIY0I4bw?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-24T16:54:23-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -555,17 +544,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Rodovia do Café tem movimento intenso entre Curitiba e o interior do Paraná; há fila em São Luiz do Purunã - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRy1iVHZHZkRCRldERk1lMlphUlpMYzlsUk1WUzBlU1ZPUzNyOWJqaUZHYV9maUYyUFlYa3VhTmItMzZPVEZJNFA4T3N2cHN4aW5hM2tBSjlfdm0wVjVtNlhrMndQeVpmV1RES0lpOUxqcFdaNmFnOERVVHVkOG16bFp6aEdLWjZTeGhkc2NxQ0hzUFZXZkNrUUFKaEJrWmtrY2x4VjFPOV9IdlotbVAwenZLbWtmNklKUlNlQ1gtV3VXZXBfWG1fVXBONU1kT0d5b0Y4RnRFXzhNZw?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-12-24T10:43:12-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
