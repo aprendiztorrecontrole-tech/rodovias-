@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T06:27:20.517814-03:00",
+  "atualizado_em": "2026-12-25T06:29:17.972612-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -53,6 +53,24 @@
       "prob_chuva": 10,
       "chuva_prevista_mm": 3.1,
       "vento_max": 11.0,
+      "alerta": null
+    },
+    {
+      "cidade": "Balsa Nova",
+      "uf": "PR",
+      "temp": 22.1,
+      "sensacao": 25.4,
+      "umidade": 93,
+      "chuva_mm": 0.0,
+      "vento_kmh": 7.4,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 31.7,
+      "min": 21.1,
+      "prob_chuva": 40,
+      "chuva_prevista_mm": 2.0,
+      "vento_max": 11.1,
       "alerta": null
     },
     {
