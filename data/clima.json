@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T22:46:29.483974-03:00",
+  "atualizado_em": "2026-12-24T22:48:31.797072-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -182,24 +182,6 @@
       "alerta": null
     },
     {
-      "cidade": "São Mateus do Sul",
-      "uf": "PR",
-      "temp": 24.1,
-      "sensacao": 28.8,
-      "umidade": 93,
-      "chuva_mm": 0.0,
-      "vento_kmh": 5.1,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 33.4,
-      "min": 20.1,
-      "prob_chuva": 54,
-      "chuva_prevista_mm": 0.2,
-      "vento_max": 12.4,
-      "alerta": null
-    },
-    {
       "cidade": "Porecatu",
       "uf": "PR",
       "temp": 28.0,
@@ -378,6 +360,24 @@
       "chuva_prevista_mm": 6.3,
       "vento_max": 17.7,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Itajaí",
+      "uf": "SC",
+      "temp": 27.8,
+      "sensacao": 35.3,
+      "umidade": 95,
+      "chuva_mm": 0.0,
+      "vento_kmh": 4.2,
+      "codigo": 1,
+      "condicao": "Predominantemente limpo",
+      "icone": "🌤️",
+      "max": 34.9,
+      "min": 25.5,
+      "prob_chuva": 29,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 14.7,
+      "alerta": null
     },
     {
       "cidade": "Betim",
