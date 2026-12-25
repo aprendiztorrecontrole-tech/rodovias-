@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-25T05:42:02.692146-03:00",
+  "atualizado_em": "2026-12-25T05:46:44.330706-03:00",
   "estatisticas": {
     "critico": 18,
     "alto": 16,
-    "medio": 5,
-    "baixo": 12
+    "medio": 4,
+    "baixo": 14
   },
   "itens": [
     {
@@ -141,7 +141,7 @@
     },
     {
       "titulo": "Motociclista morre em acidente com carro na BR-476, em Araucária - Catve",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVJKV0V2WVpMWHpvQVA0ajNUdzBoT2tOdkJsanc4OGE3NXdrb3dqdjhDaDBteTVVam1zWkpOcGlKZDFTd0kyWXdtVTVRc2ZnY3JXY3BHMTFMM2NhdzlsQnlwNWhXSjBtbGZvUnNTNlZkYjVyR0lmSkpFcUFGRHZxNGRZdTBaYmUxbEs2UzN6cldBRjUzSFdhTFpyTEhYUWs?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mVEt5ZEVMbUFRSWpQVjR0QnlEeTdFLTI2dzVydjNyR3ZIajNQRlFjaWU0ZDlvSVNCa0NyZEIwcWdlNl80cWZEU3YxUQ?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-24T17:03:16-03:00",
       "resumo": "",
@@ -360,6 +360,17 @@
       ]
     },
     {
+      "titulo": "BR-277 deve receber 25 mil veículos nesta véspera de Natal entre Curitiba e Litoral - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLTdNX0p2OV9jdElGWi05cVNYVHBxeXBUV0xtcXY5ai1uWHY3blVkZUlTSXRyQUFTRTJpbGF0UmVzYTk5Y3dpb1psVnR5eHRaWlhjb1VmQVpMWEt0cU1WTmZUR1J6M2VwY1VKR0tIVXRNMTVmY0lxWTV0amdwdzUwMjdjT0NoSGFVcGtyOWxMVEJSRi1UZW5Mc2lHZWp0dy1Xc1drYmx0YXMzTV9GY2dmV3hVYWdKcXhTZ21tTw?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-24T14:20:54-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Presente de Natal: Cão que desapareceu após acidente na Fernão Dias reencontra família - Terra do Mandu",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSkhidzkzN3gydDV5OEVmTkFsQXU0OGVCYk9wQlBjcjViaF9COVBESjRlMzhlM1NBZFZRelRoMWZQdE56S2JMeXBXc0RKeTM4aEE5R3pObVBPRmRzUHhKSFVoT0Fvb2pTQzZld2lUQnVyQVNDdUpEUFl1b2pUUk1lYURuR0lNaHNORDB3MmRBM0R0OWxzbkhEYW56bjdlUUs3QUpHZWtlTktza1FYRmZiQnRmaVU1Z2NsRXRuQ0Ywdnlrdzktc191eFpid3dtd0t0?oc=5",
       "fonte": "Terra do Mandu",
@@ -390,17 +401,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Obras na BR-381 atingem Ipatinga, Fabriciano, Timóteo e Antônio Dias nesta semana; veja regras para o Natal - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNGg2c2hRNlZHdENnMWpzY3NIdlppVWtZYVptc0x3QmNOSVZpSVRqaE1Eb3FFM1FRMFlsOEhiX1RPWDZXU3hpM2s5RnBQM0Znc1ZnVkpHLW1rUV9yS01fc09EaXJLQzZELWh1c2QxV1JvdFRjNjNMUjNnTi1iVmtMeDB5MmlQSHBobUYwT2FEMXl6SGd2TVN4akVta1hKSVBHRFFnZ0E2RTdUanFRQVRLT3NlYnZ0cmZUellhdm5JNXVVdTV0cmpYWUlGY29va3dJNW1F?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-24T13:48:25-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -566,6 +566,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carro capota na BR-116, em Jaguaquara, e motorista sofre escoriações - Blog do Valente",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY25qN1ZqWW5Zb3pWblhaNS1DMUVubW5WTHhHNU5ZOWlybjBSS2l2cmUwQ3ZMb2NPMDNRcWdtTkFtWllGY3Z1Qi0zOVZ5RlFTeWJGUHpaM2hGaFNTdG9vaUFhYWJ4NzNWQ01xc0NNZ2lRQmFhcDFONUxfcFl1TEpBdENydjZSZDBScjNuTzl6XzJ4QjBPbHVfYml4UTRZR0dOYkxLWlNnMmFXaDFjcm5n?oc=5",
+      "fonte": "Blog do Valente",
+      "publicado_em": "2026-12-24T06:27:17-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     }
   ]
