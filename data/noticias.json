@@ -1,23 +1,12 @@
 {
-  "atualizado_em": "2026-12-25T13:06:52.597947-03:00",
+  "atualizado_em": "2026-12-25T13:08:13.009442-03:00",
   "estatisticas": {
-    "critico": 31,
-    "alto": 13,
+    "critico": 30,
+    "alto": 12,
     "medio": 1,
-    "baixo": 8
+    "baixo": 9
   },
   "itens": [
-    {
-      "titulo": "PRF alerta para alagamentos na BR-290, em Alegrete, e orienta motoristas a buscarem rotas alternativas - Portal Alegrete Tudo",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYW9weUpqNnBTYndUNXJpV0ZqTFYtMlo0TXo2MVBSN1JKUGpyNjV2LVVuaG5xaWZGbHhHR1p0WVNDUWh2TDByY1ctbUh1aVhtQlRlWU5wRjhQeV85aXhZSUJBV3J6cnZMczdZdFZNcjA3bkx6TFZvN0RsQ1k4WE16VWdTNUxzSUZlT2xyZ0tHX3QwZ3hLclVoMjFDS3laQ0dpSE5rWHNXQ0llai1URU0tRmRkQlExZDF5TnJWektWODVoaXZ4MFpyNkZhd3VGQQ?oc=5",
-      "fonte": "Portal Alegrete Tudo",
-      "publicado_em": "2026-12-25T12:56:15-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-290"
-      ]
-    },
     {
       "titulo": "Menino Theo morre após acidente entre carro e carreta na BR-116, em Lafaiete Coutinho - Mídia Bahia",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94dVNIRlhjYmlGZ3BUMzdPWG9Od05FM25PRnluMXZ6SC01bE1IX0JhdG8yV05CLWJIdjNLdXl6Nk9fMFN0MTd4ajJIWlJPRW1qWDdMSUdleTVwTEZjU2JCOGV1NE10ZHF3Sk0yOWJnTVB2Q2tIOVZV?oc=5",
@@ -38,6 +27,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Criança de 2 anos é resgatada sem ferimentos após ficar presa em caminhonete na Dutra(BR-116) - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQW9JQVFXSmJ1VnBPTjR1Y0dBUDdkWm02WXVPQi1mNXAxeU5fcjFvNkFQLVoyX21WTVJfTTNELWh2UkMxWWFaSGdkSlJ4WjkwM3U1UDlFMzhhTm5ER0pYQzVLZl9wN016c1RqNTYtUXFKYnNwWVgxVWJPWWE0STlFbE5ybUduUmdpWkhlbmFHLVdyVDlDM3R6a2NYdDVPTzhFLXJUdzNNZzdzM2RFNDBVTDc3dUFLSk0?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-25T12:04:26-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -107,6 +107,17 @@
       ]
     },
     {
+      "titulo": "Identificados pai e filho que morreram em acidente na BR-277 em Matelândia - Portal Costa Oeste",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOekpsdDFhc25FMWI2VUpzWkJmaUxLNjVCSE9zQ1B6cmlCOGVaSmtpZ1FQRFY3ejdBTDBXMzl5bDNwcEJRdFBxSFE5U2xOQlF5c3h3Mm96TUQ3VnFqQTE2Wm5TTVF1ZkJtNWVhTUVjal94Sm9CdW5fbEpZV1lHWG5CQ2ZwbDJRbVlkdDJ1UXNGbXo0OWQtQVlGWWdUQ1pCcmNLZUV4dUhpTmMtS1VsYmVLcUxHZ1NrUGZtaGwzYmhubmkxYjRIdXRBMGx0LVQxQmZzMHBWWko0YlNKV0g1UlHSAeMBQVVfeXFMUGQ5dkVqcFE5MUxGOW4tSUNaVGpEZHE1VkQwT0hFb2g2YzdlSVRJdkY1ME0tRWNtT0JKRUFTSGx4THAtc250YThxTzR5elBId1VhT1RQSlJRMm9FVzJiOXMwRFVWV3lUelllRDQyak1sTHpNLU1HNDZKQWNNS3Y3MU1DbHQzcXJvQjQ0RWI2S0VoTmp5bVNneUc3Z0RpRU9jd0xBY181bkx2clFWSkVXOGVNZmF1ZUFMeHdSREUyU0hZYi1Benl5VGRyUDF0TnRVQjM2Ulc0QWI4STNhUW5hQVViSlk?oc=5",
+      "fonte": "Portal Costa Oeste",
+      "publicado_em": "2026-12-25T09:37:48-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Jovem que sofreu acidente na BR-153 morre após mais de duas semanas internada - Portal 6",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR2JmTDloTHZRZ0syQU1TM3ZkeFRJeVF6bkNfU3QzUFZockxabVlhVkZfVXkyVklJQzdzaUljNjFLSzBPTFlwcHFSb2IwVnJhNFNfbmNfdjJZZHBCQXY5ZXJIRzVkOU9TQ2p0S3cxYjJJRW9JYkFmWm5POEVOb24yRm1tRTlqMzZnMkhpNzlpeUZqUDBYRzJKUDhFUURYeWNfZUtrNHJsZlVzTmV6MklwS0ZR?oc=5",
       "fonte": "Portal 6",
@@ -115,17 +126,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Identificados pai e filho que morreram em acidente na BR-277 em Matelândia - Rádio Cultura Foz",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT3ZId09KSHlWZ2dZWURHU0g4VFVrZWxzU1VmMU1jSUVQVFVOa2dVN0RTM3pUa09oT3dyVUVyVENKMUNYRjJwaWFXbThrMEJmXzZfVTBtYlVfY2htV21GYU9qVDRIRU5TUWpMdUM2RWFGbTliNW50NnJLczRDODJDaGtQRjFDUjZoY1RHU0NyREQ1Zk5OY1ZSOHZqOGZaeC0tMVlFdWF1UXBTcFhOYlo3dXpUTERKUDQ5TTJZb0tB0gHDAUFVX3lxTE0wUnltR0lYMmNHcXdKSkxXM3N3ZnF6cVZLMlFKRkZoRmVtd3VhUnF0d1BiWkF6YTE2VFN2LU84YUxPOHhiSkFwbzFYVUdCXzRTUk1pMlZzRXNHV1U1aWpMdXMtdmlfVld2MmdHMTkwQ295WlpreUZpMVNTSDJIZkdVZi03T3ozaVhkTXNGRlJkdzY3d3MybllmaWg5OWFUZG45RnhsY2IyWkEta1hoZzU3UHNiUkliUFE2Si0xcjIzOUpObw?oc=5",
-      "fonte": "Rádio Cultura Foz",
-      "publicado_em": "2026-12-25T09:08:15-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -192,17 +192,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Criança de 10 anos e motorista morrem em grave acidente na BR-277 em Matelândia - Radar BO",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3VMN3FIOTR2WjBVaUlBb0xZR3VqQkVzNUlRM01JRmpPcnlnSXVIcjNxYml0R2sydV91U0FXQjNLN3B0dERkMlNlRGhtX28xbzNPU3AyZWV5dURvQUtnWU44VWZPOW5NRWcxS3czS29vNDcyRjBpUWt2SUVEQU8xdEtXVFZJN2tpYnRRYlI0ZTl5YjJ4aW05enFUeGJUZ2pRWkRuSHhn?oc=5",
-      "fonte": "Radar BO",
-      "publicado_em": "2026-12-25T05:56:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
