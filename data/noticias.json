@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-25T13:08:13.009442-03:00",
+  "atualizado_em": "2026-12-25T13:16:23.973065-03:00",
   "estatisticas": {
-    "critico": 30,
-    "alto": 12,
+    "critico": 32,
+    "alto": 11,
     "medio": 1,
     "baixo": 9
   },
   "itens": [
+    {
+      "titulo": "PRF alerta para alagamentos na BR-290, em Alegrete, e orienta motoristas a buscarem rotas alternativas - Portal Alegrete Tudo",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYW9weUpqNnBTYndUNXJpV0ZqTFYtMlo0TXo2MVBSN1JKUGpyNjV2LVVuaG5xaWZGbHhHR1p0WVNDUWh2TDByY1ctbUh1aVhtQlRlWU5wRjhQeV85aXhZSUJBV3J6cnZMczdZdFZNcjA3bkx6TFZvN0RsQ1k4WE16VWdTNUxzSUZlT2xyZ0tHX3QwZ3hLclVoMjFDS3laQ0dpSE5rWHNXQ0llai1URU0tRmRkQlExZDF5TnJWektWODVoaXZ4MFpyNkZhd3VGQQ?oc=5",
+      "fonte": "Portal Alegrete Tudo",
+      "publicado_em": "2026-12-25T12:56:15-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-290"
+      ]
+    },
+    {
+      "titulo": "Pai e filho de 10 anos morrem em acidente entre três carros na BR-277, no Paraná - G1",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQlRVYXNRYXlXNFNsUTJHM0REeWlESkVRUEUzMWxfeWllSVZSS1JzTy11RHVZdk01cWdWUkxLZmxSemtYQktKdGJiUW10bGx1LUMxQjl0a3JjRDJEb0ozRXY3MlNHLVlMUDRWRHlIZmVKQV8ybGhGVV9hMUc3VXRKeFplZGNZcnZfMXdZbGdyWG8wRFZPQWRjZ3hsNHNoVWxLVXhoVWRJUWpBbHNSR0JoUEFLTDByaENNazFuU1NPVC10SEZVeFJhUDVITDJvLVFvcENUaUxDTndSam_SAeoBQVVfeXFMTTJxSzAwdUhteU1sMjNWSFFFaHNtbVMwX1hWRXhJRmUxSEg4M2JtZzdBalJnenRrdG54MjlMYUQ3X2ktNmZLQTZFRVdqTk1KZjhUNGNYWEpwaV9LbGRvNE1rbTRrZnRPWkRJS0xWUy0zeXY4ZEFpeGpYSjhYaWlvYzkwRDhudW92MWprdEphcGJJamVuM1NqcE9VazdtSm96XzNrUWZZMl8wMThjNmR2WXc3SlMyeE1lc0I5RmpyMnA2TUh6bmptai1JemVORTV6UzdfSE9wbEhSbmo0amd4ZUJZVVN0SGVuWmZR?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-25T12:54:25-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Menino Theo morre após acidente entre carro e carreta na BR-116, em Lafaiete Coutinho - Mídia Bahia",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94dVNIRlhjYmlGZ3BUMzdPWG9Od05FM25PRnluMXZ6SC01bE1IX0JhdG8yV05CLWJIdjNLdXl6Nk9fMFN0MTd4ajJIWlJPRW1qWDdMSUdleTVwTEZjU2JCOGV1NE10ZHF3Sk0yOWJnTVB2Q2tIOVZV?oc=5",
@@ -107,10 +129,10 @@
       ]
     },
     {
-      "titulo": "Identificados pai e filho que morreram em acidente na BR-277 em Matelândia - Portal Costa Oeste",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOekpsdDFhc25FMWI2VUpzWkJmaUxLNjVCSE9zQ1B6cmlCOGVaSmtpZ1FQRFY3ejdBTDBXMzl5bDNwcEJRdFBxSFE5U2xOQlF5c3h3Mm96TUQ3VnFqQTE2Wm5TTVF1ZkJtNWVhTUVjal94Sm9CdW5fbEpZV1lHWG5CQ2ZwbDJRbVlkdDJ1UXNGbXo0OWQtQVlGWWdUQ1pCcmNLZUV4dUhpTmMtS1VsYmVLcUxHZ1NrUGZtaGwzYmhubmkxYjRIdXRBMGx0LVQxQmZzMHBWWko0YlNKV0g1UlHSAeMBQVVfeXFMUGQ5dkVqcFE5MUxGOW4tSUNaVGpEZHE1VkQwT0hFb2g2YzdlSVRJdkY1ME0tRWNtT0JKRUFTSGx4THAtc250YThxTzR5elBId1VhT1RQSlJRMm9FVzJiOXMwRFVWV3lUelllRDQyak1sTHpNLU1HNDZKQWNNS3Y3MU1DbHQzcXJvQjQ0RWI2S0VoTmp5bVNneUc3Z0RpRU9jd0xBY181bkx2clFWSkVXOGVNZmF1ZUFMeHdSREUyU0hZYi1Benl5VGRyUDF0TnRVQjM2Ulc0QWI4STNhUW5hQVViSlk?oc=5",
-      "fonte": "Portal Costa Oeste",
-      "publicado_em": "2026-12-25T09:37:48-03:00",
+      "titulo": "Identificados pai e filho que morreram em acidente na BR-277 em Matelândia - SOT",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcVJTRWk5dHpHM3Q3a0JJdW1Hd1B3akdIdnlwWnpoMUwtLXV2VHctZ1NtdFdYVzREazd0dEFHRjJwV09IWEQzVkQ4SUU1bk13VV92Y0Z5MnZnMHdEd19scnRSSkJZV3hlYlZlMW9Jbmp6czltZW1FNTl3ems5TmxSeG80WkdrYVZhYm8tT3BheTNXbjl3YktEc0RCOTNzdy15aUN6NzdLZWdMZ0k?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-25T09:38:25-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -126,6 +148,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Identificados pai e filho que morreram em acidente na BR-277 em Matelândia - Rádio Cultura Foz",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT3ZId09KSHlWZ2dZWURHU0g4VFVrZWxzU1VmMU1jSUVQVFVOa2dVN0RTM3pUa09oT3dyVUVyVENKMUNYRjJwaWFXbThrMEJmXzZfVTBtYlVfY2htV21GYU9qVDRIRU5TUWpMdUM2RWFGbTliNW50NnJLczRDODJDaGtQRjFDUjZoY1RHU0NyREQ1Zk5OY1ZSOHZqOGZaeC0tMVlFdWF1UXBTcFhOYlo3dXpUTERKUDQ5TTJZb0tB0gHDAUFVX3lxTE0wUnltR0lYMmNHcXdKSkxXM3N3ZnF6cVZLMlFKRkZoRmVtd3VhUnF0d1BiWkF6YTE2VFN2LU84YUxPOHhiSkFwbzFYVUdCXzRTUk1pMlZzRXNHV1U1aWpMdXMtdmlfVld2MmdHMTkwQ295WlpreUZpMVNTSDJIZkdVZi03T3ozaVhkTXNGRlJkdzY3d3MybllmaWg5OWFUZG45RnhsY2IyWkEta1hoZzU3UHNiUkliUFE2Si0xcjIzOUpObw?oc=5",
+      "fonte": "Rádio Cultura Foz",
+      "publicado_em": "2026-12-25T09:08:15-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -192,6 +225,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Criança de 10 anos e motorista morrem em grave acidente na BR-277 em Matelândia - Radar BO",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR3VMN3FIOTR2WjBVaUlBb0xZR3VqQkVzNUlRM01JRmpPcnlnSXVIcjNxYml0R2sydV91U0FXQjNLN3B0dERkMlNlRGhtX28xbzNPU3AyZWV5dURvQUtnWU44VWZPOW5NRWcxS3czS29vNDcyRjBpUWt2SUVEQU8xdEtXVFZJN2tpYnRRYlI0ZTl5YjJ4aW05enFUeGJUZ2pRWkRuSHhn?oc=5",
+      "fonte": "Radar BO",
+      "publicado_em": "2026-12-25T05:56:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -371,17 +415,6 @@
       ]
     },
     {
-      "titulo": "Pai e filho morrem em grave acidente com três veículos na BR-277 em Matelândia - CGN",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHdOSzFGSDdoQ2NMUGVoN0hVeWJJY0NyQTM5RURxdU9jdm9QMmVZaFI3UFptLW9ndEM0WGtOenNHMF9aWGp2dUpzNnROWFg1TjBUQVlreW9fZUtJVURlR1lid1pkZ2U0VFBZMjFDZEpqZ2I5SmxZb1FzY1FLRk5fRkpNYkwxaWRpVmpVSG9zRXhVSkZ0Y1ZCaDV5WE9xR0xZRmd4UE4tZkFUMHBjWDI4bWIwdw?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-24T16:46:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Colisão contra anteparo (guard-rail) deixa seis pessoas feridas, entre elas três crianças, na BR-369 em Apucarana - Canal 38",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ3JBN0xBQWdrOW1yNWZBMVJaZTMxMWswYWFXWFJUOFZqWjl6OXg1VXVOUHVxWllaRVJrT2NsWTJvbm1RWDl5alJDSkIwVTAzX2JDajlNNWhmT3BWTHhyYXY0dW1KOWRVcmt0ZnZlQ0xkek9tTlFyaEJoeWRlVzV3cVl4cGx4WlgwdEM4OHZwckloOVM1Ry1ySEhqMzJaMFFycWJ3dlVQTG9VTlpHWEZyNFZWQ1ZIc1dIeFRHM1p0LWFVTkpoTzFXbElZcGVIdw?oc=5",
       "fonte": "Canal 38",
@@ -412,17 +445,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-277 deixa uma pessoa morta e outras feridas em Matelândia - Educadora AM 630 - A rádio povo!",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWExlaHRjdV9DVUhTLVNEQzI1WVgtblkzZXdkQXBoVDE2VFRPTF9BSGJsZmJ5Yjk5b3hPMW05X21BaXdfQ3gwaEVzekZadlctdklzWkxyM3hBSXZNUWNNQTVMdVhhVDJkQktCWWJHdU9qNkVqS2QyR0phZEdsTUxTNzN6eG5SR3FSWjlZRWhBdF9XZExtVWNfUWFURG5UZmZKTVlad3FnTV9Qd1BXcXVlby1iMWRnQ2I2MDNfZ1JodDNFSzdLRUE?oc=5",
-      "fonte": "Educadora AM 630 - A rádio povo!",
-      "publicado_em": "2026-12-24T15:38:09-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -555,17 +577,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Acidente entre caminhões provoca fila na BR-277 - G1",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQnpVTE1VMWJvdVFHNm9fMHFORElnMUJGeHo3MHh6cGhIcjFSSUwyRzdIUDJwQzFfZlUyY0pET3Y5MmlLUG12RTNrZE1KR2wtQXpVUHlMd25sb2dpLXJnTEltcW4xSU9jcDNYQlZrcUR1STBPT2Rta0llMUxsQzVYY0pmeWRlZHZyVDAzTDBMNzNKQlZod0tpcjNpTTFzT2x3VG5YNlEzbm1zd1RUb1pFWE1DTlhYRVFLTzROdFl1bXBJZ0pscWptdVFTWktSNEVuVkRoajhR0gHkAUFVX3lxTE10Tl8ySWoxWFB1dlBvZ0dDa2lzTFNqQ3diRU1sMHpnQzd1WHlvV2diN0xRLW1GNEl5QWVEdEVzaDRtVUdUODYwcktUWERzdzNDWUh2b2o5a3JaYno3bXVJWUNBM0ZrRXBFOUNndmpHeWc5dGs1dFFRWHBndWptQWhUcXZCNFF2MkppdWZIT0VpdXRQQ25ENU01RmNSYzUxTlBWVkdyeFlVLTNfV0RETEdnS0tzcWZJWW54NmhGVF9QeTBCaUtPbHVxVEVGQ0dXeVFXVVJNTnV0TURhVTFmT1FjdHA5Ug?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-24T13:49:42-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
