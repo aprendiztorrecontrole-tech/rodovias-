@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T04:45:59.651933-03:00",
+  "atualizado_em": "2026-12-25T04:48:16.630281-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -272,24 +272,6 @@
       "alerta": null
     },
     {
-      "cidade": "Conchal",
-      "uf": "SP",
-      "temp": 22.4,
-      "sensacao": 26.4,
-      "umidade": 94,
-      "chuva_mm": 0.0,
-      "vento_kmh": 4.0,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 34.1,
-      "min": 22.1,
-      "prob_chuva": 53,
-      "chuva_prevista_mm": 1.0,
-      "vento_max": 10.2,
-      "alerta": null
-    },
-    {
       "cidade": "Cubatão",
       "uf": "SP",
       "temp": 27.1,
@@ -305,6 +287,24 @@
       "prob_chuva": 2,
       "chuva_prevista_mm": 0.0,
       "vento_max": 7.7,
+      "alerta": null
+    },
+    {
+      "cidade": "Jacareí",
+      "uf": "SP",
+      "temp": 21.2,
+      "sensacao": 25.3,
+      "umidade": 99,
+      "chuva_mm": 0.0,
+      "vento_kmh": 1.9,
+      "codigo": 2,
+      "condicao": "Parcialmente nublado",
+      "icone": "⛅",
+      "max": 34.5,
+      "min": 21.0,
+      "prob_chuva": 37,
+      "chuva_prevista_mm": 0.2,
+      "vento_max": 10.2,
       "alerta": null
     },
     {
