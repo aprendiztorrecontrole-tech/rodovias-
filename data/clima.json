@@ -1,6 +1,24 @@
 {
-  "atualizado_em": "2026-12-25T19:34:02.214844-03:00",
+  "atualizado_em": "2026-12-25T19:42:17.637950-03:00",
   "cidades": [
+    {
+      "cidade": "Araucária",
+      "uf": "PR",
+      "temp": 25.0,
+      "sensacao": 30.2,
+      "umidade": 90,
+      "chuva_mm": 0.0,
+      "vento_kmh": 2.7,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 31.5,
+      "min": 20.0,
+      "prob_chuva": 76,
+      "chuva_prevista_mm": 9.8,
+      "vento_max": 16.2,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
     {
       "cidade": "Curitiba",
       "uf": "PR",
@@ -269,24 +287,6 @@
       "prob_chuva": 64,
       "chuva_prevista_mm": 0.3,
       "vento_max": 18.4,
-      "alerta": null
-    },
-    {
-      "cidade": "Cubatão",
-      "uf": "SP",
-      "temp": 28.6,
-      "sensacao": 36.6,
-      "umidade": 94,
-      "chuva_mm": 0.0,
-      "vento_kmh": 3.9,
-      "codigo": 1,
-      "condicao": "Predominantemente limpo",
-      "icone": "🌤️",
-      "max": 34.7,
-      "min": 26.4,
-      "prob_chuva": 2,
-      "chuva_prevista_mm": 0.0,
-      "vento_max": 10.4,
       "alerta": null
     },
     {
