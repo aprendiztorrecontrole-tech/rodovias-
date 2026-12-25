@@ -1,24 +1,6 @@
 {
-  "atualizado_em": "2026-12-25T19:32:02.651811-03:00",
+  "atualizado_em": "2026-12-25T19:34:02.214844-03:00",
   "cidades": [
-    {
-      "cidade": "Araucária",
-      "uf": "PR",
-      "temp": 25.0,
-      "sensacao": 30.2,
-      "umidade": 90,
-      "chuva_mm": 0.0,
-      "vento_kmh": 2.7,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 31.5,
-      "min": 20.0,
-      "prob_chuva": 76,
-      "chuva_prevista_mm": 9.8,
-      "vento_max": 16.2,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
-    },
     {
       "cidade": "Curitiba",
       "uf": "PR",
@@ -342,6 +324,24 @@
       "chuva_prevista_mm": 1.6,
       "vento_max": 15.6,
       "alerta": null
+    },
+    {
+      "cidade": "Candiota",
+      "uf": "RS",
+      "temp": 23.2,
+      "sensacao": 25.5,
+      "umidade": 95,
+      "chuva_mm": 0.2,
+      "vento_kmh": 19.5,
+      "codigo": 96,
+      "condicao": "Tempestade com granizo",
+      "icone": "⛈️",
+      "max": 25.0,
+      "min": 21.0,
+      "prob_chuva": 94,
+      "chuva_prevista_mm": 33.9,
+      "vento_max": 30.9,
+      "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
     },
     {
       "cidade": "Esteio",
