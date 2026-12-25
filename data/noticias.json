@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-25T12:42:32.090322-03:00",
+  "atualizado_em": "2026-12-25T13:06:52.597947-03:00",
   "estatisticas": {
-    "critico": 30,
+    "critico": 31,
     "alto": 13,
-    "medio": 2,
-    "baixo": 9
+    "medio": 1,
+    "baixo": 8
   },
   "itens": [
+    {
+      "titulo": "PRF alerta para alagamentos na BR-290, em Alegrete, e orienta motoristas a buscarem rotas alternativas - Portal Alegrete Tudo",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYW9weUpqNnBTYndUNXJpV0ZqTFYtMlo0TXo2MVBSN1JKUGpyNjV2LVVuaG5xaWZGbHhHR1p0WVNDUWh2TDByY1ctbUh1aVhtQlRlWU5wRjhQeV85aXhZSUJBV3J6cnZMczdZdFZNcjA3bkx6TFZvN0RsQ1k4WE16VWdTNUxzSUZlT2xyZ0tHX3QwZ3hLclVoMjFDS3laQ0dpSE5rWHNXQ0llai1URU0tRmRkQlExZDF5TnJWektWODVoaXZ4MFpyNkZhd3VGQQ?oc=5",
+      "fonte": "Portal Alegrete Tudo",
+      "publicado_em": "2026-12-25T12:56:15-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-290"
+      ]
+    },
     {
       "titulo": "Menino Theo morre após acidente entre carro e carreta na BR-116, em Lafaiete Coutinho - Mídia Bahia",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94dVNIRlhjYmlGZ3BUMzdPWG9Od05FM25PRnluMXZ6SC01bE1IX0JhdG8yV05CLWJIdjNLdXl6Nk9fMFN0MTd4ajJIWlJPRW1qWDdMSUdleTVwTEZjU2JCOGV1NE10ZHF3Sk0yOWJnTVB2Q2tIOVZV?oc=5",
@@ -261,6 +272,17 @@
       ]
     },
     {
+      "titulo": "PRF flagra 629 veículos acima do limite de velocidade em apenas uma tarde em trecho da BR-101 no ES - G1",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNk1KUHpoNGg4cTlXU1dBb2stbGRBTWV2QXc0UXRHQUxhRGtVZ251V2dQWUxWWUlQdGpJS2hOSnNmZkhjSzQwZkxmeFotYVdXYm1oSUhzVWJXb0lhSWJ6SU1ST0E3UGM1SmFIT2NDZkV0SVRrckpxZ0VXQnpObjRQWXV0MW9QcGctNDJkRF95R1ZEbUd2SC1oU0FQV2tsOGJEb2pBQkIyU2pMRVRPbVViSTVtaC0tT0g2RGlmYVZmdU5STEd6Zkp3bUE0a1R2eTdjY29HZWMyZ3oxU0FXZ0RoVTBYYUMxQjZhQmdCdnVLZ3hQaDNWcHfSAYQCQVVfeXFMUFJuU3RIVlhuZkxsQkR5R05VdFBGaEFTYTF4a1lJcEFfSG8tb2pBTGRrbVhkZnkxWW5KaFZMY3puU1pVYzd6TW5KeDlyM2hNQVZ2N3VqVk9CYUJLNWo5RDNhUUszYzdEQkhpQUFLaG5kcWgwM0xfT251Szl0MFB1Q0R6TTkybzF6QWVQZWo3bzVIam1FWURFakFWaXhiMWVZcHhpeGNiM19vZzFycDFhY0czbkNvWVh5czVKNEplYUF2R20xbk9OcERnNEtYTnJJTXFBa3RsVVFFbHo1VlR0TWNBOTFQUXZFU21IdVJXaGd0SXN0TEJvdmdZQTkzdi1WYVRyX0E?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-24T18:05:27-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
       "titulo": "Acidente na BR-369 em Apucarana deixa seis feridos - Nova Era News",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3lJa1BLaXMxamtENmVSRVdaRnJNcVg3d2FLQTN6VmstQjBYR2lxSVgxTXI3ckh2OGRkRnFDNjZnaDlRSmJuMF8xaWtxM2NLZ094WVA2R2ZpYV9heGJGOU9rRXRXYnFTWXRQRWZ0N0xWU3U4ZlR3Y2RzVTFLV0RCU2xEdTk?oc=5",
       "fonte": "Nova Era News",
@@ -437,6 +459,17 @@
       ]
     },
     {
+      "titulo": "Colisão frontal mata uma pessoa e interdita BR-277 no Paraná nesta véspera de Natal - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPczhLUXRLTmI3cDhHTVEzUUZQYmI2WE9jZEFzUVhwdXU1bGtVWjFtc0FDNC1oYXdhMzk4a1NoVjQ0U1h4WFJPMHA2MVdndTBDSksxd2VhTDQ4NExjakJ5Z1JKbHhNbUQ2OWFQdkVScWdJR3EwZlBRTTJhZjAyX2xmVUh2RWRpMGZLeUhEbXZlWHQxQ29MOXk2MWtuMXV3Q3JLS1Fuc3h3dllNV0FEYnlwMGVmUnhzcDhzQW0wRXdXM2pzWWlMNVlnR01iSmZpZHVx0gHbAUFVX3lxTE1STTg0eXVZTnphcUJWTm40MUhzR2plQlRWWjJaRDRoUTRuS3JyM0kyWm5aaURmb1lhWFpRUDRqMERsc0VPWmk5Q292bWMyYTRya3lSWlhYVmxEY1RzejNLNkF4d0FyOGtfZWpyejFYdm9qUVI2a2tScGlVemdybVAtVHVUbDZfQlQ0Y1RnaHBZaS1TOW9mWXcyc1lFZHdCU2RXSHRVemt4UXJIYlFHeFM1VGVwVFp4bXRONVZoZFlPVWNHeVF6alVwd0VtYmtrWS13aTZKaWY5dzRmdw?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-24T15:09:21-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Homens que morreram em acidente na BR-116 envolvendo empresário que 'voou' sobre duna no Ceará são irmãos - G1",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU2JTUkNHV0RwQUFfdGV1UVc2cjlKR1hGUWhXWWFfWDladUVSWHQxZkpjQWJaN0gtU1JrX1F2RGJhQVR5Yy0xQkczVGw0SzBXc1NteHR3QldyUGNyQ1dyZ2ZDNkFsNndfaDZsTG15Zk12VktqcTFwRFU4UVNTRzVmeU96SDkyOXExQmRzOThraXdjMmtuUWlsYUEycU41OENPLXY0QkRCX2lhVDRXMVlHRFB4cU1LTV8wYWRla0FENUU5amhpZFVuMNIB1wFBVV95cUxQei0wOW04T0htYXFndUFrb1hETUtBZmdhR1BkUGJZS2tDOGJWYkMzSjJrMmZoNUdxWXBSNGFNZnlKQXQwYnpGR0tYLWw5cERpNEp0MGdZYkhtNmFvQ1p3WDZzbTJFSVBxZ2p3T1BQN1hvVEowMW5ZMnJnT1VOdFIxUXdjTDVUQXk5LW5UNXdOWUZvZkNkYnNfN1lWOUNZcGdzbXlQdldfZkdZUk01ek1ENXBfeGdhYkdWcVNJajYtMHhpdkFfZ0dGajl1MHJpb2pfOVdQU01Ebw?oc=5",
       "fonte": "G1",
@@ -551,50 +584,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONDl5WXRaMDRUVzBST2NmSVZCWWNsS0gyODFldUpnZEM1QXpweVJTVEdHTlR3TU9LTzRyd2EydlZ0dHZXaGtQNmNuY2NDNFp1Wm1LYk03V0hLdDlicTY0czRBNkFwOWdBR2V4alBySmYwYTRxZjVXa0VBNlczRk5pWXNacjZvYWlRWW52alFPOV9kLVoxRlpKRVpJYmhybzVpUU9GTnhCUTROUdIBrwFBVV95cUxQVUgtQ1pEYjJya2l5NG44Q3BLdThkZnNJNWFZakVWWmlDa2ZLcEFPdFMzcHpVZnRsTEdlTXQ3WGNqWHJ4bW0tbXVjakEwSGF1cEgwbGJpVHpLQlg2QlBZTTN3WC1BZURnNWhYd2c4bEliSjBFUTZBdFM4MUN6NFY2eS04N21KbVZQUkR3WC1uYTg4RE5BYlpaLTFuMUwxS2NmSFJBYkptVlJ1bUw2RFdF?oc=5",
       "fonte": "Rápido no Ar",
       "publicado_em": "2026-12-24T13:20:03-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Motoristas enfrentam excesso quantidade de buracos na BR-376 - CBN Londrina",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdjBNQlF5RENfTmRyVWtWRUhDU09XdTFnNWFEajBwTUlTZnhkWTBLUFJNY2ZfcXJCbVhvdHM2SEtxY1d5RUFfb0hpMzRpSFotaXNadmJTSGpCQU1lVVd3aXVEM0luWnNTYXBpYkhZMk9wVV96QWdaRHIzWVBGVFhGaFFGbWx6QUZaRFhlWTVVQmZkRk10X201MXVfbm8?oc=5",
-      "fonte": "CBN Londrina",
-      "publicado_em": "2026-12-24T13:05:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "​Pedra Criminosa é preservada durante obras de duplicação da BR-153 em Jacarezinho - Portal da Cidade - Jacarezinho / PR",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYktmanpLRmxJbTdhTHJIb2VzLUFhQXB6TE5MLWhWcGxaT2Z4YzdMdDhrOTR2OEF2VEhfLTJNcmZSRUJhbEV6RVRSWS1wbHp0MlZxcUJ6bkUtRFV1cFZxc1pwN1BxTUVRNEtnZ1o0NlFYZkVPY3FCbTkxNHpPalhseE5kQkhyZngtN1EyUVE5VEVJb21QeVNISm1FLTVMZDRPTDdKNzlwTnlxWjFQX2Y0QjdmM2h4UVA4c1RFVVE5WldGRnN6RmZkQUstalBUaTdzUzBTMHFFcXM?oc=5",
-      "fonte": "Portal da Cidade - Jacarezinho / PR",
-      "publicado_em": "2026-12-24T12:57:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Estradas do Paraná no Natal: BR-376 tem fluxo 73% maior e bloqueios por acidente no Litoral - Tribuna do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTM5ZnFDYURraFRHOVVraHBYcUZKR3kta2ttdGFLMnJoTHlMb01kcnI4d2xqdkdqc0w3MVFMeE9ZUGdkcktQSlFUejlzOXU1Y3B1NVpoTkVjcUNkUFNrS2NXUjdRU3BYVlhaQWdqUnZndk9mZWx1UWNLbGYzUWh0bngtTHB4bEJ1Y2FmZ2FFWndHUEZpUDJTTmh2WXdCTzDSAaQBQVVfeXFMTVA0ajdBTnVienowemcwQWtTM1pucjdvMjRmRmFteFpFNGVrMmsyREdXWDNJTkpyMzlaZU9vY3V2RHZOQ3I3VUJraF9aRTY4Sm90ZkprQ01EVXpQN3g4WWJ2WlFMcGRXTVRnYURxZl9VeW1KVFJpZ3FtTmVGMnJsWTZfc1JrUTRLdW9nMC1zLXlCa1AzVl9XMjk4djYxR0xSRVpkMDY?oc=5",
-      "fonte": "Tribuna do Paraná",
-      "publicado_em": "2026-12-24T12:52:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Homem é atropelado por viatura da Polícia Civil em pedágio da Rodovia Anhanguera - Portal VV8",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbnZEWU5nYVd6N2JPR21MdmpQTVIwaVA4NkZaSVQtTGtRVGJNcTg4VU1xblQzYVVGXzJXd3JXN2lQOUJHejM1cmY5Y1FUb0ZBYk1SdUo4V3JiQXJKa29KTEYxd1BiZE1EY21PQ1V3djdzT243cmcxdVBOV200aWE2ZnNUdkF1bjloamNUbjFULW5GcktIRzI1bVRReXFGQ1FSR0Y3UEgzZEJWQ0VlSmlFdXRaeWJpaDRxTGRJ?oc=5",
-      "fonte": "Portal VV8",
-      "publicado_em": "2026-12-24T12:51:36-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
