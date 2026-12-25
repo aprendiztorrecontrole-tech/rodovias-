@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T00:24:34.183722-03:00",
+  "atualizado_em": "2026-12-25T00:27:54.279992-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -308,6 +308,24 @@
       "alerta": null
     },
     {
+      "cidade": "Jacareí",
+      "uf": "SP",
+      "temp": 23.4,
+      "sensacao": 28.1,
+      "umidade": 90,
+      "chuva_mm": 0.0,
+      "vento_kmh": 0.6,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 34.5,
+      "min": 21.0,
+      "prob_chuva": 37,
+      "chuva_prevista_mm": 0.2,
+      "vento_max": 10.2,
+      "alerta": null
+    },
+    {
       "cidade": "Guararema",
       "uf": "SP",
       "temp": 22.2,
@@ -359,24 +377,6 @@
       "prob_chuva": 61,
       "chuva_prevista_mm": 9.4,
       "vento_max": 11.2,
-      "alerta": null
-    },
-    {
-      "cidade": "Itajaí",
-      "uf": "SC",
-      "temp": 27.4,
-      "sensacao": 33.2,
-      "umidade": 87,
-      "chuva_mm": 0.0,
-      "vento_kmh": 7.4,
-      "codigo": 2,
-      "condicao": "Parcialmente nublado",
-      "icone": "⛅",
-      "max": 33.6,
-      "min": 25.6,
-      "prob_chuva": 10,
-      "chuva_prevista_mm": 0.0,
-      "vento_max": 12.6,
       "alerta": null
     },
     {
