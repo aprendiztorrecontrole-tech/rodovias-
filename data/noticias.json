@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-25T20:39:06.666150-03:00",
+  "atualizado_em": "2026-12-25T20:50:11.740391-03:00",
   "estatisticas": {
-    "critico": 21,
+    "critico": 20,
     "alto": 2,
     "medio": 0,
-    "baixo": 9
+    "baixo": 11
   },
   "itens": [
     {
@@ -60,6 +60,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Mais de 24 horas sem luz: moradores protestam e bloqueiam Estrada do Mar, BR-290 e ERS-786 - Litoralmania",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2lSNkJkXzc3TTBtQm1iWGZQdnhCQVRwTU85cE41UWdheE04bW1DMi0xWFpvX0xZdndFWDRfVS01WFZXWUJjeFJldzFlb1dtXzBIZDQ4SzBoMHFEd0VZS0pFdlBXZGtxWjA3TnczQmFqWHBKb2otSDJKcHBJMTJHTHNNNjY?oc=5",
+      "fonte": "Litoralmania",
+      "publicado_em": "2026-12-25T19:05:36-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-290"
       ]
     },
     {
@@ -138,6 +149,17 @@
       "eixos": [
         "BR-153",
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "BR-153/SP deve receber 160 mil veículos no feriado de Natal - Mobilidade Sampa",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2ZkaTBZTUozUGxqalVFcVZPZHMyWVRRS1U0dVJtMXQ2aHA5bmhwcjdVLXBPampsZFVxR2tEdzBkWmttdFdkVWh5V3o1SklyaVJlc1BOQXdJWjNuMF9FY2pjN0c2cUhBalNVMmR4TkJHSHhScnVwLUNIOHpYRnFyY0oyQXFQbnM?oc=5",
+      "fonte": "Mobilidade Sampa",
+      "publicado_em": "2026-12-25T13:20:27-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -343,17 +365,6 @@
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPelJOMVpGY0Y0TVM0MDNIUkJoY2dhaU0zcUpPSFlHd204OEZJd1RSZ2JmQVJsQTl1c0NiT2lpUmowaGd0UElwcDFtbXNzTVdoUHM1QjRKbl9nQk5QRmFadG1LTGNDeEx4VHhaeC1OcWIzZ2VyWTNwX1lKRndmNER1RnB5bzJtb0FKWm8teVA3bm1uQkFNb2F2YjZOeGR3Y1dLeXB6LXI3UTZIVDQ3eTNMekpIMThhT1hNdEMzU0ZqVDQ0RGlVSkdGOFc3d2VzdVNZQ1RnVXl2SDZCeS1RdkN1eGtWM1BxWnlnVVNVMDNR?oc=5",
       "fonte": "Agora Litoral",
       "publicado_em": "2026-12-25T06:12:52-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-476"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre após colisão com BYD na BR-476 - O Popular do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTTdFQVpXeVdyUTl3QWF3cndQN2Zmd01fbEZnVndYQWFURUZmQllTaHZ6eGdDRDlfX09hSWs2U3VCZjYtUlg0bE9WalFhNUFvS3QwNkYzNnZrTVlNSHZpdW84N3AtNHl0Wm9sTFBvWk5KcmtQS2Y1QmFCUHVzc1pKc2t3?oc=5",
-      "fonte": "O Popular do Paraná",
-      "publicado_em": "2026-12-24T20:40:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
