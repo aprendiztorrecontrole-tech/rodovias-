@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-25T06:29:12.689866-03:00",
+  "atualizado_em": "2026-12-25T06:31:53.918013-03:00",
   "estatisticas": {
     "critico": 19,
     "alto": 17,
     "medio": 4,
-    "baixo": 13
+    "baixo": 14
   },
   "itens": [
     {
@@ -16,17 +16,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motorista de 46 anos morre após carro rodar na pista e bater em palmeira na BR-381, em Ipatinga - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLW1tWGg2RDQyZnFnVHFPak5YOHhfT3Q0UHBIWmdXQ2l1RE5oWHdwdHFSUmU1UXVjc2paamxoclJSbHdXaTJNMnczNzBkY1BsYjZvZ004cVlPWldpOXg0SXpNYV8xeWtRc2ZsRldkX1FTWW51XzBpeVh0WmFKeUY5YW5sMVNJOWllX1FWZUJBWFZGQjA1QVdCOEgzdzMyUVZJd0Z1a2FQUXNLTHZCaVFic2RlOWlYbEZPQ1QtUjBlQ2xxaXlwS1E?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-25T05:12:56-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -163,13 +152,24 @@
     },
     {
       "titulo": "Motociclista morre em acidente com carro na BR-476, em Araucária - Catve",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVJKV0V2WVpMWHpvQVA0ajNUdzBoT2tOdkJsanc4OGE3NXdrb3dqdjhDaDBteTVVam1zWkpOcGlKZDFTd0kyWXdtVTVRc2ZnY3JXY3BHMTFMM2NhdzlsQnlwNWhXSjBtbGZvUnNTNlZkYjVyR0lmSkpFcUFGRHZxNGRZdTBaYmUxbEs2UzN6cldBRjUzSFdhTFpyTEhYUWs?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mVEt5ZEVMbUFRSWpQVjR0QnlEeTdFLTI2dzVydjNyR3ZIajNQRlFjaWU0ZDlvSVNCa0NyZEIwcWdlNl80cWZEU3YxUQ?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-24T17:03:16-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
         "BR-476"
+      ]
+    },
+    {
+      "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277, em Matelândia - RRMAIS",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSk9MN1UxQm8xdGtBQU5SaWFrTGxEdXdiMXRiTFp0Q0F6YVBUR3BGUTRzalJOMXlsWXZWR2JTZzVaMG9abjg0YlBzdDFTZkhCdXJfLVpDLWVOQXdqNXpheEx6c0t1RUsyRENNQlFIc0hCVXFSbWJ1dVdjdlU2UG44VWQtd1c2cmZkaGFiakpSczJQaTNMTFlTZmRoNE0zeVpDSnNMRzBKLTQyZUVEMWttRFdBYTJJUC1C?oc=5",
+      "fonte": "RRMAIS",
+      "publicado_em": "2026-12-24T17:00:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -298,6 +298,17 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSkVsY2k0UVIxTFN0MW4ySlJOdm5CSG4yOWpIZVRtNzZUN1ItMXl2MFNUVjdHTTFEXzJ3WjdvMlpyVUJEdW9QTUpPa1dLbnAyQjR5X0NYODRuUXZjTUFoQ19ORloyRF9JRmJtekRiblZOakUzYWlLY3E0STRvYTh5ZTVPUkQ5RzZZdTVFMWxpWDBCNFMxaFh6S19KNjdhMmhaZktIWFlvREF2eXB4R0dzajVmMDZDZw?oc=5",
       "fonte": "Marechal News",
       "publicado_em": "2026-12-24T15:19:37-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Colisão frontal mata uma pessoa e interdita BR-277 no Paraná nesta véspera de Natal - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPczhLUXRLTmI3cDhHTVEzUUZQYmI2WE9jZEFzUVhwdXU1bGtVWjFtc0FDNC1oYXdhMzk4a1NoVjQ0U1h4WFJPMHA2MVdndTBDSksxd2VhTDQ4NExjakJ5Z1JKbHhNbUQ2OWFQdkVScWdJR3EwZlBRTTJhZjAyX2xmVUh2RWRpMGZLeUhEbXZlWHQxQ29MOXk2MWtuMXV3Q3JLS1Fuc3h3dllNV0FEYnlwMGVmUnhzcDhzQW0wRXdXM2pzWWlMNVlnR01iSmZpZHVx0gHbAUFVX3lxTE1STTg0eXVZTnphcUJWTm40MUhzR2plQlRWWjJaRDRoUTRuS3JyM0kyWm5aaURmb1lhWFpRUDRqMERsc0VPWmk5Q292bWMyYTRya3lSWlhYVmxEY1RzejNLNkF4d0FyOGtfZWpyejFYdm9qUVI2a2tScGlVemdybVAtVHVUbDZfQlQ0Y1RnaHBZaS1TOW9mWXcyc1lFZHdCU2RXSHRVemt4UXJIYlFHeFM1VGVwVFp4bXRONVZoZFlPVWNHeVF6alVwd0VtYmtrWS13aTZKaWY5dzRmdw?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-24T15:09:21-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -525,6 +536,17 @@
       ]
     },
     {
+      "titulo": "Dois são presos em ambulância com identificação adulterada na BR-381 - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU3h6QWxHUERKMGhLeXpXVXJRQ0J2YlYxd25vaFZfZmtBRVVmbDBXMGE5Vl9aMGFzSGt5UFZxd0pYaHE4b05qdm5nNTZUS2J6RGJabWhRbHphRk4zOTJmR0wwRnR5WlhrNFFnRUE5djJCYmhHbkhWOF9QdkNldlNQTkttLWhmQUxGZ3JibF84YWV3anFDc2tOc2RUVWlGeDJ1YTJXQUlIQk1LZ1NQRG9lUXVnMXNqT3cxQmx30gHAAUFVX3lxTE4zcEFMSHFvWndGenRQckhGVDlBRjJQLWJKc0h6aVJVWWM3NHhNckdjSzk5SGtRdmdGbUs4dGhBNFI1cUxaSkhpS0R3dmZKcEZTNUZOT2FaNEttQXVWLTJLM1Fpalltcko5ay1VQnR5UHVYdXFGdWlTejNoMEVIS1FDOERRRG9OVGRmM1VtTHpXb2N6czJ0ZlBvbzdvOG16NDE3TkcyaDF6N3ZseTNpRzRIanhWdzVoYmRzTzdWcWhibg?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-24T10:40:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Obras na BR-153 preservam grafismos históricos da Pedra Criminosa em Jacarezinho - PortalJNN",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRFZIMVpNWkpmNzM5cGpLRnNXWVhFTDREZTYyNEZqNmc0TWR2THJqWWZ3T3ExVUNLMmNWa05KU3RUTGJ6MVBxZEZtZER5T3A4NWJFTjFuYTFqUEpjWEJtTHZROTNsaVMzZzEyZjlPVlJ3SWsyU1VoREl2X29wWFRaX3gyeFZZcTVoTXRBQ1VuS0U5RmhGSXllaVFFMUF0X3dDTVBsNTBCdDJtU3RXd09pa3FxQzNWZw?oc=5",
       "fonte": "PortalJNN",
@@ -542,17 +564,6 @@
       "publicado_em": "2026-12-24T10:26:18-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Colisão entre dois caminhões provoca fila na BR-277 - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdG5rd2RoT3lLSEhMZkhEUkhnRWdEVzY3N0lrbnFiNHppbUs5VlFpeDNnUXJLVVFfbHhIY1ZXRk94ckxWcmE1SE56UzBLa1FCV09BQU5iWXBtMXU1OWo2U21ZQ2VqbW9ldnd1aWVSNUFVX194ei0xNEE5OUI1bnRHMWs1UWo0dkNkTW5Ca0hRbFTSAZgBQVVfeXFMUHRrcjZNcVo0VTMyUVJ6QUttcFBoelZGcVY3Z29DUFNZYkI5cmlsR24wZ3FMTHlWQXYxS0NnOXZlOXVySDdBQlNjcFJ1a3FoWC16a0l4UmRKQ1Bub0o3ZG5zYm92NWJRR1B6eU9mV0piZUVXMnNqQ0JxMUF3Q0JFLUtHdW9DM3hHNU5PVnFRSXdfbWNkcUg3LXU?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-24T10:21:34-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-277"
       ]
