@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-24T21:43:54.555460-03:00",
+  "atualizado_em": "2026-12-24T21:59:05.456198-03:00",
   "estatisticas": {
     "critico": 17,
     "alto": 17,
     "medio": 5,
-    "baixo": 12
+    "baixo": 13
   },
   "itens": [
     {
@@ -130,7 +130,7 @@
     },
     {
       "titulo": "Família sofre acidente e veículo cai em ribanceira na BR-277 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeTRPdUdWZ1d6cTZHMEtrWVNmdC13Nl9pb1l0bExwbWp1cm9mazRNX01wNndRbk5BbG1DVzRwZDhUemctUFlPSy1DeXJYVEJFMG5IN2JwTVQwRGRudXA3SUV6ejNYUFRGNXJralIxdWVzM1B2Z21SZldBYjVQdko4WUpoMzYtenhxb3NNZ3R4aDdWM05sc1pnRi01VQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRVVtRHphT3dDWnNXMy1Hek12U2VrNkY1NTRnWERuV0JTUGVDcllvMkVVOHpmT3hsSElLWGxLa19xeVRwcnFuV1RBaUtqSGNDdl9YaTZTLWtIT0NmNTFBSnE0UGs2ZWxBVGRQNV95UTJmc0N2V3R1RjY1Q1NKcmthVGw1c3FOdnQxZGJEdEd3OGwxY1l0c0t2YkF5WEYzcGNhalE?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-24T16:59:06-03:00",
       "resumo": "",
@@ -170,17 +170,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Pai e filho morrem em grave acidente com três veículos na BR-277 em Matelândia - CGN",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHdOSzFGSDdoQ2NMUGVoN0hVeWJJY0NyQTM5RURxdU9jdm9QMmVZaFI3UFptLW9ndEM0WGtOenNHMF9aWGp2dUpzNnROWFg1TjBUQVlreW9fZUtJVURlR1lid1pkZ2U0VFBZMjFDZEpqZ2I5SmxZb1FzY1FLRk5fRkpNYkwxaWRpVmpVSG9zRXhVSkZ0Y1ZCaDV5WE9xR0xZRmd4UE4tZkFUMHBjWDI4bWIwdw?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-24T16:46:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -492,6 +481,17 @@
       ]
     },
     {
+      "titulo": "Dois são presos em ambulância com identificação adulterada na BR-381 - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU3h6QWxHUERKMGhLeXpXVXJRQ0J2YlYxd25vaFZfZmtBRVVmbDBXMGE5Vl9aMGFzSGt5UFZxd0pYaHE4b05qdm5nNTZUS2J6RGJabWhRbHphRk4zOTJmR0wwRnR5WlhrNFFnRUE5djJCYmhHbkhWOF9QdkNldlNQTkttLWhmQUxGZ3JibF84YWV3anFDc2tOc2RUVWlGeDJ1YTJXQUlIQk1LZ1NQRG9lUXVnMXNqT3cxQmx30gHAAUFVX3lxTE4zcEFMSHFvWndGenRQckhGVDlBRjJQLWJKc0h6aVJVWWM3NHhNckdjSzk5SGtRdmdGbUs4dGhBNFI1cUxaSkhpS0R3dmZKcEZTNUZOT2FaNEttQXVWLTJLM1Fpalltcko5ay1VQnR5UHVYdXFGdWlTejNoMEVIS1FDOERRRG9OVGRmM1VtTHpXb2N6czJ0ZlBvbzdvOG16NDE3TkcyaDF6N3ZseTNpRzRIanhWdzVoYmRzTzdWcWhibg?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-24T10:40:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Obras na BR-153 preservam grafismos históricos da Pedra Criminosa em Jacarezinho - PortalJNN",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRFZIMVpNWkpmNzM5cGpLRnNXWVhFTDREZTYyNEZqNmc0TWR2THJqWWZ3T3ExVUNLMmNWa05KU3RUTGJ6MVBxZEZtZER5T3A4NWJFTjFuYTFqUEpjWEJtTHZROTNsaVMzZzEyZjlPVlJ3SWsyU1VoREl2X29wWFRaX3gyeFZZcTVoTXRBQ1VuS0U5RmhGSXllaVFFMUF0X3dDTVBsNTBCdDJtU3RXd09pa3FxQzNWZw?oc=5",
       "fonte": "PortalJNN",
@@ -566,6 +566,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Adolescente de 16 anos morre após ser atingida por reboque que se soltou de caminhonete na BR-290 - GZH",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNanNYaU9qd3hOU0lJd3NnakZWZWY0VU0wOFBTTEh4X0loSTFweTNNUWtUaXFhOUVvWVZ1MFpUQWdqQUttdGQzSUJyYkhvYmxPZGFRVkM2NDJNS2VHbzZKSU1HM3VMQ2NTNzh3dTB0ZWdyNER6aXVNekhqXzRrdnFlODVUd1h4Z1dEMjVTSU91YWgtaTI5VTl0RkxlNUx1SkFYaFdMMjVDV0hiLWxyQ0pwVGRnRXlMX2kwNEExSktVYzkyTzZOcF90WWc1UFpBRUtmSFBZU3U3a1JDVTdxWFZuaHc3c3czRWVhSmtjNHBfRVNCOHkteFlfZXhBRUxYQjFJOW1NaWJHWjNVcGpZRFVlRFF0blRiMEFZQ0lGZFdLVHo1enc?oc=5",
+      "fonte": "GZH",
+      "publicado_em": "2026-12-24T05:28:22-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-290"
       ]
     }
   ]
