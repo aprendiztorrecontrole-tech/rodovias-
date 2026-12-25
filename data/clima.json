@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T12:36:30.149141-03:00",
+  "atualizado_em": "2026-12-25T12:43:11.349346-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -290,24 +290,6 @@
       "alerta": null
     },
     {
-      "cidade": "Cubatão",
-      "uf": "SP",
-      "temp": 33.2,
-      "sensacao": 43.0,
-      "umidade": 70,
-      "chuva_mm": 0.0,
-      "vento_kmh": 8.1,
-      "codigo": 1,
-      "condicao": "Predominantemente limpo",
-      "icone": "🌤️",
-      "max": 33.4,
-      "min": 26.4,
-      "prob_chuva": 2,
-      "chuva_prevista_mm": 0.0,
-      "vento_max": 9.5,
-      "alerta": null
-    },
-    {
       "cidade": "Jacareí",
       "uf": "SP",
       "temp": 33.5,
@@ -377,6 +359,24 @@
       "prob_chuva": 59,
       "chuva_prevista_mm": 2.4,
       "vento_max": 14.2,
+      "alerta": null
+    },
+    {
+      "cidade": "Itajaí",
+      "uf": "SC",
+      "temp": 32.8,
+      "sensacao": 40.1,
+      "umidade": 60,
+      "chuva_mm": 0.0,
+      "vento_kmh": 10.3,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 32.8,
+      "min": 24.2,
+      "prob_chuva": 57,
+      "chuva_prevista_mm": 0.5,
+      "vento_max": 13.8,
       "alerta": null
     },
     {
