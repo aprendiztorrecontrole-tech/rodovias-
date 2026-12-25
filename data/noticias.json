@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-25T10:22:49.397536-03:00",
+  "atualizado_em": "2026-12-25T10:48:06.544120-03:00",
   "estatisticas": {
     "critico": 26,
-    "alto": 17,
-    "medio": 4,
-    "baixo": 12
+    "alto": 16,
+    "medio": 3,
+    "baixo": 10
   },
   "itens": [
+    {
+      "titulo": "Últimas notícias | BR-277 tem movimento intenso rumo ao Litoral neste Natal - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOTJYTldBcmgyakozSnpnZDllNnpQQlRLV0tjdGtKYUJrV0R5Sk1mdXZBX0tqTE1CaDg3RlRlNlpXaG44blVtbzZEd2oxODdQNkVJY2RxRVlLazJoTjVPVVFUZWFYQjMzdXRRakotV0NvQWxQVS0tOE0tSEI3R1R5UktsNmxQMVpZNmNneGJwMHM1QQ?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2026-12-25T10:35:22-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Colisão entre carro e carreta deixa dois feridos e cachorro morto na BR-116 - Folha do Estado da Bahia",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSHlVSzhlMHVQS0VyNEJsQkNwTFJBRU1FVVYxTGNhT0RnRlBBd2dhbC0zUG1wUTBoc0wwQnFGaGN2Y2VKQUxWbllwenlfVGtIN3dKYUYyZlYwWlZQRHJ2OVZNNWN6YWx3UXctdFJzQklOd2dvUnVYMU5JUlljaXVuekNsMGF3TXUwUHA4UzVzTEphQmtsUkt0djNZSlYyUFdfNEpiamZCV2NpeF8zUTVFRURCb256TVB1MWZTbDVZTlo?oc=5",
@@ -273,7 +284,7 @@
     },
     {
       "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277, em Matelândia - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSk9MN1UxQm8xdGtBQU5SaWFrTGxEdXdiMXRiTFp0Q0F6YVBUR3BGUTRzalJOMXlsWXZWR2JTZzVaMG9abjg0YlBzdDFTZkhCdXJfLVpDLWVOQXdqNXpheEx6c0t1RUsyRENNQlFIc0hCVXFSbWJ1dVdjdlU2UG44VWQtd1c2cmZkaGFiakpSczJQaTNMTFlTZmRoNE0zeVpDSnNMRzBKLTQyZUVEMWttRFdBYTJJUC1C?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTFBuekVlZDhsTnNGakY4enk2bmpwOVZfUXVkZ2dSZUh0akw5S2lEbVg4cUdmY0FMVGRLRERwRTZqa1dVWll1a2RfRjBFenlFUm5XbEdKT1hJS0NsT0pGa0w4RG80V2hZV1MyV1FhOVN6VXpWdVRZa2RrZUs1Nno2RVZ2eEZpTVhyV2hJMldVcEVPTDN5SXZ6dmE4VkRDQmdwZlR0SF9oZHBpbFlpQnJkMVlJbw?oc=5",
       "fonte": "RRMAIS",
       "publicado_em": "2026-12-24T17:00:00-03:00",
       "resumo": "",
@@ -412,17 +423,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-277 deixa uma pessoa morta e outras feridas em Matelândia - Preto no Branco",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVlM1blVLOGQ1WnlqNHlMNUdPZDF3enRQU0c4VVVMYjVpWGZVeHRfT2FsbDlUbEsyTmpqQnAxLTFzc24weWVyZmNsNC1RTjVZY1JOMEd1QjNrdHYzTllnQ05XSXZ1ZF9xb3kxTmJnSlpGM0pjZ0VuZUJyVmdKMlVyM2ttUk1ZdHlpQW9LSDR0d3hNOXlSUEpzMjZEYU9FNUItTTFjdGRiRnBTbVB6WmluNmxwYkpodw?oc=5",
-      "fonte": "Preto no Branco",
-      "publicado_em": "2026-12-24T14:45:17-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -602,54 +602,10 @@
       ]
     },
     {
-      "titulo": "PRF apreende 4 mil maços de cigarros contrabandeados em veículo na BR-277, em Cascavel - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNHVxWU1EWHhKRTRyNkhCYUh5Q09tNTNTT1lHdERYR1VDaWJmQnVmb0t4RlRzR3MzUXZzRkktUmlYYnNkeTJxZlhueVQxSXNDdnNTOWxucFBhM0R5dVAzeVZXX1Q5V1AtQ3JmdXBpaXZMM1dUN3RsNUo4UkVlbkJBX01ZbUJKUzR1cEgxSXJMWnhmM0hFLTFWN2ctQXJsUW1LY1pwc3kzTnlZSllHaXVVR1RXYjJZMmc5ZDBuaWZwR0lhM0IzZUZ4WTZ4ZU1qZw?oc=5",
-      "fonte": "RRMAIS",
-      "publicado_em": "2026-12-24T11:02:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Rodovia do Café tem movimento intenso entre Curitiba e o interior do Paraná; há fila em São Luiz do Purunã - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRy1iVHZHZkRCRldERk1lMlphUlpMYzlsUk1WUzBlU1ZPUzNyOWJqaUZHYV9maUYyUFlYa3VhTmItMzZPVEZJNFA4T3N2cHN4aW5hM2tBSjlfdm0wVjVtNlhrMndQeVpmV1RES0lpOUxqcFdaNmFnOERVVHVkOG16bFp6aEdLWjZTeGhkc2NxQ0hzUFZXZkNrUUFKaEJrWmtrY2x4VjFPOV9IdlotbVAwenZLbWtmNklKUlNlQ1gtV3VXZXBfWG1fVXBONU1kT0d5b0Y4RnRFXzhNZw?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-12-24T10:43:12-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Dois são presos em ambulância com identificação adulterada na BR-381 - Estado de Minas",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU3h6QWxHUERKMGhLeXpXVXJRQ0J2YlYxd25vaFZfZmtBRVVmbDBXMGE5Vl9aMGFzSGt5UFZxd0pYaHE4b05qdm5nNTZUS2J6RGJabWhRbHphRk4zOTJmR0wwRnR5WlhrNFFnRUE5djJCYmhHbkhWOF9QdkNldlNQTkttLWhmQUxGZ3JibF84YWV3anFDc2tOc2RUVWlGeDJ1YTJXQUlIQk1LZ1NQRG9lUXVnMXNqT3cxQmx30gHAAUFVX3lxTE4zcEFMSHFvWndGenRQckhGVDlBRjJQLWJKc0h6aVJVWWM3NHhNckdjSzk5SGtRdmdGbUs4dGhBNFI1cUxaSkhpS0R3dmZKcEZTNUZOT2FaNEttQXVWLTJLM1Fpalltcko5ay1VQnR5UHVYdXFGdWlTejNoMEVIS1FDOERRRG9OVGRmM1VtTHpXb2N6czJ0ZlBvbzdvOG16NDE3TkcyaDF6N3ZseTNpRzRIanhWdzVoYmRzTzdWcWhibg?oc=5",
-      "fonte": "Estado de Minas",
-      "publicado_em": "2026-12-24T10:40:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Obras na BR-153 preservam grafismos históricos da Pedra Criminosa em Jacarezinho - PortalJNN",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRFZIMVpNWkpmNzM5cGpLRnNXWVhFTDREZTYyNEZqNmc0TWR2THJqWWZ3T3ExVUNLMmNWa05KU3RUTGJ6MVBxZEZtZER5T3A4NWJFTjFuYTFqUEpjWEJtTHZROTNsaVMzZzEyZjlPVlJ3SWsyU1VoREl2X29wWFRaX3gyeFZZcTVoTXRBQ1VuS0U5RmhGSXllaVFFMUF0X3dDTVBsNTBCdDJtU3RXd09pa3FxQzNWZw?oc=5",
-      "fonte": "PortalJNN",
-      "publicado_em": "2026-12-24T10:30:48-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Sensação de 47°C e BR-277 movimentada; confira a previsão do tempo e o trânsito nas estradas do Litoral - JB Litoral",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQemlTX2VUNzliemZITjFZZUZSSDBwUVZxdGV2RTQ0X19xRnhzWlhnU1kyZ3FEZHpqeGFPaHp4VVdwMDdFQmRuYzBMR3h4WFVUdjJoSG1FSmNZNDgtdDVPSXYyYldWSEV2WWFiSGtBeDR3Q3lLLTlrWWlaZ1ZLczRGZS1mc0ppZkNJUTZQYXpqRUgwOHpHZkVvQjNlbXR1bXZ3N0RLdklpdWZGLVJUUG5UQXdxQzF6N1JwMENSbVl5c2ZlLWd5YldHbnNKem9jLXpYVmc?oc=5",
-      "fonte": "JB Litoral",
-      "publicado_em": "2026-12-24T10:26:18-03:00",
+      "titulo": "PRF apreende 4 mil maços de cigarros paraguaios na BR-277 em Cascavel - CGN",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNU9rSHlwQzR2YWlTQ0JHTmo3ZThVZnRIU3FRTjYyWTg1ZHBzTnVVQkYwTWlxb2FUZ1BBSXc3OTlrYWlyVkp4YndiNVNvWUduNlhySUJ1cVFqQ1ZZNlNIQ05YMnJURWMtN3BtaktfTnlQTWRHNUY4blM4NkpCVzhmdUNtYmFveDJzTFZTZFF4OEpCaU5vVm56NVRyNHZWVl83amsyYUVGaw?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-24T10:54:00-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
