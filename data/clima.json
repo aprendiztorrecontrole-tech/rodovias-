@@ -1,6 +1,24 @@
 {
-  "atualizado_em": "2026-12-25T02:31:30.465745-03:00",
+  "atualizado_em": "2026-12-25T02:36:27.914541-03:00",
   "cidades": [
+    {
+      "cidade": "Araucária",
+      "uf": "PR",
+      "temp": 22.9,
+      "sensacao": 26.3,
+      "umidade": 88,
+      "chuva_mm": 0.0,
+      "vento_kmh": 5.9,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 32.0,
+      "min": 22.0,
+      "prob_chuva": 45,
+      "chuva_prevista_mm": 1.0,
+      "vento_max": 8.4,
+      "alerta": null
+    },
     {
       "cidade": "Curitiba",
       "uf": "PR",
@@ -287,24 +305,6 @@
       "prob_chuva": 2,
       "chuva_prevista_mm": 0.0,
       "vento_max": 7.7,
-      "alerta": null
-    },
-    {
-      "cidade": "Jacareí",
-      "uf": "SP",
-      "temp": 22.0,
-      "sensacao": 26.5,
-      "umidade": 97,
-      "chuva_mm": 0.0,
-      "vento_kmh": 1.8,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 34.5,
-      "min": 21.0,
-      "prob_chuva": 37,
-      "chuva_prevista_mm": 0.2,
-      "vento_max": 10.2,
       "alerta": null
     },
     {
