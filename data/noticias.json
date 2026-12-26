@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-26T18:17:09.294410-03:00",
+  "atualizado_em": "2026-12-26T18:20:26.141594-03:00",
   "estatisticas": {
     "critico": 28,
     "alto": 12,
     "medio": 1,
-    "baixo": 11
+    "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Motorista é preso por embriaguez ao volante após ser flagrado fazendo zigue-zague na BR-369 - CGN",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaWx0LWIwVEUwQ0lmdVJIZlkzdnZVZkgzd2RNZFZOQUhFdzFObTIzVWgtQnV6V2JyUGgxbTAzcmZSaGtsWVRnckw5akNYTGZDTzlVTnVjdktvYjdqOW15ajl5OF9DYko0SXJSLS1fbGFPM2hXY3VtNGhoZTVURmozTGVnZG9ob1lfdEM3dGdONlk4UENWMmdmbkVWYzRFNlRGRF9za0xTMTBaRjhzVjQxSVJOVjlkT01leWpXdjZZUVcyd3pO?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-26T18:15:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-369"
+      ]
+    },
     {
       "titulo": "Óleo na pista provoca dois acidentes na BR-153, em General Carneiro - Portal da Cidade - União da Vitória / PR",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeXlpYVFSRk1hTllrZFlWRXVJMEZfNVpRdG5va0tHRVRyeTY5MWhBd0hRSk1UT0gyWDlpSTQ4aXQ1TWZJdnFDc3VieTJmYmZmUFRwVTJteUN0XzFHZHRjdmpCTVBBNUdka01aTEp4TUxuOUtneFZhbDk4UHo5YkVSYjRUZ2FhOGg3MU4xX1pxd1hNbUhUQ2p5UEpQX1pNYWdUOTRFT3BHWmFZLUVUVnQ1MXBKVzNsWklUWUt0bjFPNF9kVU0tdWhXZ19veFAyZnlJVXhobGtZYWgzcFVLSFZR?oc=5",
@@ -426,17 +437,6 @@
       ]
     },
     {
-      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-26T02:36:28-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Motorista de 46 anos morre após carro rodar na pista e bater em palmeira na BR-381, em Ipatinga - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLW1tWGg2RDQyZnFnVHFPak5YOHhfT3Q0UHBIWmdXQ2l1RE5oWHdwdHFSUmU1UXVjc2paamxoclJSbHdXaTJNMnczNzBkY1BsYjZvZ004cVlPWldpOXg0SXpNYV8xeWtRc2ZsRldkX1FTWW51XzBpeVh0WmFKeUY5YW5sMVNJOWllX1FWZUJBWFZGQjA1QVdCOEgzdzMyUVZJd0Z1a2FQUXNLTHZCaVFic2RlOWlYbEZPQ1QtUjBlQ2xxaXlwS1E?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -454,6 +454,17 @@
       "publicado_em": "2026-12-25T21:47:10-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-25T21:45:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-381"
       ]
