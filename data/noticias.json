@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-26T18:14:43.289950-03:00",
+  "atualizado_em": "2026-12-26T18:16:08.769223-03:00",
   "estatisticas": {
-    "critico": 27,
+    "critico": 22,
     "alto": 12,
     "medio": 1,
     "baixo": 11
@@ -38,17 +38,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Homem morre após colidir moto contra mureta da BR-116, em Caxias do Sul - GZH",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONk50dzlRTXJFM2dJQmtsREdtY01LLWhYcTZUNzlSRzFsdzgzamlEalpHNmN5MWZrbUlJTXJvVExtd2VybnFNRnJRdkNXMEdxSmZVQ1g2enZQRmw3eXdmRi1VeTVmSzlZUTBuMExhRW9EWFJNZTZIdUVzbXlPNWJvZ3hsSUZQa1E2QlpwdUREdjJkdExqOXRLRXJsbjRtenZWUHhQQnBUSGwtSE90cGV4eVRGeEtGNFk0aTh1cUlFeVBIZk8tbEtsNjQwSTltM0xCdFhJWE0yeFU5Y3hqekdGNGVubXROV0lWaWJxR2k0MUoyWm1ETGRV?oc=5",
-      "fonte": "GZH",
-      "publicado_em": "2026-12-26T16:05:29-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -96,17 +85,6 @@
       ]
     },
     {
-      "titulo": "Acidente de trânsito deixa motociclista morto na BR-116 em Caxias do Sul - Rádio Caxias",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVm9naUNTNlFSLUhXX0huVGkxUXkzNWt5RjNuM1R5NmJMVktJVnlPSXh3dFE5NmppSnNiZmJoUFFwWHpwZnhkTHpEeU1fZnBvclJjUGFyYUxiS1lJOThnLXdSeFp2RVdSd2NuaGFCOWpKN0RVZWhmQW8yMXBTUUI1eUN5aFlsQUhzbDJvTnFpUUtjYWN5YVVwdmNUeVl6TGxKV0oycFcwZw?oc=5",
-      "fonte": "Rádio Caxias",
-      "publicado_em": "2026-12-26T13:50:01-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente no trevo de Guairaçá envolve dois veículos na BR-376 - Portal da Cidade - Paranavaí / PR",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYllobTl1Tk16eG50a1E4WXBEeVJlMGxvdkhGVWdZbVZzcHN0akxaX2M2eEtfQ0xCa0dvYXRMdTNZaG4tN016LTAxNGIxWmhXM1FyUFFXUk10TDZqS0Z5VFdQU2YyWW43N3kyRHhoMmY4dkVYZUtZeEFUbkxTT0pzZDc4TjQ1YUdqeGVCSFNOaVJ4SC1aX2tqRmpxQ0syRDJQaGVFTS1aZmRDcFZzSmZrUjlmT0NoYWYyZUhObkt3?oc=5",
       "fonte": "Portal da Cidade - Paranavaí / PR",
@@ -115,39 +93,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Motorista de 26 anos morre em acidente na BR-116, em Jaguaribara - O POVO",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORTZobm9xbXZiNjlIeDBVRjVubHdvRDZpb09wT0RmZ3hTQlYyXzRfRVhwQnNTVTF0bDI2OXZNTlpJZGRkdFhkRDZ0eUNENnA2bWMzbkN6UURjaDgyX09KMXlkT0llblhpWFZtZ2JfY3czTVRJcDZQV0hHVFluRkRfdEgyZndIdy1CdC16enkwWXFFanpZeTdzbVZidVpwQk05d3hTa0V6RHlacWktTjRZcU1kenNFNlhUUGxFNEtyeG12bVlBWmZ0S1F4QQ?oc=5",
-      "fonte": "O POVO",
-      "publicado_em": "2026-12-26T13:27:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente deixa um morto na br-116, em Jaguaribara - G1",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZnJBeFpTZVpJZU1hYmRjRHRZVnE4Skp3eE9DY0tkdm44bnZwUmNGZWhxSWVzUDRUZ2U3QzgyZV9Ja2VHRWwyemVvUHpKbXJKbHNQbkRGRFhaVWhRVUxGN3ZHQWpWR3k4eWlYWjFVRXkyb0NSTmd5QzdldjZsZ0xhUW9MWThiWGJpc1R5LUg3ajJtekNkTGwyVExDM2xqcFo0V2RqcWRhcDlBOEFwOGFzVFpQOE1Wc2t6OEJvN9IBywFBVV95cUxNTEw3RlZMcDRXclV3dC1TNTdZS21hM244cGJTSzlrZmU0WVlranhfVXFMNmpRSnhHTzBfUXF0NVBtY1ZvZk9jaWVVSS03RWcwM3ZhSUpkc0o1b0hnU0NvZGx4dm9VdU5ZdU1zTHpnX0xlaTBNS3VhTkp6bDlQdldkOTREWUFBVnJSZGY4cU95bEdoZ1IxNkVJVmY2d3lYNEk2SUtEaEhXOXhNQTk3RVp6U3lRVng1S0UtWXVzRy1WTVJjb1BYSWFlNWtlWQ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-26T13:18:24-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre após colisão contra defensa metálica na BR-116, em Caxias do Sul - Rádio Solaris",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUjRXTWVkU1NFdGNaSUtnaXktZ293MWNKNlFFTWU5MTBGeUlzUFhLVHo4YXRlbXFWUlJpOWlESFdYTUdJNkVieGRDcDJKalhJbXF2Q3MtOGZEc083NFhKMHZCZUsydTkwTGkzSmlMbWNKbVUyV2k2SmxiVWVvelJ6ZElNdDhRSXAxcnlsTlRDVjZJY3M0Z29VbXRRWHA4Z0g3LVlXdi1hdkREa0poMGhsWA?oc=5",
-      "fonte": "Rádio Solaris",
-      "publicado_em": "2026-12-26T13:14:12-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -170,17 +115,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motorista morre após carro colidir com carreta na BR-116, no Ceará, no dia de natal - G1",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd0dod255NjVhRkk4TWc4UHlXLUF1a0Z3WUxRbnBCX2VSRW1xUE5tZzFZbXpkWG4yRzI1OFdsVDVVY1FPTjI1V2xvOXhIUXg1QUY3QkVCb0ZfT3dqNUdaOEZFWGZiWVdfTEZzV2dsd0d6UzRhdk9vc2pZMDJvUFRSQTBJeFRPdjTSAZYBQVVfeXFMTmNoR0dMUmI4Y3luTWVnMTk3VmxlekJhNENnRmhMYXY3MWtUZ1JvRFJMR2pMZnFNM2ZIOENLV2N3M1NNRkpucVN5Rjh3eTV3Ui1LQ2pyT01TMDBjdlRsS1ZremxlU09pNW83M1lBcUxNVUVmUTNxLUt2d3pDTi1vcVFobllxRXdzdjhGbVdvOEZMTlJ5M093?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-26T12:41:37-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -404,17 +338,6 @@
       ]
     },
     {
-      "titulo": "Carreta pega fogo na Fernão Dias em Itaguara - Folha do Povo Itatiaiuçu",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTVEeUh1SzFGWmNQa2w1R3JINFU0dHF1QzByOWVuX3Z4Vmp4c0NNQVU2aWM3SHI2WXdWOFg0WFhSbl8wZUpPVzV6RldBZ3JRZ2dzbWVaaWJNMzZ6aDJNMkJ0OHF0Q0lJSGpSTWo0ZTFRMVhJRmw3WTVPZXI4WVdXUXhfV09zNFE?oc=5",
-      "fonte": "Folha do Povo Itatiaiuçu",
-      "publicado_em": "2026-12-26T06:45:49-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Jornal Anhanguera destaca Natal, serviços e notícias do Tocantins - Correio do Povo Penedo",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNndybEFfSHRhNnExLVQ5TXhKTXNfeERnZExzVFRHb01hVmJaV0VKNVZ0Ulo4ZzhQdS1vQ09nRTV0dm5EWDktdDZyZ3YtX240alprMkdvMHVSb3hVblN3Vjdqc3hWUXBvRW1kZjNMZjlYWGhQZjh5blFpdjZnRkZsSmt3azFFTl80dHU4OUY2TncwT2paOHVMbUpsNXN4cGdqRVc2ajF5OWdfZmZ6RjYxbXFHSnVMdw?oc=5",
       "fonte": "Correio do Povo Penedo",
@@ -443,6 +366,17 @@
       "publicado_em": "2026-12-25T21:47:10-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-25T21:45:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-381"
       ]
@@ -566,6 +500,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-290"
+      ]
+    },
+    {
+      "titulo": "Carreta que seguia de Santa Catarina para Maceió tomba na BR-101, em São Miguel dos Campos - AlagoasWeb",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMXdmNXNPZzRwbWRSbmw0YmhiZ2hvN2NfN0M3Qk5DQldQMFl2Zm1sWUh6eXdhZnlUbjFqdEk1TkVwWWpnYlVPcjU5Zm1MbXc3Z2JDQ2FwdGhZa3Yxb0tlbmZKYlpuM00zVWwzTkd2OVNjTlpqRDNrUXdHbHpEbDZINGdjUkVzbW1RVzRBbjltUXdYOV80bHBOZ1lmVWR0b1ZRTWprQjJ4alV2YmJmWS13dmFTTmlvaUhmM1h3Yw?oc=5",
+      "fonte": "AlagoasWeb",
+      "publicado_em": "2026-12-25T18:59:24-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-101"
       ]
     }
   ]
