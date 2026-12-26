@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-26T15:31:59.903861-03:00",
+  "atualizado_em": "2026-12-26T15:49:26.243095-03:00",
   "estatisticas": {
-    "critico": 28,
+    "critico": 26,
     "alto": 11,
     "medio": 1,
-    "baixo": 10
+    "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Vítima de acidente entre Porsche e Chevrolet na PR-423 é identificada - O Popular do Paraná",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdm5OOFFVYld5TUNvcXBtd1NJa0g0aHJ1RUNNVW8tSVRScXZleFBMVTBIcWVEeVFxRFp6SkVMS1ZZZXVnN3h2dlBQQldjQTY2NGtJMER2LUxXa0VOc3h6Yk9WVWlDNTgzM1lvcWZ5MVhvRGZKRThtUTBONmd3VUFoaGlQVmJwTGEySDg2Z3QwLVJKOWJyeE5xRWNtREI?oc=5",
+      "fonte": "O Popular do Paraná",
+      "publicado_em": "2026-12-26T15:47:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-423"
+      ]
+    },
     {
       "titulo": "Passageira de moto morre depois de passar 18 dias internada após acidente na BR-153 - Daqui",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjJWOW1fNmdpRGdyRGRCOXQwVFRMTk5zbmh5VWUtUjEyTFVfbU5zcVBEUXBManA5ZHV4WjdxTDdwbVRzcnpGaGE1T1pMdm8ta2I2UVA4OXpyVFNDRFg4R2s3U01uTEo5bUxoU3RhY0daMzRaQWY2ZkxtZmNIRFNHVWVWRWcwUzdTR0ZYM1pyYTBkRDdhX05FcTBpSGxfY2V1U1NhLVk1dGxBVjBtM1FSWVVtM0ZpTEZ4bng5OWN4eGduRERnYTBZTg?oc=5",
@@ -129,17 +140,6 @@
       ]
     },
     {
-      "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277 em Matelândia, na véspera de Natal - A Gazeta Web",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX1R4R2tXb092VDlZOWN6c3RaaGJtanVvMWswWjhib0ZSdW5YTEpyYlQwZHlFMnpudmd1djdYSy1XSFdZS1M4ZGVzYU9qQlFLbFJ1NGczS1d1YklibnRJcklDSUFzdDNfbV9PamhGZzF2dGZVR1laa1J4Zms2M2dXTGpHemsxMFVtaHB4bE1PY1E2SFNsRVJhQWVPQmxrZGlHdl9mSXM4VDdYb09Ka3M1UHl1Q28xMnZPcFMxUVI2aw?oc=5",
-      "fonte": "A Gazeta Web",
-      "publicado_em": "2026-12-26T12:48:07-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Motorista morre após carro colidir com carreta na BR-116, no Ceará, no dia de natal - G1",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd0dod255NjVhRkk4TWc4UHlXLUF1a0Z3WUxRbnBCX2VSRW1xUE5tZzFZbXpkWG4yRzI1OFdsVDVVY1FPTjI1V2xvOXhIUXg1QUY3QkVCb0ZfT3dqNUdaOEZFWGZiWVdfTEZzV2dsd0d6UzRhdk9vc2pZMDJvUFRSQTBJeFRPdjTSAZYBQVVfeXFMTmNoR0dMUmI4Y3luTWVnMTk3VmxlekJhNENnRmhMYXY3MWtUZ1JvRFJMR2pMZnFNM2ZIOENLV2N3M1NNRkpucVN5Rjh3eTV3Ui1LQ2pyT01TMDBjdlRsS1ZremxlU09pNW83M1lBcUxNVUVmUTNxLUt2d3pDTi1vcVFobllxRXdzdjhGbVdvOEZMTlJ5M093?oc=5",
       "fonte": "G1",
@@ -228,10 +228,10 @@
       ]
     },
     {
-      "titulo": "Jovem de 20 anos morre após carro atingir traseira de moto na PR-151 - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1ZNS0xUZThHOVhmQ2lNUVRfclhkNnBEc1hRU25qaGtieUJPTTE1Y1FpNXRCamlnNkdvWkdqMHpJQldkZ19XdVNRcGZHYzc0VHZyQlUyQ0xTT0VqdmV2T0tZdGF3YUxUQTROcktUR2VEc1pMbHFBUlFtaWtRZUlrY1ZVWFFjZmxJMFZhcjN4QzJiQWNzbm9QeEpqcFpzTVJ3VGktNy1wTDJBYzVU0gG0AUFVX3lxTE82a0tZbnpQaDZuTnZWb2hyXzF2dnNyRUhlakEyUlVlNVNkLWM3NjdCR3ZQTVdMa1JzZi04QWEybGljU0lEWkRrd1dVNkNvLTlOOXFma2g2Z3lLcnNxVTBnRGNaSHQwN1RSc1dCYmVxZlg1TUlZaVZEWTV6Z1U4SVpQRW90VFRrMk1BSk90UkJ1Z0JoZGFJLTdPSXNlTlRTSV9zUE56QWhNNjVyR2g4MWthRGVfZg?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-26T10:05:09-03:00",
+      "titulo": "Motociclista de 20 anos morre em acidente na PR-151 - Mídia Sudoeste",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYmZQQmxfVWxNQm9jX214WlpCRUJXY1JsRFY4TnJxb0FGSGdkbktIZGJqY2dSV2xmT0xpWHRNSHJVaTJuXy1HdlhwcUlib3BrRzE5Zmx2SzRoYU5sd3FJSE4zTWhXNENaVWVSeWxsSFVfTXNYeHBINFFoRGRrMEFiWlllYUI5QTNtV2xBM3lmdkg0SXJC?oc=5",
+      "fonte": "Mídia Sudoeste",
+      "publicado_em": "2026-12-26T10:10:27-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -239,21 +239,10 @@
       ]
     },
     {
-      "titulo": "Queda de árvore provoca bloqueio parcial da BR-153 em Bagé - Portal Alegrete Tudo",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZEczdnpudVVPY2phNHZmRmV4Y2hRYmVienlEakNFVjhVVEc3YTZSREkycVYzR1ZjemtaMjVnMnRTVmYtRFZNM0x6M0ZSWE5sN3laTlV2TUtReXkyNV9UTEJWYWxLV0oxdmlib0tqSS1DQzJkcTI1TWNXTVpCajE5by1TWTMwR1lsZkMxM1VPSGlqakF4WVE?oc=5",
-      "fonte": "Portal Alegrete Tudo",
-      "publicado_em": "2026-12-26T09:58:38-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motociclista de 20 anos morre em acidente na PR-151 - Mídia Sudoeste",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYmZQQmxfVWxNQm9jX214WlpCRUJXY1JsRFY4TnJxb0FGSGdkbktIZGJqY2dSV2xmT0xpWHRNSHJVaTJuXy1HdlhwcUlib3BrRzE5Zmx2SzRoYU5sd3FJSE4zTWhXNENaVWVSeWxsSFVfTXNYeHBINFFoRGRrMEFiWlllYUI5QTNtV2xBM3lmdkg0SXJC?oc=5",
-      "fonte": "Mídia Sudoeste",
-      "publicado_em": "2026-12-26T09:40:55-03:00",
+      "titulo": "Jovem de 20 anos morre após carro atingir traseira de moto na PR-151 - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1ZNS0xUZThHOVhmQ2lNUVRfclhkNnBEc1hRU25qaGtieUJPTTE1Y1FpNXRCamlnNkdvWkdqMHpJQldkZ19XdVNRcGZHYzc0VHZyQlUyQ0xTT0VqdmV2T0tZdGF3YUxUQTROcktUR2VEc1pMbHFBUlFtaWtRZUlrY1ZVWFFjZmxJMFZhcjN4QzJiQWNzbm9QeEpqcFpzTVJ3VGktNy1wTDJBYzVU0gG0AUFVX3lxTE82a0tZbnpQaDZuTnZWb2hyXzF2dnNyRUhlakEyUlVlNVNkLWM3NjdCR3ZQTVdMa1JzZi04QWEybGljU0lEWkRrd1dVNkNvLTlOOXFma2g2Z3lLcnNxVTBnRGNaSHQwN1RSc1dCYmVxZlg1TUlZaVZEWTV6Z1U4SVpQRW90VFRrMk1BSk90UkJ1Z0JoZGFJLTdPSXNlTlRTSV9zUE56QWhNNjVyR2g4MWthRGVfZg?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-26T10:05:09-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -390,6 +379,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Jornal Anhanguera destaca Natal, serviços e notícias do Tocantins - Correio do Povo Penedo",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNndybEFfSHRhNnExLVQ5TXhKTXNfeERnZExzVFRHb01hVmJaV0VKNVZ0Ulo4ZzhQdS1vQ09nRTV0dm5EWDktdDZyZ3YtX240alprMkdvMHVSb3hVblN3Vjdqc3hWUXBvRW1kZjNMZjlYWGhQZjh5blFpdjZnRkZsSmt3azFFTl80dHU4OUY2TncwT2paOHVMbUpsNXN4cGdqRVc2ajF5OWdfZmZ6RjYxbXFHSnVMdw?oc=5",
+      "fonte": "Correio do Povo Penedo",
+      "publicado_em": "2026-12-26T03:35:03-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -547,14 +547,14 @@
       ]
     },
     {
-      "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277 em Matelândia - Tribuna do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUW9ZUU9BZ1JveEtDc2RaVEVnbmticm5kTlh0YWhWTWpVaTM3R0tDbDV5d0kwa1phNklwYTkzejcwcUdvbS1xZVBEVFRnR3YtbmxJX0NpQ3FwNWMzcXVldG9oOW9Qc1VEVVpjd2l1dzlxZjFvQ2JDNHJWQ0V2R2kyYWRwNDhQdWlSYmRsaGhnN0JIc1nSAZgBQVVfeXFMUFg2dDZPTURfbVZTM0s1R1dPWGlvUThWYlB4WXFxNE1iWVdETlhFV2Qxanl4cDlBcFlQQnduQmlRUkU5dEkzaXhXbXRVUW11OWUzQUtTeEpoYWhla2hVR3ZKRm55Zm8xVnEzOE4zTjNGYm5HeFEwNkRFLWtPTDJWZFl5cmEyNGVRRnFoYmMzNnk3NkJXYm1TMlc?oc=5",
-      "fonte": "Tribuna do Paraná",
-      "publicado_em": "2026-12-25T15:46:00-03:00",
+      "titulo": "Homem é preso suspeito de agredir namorada em carro às margens da BR-153 - G1",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTW9WOEpYVVBIcFhITVlmRnBOMWdTc04zdjNIY3d5dDdmdmVsdzVmWVpPanFMQjJMOHhoMW5FS2tPTEtnYjJQU3h6ZUdBbW1NRlNmbDF5Qm9MRHRRY3NDblViYkVnVWhYTGlNY3Y4VzQyY21lVzZ3MVJKeHdWbHp3ZU1RcUMyNkx3MnNURXU4MlRMYkdyZmI4cWpESjZPb2lyOEZsR2had1F2elZUUFBQYk1ndlAzaWNQVllhWlZiTFVocXdfa2cwajkxV0c1QlRFckZxY0o2WTUtQ1VmdFhPSVFhWUkwbXdi0gH3AUFVX3lxTE5aVlNSVDJ2YUV6VEszWl8yVWFPS2twVl9MdFVUUDVFa0ktdXNzMnpnRl9pamtGRENoVW9Wb01pN2pLUEtMSGUyNlBFZGp2akJaZWhuM2RrUVZDc0VaeXRwMDBWRmkzVGFMWHZ4QWx5TVk3YkxOMXFlZ3laYU11akxSTTNSeWJyWmNRNUFtLUowYjYwdnJDdTZCUm9rU215RGhBNEk1WjBGby01azFGLTJ2Tkd4VFRBU1p5Ync2MDY2eG1zLW4xS3RSMlJQQ2FiZlAxY2tFZ2VMRUc4MnhUMlhaeGVHQnRLTDhEbjVYUXhsOFNjdzFBQnM?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-25T17:03:48-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "BR-277"
+        "BR-153"
       ]
     }
   ]
