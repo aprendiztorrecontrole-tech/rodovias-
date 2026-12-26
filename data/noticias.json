@@ -1,17 +1,28 @@
 {
-  "atualizado_em": "2026-12-26T14:48:17.971659-03:00",
+  "atualizado_em": "2026-12-26T14:49:31.393477-03:00",
   "estatisticas": {
-    "critico": 27,
-    "alto": 12,
+    "critico": 29,
+    "alto": 11,
     "medio": 1,
     "baixo": 9
   },
   "itens": [
     {
+      "titulo": "Passageira de moto morre depois de passar 18 dias internada após acidente na BR-153 - Daqui",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjJWOW1fNmdpRGdyRGRCOXQwVFRMTk5zbmh5VWUtUjEyTFVfbU5zcVBEUXBManA5ZHV4WjdxTDdwbVRzcnpGaGE1T1pMdm8ta2I2UVA4OXpyVFNDRFg4R2s3U01uTEo5bUxoU3RhY0daMzRaQWY2ZkxtZmNIRFNHVWVWRWcwUzdTR0ZYM1pyYTBkRDdhX05FcTBpSGxfY2V1U1NhLVk1dGxBVjBtM1FSWVVtM0ZpTEZ4bng5OWN4eGduRERnYTBZTg?oc=5",
+      "fonte": "Daqui",
+      "publicado_em": "2026-12-26T14:48:02-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Colisão frontal entre dois veículos provoca bloqueio parcial na BR-116 em Caxias do Sul - Rádio Caxias",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc2c0bmVESXZ4SUFuU2dpeFpCUGFXTXJQZnRXdnRpRkhkeEwzMXdsVFVWYXVJVjJ2TkNTWl9rcFg4Q0VfQUhVeVpiTjZpYlZCMFdrb2o3UUVjVmx6R1k3UnE2RXdSNGZBOHlHTllIeThLbWh1RTVrMmdicDB3c0tNWlhRS0hTU0Jrd0VaQTV2Z0lxc25EMVB3MDNIa0g2UW1URW1ET0NnRjdyeW83UTJjUGZMYTMxdEhtbG1Z?oc=5",
       "fonte": "Rádio Caxias",
-      "publicado_em": "2026-12-26T14:46:32-03:00",
+      "publicado_em": "2026-12-26T14:47:06-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -113,17 +124,6 @@
       "publicado_em": "2026-12-26T13:12:14-03:00",
       "resumo": "",
       "severidade": "medio",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "BR 277 - Pai e filho de 10 anos são as vítimas identificadas de acidente entre três carros no Paraná - Portal Guaíra",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY2h3bzNKV2wydkF2YTdGOHhINThha2lYeUNpWFJ6bUtZdW5rUnVScnhZYXdzVWFfZU52UWJWV2dheTFjekZ0c0tZNFd5OG8tUzAtNWNDMHd1NFJSWk9GWHdldC01Vmx0N1liaExLWUhxVEROYUNadEUwa1ZNbHJIWFZUMUkzRElUMjhLaUhNdllzWktsbkxPMXdQa05IWWZuR0NmamIwbW1iN0ZwdEtsMDIzcTYxLWJGakI3djMwUWk?oc=5",
-      "fonte": "Portal Guaíra",
-      "publicado_em": "2026-12-26T12:54:35-03:00",
-      "resumo": "Pai e filho de 10 anos são as vítimas identificadas de acidente entre três carros no Paraná",
-      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
@@ -311,6 +311,17 @@
       "publicado_em": "2026-12-26T09:02:00-03:00",
       "resumo": "",
       "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Pai e filho de 10 anos morrem em colisão com três carros na BR-277 no Paraná - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUFVyTlc1eFAtbUdJRF92UVhleTVseHFiZXoycUdyRFY1VGtUTWhnaVBmMkEzM084aktMV1czUk1SMy1fWGZkTUVrWmRZOXNVeFczaGxkOHpDQmlkWUtWS1V0NlRRYWxBczNpRVlHcHVSQWVkY3RvZ3dzLTJSSkVRODRGdWxuOWRGWTMwakl4NGcyRWU2Zm9najM5Z19aQ0hsaFpDOUFtaHFMNUlZeTdFbEJGa3RDcnJSdTFlSmVLS3ZQUkVqUV8w0gHSAUFVX3lxTE1YUF9jVUZfSmk5XzRQUDEtRmcxd0Y1ZzdmTDNueE05QmVEOFNSRkQ1THRoTzlDbnVEN0lnT0JIajh2aVp0SnJWdVkwWGdBc1p1Sk1LX1BFSTFGZVdXdV9CWUUwenFHdTlKekREUGFOVFhHbk9JLThKSlM5NXk1X2QtUDhEUzJESGhLV1dHQjE3b3FPdXVhSEZ5S1VKOEdqS2ZGeU9oR192RWdVOHdNMFQxLVN4c05xRXJRNTVuMUdhcG03VHJhTElOb0VoNWh3a01DZw?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-26T09:00:22-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-277"
       ]
