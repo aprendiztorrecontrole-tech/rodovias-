@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-26T07:45:54.328878-03:00",
+  "atualizado_em": "2026-12-26T07:51:10.287231-03:00",
   "estatisticas": {
-    "critico": 20,
-    "alto": 6,
+    "critico": 21,
+    "alto": 7,
     "medio": 0,
-    "baixo": 11
+    "baixo": 10
   },
   "itens": [
+    {
+      "titulo": "Saída de pista na BR-116 deixa três pessoas feridas em acidente na divisa entre Lages e Correia Pinto - Jornal do Momento",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbzNrOGlaZmxUbWVrdks5bkJyNGNtd2tBem1mekhCN3JELWpTcUhfam5qNWN4ZmRzY0YwczdhWmp5TUtjdmJWaC1tMXJPRGRBeDRXZVMzeFY4VEdUakNMbENhYnFIY1p5NS1kUjAzckd0b0hZVHduQmRYZVk1NjFGbG9BUzZZYjF6UWVGYmN3MkNLWkdDUHVkRm4ycVRxM2dNMUw0Q2xETEo5eDlWZ01JVzBjbjl4TmcwYjI0eloxY05ZcGpmdlk0NG9haUNVYU50MDhNV0xGamFBWXM?oc=5",
+      "fonte": "Jornal do Momento",
+      "publicado_em": "2026-12-26T07:40:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Três pessoas ficam feridas em acidente na tarda de natal, na BR 381 - Babados e Badalos",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbUNscmxYS2lfUm5YZkltTTNwcjcyTmdOUlpleGVWOGJmZHNXQmZBM1hlT3RxY1N0c251VV82SWhaT3hSVVlURUpmM1RvRDNDNnBwWHhIUmNUMWhoRUtObU5MYjdHVDZoeHVIdGVtR25MbkpjS001TFlzcVMxQmVOYmhOOFdlQ1cxVlFJTmJJeUtGc2M5NUxGOFJQVUpqMVFZd0ZaUkZ6X2RJTjRDN2tKTjZnV0JaU3c?oc=5",
@@ -14,17 +25,6 @@
       "publicado_em": "2026-12-26T06:59:07-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carreta pega fogo na Fernão Dias em Itaguara - Folha do Povo Itatiaiuçu",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTVEeUh1SzFGWmNQa2w1R3JINFU0dHF1QzByOWVuX3Z4Vmp4c0NNQVU2aWM3SHI2WXdWOFg0WFhSbl8wZUpPVzV6RldBZ3JRZ2dzbWVaaWJNMzZ6aDJNMkJ0OHF0Q0lJSGpSTWo0ZTFRMVhJRmw3WTVPZXI4WVdXUXhfV09zNFE?oc=5",
-      "fonte": "Folha do Povo Itatiaiuçu",
-      "publicado_em": "2026-12-26T06:36:23-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-381"
       ]
@@ -47,6 +47,17 @@
       "publicado_em": "2026-12-25T21:47:10-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-25T21:45:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-381"
       ]
