@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-25T21:35:00.480203-03:00",
+  "atualizado_em": "2026-12-25T21:58:36.352904-03:00",
   "estatisticas": {
-    "critico": 21,
-    "alto": 5,
+    "critico": 22,
+    "alto": 7,
     "medio": 0,
-    "baixo": 10
+    "baixo": 9
   },
   "itens": [
+    {
+      "titulo": "Incêndio atinge edificação comercial às margens da BR-381 em Sabará - Conexão 424",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOVhidm85Z05aUkxiRDJLRU1nQTUwNmpkYktBS3NpZDJ0MzR2UGxBRlBHYjBxMTZhTktaLXNjLWU4WFhuZU5hQXU2RUNYbGRsQThQS2k3ZGVtS1F1U2I2RVl0TFA3LWlJQ0NmaWZkblVGQ1pxbUgxVV9oMll1V0NnMFQySlQ2VmpTRV9aLWQtME9oMTlTRHBlQk5aTU5lakt5LWtwemdQWVl2OHNHZlNrOA?oc=5",
+      "fonte": "Conexão 424",
+      "publicado_em": "2026-12-25T21:48:16-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-381 em João Monlevade (MG) deixa 3 feridos - folhadepatrocinio.com",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4cEdMcnAtLThOUHF4QUNXUTZpdG8xeEtwZUFqeTRmaDRuc3IwWGRpZ2R0S3pOekU5S0JaeDJITjlKYlBfc19PcGdzWG5xWFdGNl9RZ3Nqa2lYUlY2MzdhM3NqcVR1RmVpd3FscTZ4XzVLVWx4UDFkUTY1RlI0dw?oc=5",
+      "fonte": "folhadepatrocinio.com",
+      "publicado_em": "2026-12-25T21:47:10-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Acidente na BR-381 em João Monlevade deixa três feridos - Conexão 424",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGxCdEpQaV9DLWtEekRLOW5od2hyZ1EyZ1VjTnVSYjA0LXpfQVhGWUlmUjBMeGZGWDI2WFNVMkFmTVJ3LXpVYUVKaE1VcFF4SlZqQVMyWGUtcFRnYnBES1piZ1g4ZlZ2ZHVraVBacVoxZEYyVkNDTXFKYWtJblA2NjZ3cUk1eWRvdGJlTm5Qb1NaQlFSMC0tenl1Y3VpcVBOT1E?oc=5",
@@ -16,6 +38,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Passageira de moto fica ferida após acidente grave na BR-116 rumo a Curitiba - paranahoje.com.br",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOblozaGJ3LTBzY0lTNGxFZDhSLXRzZERybHJweDlsZ2dvZ1AtcldtdlFTWVFsUE02dEs3VE5Wa1NKZ1JGUDZnWUdrbExPZzVfdmVqX2JkYTBvcXFkZ0lHeDIzRi1jZWJRaXk0NUZGdjFLWTZ0bDduR1BpZ0tJUHR2N1NLekR2Qy1lRWF4YkF6RVcyc3FxS3I0cnlQVHQzTV9SbHoxbmJn?oc=5",
+      "fonte": "paranahoje.com.br",
+      "publicado_em": "2026-12-25T21:22:09-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -126,17 +159,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Caminhão é interceptado pela PM na BR-381 após disputa comercial entre vendedor e comprador - Portal Diário do Aço",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTUplR2JzWHMwSlMwMWtyNmVXRzNjbWVJRnFWUDB1R3pkeGtlX2EwcU5uX2ZvS0M0RVF3S1ZtcEZtc2tiREtaa01LamJBQjEyQUVIaVVjanRlN25RWGIwLWZoa3FXZElucmJJRzQwNURwR283SDU4dXZIZzB1RkNELV9GN2ZCcm5vYUctQ0FQc0RBSmlrQ19BTmxYcUNOTEQzLVcwTXN5QWJnZFd3YWpxMTFUajFxelFIdHVFRU5nZ1Zmc0d5Z0JlcjRva096elBlRDFr?oc=5",
-      "fonte": "Portal Diário do Aço",
-      "publicado_em": "2026-12-25T16:30:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
