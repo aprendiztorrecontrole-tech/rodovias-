@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-26T14:19:37.088652-03:00",
+  "atualizado_em": "2026-12-26T14:33:27.222435-03:00",
   "estatisticas": {
     "critico": 25,
     "alto": 12,
     "medio": 1,
-    "baixo": 9
+    "baixo": 10
   },
   "itens": [
+    {
+      "titulo": "Caminhão com carga de mangas capota na BR-116 no sudoeste - Bahia Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcXg3dzBHZ2Y1bDhaUEZEWFFWVnpZM0pEd0lLa0FaeFE2UGlnN0tzYk1Ua0lSWUVTaVdtN0xJSkRHTG8tLVB1YjdROFVudjAyTGJQcTF5Y21GVFRTaTVOdlNkTDBtTDhVTHdJZDEyZHUxcFpTOGl0OFh1OVhQdE1zWUZhcmpNUGtxVHZyWkdONWtkNll1YmZJRU9zSWhLeGNfV0h2YURJNUxXcW9kNkZYNEh3OXp5Q2MzWnpra0ZJQngtOGRIV0w2XzNnVzdRcnpLSkJxa053ODY3UQ?oc=5",
+      "fonte": "Bahia Notícias",
+      "publicado_em": "2026-12-26T14:20:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Jovem morre depois de passar 18 dias internada após acidente de moto na BR-153 - O Popular",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNDJ3TzB3ay1fNVA0UGd4TF9wOGF5d2hxdVZEMFpUa2E4clhqcEo4dDRkVHd6elNIcWVyNFgxZlZ0ZXp2OC1GbW00OFZCaEFxUUpScU1xLVBtS1VmTmkyLXFlY3lKNm5HbDVWSWVCTW9xUmlNbmpfQlVIZlpHZGFVdHkxa1ZOdnpEUWU4OHRsc25OYUJhcW9acnlqSF81Y3FMZXlyVHBGamg0NzNBS2ZMaHNIbE9EWTg2SEdNTg?oc=5",
+      "fonte": "O Popular",
+      "publicado_em": "2026-12-26T14:18:30-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Colisão frontal entre dois carros causa bloqueio parcial da BR-116 em Caxias do Sul - Leouve",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDR0NFB3VDIxaUlteTd6YVpSZTZuVS1WLWtRN1RaYldYQlZQVGVjRDBncWN3ZEJMbGZmOExqd2Z4dWdaY2pCMGZ0SkFScld3VUtYX3RRWG9FWXZwZFpVbEczV3d2Ql9lajkxWjZWVVVRVlAyOVZMWUJpNkttZGkxdFBKS3RDNkF5U1BHaDBodWFaT0ZIaEtQcFhMUU5MUm4yOUNrT0NqNGd1c0VjeGd2OXR0VGxZT1czOFNQVlpqSl9zNUJwTjVF?oc=5",
@@ -85,17 +107,6 @@
       ]
     },
     {
-      "titulo": "Motociclista morre em acidente na BR-116, em Caxias do Sul - Leouve",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlF1VTFfTWxjQXVJNjFjVEJ1dmw4al9NNjBHNUtTeUkwY0tOYURsR3BnUTE1a1doRHpBZ3ZkOE9WZGs2OVBlN3RzcV9UQWtTTGlIS3g3STh5WXRCM2NsUmR5RHNIdGt5OGlGbUdDUVBRUFFuT1dGaDN5dDlLR19rVkdOdGw2Y2hkUUFqVDhNZFlQNkdIT0NQWTBKVlo5X3NSQkRPRw?oc=5",
-      "fonte": "Leouve",
-      "publicado_em": "2026-12-26T12:54:35-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277 em Matelândia, na véspera de Natal - A Gazeta Web",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX1R4R2tXb092VDlZOWN6c3RaaGJtanVvMWswWjhib0ZSdW5YTEpyYlQwZHlFMnpudmd1djdYSy1XSFdZS1M4ZGVzYU9qQlFLbFJ1NGczS1d1YklibnRJcklDSUFzdDNfbV9PamhGZzF2dGZVR1laa1J4Zms2M2dXTGpHemsxMFVtaHB4bE1PY1E2SFNsRVJhQWVPQmxrZGlHdl9mSXM4VDdYb09Ka3M1UHl1Q28xMnZPcFMxUVI2aw?oc=5",
       "fonte": "A Gazeta Web",
@@ -170,6 +181,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motociclista de 20 anos morre em acidente na PR-151 - Diário dos Campos",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGhWWk1DSUhvYmc2R1pwbERlS09qa3h5c1JOUWdkdFJwaS1FSnpTcnN0SmdzV3Z1WXdPSmhUaFBHV1pPUDQzVS1PdXpNcFhmZXYyRHlCNTZOWmVBYk1SSElNUWo2RXNIbFEyMUxXLVlMYk9hSmNKamZxdkZnNW9Fa3NpZXB4QU9leC1YWldvMVI0QdIBlwFBVV95cUxPRmRrcHFGVWZGRFlpRjVKeVIzRXNrMEtFNlV2Z21BMk0ybHJpZzU3VkhjTW1PYi1tMHRqNmFUZ3d4bG1SWTVIMDc4V2dDMGtkZjlmRGNzTWZTSUNaLXhfT29MTzlFRVdMY1pfSEw0aUhjd2J3eG1jY2huNDg2a1VJQUxWWGNqT29HMENmbVF1enRlVXVCQjcw?oc=5",
+      "fonte": "Diário dos Campos",
+      "publicado_em": "2026-12-26T10:37:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -349,17 +371,6 @@
       ]
     },
     {
-      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-26T02:36:28-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Motorista de 46 anos morre após carro rodar na pista e bater em palmeira na BR-381, em Ipatinga - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLW1tWGg2RDQyZnFnVHFPak5YOHhfT3Q0UHBIWmdXQ2l1RE5oWHdwdHFSUmU1UXVjc2paamxoclJSbHdXaTJNMnczNzBkY1BsYjZvZ004cVlPWldpOXg0SXpNYV8xeWtRc2ZsRldkX1FTWW51XzBpeVh0WmFKeUY5YW5sMVNJOWllX1FWZUJBWFZGQjA1QVdCOEgzdzMyUVZJd0Z1a2FQUXNLTHZCaVFic2RlOWlYbEZPQ1QtUjBlQ2xxaXlwS1E?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -377,6 +388,17 @@
       "publicado_em": "2026-12-25T21:47:10-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-25T21:45:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-381"
       ]
@@ -511,17 +533,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Piloto morre ao ter moto atingida por carro e ser arremessado contra o para-brisa na Rodovia Anhanguera - G1",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONVJuMmRPUkhhbDJiU3BOdkZMLXNGZVBRcnNWYmRFRy12SnJLSEU3NnNFNldfN1lhUERxSE5JQ3A1d1M5RkdUUHkzaFNpRFZUTjY0YlAxUHo2OXhxLWFsc3pTRE01MFQ4VHhmUFl3cnR6SXoxMUtjWnEtT3NrZjNla092dzBZeE12ZGhwNU5YS2x4djQ1UTJ1NVo4c0xoNHdvZmxMYk5jUVdmVVhILXRiVXo5THVpTUpHNTAyNzZONXkxb21uSFBfVmsyN3oycENBTXNMRjBVdVMybGxwa1B1akRXVmoxQUJtcTZYaGxqM1Q2WkRWSWZKYjBNWWdfUdIBjAJBVV95cUxNa3ZsOW9lTTJzTXEydDFHRlFjOWZMZXRzRlBmSWNjSUlFTkt5STg1T1Y5aFVyUm85cHZQWkpBOXk5dmkxNkZLY3VVR3Vxc3VHTnJCUks4MGVCRG50emloUGF0ZV9XWUktSUJhQUlkMnp5X0MxU0UyZ1BtT1pJX09kUUV5U2tteUNSeGpoYkVlV0RFOEJFQ0x1YU5Fenhub0VWRUlJQzJXTFhwOUtyVWFJSndnVWJnbWI0R2JtM1lkanphd1lURi14TkZxeHNBOHpaTUlWS1AyLVgtUVMzU2xJSUlqTjl0S0JYZ09fbHZ5U1NIMEk2ZUQxNFFhVWFvNTNBcnc0R1BzVXNjWVFf?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-25T14:22:26-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
       ]
     }
   ]
