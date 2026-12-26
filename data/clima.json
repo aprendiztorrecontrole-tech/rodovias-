@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T14:47:08.372556-03:00",
+  "atualizado_em": "2026-12-26T14:48:54.049910-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -344,6 +344,24 @@
       "alerta": null
     },
     {
+      "cidade": "Candiota",
+      "uf": "RS",
+      "temp": 26.6,
+      "sensacao": 28.2,
+      "umidade": 74,
+      "chuva_mm": 0.05,
+      "vento_kmh": 21.0,
+      "codigo": 51,
+      "condicao": "Chuvisco fraco",
+      "icone": "🌦️",
+      "max": 27.2,
+      "min": 20.7,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 22.2,
+      "vento_max": 24.9,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Esteio",
       "uf": "RS",
       "temp": 30.5,
@@ -360,24 +378,6 @@
       "chuva_prevista_mm": 4.7,
       "vento_max": 18.3,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Itajaí",
-      "uf": "SC",
-      "temp": 33.2,
-      "sensacao": 40.4,
-      "umidade": 68,
-      "chuva_mm": 0.0,
-      "vento_kmh": 14.5,
-      "codigo": 2,
-      "condicao": "Parcialmente nublado",
-      "icone": "⛅",
-      "max": 35.2,
-      "min": 24.8,
-      "prob_chuva": 51,
-      "chuva_prevista_mm": 0.2,
-      "vento_max": 16.1,
-      "alerta": null
     },
     {
       "cidade": "Betim",
