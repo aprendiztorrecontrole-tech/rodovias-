@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-26T03:55:17.651281-03:00",
+  "atualizado_em": "2026-12-26T04:27:26.345586-03:00",
   "estatisticas": {
-    "critico": 22,
+    "critico": 23,
     "alto": 6,
     "medio": 0,
-    "baixo": 9
+    "baixo": 7
   },
   "itens": [
     {
@@ -36,6 +36,17 @@
       "publicado_em": "2026-12-25T21:47:10-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-25T21:45:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-381"
       ]
@@ -140,17 +151,6 @@
       ]
     },
     {
-      "titulo": "VÍDEO: Criança de 2 anos fica presa dentro de carro sob sol escaldante na BR-376 - SCC10",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZFAtM203dldMWmlfb1lpaHpsRUR2Nnp2SmNMdlRUT1BOQmlTOERYV2J6MmRzaW5abE9jMER1RFR6RGpNR1p2VDk1MWNIWi1xVWFSRlhCbmsxdDdXWXN6Y3RLOExUd0RNY20tbzlQZGtDRkliZmVVeWRtRkZlTDE1VHpPRVg2amlGMW9fQzVLaG9Ock9MWVhMYURUaVBoN3N6bi1WdG5zeVJJSlh0MHctc3o0cmFfdw?oc=5",
-      "fonte": "SCC10",
-      "publicado_em": "2026-12-25T17:51:38-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Região: Caminhão caiu na ribanceira na BR-116 - Notícias VCA",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWS1NUHNkNnhnMGYyWXlyYTVoUkw5TnJ6Ylh5c1NaUDJCRTFjV1ZVaUdwYkp6aUNUdmNVbFBZMTBvUmcxYnRHc0xtYWpXQ0pLcDE0N3JJWUtRbHVMRkVFcm16SFRvUm01RFhrMnpsR0ZtaTJzVTJPVXNzSXc0QUNIYWNYamNEWHAyQ3RBNklR?oc=5",
       "fonte": "Notícias VCA",
@@ -204,17 +204,6 @@
       "eixos": [
         "BR-153",
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "BR-153/SP deve receber 160 mil veículos no feriado de Natal - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2ZkaTBZTUozUGxqalVFcVZPZHMyWVRRS1U0dVJtMXQ2aHA5bmhwcjdVLXBPampsZFVxR2tEdzBkWmttdFdkVWh5V3o1SklyaVJlc1BOQXdJWjNuMF9FY2pjN0c2cUhBalNVMmR4TkJHSHhScnVwLUNIOHpYRnFyY0oyQXFQbnM?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-25T13:20:27-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
