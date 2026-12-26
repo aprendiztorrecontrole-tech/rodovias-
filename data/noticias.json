@@ -1,23 +1,12 @@
 {
-  "atualizado_em": "2026-12-26T12:27:41.901892-03:00",
+  "atualizado_em": "2026-12-26T12:31:30.077827-03:00",
   "estatisticas": {
     "critico": 18,
-    "alto": 10,
+    "alto": 9,
     "medio": 0,
-    "baixo": 11
+    "baixo": 10
   },
   "itens": [
-    {
-      "titulo": "Queda de árvore bloqueia os dois sentidos da BR-153, em Bagé - GZH",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRERfODJfang4ZnVpdzczOGZXSGE1RGdWcFVpdmdXVnpnS3RIYTBLY2hSOF9YNmpQNWFwVGZCOG54UmpndWd2VW5KTzJnQkdFdkxqSG1aaGotM3hmamxveFBpbEh0LVdTajE2RXFRMFNxMnJTdWhTNkFSQnBpQTRVajV0dVM1enk5MmZpTXkyc3QxZWdaenVOQXdORk5XYWVZSElRZ1VBWGFvZlFhWjR2MUpCb1BMV0lhZ1FndV9vZjZ4eG9HcVlTbU1Gb3JOOWZzRExpV2hCa01WSlNubzlLNWFVY2hFRDVjNWM1Zg?oc=5",
-      "fonte": "GZH",
-      "publicado_em": "2026-12-26T11:48:49-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
     {
       "titulo": "VALE DO IVAÍ: Mulher fica ferida após capotamento de veículo na BR-369, em Bom Sucesso - Coluna News",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV0ZRamZEeHByaDV6Y1JXN3E2NE1aU0tpNGJQZVJuUm0wb1BPaXBxdWZ2aklpeEJMRTJuYVNEVmJ4dTNtS0l1TXBpWmNoT3Z0bnNPcWtWNWRzZTY5QXlXa0lMNDd2TElPZHpQNkd5TURBQ3I3RC1WRXRtVGdnbDhZbkFUSHZSU2dyVWQ0VEFBejRpbUM0dGljbThHZjdyWDBhSk5GQlBZc0hoU3p2NGxvbk5EcnVKbWxlWjlsMFYzaw?oc=5",
@@ -63,17 +52,6 @@
       ]
     },
     {
-      "titulo": "Queda de árvore provoca bloqueio parcial da BR-153 em Bagé - Portal Alegrete Tudo",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZEczdnpudVVPY2phNHZmRmV4Y2hRYmVienlEakNFVjhVVEc3YTZSREkycVYzR1ZjemtaMjVnMnRTVmYtRFZNM0x6M0ZSWE5sN3laTlV2TUtReXkyNV9UTEJWYWxLV0oxdmlib0tqSS1DQzJkcTI1TWNXTVpCajE5by1TWTMwR1lsZkMxM1VPSGlqakF4WVE?oc=5",
-      "fonte": "Portal Alegrete Tudo",
-      "publicado_em": "2026-12-26T09:58:38-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Motociclista de 20 anos morre em acidente na PR-151 - Mídia Sudoeste",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYmZQQmxfVWxNQm9jX214WlpCRUJXY1JsRFY4TnJxb0FGSGdkbktIZGJqY2dSV2xmT0xpWHRNSHJVaTJuXy1HdlhwcUlib3BrRzE5Zmx2SzRoYU5sd3FJSE4zTWhXNENaVWVSeWxsSFVfTXNYeHBINFFoRGRrMEFiWlllYUI5QTNtV2xBM3lmdkg0SXJC?oc=5",
       "fonte": "Mídia Sudoeste",
@@ -104,17 +82,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Cheia destrói acostamento e mantém BR-376 interditada entre Dourados e Fátima do Sul - Dourados Informa",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWhZVlVuVWZ2Qm5xaU1vNXQ5cXIzbVpSQS1ibHh0WDlxNzR4RlBtU25NVnlCRWtrd05uczVfNzVnRUd5dUlWWWwyQWxmZDAtS2VmamJMd29wcFVBbVR6LXJpRlNHY2tTdFlpNzlPTG5LNkticmd0bktaX1p2R3RGOVBjZlJJV2FjMHpPOWNLbUhGekVWM3N0V21jOG5RWWhGTnVwU3BMVFUyUUY4Z3JweHVJQWVjQVBvRkJCbnM0MXRnV2pmMXM5TWZ3?oc=5",
-      "fonte": "Dourados Informa",
-      "publicado_em": "2026-12-26T09:13:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -245,6 +212,17 @@
       "publicado_em": "2026-12-25T21:45:41-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-381 em João Monlevade deixa três feridos - Conexão 424",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGxCdEpQaV9DLWtEekRLOW5od2hyZ1EyZ1VjTnVSYjA0LXpfQVhGWUlmUjBMeGZGWDI2WFNVMkFmTVJ3LXpVYUVKaE1VcFF4SlZqQVMyWGUtcFRnYnBES1piZ1g4ZlZ2ZHVraVBacVoxZEYyVkNDTXFKYWtJblA2NjZ3cUk1eWRvdGJlTm5Qb1NaQlFSMC0tenl1Y3VpcVBOT1E?oc=5",
+      "fonte": "Conexão 424",
+      "publicado_em": "2026-12-25T21:24:30-03:00",
+      "resumo": "",
+      "severidade": "alto",
       "eixos": [
         "BR-381"
       ]
