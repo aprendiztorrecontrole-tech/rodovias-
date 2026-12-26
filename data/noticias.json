@@ -1,61 +1,17 @@
 {
-  "atualizado_em": "2026-12-26T05:44:56.422553-03:00",
+  "atualizado_em": "2026-12-26T06:01:54.296364-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 6,
+    "critico": 18,
+    "alto": 2,
     "medio": 0,
-    "baixo": 8
+    "baixo": 9
   },
   "itens": [
-    {
-      "titulo": "Motorista de 46 anos morre após carro rodar na pista e bater em palmeira na BR-381, em Ipatinga - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLW1tWGg2RDQyZnFnVHFPak5YOHhfT3Q0UHBIWmdXQ2l1RE5oWHdwdHFSUmU1UXVjc2paamxoclJSbHdXaTJNMnczNzBkY1BsYjZvZ004cVlPWldpOXg0SXpNYV8xeWtRc2ZsRldkX1FTWW51XzBpeVh0WmFKeUY5YW5sMVNJOWllX1FWZUJBWFZGQjA1QVdCOEgzdzMyUVZJd0Z1a2FQUXNLTHZCaVFic2RlOWlYbEZPQ1QtUjBlQ2xxaXlwS1E?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-26T02:31:16-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente entre três carros deixa três feridos na BR-381, em João Monlevade - Tecle Mídia",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQREl1YlB5cnFuLXlXa3NqQkc0ck5HNDkxeFRoUU1qN1U4SVVGS1F3S3o3cFFoUEQtdXkyc0JMY1lZRzNHUUxVQVJvNFRuLVhZSm5RdURTMnFzZkJablNTd2lFMWZ5X2dPdGNwMTlaTnN1Mjc3b1lSWnBqM2trTWZUUzJLQWgyaU9fS3J1MkxWcWtZMWRkZEFDUmdBeEhwYi13UnMyZ29yZmhfNWNi?oc=5",
-      "fonte": "Tecle Mídia",
-      "publicado_em": "2026-12-25T22:55:28-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
     {
       "titulo": "Acidente na BR-381 em João Monlevade (MG) deixa 3 feridos - folhadepatrocinio.com",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4cEdMcnAtLThOUHF4QUNXUTZpdG8xeEtwZUFqeTRmaDRuc3IwWGRpZ2R0S3pOekU5S0JaeDJITjlKYlBfc19PcGdzWG5xWFdGNl9RZ3Nqa2lYUlY2MzdhM3NqcVR1RmVpd3FscTZ4XzVLVWx4UDFkUTY1RlI0dw?oc=5",
       "fonte": "folhadepatrocinio.com",
       "publicado_em": "2026-12-25T21:47:10-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-25T21:45:41-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-381 em João Monlevade deixa três feridos - Conexão 424",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGxCdEpQaV9DLWtEekRLOW5od2hyZ1EyZ1VjTnVSYjA0LXpfQVhGWUlmUjBMeGZGWDI2WFNVMkFmTVJ3LXpVYUVKaE1VcFF4SlZqQVMyWGUtcFRnYnBES1piZ1g4ZlZ2ZHVraVBacVoxZEYyVkNDTXFKYWtJblA2NjZ3cUk1eWRvdGJlTm5Qb1NaQlFSMC0tenl1Y3VpcVBOT1E?oc=5",
-      "fonte": "Conexão 424",
-      "publicado_em": "2026-12-25T21:24:30-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -82,28 +38,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Acidente entre três carros deixa três feridos na BR-381 em João Monlevade - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORUM1cldoOWhfVHRRRTFYQzhJV3VnWUF4Y01vQXVhRGpid0pMYTBJNGFxQmdGT0sydXVvZ1h4N0pYOFkxLThEd0ZsNUxBNXVmaTY5bGZmbW16SEl5d2FnTnFzdmM3WjBjMGNvOF9VaWRaMHVydGpUY1ZwSGlyandkQ0dyV1FBTkF1T1ZIQTROZDlpTW9zUDhKQXJLdTRtSmcyTFh2OUN5M1U3NXBTMjB5bVBzRzVPdktWUC02Sg?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-25T21:07:11-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carros deixa três feridos na BR-381, em João Monlevade - Por Dentro de Minas",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUDRkU1BRRzAzMTFTYzFlcm16VS1ub1dxdE1GamRlcGhHdWVEeUk1ajZheG9DbHpGLXdlZ1JVblZHbHhMODNLZW9PWGR6UDFlRWhObExfUUl2MDBleFRFZExqVXNZRTIyNmRKMV9LbkRFSTA2MTdfekFHUHZBOG52MXJLMjBlYTJSRjl2RG0xNnRqZkJ3a0hTbVRNTkk2SlIyY3VzelMzTUVGWnpOYzVOQkl2M0FmOE0zcmlwMlhydzRIU0E?oc=5",
-      "fonte": "Por Dentro de Minas",
-      "publicado_em": "2026-12-25T20:57:22-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -148,6 +82,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Criança de 2 anos é resgatada de carro trancado na BR-376; vídeo - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb1VyV05WRlFtYVR3dHgzdmRRSEMzMEYyTTNEb1M2VUNRLWZvQm9oVlBZdWNSS2JIdXpHOUFmTVJtMnNXYV9CV0MzY2tkTG9EcTVOZERnV0JubWRmcFVXbTJyRXJad2EwZ0tHeGNRVnpiSUkwX2RmSG5reTkxZ1ZnbFBDcEJQZmYyUFNWR0NYb2NCT21mcmhXS1JyZi1SaVRBWU4wMXZEMHJWVERuUkprYlc2dVJsQdIBwAFBVV95cUxPUjFWeGljVS1Lb0VpcTVvbFFNeHp3U3haODZDOWp5SDczZGg3U0RRci1RMUF2WlBvOVpUbEIzR1lzTGVseENQQ2V0NTlLZlJFM29ZaWxaTXc0dy1mMC13SHdPOWc5c2NrREdnZUNCbUE3QWJqVjZSRFpZUVdXWElFNDlTZEc2ZlViNEJ1bDA0TEwzRVh5UGo4eTJkNTUtSEc0V2VtOTBBQ1Q0dFk4YUFGcGY5NG15bG9lbTR4anhtZFQ?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-25T17:54:18-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -350,17 +295,6 @@
       ]
     },
     {
-      "titulo": "Jovem que sofreu acidente na BR-153 morre após mais de duas semanas internada - Portal 6",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR2JmTDloTHZRZ0syQU1TM3ZkeFRJeVF6bkNfU3QzUFZockxabVlhVkZfVXkyVklJQzdzaUljNjFLSzBPTFlwcHFSb2IwVnJhNFNfbmNfdjJZZHBCQXY5ZXJIRzVkOU9TQ2p0S3cxYjJJRW9JYkFmWm5POEVOb24yRm1tRTlqMzZnMkhpNzlpeUZqUDBYRzJKUDhFUURYeWNfZUtrNHJsZlVzTmV6MklwS0ZR?oc=5",
-      "fonte": "Portal 6",
-      "publicado_em": "2026-12-25T09:34:03-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Duas pessoas ficam feridas e cachorro morre após acidente na BR-116 - Acorda Cidade",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUnY2VS1tUW02SENzb1VpOUpiZDBrNTI3WDhjbURRQUJKZHMzN050cW5YUHJ2M2VvQnMwa0hTdFJNUkllY1pwQWs0aUJtTFJheng2SWdYR0xnVkV1S3FVU0dMbUxaeUZBZF9PNXdPRnY0OHVXbGt4ZFNtcDJ5V1ZWMG54OUJlQVdleFJuTXNManJzdV9jUnlpLWRrQlQ5YVlGdDladlZfaVJuZw?oc=5",
       "fonte": "Acorda Cidade",
@@ -383,17 +317,6 @@
       ]
     },
     {
-      "titulo": "Motociclista morre após bater de frente com carro na BR-476, na RMC - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTnBoS1d0Y01JbEJjeHVSZWRfLTdtdzNiLVpjdHJoMURrRVEtMGNJTzI0T2ZEdFdwM3M3bUtTc2hjQXVaOVdqSVBoNm5aSEV1OE41TVRGZmMza19kSXBqTGJFNllDWHBvMEFRNU8wc3lFc1g4MFZaV0g1YzFDeHdITTBIcHZTMG5EQ0VwY3VmNFhOTHpiLXc?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-25T07:56:33-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-476"
-      ]
-    },
-    {
       "titulo": "Pai e filho de 10 anos morrem em grave acidente na BR-277 no PR - leojunior.com.br",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObGJhYUU2aFBESGlWNExzTFg5TGt5UG11dWNoZGZCa0JSRV9yUm9GRW1ZX0h6M1otS1ZjRWpIQ1gxeHQ1WnhpMGk2NTVxdmtEUlhXWGZxOWl2dVRyOWZaR0ZnWmZyMGp4cjRoNWFTWGRMd2J6ckdHOTQwdGp1SUhheFM2akVEUGZqTFJsdWRzc3kyMkE?oc=5",
       "fonte": "leojunior.com.br",
@@ -402,17 +325,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre após colisão com BYD na BR-476 em Araucária - Agora Litoral",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPelJOMVpGY0Y0TVM0MDNIUkJoY2dhaU0zcUpPSFlHd204OEZJd1RSZ2JmQVJsQTl1c0NiT2lpUmowaGd0UElwcDFtbXNzTVdoUHM1QjRKbl9nQk5QRmFadG1LTGNDeEx4VHhaeC1OcWIzZ2VyWTNwX1lKRndmNER1RnB5bzJtb0FKWm8teVA3bm1uQkFNb2F2YjZOeGR3Y1dLeXB6LXI3UTZIVDQ3eTNMekpIMThhT1hNdEMzU0ZqVDQ0RGlVSkdGOFc3d2VzdVNZQ1RnVXl2SDZCeS1RdkN1eGtWM1BxWnlnVVNVMDNR?oc=5",
-      "fonte": "Agora Litoral",
-      "publicado_em": "2026-12-25T06:12:52-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-476"
       ]
     }
   ]
