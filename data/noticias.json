@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-26T14:14:05.189357-03:00",
+  "atualizado_em": "2026-12-26T14:19:37.088652-03:00",
   "estatisticas": {
-    "critico": 26,
+    "critico": 25,
     "alto": 12,
     "medio": 1,
-    "baixo": 10
+    "baixo": 9
   },
   "itens": [
     {
@@ -170,17 +170,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motociclista de 20 anos morre em acidente na PR-151 - Diário dos Campos",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGhWWk1DSUhvYmc2R1pwbERlS09qa3h5c1JOUWdkdFJwaS1FSnpTcnN0SmdzV3Z1WXdPSmhUaFBHV1pPUDQzVS1PdXpNcFhmZXYyRHlCNTZOWmVBYk1SSElNUWo2RXNIbFEyMUxXLVlMYk9hSmNKamZxdkZnNW9Fa3NpZXB4QU9leC1YWldvMVI0QdIBlwFBVV95cUxPRmRrcHFGVWZGRFlpRjVKeVIzRXNrMEtFNlV2Z21BMk0ybHJpZzU3VkhjTW1PYi1tMHRqNmFUZ3d4bG1SWTVIMDc4V2dDMGtkZjlmRGNzTWZTSUNaLXhfT29MTzlFRVdMY1pfSEw0aUhjd2J3eG1jY2huNDg2a1VJQUxWWGNqT29HMENmbVF1enRlVXVCQjcw?oc=5",
-      "fonte": "Diário dos Campos",
-      "publicado_em": "2026-12-26T10:37:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
@@ -360,6 +349,17 @@
       ]
     },
     {
+      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-26T02:36:28-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Motorista de 46 anos morre após carro rodar na pista e bater em palmeira na BR-381, em Ipatinga - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLW1tWGg2RDQyZnFnVHFPak5YOHhfT3Q0UHBIWmdXQ2l1RE5oWHdwdHFSUmU1UXVjc2paamxoclJSbHdXaTJNMnczNzBkY1BsYjZvZ004cVlPWldpOXg0SXpNYV8xeWtRc2ZsRldkX1FTWW51XzBpeVh0WmFKeUY5YW5sMVNJOWllX1FWZUJBWFZGQjA1QVdCOEgzdzMyUVZJd0Z1a2FQUXNLTHZCaVFic2RlOWlYbEZPQ1QtUjBlQ2xxaXlwS1E?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -377,17 +377,6 @@
       "publicado_em": "2026-12-25T21:47:10-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-25T21:45:41-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-381"
       ]
@@ -533,17 +522,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "EPR Litoral Pioneiro lucrou R$ 454 milhões em 2025 enquanto pedágio da BR-277 chega a R$ 51 na ida e volta - XV Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TNkpXZ1N6U2pLQ2x6cFg5OXFVSVJXc1VleEdHZnVtRmo0Ni1YbXg2Rm5lTXh6X0RWc1FYdUNoVzd3blcxRFluX1hOWldhNVFEVmhn0gFTQVVfeXFMTlM2SldnU3pTaktDbHpwWDk5cVVJUldzVWV4R0dmdW1GajQ2LVhteDZGbmVNeHpfRFZzUVh1Q2hXN3duVzFEWW5fWE5aV2E1UURWaGc?oc=5",
-      "fonte": "XV Curitiba",
-      "publicado_em": "2026-12-25T14:16:09-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
