@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T23:48:50.353295-03:00",
+  "atualizado_em": "2026-12-25T23:51:40.882420-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -344,24 +344,6 @@
       "alerta": null
     },
     {
-      "cidade": "Candiota",
-      "uf": "RS",
-      "temp": 22.6,
-      "sensacao": 22.6,
-      "umidade": 92,
-      "chuva_mm": 0.0,
-      "vento_kmh": 30.6,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 24.6,
-      "min": 21.0,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 46.8,
-      "vento_max": 29.6,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Esteio",
       "uf": "RS",
       "temp": 23.8,
@@ -395,6 +377,24 @@
       "prob_chuva": 57,
       "chuva_prevista_mm": 0.5,
       "vento_max": 13.8,
+      "alerta": null
+    },
+    {
+      "cidade": "Betim",
+      "uf": "MG",
+      "temp": 24.5,
+      "sensacao": 24.9,
+      "umidade": 61,
+      "chuva_mm": 0.0,
+      "vento_kmh": 12.9,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 33.8,
+      "min": 19.2,
+      "prob_chuva": 0,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 12.8,
       "alerta": null
     }
   ]

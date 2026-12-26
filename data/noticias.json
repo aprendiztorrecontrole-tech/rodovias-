@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-25T23:48:13.891297-03:00",
+  "atualizado_em": "2026-12-25T23:51:03.191578-03:00",
   "estatisticas": {
     "critico": 22,
     "alto": 9,
     "medio": 0,
-    "baixo": 9
+    "baixo": 8
   },
   "itens": [
     {
@@ -229,17 +229,6 @@
       ]
     },
     {
-      "titulo": "BR-153/SP deve receber 160 mil veículos no feriado de Natal - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2ZkaTBZTUozUGxqalVFcVZPZHMyWVRRS1U0dVJtMXQ2aHA5bmhwcjdVLXBPampsZFVxR2tEdzBkWmttdFdkVWh5V3o1SklyaVJlc1BOQXdJWjNuMF9FY2pjN0c2cUhBalNVMmR4TkJHSHhScnVwLUNIOHpYRnFyY0oyQXFQbnM?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-25T13:20:27-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "PRF alerta para alagamentos na BR-290, em Alegrete, e orienta motoristas a buscarem rotas alternativas - Portal Alegrete Tudo",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYW9weUpqNnBTYndUNXJpV0ZqTFYtMlo0TXo2MVBSN1JKUGpyNjV2LVVuaG5xaWZGbHhHR1p0WVNDUWh2TDByY1ctbUh1aVhtQlRlWU5wRjhQeV85aXhZSUJBV3J6cnZMczdZdFZNcjA3bkx6TFZvN0RsQ1k4WE16VWdTNUxzSUZlT2xyZ0tHX3QwZ3hLclVoMjFDS3laQ0dpSE5rWHNXQ0llai1URU0tRmRkQlExZDF5TnJWektWODVoaXZ4MFpyNkZhd3VGQQ?oc=5",
       "fonte": "Portal Alegrete Tudo",
@@ -301,6 +290,17 @@
       "publicado_em": "2026-12-25T11:15:38-03:00",
       "resumo": "",
       "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Pai e filho mortos em acidente na BR-277 são identificados - O Presente",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRUJwbG45eFI2Z00zMXFoYnRUb0w5ODZjZTQyUHROUnZNXy1CaG1XMmdMbXhETFlGUUxrVHNYSmNyM2tvUmN6SVBOclNGX0xickN2Rk8zMVd6QjBqSHB3ZGFTd0ZoTXJiWmNwWjVDa0JZb0FOZVVQSWI4V0Voc2RRdmFsNVV6b3Rod2dGX0FmT3dBTGdZeHM1M0UzNWNpVHU2ZWZDZmlCVDZpTHJETjlxcXlVQQ?oc=5",
+      "fonte": "O Presente",
+      "publicado_em": "2026-12-25T11:10:04-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-277"
       ]
@@ -420,17 +420,6 @@
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObGJhYUU2aFBESGlWNExzTFg5TGt5UG11dWNoZGZCa0JSRV9yUm9GRW1ZX0h6M1otS1ZjRWpIQ1gxeHQ1WnhpMGk2NTVxdmtEUlhXWGZxOWl2dVRyOWZaR0ZnWmZyMGp4cjRoNWFTWGRMd2J6ckdHOTQwdGp1SUhheFM2akVEUGZqTFJsdWRzc3kyMkE?oc=5",
       "fonte": "leojunior.com.br",
       "publicado_em": "2026-12-25T06:48:22-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Pai e filho mortos em acidente na BR-277 em Matelândia são identificados - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kQ1pxblpvQjdrbkVNanVmYlltYWNQMFppYVBZVmVteTFQZmlhN2pEYlRGX0FiRHAxdklZSGxjdDgxN04xSVJJVENRVQ?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-25T06:48:16-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
