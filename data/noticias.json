@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-26T07:17:55.876196-03:00",
+  "atualizado_em": "2026-12-26T07:45:54.328878-03:00",
   "estatisticas": {
     "critico": 20,
     "alto": 6,
     "medio": 0,
-    "baixo": 10
+    "baixo": 11
   },
   "itens": [
     {
@@ -159,6 +159,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Protestos por falta de luz bloqueiam Estrada do Mar e BR-290 no Natal - NB Notícias",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY25fRHF5Nlh2ekRKbThGem5GZVEwT0M1aXR1bEtKZUFwX01PaWFGMjZhNlJZVllwNEpUeEtwN1hsTWJVQVhDVFFRMWUtRy1ySzczcVgwLTNlaXNYVlEtakF2TldfTUFOd1NJTlpxVHhPS01vSTlmZXJVdjFMZmhmNGJ3bE9iS3NLMWJXdExuMjNWNlJXdE55T3hnVFFJVVZjbEREMTQ3ZWFpaTUwcUJKQzc1aVo?oc=5",
+      "fonte": "NB Notícias",
+      "publicado_em": "2026-12-25T19:11:40-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-290"
       ]
     },
     {
