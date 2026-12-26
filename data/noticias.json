@@ -1,21 +1,32 @@
 {
-  "atualizado_em": "2026-12-25T21:22:00.170704-03:00",
+  "atualizado_em": "2026-12-25T21:35:00.480203-03:00",
   "estatisticas": {
     "critico": 21,
-    "alto": 4,
+    "alto": 5,
     "medio": 0,
     "baixo": 10
   },
   "itens": [
     {
-      "titulo": "Incêndio atinge empresa às margens da BR-381, em Sabará - Por Dentro de Minas",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGNoNmhtbzBLbG9CZW52NE5yX1h0QThRUHRXbXRORk04cDFMLVYzNTVRVHNQaThlRFJQblVYdkdRLTQtb0pyNVRfcE45MlVMRlJUOF9XSDZmSm9uLWRTcXpCck9GS1JrNFZTT0ItcnJ2ZnNqWVBwdGF1Y2NRZjJwSlA5UGpwSi1VSmVubHpyR1ZRdGd5V2NRMjVTRUowVXljNmRfcjAtR0RKdmk2SHhTNQ?oc=5",
-      "fonte": "Por Dentro de Minas",
-      "publicado_em": "2026-12-25T21:10:31-03:00",
+      "titulo": "Acidente na BR-381 em João Monlevade deixa três feridos - Conexão 424",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGxCdEpQaV9DLWtEekRLOW5od2hyZ1EyZ1VjTnVSYjA0LXpfQVhGWUlmUjBMeGZGWDI2WFNVMkFmTVJ3LXpVYUVKaE1VcFF4SlZqQVMyWGUtcFRnYnBES1piZ1g4ZlZ2ZHVraVBacVoxZEYyVkNDTXFKYWtJblA2NjZ3cUk1eWRvdGJlTm5Qb1NaQlFSMC0tenl1Y3VpcVBOT1E?oc=5",
+      "fonte": "Conexão 424",
+      "publicado_em": "2026-12-25T21:24:30-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Piloto morre ao ter moto atingida por carro e ser arremessado contra o para-brisa na Rodovia Anhanguera - Comando Notícia",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTmo2dUV2Wnd6V3JSWHIxcjUtS1RlUl9tZXRodDFQRjQyaHVzblFoNVkwWUxxaE9xZ0pSUkY3VkEyOFU2eV9nMEIwUjg5amtVeWxGNE95b1hxajdGOVppMFlnblBNX3Jvd1ZDQV9MTDYtcHlRcktRaElDNTlOaUEyQTFTekhMS3lBUEhfSXRQWnpnMk5DRUpxMjRFMldBb25XdFFYTGRKOWdtV2FXdTh0WXVzekJiYkZSS2t6VTlHeUhMUVhjWHh2Q29BSVJyN28?oc=5",
+      "fonte": "Comando Notícia",
+      "publicado_em": "2026-12-25T21:20:55-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
-        "BR-381"
+        "SP-330"
       ]
     },
     {
