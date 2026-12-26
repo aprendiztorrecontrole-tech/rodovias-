@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-26T19:17:59.298707-03:00",
+  "atualizado_em": "2026-12-26T19:34:01.021436-03:00",
   "estatisticas": {
-    "critico": 29,
-    "alto": 12,
+    "critico": 28,
+    "alto": 13,
     "medio": 2,
-    "baixo": 12
+    "baixo": 11
   },
   "itens": [
     {
@@ -41,17 +41,6 @@
       ]
     },
     {
-      "titulo": "Motorista é preso por embriaguez ao volante após ser flagrado fazendo zigue-zague na BR-369 - CGN",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaWx0LWIwVEUwQ0lmdVJIZlkzdnZVZkgzd2RNZFZOQUhFdzFObTIzVWgtQnV6V2JyUGgxbTAzcmZSaGtsWVRnckw5akNYTGZDTzlVTnVjdktvYjdqOW15ajl5OF9DYko0SXJSLS1fbGFPM2hXY3VtNGhoZTVURmozTGVnZG9ob1lfdEM3dGdONlk4UENWMmdmbkVWYzRFNlRGRF9za0xTMTBaRjhzVjQxSVJOVjlkT01leWpXdjZZUVcyd3pO?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-26T18:15:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "BR-277 tem fluxo intenso em direção às praias do Paraná neste sábado (26); expectativa é que 29 mil veículos desçam a serra - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU0x0eExTVEFOcXNzYVU2RFhFN0ZRMXRJQXVlMmJQaDl0OGtmdVIwMEgzeFhvYnF0b0FjN3pmQ1E4SjUtTjllMGctR2MwajMyWEFKRVhXeGluUWlJU28wVXYwQUZRSS1xX011X0lrbjhnXzdvUGNyVlEwOU9mbEtUSFNNU1RNZXBXWlE2N0l2aDJBaWFJdGZ4WHItNVV0Mk1lOGcxMEZDbFY1cG5FRGl1T3JLSnF1SEZST0VlRnNldkg2aHhwVEhYUVdRYTRzc1Nuem93U0kxTEUzQWUtaGNvcE5XZnRLU0Raakt1M2ln?oc=5",
       "fonte": "CBN Curitiba",
@@ -82,6 +71,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente de trânsito deixa motociclista morto na BR-116 em Caxias do Sul - Rádio Caxias",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVm9naUNTNlFSLUhXX0huVGkxUXkzNWt5RjNuM1R5NmJMVktJVnlPSXh3dFE5NmppSnNiZmJoUFFwWHpwZnhkTHpEeU1fZnBvclJjUGFyYUxiS1lJOThnLXdSeFp2RVdSd2NuaGFCOWpKN0RVZWhmQW8yMXBTUUI1eUN5aFlsQUhzbDJvTnFpUUtjYWN5YVVwdmNUeVl6TGxKV0oycFcwZw?oc=5",
+      "fonte": "Rádio Caxias",
+      "publicado_em": "2026-12-26T17:27:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -148,17 +148,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Acidente de trânsito deixa motociclista morto na BR-116 em Caxias do Sul - Rádio Caxias",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVm9naUNTNlFSLUhXX0huVGkxUXkzNWt5RjNuM1R5NmJMVktJVnlPSXh3dFE5NmppSnNiZmJoUFFwWHpwZnhkTHpEeU1fZnBvclJjUGFyYUxiS1lJOThnLXdSeFp2RVdSd2NuaGFCOWpKN0RVZWhmQW8yMXBTUUI1eUN5aFlsQUhzbDJvTnFpUUtjYWN5YVVwdmNUeVl6TGxKV0oycFcwZw?oc=5",
-      "fonte": "Rádio Caxias",
-      "publicado_em": "2026-12-26T13:50:01-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -338,6 +327,17 @@
       ]
     },
     {
+      "titulo": "Queda de árvore provoca bloqueio parcial da BR-153 em Bagé - Portal Alegrete Tudo",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZEczdnpudVVPY2phNHZmRmV4Y2hRYmVienlEakNFVjhVVEc3YTZSREkycVYzR1ZjemtaMjVnMnRTVmYtRFZNM0x6M0ZSWE5sN3laTlV2TUtReXkyNV9UTEJWYWxLV0oxdmlib0tqSS1DQzJkcTI1TWNXTVpCajE5by1TWTMwR1lsZkMxM1VPSGlqakF4WVE?oc=5",
+      "fonte": "Portal Alegrete Tudo",
+      "publicado_em": "2026-12-26T09:58:38-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "BR-277 tem fila de 4 km no pedágio de São José dos Pinhais rumo ao litoral - Litorânea",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMHhhaURJYUVkVFMxNjJTd3FhSTJvYkwyMG9mYzktZ2loRUQ1ck5Pb09NY25OVXZMcHJKU1BrQ25QNHhQSVNfYWozZnNZYXdWRUc2UVdQTmdSUVNEODMybGJHMEtwTFZ6ckcyZWNjY1FYVkNEMVlkWmFZQTdtTTZhTDVzc05za3JwYmdyalJ0U3BtUjZpSDlIVHRLM3c?oc=5",
       "fonte": "Litorânea",
@@ -459,6 +459,17 @@
       ]
     },
     {
+      "titulo": "Mulher fica ferida após capotamento na br-369 em Bom Sucesso - Jornal Repórter do Vale",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd1FwbUlORXEtaFpnaGltNHRCOHdPa2ZJSDJlWG5hcU0xWndqai1WalZNSGxGbGdiRWpzMU9kaVNSRjFadmE0WVZ1R1ZFLUdtcDdCWFd5d05zOWdETlhpc2RELWdOeUFKdVhCaWJRTU0wdFFadjRaN1NGU25WdHlUdHlDclQwaUtvbzRIb2o5OVNLXzFXZFB6czRB?oc=5",
+      "fonte": "Jornal Repórter do Vale",
+      "publicado_em": "2026-12-26T06:13:46-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "Jornal Anhanguera destaca Natal, serviços e notícias do Tocantins - Correio do Povo Penedo",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNndybEFfSHRhNnExLVQ5TXhKTXNfeERnZExzVFRHb01hVmJaV0VKNVZ0Ulo4ZzhQdS1vQ09nRTV0dm5EWDktdDZyZ3YtX240alprMkdvMHVSb3hVblN3Vjdqc3hWUXBvRW1kZjNMZjlYWGhQZjh5blFpdjZnRkZsSmt3azFFTl80dHU4OUY2TncwT2paOHVMbUpsNXN4cGdqRVc2ajF5OWdfZmZ6RjYxbXFHSnVMdw?oc=5",
       "fonte": "Correio do Povo Penedo",
@@ -487,17 +498,6 @@
       "publicado_em": "2026-12-25T21:47:10-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-25T21:45:41-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-381"
       ]
@@ -599,17 +599,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Colisão entre Saveiro e Voyage deixa mulher em estado grave na BR-369, em Jandaia do Sul - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbnpFLUdleEoyQ2tIdTVKUmpSeWpObFdwNkZzWnNTaGxoTlBkRFJwSzBGNFhxakx6Ny1vM1JiVTJpQWhvRWltLVR4aHdPamJxNEg3YVZaSjgydVRaR05ONUFmR09kQXdRaGpNTFFkTDlXTWxUVEVMWFMxZHRVTS1zRS1oRUxPRHlqYzBkMXgxLTNYcmxLRDl4Z04yMDBVdWFhaU9lUExvek5FMEFHYTFSRUVnUUhKTFE5YmNDaFdPWmlmX001S3ZqY1NXRU0waFc0S1l6OG1KSDRVSzIxM2fSAegBQVVfeXFMT0JzdjVwclA1cmJ4a2xSc3hySV9ZMDBheDktbFdOdXhjdGhyY3JZOWFRU1ZleTVlMTRHWEhxQmxQRlFEMEZSWVFyQTRlYjBvLXNRNXlUTFNKbkd0TnNLV1JLdzcyNVlFWmRtaXNUZHhqQVJkenpJMkpIallWbWlHa0ZUMXE4ZDJZYW1heFd1VG9iNUdhN3dmVkJKRTVmOXd2MDNmM0J1SXI2eVVndHAxcElWQ1NQaUpfdVJLUENsNnVEeXVQbzBmY0VFa18zQnVWTUJ3R19fYW0yWmd3SkR3RXNXQS1tUWxKMw?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-25T19:19:07-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
       ]
     }
   ]
