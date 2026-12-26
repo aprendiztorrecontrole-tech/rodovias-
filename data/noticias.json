@@ -1,12 +1,45 @@
 {
-  "atualizado_em": "2026-12-26T09:21:20.900571-03:00",
+  "atualizado_em": "2026-12-26T09:42:36.370567-03:00",
   "estatisticas": {
-    "critico": 19,
-    "alto": 8,
+    "critico": 20,
+    "alto": 9,
     "medio": 0,
-    "baixo": 12
+    "baixo": 14
   },
   "itens": [
+    {
+      "titulo": "Motociclista de 20 anos morre em acidente na PR-151 - Mídia Sudoeste",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYmZQQmxfVWxNQm9jX214WlpCRUJXY1JsRFY4TnJxb0FGSGdkbktIZGJqY2dSV2xmT0xpWHRNSHJVaTJuXy1HdlhwcUlib3BrRzE5Zmx2SzRoYU5sd3FJSE4zTWhXNENaVWVSeWxsSFVfTXNYeHBINFFoRGRrMEFiWlllYUI5QTNtV2xBM3lmdkg0SXJC?oc=5",
+      "fonte": "Mídia Sudoeste",
+      "publicado_em": "2026-12-26T09:40:55-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "BR-277 tem fila de 4 km no pedágio de São José dos Pinhais rumo ao litoral - Litorânea",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMHhhaURJYUVkVFMxNjJTd3FhSTJvYkwyMG9mYzktZ2loRUQ1ck5Pb09NY25OVXZMcHJKU1BrQ25QNHhQSVNfYWozZnNZYXdWRUc2UVdQTmdSUVNEODMybGJHMEtwTFZ6ckcyZWNjY1FYVkNEMVlkWmFZQTdtTTZhTDVzc05za3JwYmdyalJ0U3BtUjZpSDlIVHRLM3c?oc=5",
+      "fonte": "Litorânea",
+      "publicado_em": "2026-12-26T09:37:58-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente entre três carros deixa três feridos na BR-381, em MG - G1",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS2VLSEp5RVRPemRXQUFkU1dDMFU5N0IzSUlWT3ZQRmpQa0pMTDI2V1FsZmd3TEZ4LXM2bGk5c0JYQTFZRkdlcVZHTE83aWJlbm5iOGtnTUhoM1pDRzBZdlNSVVI4aXVfYkN5SDVKWXRmbmdmdFVQZjdwR0tBS1JOc05oWDNsdTlXSFJsUUVhLXVaRFZrUk5WaGt5TE5qcmJQMWRab2E0UlpGYm4yOVpSeHBMeHBhOTRDUHRMZS04Z2jSAc8BQVVfeXFMUDRZX0thcTRVSkJxSlJvRE9lN29CMVk3U3F2Rnp1aGJqdVNxUUFSWnRiZHRpeExzcmIzV1Z2cWhHRk5hR25HUDZlTmxQZVMwQ0R6c3Y3Njl1TXVXbUhYZ2xwOXRYeThydmR2eXp0Z0Q5QmhkczN2ZmNxUUVIRW9VV3hHWjVxWDhmMUhHVWIwc2hmZ2VMSkl0RGZCcmRENVJtZmh2U1NJWEVkZ3pkMmJNZFY0NWVob2RQYzZSemh5LW0zX2NIeGZkWm83RktfSnFN?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-26T09:14:12-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Pai e filho de 10 anos morrem em acidente com três carros na BR-277 - GDia",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU04zWGhYdjJrR0pVbC04OEhCel9FYTBlbFkyR2NfVXNEMDU1cURTMTlPa2FWbnNsMzBuWXZkOXhTMktnRVhTOHFDX0cteE1vdkJneEYtejhtM1RobDVJXzYtTXhWNFRid1ZONmxuT0daeHRDOFNyVW1rNlI1ZlhRNDFiOEpxZkZHRGZnWXFDUmg1d1pfR2JLSHA4XzY3TVhUcUE?oc=5",
@@ -129,6 +162,17 @@
       ]
     },
     {
+      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-25T21:45:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Acidente na BR-381 em João Monlevade deixa três feridos - Conexão 424",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGxCdEpQaV9DLWtEekRLOW5od2hyZ1EyZ1VjTnVSYjA0LXpfQVhGWUlmUjBMeGZGWDI2WFNVMkFmTVJ3LXpVYUVKaE1VcFF4SlZqQVMyWGUtcFRnYnBES1piZ1g4ZlZ2ZHVraVBacVoxZEYyVkNDTXFKYWtJblA2NjZ3cUk1eWRvdGJlTm5Qb1NaQlFSMC0tenl1Y3VpcVBOT1E?oc=5",
       "fonte": "Conexão 424",
@@ -201,6 +245,17 @@
       "publicado_em": "2026-12-25T19:59:25-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Carro cai em ribanceira na BR-277 em São Miguel do Iguaçu - Portal Rondon",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPekxiNENpcXplem91Szk5R1VlTG5YNWE3X05tb0JuNDhGQTdWSHJTTlVOd1VFQ2JlMzNpVU5wMUt1aG5vVktITEdTbGZfb0RTa2MwcGlwRXo0UVNMWEFGRTgwaV8wbFY3bnA1amR1dUFzV2lRSmRKVkJEN0ZKTkFXNGtR?oc=5",
+      "fonte": "Portal Rondon",
+      "publicado_em": "2026-12-25T19:52:08-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-277"
       ]
@@ -420,17 +475,6 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBheDVMQUhTM041ZTN4a0swSW1KSENZeHB1VDBSbVd6SHVaN3hnZ0c1TW5kSkRHSURzZUtyZXVMS0sxYlBYLTg0SGNfVlFIX05tb2ZTWFB4VWNnOTFQOTJ2NnAxdEZJNExmSVpWUS1vcXpfN3Ezamc?oc=5",
       "fonte": "H2FOZ",
       "publicado_em": "2026-12-25T10:04:48-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Identificados pai e filho que morreram em acidente na BR-277 em Matelândia - SOT",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcVJTRWk5dHpHM3Q3a0JJdW1Hd1B3akdIdnlwWnpoMUwtLXV2VHctZ1NtdFdYVzREazd0dEFHRjJwV09IWEQzVkQ4SUU1bk13VV92Y0Z5MnZnMHdEd19scnRSSkJZV3hlYlZlMW9Jbmp6czltZW1FNTl3ems5TmxSeG80WkdrYVZhYm8tT3BheTNXbjl3YktEc0RCOTNzdy15aUN6NzdLZWdMZ0k?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-25T09:38:25-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
