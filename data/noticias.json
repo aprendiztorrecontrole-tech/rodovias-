@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-26T19:52:22.234728-03:00",
+  "atualizado_em": "2026-12-26T20:06:26.692174-03:00",
   "estatisticas": {
-    "critico": 27,
-    "alto": 12,
+    "critico": 28,
+    "alto": 13,
     "medio": 2,
     "baixo": 11
   },
@@ -118,17 +118,6 @@
       ]
     },
     {
-      "titulo": "Vídeo! Passageira fica ferida após queda de moto na BR-116 e é encaminhada ao hospital de helicóptero - Prensa Mercosur",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSmF5dDZvdGZNNFZuWndtWEt2Q3ZIMEljNjBQQl9jMXhaNVNzYkJzcDU4Y0JuYmRwdHdVdUdWYmVMZVcyY25SVUFnU29KS1JSX0lYaU5OdkdhME5iUWJibm9pX2UxcE1TRGlYRlFIR2VVOXF3bWFfa1BmUlpjZlZuclVZc1Z3cnJucVhxUVZuMGhaRmlsck9tQm5aRnZ5Smd4RWdsbTEwWl81aGRUVjJMVk9PTGt3YzFOZ20ycVc4Nlk4aUc1bUpvXzdNU0psSzRLU2tRd2hR?oc=5",
-      "fonte": "Prensa Mercosur",
-      "publicado_em": "2026-12-26T15:03:38-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Passageira de moto morre depois de passar 18 dias internada após acidente na BR-153 - Daqui",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjJWOW1fNmdpRGdyRGRCOXQwVFRMTk5zbmh5VWUtUjEyTFVfbU5zcVBEUXBManA5ZHV4WjdxTDdwbVRzcnpGaGE1T1pMdm8ta2I2UVA4OXpyVFNDRFg4R2s3U01uTEo5bUxoU3RhY0daMzRaQWY2ZkxtZmNIRFNHVWVWRWcwUzdTR0ZYM1pyYTBkRDdhX05FcTBpSGxfY2V1U1NhLVk1dGxBVjBtM1FSWVVtM0ZpTEZ4bng5OWN4eGduRERnYTBZTg?oc=5",
       "fonte": "Daqui",
@@ -146,6 +135,17 @@
       "publicado_em": "2026-12-26T14:47:06-03:00",
       "resumo": "",
       "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Caminhão com carga de mangas capota na BR-116 no sudoeste - Bahia Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcXg3dzBHZ2Y1bDhaUEZEWFFWVnpZM0pEd0lLa0FaeFE2UGlnN0tzYk1Ua0lSWUVTaVdtN0xJSkRHTG8tLVB1YjdROFVudjAyTGJQcTF5Y21GVFRTaTVOdlNkTDBtTDhVTHdJZDEyZHUxcFpTOGl0OFh1OVhQdE1zWUZhcmpNUGtxVHZyWkdONWtkNll1YmZJRU9zSWhLeGNfV0h2YURJNUxXcW9kNkZYNEh3OXp5Q2MzWnpra0ZJQngtOGRIV0w2XzNnVzdRcnpLSkJxa053ODY3UQ?oc=5",
+      "fonte": "Bahia Notícias",
+      "publicado_em": "2026-12-26T14:20:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-116"
       ]
@@ -203,6 +203,28 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-116 deixa motociclista morto em Caxias do Sul - Leouve",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlF1VTFfTWxjQXVJNjFjVEJ1dmw4al9NNjBHNUtTeUkwY0tOYURsR3BnUTE1a1doRHpBZ3ZkOE9WZGs2OVBlN3RzcV9UQWtTTGlIS3g3STh5WXRCM2NsUmR5RHNIdGt5OGlGbUdDUVBRUFFuT1dGaDN5dDlLR19rVkdOdGw2Y2hkUUFqVDhNZFlQNkdIT0NQWTBKVlo5X3NSQkRPRw?oc=5",
+      "fonte": "Leouve",
+      "publicado_em": "2026-12-26T12:54:35-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR 277 - Pai e filho de 10 anos são as vítimas identificadas de acidente entre três carros no Paraná - Portal Guaíra",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY2h3bzNKV2wydkF2YTdGOHhINThha2lYeUNpWFJ6bUtZdW5rUnVScnhZYXdzVWFfZU52UWJWV2dheTFjekZ0c0tZNFd5OG8tUzAtNWNDMHd1NFJSWk9GWHdldC01Vmx0N1liaExLWUhxVEROYUNadEUwa1ZNbHJIWFZUMUkzRElUMjhLaUhNdllzWktsbkxPMXdQa05IWWZuR0NmamIwbW1iN0ZwdEtsMDIzcTYxLWJGakI3djMwUWk?oc=5",
+      "fonte": "Portal Guaíra",
+      "publicado_em": "2026-12-26T12:54:35-03:00",
+      "resumo": "Pai e filho de 10 anos são as vítimas identificadas de acidente entre três carros no Paraná",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -335,6 +357,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Pai e filho que morreram em acidente na BR-277 são identificados - Massa.com.br",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOblJXZWxreXlJODFWM1hMejUxRjhua2RIdFRyVHBzZm5JREVzaWNBQ3dyQXYySVZTeFpkYzdYNDB6OUpLLXg4cU1wMFlyamhkSENaSUtLNVEwVDRLOWlscVdOdTgzV1JkdEpzaE9pU2R5cVdvMnZ4cFMyVjFlZU1MUjlLUQ?oc=5",
+      "fonte": "Massa.com.br",
+      "publicado_em": "2026-12-26T09:55:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -562,17 +595,6 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTFnTDI5aU56X1lDRU93dHRwckVjdkY0WTZFUzh0SGxhSlVwazExOGN4Z1lsWjNfcXJSZ3JPZms1eFhfakJXdzZhaXVzZTRGM2NNWDlSUlc5cFlULUF0T091MVpTSk4waXVzQ2VzVEhqc2RCcjBlVXY0NnE0cWM5QWJB?oc=5",
       "fonte": "Portal Rondon",
       "publicado_em": "2026-12-25T20:12:28-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277, no Paraná - G1",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVVBwZHFtOXpUUnNRd3ozOHpMZUxGYnhaWUZyazRLa1R1WmlVdl9GUXNUVzhBUWxVa1VKY09BNnAzemx6SkliSzlVQVlGUll3ZEtVODIyVEFFaGdMRkQ5cnhwT3VqQjAtb1lNelZCbFJoUW85b2FfR19UN1lGZnNfMmZuWUJyZDRUYTBtTEpPQk5EeG15bko3Q1JwLWpja2Z4TkF6N1I2R1FxbGs5ZE5wWHRxdDdRblU1cXRpRDBwbjdOZ2p3UnM0QXF1Wk1YQXJra0dJ0gHiAUFVX3lxTE1UaGtNVTY5MDZRLVJLcXlWWjkxUU9LUUNZOHphUy1PZWFCY19Xd2c2cF81TDVaczRuc202Wkp5OTh1TU1hSjEwS1VIcWVKNlpuNzV4aXdfNUVqN0lMbG41NlM2TXA0VTgwUEZnV280cjF0clhsd2ZvdHczTV9zTWVocWw1Z1JKMnlZQmY1c1k1eHphc3VNM2VFUWtacm4wM25yT3MzbjlVaFhydGUxa1p2ckNDd1BPYVBZVi1NMWRTRWo3NlVleVVPNGdLSEwzb3ZRTFpOTl93ZlJqQ1g1MFJZVkE?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-25T19:59:25-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
