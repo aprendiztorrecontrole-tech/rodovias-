@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T05:20:21.089762-03:00",
+  "atualizado_em": "2026-12-26T05:22:26.253286-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -308,6 +308,24 @@
       "alerta": null
     },
     {
+      "cidade": "Jacareí",
+      "uf": "SP",
+      "temp": 22.0,
+      "sensacao": 26.5,
+      "umidade": 96,
+      "chuva_mm": 0.0,
+      "vento_kmh": 0.8,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 35.2,
+      "min": 21.9,
+      "prob_chuva": 4,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 17.0,
+      "alerta": null
+    },
+    {
       "cidade": "Guararema",
       "uf": "SP",
       "temp": 20.7,
@@ -341,24 +359,6 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 34.7,
       "vento_max": 24.9,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Esteio",
-      "uf": "RS",
-      "temp": 28.5,
-      "sensacao": 30.5,
-      "umidade": 64,
-      "chuva_mm": 0.0,
-      "vento_kmh": 17.1,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 36.0,
-      "min": 23.0,
-      "prob_chuva": 92,
-      "chuva_prevista_mm": 6.6,
-      "vento_max": 28.8,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
