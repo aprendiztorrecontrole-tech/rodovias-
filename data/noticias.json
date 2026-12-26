@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-26T15:49:26.243095-03:00",
+  "atualizado_em": "2026-12-26T15:55:13.004308-03:00",
   "estatisticas": {
-    "critico": 26,
+    "critico": 27,
     "alto": 11,
     "medio": 1,
     "baixo": 12
@@ -135,6 +135,17 @@
       "publicado_em": "2026-12-26T13:12:14-03:00",
       "resumo": "",
       "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277 em Matelândia, na véspera de Natal - A Gazeta Web",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX1R4R2tXb092VDlZOWN6c3RaaGJtanVvMWswWjhib0ZSdW5YTEpyYlQwZHlFMnpudmd1djdYSy1XSFdZS1M4ZGVzYU9qQlFLbFJ1NGczS1d1YklibnRJcklDSUFzdDNfbV9PamhGZzF2dGZVR1laa1J4Zms2M2dXTGpHemsxMFVtaHB4bE1PY1E2SFNsRVJhQWVPQmxrZGlHdl9mSXM4VDdYb09Ka3M1UHl1Q28xMnZPcFMxUVI2aw?oc=5",
+      "fonte": "A Gazeta Web",
+      "publicado_em": "2026-12-26T12:48:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-277"
       ]
