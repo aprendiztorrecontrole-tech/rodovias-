@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-26T07:55:23.877451-03:00",
+  "atualizado_em": "2026-12-26T08:17:36.591053-03:00",
   "estatisticas": {
     "critico": 20,
     "alto": 7,
     "medio": 0,
-    "baixo": 10
+    "baixo": 11
   },
   "itens": [
     {
@@ -30,17 +30,6 @@
       ]
     },
     {
-      "titulo": "Carreta pega fogo na Fernão Dias em Itaguara - Folha do Povo Itatiaiuçu",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTVEeUh1SzFGWmNQa2w1R3JINFU0dHF1QzByOWVuX3Z4Vmp4c0NNQVU2aWM3SHI2WXdWOFg0WFhSbl8wZUpPVzV6RldBZ3JRZ2dzbWVaaWJNMzZ6aDJNMkJ0OHF0Q0lJSGpSTWo0ZTFRMVhJRmw3WTVPZXI4WVdXUXhfV09zNFE?oc=5",
-      "fonte": "Folha do Povo Itatiaiuçu",
-      "publicado_em": "2026-12-26T06:36:23-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Motorista de 46 anos morre após carro rodar na pista e bater em palmeira na BR-381, em Ipatinga - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLW1tWGg2RDQyZnFnVHFPak5YOHhfT3Q0UHBIWmdXQ2l1RE5oWHdwdHFSUmU1UXVjc2paamxoclJSbHdXaTJNMnczNzBkY1BsYjZvZ004cVlPWldpOXg0SXpNYV8xeWtRc2ZsRldkX1FTWW51XzBpeVh0WmFKeUY5YW5sMVNJOWllX1FWZUJBWFZGQjA1QVdCOEgzdzMyUVZJd0Z1a2FQUXNLTHZCaVFic2RlOWlYbEZPQ1QtUjBlQ2xxaXlwS1E?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -58,6 +47,17 @@
       "publicado_em": "2026-12-25T21:47:10-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-25T21:45:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-381"
       ]
@@ -140,6 +140,17 @@
       ]
     },
     {
+      "titulo": "Carro cai em ribanceira na BR-277 em São Miguel do Iguaçu - Portal Rondon",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPekxiNENpcXplem91Szk5R1VlTG5YNWE3X05tb0JuNDhGQTdWSHJTTlVOd1VFQ2JlMzNpVU5wMUt1aG5vVktITEdTbGZfb0RTa2MwcGlwRXo0UVNMWEFGRTgwaV8wbFY3bnA1amR1dUFzV2lRSmRKVkJEN0ZKTkFXNGtR?oc=5",
+      "fonte": "Portal Rondon",
+      "publicado_em": "2026-12-25T19:52:08-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Mulher fica ferida após carro capotar na BR-369 em Bom Sucesso - TNOnline",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGZuQ0lNa2kwOXVvaWhZZXdvT1VEd1VXWWJaamYyMm1oMFZHeHlzbmZFeWpaRlNqUHV3aXRjUU4xcF9IVk44Wk9mZkRuYkFjRHZNR3NMaXVoLVk0ZFZ6SlJiRUd1Ym91NUZBanczNHVteFFMZ3BmUk9NTlVSSkpFV2w3NFQwTzhqVTNZWDlxZm8wRXd2dExRWkxrWmh2c1pDTlVPa2pQaVp0M0p2djlka3d5ZGItbi1mZFBaNtIBxwFBVV95cUxPOVpzeUZjNS1TTm5iUnF1Rk1EeXRGdGNnS1BDSnRmLUJqaXY0djFZNWs0NTNkQk9CeEZRUDZzUzhBZUoyUHMxaTdsc2hheTM4VU9xLTF2N3JTUGk4YkFwX0lXellzM1A3bmhLQ0ItcnNUZjNSbXd2UW94WGVnQ0xsb292NlJKczFGVG9udVN2R2JwR29yanpmQkZQdVNUN2xvamhaS1ZCd1d2Rm80dXVHdXlleWxvc0E0VGw0eDZqeWEzRDBEdDQ0?oc=5",
       "fonte": "TNOnline",
@@ -181,6 +192,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-290"
+      ]
+    },
+    {
+      "titulo": "VÍDEO: Criança de 2 anos fica presa dentro de carro sob sol escaldante na BR-376 - SCC10",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZFAtM203dldMWmlfb1lpaHpsRUR2Nnp2SmNMdlRUT1BOQmlTOERYV2J6MmRzaW5abE9jMER1RFR6RGpNR1p2VDk1MWNIWi1xVWFSRlhCbmsxdDdXWXN6Y3RLOExUd0RNY20tbzlQZGtDRkliZmVVeWRtRkZlTDE1VHpPRVg2amlGMW9fQzVLaG9Ock9MWVhMYURUaVBoN3N6bi1WdG5zeVJJSlh0MHctc3o0cmFfdw?oc=5",
+      "fonte": "SCC10",
+      "publicado_em": "2026-12-25T17:51:38-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -402,17 +424,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre após bater de frente com carro na BR-476, na RMC - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTnBoS1d0Y01JbEJjeHVSZWRfLTdtdzNiLVpjdHJoMURrRVEtMGNJTzI0T2ZEdFdwM3M3bUtTc2hjQXVaOVdqSVBoNm5aSEV1OE41TVRGZmMza19kSXBqTGJFNllDWHBvMEFRNU8wc3lFc1g4MFZaV0g1YzFDeHdITTBIcHZTMG5EQ0VwY3VmNFhOTHpiLXc?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-25T07:56:33-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-476"
       ]
     }
   ]
