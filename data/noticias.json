@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-26T18:37:51.521377-03:00",
+  "atualizado_em": "2026-12-26T18:51:11.075457-03:00",
   "estatisticas": {
     "critico": 29,
     "alto": 12,
-    "medio": 1,
+    "medio": 2,
     "baixo": 13
   },
   "itens": [
+    {
+      "titulo": "BR-277 registra lentidão e motoristas enfrentam filas para chegar às praias do Paraná - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOazRqVzFpeVg1SEhYcWc2bHc4NkhQZVZkTWpkVUpuR25WUjdtLUdsZ1dJclFFUVlxUVZTT3FqcTNZVEF4M3JIWktnSG91ZkN4bGxaWjl3VEstYmI4a2wxTHFOck53SDhXZjRlRGRNZ3MzcHc4M0xKUWYxSmtFaDVGd3hGaG5vZU9RN1haYdIBkgFBVV95cUxNd0c3dFpSVzVPWDZfRVJxdTdBa0d2V0pneDBZaG5hMDV2MUxBam1iLWtoS2xuLXZoTm5xTWhmZ1p0cmpZRGtDUmdJMGVySGZaSzlYR0NBdGgxMFNJTFVERUhNWTFpZ1J2Qjh4SEw0bzhtV201VVZvMW1wcTVmUDJlLWo1Rk91WWxmeFhnTXk5b2h5QQ?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado_em": "2026-12-26T18:42:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Caminhão carregado de laranjas tomba na Fernão Dias, próximo a Santo Antônio do Amparo - Lavras24Horas",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV3ZzM3ltb3p5WjRnQlFKajRxRkU0RENEUU1mU3F1RkN4azRwb1R0RGhWanl1RVB6LWw3N3F3UTJkVVJtV2VQaF92QUpOYmpOU1dtZ0V2a1ZKdFUwN1BUVnZRZEhtdm5DSlVrdVAyODBMSkthZzNtY1ZJVy1zY1QtQkF4WEJMOXd3MUxFVFB0VlZicHN1TTh1SWZqWm1rdUlvWU92MHVwVFl6cS1SNEJoZ09rSy1Uc01sZTlvRUdNMDN6dw?oc=5",
@@ -448,6 +459,17 @@
       ]
     },
     {
+      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-26T02:36:28-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Motorista de 46 anos morre após carro rodar na pista e bater em palmeira na BR-381, em Ipatinga - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLW1tWGg2RDQyZnFnVHFPak5YOHhfT3Q0UHBIWmdXQ2l1RE5oWHdwdHFSUmU1UXVjc2paamxoclJSbHdXaTJNMnczNzBkY1BsYjZvZ004cVlPWldpOXg0SXpNYV8xeWtRc2ZsRldkX1FTWW51XzBpeVh0WmFKeUY5YW5sMVNJOWllX1FWZUJBWFZGQjA1QVdCOEgzdzMyUVZJd0Z1a2FQUXNLTHZCaVFic2RlOWlYbEZPQ1QtUjBlQ2xxaXlwS1E?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -465,17 +487,6 @@
       "publicado_em": "2026-12-25T21:47:10-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-25T21:45:41-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-381"
       ]
