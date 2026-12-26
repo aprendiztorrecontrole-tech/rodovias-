@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-26T12:16:49.277462-03:00",
+  "atualizado_em": "2026-12-26T12:27:41.901892-03:00",
   "estatisticas": {
     "critico": 18,
-    "alto": 9,
+    "alto": 10,
     "medio": 0,
     "baixo": 11
   },
@@ -60,6 +60,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Queda de árvore provoca bloqueio parcial da BR-153 em Bagé - Portal Alegrete Tudo",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZEczdnpudVVPY2phNHZmRmV4Y2hRYmVienlEakNFVjhVVEc3YTZSREkycVYzR1ZjemtaMjVnMnRTVmYtRFZNM0x6M0ZSWE5sN3laTlV2TUtReXkyNV9UTEJWYWxLV0oxdmlib0tqSS1DQzJkcTI1TWNXTVpCajE5by1TWTMwR1lsZkMxM1VPSGlqakF4WVE?oc=5",
+      "fonte": "Portal Alegrete Tudo",
+      "publicado_em": "2026-12-26T09:58:38-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -124,6 +135,17 @@
       "publicado_em": "2026-12-26T09:02:00-03:00",
       "resumo": "",
       "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Pai e filho de 10 anos morrem em colisão com três carros na BR-277 no Paraná - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUFVyTlc1eFAtbUdJRF92UVhleTVseHFiZXoycUdyRFY1VGtUTWhnaVBmMkEzM084aktMV1czUk1SMy1fWGZkTUVrWmRZOXNVeFczaGxkOHpDQmlkWUtWS1V0NlRRYWxBczNpRVlHcHVSQWVkY3RvZ3dzLTJSSkVRODRGdWxuOWRGWTMwakl4NGcyRWU2Zm9najM5Z19aQ0hsaFpDOUFtaHFMNUlZeTdFbEJGa3RDcnJSdTFlSmVLS3ZQUkVqUV8w0gHSAUFVX3lxTE1YUF9jVUZfSmk5XzRQUDEtRmcxd0Y1ZzdmTDNueE05QmVEOFNSRkQ1THRoTzlDbnVEN0lnT0JIajh2aVp0SnJWdVkwWGdBc1p1Sk1LX1BFSTFGZVdXdV9CWUUwenFHdTlKekREUGFOVFhHbk9JLThKSlM5NXk1X2QtUDhEUzJESGhLV1dHQjE3b3FPdXVhSEZ5S1VKOEdqS2ZGeU9oR192RWdVOHdNMFQxLVN4c05xRXJRNTVuMUdhcG03VHJhTElOb0VoNWh3a01DZw?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-26T09:00:22-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-277"
       ]
@@ -413,17 +435,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Menino Theo morre após acidente entre carro e carreta na BR-116, em Lafaiete Coutinho - Mídia Bahia",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94dVNIRlhjYmlGZ3BUMzdPWG9Od05FM25PRnluMXZ6SC01bE1IX0JhdG8yV05CLWJIdjNLdXl6Nk9fMFN0MTd4ajJIWlJPRW1qWDdMSUdleTVwTEZjU2JCOGV1NE10ZHF3Sk0yOWJnTVB2Q2tIOVZV?oc=5",
-      "fonte": "Mídia Bahia",
-      "publicado_em": "2026-12-25T12:20:56-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
