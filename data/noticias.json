@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-26T13:15:04.147574-03:00",
+  "atualizado_em": "2026-12-26T13:27:53.605456-03:00",
   "estatisticas": {
     "critico": 22,
-    "alto": 11,
-    "medio": 0,
-    "baixo": 13
+    "alto": 12,
+    "medio": 1,
+    "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Motociclista morre após colisão contra defensa metálica na BR-116, em Caxias do Sul - Rádio Solaris",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUjRXTWVkU1NFdGNaSUtnaXktZ293MWNKNlFFTWU5MTBGeUlzUFhLVHo4YXRlbXFWUlJpOWlESFdYTUdJNkVieGRDcDJKalhJbXF2Q3MtOGZEc083NFhKMHZCZUsydTkwTGkzSmlMbWNKbVUyV2k2SmxiVWVvelJ6ZElNdDhRSXAxcnlsTlRDVjZJY3M0Z29VbXRRWHA4Z0g3LVlXdi1hdkREa0poMGhsWA?oc=5",
+      "fonte": "Rádio Solaris",
+      "publicado_em": "2026-12-26T13:14:12-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "BR-277 tem fluxo intenso em direção às praias do Paraná neste sábado (26); expectativa é que 29 mil veículos desçam a serra – CBN Curitiba – A Rádio Que Toca Notícia - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU0x0eExTVEFOcXNzYVU2RFhFN0ZRMXRJQXVlMmJQaDl0OGtmdVIwMEgzeFhvYnF0b0FjN3pmQ1E4SjUtTjllMGctR2MwajMyWEFKRVhXeGluUWlJU28wVXYwQUZRSS1xX011X0lrbjhnXzdvUGNyVlEwOU9mbEtUSFNNU1RNZXBXWlE2N0l2aDJBaWFJdGZ4WHItNVV0Mk1lOGcxMEZDbFY1cG5FRGl1T3JLSnF1SEZST0VlRnNldkg2aHhwVEhYUVdRYTRzc1Nuem93U0kxTEUzQWUtaGNvcE5XZnRLU0Raakt1M2ln?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-26T13:12:14-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Motociclista morre em acidente na BR-116, em Caxias do Sul - Leouve",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlF1VTFfTWxjQXVJNjFjVEJ1dmw4al9NNjBHNUtTeUkwY0tOYURsR3BnUTE1a1doRHpBZ3ZkOE9WZGs2OVBlN3RzcV9UQWtTTGlIS3g3STh5WXRCM2NsUmR5RHNIdGt5OGlGbUdDUVBRUFFuT1dGaDN5dDlLR19rVkdOdGw2Y2hkUUFqVDhNZFlQNkdIT0NQWTBKVlo5X3NSQkRPRw?oc=5",
@@ -272,12 +294,12 @@
       ]
     },
     {
-      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-26T02:36:28-03:00",
+      "titulo": "Três pessoas ficam feridas em acidente na tarde de Natal, na BR 381 - Babados e Badalos",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbUNscmxYS2lfUm5YZkltTTNwcjcyTmdOUlpleGVWOGJmZHNXQmZBM1hlT3RxY1N0c251VV82SWhaT3hSVVlURUpmM1RvRDNDNnBwWHhIUmNUMWhoRUtObU5MYjdHVDZoeHVIdGVtR25MbkpjS001TFlzcVMxQmVOYmhOOFdlQ1cxVlFJTmJJeUtGc2M5NUxGOFJQVUpqMVFZd0ZaUkZ6X2RJTjRDN2tKTjZnV0JaU3c?oc=5",
+      "fonte": "Babados e Badalos",
+      "publicado_em": "2026-12-26T06:59:07-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
       "eixos": [
         "BR-381"
       ]
@@ -501,17 +523,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "BR-153/SP deve receber 160 mil veículos no feriado de Natal - Mobilidade Sampa",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2ZkaTBZTUozUGxqalVFcVZPZHMyWVRRS1U0dVJtMXQ2aHA5bmhwcjdVLXBPampsZFVxR2tEdzBkWmttdFdkVWh5V3o1SklyaVJlc1BOQXdJWjNuMF9FY2pjN0c2cUhBalNVMmR4TkJHSHhScnVwLUNIOHpYRnFyY0oyQXFQbnM?oc=5",
-      "fonte": "Mobilidade Sampa",
-      "publicado_em": "2026-12-25T13:20:27-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
