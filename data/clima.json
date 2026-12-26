@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T08:17:42.545105-03:00",
+  "atualizado_em": "2026-12-26T08:19:31.461786-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -215,24 +215,6 @@
       "prob_chuva": 47,
       "chuva_prevista_mm": 0.9,
       "vento_max": 17.3,
-      "alerta": null
-    },
-    {
-      "cidade": "São José dos Campos",
-      "uf": "SP",
-      "temp": 26.0,
-      "sensacao": 30.9,
-      "umidade": 79,
-      "chuva_mm": 0.0,
-      "vento_kmh": 1.1,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 35.7,
-      "min": 21.9,
-      "prob_chuva": 6,
-      "chuva_prevista_mm": 0.0,
-      "vento_max": 13.8,
       "alerta": null
     },
     {
