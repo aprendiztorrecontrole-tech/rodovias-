@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-26T16:08:30.806311-03:00",
+  "atualizado_em": "2026-12-26T16:17:06.038975-03:00",
   "estatisticas": {
-    "critico": 26,
+    "critico": 27,
     "alto": 11,
     "medio": 1,
     "baixo": 12
@@ -124,6 +124,17 @@
       "publicado_em": "2026-12-26T13:12:14-03:00",
       "resumo": "",
       "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277 em Matelândia, na véspera de Natal - A Gazeta Web",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX1R4R2tXb092VDlZOWN6c3RaaGJtanVvMWswWjhib0ZSdW5YTEpyYlQwZHlFMnpudmd1djdYSy1XSFdZS1M4ZGVzYU9qQlFLbFJ1NGczS1d1YklibnRJcklDSUFzdDNfbV9PamhGZzF2dGZVR1laa1J4Zms2M2dXTGpHemsxMFVtaHB4bE1PY1E2SFNsRVJhQWVPQmxrZGlHdl9mSXM4VDdYb09Ka3M1UHl1Q28xMnZPcFMxUVI2aw?oc=5",
+      "fonte": "A Gazeta Web",
+      "publicado_em": "2026-12-26T12:48:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
         "BR-277"
       ]
@@ -350,7 +361,7 @@
     },
     {
       "titulo": "Motociclista de 20 anos morre após ser atingido por carro na PR-151 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0JuZ1ZYU0tRanJxYk1WakQ0Q2NfNjdXSUlJdl92UXdwekt5WmIwczJRRzlSRlNrSlNId2VIY3I2T2JvSC1DZ2FQbVpwLXpYS2VCNy1qaExRSkc2M2p3S3VBbHJkaUpRam1ZNldIZGhhQmo5ZWg0aVdvd0RCdU9RdGZuMjFvNDAxQTJ3QXN2ME1kZ203c0oyTWV3TFNCeEx2YlU0cg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xY19ubHpJcUEwUWVZVnc3MHYzUUhrYlNaZHJXcVpvdzgtY01LUHBvbjlYVXdvamtJay03ZWRoN3dpWlBkWGR4V2w3cw?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-26T08:11:08-03:00",
       "resumo": "",
@@ -393,6 +404,17 @@
       ]
     },
     {
+      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-26T02:36:28-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Motorista de 46 anos morre após carro rodar na pista e bater em palmeira na BR-381, em Ipatinga - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLW1tWGg2RDQyZnFnVHFPak5YOHhfT3Q0UHBIWmdXQ2l1RE5oWHdwdHFSUmU1UXVjc2paamxoclJSbHdXaTJNMnczNzBkY1BsYjZvZ004cVlPWldpOXg0SXpNYV8xeWtRc2ZsRldkX1FTWW51XzBpeVh0WmFKeUY5YW5sMVNJOWllX1FWZUJBWFZGQjA1QVdCOEgzdzMyUVZJd0Z1a2FQUXNLTHZCaVFic2RlOWlYbEZPQ1QtUjBlQ2xxaXlwS1E?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -410,17 +432,6 @@
       "publicado_em": "2026-12-25T21:47:10-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Adolescente morre em acidente com caminhão na Fernão Dias, em Cambuí - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0UyakgxcE1VUzY1eWtKc2dwTVJCdUtNNFhweWVWczFiUFhReXNBcHJUVEZDdG04TEEyWnotYWVaS0tuVzJhamdOczNLYl9Da3FFTFptUFQ1Y1p6dHdaR0pYUTE4MHFham5zc3IxQTF0U0NWanNjbkV1WlhUSm5iZ0dFQkFVd1RQbkhPRXlnelZNMHNsaFpWYV9FejgxaGlZQkNZ0gGoAUFVX3lxTE9zZ2JIR25WeEtwMnJmWUdSeXJ5NmdPR0F5X0NPOWx6SmpVVVRncUVvTE9raGRfTnBIc2k2VFBTVkZSVmxKamdYZXRoaFJERHpJMEZXcUlBNW93RXduVy1NMHoySi1sY0Jna0h6bHVTUmJZNGtjRlZkOGppX2VENlFGZTJtX1Vad0R5ZUhsMk5VeTdXYUI3U0x1TnJSR1p1d0h6M1ZRT1ZjSQ?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-25T21:45:41-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-381"
       ]
