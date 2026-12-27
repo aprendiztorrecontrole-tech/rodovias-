@@ -1,15 +1,26 @@
 {
-  "atualizado_em": "2026-12-27T12:44:53.615260-03:00",
+  "atualizado_em": "2026-12-27T13:00:23.199172-03:00",
   "estatisticas": {
     "critico": 25,
-    "alto": 9,
+    "alto": 8,
     "medio": 3,
     "baixo": 5
   },
   "itens": [
     {
+      "titulo": "Acidente com dois óbitos na BR 153 na manhã deste domingo - Portal Sublinhado",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV25GRFRVb1VvM2ktV2xhR3lNNkFGUk5hQVZFcWl5eDg2aURNS2JtNmNYLWFlMkVNZ3NMUU10aWlrRE9mZmZEMXRMd2VxX0QtcGQwRjJ0SkpUdk1rajBKUVR1bkN4dUZOSmlSdDZEYmlVcEJNSTVCY3RZbW9ERi1GWDFYbnMtbGxiSGNnX0wtc0QwMnd6?oc=5",
+      "fonte": "Portal Sublinhado",
+      "publicado_em": "2026-12-27T12:24:02-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Colisão frontal entre dois veículos deixa dois mortos e criança de 12 anos ferida na BR-153, em Água Doce - Rádio Capinzal",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdTBjY0hqQjQwRjB2OHFqQ3NkYmFJeHp3VG5kY1Zyb0VZdzNMX0VScHUxVmJrTGVCX0VGZ3pLNjYtTjhBNnY0bXhpS2YtWkh2a0t4anZHT0JiT3Y1UDVINy02cklhV2syOHc4XzN2R3FaMlR0OEhaODZJbGhhSS1ua201VGtMMFBOUDhQOEJyRWlhRzRibHVQdU5NbzlwQWlFRFZ0MUx6SE1BUXBnZWY0cEFoZUFuM3hhOExVd3NKanZiYV9xOTZxeDNaaGZPVWJrODN6YU5XaEphdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRmJxa3NkenpVZjZUR21tTVJtWTVRU2NSNW1wa1d1X0wwTGh5MzByZjRsNVVRZm5wdUVqM2ZsYWpka1ZqSnd4Y2otYlFKWEJQTkFJMHJ6amVUeVQzcU8wRWpZT3Q3NmxiYjVXdjkzdmI3NFFXRl9uOHVKR2d2Uy0yckJMQ0tGeXkwZUNDcVRfWG02aGxnQWNMSGpmcC0xUGc4V0RHS2NJRnEwTE9HQ1E3TGlIWEt4NWRYY3A3UHhrLWt6dkVIY1FpOERhT0tKXzRNdmpTNA?oc=5",
       "fonte": "Rádio Capinzal",
       "publicado_em": "2026-12-27T12:10:00-03:00",
       "resumo": "",
@@ -27,17 +38,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Casal morre e adolescente fica gravemente ferida em colisão frontal na BR-153 - Caco Da Rosa",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc2RYUnN1NzdCRHZZMk1RY1hmTThoU1Vma2JpZTlIRk5hcXoxQmI3ODlkRElUZS15aWVXalhFazBUX29qdEtyZURNVzZyTDVQMG9XUWxPQlhJcU5JTktpN21Nd0J1V2dGVDJSQkQ4d29ZWjdXQ0czSnNEc01CRVF6aVR1VjlQWVpUeEVjMlhVVElYcGVoVGM1a0RCeGN5eGg4M05MYUhQREZkb2NTZUlySmUwTjI?oc=5",
-      "fonte": "Caco Da Rosa",
-      "publicado_em": "2026-12-27T12:00:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -294,6 +294,17 @@
       ]
     },
     {
+      "titulo": "Jovem de 20 anos morre após passar mais de duas semanas internada por acidente na BR-153 - Surgiu",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQnBTcWJ5eDMtLVcwX21SS1Vqc1lQSFlaR2lCdWhLMUZYSWx6cUFybTNmZjYxUkRZOGtFZHFwSDhPYTdWVG9Va3Q5UE5KSXdHVjhHY3B3V3d4UngxXzF0MTdaeFoyQUs2bVVoVjZoVmhlNHNEbWdOM0RFWUU0RDlTV3ZDVWlLYy1raXdDX0lTQWxGcTY2aEdzVTBEMnhveUpjcEhmYlFkbmVEZXhzNHBoaUtIcmhEODVVWFVxLXB4RQ?oc=5",
+      "fonte": "Surgiu",
+      "publicado_em": "2026-12-26T17:52:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Óleo na pista provoca dois acidentes na BR-153, em General Carneiro - Portal da Cidade - União da Vitória / PR",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeXlpYVFSRk1hTllrZFlWRXVJMEZfNVpRdG5va0tHRVRyeTY5MWhBd0hRSk1UT0gyWDlpSTQ4aXQ1TWZJdnFDc3VieTJmYmZmUFRwVTJteUN0XzFHZHRjdmpCTVBBNUdka01aTEp4TUxuOUtneFZhbDk4UHo5YkVSYjRUZ2FhOGg3MU4xX1pxd1hNbUhUQ2p5UEpQX1pNYWdUOTRFT3BHWmFZLUVUVnQ1MXBKVzNsWklUWUt0bjFPNF9kVU0tdWhXZ19veFAyZnlJVXhobGtZYWgzcFVLSFZR?oc=5",
       "fonte": "Portal da Cidade - União da Vitória / PR",
@@ -357,17 +368,6 @@
       "severidade": "alto",
       "eixos": [
         "PR-423"
-      ]
-    },
-    {
-      "titulo": "BR-116 e ERS-122 terão interdições e bloqueios temporários no período de Ano-Novo na Serra Gaúcha - Rádio Caxias",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcmFKQTNfVFFhcVJyY3JxNmhJYlpfTTFaR2tyQ0ljRFdVMzJEVWtjWFhzVkZhMlByZXRHS2Z4OTNrU3FlLV9neFY4eEZiNk9ZVWtaeTRpRWF6QWFxZnFLQUNwRmRwZHlxcS1xbjdUZGFwVmdsZGpzSXFrQ1lJcWFZb1ZvWlpqNHZlQTJ6Ym9pNFF1anRCYUtHUzVKc3FsRXJRTEltVXpIMVVCMkNqZEJzaUhfR1RFWDRkRjdXRHlKRHZBT0xUWkVVTlBn?oc=5",
-      "fonte": "Rádio Caxias",
-      "publicado_em": "2026-12-26T15:32:39-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -456,17 +456,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277 em Matelândia, na véspera de Natal - A Gazeta Web",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX1R4R2tXb092VDlZOWN6c3RaaGJtanVvMWswWjhib0ZSdW5YTEpyYlQwZHlFMnpudmd1djdYSy1XSFdZS1M4ZGVzYU9qQlFLbFJ1NGczS1d1YklibnRJcklDSUFzdDNfbV9PamhGZzF2dGZVR1laa1J4Zms2M2dXTGpHemsxMFVtaHB4bE1PY1E2SFNsRVJhQWVPQmxrZGlHdl9mSXM4VDdYb09Ka3M1UHl1Q28xMnZPcFMxUVI2aw?oc=5",
-      "fonte": "A Gazeta Web",
-      "publicado_em": "2026-12-26T12:48:07-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
