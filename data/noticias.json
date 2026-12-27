@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-27T01:09:34.833023-03:00",
+  "atualizado_em": "2026-12-27T01:19:32.834297-03:00",
   "estatisticas": {
-    "critico": 25,
+    "critico": 24,
     "alto": 10,
     "medio": 2,
-    "baixo": 11
+    "baixo": 12
   },
   "itens": [
     {
@@ -236,17 +236,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277 em Matelândia, na véspera de Natal - A Gazeta Web",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX1R4R2tXb092VDlZOWN6c3RaaGJtanVvMWswWjhib0ZSdW5YTEpyYlQwZHlFMnpudmd1djdYSy1XSFdZS1M4ZGVzYU9qQlFLbFJ1NGczS1d1YklibnRJcklDSUFzdDNfbV9PamhGZzF2dGZVR1laa1J4Zms2M2dXTGpHemsxMFVtaHB4bE1PY1E2SFNsRVJhQWVPQmxrZGlHdl9mSXM4VDdYb09Ka3M1UHl1Q28xMnZPcFMxUVI2aw?oc=5",
-      "fonte": "A Gazeta Web",
-      "publicado_em": "2026-12-26T12:48:07-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -520,6 +509,17 @@
       "publicado_em": "2026-12-26T06:59:07-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carreta pega fogo na Fernão Dias em Itaguara - Folha do Povo Itatiaiuçu",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTVEeUh1SzFGWmNQa2w1R3JINFU0dHF1QzByOWVuX3Z4Vmp4c0NNQVU2aWM3SHI2WXdWOFg0WFhSbl8wZUpPVzV6RldBZ3JRZ2dzbWVaaWJNMzZ6aDJNMkJ0OHF0Q0lJSGpSTWo0ZTFRMVhJRmw3WTVPZXI4WVdXUXhfV09zNFE?oc=5",
+      "fonte": "Folha do Povo Itatiaiuçu",
+      "publicado_em": "2026-12-26T06:45:49-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-381"
       ]
