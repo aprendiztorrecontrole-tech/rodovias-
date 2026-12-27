@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-27T10:03:05.218273-03:00",
+  "atualizado_em": "2026-12-27T10:15:30.998271-03:00",
   "estatisticas": {
-    "critico": 27,
+    "critico": 25,
     "alto": 8,
     "medio": 3,
     "baixo": 5
   },
   "itens": [
+    {
+      "titulo": "Pedestre morre após ser atropelado por caminhão na BR-376, em Curitiba - CGN",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXNhb0tjdkZHZ2RiWTJpa1R2OXJPZ1lsMmoxbjY3ZDFUdWdxRGtGQVQ1eXRtc3pGaU5wczJqcG9FMXVKTFVsMko1UmtweWdteUJLQ1IxZ0lxYlIydFRDX3ZrZU53TDdrUXdIczlpNk5ILVZwaDQtWDRJbnFVaFN6VlVzdDZGV2ZoR0pUTE4xWkZRcDlydm1aclZKZ0pOQnJ2dG5XNlpPQQ?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-27T10:07:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Colisão transversal deixa quatro pessoas feridas e uma morta na BR-277, em Irati - nossagente.info",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcXV2dnJOTkJDaVozS3dGNDAyQUlQMDQ3aXg2b1d2YUtYdXMwZUE0MGNwaWt3UFBxVDdBUmJ6NlpOMGY1ZEJBU1Q1X2FWUEVONHFlVjU2bWFNQWh2Mnh4ZWdrQTgtOXBUQWpJM2FSNko4aHJ5aWQwNHdSVWlCaUlNeGlqLUxOZ1RlVTNVTEl5VGlfOFVIajFmcHhpTXRwdDdXMmFjQm01WHJiV0cyX2c?oc=5",
@@ -294,17 +305,6 @@
       ]
     },
     {
-      "titulo": "Colisão frontal entre dois carros causa bloqueio parcial da BR-116 em Caxias do Sul - Leouve",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDR0NFB3VDIxaUlteTd6YVpSZTZuVS1WLWtRN1RaYldYQlZQVGVjRDBncWN3ZEJMbGZmOExqd2Z4dWdaY2pCMGZ0SkFScld3VUtYX3RRWG9FWXZwZFpVbEczV3d2Ql9lajkxWjZWVVVRVlAyOVZMWUJpNkttZGkxdFBKS3RDNkF5U1BHaDBodWFaT0ZIaEtQcFhMUU5MUm4yOUNrT0NqNGd1c0VjeGd2OXR0VGxZT1czOFNQVlpqSl9zNUJwTjVF?oc=5",
-      "fonte": "Leouve",
-      "publicado_em": "2026-12-26T14:07:24-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente no trevo de Guairaçá envolve dois veículos na BR-376 - Portal da Cidade - Paranavaí / PR",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYllobTl1Tk16eG50a1E4WXBEeVJlMGxvdkhGVWdZbVZzcHN0akxaX2M2eEtfQ0xCa0dvYXRMdTNZaG4tN016LTAxNGIxWmhXM1FyUFFXUk10TDZqS0Z5VFdQU2YyWW43N3kyRHhoMmY4dkVYZUtZeEFUbkxTT0pzZDc4TjQ1YUdqeGVCSFNOaVJ4SC1aX2tqRmpxQ0syRDJQaGVFTS1aZmRDcFZzSmZrUjlmT0NoYWYyZUhObkt3?oc=5",
       "fonte": "Portal da Cidade - Paranavaí / PR",
@@ -452,28 +452,6 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdnNwWHo4Sm41VUYwOVd4N3Q2aHUzeDRSVy1HX1FBV2JSMXpSWW9HVElfWHBZSkk1UXk3bkZGRHY0bHZsT2t0VzVFY0dGUzczZjlzZVpyVG1BRFZuRzJVVmhHRmxUZ0VGMnlaV2dMUE4zN2FmQUQ4VjFha3libzVzNktoQ0JvZVJobUFvajNBWlZaUFU0aVhjeEFEUmloREZZTExwRldvUkVWNFY2ek5kTVRHUFRHdw?oc=5",
       "fonte": "P1 News",
       "publicado_em": "2026-12-26T10:18:19-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Motociclista de 20 anos morre em acidente na PR-151 - Mídia Sudoeste",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYmZQQmxfVWxNQm9jX214WlpCRUJXY1JsRFY4TnJxb0FGSGdkbktIZGJqY2dSV2xmT0xpWHRNSHJVaTJuXy1HdlhwcUlib3BrRzE5Zmx2SzRoYU5sd3FJSE4zTWhXNENaVWVSeWxsSFVfTXNYeHBINFFoRGRrMEFiWlllYUI5QTNtV2xBM3lmdkg0SXJC?oc=5",
-      "fonte": "Mídia Sudoeste",
-      "publicado_em": "2026-12-26T10:10:27-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Jovem de 20 anos morre após carro atingir traseira de moto na PR-151 - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1ZNS0xUZThHOVhmQ2lNUVRfclhkNnBEc1hRU25qaGtieUJPTTE1Y1FpNXRCamlnNkdvWkdqMHpJQldkZ19XdVNRcGZHYzc0VHZyQlUyQ0xTT0VqdmV2T0tZdGF3YUxUQTROcktUR2VEc1pMbHFBUlFtaWtRZUlrY1ZVWFFjZmxJMFZhcjN4QzJiQWNzbm9QeEpqcFpzTVJ3VGktNy1wTDJBYzVU0gG0AUFVX3lxTE82a0tZbnpQaDZuTnZWb2hyXzF2dnNyRUhlakEyUlVlNVNkLWM3NjdCR3ZQTVdMa1JzZi04QWEybGljU0lEWkRrd1dVNkNvLTlOOXFma2g2Z3lLcnNxVTBnRGNaSHQwN1RSc1dCYmVxZlg1TUlZaVZEWTV6Z1U4SVpQRW90VFRrMk1BSk90UkJ1Z0JoZGFJLTdPSXNlTlRTSV9zUE56QWhNNjVyR2g4MWthRGVfZg?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-26T10:05:09-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
