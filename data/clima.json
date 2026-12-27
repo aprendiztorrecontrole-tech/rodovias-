@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-27T14:34:16.056476-03:00",
+  "atualizado_em": "2026-12-27T14:35:51.082038-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -272,6 +272,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Conchal",
+      "uf": "SP",
+      "temp": 27.1,
+      "sensacao": 31.4,
+      "umidade": 79,
+      "chuva_mm": 0.2,
+      "vento_kmh": 8.7,
+      "codigo": 53,
+      "condicao": "Chuvisco",
+      "icone": "🌦️",
+      "max": 34.3,
+      "min": 22.5,
+      "prob_chuva": 76,
+      "chuva_prevista_mm": 2.2,
+      "vento_max": 20.5,
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
       "cidade": "Cubatão",
       "uf": "SP",
       "temp": 29.0,
@@ -287,24 +305,6 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 9.5,
       "vento_max": 11.5,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Jacareí",
-      "uf": "SP",
-      "temp": 26.2,
-      "sensacao": 31.9,
-      "umidade": 86,
-      "chuva_mm": 0.23,
-      "vento_kmh": 5.0,
-      "codigo": 53,
-      "condicao": "Chuvisco",
-      "icone": "🌦️",
-      "max": 31.2,
-      "min": 22.1,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 4.7,
-      "vento_max": 14.7,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
