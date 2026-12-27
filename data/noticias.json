@@ -1,12 +1,56 @@
 {
-  "atualizado_em": "2026-12-27T14:40:29.597211-03:00",
+  "atualizado_em": "2026-12-27T14:53:07.974384-03:00",
   "estatisticas": {
-    "critico": 26,
-    "alto": 13,
+    "critico": 28,
+    "alto": 14,
     "medio": 3,
     "baixo": 8
   },
   "itens": [
+    {
+      "titulo": "Acidente com capotamento e batida traseira deixa quatro pessoas feridas na Fernão Dias, em MG - G1",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSnZwY2lNZmtTWnd4RHBhbGVMNWtWaHBhcDBTc0dxZ3ZTY3U1N0VQbC1IWHZoelhCaG5KTm9yNENwR0lUMmJER3NiWlR4NHdOWHk0QldIcnNwemh3ZVUzVUo1alFOMC1CY09pbUF0V1dMVEUxN0JFbnFTZXprNjZyRndiYjJaanUzSGh0U2dGNGFSWUtZcmFhddIBpwFBVV95cUxQZkljeVplZ2RRNkExZ0lFV1p3b1o4c25teVlicG02VHpRNVVZSVNZaE9aYTVTbmFFT2JuWWdNdllRUklBQnBUd2Fqal9rTS1EOW9wdFo2a21VUjlmbWg5WDVKQmVrVFJaOElzTFhVYjEwTE9IZVVWbHNKM3JYdjFEQi1EZ1ZaVEZUc0NqbFM1NkVzMjFtUm5rZmFDXzNyVlIxUEpnMzRQbw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-27T14:46:56-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Batida frontal seguida de incêndio bloqueia a PR-151 entre Piraí do Sul e Jaguariaíva - P1 News",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjJPYW1sV0hBWS1rRmg3Z1FMdVBMYmRpTFdxS25zWXl4UzdLbGR3VU5uREI5eUtQQ05Lekk5Xzk5RG9jVGVIZXlja0FPZzFoSERDMFlwZThXdnlGb0RLYTN6MEhSaEhyUkxCMmU4cV9oR2ltM3lQZmdjVGFWa1dhTXlFU2plRkxDR1pVZHQ0Wms0TTBrZ0czRWkxWk5GMTAzS2JUUDJ1YWNLRGNLcEN4QjFPdnlGTDh5?oc=5",
+      "fonte": "P1 News",
+      "publicado_em": "2026-12-27T14:39:24-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Veículos pegam fogo após acidente na PR-151 entre Jaguariaíva e Piraí do Sul - BNT - Boca no Trombone",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbVFsd1V1MUphQ1l4ZDh0ZW5XTy1mS1NOUTlkeG8tUW1BS2Z4cllhZC1CWjVpdFl0N2hBb0h4alVtQlpLWlloTUNFNEZIUkFPSE95RWs5YW50UjB4ZS1NVXRENjRJZXo5NzYzeDdjai1RTER2dWdpOENTQzhfZHh2dlBZVDd3aElfdUw2T3hzUUhnYzJNc3RydXU0Z0hsbFdZdDQydQ?oc=5",
+      "fonte": "BNT - Boca no Trombone",
+      "publicado_em": "2026-12-27T14:37:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Grave acidente na BR-376 deixa dois motociclistas mortos no estado do Paraná - Diário Goianiense",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG1BeEhaa29iVV9qODVnMy16TmFObG9WS05iN1NoQktScEVXUXBjdlI3MUtPUDZtSjR6ekREcXp3d1dvQVh4ZTZUMTI4R0RpcDUtQ0NfZWRtX3B1Q2NJa0FyZ2lMVGt1UjctWmdVY1pjNTluU0xzWUxIc3ZoeC1IN21EckJMYVAzS1d0djY2VEh2Y19mUHQ4bzZ1bzlTUWs1RHp0a09tMFFQT0FWWUQ4eWtHa2JQT3AtRmVFcg?oc=5",
+      "fonte": "Diário Goianiense",
+      "publicado_em": "2026-12-27T14:33:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Veiculos pegam fogo após choque contra caminhão na PR-151 entre Castro e Pirai do Sul - Agora1",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR3JBczhLdXFmblBVMWRsU0IxTlhXVDRoSzVaZmo5UjNtYUFud2lqeHN1V3BhVExZT3E0MEZDSUF5aWp5VFZuSXRYMTF2WFlKejhnU0xVTHJ2dGRXSUFrNUpiRnh4dUJrUnVIMkZlNm9vQXVlYTRWUk5XOHZMRk9DbWxNYWxGdUVDNmg5cmtjak9YcTlRR3dnRG9mUERBZkdVTTVpOTZyWjZNNTBSWHZzQw?oc=5",
@@ -82,6 +126,17 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Duas pessoas morrem e criança de 12 anos fica gravemente ferida em colisão frontal na BR-153 - PPNews",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcjZuQ2VsWDJSYkZiRExLV0M1TlV2aFdOTmF2X2Fqd0tJZ2R6Yk5WU2liQm1ZZjBrV3ROMWVFZnJuVm5GQUVxZkFUZ0hnNUMzU00td3V3R2NmQnNjd2J6ZUxacDZydW9oZnlQZHhCNENTbnhPRGp1QUNWeDBuTWYwLWxINGxxTlVNdU14MjJGQk84YlA3akpZajJUa29iTWZoeWt3OXRUZWNZMk41LXpCZUtCODZJWmdi?oc=5",
+      "fonte": "PPNews",
+      "publicado_em": "2026-12-27T13:12:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -253,7 +308,7 @@
       "titulo": "Ciclista de 41 anos fica gravemente ferido em acidente na BR-381 em Ipatinga; motorista foge sem prestar socorro - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTVFzT05VNlhLZHZoZlFRTEZ6QkhxbXpmRVNmank1SWVrR2FWQVpUb3lOYjRaTzN0T3hwaUhaX0dMaVJhaDFIYjNHSVZrXzVHWEVVeWlKZDJZWTJXNlJtUm52V08ta29kMGN3dWV6T0I5QnpRUW5wcWo5N1VPUDRlLTA1X0trRkxlUFVLdzBnckZtdXo5Z0hKY2tjeTBPYTBZUmdrajdHdHlDcENqRlhvTUVtWXFHUWNpR25iVzJ4dW8teVVudDZfM3J3VHpkRTZaQjJQOEt5Q0V4U041?oc=5",
       "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-27T08:49:22-03:00",
+      "publicado_em": "2026-12-27T08:48:48-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -481,17 +536,6 @@
       ]
     },
     {
-      "titulo": "Motociclista morre em acidente na BR-116, em Caxias do Sul - Portal de Camaquã",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWHBZRG1vU3VDMGhEZHdyelI2VnQ4b3dZdElKdmktamM0V1ZCc0NOZ19PaHhZdWd5Z2htVnFjMG1mWEdpVFlfa3V2ZzJUR2RxcVM5VVNqNFU0Tm5FYWFYbElxTEJpenlVeXdwV2s2U2ZrY1FXQmF3SWZnanREbm9kd2o3bExta1FCNHM0b1RZTENCb1NEdzc4V3ROVHZ0ZEhjMEZWZ0NxQVFJMy1sSVhPUDVYZw?oc=5",
-      "fonte": "Portal de Camaquã",
-      "publicado_em": "2026-12-26T16:27:13-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Adolescente de 17 anos morre após carreta sair da pista e tombar na Fernão Dias, em Cambuí - Tecle Mídia",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUVJQWlh2VW1MZW84bFNjWjB5NWdxaFViUlZ1a1pvOHRlcDFqU1FtMHo0SlM0bEZwUkM5U0FIREdwdjYxMVpEMkZhNTZOdmtnY0V0RkZsQVNuMFZfaFZjLXlLWFUtYTNjeWxGX2RDZEw1dVNDbTdJdVAycDU0clFZanI5ZHNwNURlRHlFMnFJMzZnaG5PT3N1Z2NQN2dONmwyNV9SYXVaZHlRa05vS0d3dDNBT3JOQm5UVVJWUnBVeTNtQQ?oc=5",
       "fonte": "Tecle Mídia",
@@ -544,17 +588,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Passageira de moto morre depois de passar 18 dias internada após acidente na BR-153 - Daqui",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjJWOW1fNmdpRGdyRGRCOXQwVFRMTk5zbmh5VWUtUjEyTFVfbU5zcVBEUXBManA5ZHV4WjdxTDdwbVRzcnpGaGE1T1pMdm8ta2I2UVA4OXpyVFNDRFg4R2s3U01uTEo5bUxoU3RhY0daMzRaQWY2ZkxtZmNIRFNHVWVWRWcwUzdTR0ZYM1pyYTBkRDdhX05FcTBpSGxfY2V1U1NhLVk1dGxBVjBtM1FSWVVtM0ZpTEZ4bng5OWN4eGduRERnYTBZTg?oc=5",
-      "fonte": "Daqui",
-      "publicado_em": "2026-12-26T14:48:02-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
