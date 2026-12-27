@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-27T17:32:48.371433-03:00",
+  "atualizado_em": "2026-12-27T17:53:20.728438-03:00",
   "estatisticas": {
-    "critico": 32,
-    "alto": 14,
+    "critico": 33,
+    "alto": 12,
     "medio": 4,
-    "baixo": 7
+    "baixo": 6
   },
   "itens": [
     {
@@ -184,12 +184,12 @@
       ]
     },
     {
-      "titulo": "Veiculos pegam fogo após choque contra caminhão na PR-151 entre Castro e Pirai do Sul - Agora1",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR3JBczhLdXFmblBVMWRsU0IxTlhXVDRoSzVaZmo5UjNtYUFud2lqeHN1V3BhVExZT3E0MEZDSUF5aWp5VFZuSXRYMTF2WFlKejhnU0xVTHJ2dGRXSUFrNUpiRnh4dUJrUnVIMkZlNm9vQXVlYTRWUk5XOHZMRk9DbWxNYWxGdUVDNmg5cmtjak9YcTlRR3dnRG9mUERBZkdVTTVpOTZyWjZNNTBSWHZzQw?oc=5",
-      "fonte": "Agora1",
-      "publicado_em": "2026-12-27T14:28:42-03:00",
+      "titulo": "Motorista morre e três pessoas ficam feridas em acidente na PR-151 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd0VlM0J4czloOWlMdUI5d2dtMUZscWcyanhwNU1qUklIY0pYZEc4YkpJbVRydzBkTUw3WF8wN0g3b1hhSGJQT3o5ZkxBeXNSWUp2bmhHa1p1MUE1SjdMOC1sNWo5N3RMcV9uODV4YUVnTnBwRGZLU3p0TkRrbTV0bVhaZHJab0VTM2tsUnZFWVg0bnZtMC0zSl9FNUNwdW1OXzRZ?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-27T14:26:36-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "critico",
       "eixos": [
         "PR-151"
       ]
@@ -217,6 +217,17 @@
       ]
     },
     {
+      "titulo": "Grave acidente deixa dois carros em chamas e interdita a PR-151 nos Campos Gerais - MZ Notícia",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWTF6M2xIY1VxTlV4Z3E2WFhkUllQeEZGb0thOFhSZ3p6VDZ5REZtVVZMOGZkS01vY1dyQ25maTlyVllISEFYTnNaQS1tVUp5UmdyYmVlUVhJOGtvMmNkVm9BeXZUeEFqYXJmUDJHay1oLVVVR18tc1dnODM5RE1fcndIUDFKR0xvLVZQU00xblRrQmJXaGtCRmJjQTJaUlNWTk1UMWRoclJGS00?oc=5",
+      "fonte": "MZ Notícia",
+      "publicado_em": "2026-12-27T14:17:47-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Pedestre morre atropelado por caminhão na BR-376, em Curitiba - Catve",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcmFidWNuN2pEdDhUYzNRc3hqQ0FfeU1LVHFIYlJUd2FBOUdmUld0NEcydGlCVzBzWlB5aGVEbklfeW5rZEg4MWxyZVZqNTJ4VjBaYXA0S3BkQ2g1aXZrNDBGcDFnbzNjSG8xQW1Obm9Lc2J4eFJJZ3hiTEwtcmZrS1Q0SVBMa1lMcHFxRmlJT0FDd3d3bXpvR2c5OA?oc=5",
       "fonte": "Catve",
@@ -225,17 +236,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Grave acidente deixa dois carros em chamas e interdita a PR-151 nos Campos Gerais - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWTF6M2xIY1VxTlV4Z3E2WFhkUllQeEZGb0thOFhSZ3p6VDZ5REZtVVZMOGZkS01vY1dyQ25maTlyVllISEFYTnNaQS1tVUp5UmdyYmVlUVhJOGtvMmNkVm9BeXZUeEFqYXJmUDJHay1oLVVVR18tc1dnODM5RE1fcndIUDFKR0xvLVZQU00xblRrQmJXaGtCRmJjQTJaUlNWTk1UMWRoclJGS00?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-27T13:55:16-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "titulo": "Colisão frontal deixa dois mortos e criança em estado grave na BR-153 - Portal Vvale",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RMUcyUGh6WEJJdGF6eEV4cF95NFhaQkZCM2t6elEyeUVPR29naElWUkxUdEhRVWZ2WnhMTHJtRmNsZHFiLWdFZk93?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUjZiYUlFdEFwZk5JN2kxNG01OW9fY1ZxN2tFWnpMVnJEcDladXRWazNSdHBKR3FwMjJoT09uYlhtaTh5TGNuRUJoVnVVaHdhWXFrQm5ENzdlSl9mX2tWUDRCTGNQTm1SVC00Q1RzYkFOSVVEUUQzelF4My1sTVdwa0tEQ3QxTzRnNFkxUEZ3aHU2SHJURlgzdFpwUUFBb2E3WFBHOFE4OA?oc=5",
       "fonte": "Portal Vvale",
       "publicado_em": "2026-12-27T11:33:00-03:00",
       "resumo": "",
@@ -610,28 +610,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Óleo na pista provoca dois acidentes na BR-153, em General Carneiro - Portal da Cidade - União da Vitória / PR",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeXlpYVFSRk1hTllrZFlWRXVJMEZfNVpRdG5va0tHRVRyeTY5MWhBd0hRSk1UT0gyWDlpSTQ4aXQ1TWZJdnFDc3VieTJmYmZmUFRwVTJteUN0XzFHZHRjdmpCTVBBNUdka01aTEp4TUxuOUtneFZhbDk4UHo5YkVSYjRUZ2FhOGg3MU4xX1pxd1hNbUhUQ2p5UEpQX1pNYWdUOTRFT3BHWmFZLUVUVnQ1MXBKVzNsWklUWUt0bjFPNF9kVU0tdWhXZ19veFAyZnlJVXhobGtZYWgzcFVLSFZR?oc=5",
-      "fonte": "Portal da Cidade - União da Vitória / PR",
-      "publicado_em": "2026-12-26T17:40:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Acidente deixa três pessoas feridas na BR-381, em J. Monlevade - ItabiraNet",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRldIWUZZSVlzNzdJd29fb0w1dUVReHhhdk0ydVRKbDZWNFN0ekpKR3lvTUhLN0RpeGtmSmFVdGN6X0pOMklUZU9IOEdjVV9iZl9SZ2QzT1Y2bEZaSENoMFpMLWVPN1dRQWxKUXVPaDEtTUhfOUdhUWk3cGExWkJocjRTQ05ZRXY2cHRSSmh2N0I?oc=5",
-      "fonte": "ItabiraNet",
-      "publicado_em": "2026-12-26T17:37:35-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
