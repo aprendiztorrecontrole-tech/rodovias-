@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-27T16:03:13.822916-03:00",
+  "atualizado_em": "2026-12-27T16:05:03.774384-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -362,24 +362,6 @@
       "alerta": null
     },
     {
-      "cidade": "Esteio",
-      "uf": "RS",
-      "temp": 28.6,
-      "sensacao": 30.1,
-      "umidade": 56,
-      "chuva_mm": 0.0,
-      "vento_kmh": 16.0,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 30.2,
-      "min": 19.6,
-      "prob_chuva": 29,
-      "chuva_prevista_mm": 0.0,
-      "vento_max": 17.3,
-      "alerta": null
-    },
-    {
       "cidade": "Itajaí",
       "uf": "SC",
       "temp": 27.6,
@@ -395,6 +377,24 @@
       "prob_chuva": 33,
       "chuva_prevista_mm": 0.0,
       "vento_max": 20.7,
+      "alerta": null
+    },
+    {
+      "cidade": "Betim",
+      "uf": "MG",
+      "temp": 33.8,
+      "sensacao": 33.5,
+      "umidade": 31,
+      "chuva_mm": 0.03,
+      "vento_kmh": 10.9,
+      "codigo": 51,
+      "condicao": "Chuvisco fraco",
+      "icone": "🌦️",
+      "max": 35.0,
+      "min": 20.6,
+      "prob_chuva": 4,
+      "chuva_prevista_mm": 0.1,
+      "vento_max": 10.9,
       "alerta": null
     }
   ]
