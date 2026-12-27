@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-27T11:24:50.564211-03:00",
+  "atualizado_em": "2026-12-27T11:30:50.058803-03:00",
   "estatisticas": {
-    "critico": 19,
+    "critico": 20,
     "alto": 8,
     "medio": 3,
-    "baixo": 5
+    "baixo": 6
   },
   "itens": [
+    {
+      "titulo": "Dois motociclistas de Maringá morrem em grave acidente envolvendo quatro motos e caminhão na BR-376 - Plantão Maringá",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLW5NR2laTmFzdVE5Vlh3VjFxVDFlRkkxaDNrVWtQajJ2cXNFRjR0TUJvUWhmdHZOOVl4NmxGQWk5M2dHcmlodWNBeS1GcHpHN3RWTkUzV2kyRFktYzhCT0tLRUVzcXJMWXFHNF8xMTBTdE1EQWJsU2tUVkpkbTlHd3AyYVJvd0FsUmNoUnZyUTJMbFlDMkZMU1llYV9WVzhCUkdHWHc2V0k5NnM1X2lQVS10MVZKOGgzcVVPeV9VNGNJazZaUjE0VC1HMXkteUE4WlJfaw?oc=5",
+      "fonte": "Plantão Maringá",
+      "publicado_em": "2026-12-27T11:20:03-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Pedestre morre após ser atropelado por caminhão na BR-376, em Curitiba - CGN",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXNhb0tjdkZHZ2RiWTJpa1R2OXJPZ1lsMmoxbjY3ZDFUdWdxRGtGQVQ1eXRtc3pGaU5wczJqcG9FMXVKTFVsMko1UmtweWdteUJLQ1IxZ0lxYlIydFRDX3ZrZU53TDdrUXdIczlpNk5ILVZwaDQtWDRJbnFVaFN6VlVzdDZGV2ZoR0pUTE4xWkZRcDlydm1aclZKZ0pOQnJ2dG5XNlpPQQ?oc=5",
@@ -206,6 +217,17 @@
       ]
     },
     {
+      "titulo": "Motociclista de 20 anos morre após ser atingido por carro na PR-151 - O Presente",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNzB5ZVBIM3F4aTNDd1VjRWdvMmNxeDRlNUl2M29XVTJ3bTlfbnl2Ty02aVJ2WGRpQU52b1k4NkJESi1HSnNrTkJHSzhfTkRvUGM4eEhweGpFR1IwWW5IeHA2ZEVpN09HNDdPS2R5Q0syOGIzS3hmZ2c1WUJ1TW5Rc2IzZVRiXzUtcHdWMm05ak5ZZms3b21YdzJpekh3TXc5emd4bE5GcjRLQQ?oc=5",
+      "fonte": "O Presente",
+      "publicado_em": "2026-12-26T18:01:30-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Óleo na pista provoca dois acidentes na BR-153, em General Carneiro - Portal da Cidade - União da Vitória / PR",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeXlpYVFSRk1hTllrZFlWRXVJMEZfNVpRdG5va0tHRVRyeTY5MWhBd0hRSk1UT0gyWDlpSTQ4aXQ1TWZJdnFDc3VieTJmYmZmUFRwVTJteUN0XzFHZHRjdmpCTVBBNUdka01aTEp4TUxuOUtneFZhbDk4UHo5YkVSYjRUZ2FhOGg3MU4xX1pxd1hNbUhUQ2p5UEpQX1pNYWdUOTRFT3BHWmFZLUVUVnQ1MXBKVzNsWklUWUt0bjFPNF9kVU0tdWhXZ19veFAyZnlJVXhobGtZYWgzcFVLSFZR?oc=5",
       "fonte": "Portal da Cidade - União da Vitória / PR",
@@ -269,6 +291,17 @@
       "severidade": "alto",
       "eixos": [
         "PR-423"
+      ]
+    },
+    {
+      "titulo": "Vídeo! Passageira fica ferida após queda de moto na BR-116 e é encaminhada ao hospital de helicóptero - Prensa Mercosur",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSmF5dDZvdGZNNFZuWndtWEt2Q3ZIMEljNjBQQl9jMXhaNVNzYkJzcDU4Y0JuYmRwdHdVdUdWYmVMZVcyY25SVUFnU29KS1JSX0lYaU5OdkdhME5iUWJibm9pX2UxcE1TRGlYRlFIR2VVOXF3bWFfa1BmUlpjZlZuclVZc1Z3cnJucVhxUVZuMGhaRmlsck9tQm5aRnZ5Smd4RWdsbTEwWl81aGRUVjJMVk9PTGt3YzFOZ20ycVc4Nlk4aUc1bUpvXzdNU0psSzRLU2tRd2hR?oc=5",
+      "fonte": "Prensa Mercosur",
+      "publicado_em": "2026-12-26T15:03:38-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -379,17 +412,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motociclista de 20 anos morre após ser atingido por carro na PR-151 - correio do ar",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTHlLaW9iVkZhclc0REhBa01UODFORm5LQk1NM0JYb2xqTkk1a3Bjb2F2Q1lqaEdtekJOeTVvaVBrM3RRbWVhdzVwbFEyQmthLWFWTWxlbmRyd1dYM0xQT3FMR2F1QVVYeE1lTUVKOGtCd1UyU3NwMFB4R3p4TDlTQ0pBMkdFdWNDWnRaWnNVdXQzX0JubTRDRW9DNlQxSVdPT3k5UkhBcWdoM05aTjV3?oc=5",
-      "fonte": "correio do ar",
-      "publicado_em": "2026-12-26T11:24:56-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
