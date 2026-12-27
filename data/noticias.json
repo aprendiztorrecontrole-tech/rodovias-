@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-27T12:10:03.975694-03:00",
+  "atualizado_em": "2026-12-27T12:27:34.114421-03:00",
   "estatisticas": {
-    "critico": 22,
-    "alto": 7,
+    "critico": 24,
+    "alto": 8,
     "medio": 3,
     "baixo": 5
   },
   "itens": [
+    {
+      "titulo": "Dois motociclistas morrem em acidente com caminhão na BR-376 - Tarobá",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWpucmhkQ0xVYlpybkNrRnY1bUVsTHdjYXM2dWMxSE5wb3JYVk5qV2NZVzhIMEZBb2swRkl0Q1E3a1lEdmlIdnZfV044czJZeGdLSEl2N1lSMVItdzVxb2YxdFZMTU9VM1g0MHA3Z1ZqSlRvWFZ4UDMtSFBsZ3FhbkR4V0dQRkVDbUh4M3p0bEh0Zjg2QWhGaUJWS0FXTGc?oc=5",
+      "fonte": "Tarobá",
+      "publicado_em": "2026-12-27T12:07:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Dois carros pegam fogo após acidente grave e PR-151 é interditada - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFhPeWRfVnY3M2RRREVrR2hEdGxDbElLSU9GTVMteDlzc3E3Q3JISi1lRHpqZFJmdlA3Y2k3Ymh0X2VLVjJGazBXOUtFRTVXcmE0RGszeUVjQ0R1M3JNUXNyOFljNldoMmo4eEhyQW44aGExZ25FWjR1SzdzWjl0Tlo0STJlbkl4Zl9ZeW12OGowX2cxMHpaclJQUHVoMDBnNGdWb1FSRHHSAbABQVVfeXFMUG5kcTJUVThnQlJOcm5jZUhobGFHd0hzbk4yV3RIaVp3UUlIN3l6YXhGalQ2NGRvQ1UzdFFlbW5KeHFpODg0eHVzVW9kMVltZlVadU5iWFB6b3RIWXdUQmRTSy1tajRaRkRrNmdEWGdEVjRrdE5yQ3pid1o4SE9tT0dCMHBlMi1ieEVyMDlKb2Z1YzNsaFlLckFhRW5mb0FZNnNmRHdxQU9iVFlHVHFEVDQ?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-27T11:52:26-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
+      ]
+    },
     {
       "titulo": "Motociclista morre em colisão com picape na Rodovia dos Bandeirantes, em Sumaré - Portal VV8",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMkxzQ1JxVVhuWHlLSGtWY2U2WVNLbDBDLUx0UlM4S056Y1RaN2kwa1drX0dwTF9wd1JXTUtoN3hfUHRSWTIyVDVjVWpGaVNUQm55UTgzRzl6YlRSOTVMYl9ERWl2MVljdVB3UDRSMzl5Qml2NnZnLXFiYWlzbE8tWmF3emtPRFp1TkZQMHpoS3dkVnE3UWdreU1nSE4wbDNoMnBWdG1SLTUwb3ItM3NMcjFwNEltT01n?oc=5",
@@ -27,6 +49,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Homem morre atropelado por carreta-tanque ao atravessar BR-376 no Contorno Sul de Curitiba - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMk1Ud1ozb2ZDWUlTSHlYd3pDWGVsaXNTdmRzNVplb2htal9wMERULWRiQ1pRNXBhMHhqTkRYLXpuR0JwY1NKYmlQMlFxcEsxeUdCTC1ldHRlc1J5THNMTi1XOEw5VEp2UGJhb2Y2ajV4UVRUNHRFSTc5cThWR3NndUNaUzJSNG1ydllHMFZFV2NlZEFGaGxNQTRYRnp0bjM2SzM3dGVmUWpCeWl4alBHMHgzLW1yUVNNdnNESEY4WFV5Z2Nr0gHKAUFVX3lxTE9jdzhCc0wxUUxRaEZoM21JR2gyWXc3ZVBJaVprbWZicVVCbzVZVkJ0a0lFbHRYa2ZTVWh6Y2UySDJJWnpWZG1YNGViVDFEWG45NjZYXzBfS1ZBejlKV0RESmFNUGRMZkVyRnNDckNSSGd5TklDTVBwdjFGR1VjQmk2TXQ3T3lxN0wyRTJXbUNFX29pX09lMTVxZG8zR0ZZLXJKWUJ3aWtjZzdsSHVMM0JKY2NvZmJNMjhiaHlxNTAyeFVjNXBmUkhyTWc?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-27T11:26:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
