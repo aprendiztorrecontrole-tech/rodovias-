@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-27T09:18:34.589971-03:00",
+  "atualizado_em": "2026-12-27T09:50:42.852299-03:00",
   "estatisticas": {
-    "critico": 27,
+    "critico": 25,
     "alto": 7,
-    "medio": 2,
+    "medio": 3,
     "baixo": 7
   },
   "itens": [
+    {
+      "titulo": "Trechos da BR-277 em Campo Largo recebem obras de drenagem para prevenir buracos e danos no pavimento - Folha de Campo Largo",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX3NONDNMZ18zVjU3N1JJcXZJSGw5WmpRMDVDbjd1bGRLa0ZDcGx0eUphSnZ3Y3VVdTFWdTNOT1R0VExyVEtjdE9NYjVJZGFaMjU3YU43WGU4eFZhSHpSbFhld08xelVZUzRoamtvVE5MV0xPblgwSEtVdmo3aEJMVWZta1hmQ180Ry1vOFdSOEdiS2s5UWo3aVBWUG9YdnBMNVZwRGxaWXFRWlU?oc=5",
+      "fonte": "Folha de Campo Largo",
+      "publicado_em": "2026-12-27T09:25:34-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Ciclista de 41 anos fica gravemente ferido em acidente na BR-381 em Ipatinga; motorista foge sem prestar socorro - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTVFzT05VNlhLZHZoZlFRTEZ6QkhxbXpmRVNmank1SWVrR2FWQVpUb3lOYjRaTzN0T3hwaUhaX0dMaVJhaDFIYjNHSVZrXzVHWEVVeWlKZDJZWTJXNlJtUm52V08ta29kMGN3dWV6T0I5QnpRUW5wcWo5N1VPUDRlLTA1X0trRkxlUFVLdzBnckZtdXo5Z0hKY2tjeTBPYTBZUmdrajdHdHlDcENqRlhvTUVtWXFHUWNpR25iVzJ4dW8teVVudDZfM3J3VHpkRTZaQjJQOEt5Q0V4U041?oc=5",
@@ -49,6 +60,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Mais de 730 mil veículos devem passar pela BR-277 entre Curitiba e o Litoral nas festas de fim de ano - Folha do Litoral",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVlJMcUFDSWttTjFHc2RRdXJWWDI4UmVmbW5RbkdWbURJeS16UWF1SlFVNWpzOVRrODlZcFFwX1NoNFdGRUlONkNUa2VzNk1Da3daTDVtTzhJSGhJLTRBVTVkTURrY3gtdTNLa2FTZW8ydkdYbVlBbTNMaFFqQ2JYYjJ6dlhfSjdtOW5MQnJ5NXFiRWMtdTBxaFE0SERIakVPSjVMVzBrNThGUTBuTGVkSTFralVWMXBGbTlZMGcwOWpPZElXbVhjNnNNMU5yUHloOUN6WmNfZnZEOHQ2TFluWWF1eGMwdw?oc=5",
+      "fonte": "Folha do Litoral",
+      "publicado_em": "2026-12-27T00:23:24-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -206,6 +228,17 @@
       ]
     },
     {
+      "titulo": "Vídeo! Passageira fica ferida após queda de moto na BR-116 e é encaminhada ao hospital de helicóptero - Prensa Mercosur",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSmF5dDZvdGZNNFZuWndtWEt2Q3ZIMEljNjBQQl9jMXhaNVNzYkJzcDU4Y0JuYmRwdHdVdUdWYmVMZVcyY25SVUFnU29KS1JSX0lYaU5OdkdhME5iUWJibm9pX2UxcE1TRGlYRlFIR2VVOXF3bWFfa1BmUlpjZlZuclVZc1Z3cnJucVhxUVZuMGhaRmlsck9tQm5aRnZ5Smd4RWdsbTEwWl81aGRUVjJMVk9PTGt3YzFOZ20ycVc4Nlk4aUc1bUpvXzdNU0psSzRLU2tRd2hR?oc=5",
+      "fonte": "Prensa Mercosur",
+      "publicado_em": "2026-12-26T15:03:38-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Passageira de moto morre depois de passar 18 dias internada após acidente na BR-153 - Daqui",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjJWOW1fNmdpRGdyRGRCOXQwVFRMTk5zbmh5VWUtUjEyTFVfbU5zcVBEUXBManA5ZHV4WjdxTDdwbVRzcnpGaGE1T1pMdm8ta2I2UVA4OXpyVFNDRFg4R2s3U01uTEo5bUxoU3RhY0daMzRaQWY2ZkxtZmNIRFNHVWVWRWcwUzdTR0ZYM1pyYTBkRDdhX05FcTBpSGxfY2V1U1NhLVk1dGxBVjBtM1FSWVVtM0ZpTEZ4bng5OWN4eGduRERnYTBZTg?oc=5",
       "fonte": "Daqui",
@@ -302,17 +335,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motorista morre após carro colidir com carreta na BR-116, no Ceará, no dia de natal - G1",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd0dod255NjVhRkk4TWc4UHlXLUF1a0Z3WUxRbnBCX2VSRW1xUE5tZzFZbXpkWG4yRzI1OFdsVDVVY1FPTjI1V2xvOXhIUXg1QUY3QkVCb0ZfT3dqNUdaOEZFWGZiWVdfTEZzV2dsd0d6UzRhdk9vc2pZMDJvUFRSQTBJeFRPdjTSAZYBQVVfeXFMTmNoR0dMUmI4Y3luTWVnMTk3VmxlekJhNENnRmhMYXY3MWtUZ1JvRFJMR2pMZnFNM2ZIOENLV2N3M1NNRkpucVN5Rjh3eTV3Ui1LQ2pyT01TMDBjdlRsS1ZremxlU09pNW83M1lBcUxNVUVmUTNxLUt2d3pDTi1vcVFobllxRXdzdjhGbVdvOEZMTlJ5M093?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-26T12:41:37-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -445,39 +467,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Incêndio em borrachas provoca fumaceira às margens da BR-381, na Grande BH - BHAZ",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQURiM2h3TEpGNjlUOE15SXZycVBTSWZqT3NMcHpCQnBJakJaUHpYR1hkWVlXeGFXVUVLQkp5cnJ2ai1fb3ZSMXZNMHJYZ0QyWlVMUDFWZHNVcWtwRkhZVEhJUXNHdjFLQkZ1c3kzWlpLUHRrNEQ5UXRHMmN6eERXYjVoMkRzM0x4Q3hGQ2V3d0wtU1c3YXVTdWYwcmZuZ1lhY3FIUWQ3aC1ud0RGclNuVQ?oc=5",
-      "fonte": "BHAZ",
-      "publicado_em": "2026-12-26T09:42:51-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "BR-277 tem fila de 4 km no pedágio de São José dos Pinhais rumo ao litoral - Litorânea",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMHhhaURJYUVkVFMxNjJTd3FhSTJvYkwyMG9mYzktZ2loRUQ1ck5Pb09NY25OVXZMcHJKU1BrQ25QNHhQSVNfYWozZnNZYXdWRUc2UVdQTmdSUVNEODMybGJHMEtwTFZ6ckcyZWNjY1FYVkNEMVlkWmFZQTdtTTZhTDVzc05za3JwYmdyalJ0U3BtUjZpSDlIVHRLM3c?oc=5",
-      "fonte": "Litorânea",
-      "publicado_em": "2026-12-26T09:37:58-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Homem é preso em flagrante pela PRF após agredir companheira dentro de carro às margens da BR-153, em Rio Preto - Região Noroeste",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOW9TRnNvcnhhWmw5NlV0cE4yOW9Hd0lhVFFkWVBuMk9vMGV0VjNyLWxzREE2ZlA2bFY1WkxfUHJTUDRFMHpwYmxtallnUDVvZzJ3b1pXOUp4ZUViRFdCZV9VWGtRT1pYckRrV0FtbzJHaDFHVFFGdUd6NUcwYmVyYUVkSzhKcGNHNjVPV0lWR3o0OFktbGV6b0UyV2hpM2Q4bHlRdEltMUVNbmd2TTFCaWpHYmMxR3ZSNk1CSktMVjgyOEZtMWRhand1M000Nm5uLVNZUA?oc=5",
-      "fonte": "Região Noroeste",
-      "publicado_em": "2026-12-26T09:36:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
