@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-27T04:48:45.845173-03:00",
+  "atualizado_em": "2026-12-27T04:53:18.315130-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -143,6 +143,24 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 33.1,
       "vento_max": 15.9,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Irati",
+      "uf": "PR",
+      "temp": 20.1,
+      "sensacao": 22.8,
+      "umidade": 98,
+      "chuva_mm": 0.0,
+      "vento_kmh": 7.1,
+      "codigo": 2,
+      "condicao": "Parcialmente nublado",
+      "icone": "⛅",
+      "max": 30.9,
+      "min": 20.0,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 10.6,
+      "vento_max": 12.0,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
