@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-27T03:18:04.043664-03:00",
+  "atualizado_em": "2026-12-27T03:50:53.261240-03:00",
   "estatisticas": {
-    "critico": 25,
+    "critico": 26,
     "alto": 10,
     "medio": 2,
-    "baixo": 11
+    "baixo": 10
   },
   "itens": [
     {
@@ -236,6 +236,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Pai e filho de 10 anos morrem em acidente na BR-277 em Matelândia, na véspera de Natal - A Gazeta Web",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX1R4R2tXb092VDlZOWN6c3RaaGJtanVvMWswWjhib0ZSdW5YTEpyYlQwZHlFMnpudmd1djdYSy1XSFdZS1M4ZGVzYU9qQlFLbFJ1NGczS1d1YklibnRJcklDSUFzdDNfbV9PamhGZzF2dGZVR1laa1J4Zms2M2dXTGpHemsxMFVtaHB4bE1PY1E2SFNsRVJhQWVPQmxrZGlHdl9mSXM4VDdYb09Ka3M1UHl1Q28xMnZPcFMxUVI2aw?oc=5",
+      "fonte": "A Gazeta Web",
+      "publicado_em": "2026-12-26T12:48:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -522,17 +533,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Jornal Anhanguera destaca Natal, serviços e notícias do Tocantins - Correio do Povo Penedo",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNndybEFfSHRhNnExLVQ5TXhKTXNfeERnZExzVFRHb01hVmJaV0VKNVZ0Ulo4ZzhQdS1vQ09nRTV0dm5EWDktdDZyZ3YtX240alprMkdvMHVSb3hVblN3Vjdqc3hWUXBvRW1kZjNMZjlYWGhQZjh5blFpdjZnRkZsSmt3azFFTl80dHU4OUY2TncwT2paOHVMbUpsNXN4cGdqRVc2ajF5OWdfZmZ6RjYxbXFHSnVMdw?oc=5",
-      "fonte": "Correio do Povo Penedo",
-      "publicado_em": "2026-12-26T03:35:03-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
       ]
     }
   ]
