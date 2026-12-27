@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-27T18:51:52.886630-03:00",
+  "atualizado_em": "2026-12-27T18:59:51.280810-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -272,24 +272,6 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Conchal",
-      "uf": "SP",
-      "temp": 26.2,
-      "sensacao": 30.6,
-      "umidade": 86,
-      "chuva_mm": 0.0,
-      "vento_kmh": 10.9,
-      "codigo": 1,
-      "condicao": "Predominantemente limpo",
-      "icone": "🌤️",
-      "max": 34.5,
-      "min": 22.5,
-      "prob_chuva": 76,
-      "chuva_prevista_mm": 1.2,
-      "vento_max": 23.8,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
-    },
-    {
       "cidade": "Cubatão",
       "uf": "SP",
       "temp": 27.4,
@@ -377,6 +359,24 @@
       "prob_chuva": 29,
       "chuva_prevista_mm": 0.0,
       "vento_max": 17.3,
+      "alerta": null
+    },
+    {
+      "cidade": "Itajaí",
+      "uf": "SC",
+      "temp": 26.0,
+      "sensacao": 28.0,
+      "umidade": 72,
+      "chuva_mm": 0.0,
+      "vento_kmh": 15.4,
+      "codigo": 3,
+      "condicao": "Encoberto",
+      "icone": "☁️",
+      "max": 30.3,
+      "min": 25.1,
+      "prob_chuva": 33,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 20.7,
       "alerta": null
     },
     {
