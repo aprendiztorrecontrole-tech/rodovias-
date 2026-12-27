@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-27T00:22:56.150090-03:00",
+  "atualizado_em": "2026-12-27T00:26:07.616616-03:00",
   "estatisticas": {
-    "critico": 25,
+    "critico": 24,
     "alto": 10,
     "medio": 2,
-    "baixo": 9
+    "baixo": 10
   },
   "itens": [
     {
@@ -492,6 +492,17 @@
       ]
     },
     {
+      "titulo": "Carreta pega fogo na Fernão Dias em Itaguara - Folha do Povo Itatiaiuçu",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTVEeUh1SzFGWmNQa2w1R3JINFU0dHF1QzByOWVuX3Z4Vmp4c0NNQVU2aWM3SHI2WXdWOFg0WFhSbl8wZUpPVzV6RldBZ3JRZ2dzbWVaaWJNMzZ6aDJNMkJ0OHF0Q0lJSGpSTWo0ZTFRMVhJRmw3WTVPZXI4WVdXUXhfV09zNFE?oc=5",
+      "fonte": "Folha do Povo Itatiaiuçu",
+      "publicado_em": "2026-12-26T06:45:49-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Jornal Anhanguera destaca Natal, serviços e notícias do Tocantins - Correio do Povo Penedo",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNndybEFfSHRhNnExLVQ5TXhKTXNfeERnZExzVFRHb01hVmJaV0VKNVZ0Ulo4ZzhQdS1vQ09nRTV0dm5EWDktdDZyZ3YtX240alprMkdvMHVSb3hVblN3Vjdqc3hWUXBvRW1kZjNMZjlYWGhQZjh5blFpdjZnRkZsSmt3azFFTl80dHU4OUY2TncwT2paOHVMbUpsNXN4cGdqRVc2ajF5OWdfZmZ6RjYxbXFHSnVMdw?oc=5",
       "fonte": "Correio do Povo Penedo",
@@ -500,17 +511,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Motorista de 46 anos morre após carro rodar na pista e bater em palmeira na BR-381, em Ipatinga - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLW1tWGg2RDQyZnFnVHFPak5YOHhfT3Q0UHBIWmdXQ2l1RE5oWHdwdHFSUmU1UXVjc2paamxoclJSbHdXaTJNMnczNzBkY1BsYjZvZ004cVlPWldpOXg0SXpNYV8xeWtRc2ZsRldkX1FTWW51XzBpeVh0WmFKeUY5YW5sMVNJOWllX1FWZUJBWFZGQjA1QVdCOEgzdzMyUVZJd0Z1a2FQUXNLTHZCaVFic2RlOWlYbEZPQ1QtUjBlQ2xxaXlwS1E?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-26T02:31:16-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
