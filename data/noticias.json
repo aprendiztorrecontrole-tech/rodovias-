@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-27T19:57:30.480416-03:00",
+  "atualizado_em": "2026-12-27T20:02:08.712224-03:00",
   "estatisticas": {
     "critico": 34,
-    "alto": 12,
+    "alto": 13,
     "medio": 2,
-    "baixo": 6
+    "baixo": 5
   },
   "itens": [
     {
@@ -228,9 +228,9 @@
       ]
     },
     {
-      "titulo": "Grave acidente na PR-151 deixa um morto, três feridos e carros incendiados nos Campos Gerais - dpontanews.com.br",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV2trWmZYenFFSWJiWDRfTF9YVWNJTHhLVm4wOHdKSU82VUFPT0Z3c296MGlaX0pFTzlsRWgyTmFVcm92WDlYN1QydFRraHhJTWdxSnhqbzhkMDdicV9mcjczMy1EMWsxVFNkREtzNGtQLTFsa0h0MUtaeEVvNXJMdndqaFdPNVVUM1M2VUoxbnN6NFJHUkhuUW9xTG1JTklUQWFQYVdHOW1PUmpXSVhxR3hNdGxTbXBTTkphMFlMYnl2Z3Q4M3Z4MGMwaFI?oc=5",
-      "fonte": "dpontanews.com.br",
+      "titulo": "Acidente na PR-151 deixa um morto, três feridos e carros incendiados nos Campos Gerais - D'Ponta News",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaHoyeFE4LTBpR1NjOEtnazNJM1EwWHlJLS1YUjRiSzlDUmk3MDl1T1VzUEQwODBBc0lhcWlLODlGdFZpVUhBSEhQUVNOT212LWtUdW1JMU83bjdPTm1VVGRxam5lcFk0OHRmSzFNRklLRjNqcEN5UnVQUDBuOFdLQ1UwUmttNjFrOVcxQzZhNVFQRy0wMkx1SENraV8tVGl6UzJyTVM0c0d4TWJBYThFem50Q3VjdURFUzYwT2EwU0pyNFU?oc=5",
+      "fonte": "D'Ponta News",
       "publicado_em": "2026-12-27T15:05:54-03:00",
       "resumo": "",
       "severidade": "critico",
@@ -503,17 +503,6 @@
       ]
     },
     {
-      "titulo": "SUSTO NA BR-116: caminhão carregado de mangas perde o controle e tomba em Jequié - Alô Juca",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ1hQZ1hsa2tOODRLdWJOU0llVmYzckJyYTVJMFQ5RThqY0JNT21ZaGVHMmk0ZThGRmhGbzlSYWotaDNHNmRuV2ZPNDJqOU5HZWtZcktPNzVxWXMxVkNYMXlDVW0wenVqRUVjV19kYkdIVEpIaVJGSm02aU13anQ0NXlXUFhtRk5JR3lteFpvTnd0UnV1M2M1Sk42Ni15M0M0REJIcFZrTWd4Z1N2U2RQVUh5bkw?oc=5",
-      "fonte": "Alô Juca",
-      "publicado_em": "2026-12-27T09:09:36-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Ciclista de 41 anos fica gravemente ferido em acidente na BR-381 em Ipatinga; motorista foge sem prestar socorro - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTVFzT05VNlhLZHZoZlFRTEZ6QkhxbXpmRVNmank1SWVrR2FWQVpUb3lOYjRaTzN0T3hwaUhaX0dMaVJhaDFIYjNHSVZrXzVHWEVVeWlKZDJZWTJXNlJtUm52V08ta29kMGN3dWV6T0I5QnpRUW5wcWo5N1VPUDRlLTA1X0trRkxlUFVLdzBnckZtdXo5Z0hKY2tjeTBPYTBZUmdrajdHdHlDcENqRlhvTUVtWXFHUWNpR25iVzJ4dW8teVVudDZfM3J3VHpkRTZaQjJQOEt5Q0V4U041?oc=5",
       "fonte": "radioeducadoramg.com.br",
@@ -599,6 +588,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motociclista sofre fratura exposta após acidente em Bento Gonçalves - Leouve",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV29iMWhzV1VzXzZ2VW9CRjd2Q2FfYnpTWTVWbkpONTUzZHRNckJzOUpLYjdKbFRzZnh5WktuYThJdlZRY0tkNm12Zk9BSDlESXRkNXBnV2UtVVlSVmRTRWZpWFQzTEV4ZUtvMUxmckJULXFqaEdpdWtkemp4OUwtZ25GbWRFeHZmdTk3YTJ6RkRYUEIwQTZYOFBDTGt3MmJTVFYtYjd5OE1XbUE?oc=5",
+      "fonte": "Leouve",
+      "publicado_em": "2026-12-26T22:31:16-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     }
   ]
