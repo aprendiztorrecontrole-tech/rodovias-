@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-27T10:15:30.998271-03:00",
+  "atualizado_em": "2026-12-27T10:38:25.390382-03:00",
   "estatisticas": {
-    "critico": 25,
-    "alto": 8,
+    "critico": 23,
+    "alto": 9,
     "medio": 3,
     "baixo": 5
   },
@@ -60,6 +60,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Colisão transversal deixa quatro pessoas feridas e uma morta na BR-277, em Irati - Alvorada FM - 102.5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLVZyTzcwU05Pd0pvX2RsNlVqRjN4Y0pYdkkzYkJOcHJOV3dsYjFSaWo0VEJKSS1DRUlpV0FNN1JxcWZhWVhDaWxPdEJUVW1hQ2M5ajkyQ3U1Z1RMcEVyVUoyWTZrejBIZGJWQ0ZsTVBwSEFmVlBJUjZqUjU5NnlDaFRuOF9QYzBxQm5WS3Bna0haMkVwR0J4ZEhkSklldEttMWRCOVpxOHZmSmlUdE5iQ3g2SHMzcmJXZkxv?oc=5",
+      "fonte": "Alvorada FM - 102.5",
+      "publicado_em": "2026-12-27T08:11:11-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -434,28 +445,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motociclista de 20 anos morre em acidente na PR-151 - Diário dos Campos",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGhWWk1DSUhvYmc2R1pwbERlS09qa3h5c1JOUWdkdFJwaS1FSnpTcnN0SmdzV3Z1WXdPSmhUaFBHV1pPUDQzVS1PdXpNcFhmZXYyRHlCNTZOWmVBYk1SSElNUWo2RXNIbFEyMUxXLVlMYk9hSmNKamZxdkZnNW9Fa3NpZXB4QU9leC1YWldvMVI0QdIBlwFBVV95cUxPRmRrcHFGVWZGRFlpRjVKeVIzRXNrMEtFNlV2Z21BMk0ybHJpZzU3VkhjTW1PYi1tMHRqNmFUZ3d4bG1SWTVIMDc4V2dDMGtkZjlmRGNzTWZTSUNaLXhfT29MTzlFRVdMY1pfSEw0aUhjd2J3eG1jY2huNDg2a1VJQUxWWGNqT29HMENmbVF1enRlVXVCQjcw?oc=5",
-      "fonte": "Diário dos Campos",
-      "publicado_em": "2026-12-26T10:37:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Motociclista de 20 anos morre após ser atingido por carro na PR-151, em Piraí do Sul - P1 News",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdnNwWHo4Sm41VUYwOVd4N3Q2aHUzeDRSVy1HX1FBV2JSMXpSWW9HVElfWHBZSkk1UXk3bkZGRHY0bHZsT2t0VzVFY0dGUzczZjlzZVpyVG1BRFZuRzJVVmhHRmxUZ0VGMnlaV2dMUE4zN2FmQUQ4VjFha3libzVzNktoQ0JvZVJobUFvajNBWlZaUFU0aVhjeEFEUmloREZZTExwRldvUkVWNFY2ek5kTVRHUFRHdw?oc=5",
-      "fonte": "P1 News",
-      "publicado_em": "2026-12-26T10:18:19-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
