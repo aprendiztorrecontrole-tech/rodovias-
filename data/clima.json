@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T23:25:14.317147-03:00",
+  "atualizado_em": "2026-12-26T23:27:36.947305-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -200,24 +200,6 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Porecatu",
-      "uf": "PR",
-      "temp": 27.8,
-      "sensacao": 33.2,
-      "umidade": 80,
-      "chuva_mm": 0.0,
-      "vento_kmh": 4.6,
-      "codigo": 2,
-      "condicao": "Parcialmente nublado",
-      "icone": "⛅",
-      "max": 35.5,
-      "min": 25.1,
-      "prob_chuva": 68,
-      "chuva_prevista_mm": 0.3,
-      "vento_max": 10.2,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
-    },
-    {
       "cidade": "São José dos Campos",
       "uf": "SP",
       "temp": 25.1,
@@ -395,6 +377,24 @@
       "prob_chuva": 39,
       "chuva_prevista_mm": 5.2,
       "vento_max": 15.3,
+      "alerta": null
+    },
+    {
+      "cidade": "Betim",
+      "uf": "MG",
+      "temp": 25.3,
+      "sensacao": 25.2,
+      "umidade": 53,
+      "chuva_mm": 0.0,
+      "vento_kmh": 11.9,
+      "codigo": 2,
+      "condicao": "Parcialmente nublado",
+      "icone": "⛅",
+      "max": 33.9,
+      "min": 20.4,
+      "prob_chuva": 0,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 14.3,
       "alerta": null
     }
   ]
