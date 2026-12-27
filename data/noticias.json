@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-27T05:29:03.750146-03:00",
+  "atualizado_em": "2026-12-27T05:30:47.160072-03:00",
   "estatisticas": {
-    "critico": 26,
+    "critico": 27,
     "alto": 11,
     "medio": 2,
     "baixo": 10
@@ -544,6 +544,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Mulher fica ferida após capotamento na br-369 em Bom Sucesso - Jornal Repórter do Vale",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd1FwbUlORXEtaFpnaGltNHRCOHdPa2ZJSDJlWG5hcU0xWndqai1WalZNSGxGbGdiRWpzMU9kaVNSRjFadmE0WVZ1R1ZFLUdtcDdCWFd5d05zOWdETlhpc2RELWdOeUFKdVhCaWJRTU0wdFFadjRaN1NGU25WdHlUdHlDclQwaUtvbzRIb2o5OVNLXzFXZFB6czRB?oc=5",
+      "fonte": "Jornal Repórter do Vale",
+      "publicado_em": "2026-12-26T06:13:46-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
       ]
     }
   ]
