@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-27T12:34:14.714355-03:00",
+  "atualizado_em": "2026-12-27T12:36:33.112677-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -107,6 +107,24 @@
       "prob_chuva": 98,
       "chuva_prevista_mm": 27.3,
       "vento_max": 19.8,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Lapa",
+      "uf": "PR",
+      "temp": 29.4,
+      "sensacao": 36.7,
+      "umidade": 61,
+      "chuva_mm": 0.03,
+      "vento_kmh": 1.5,
+      "codigo": 51,
+      "condicao": "Chuvisco fraco",
+      "icone": "🌦️",
+      "max": 30.2,
+      "min": 18.4,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 25.4,
+      "vento_max": 19.5,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
@@ -324,24 +342,6 @@
       "chuva_prevista_mm": 9.3,
       "vento_max": 16.2,
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
-    },
-    {
-      "cidade": "Candiota",
-      "uf": "RS",
-      "temp": 26.9,
-      "sensacao": 30.7,
-      "umidade": 54,
-      "chuva_mm": 0.0,
-      "vento_kmh": 8.0,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 27.6,
-      "min": 18.5,
-      "prob_chuva": 14,
-      "chuva_prevista_mm": 0.2,
-      "vento_max": 23.1,
-      "alerta": null
     },
     {
       "cidade": "Esteio",
