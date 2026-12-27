@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-26T22:44:28.892149-03:00",
+  "atualizado_em": "2026-12-26T23:11:53.053023-03:00",
   "estatisticas": {
     "critico": 25,
-    "alto": 10,
+    "alto": 9,
     "medio": 2,
-    "baixo": 8
+    "baixo": 9
   },
   "itens": [
     {
@@ -148,6 +148,17 @@
       "severidade": "alto",
       "eixos": [
         "PR-423"
+      ]
+    },
+    {
+      "titulo": "Vídeo! Passageira fica ferida após queda de moto na BR-116 e é encaminhada ao hospital de helicóptero - Prensa Mercosur",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSmF5dDZvdGZNNFZuWndtWEt2Q3ZIMEljNjBQQl9jMXhaNVNzYkJzcDU4Y0JuYmRwdHdVdUdWYmVMZVcyY25SVUFnU29KS1JSX0lYaU5OdkdhME5iUWJibm9pX2UxcE1TRGlYRlFIR2VVOXF3bWFfa1BmUlpjZlZuclVZc1Z3cnJucVhxUVZuMGhaRmlsck9tQm5aRnZ5Smd4RWdsbTEwWl81aGRUVjJMVk9PTGt3YzFOZ20ycVc4Nlk4aUc1bUpvXzdNU0psSzRLU2tRd2hR?oc=5",
+      "fonte": "Prensa Mercosur",
+      "publicado_em": "2026-12-26T15:03:38-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -487,17 +498,6 @@
       "publicado_em": "2026-12-26T02:31:16-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente entre três carros deixa três feridos na BR-381, em João Monlevade - Tecle Mídia",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQREl1YlB5cnFuLXlXa3NqQkc0ck5HNDkxeFRoUU1qN1U4SVVGS1F3S3o3cFFoUEQtdXkyc0JMY1lZRzNHUUxVQVJvNFRuLVhZSm5RdURTMnFzZkJablNTd2lFMWZ5X2dPdGNwMTlaTnN1Mjc3b1lSWnBqM2trTWZUUzJLQWgyaU9fS3J1MkxWcWtZMWRkZEFDUmdBeEhwYi13UnMyZ29yZmhfNWNi?oc=5",
-      "fonte": "Tecle Mídia",
-      "publicado_em": "2026-12-25T22:55:28-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-381"
       ]
