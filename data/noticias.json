@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-27T21:12:34.475189-03:00",
+  "atualizado_em": "2026-12-27T21:15:42.518973-03:00",
   "estatisticas": {
-    "critico": 33,
+    "critico": 34,
     "alto": 11,
     "medio": 3,
-    "baixo": 6
+    "baixo": 5
   },
   "itens": [
     {
@@ -327,17 +327,6 @@
       ]
     },
     {
-      "titulo": "Veiculos pegam fogo após choque contra caminhão na PR-151 entre Castro e Pirai do Sul - Agora1",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR3JBczhLdXFmblBVMWRsU0IxTlhXVDRoSzVaZmo5UjNtYUFud2lqeHN1V3BhVExZT3E0MEZDSUF5aWp5VFZuSXRYMTF2WFlKejhnU0xVTHJ2dGRXSUFrNUpiRnh4dUJrUnVIMkZlNm9vQXVlYTRWUk5XOHZMRk9DbWxNYWxGdUVDNmg5cmtjak9YcTlRR3dnRG9mUERBZkdVTTVpOTZyWjZNNTBSWHZzQw?oc=5",
-      "fonte": "Agora1",
-      "publicado_em": "2026-12-27T14:28:42-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Motorista morre e três pessoas ficam feridas em acidente na PR-151 - Catve",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd0VlM0J4czloOWlMdUI5d2dtMUZscWcyanhwNU1qUklIY0pYZEc4YkpJbVRydzBkTUw3WF8wN0g3b1hhSGJQT3o5ZkxBeXNSWUp2bmhHa1p1MUE1SjdMOC1sNWo5N3RMcV9uODV4YUVnTnBwRGZLU3p0TkRrbTV0bVhaZHJab0VTM2tsUnZFWVg0bnZtMC0zSl9FNUNwdW1OXzRZ?oc=5",
       "fonte": "Catve",
@@ -588,6 +577,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motorista de 46 anos morre após carro rodar na pista e bater em palmeira na BR-381, em Ipatinga - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLW1tWGg2RDQyZnFnVHFPak5YOHhfT3Q0UHBIWmdXQ2l1RE5oWHdwdHFSUmU1UXVjc2paamxoclJSbHdXaTJNMnczNzBkY1BsYjZvZ004cVlPWldpOXg0SXpNYV8xeWtRc2ZsRldkX1FTWW51XzBpeVh0WmFKeUY5YW5sMVNJOWllX1FWZUJBWFZGQjA1QVdCOEgzdzMyUVZJd0Z1a2FQUXNLTHZCaVFic2RlOWlYbEZPQ1QtUjBlQ2xxaXlwS1E?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-26T21:58:11-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     }
   ]
