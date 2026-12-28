@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-28T20:28:36.734430-03:00",
+  "atualizado_em": "2026-12-28T20:36:33.780127-03:00",
   "estatisticas": {
-    "critico": 37,
-    "alto": 19,
+    "critico": 36,
+    "alto": 18,
     "medio": 3,
     "baixo": 15
   },
   "itens": [
+    {
+      "titulo": "Acidente na BR-381 em Caeté resulta em uma morte e feridos - R7",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnJELW9vM0pDMXlRMlUzU0h5YTAwbmhtNVdyOERBdzlVMS10TVVxb0dhOVlkY1YyZmRvQ1pSeWhBcUNfOTEtWmtfUEEtLUpqWEJuUFkyOXltbHFuQUYzYU5aWDFnVndHN0J6NkVOUExnWG9QUDhCUGxOMHdJVEN5VFhJTlR5NUQtejhXTzV6UnMxaF85eFJrN1A0cDZHS1NHODFjSTJwMzRMVmdFeFJ6dnJxVUhaVXpHWFpuS29R?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-12-28T20:22:14-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "ACIDENTE ENVOLVENDO CARRO, CAMINHÃO E ÔNIBUS MOBILIZA EQUIPES NA BR-369 - Ubiratã Online Notícias",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc1FhNGtuNUJIYUNqRUI5RndaM2hTZ2dxMnowTGJUZ3ZLbkhuZXYxalJiS25zU3REMkRqQWh3WHN3dEZvX3A3ajZDQUpVUUpMWi03Um5XeXBGUGFvOEU5Q3dyMDdEelY0TklQb2gwY2JPWm1BT1RqcjEwWE4tS0RWdEFhUl9oS2JiakhHbGR3c2FMUmIxWFdmVXNkQm1yb3NwWGc?oc=5",
@@ -34,17 +45,6 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd0I1MUFEY1NpSENHRXRreVJod1E1R3dMSzh1X0JfLVhHdkV3ZG9NaFp2Q0pTMjVvZW5xcWdHY1drby1yVm5tYTM5QkRXRDNTaFpJQUJQMTVlbVhSNFVBcE41Q3J5eVUyMEFEVTd3UXhFTGxKa3FUM2cyUWdYYnpwVDVYalBQaEg3RXFEbHNCQ0pGdHRXSnBnMkVONzR5YnlJbVJFMDdaZVlqLThKQ0ltS2wyclJRdnpsSnc?oc=5",
       "fonte": "Tribuna do Interior",
       "publicado_em": "2026-12-28T19:31:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carro e ônibus deixa três feridos na BR-369, entre Campo Mourão e Ubiratã - Ubiratã Online Notícias",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbF9xNEdvMlBFZ1BzbHdZNEJQelJNOFdUOGtrNXpCZTh4LXdJc1lHeEotZVlsX0piU29odHdCYXNHblB0c3pxYWdfWjh1WWRYN002dVlYRE1oY3A4cFFSY1cwSDN4Y3BpZTdUbmZpaDNoR01SanczMUwxWUlYQVJhMGhCbzNPYUJ2Nmd0YTViN0s4aDhIaW45UGJEYkQ3WndRbjBfdHNseG1HNTJpcjM0OE9HREQ3Tm9h?oc=5",
-      "fonte": "Ubiratã Online Notícias",
-      "publicado_em": "2026-12-28T19:09:03-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -395,17 +395,6 @@
       ]
     },
     {
-      "titulo": "Batida entre carros deixa um morto e sete feridos na BR-381, na Grande BH - Hoje em Dia",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ3FHRjh0enRRV3JnUXdhRzdRV1FlUC1WOEJQb0NRV1QxSGhEeHctdjhHVGNrRDhhalNZemhZdEZiUkdmWU1ZR0VaMEN1S3cyOWdJazA2YnY1RGxRMGpzYjBodzNMSUNsdGplSmVBeGJpaTFEU0NTa0taMk94RldaMXUtWlpEb3hrY044dlNydTZmOUVCRlk5eC1kWmlNNjdXemwwUk9LVGpEMm1CeUhELVpQUXJkTGww?oc=5",
-      "fonte": "Hoje em Dia",
-      "publicado_em": "2026-12-28T11:04:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Homem morre em acidente na BR-116 em Jaguaribara - G1",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQU1XcWtSdG1EUmFyQkozYnI3YXJEVTdNcDVIaHZSTkhPTHR3bURBc21QT25DbThTT1kyLTN0bEVfanRkS2g2SVE4YjkxQ0ptU3dVWXhxaG5BOFZFMGJ2RW1Rc053U0lHVUtxa19SS2tPYTJiTFVsQUdXOV9TcXFpajBaRHBNMHVfZnJuNmdVRi1rZU8zbXpoS081NjdjVTU0alY5QXB2NjBZVjR2ME9CNXhUOTA1YUU1Y0lpatIBywFBVV95cUxPamZRdE8wNVZpeWExWG1hd0NRNXdPNHVuYjJfMTd1MEljdFlUdE5LY2wtb00wc09fZ1RYcS1fR3V5akJuUmJOMTlmYVZSLXRzVjdHTExuSHZlTVZMVGhaZmZETkdKemIwWlZpUGNTTHVkNzNwUGE1WFhoVDZnN3VPZHNzUDhNaW5XUjFKRTAzbkFpSVIxNFp5MGQwSHB2cGplSDJyWmlWQllJMlFwYk9fZjM3SzB1dUxiQTFZSS1Bcy02ZWEyemVwRTc3dw?oc=5",
       "fonte": "G1",
@@ -568,17 +557,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motorista morre em grave acidente na BR-277, em Cascavel - CGN",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUmpVUGpOQTVETXNYZjk3NE1WeXJkZGFsNnFQMzRrTTNoNFpvM2Y4TEVJeS1Xd3dobUk2bTVPcGI1RUgwSDdLZnNFNzRKeEY2Zk9kRnRvaDRNOTM2WVR5S2dxTTl3VHMwanliY0paaGpmSE1Ga1FsbkYxZGd6cVpDVXRlQzBYNklYa3FlcHFtTzdfTEll?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-28T09:36:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
