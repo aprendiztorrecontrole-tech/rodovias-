@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-28T15:26:59.017167-03:00",
+  "atualizado_em": "2026-12-28T15:45:11.738819-03:00",
   "estatisticas": {
-    "critico": 36,
+    "critico": 37,
     "alto": 13,
     "medio": 1,
-    "baixo": 15
+    "baixo": 14
   },
   "itens": [
     {
       "titulo": "Acidente na Fernão Dias deixa seis feridos em Campanha - ONDA SUL",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZFllMktsYkdJZTRUYVVmQ3hQNkVMSXFXdks4Z2duVTRhNmw5THdqZzAyQmpCY0ZDXzlVVk9pblZ2U2ktaG1oT1p1MGJxdnk1a0JlN0w0azAwR2N1RzRCUklrck14eC1mZGVqc1c4T2g3bkpUX29TbFVDdi1GZmJ6eUFJU00tTEhnTlFsb05rc3dDUQ?oc=5",
       "fonte": "ONDA SUL",
-      "publicado_em": "2026-12-28T15:14:54-03:00",
+      "publicado_em": "2026-12-28T15:14:03-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -251,6 +251,17 @@
       ]
     },
     {
+      "titulo": "Idoso de 78 anos que morreu em acidente na BR-277 é identificado oficialmente - CGN",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVkxFUGc1QVVuOFZmeG9lY25OVnl6aTJCYW4tT21OLXFPbHRFNzd0em1lNTZNSmszYk9vMnA0MjBianNyakRMbVFoMlllUklOZVlsMmhPR0RySUNTdmpUdXZKQVN0VFpzUDZNWlktMHlaMk1HSGZGeWliOEhydW9ZVXJRbUFWbG1ZdEljTUJmc1VuTkpkSVFiWHNoSnFFd2xZY0lUWkxRbVpHTGE0R210UVln?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-28T11:02:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Carreta e três automóveis se envolvem em acidente com seis feridos na BR-381 - Portal da Cidade - Pouso Alegre / MG",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaFN5SVFLc0o4VmItSm1VWlNQWEY4OEdBZXVIdjFPRVB1UUhBU2dGcTd5dzRLOUhPUDNvZ05DMFpFNGUxU2RZb3B2dTExbjRsUjZBQXBGWUtQSDIxRTJDckhweHVLQ0VHOEMwMDBaejY1SGM3NXZ2c2R4SXVwWExZR05BdHpkQjIyOGF4U1V0RWtqT2lZOWRneWFRaTJhdVRoVVJaUXJCZ0EtMURsWlp2djNIUXBkSy1Zd1dsWmpOcmxxVW9HcWRDMVJnRXZ6aG5NLVoxTF9GZk9zbEQt?oc=5",
       "fonte": "Portal da Cidade - Pouso Alegre / MG",
@@ -361,17 +372,6 @@
       ]
     },
     {
-      "titulo": "Dois motociclistas de Maringá morrem em grave acidente na BR-376 - Maringá Manchete",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDhLOHhzWUR4MF9mNzhXSjdDYWhEVEttNEZMNFdFWk4yWE5sSjdNakxoODVLOHdxSDRLUzdVWDNfQ1czeUVqLWZEOTRidG02Snk4T2syNnhqeWktQmRMRWJmU3FRTjlHcUxkUWRZTUFvcHdVcUpxbllUQmFtNnNoQVdpUk53eWJSVUY2WTd5bWQ4bXlNRDNCcWl3NjRJLXpLdGc?oc=5",
-      "fonte": "Maringá Manchete",
-      "publicado_em": "2026-12-28T10:07:06-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Jovem morre após batida entre moto e caminhonete na BR-116, em Manhuaçu - G1",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWVg0a3VIYmk0ajFuV0EzM3RpbWt4TzZwdUF2UVhzamNtNTU3ckZKeHNQTjAzdVBlTU0tNmY5VlJxYUI4bmo5c0hFRkV1UUczVUpHS1dCLWQzb01McWpLZ3I1YUlpV1F2ZzluaGt2VEZjam4zMXhQR3AtQ0RuNy1vN2lSTndrNnR3WmFST1M2d2RXUmVEWEtJMGRJWC1ZX0xhWjNuWEJSNHpfaC0zVEltQW5TNGU1aE5CMk5JeE84SHIyRXBQYkl30gHWAUFVX3lxTE5ZSVlaX245a0YyS0diRXpGMVo1b2t0U2NwNVJMbjM0cUJTTHozNFh0VzNOREUwdlhQM2tDajlYNnpDNVBBWWZkMGx1ZS1HV2dweGxTczkzdE9MZFkxblJiZUtHVkNQNFlqUkNBbmUyWXBNYnltSkEtUVhSQ3UteERjdzRXSnhKampMLUlLU2E1SmNUczhVYkl2SFdTVlY4LU5kTEVfeHJ0Rm9oMW9iWFFFbGtPcmZtSGFib0xDRnRaQ0E2TGw3bXZjcnM3WEFSVjhtYVZqaXc?oc=5",
       "fonte": "G1",
@@ -402,6 +402,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motorista morre em grave acidente na BR-277, em Cascavel - CGN",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUmpVUGpOQTVETXNYZjk3NE1WeXJkZGFsNnFQMzRrTTNoNFpvM2Y4TEVJeS1Xd3dobUk2bTVPcGI1RUgwSDdLZnNFNzRKeEY2Zk9kRnRvaDRNOTM2WVR5S2dxTTl3VHMwanliY0paaGpmSE1Ga1FsbkYxZGd6cVpDVXRlQzBYNklYa3FlcHFtTzdfTEll?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-28T09:36:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -516,7 +527,7 @@
     },
     {
       "titulo": "PRF aponta possível falha em travessia como causa de acidente fatal na BR-277 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTctaXE4OV9SakNEUWh1ekptTlNjcXp3Q0o4YVU1aE5zVmVmeFJDWTZoRmltaFJ0enhzd1BRMTh3WGdrdE9rMFpzSEZVaXZhVFhFV0JDWG5tWHVRS0hmcVJYMmVhNXBFYk1ZQUN3aDFiaFAxcjJGV0pDR01XSmdETVdnNDVVajEtbGNpY3I4R2drQkJNQWt4VExQWTZNbll2WlNDbHJiUWVfbEtJeTNQNEp3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ubGlLb2E0Z25uNDRhTHBjeTdOdXNYLXhxS0x6enZyV3A2VXRRblVHUmpqS2hjejk3VDkwcUc4UmI2LTJBQW41elpjOA?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-28T08:01:43-03:00",
       "resumo": "",
@@ -590,6 +601,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motociclistas mortos em acidente na BR-376, em Apucarana, são identificados - CRN1.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaG4zZTAzWDh5VFNtVFh4cDRjV0J0SS1JbmMycE84N2dxY2RHaVNvN0xIaW45d3BGWFNKVUlwV2ZjeTZWcUtIM0N5b0RmamUzLXA1NjdsM2lIQjV2eVZGR0NNaURWcm4yUDBUU0VHdFNvRHVrX0lTR3dxVGhxQVJVb25RVW5FSlNqWkJpOWh4TU9RQjViQ3NLejFPdE1mYWVEajU4?oc=5",
+      "fonte": "CRN1.com",
+      "publicado_em": "2026-12-28T06:17:09-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -692,17 +714,6 @@
       ]
     },
     {
-      "titulo": "Menino de 13 anos é resgatado das ferragens de caminhão que capotou na BR-116, em Curitibanos - CLICSC",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcFZDWWV3XzhlQnQteUdCR1dJN2ZuMWNKV3o0MW1XU0dtWkhCNS1BZkJ3Z05rdXFuY0k5TF9HWl9NS3kzQmJCdk9MQ2JOM193cVcyZndXR2ZMSzd1NUNKRjRobmlOOWxEWGxsX1ZSSjg0SHpJRHBXVmpCM3FqQnRMZENBTWZjTFFxTWc?oc=5",
-      "fonte": "CLICSC",
-      "publicado_em": "2026-12-27T19:51:11-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Mais de 160 mil veículos passam por trechos da BR-277 neste domingo - Tribuna do Paraná",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWU9LNktPMFNLVkdObHQ1WTRTTGhqRzZFQjl3V0lZc0t6VGRlMDZacmEtQXMxXzdUNnVhQ1Zldk5MdUl2c0I3QmFZVzRjLVJJZnV0TWl5bC1yNWhaWXNPcHRkb3ZzMmJnVXhnSFF5T1p6aEZGd0Z4SFpWQW1XUm1XQ1dwaUlzckJDRkNWakRQVm1HQU9qNUh4Ynl30gGfAUFVX3lxTE1uOHluSV84SzlZX1JrZnh4WVUwTGlqb19lSDh6ZE4zcVBvX1FXdkhTWDYtZWR6cWFuTTNRdmZUYjZNTHh6U2RSMFFnYjB5YTJYdi0xZFdrbTZxd3NrMXJFbUFRNmJTR2c1dWJlNUpMMWJpc3lZQVF0TThsM05IUjVmZjJ2ekFDVGVmRFA1TWJDeDl5MzRvaVd6Y0FUbm5NVQ?oc=5",
       "fonte": "Tribuna do Paraná",
@@ -711,17 +722,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre após colisão com Hilux na Rodovia dos Bandeirantes, em Sumaré - RCA1",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONS1wWDRpTDJuZEFpQ05MWWg3SlhlT0IwTlRkZFpUeWpnenRFd3FvSVluYlJxaEdEbUo0NHVCNGNBenZkLXZLelZ3R0k5SHM2anRKeGhJVGtMTjRJcXlndHZiODlCdnpwWmF3LUJjeVpGcTdEVklNeVhLNDNHUW9FMXRzOHk3SGw5bjFHaXdtLTRKYmZtZ0FCbFd0U1d6dEkzRGfSAaIBQVVfeXFMTjUtcFg0aUwybmRBaUNOTFloN0pYZU9CME5UZGRaVHlqZ3p0RXdxb0lZbmJScWhHRG1KNDR1QjRjQXp2ZC12S3pWd0dJOUhzNmp0SnhoSVRrTE40SXF5Z3R2Yjg5QnZ6cFphdy1CY3laRnE3RFZJTXlYSzQzR1FvRTF0czh5N0hsOW4xR2l3bS00SmJmbWdBQmxXdFNXenRJM0Rn?oc=5",
-      "fonte": "RCA1",
-      "publicado_em": "2026-12-27T18:50:24-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
       ]
     }
   ]
