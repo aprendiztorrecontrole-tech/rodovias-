@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-28T02:49:35.890840-03:00",
+  "atualizado_em": "2026-12-28T03:31:40.603215-03:00",
   "estatisticas": {
     "critico": 34,
     "alto": 12,
     "medio": 3,
-    "baixo": 7
+    "baixo": 8
   },
   "itens": [
     {
@@ -119,13 +119,24 @@
     },
     {
       "titulo": "Pai e filho mortos em acidente na BR-153 em União da Vitória são identificados - Portal Vvale",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBOQUtoOVBqU21ZaTBtUjhNS0V6WnZjSlZSMU45T0c3bFlLQXF5VmVQbVdVcldveUd6TktBbGtmSTVlaFdnR2x4a1Z3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSUJ5SkxqMzNfWFR5SC1nNy01UFRHY1ZBVGVDUDdpSjFJMS1aVjdiMnU5OUw4ODZzNDBMVkZ5NmVUSWdvbElhQ05hNldjSWxHTDBsV09HbWM4Ry0xZHB6VjdJa0JxaTVzTllIYV96VTNqMlNmQ25lWmlFT3lqZEhkeENGM2ttN0RVSWo4WG9rUEQ0dnhwU1VINW15RDdXaFh3ZE1UUFZzRmgwVWNqN2c?oc=5",
       "fonte": "Portal Vvale",
       "publicado_em": "2026-12-27T21:23:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Adolescente fica preso às ferragens após caminhão tombar na BR-116, em Curitibanos - Éder Luiz Notícias",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcmw0SGZVbFVCOW52ZjQ5cGVDUm1DeURFbGNDNWJOc0pYUTBsU2Z1Ym8wQUVfdjZ5Rk1CQVdKQ2xiaW9LS09XaUE4Wk4tTGo0dUNndFJ2T1cwTkxhWTM5M3gwNDVCMktZeXo2cjFaY3ZhalJBakZjZ2VtUTJBQUFTeFA0MjM1TllmYlJiTWsyVVBPajBtRzRmVEpHZ9IBoAFBVV95cUxNVXFWU2lzc3lFNXBvN1hacm5QY2Q1aGlYMl80QUVmVnBJS2JtZElqOFY3WTBCVjJKLXBkS1RpNFBjMmlKOHZsLXlVQlRJZXhudTJyVmpNSHhLMExoMWxuVmpVZlAyV25BZjMzVE9DbTIwSEMybDBqVld4MWl6cENsTTFTaERmbzJGdjcyeHBtM2xUOHh6cmRFdER0TURma080?oc=5",
+      "fonte": "Éder Luiz Notícias",
+      "publicado_em": "2026-12-27T20:24:11-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -404,17 +415,6 @@
       ]
     },
     {
-      "titulo": "Grave acidente na BR-376 deixa dois motociclistas mortos no estado do Paraná - Diário Goianiense",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG1BeEhaa29iVV9qODVnMy16TmFObG9WS05iN1NoQktScEVXUXBjdlI3MUtPUDZtSjR6ekREcXp3d1dvQVh4ZTZUMTI4R0RpcDUtQ0NfZWRtX3B1Q2NJa0FyZ2lMVGt1UjctWmdVY1pjNTluU0xzWUxIc3ZoeC1IN21EckJMYVAzS1d0djY2VEh2Y19mUHQ4bzZ1bzlTUWs1RHp0a09tMFFQT0FWWUQ4eWtHa2JQT3AtRmVFcg?oc=5",
-      "fonte": "Diário Goianiense",
-      "publicado_em": "2026-12-27T14:33:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Motorista morre e três pessoas ficam feridas em acidente na PR-151 - Catve",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zV1lfSzNpa1piRWVWTFZNcF9UNjNpbWdwaVdIR0dxZy1qelQ1QmxXbi01aWpPOE1CRUVFN252ajVkc3VMRjJlQ292bw?oc=5",
       "fonte": "Catve",
@@ -423,6 +423,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Grave acidente entre motos e caminhão deixa dois mortos na BR-376 - Capital Política",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55R0t6ajdMRW4zWVhnLUx1RmpmNHpLeG9RUm1jLTdMNlpteWF6TzZfTm5QanE3Y3FFT0lfdE0yUXM4SDlITnc2TEFCMERid1pEZEVQYndXVHZIUUVheXJGNlg2aFRzMzBuZ2ww?oc=5",
+      "fonte": "Capital Política",
+      "publicado_em": "2026-12-27T14:25:26-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
