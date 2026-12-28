@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T02:35:37.810447-03:00",
+  "atualizado_em": "2026-12-28T02:40:30.288841-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -308,24 +308,6 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
-      "cidade": "Jacareí",
-      "uf": "SP",
-      "temp": 22.6,
-      "sensacao": 27.6,
-      "umidade": 99,
-      "chuva_mm": 0.0,
-      "vento_kmh": 1.5,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 32.1,
-      "min": 22.2,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 2.6,
-      "vento_max": 12.3,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Guararema",
       "uf": "SP",
       "temp": 21.6,
@@ -341,6 +323,24 @@
       "prob_chuva": 100,
       "chuva_prevista_mm": 3.5,
       "vento_max": 11.1,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Candiota",
+      "uf": "RS",
+      "temp": 17.4,
+      "sensacao": 16.8,
+      "umidade": 87,
+      "chuva_mm": 0.0,
+      "vento_kmh": 15.7,
+      "codigo": 2,
+      "condicao": "Parcialmente nublado",
+      "icone": "⛅",
+      "max": 26.1,
+      "min": 16.9,
+      "prob_chuva": 92,
+      "chuva_prevista_mm": 8.0,
+      "vento_max": 22.9,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
