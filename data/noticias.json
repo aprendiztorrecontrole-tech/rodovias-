@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-27T22:41:55.333249-03:00",
+  "atualizado_em": "2026-12-27T22:52:29.653483-03:00",
   "estatisticas": {
-    "critico": 35,
+    "critico": 33,
     "alto": 12,
     "medio": 3,
-    "baixo": 6
+    "baixo": 7
   },
   "itens": [
+    {
+      "titulo": "Bombeiros e Samu resgatam adolescente de 13 anos após caminhão capotar na BR-116 - São Joaquim Online",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeWVPLWtzUG15bGh4V0x6cjM2UnBxZ3pmc2llWlhOd2E4bjAyQzhtRl9hWWdlc1lCTUh0ay1BTkhDaGwydFdJSnNWTEZDaVh0alRpWWVLRVBrUDVsdXpwODhCSWZPcGhtekdQS3VDdEJZTEtyY0NJZ19md0o4U0N0bFNLZ1BKY0kwTmpvUnRLS1duNXJ5Z0NRdHJoOTJvcnl4T3dYZ2EyRGhUUWJNYW16MUZaWVFVcWNtZS1qX3ppYW9Nci0zbnhINVZfS3ZYZw?oc=5",
+      "fonte": "São Joaquim Online",
+      "publicado_em": "2026-12-27T22:49:08-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Pai e filho de 36 e 4 anos morrem em grave acidente na BR-153 em União da Vitória - paranahoje.com.br",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVjNzb0lsRnh0bHBZRmxhekVpRVJjWlplaEN2a1Y1blNKMUd6bVpJRkdqSW1heFZaSFRHQWhOWUNzandoaGNOSmEzdzlQVGJzVzRNWVJ5YjdGeTllYXpVR2VXLTRwLTk0dmlNQk1OQXl5UUI5NW42Z2FCZXNfcF9CSy1uVWdjc2pjeDFaX2FOVjdKWUphOENmQkk3bThnQ0lobXBFYTAyNUxRa1ZQ?oc=5",
+      "fonte": "paranahoje.com.br",
+      "publicado_em": "2026-12-27T22:42:11-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Vídeo mostra caminhoneiro dirigindo de forma imprudente antes de acidente fatal na BR-116 - R7",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZnIxdUwtcmNrVzRmMnduZXpaanN4eFZGanN6MzFVQ1BlWkhRUllwUHVZZWtZSDR2ZUNxLS1DNldlb0NPQzdIS0ZKdGpBSml6V3ZzZDZpQ2FTZW5YZjJJVFBqRm9Fc2RGSE83Uldqc2V3SC04bWktekhETHpBT1JJc19jMmotLUpiMGdlSWxITXUyekxIemxQcWd6azcwLXRpend6VDVDZ2VuUk9STWtNQ3R2YkVGN3R6X3JlSHNqbDhFNlhVWVlpYlg3YVFkWlAwVjlkTWJiV2Z6WUoxbEFSUQ?oc=5",
@@ -228,17 +250,6 @@
       ]
     },
     {
-      "titulo": "Homem e criança morrem em grave acidente na BR-153 - PPNews",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQelJIMzdOYWtoRUd5ajMyUzJoMmdLSU5JaDhLaGZ6NEpWcDJKd0tlQ2pzMDBoX2xtYUpoSEV5X0Q1dlFYWU1YM2VRQS1QUzh4VEQ1RnZOQ1V5MWN3dXRYZDdFakRBdnFlRDlKZTVDUWtfVmxLMEZtcW85NTRGaTJsQg?oc=5",
-      "fonte": "PPNews",
-      "publicado_em": "2026-12-27T16:57:24-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "BR-381 registra lentidão neste domingo, na volta do feriado de Natal - DeFato Online",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMWI2RVhhWU52UWIwa1ZsMmdWY2lUVE5fYW9Yc1MtQnlaVVJVX2Y3V2RhT0dvNGlUT1VmNmJvZmhROGNTMWtwZEg5dE5JM0JYOXM4aGQxUU1Pd2pfbk1qU0pycXpRUE1WVjI1SnhLVWRzN1pDWGdpWmlpSllGcEZvbXBBcWRvcnZJMHpjZmRjeXNpNHd1T1hyZi1pSnE?oc=5",
       "fonte": "DeFato Online",
@@ -258,17 +269,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Colisão entre carretas provoca lentidão na BR 101 em Rio Novo do Sul - A Gazeta",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
-      "fonte": "A Gazeta",
-      "publicado_em": "2026-12-27T15:35:04-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -456,17 +456,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal entre dois veículos deixa dois mortos e criança de 12 anos ferida na BR-153, em Água Doce - Rádio Capinzal",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRmJxa3NkenpVZjZUR21tTVJtWTVRU2NSNW1wa1d1X0wwTGh5MzByZjRsNVVRZm5wdUVqM2ZsYWpka1ZqSnd4Y2otYlFKWEJQTkFJMHJ6amVUeVQzcU8wRWpZT3Q3NmxiYjVXdjkzdmI3NFFXRl9uOHVKR2d2Uy0yckJMQ0tGeXkwZUNDcVRfWG02aGxnQWNMSGpmcC0xUGc4V0RHS2NJRnEwTE9HQ1E3TGlIWEt4NWRYY3A3UHhrLWt6dkVIY1FpOERhT0tKXzRNdmpTNA?oc=5",
-      "fonte": "Rádio Capinzal",
-      "publicado_em": "2026-12-27T12:10:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
