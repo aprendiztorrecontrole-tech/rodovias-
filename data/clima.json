@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T15:04:24.603968-03:00",
+  "atualizado_em": "2026-12-28T15:08:17.421906-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -344,24 +344,6 @@
       "alerta": null
     },
     {
-      "cidade": "Candiota",
-      "uf": "RS",
-      "temp": 25.4,
-      "sensacao": 25.5,
-      "umidade": 61,
-      "chuva_mm": 0.0,
-      "vento_kmh": 17.2,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 26.8,
-      "min": 17.0,
-      "prob_chuva": 89,
-      "chuva_prevista_mm": 3.1,
-      "vento_max": 25.1,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
       "cidade": "Esteio",
       "uf": "RS",
       "temp": 25.7,
@@ -396,6 +378,24 @@
       "chuva_prevista_mm": 16.1,
       "vento_max": 14.2,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
+      "cidade": "Betim",
+      "uf": "MG",
+      "temp": 35.0,
+      "sensacao": 36.8,
+      "umidade": 29,
+      "chuva_mm": 0.0,
+      "vento_kmh": 4.7,
+      "codigo": 1,
+      "condicao": "Predominantemente limpo",
+      "icone": "🌤️",
+      "max": 35.0,
+      "min": 21.2,
+      "prob_chuva": 4,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 15.4,
+      "alerta": "Calor extremo — verifique pneus, freios e temperatura do motor"
     }
   ]
 }
