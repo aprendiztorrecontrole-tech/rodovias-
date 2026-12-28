@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-28T10:14:27.253109-03:00",
+  "atualizado_em": "2026-12-28T10:20:30.525341-03:00",
   "estatisticas": {
     "critico": 36,
-    "alto": 14,
+    "alto": 15,
     "medio": 2,
-    "baixo": 9
+    "baixo": 8
   },
   "itens": [
     {
@@ -52,6 +52,28 @@
       ]
     },
     {
+      "titulo": "Homem morre em colisão frontal entre Montana e Tiggo na BR-277 - Preto no Branco",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcnRzSnk1QnlNMUhfcTRQX1NOQUozYTBFeUFrd3I0MnlxOGJFUDJoX1lkUVlpS3lwbXJyR1UyZmVsUDBMeVdxeDM1UUNubHBaN3UyRHBWWl9tdk0zQUlKaFZHNW1jRUNNS3MwY1F4Rk5KVmg5YjlnTUdDTDVnaTBaYkVITHlJQWZnVTdNbndjM3RaT2xFUlFPTnN4ZU1HY25GVEROUHVTR2k?oc=5",
+      "fonte": "Preto no Branco",
+      "publicado_em": "2026-12-28T09:54:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motorista morre em acidente na BR-277 em Cascavel - Tarobá",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUGVucUk3a1Q1Q2VmNzNvZHhkQ09RZ3dxWFF5eXFHV2xrN1BDWWRqc1lzQURMamt0UGNNMGxZZG45aFZObHM1c0trRUwtN0RZNGVkeng3RUxJa1ZScG5neHdhWnZrUUhJN1RNNE10ZEtiSllrWHBLRHUyMUhqbDJEV0lpd1hCSHFWMmVFajQzdXo?oc=5",
+      "fonte": "Tarobá",
+      "publicado_em": "2026-12-28T09:54:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Acidente entre dois carros deixa um morto e sete feridos na BR-381, na Grande BH - Rádio Itatiaia",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeW1uRmhnRDlZeXJTdWNjcVUxOGFtU1hTWV9pbk5WRkUtamNFdTlVS2Y1VlBlOUY4M2gxbkd6UjVOaHExUHZVaFpVV0RwMS01N0dRcVIwbnlLdkkxZy1oZm0xbi12cGtOdW44dWp1eDNYeHdsNFlSS3VDbFZneFVKOWtvT2t6TjdyR2pacGNZWC1kY21fVkhtdnJ3R2pPbXczMHpEbFB1WXBRdzAzMjVBZFBYVER0RFdra2lUSlJ2eFpVdHpWWVJr?oc=5",
       "fonte": "Rádio Itatiaia",
@@ -60,17 +82,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Homem morre em grave acidente entre dois carros na BR-277, em Cascavel - Portal 24 horas",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY24yTzF6bE5jUGEzeExhVVB2XzRfajVEQnFBUmdzUERXVFlqcmp2RHhKSlIxQW55Z2N4eUJFamJESTR4UmtRQjFsb19xbkpnYXNfcmktX1NvbGNHQkp6Zm11RW05WmZveU1kR0V5WXpoUW1YbzBaOW9md3IxRWZHQndnQUxZQnNCb2JQWnc1X3I0RGNkcl9Ta0ZTUjZNUDRKb2QyYW5FaVlzbFptN0Ytdi1WUmU1U2xRUG9lYkx1TWljN3VId1lOY1FjaG01Nms?oc=5",
-      "fonte": "Portal 24 horas",
-      "publicado_em": "2026-12-28T09:52:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -148,17 +159,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Motociclista fica ferida após queda na BR-277 em Cascavel - paranahoje.com.br",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRVJpR2NkSmFPVVZJRldKYlRmX1RPRUs4NzRjQUNrYTFCU1VXMHdjdjJscHdyVS0wM25yZ29VX3ZMUXIzY3VtTDFJT1U2TFpwVDRxcmVPQ0ZCVHVfNlNqc215VEc5WkpxY2JfYWZNaDY0a0lkeHJCNFdLSXlDNGFGaVYwXzNsQzNIMTlGbw?oc=5",
-      "fonte": "paranahoje.com.br",
-      "publicado_em": "2026-12-28T09:16:05-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -391,17 +391,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "GRAVE ACIDENTE NA PR-151 DEIXA UM MORTO E TRÊS FERIDOS; DOIS CARROS PEGARAM FOGO - VOZ DO POVO ARAPOTI",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSnNWWDhwNU5FWW9qaUJuOEQzWG44dkVRSXdmbWl6SDczRmdWMEJDYmc3a3FmTkJicmVQNkw5SGp2VGptcmRGT3Y5dzlsekp3SDlVclcwVU1WOGtkczVCSFVhZVdWSGxiSzQ2ZHB0NXlmNkNrM0otb3gzS1ZzX0RPMlA0RFdPUV9EZ29EUHo1YlE?oc=5",
-      "fonte": "VOZ DO POVO ARAPOTI",
-      "publicado_em": "2026-12-27T21:57:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
@@ -677,6 +666,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Dois carros pegam fogo após acidente grave e PR-151 é interditada - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFhPeWRfVnY3M2RRREVrR2hEdGxDbElLSU9GTVMteDlzc3E3Q3JISi1lRHpqZFJmdlA3Y2k3Ymh0X2VLVjJGazBXOUtFRTVXcmE0RGszeUVjQ0R1M3JNUXNyOFljNldoMmo4eEhyQW44aGExZ25FWjR1SzdzWjl0Tlo0STJlbkl4Zl9ZeW12OGowX2cxMHpaclJQUHVoMDBnNGdWb1FSRHHSAbABQVVfeXFMUG5kcTJUVThnQlJOcm5jZUhobGFHd0hzbk4yV3RIaVp3UUlIN3l6YXhGalQ2NGRvQ1UzdFFlbW5KeHFpODg0eHVzVW9kMVltZlVadU5iWFB6b3RIWXdUQmRTSy1tajRaRkRrNmdEWGdEVjRrdE5yQ3pid1o4SE9tT0dCMHBlMi1ieEVyMDlKb2Z1YzNsaFlLckFhRW5mb0FZNnNmRHdxQU9iVFlHVHFEVDQ?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-27T11:52:26-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
       ]
     }
   ]
