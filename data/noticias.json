@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T03:39:41.657209-03:00",
+  "atualizado_em": "2026-12-28T03:46:53.053045-03:00",
   "estatisticas": {
     "critico": 34,
     "alto": 12,
@@ -27,6 +27,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Colisão entre carretas provoca lentidão na BR 101 em Rio Novo do Sul - A Gazeta",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
+      "fonte": "A Gazeta",
+      "publicado_em": "2026-12-27T23:29:50-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
@@ -313,17 +324,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Colisão entre carretas provoca lentidão na BR 101 em Rio Novo do Sul - A Gazeta",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
-      "fonte": "A Gazeta",
-      "publicado_em": "2026-12-27T15:35:04-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
