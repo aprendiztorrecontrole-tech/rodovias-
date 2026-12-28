@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-28T16:43:43.413325-03:00",
+  "atualizado_em": "2026-12-28T16:52:17.860101-03:00",
   "estatisticas": {
-    "critico": 39,
+    "critico": 38,
     "alto": 12,
     "medio": 2,
-    "baixo": 13
+    "baixo": 14
   },
   "itens": [
     {
@@ -169,6 +169,17 @@
       "publicado_em": "2026-12-28T12:23:00-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Engavetamento na Fernão Dias em Campanha deixa 6 feridos - Varginha Online",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWTlvWkJNTFdmQnJhT3cxeFNnZjF4eUZOQS1WX0txU3YyN2s3dy14M2loZXd4VVlGZlZKNk1uUGZZTWExeFlGUjZrNGY3NkJWbUZ2WFRrQWRvNzZwYzRJMGNmWXFCbDZHTFhmODZOM1NBbUNiY3RqZ2FCVjQ2NmpJSm5vc3JtUF9Bc09VNzYyZ29xYXpZX20yZWF4NUlqdw?oc=5",
+      "fonte": "Varginha Online",
+      "publicado_em": "2026-12-28T12:20:16-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-381"
       ]
@@ -383,17 +394,6 @@
       ]
     },
     {
-      "titulo": "Carro capota em acidente que deixou um morto e sete feridos na BR-381, em Sabará; veja fotos do resgate - Por Dentro de Tudo",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT0RreEZleW9xMUF5V3NxNUxjXzFTNFVIMXpZbzdHUC1zaXJmNnpDR2pZM1JDQnNQNUhmRHozRWd1blp2M1d3eXFTd1J2RmtaeTFpRmVCOFJJcEhPZUFCbFhwZG1PUUJBX09xZlU2dGtNRlFhUlRoejR2NndPdElCZ0t6Tjdya19qNTlDVERNaDY?oc=5",
-      "fonte": "Por Dentro de Tudo",
-      "publicado_em": "2026-12-28T10:25:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Motorista morre em batida frontal entre Montana e Tiggo na BR-277 em Cascavel - SOT",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQkRnQm5UYTZzTG9lcUpIMnJmLURNRFRYVy1BcVRtMXVFdy1QSzUwTjd4eWp0S0pXN19SdTVOdEJTOUxqLUdIRi0tTmZWY1dIcnRHRUZaT2N0V3RMNnV0UDJGaWQxZGZhT084azNXSlcwaUdoczNPUThoVGZ1SEVZYTdWbnkxNkhxNmtjcVB0cE1uSk1oVnN0eTNmM0VLcnpfdUdQemlnSG1ocEpNOXVn?oc=5",
       "fonte": "SOT",
@@ -548,17 +548,6 @@
       ]
     },
     {
-      "titulo": "PRF aponta possível falha em travessia como causa de acidente fatal na BR-277 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTctaXE4OV9SakNEUWh1ekptTlNjcXp3Q0o4YVU1aE5zVmVmeFJDWTZoRmltaFJ0enhzd1BRMTh3WGdrdE9rMFpzSEZVaXZhVFhFV0JDWG5tWHVRS0hmcVJYMmVhNXBFYk1ZQUN3aDFiaFAxcjJGV0pDR01XSmdETVdnNDVVajEtbGNpY3I4R2drQkJNQWt4VExQWTZNbll2WlNDbHJiUWVfbEtJeTNQNEp3?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-28T08:01:43-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente com mortes na BR-153 - G1",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX2dXZUFkeDloNWlLZUJhUFdxUXRMUFZQV09mdjZuQ2NwdEFUcS1iM1RwU2dPdXJiRm1VbzczSWxLUjR0aHVmZlFsSm56amUzbEhPWmdzaV9pQ2E3NTBLdmNpVmlPa1lRSkZtMEllMGE4V2hLQkc1bEU3cmdtUHg2Mng2VElsejU2ZTVNTGt6cFRRMFZNUDgyU2NDNWh5M2VxUUpzRHB5M1ItUVlhZjNmLUhZemw2bWxnNTNB0gHKAUFVX3lxTE90R0RYYVJVU0pvcnlmNGpuZW5SdHlyZkl3ck5WMXo0bVgxVkpKS2xrdjFnMW0tekhaaU1VZ0lWTmNSUEVqYUtqb2hJWl9zTm5Fd3ZQQ0FGZWdodjRDS1hTN2FRUGt6Z0V0d25PZ01CbEI2R1NUVlhBLU5jUEtUNXpyUlQ3RExFYkNZQ296ZVhsNlc5RnVVMlZFeHBJSUptLVhfOUl4TGJ6ZjdHa0xCMDBzSUxyTmhBeW1QWXFpNE02V3ZBcERHN3YwLWc?oc=5",
       "fonte": "G1",
@@ -601,6 +590,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-101"
+      ]
+    },
+    {
+      "titulo": "Bombeiro detalha resgate após acidente que matou idoso na BR-277 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aWExZcy0xZzdkcldEbTltdGF1RzFnakJpVGNxNkZpR2hwWVpmZVdhcjMzN0l5TE1SRlI4Y29QNmRNQnllcGd5dVhoYw?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-28T07:05:59-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
