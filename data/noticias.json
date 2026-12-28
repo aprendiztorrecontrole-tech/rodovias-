@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-28T08:43:01.379146-03:00",
+  "atualizado_em": "2026-12-28T08:44:13.980217-03:00",
   "estatisticas": {
-    "critico": 35,
-    "alto": 11,
-    "medio": 1,
+    "critico": 33,
+    "alto": 13,
+    "medio": 2,
     "baixo": 8
   },
   "itens": [
@@ -82,6 +82,18 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "BR-376 continua bloqueada e BR-463 tem passagem restrita entre Dourados e Ponta Porã - Dourados Informa",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT055dC1xSlJreFBmVjFDR0poQ01TWmZsU0Y3emNKUDBTV1hVOXBXcHVEZVM1NGJRZXlTVkpYZ0JyUlNQaG1taHhYUDRNYW5pUHcwVkFuZVNXSHp3MUg2VVM3d1JaRGxXQUtwQVE2dW04YzUtel9Wa2dma2tKcGIzcThkaHBqd05rOHR5ZXNkT0FWbVdtalFidzhjODlIMU9aSm9JZGpZOE1UOUcwNWJ4Q0hTaEVNbXRLVmtDWGhLSmcyYmNla3RFUkVUcw?oc=5",
+      "fonte": "Dourados Informa",
+      "publicado_em": "2026-12-28T07:37:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376",
+        "BR-463"
       ]
     },
     {
@@ -404,28 +416,6 @@
       ]
     },
     {
-      "titulo": "Tragédia na BR-376: dois motociclistas morrem e outros dois ficam feridos em Apucarana - Cambira Notícias",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcEpnYXR3YlYxakp4R21KbjFjZTAtV29Fek5BZWZib21SaHdSYnhYc2RYUU9TSDBxZmdRM3ZkV2NzRm9IMTM3ZDkwelVHOXM0T2Vmd1RBbkExa21FOGZXaHRnMGtfbEVLU2EycWpiNElvUEdMdXdXT2w3T0VxcUJic2dJV1RWbG4taHFub1lGZ2lMWHk0dW9lS3BnMFR4QjMwRG5RdzdBM2JFQUJtVEtYSUxyWkN3amxf?oc=5",
-      "fonte": "Cambira Notícias",
-      "publicado_em": "2026-12-27T15:33:19-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Engavetamento entre caminhão e quatro motos de alta cilindrada deixa dois mortos e dois feridos graves na BR-376, no Paraná - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZHY4MXNkenE3NXVuN3NlZ3pTOGR6T2M2MVQ1OXJPUjlBSEE3bXU5b21DakVWWndfOVpwVTIxdlY5QmktWTAwU0pyQ3RsUXNYRFk4ZzY4aExpNTI0dHptZnpJOXRmTl9kUUJZVEF2cWh6Zl9qTnh1aHBuWVBGVDctTWY2ODVNcmRKWFZuQy1NNHVBQVpmdDNrazdUZzF6SGJqSkpZbUNqbVZDN29VdnBEV0p6SXdPeXE5S1d3eVhSWDFJcHJmblM5RjE2d3ZJanFlc0ZqbGMwNjhJUHU3WGkwdQ?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-27T15:30:24-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Acidente na PR-151 deixa um morto, três feridos e carros incendiados nos Campos Gerais - D'Ponta News",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaHoyeFE4LTBpR1NjOEtnazNJM1EwWHlJLS1YUjRiSzlDUmk3MDl1T1VzUEQwODBBc0lhcWlLODlGdFZpVUhBSEhQUVNOT212LWtUdW1JMU83bjdPTm1VVGRxam5lcFk0OHRmSzFNRklLRjNqcEN5UnVQUDBuOFdLQ1UwUmttNjFrOVcxQzZhNVFQRy0wMkx1SENraV8tVGl6UzJyTVM0c0d4TWJBYThFem50Q3VjdURFUzYwT2EwU0pyNFU?oc=5",
       "fonte": "D'Ponta News",
@@ -610,6 +600,28 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Colisão transversal deixa quatro pessoas feridas e uma morta na BR-277, em Irati - nossagente.info",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcXV2dnJOTkJDaVozS3dGNDAyQUlQMDQ3aXg2b1d2YUtYdXMwZUE0MGNwaWt3UFBxVDdBUmJ6NlpOMGY1ZEJBU1Q1X2FWUEVONHFlVjU2bWFNQWh2Mnh4ZWdrQTgtOXBUQWpJM2FSNko4aHJ5aWQwNHdSVWlCaUlNeGlqLUxOZ1RlVTNVTEl5VGlfOFVIajFmcHhpTXRwdDdXMmFjQm01WHJiV0cyX2c?oc=5",
+      "fonte": "nossagente.info",
+      "publicado_em": "2026-12-27T09:52:11-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Trechos da BR-277 em Campo Largo recebem obras de drenagem para prevenir buracos e danos no pavimento - Folha de Campo Largo",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX3NONDNMZ18zVjU3N1JJcXZJSGw5WmpRMDVDbjd1bGRLa0ZDcGx0eUphSnZ3Y3VVdTFWdTNOT1R0VExyVEtjdE9NYjVJZGFaMjU3YU43WGU4eFZhSHpSbFhld08xelVZUzRoamtvVE5MV0xPblgwSEtVdmo3aEJMVWZta1hmQ180Ry1vOFdSOEdiS2s5UWo3aVBWUG9YdnBMNVZwRGxaWXFRWlU?oc=5",
+      "fonte": "Folha de Campo Largo",
+      "publicado_em": "2026-12-27T09:35:06-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
       ]
     }
   ]
