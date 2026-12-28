@@ -1,12 +1,24 @@
 {
-  "atualizado_em": "2026-12-28T18:37:43.996660-03:00",
+  "atualizado_em": "2026-12-28T18:52:00.786582-03:00",
   "estatisticas": {
-    "critico": 35,
+    "critico": 36,
     "alto": 15,
-    "medio": 2,
-    "baixo": 15
+    "medio": 3,
+    "baixo": 16
   },
   "itens": [
+    {
+      "titulo": "Motiva Paraná faz obras de recuperação do pavimento na BR-376 e na BR-369 - Diário de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRW40bVllV0JMb2RlcGhfN0JCOFhkQkM4ZGpxNnlkWnJYYlI2TWtjQVkxY2dSV2pvMTFQbUpyWkVSZE9SOTZYekRTZXYtTFU0ZVpMN1RlTnBVLVVkMzNUczNKbGFVcF9iNGtBWEphVVBTNy11alVjdXczMENfTzRMRmNiM1JLTDhZMVlJTF9IZXc1QTBQUHVGQjYyYmJ3WHI5eWdfd1IwOGdET0wzTUJkTTRCZFI?oc=5",
+      "fonte": "Diário de Curitiba",
+      "publicado_em": "2026-12-28T18:37:03-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-376",
+        "BR-369"
+      ]
+    },
     {
       "titulo": "Casal fica ferido após carro bater em mureta e capotar na BR-116 - aRede - aRede",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmVwTmJUM3ZuNkhaQTgzMkFXLWFEMVVIQkQ5VlF6T0tqY0xHd0ZDdzYzV2JlZ0ZDMVJvUW44UWRhakJHeXc5MzducVVaRW5FNkFlVGNFU1Vkekp3VlJSSDR3SE5DRDFLbS15SzRaRWdaM0s5Mmt2d1lWblI2TFlGaExydW8zMHVvN0FqVHVpajZQalByZmhuVU1tUHFKbUN3elExSm5R0gGuAUFVX3lxTE5ZZWlwTEdOMFhfdFo3UG5Wb1lZQ3psanI5YndvanEtQXVFa2JFMmNwNXhEdUFvRXNZbXhFYnAzeVJIcjY3QlAtY05YUWRDemFkbGpQSU1wZE5Gcl9JcWs5Z3dwN2dzXzM5TE5ZZWFneE1peTlRTVV3RlpmQlJsYXhXd0M2VkdOTUU3cGJqdEkwMWw0azNSS0xYVWM2QjlPeVduRklVWDRGX21GNWtMdw?oc=5",
@@ -744,6 +756,28 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "GRAVE ACIDENTE NA PR-151 DEIXA UM MORTO E TRÊS FERIDOS; DOIS CARROS PEGARAM FOGO - VOZ DO POVO ARAPOTI",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSnNWWDhwNU5FWW9qaUJuOEQzWG44dkVRSXdmbWl6SDczRmdWMEJDYmc3a3FmTkJicmVQNkw5SGp2VGptcmRGT3Y5dzlsekp3SDlVclcwVU1WOGtkczVCSFVhZVdWSGxiSzQ2ZHB0NXlmNkNrM0otb3gzS1ZzX0RPMlA0RFdPUV9EZ29EUHo1YlE?oc=5",
+      "fonte": "VOZ DO POVO ARAPOTI",
+      "publicado_em": "2026-12-27T21:57:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Retorno do Natal deve levar quase 303 mil veículos à Fernão Dias nesta segunda - Portal do Holanda",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQlNDR1ZPTFh5amRTR0NiUVlkTlk3V1EwNEZ3UDhySHJhS0M3cGdWNWpnYlBXeVlrNTlkc3VDV3ViYUJWNnp1dHdOVG1tb051UkdreF9jcHBEcVBDdkNVSnAwY2ZKcEJ6SzQyempsY3RwcUtaXy1vS3hhQU5JQTZjOUVnZ1BWblV3MEtVVEltYk9vQk85RzFBMVRlOVQ3cUdvMjJIM0dkMGpneWEzWHFnamk1UVd4X0p0YUZKejhrc2N3c3JxUm5MY21KTUZxUQ?oc=5",
+      "fonte": "Portal do Holanda",
+      "publicado_em": "2026-12-27T21:26:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     }
   ]
