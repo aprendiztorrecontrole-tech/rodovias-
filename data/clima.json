@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T19:18:09.118163-03:00",
+  "atualizado_em": "2026-12-28T19:19:55.708643-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -290,24 +290,6 @@
       "alerta": null
     },
     {
-      "cidade": "Cubatão",
-      "uf": "SP",
-      "temp": 26.7,
-      "sensacao": 33.1,
-      "umidade": 95,
-      "chuva_mm": 0.13,
-      "vento_kmh": 6.6,
-      "codigo": 95,
-      "condicao": "Tempestade",
-      "icone": "⛈️",
-      "max": 29.8,
-      "min": 25.5,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 8.9,
-      "vento_max": 9.0,
-      "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
-    },
-    {
       "cidade": "Jacareí",
       "uf": "SP",
       "temp": 25.4,
@@ -396,6 +378,24 @@
       "chuva_prevista_mm": 12.6,
       "vento_max": 15.0,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
+    },
+    {
+      "cidade": "Betim",
+      "uf": "MG",
+      "temp": 30.1,
+      "sensacao": 29.9,
+      "umidade": 41,
+      "chuva_mm": 0.0,
+      "vento_kmh": 14.1,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 34.7,
+      "min": 21.2,
+      "prob_chuva": 4,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 14.4,
+      "alerta": null
     }
   ]
 }
