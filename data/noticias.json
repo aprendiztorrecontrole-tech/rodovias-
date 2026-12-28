@@ -1,21 +1,131 @@
 {
-  "atualizado_em": "2026-12-28T10:45:36.754969-03:00",
+  "atualizado_em": "2026-12-28T11:25:50.785734-03:00",
   "estatisticas": {
-    "critico": 38,
-    "alto": 14,
-    "medio": 2,
-    "baixo": 10
+    "critico": 40,
+    "alto": 11,
+    "medio": 1,
+    "baixo": 12
   },
   "itens": [
     {
-      "titulo": "Motorista que morreu em acidente na BR-277 morava próximo ao local da colisão, confirma PRF - CGN",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOGZ3Wks5Sk1RSHMtc2R3dHBQczVUakZ1WkNIeUVQQXgzb1RPOVJZQzh2YmV6YWljSXZ3eVk5NG1TWEZ0V1hFQkpxWTZlYmFXcUhpTS1tMGVja2VPWHZOU1phZ0RxY214Q0V1V2ItS05yUlVVV3ZtUjlmNGNzRlFXdTdZUEhZN0FmTVppVzFzYjJ3ZThoZnpXN1UyV05ZN3lkQ09jMlhuQkZhOTdzTERGNmpMLTR4a0ZTVFZkRmpzek10MU0?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-28T10:38:00-03:00",
+      "titulo": "Colisão frontal entre caminhonete e carro deixa um morto e duas pessoas gravemente feridas na BR-277 em Cascavel - RRMAIS",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWFJxdll2UTVyWWRYOUNwY1dYQTNTVHU4eXd5NEpIbjlfNDU4enVOYnR6NXBWSlUyODJqVXBaNjFqNFZkX3l6cnpKZ3ZWb2oxSmRHWGFqRUFJTThFWFJFQzE4QjhubFM0TUVER2cxX2ttdEZjLVAwOWpQVzIxYjVDYVVaeTAxSUxORzFBaml5MWthc2g2V0JqZjdScXM4TzdZaVFxdEl1dnlHRE8wSWZ5Rk0wMk5la3ZSVnVpdjFnVHZFRTJnenFVMENIaTFybWpTSEMyakgzeklUaTJ5T0RwSTFvczJucmxocEhnaU9CekdIWG4xM2Vr?oc=5",
+      "fonte": "RRMAIS",
+      "publicado_em": "2026-12-28T11:16:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Engavetamento entre caminhão e quatro motos mata dois na BR-376, em Apucarana - Tá No Site",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNTNPdzhSVVpaUHdmZkltYTAxSjQ2Slo1Mk1sakVIZHpHUVBTNEJRbzZNNzRBRlBvWnZhUUhDczBHUVUzWVhkSUhHa3ZpOEVPVWR6UzlMMnUxd1NVN2tSdFA4bXI2OUhsWVZrSUFjZzJqMzNhWkxOLWJWOHprYml1NXhxeDhkbllQTVEzNGVxTFNzYXBUWUl5NWhlVHlVNGxXZ2pwQ0ltVzNDYmoybS1HXzlwVGdWZDhLbnhIUmFCaw?oc=5",
+      "fonte": "Tá No Site",
+      "publicado_em": "2026-12-28T11:06:01-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Crianças sobrevivem a acidente que deixou mãe em estado grave na BR-153, em Porangatu - Mais Goiás",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa2xmbDR2YXJJTHhtZ0ljSXNwSHpnMzVCVEZ0RGYtNHVGYVBZcGxLTjc3bWJEWGRXb3FfTDVMc2l1RDl4YzZSMlhvQUk4LTFaTlczWmdaNjFRR3dOTDN4Nm9sU0YzZV9iaXJLMVgzMkExN3R0akR3RGEzU1dpTWxEcmVtOXpNcnFWMlJ4aENDN0gtVWJ4LTc3VDNIZkh5Qk9FSWJZY0R2NXJkbEN5RkdQWVJVeWI5aEpsUUVWTmlwcw?oc=5",
+      "fonte": "Mais Goiás",
+      "publicado_em": "2026-12-28T11:02:38-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motorista morre em batida seguida de incêndio no km 227 da PR-151, em Jaguariaíva - Tá No Site",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYjJseXFrcVYwdFRJMGFvbHJ5WHhSc2hQYzFrQ2Y4MkxvVmt2N2stN3R0cFN1NEpHSnotTFNpN1hpR1MwNk5pQXVEaVVxaVRsajQ5Wld5ZDgzWm9sUTNTUlBmVUJ1aDdEcE54YzRzUnNkeERjcENSbDhHWHE5amVKU2tTX0luZnN0OW1sSXpQU09DcFpQRXhQTWVWcEpfeV9mbDdxbEJXMkFoRkU5MXZ5ekk3ZHMtbGxsUEpLN1BuSFY3XzNN?oc=5",
+      "fonte": "Tá No Site",
+      "publicado_em": "2026-12-28T10:54:03-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Idoso morre em acidente grave com batida frontal entre Montana e Tiggo na BR-277, no Oeste do Paraná - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORW91NFNPanY2R3VHR3BwcFlnSEN6NHRYckpfSzRiRHRoQ1o4QlNMbWZIUXItSERIblpXVGVQWC1pWjg1U2Z1QlRvRGVwekNNb1R0al9pRWtZcURDRUE1THB4a0tTcDlQVUNBNzhwaWFpbjR0dUN0UmFHT055aUhfUXRxVmNfYVhXYjh6TUZLN1p4NTdkNTAtOEtBVHU1OTZuc1hGVGg1dEtjREp0a3FRRkwtS0xSMFhkUFVqMWpkTnBhelpOZFJZV251QWVqS3d50gHWAUFVX3lxTE43a2NiU2ZGQTBIRE5lSUc0WkVaTjgtSHNLZEUzdGtIWFlSZDY4LWFmQTlIbTkySFVNWHJjUU9wSXB1T2NyX2Jqa08zNW1jY1ZBbXlLYks1QWRYUlFSOWM2bTZ4bm9pblVlTFFHMXQtTWFxZmprVWlYc21HUUw1Rlh0aVBvNHZyX1BIRVA4czh4bDZla0pGUDdEY0R6Q2MybFZ1cmplZGZBZGtZZW8wN2MzS3N6ejBwVWxGMFdrZU1WQmxwLU1ITjdlUmt2dlBXa0M2Yk40Q0E?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-28T10:54:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-381 em Caeté deixa um morto e sete feridos - Conexão 424",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWG82Y1I2aVhXX1dQSGpzNW9ROHgxUjhmc3dIRDgtaW9SWC1UWnpFM0dLa25QLXBzaTE0ZzFrOC1RdHRBVEg0Q1hiUDhuSV9sWGw0X0hMNXJ5MWgzci1ZNmVnckFBVFdSbGt5TkV3Tk1nZjh6Nm45WXU1b1dwYWhVcWlyWk93dlFCVjdndkNQMEwyeEpwRG1fOXU5ODRtLUN5eWRRQ2pYcw?oc=5",
+      "fonte": "Conexão 424",
+      "publicado_em": "2026-12-28T10:53:14-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Ciclista fica ferido após perder o equilíbrio e cair na Avenida Bandeirantes, em Uberaba - Jornal de Uberaba",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZU1YMGFOZ3Z0Uk1wbDA4MEp1bE84dmJEUDA3eWQwUkZuaGFHczctUkM2LU1IU1lnaC1UWlNFZmEwMG5salRUQ0Y5N1V1QUxqT1dSM2dQWk1rRHdPc2Ytanc5YTlXa09VbHRjczYyeGhCV3J1WEM5Q2ZHN2dwTGNKejNkNFNDQ2w1dy1nMTR5V20wc3NTWjh1ODNqWXQwUS1rOVV2dVhLdVc4UV9TdHg2X0N0MXhYUHZYampYZ1BGN3Z4MFltTkJBSkNfd3hwWUM4UDAw?oc=5",
+      "fonte": "Jornal de Uberaba",
+      "publicado_em": "2026-12-28T10:52:36-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-348"
+      ]
+    },
+    {
+      "titulo": "Uma pessoa morre e outras sete ficam feridas em acidente na BR-381, em Sabará (MG) - R7",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM3VrQ0lkaTRDeFN3bm03MHVTMXc5T28tTXpyTndEWXl2MXRGbXd6VU9NbVRNQjhOaEwzZmhySV9EVUhTTkZnSDJHTFJCQmNwYXE2Y2puUG9Sd3lzV1d6NDlZam9wZi1yNFpMOGxCZC1ZT2pNYU1LVUdFcF9JRG1fRWVvVzhtT0VCYzBYTDgyLUlJV0J3ekdxOFI3YzVlaFFiY0tCbFgzYjlSLWxCOFAxRlNCcVY1TXRqSU9iZ3pJZV9ad0xE?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-12-28T10:48:37-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente entre dois veículos deixa pelo menos uma pessoa morta e oito feridas na BR-381 - Impactto News",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPclNZcXpQNTlRWkF2OGluVUN0OVRXQUcwdG9VUkt4eHhRY2EtN1VMV0VELXBNZ3R6ZDlxQUFRS05adnB1cDk2U2d1NGtrUEdQVmZMeDdQd0gxcjliaFhYc1FwVFdKUWg3anIyWmlld0pPc01DQ2Y3ZGJzZUNtRTgxVmp0cnBvQzZIWXhGSjJFTTJVUjJSQm9tTU82LUZaRXZYUjl4T2hPRENXM2FRXzNtUEpKd01wcVNqUnJLODRvMzJKaW9YT2xQZS1rUQ?oc=5",
+      "fonte": "Impactto News",
+      "publicado_em": "2026-12-28T10:42:07-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente entre dois veículos deixa um morto e sete feridos na BR-381, em Caeté - G1",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbWJGMWttVlFkOEotbkhqakxRQjgyWFM4NVhta3NkZVdFMThXR0ZOendMM0ZqcFdaOGdGSkd5MjdQNHNRcjl1ZU9CWklvZS1WMXRFYjhUV3hGOGJjaWkyeVUyNmMwdDE1MGM5a3dXZFZjRzAzRjBXTHMzQlZydGxlRXRqckR3VFBlTVdXWHk4OG1yWHhHb0x1aFFqaGdYQjlSRWxuNmsxdmd5UmRKbFl3ZzdxVHhrWVhUdjlQYkNhbmlHMk5vSDJEMWtjTy0yUlM2WWZnSUd30gHkAUFVX3lxTFB3OGVsWTVhLVhoclVNdnVlV0VVcTNyZE9MSVI1MVZkZS1JU3ViSmRZNkZBRWtCd1A0OEVPWmFhV2dISWlzNEtOeDBzTy16UmxPR3d6XzhDS2lycEM0TDk4Vnh4T3BYLTBGNkNmWFlVaXFVM3BoVjF2LVloRElxT25weTZLZ005eVYzNnZzTFJCcGRDTWFCR1ZKd1Z1M21WempRLTJWb3ZRTXNCQkoyaHEzYnlMZ0lnb3RfTER6azd5QzRTRVhWSGRKdTRPaHIwcFYtNzN0NVdlTkUyN3M1Qktvb01taA?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-28T10:40:03-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente com capotamento deixa um morto e sete feridos na BR-381, em Sabará (MG) - 180graus",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMG9MRWZjUk1rRkxZOHZMQU9EVnNIbzZobHUwRmx6cll1dEZjaFZqX2RkVnY4Q3BkMm5PMk4zeDUzajhwdEVBNjJEZHRCWi1oUUdJNkpqSkpkQnpYR0EzZDZsdXdWWTNhcHB0WW5kQ2JpU1MyMEFSZ0xCYmRwOEdZS3RCTnV4Q3VHV2swTDNTakhnS3NCWDdNZXRpRUVvd3VDV1BQRjFodU91TGpr?oc=5",
+      "fonte": "180graus",
+      "publicado_em": "2026-12-28T10:37:03-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -96,45 +206,12 @@
       ]
     },
     {
-      "titulo": "Motorista morre em acidente na BR-277 em Cascavel - Tarobá",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUGVucUk3a1Q1Q2VmNzNvZHhkQ09RZ3dxWFF5eXFHV2xrN1BDWWRqc1lzQURMamt0UGNNMGxZZG45aFZObHM1c0trRUwtN0RZNGVkeng3RUxJa1ZScG5neHdhWnZrUUhJN1RNNE10ZEtiSllrWHBLRHUyMUhqbDJEV0lpd1hCSHFWMmVFajQzdXo?oc=5",
-      "fonte": "Tarobá",
-      "publicado_em": "2026-12-28T09:54:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente entre dois carros deixa um morto e sete feridos na BR-381, na Grande BH - Rádio Itatiaia",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUnljMGJ4bEMzbDBodTJOM0tkRDNhY1h4MEl3c2FMaUVkTmxzSXptd1J6SmF5SEdpTnRaTG9IbUhPdXhvdDA0dDNTVjJ6eWppTUFLNXpnVmhxUk94a3dRYVRXWWtVa0pnQ18weXhoY0JRNllObk1ObVQ4ME53MkU3U05JSHMxd1BsNlNwRzNsekZ1NmkxTWZ3UTRaSDhFSzRqRjFvRDdET0czYVdSc2JRUVk1a1phU1ZUWFB0NFlFSXYwV2My?oc=5",
       "fonte": "Rádio Itatiaia",
       "publicado_em": "2026-12-28T09:52:41-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente entre dois veículos deixa uma pessoa morta e sete feridas na BR-381, em Sabará - Itabira Online",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNmdTNEFObkJRLWxpU3J6VG9SRmlDOE5CaXA4c1FtY2NDWmRnMndkZXNMVjh4czJZZ2V6di1qRWNYaE9pTC1UcDZvZnVwMHJ0VmRaZExxbU1Sb3U1STg4SkV3RDFmTTN1WDlITzVJWWgyUUl0U3ptVFBGQS1MQzNjTzVyYTU4SmRqTlhsb0FweGpjWFhZZkR3a2FMcTRWd29KTHJPV0NXM010dDNGS01DRFA4RUIzd0RyUktTRWZjMjF1U0NHRXc?oc=5",
-      "fonte": "Itabira Online",
-      "publicado_em": "2026-12-28T09:49:18-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Fernão Dias terá obras e interdições pontuais até quarta-feira antes do feriado de Ano Novo - Lavras24Horas",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX1FUN05vdzZlQ3htSlJNMHY4djdickd0aWhkWlFlTEJ6MU5ZX0hUTVp2RTBDbzg0Y0hOaVZtdk52NHdaU1FMc2F6TlVTUGdYNzQ3bXotNFl6U080cHk4MmZmWnFiRUhhTllNdEtTbGlQaEh3X2NSMm1lMXdtc2dMTldxRzNhb1dMTWZfTGRfUkR4b1JpN1hLRFNJb0JZSC16UXJoM2EyZzN1enFlckswdVVrRlE2dElPN1BySmhlcVZFaGR4UnlMZk9XTUE?oc=5",
-      "fonte": "Lavras24Horas",
-      "publicado_em": "2026-12-28T09:41:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
       "eixos": [
         "BR-381"
       ]
@@ -181,6 +258,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Motociclista sofre queda na BR-277, em Cascavel - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd2xvZGkyLWY2MlB1LXQwejZ1aUJOUTh3ODFuVTg1VTFEWWdCYU9HZjcxYzlKOEhhd2xPX1d0eDlLZWVMeUYxY05xTDhiZmMxQWdRbDB0X1kwM1g2RGVwUW94UmNNMHRlMDJIUVMwUnI3ck0tMWtGWDVOd2FsYUJjcTJSb09EN0Q3ZlZ6NkhTY19LcGc?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-28T09:21:47-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -272,6 +360,28 @@
       ]
     },
     {
+      "titulo": "Idoso que morreu em acidente na BR-277, em Cascavel, é identificado - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQUN1N3JXellZRVk4TVAzOHdmUEx4Qy1BaEE4T3lwQjRtemQ1Wm1wV3QzaHpPRkR0dExNS3BOZTJmR3VkbVo5WnlIRWZZNlc1QWhrR0hJdDJVRFFXaHNnckNmVjVlclBmUkRGQ0xXZjRDeDQtVEl6R3lmNXY2eEh4ZmNZRWliUG5SOEFqRHZJLXZSZWxOVTJRNHFob2FUQkdXelE?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-28T08:09:51-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "PRF aponta possível falha em travessia como causa de acidente fatal na BR-277 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTctaXE4OV9SakNEUWh1ekptTlNjcXp3Q0o4YVU1aE5zVmVmeFJDWTZoRmltaFJ0enhzd1BRMTh3WGdrdE9rMFpzSEZVaXZhVFhFV0JDWG5tWHVRS0hmcVJYMmVhNXBFYk1ZQUN3aDFiaFAxcjJGV0pDR01XSmdETVdnNDVVajEtbGNpY3I4R2drQkJNQWt4VExQWTZNbll2WlNDbHJiUWVfbEtJeTNQNEp3?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-28T08:01:43-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motociclistas maringaenses morrem em acidente na BR-376, em Apucarana - Maringá Post",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX2hLVlZaYXlWbDBGNXdCeWxyNWsyaXhob2k4Sk81aUFja0oyTTRkOUtpaDMyZUJ6UmZDRDY3b1dEcEVUWkhMc0dzdGtpcWQ1ejVpekpCOUszY1BMY2tlX2VhUXpPd3BzaHR2TWU4Rll3Qjk5czEtMlNCM2VBMG54UHJ2WkI1SU8ydW9pc1FxMVRoYjhSaWZVWDBLMVRFUlZvaGZ3WjJTcmpYNVE?oc=5",
       "fonte": "Maringá Post",
@@ -328,28 +438,6 @@
       ]
     },
     {
-      "titulo": "OVALE: Colisão seguida de tombamento deixa sete feridos na Tamoios - sampi.net.br",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY2JLQms5WlRMU2xvbUhlbXh1QVRERTE4QVdZVDBQYVpUMC1TN1dWc1ROXzhSOXhHNVFiaE9xVERxWml6X2FSTjFEdm5QdHV5M3JIRTAtTVJuV2ZXVlNNN3JqUnZ2aFJGUm40NnlZMFJKOFo3SlN1elprZ1ppRklNMHdwVlRRb05qS2N4Qm9XWlJZa3VJY2ZSdGNQenNTTmxYRmI3LUdiUDdHOFZsNWFLZTdudUV6d2pBeHNpc2ItazZvVkYxVXc?oc=5",
-      "fonte": "sampi.net.br",
-      "publicado_em": "2026-12-28T07:30:35-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-99"
-      ]
-    },
-    {
-      "titulo": "Bombeiro detalha resgate após batida que matou idoso na BR-277 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVU51NjlNazRfeWdqamFXOWsxb1FEWnlFZ2Nic2FvQ1kzVW1HZGZkRVYtMTYwQjNncUtMemJJcUQyb1I4M01qaHk1eXZvTG5mdFctbjBQNlVPdUVhNDhRREtTTzJQa0JzNlN3WkNRUkpSd19rd1Z6Nnk2VkZTNl9VbEJXU3hyZG4zQWNvVnkzWXJDaFpxV0p4TDBabkstZw?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-28T07:05:59-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente na BR-376 mata dois motociclistas e deixa feridos em Apucarana - G1",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQlBnTW5ZTWdBVk5wSldjSHhYanRLWFpyNkZzb3g5SUhvZTBndThadU1ONHItVDdRaW9GTUtHc3N3Y09WNmVvYTdtMUcyS0tPTWZ3aDJhZFI5bmxNY2tRTEVfbEFteTJQSDZaY20wZUR3aTVTeGNpU3dtRExfX0pyTVpZTGVVS0xOWDFIMy1nZks3Z3VrVnlhQjNzc1hfYml2Q2g1cE1jcERUSTJ2R1V5blliSTN0aWlGalptc0YwZ2R5RXFSV1lfZV9XdkpEdVVyOG0zYnU4d2trMGxJVVHSAewBQVVfeXFMTjY3bFNlX1l5VHMzRlZvVko1T0ZOMHhQSGJSdzVLTlp1ZWdMWVUzWGRqd0QtS3cxVUp5RzQ1QmFJdVQzS3pzcEF2cWp2Tk14TjRQcEpkOUZfbzRlZE03eEc1WkhPZEhWWUQyUWJkbWNRR1BpVjlWNDZlSDZxTWh1cUpfak56LW1HWjdvcnlkWTVqTnlYNG1iTVJhbF8wRU1lMG9vUmRlY2pmV2NiWnlMalphVHNHbThMQUJqVk9yYWM3dkdfcTEzZHVQWTZVMUtJclFmNEJDZVZ4UUxsSzFKTVEyVllhM3ZrRzhCM0M?oc=5",
       "fonte": "G1",
@@ -372,8 +460,8 @@
       ]
     },
     {
-      "titulo": "Batida de frente deixa um morto e dois feridos na BR-277 em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOanZ6aExROWhsQTVxeG1nQ2NjaEZQcXl6bmtCcThXM1NqREdDcDRJWHFRR1RqaWt6ZHJCa2FsVlUtNGxlN2prOVJQdTMzZ281SndEdHhpemxoNzVkbnc4RVFLT0dQZjA3SXpyRXRicjZPeXRTNm91VFMxRW1aa3lKbTZEUEZPRml4M1k3OG9FaFpMelFLOUJaY3JIbUNxRDc1OHJtRTZB?oc=5",
+      "titulo": "Batida de frente deixa um morto e dois feridos na BR-277 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFkzSUFIU2Z3TmI3blhXVW1KdGpiVVkzYzVYb2s1ekowcENoc2QxZElkdVI1Vm5rMm1iSDlwdmVZNzVFUEcyZEJyNW94UUl0eFJRdXl5aXNiR1BkM3ZuNDRYX3lCM2d2ZV82d3d5aWpsa2NGTkJpYWtDQ1l6R1dCLTVwaElneWNRUlJ6cEh6VDI1SVA0ZHc?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-28T06:36:41-03:00",
       "resumo": "",
@@ -383,14 +471,14 @@
       ]
     },
     {
-      "titulo": "Batida de frente deixa um morto e dois feridos na BR-277 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFkzSUFIU2Z3TmI3blhXVW1KdGpiVVkzYzVYb2s1ekowcENoc2QxZElkdVI1Vm5rMm1iSDlwdmVZNzVFUEcyZEJyNW94UUl0eFJRdXl5aXNiR1BkM3ZuNDRYX3lCM2d2ZV82d3d5aWpsa2NGTkJpYWtDQ1l6R1dCLTVwaElneWNRUlJ6cEh6VDI1SVA0ZHc?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-28T06:36:41-03:00",
+      "titulo": "Motociclistas mortos em acidente na BR-376, em Apucarana, são identificados - CRN1.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaG4zZTAzWDh5VFNtVFh4cDRjV0J0SS1JbmMycE84N2dxY2RHaVNvN0xIaW45d3BGWFNKVUlwV2ZjeTZWcUtIM0N5b0RmamUzLXA1NjdsM2lIQjV2eVZGR0NNaURWcm4yUDBUU0VHdFNvRHVrX0lTR3dxVGhxQVJVb25RVW5FSlNqWkJpOWh4TU9RQjViQ3NLejFPdE1mYWVEajU4?oc=5",
+      "fonte": "CRN1.com",
+      "publicado_em": "2026-12-28T06:17:09-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
-        "BR-277"
+        "BR-376"
       ]
     },
     {
@@ -622,94 +710,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Uma pessoa morre e outras três ficam feridas em grave acidente na PR-151 - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYUk5LUhTdEJiWkhGMzBTWC1xMTBicHM4bXRmWUJvYkd5Q1cyZ2pCemR3MUdKTG5hYjdKOWc0UEdnOGdlUmtqRExiNFJDaTV2NU1lTDJtUXJxallpS0NUeUdtTU8xdllQTlFaWWlBVFlHcWhHc1oyTGxQNUM0Rmo2YkxicGU3SEdTSzBtd0lNSVV3UnNjVlZjSy1WenpnZkJHWnprbHN0RExVRUFDYU9CaS1R0gG6AUFVX3lxTFB4M2VlUVQtMmZ3VWVkLV9sbU1kWFZJVU1pZGotSGJxWXpwVFFiSXFtdmVpdi05ZnJqUVRGZmF3YWp3UkVMLTE2SmpNSDVZOVpEUzYxamlUa3BRTjZSSzVyaEszWE1zVWF3bnB5Yjc5UXF2ZTdRb0JFWnN0MUhqd3lxS0dvalRzcUVOUFMxRjJDWGZ6ZllHRmREUlpNay1HS0VmVml6MnVRbnBOcV8yd2hnVk9YdHhrS3BuZw?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-27T14:51:40-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Acidente com capotamento e batida traseira deixa quatro pessoas feridas na Fernão Dias, em MG - G1",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSnZwY2lNZmtTWnd4RHBhbGVMNWtWaHBhcDBTc0dxZ3ZTY3U1N0VQbC1IWHZoelhCaG5KTm9yNENwR0lUMmJER3NiWlR4NHdOWHk0QldIcnNwemh3ZVUzVUo1alFOMC1CY09pbUF0V1dMVEUxN0JFbnFTZXprNjZyRndiYjJaanUzSGh0U2dGNGFSWUtZcmFhddIBpwFBVV95cUxQZkljeVplZ2RRNkExZ0lFV1p3b1o4c25teVlicG02VHpRNVVZSVNZaE9aYTVTbmFFT2JuWWdNdllRUklBQnBUd2Fqal9rTS1EOW9wdFo2a21VUjlmbWg5WDVKQmVrVFJaOElzTFhVYjEwTE9IZVVWbHNKM3JYdjFEQi1EZ1ZaVEZUc0NqbFM1NkVzMjFtUm5rZmFDXzNyVlIxUEpnMzRQbw?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-27T14:46:56-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Veículos pegam fogo após acidente na PR-151 entre Jaguariaíva e Piraí do Sul - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbVFsd1V1MUphQ1l4ZDh0ZW5XTy1mS1NOUTlkeG8tUW1BS2Z4cllhZC1CWjVpdFl0N2hBb0h4alVtQlpLWlloTUNFNEZIUkFPSE95RWs5YW50UjB4ZS1NVXRENjRJZXo5NzYzeDdjai1RTER2dWdpOENTQzhfZHh2dlBZVDd3aElfdUw2T3hzUUhnYzJNc3RydXU0Z0hsbFdZdDQydQ?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-27T14:37:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Grave acidente na BR-376 deixa dois motociclistas mortos no estado do Paraná - Diário Goianiense",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG1BeEhaa29iVV9qODVnMy16TmFObG9WS05iN1NoQktScEVXUXBjdlI3MUtPUDZtSjR6ekREcXp3d1dvQVh4ZTZUMTI4R0RpcDUtQ0NfZWRtX3B1Q2NJa0FyZ2lMVGt1UjctWmdVY1pjNTluU0xzWUxIc3ZoeC1IN21EckJMYVAzS1d0djY2VEh2Y19mUHQ4bzZ1bzlTUWs1RHp0a09tMFFQT0FWWUQ4eWtHa2JQT3AtRmVFcg?oc=5",
-      "fonte": "Diário Goianiense",
-      "publicado_em": "2026-12-27T14:33:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Motorista morre e três pessoas ficam feridas em acidente na PR-151 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zV1lfSzNpa1piRWVWTFZNcF9UNjNpbWdwaVdIR0dxZy1qelQ1QmxXbi01aWpPOE1CRUVFN252ajVkc3VMRjJlQ292bw?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-27T14:26:36-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Jovem que perdeu o pai e o irmão em acidente na BR-277 permanece sedada na UTI e precisa de doações de sangue - Rádio Cultura Foz",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaUlZX3dUc0RPNDl5cmpyTi1jcDJRdFhGS1E0c1BPdVY0djhZUlQ3SnBnbzFzblVaV2NwdWhjMjF0RVpJN3hhSkZOZHFvZXVxTFBXV2tYTk05U0VoZXZPYXRYSnNxMUFXNzZmbW0xUjhQQ0ZqU3paOWdOMkJQMl9VSDA4NWJZTnFNNTVLNkVWQkJjb0xwbG1ITndpSGdSSUVDZjN2REJjMXhSejE3Y2QxVHFzNk12S2FOVDBfVUhGck9oSnZrSVhIcHpZMEVfN1JFME9QTmhqRlNiYzJtdFdubjg0RjlFSUpnZFFkdtIB8gFBVV95cUxNTDNjQTVWcDE3QzdGUVJyc2tyXzVUNTlFbkcwamN0M1d6b09faW5JSXR1blRLbGp4MUhFTkEwRjAzNk84WER6eEFZcGZyOEczUHZsOWpreWpVSUZ1WnI0RXNDN3VOakFJNVpvcTR2WWVSdE5sRVVOX1l3bHhWV0VCWXE5NHUwQUpER3ZldTJoRmNaOWZTc084YThrcmF4VXpkSlN1UTFvZzNDTS1QME9TOHA0LUtacEdjVFE3WXNub0xzQzRTdHY2SkdrdFYyMjJMa3N1S1Z3OU9iaC0yel92UnBBdU40cTY4NzNWdUdvZjhFZw?oc=5",
-      "fonte": "Rádio Cultura Foz",
-      "publicado_em": "2026-12-27T14:15:46-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Colisão mata motociclista na Rodovia dos Bandeirantes, em Sumaré - Comando Notícia",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd0NfbzhHakxuMWc5LXM4YnVjNWlPRGdNOHBwcjhRV2oxQVVSMzhpM1ozU0hnTEg3Z2VScC13MWJZVUR0VFRPLVJNWFpvYUhRNlI5Zk5TX0pkTHA5UGJCTFhNVlp0M0ZQaU1xWUtaU0tVNHJpbEhzaG5yNVcyYWhLN1ZkdVFQNE10RjVJV1JTY2xXRzE4R0NvckFR?oc=5",
-      "fonte": "Comando Notícia",
-      "publicado_em": "2026-12-27T13:49:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
-      "titulo": "Acidente interdita PR-151 nos Campos Gerais e provoca filas de até 5 km - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlpmaVE5Rm1tLXpmZmd1WWVoNEVjcS12RWIzcmpkM3JqLVFHRmgtdTkzS0gwRTE5SVdHX3gxbU1UQU5xWFpFb0NuQ2lYQS1VcHJoY25BamRzLVI3VVBiRnU3Q3RUbXFjRzUtZi1GTko0QnNKRDZMR21oVS1kOGZTYnQ3TktXOTZZRUdkZ2tsa3prcnNsUGR3akdVbUFfaFoyN3ZQVkxreTBBQ3fSAbABQVVfeXFMT0wzWTRUcnRscGlfS0ZYam5BT01tdENuOVRNdDA3RnlZcVJ6QUhWeUJtMU8wOHlZMk5KLWszdlUzdWhyNTlZRnFtU1pWZzVZMDJTT1czTjNraThpY3RIRGsyR1BQNGpEamRldGMzRDBhbUluV2ZhSzVqRW5XNFY3a2xjQUtyNkRQUWxtMm5yQUJhbFNWMk5BZ016X1B3UG1WdFFmcTNVd3pHYzNBY2tPV00?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-27T13:31:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
