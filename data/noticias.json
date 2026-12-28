@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-28T18:08:16.586385-03:00",
+  "atualizado_em": "2026-12-28T18:14:58.469938-03:00",
   "estatisticas": {
-    "critico": 37,
+    "critico": 36,
     "alto": 14,
     "medio": 2,
     "baixo": 15
@@ -36,17 +36,6 @@
       "publicado_em": "2026-12-28T17:29:00-03:00",
       "resumo": "",
       "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Passados quase 20 dias, jovem atropelada na BR-116 passará por nova cirurgia e precisa de doações de sangue - abc+",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS3hPLTNPOXdQdXJsLU1CcEdPU0o0ZE0xbHF6TDIwR210aGRRMzI5TGQ1YkNQT1dxNE5zY2lFdUlueVV5enR2S0NPc3o4dlpwY0gtSHdyZzhjNDJjUndYRWF3SF9WaUJMMU52ZkttVjBXSkFfTUhoZXNidkI4TVBGVDE4al9NRVZ2anAzeUVaR3NpckFUNElkLUJ4SDJHaWd2M1R2S1F1clN2ZUg5aXB5dThFUDJnZkZKQTVhVlpOaktyWlpGcEhsUUJLbzM1MlB5Nk9GMw?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-28T17:08:03-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-116"
       ]
@@ -152,17 +141,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento deixa seis feridos na Fernão Dias - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDBEbVdMSXpObUtkaGk2ZEctaXZrelRBSFJlMDB6dFJsTnlKazFEVUJhQzE4czNZOGpmdmZaSEV3aE9wdXQwaU92SDdOWXVjbzBQaDZROGJ1TkdFNXdHSXBfN3ZPTllySWZmU2F6djRRdjV1VHVQOUROYVIzM2RXb3hnbjJIalhm?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-28T14:02:40-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "ACIDENTE NA BR-381 DEIXA UM MORTO E SETE FERIDOS EM SABARÁ - MaisVip",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVBGc0pRREFBMFZRZVBHb2xpSVhKUndsUTl6dUVlMEEwejJXM3lUWWR2RzU4bzcxdTlHaVFkV2pPbGtNZW41WVp4VGoxcmV2c3Z2QVJYVXNqVDN6S0lMY2toSVVFUFIwYlRCMlJxVUJnSUYyZHZYcnlVR3cwWWJjbGdNZWtNMHRXZGxSb043TmFtVzliRjI3Mk4ybmRiMnFB?oc=5",
       "fonte": "MaisVip",
@@ -182,6 +160,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Engavetamento deixa seis feridos na Fernão Dias - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDBEbVdMSXpObUtkaGk2ZEctaXZrelRBSFJlMDB6dFJsTnlKazFEVUJhQzE4czNZOGpmdmZaSEV3aE9wdXQwaU92SDdOWXVjbzBQaDZROGJ1TkdFNXdHSXBfN3ZPTllySWZmU2F6djRRdjV1VHVQOUROYVIzM2RXb3hnbjJIalhm0gGOAUFVX3lxTE9hZXJiRjJOd2RCUFVSN05JTlBUUlVZM0wxYXR4dUhYWTJtZWZVTWgxOW1TM1dJNDFFcHlkSGFLMk5xXzhIT2ZXU0U0OHhWMWVlQjFyTFFvMWZkc1hyYnAwVmFOOFhtdGsyam96Q3J4NVl6WTR1NU9iU0NJbHd2ZXc5Zmp3eW1YcUxRbWJ6T0E?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-28T12:47:53-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -427,17 +416,6 @@
       ]
     },
     {
-      "titulo": "Motorista que morreu em acidente na BR-277 morava próximo ao local da colisão, confirma PRF - CGN",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOGZ3Wks5Sk1RSHMtc2R3dHBQczVUakZ1WkNIeUVQQXgzb1RPOVJZQzh2YmV6YWljSXZ3eVk5NG1TWEZ0V1hFQkpxWTZlYmFXcUhpTS1tMGVja2VPWHZOU1phZ0RxY214Q0V1V2ItS05yUlVVV3ZtUjlmNGNzRlFXdTdZUEhZN0FmTVppVzFzYjJ3ZThoZnpXN1UyV05ZN3lkQ09jMlhuQkZhOTdzTERGNmpMLTR4a0ZTVFZkRmpzek10MU0?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-28T10:38:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Engavetamento envolvendo carreta e três carros deixa seis feridos na Fernão Dias, em Campanha, MG - G1",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaEJibXQ4MExpRUNmVk54U2hPQjBXZHJXSVF4X2FvVnBzaVlucnhBY25iQjhpejBJbXJRVTF0aVFNVzc3X09rVFBGdDlMSVF5bzc2ODdFZktaRmJYbVVMeGV5OE81QlVkQVFmTnJySm9kVmM0SGJ3Y3NSM2NCRnN2d1hMb1l1dDMycm83NlNLQU5EOFRZZ2tteWtjZDRXVFNIaXktX3NBM2cwekxpNmpQS1F2dFVZeU5MZGJCeDEtQm01ZzU0S2Vxb0RfR0tVdEQtRHRUUFl2dFFyOUdLeWhTTHdCVkM2YklLcE84Umln0gH8AUFVX3lxTFBWX0RiM2tUdFI2Nl9LSEhSV000R1JsbWRSZjk4SnE4STVYS3Z4VGpnV0ZsMmh2bkUzbXo3eFZyVXVCTUlIOFo3dzIteGEyWC0wQWdQc3RiNGxsY2p4WlhQMm9aZmRxcmVKODk3a0JkSFMzMW5DakE1cUNpcTkySWF6NEJaNzhyczl3dzJzOFRMNEZnYnM1cjR2aHB6WFFOT1NZUHRrVzllZ1dIR2JGYm5idjgteVIxNU1XeTYwQ2dWMW1pMW5YUklmMVVvUHpiTjcwWm1aT3ZuLUhxOW0zd2N6cXlBN0o2TDMwajJ5LUZDMkFVVWNfWnNCcVcwTw?oc=5",
       "fonte": "G1",
@@ -453,17 +431,6 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUWk2TUdKdzBnZWRJRlpMdnFwZmFWdFhqdGU2Y1d2bDBLZG5hblh5VVYweGFIQXZzQVRvM2lBNVl3bWtNdWlIc0lRYmJHSTlJYm1FRm9lYjRKMFY2dG9POWIyTGFrXzR5Q1pWS0NISHVqMFk4U3RCR3hXWkVvdUtpOHM4aVVDUDBGSzlYM1p1MWtXQXpOaFQ5QnlhY3gzWlNCQVpHd3BoZ2dmVjZIRXYw?oc=5",
       "fonte": "Metrópoles",
       "publicado_em": "2026-12-28T10:27:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carro capota em acidente que deixou um morto e sete feridos na BR-381, em Sabará; veja fotos do resgate - Por Dentro de Tudo",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT0RreEZleW9xMUF5V3NxNUxjXzFTNFVIMXpZbzdHUC1zaXJmNnpDR2pZM1JDQnNQNUhmRHozRWd1blp2M1d3eXFTd1J2RmtaeTFpRmVCOFJJcEhPZUFCbFhwZG1PUUJBX09xZlU2dGtNRlFhUlRoejR2NndPdElCZ0t6Tjdya19qNTlDVERNaDY?oc=5",
-      "fonte": "Por Dentro de Tudo",
-      "publicado_em": "2026-12-28T10:25:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -754,6 +721,28 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "GRAVE ACIDENTE NA PR-151 DEIXA UM MORTO E TRÊS FERIDOS; DOIS CARROS PEGARAM FOGO - VOZ DO POVO ARAPOTI",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSnNWWDhwNU5FWW9qaUJuOEQzWG44dkVRSXdmbWl6SDczRmdWMEJDYmc3a3FmTkJicmVQNkw5SGp2VGptcmRGT3Y5dzlsekp3SDlVclcwVU1WOGtkczVCSFVhZVdWSGxiSzQ2ZHB0NXlmNkNrM0otb3gzS1ZzX0RPMlA0RFdPUV9EZ29EUHo1YlE?oc=5",
+      "fonte": "VOZ DO POVO ARAPOTI",
+      "publicado_em": "2026-12-27T21:57:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Retorno do Natal deve levar quase 303 mil veículos à Fernão Dias nesta segunda - Portal do Holanda",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQlNDR1ZPTFh5amRTR0NiUVlkTlk3V1EwNEZ3UDhySHJhS0M3cGdWNWpnYlBXeVlrNTlkc3VDV3ViYUJWNnp1dHdOVG1tb051UkdreF9jcHBEcVBDdkNVSnAwY2ZKcEJ6SzQyempsY3RwcUtaXy1vS3hhQU5JQTZjOUVnZ1BWblV3MEtVVEltYk9vQk85RzFBMVRlOVQ3cUdvMjJIM0dkMGpneWEzWHFnamk1UVd4X0p0YUZKejhrc2N3c3JxUm5MY21KTUZxUQ?oc=5",
+      "fonte": "Portal do Holanda",
+      "publicado_em": "2026-12-27T21:26:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     }
   ]
