@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-28T17:30:37.656991-03:00",
+  "atualizado_em": "2026-12-28T17:47:07.378021-03:00",
   "estatisticas": {
-    "critico": 37,
-    "alto": 12,
+    "critico": 35,
+    "alto": 14,
     "medio": 2,
     "baixo": 14
   },
   "itens": [
+    {
+      "titulo": "Acidente entre carro e ônibus deixa três feridos na BR-369 - Tásabendo",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRlFqb1ZUZ29vSHVwY0dKNzE1MTd6MG1XUk1rMF96eGQtTGVlVEFDLTR6TlcxZWg1eHRuWEZnVFBjbVl0TkVCRURybzAzUThmazQtSDV3U25nTU1xNC1laXpYLWJzOHFIdTlPQnhJeXFnWjdPWXdMeG9nU09IMVF5RHBuZVVBd0hBcWJrcnVvRl90Q0pxX09KbDVkQ2lpYUJaVjRFeGln?oc=5",
+      "fonte": "Tásabendo",
+      "publicado_em": "2026-12-28T17:42:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
+      ]
+    },
     {
       "titulo": "Passados quase 20 dias, jovem atropelada na BR-116 passará por nova cirurgia e precisa de doações de sangue - abc+",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS3hPLTNPOXdQdXJsLU1CcEdPU0o0ZE0xbHF6TDIwR210aGRRMzI5TGQ1YkNQT1dxNE5zY2lFdUlueVV5enR2S0NPc3o4dlpwY0gtSHdyZzhjNDJjUndYRWF3SF9WaUJMMU52ZkttVjBXSkFfTUhoZXNidkI4TVBGVDE4al9NRVZ2anAzeUVaR3NpckFUNElkLUJ4SDJHaWd2M1R2S1F1clN2ZUg5aXB5dThFUDJnZkZKQTVhVlpOaktyWlpGcEhsUUJLbzM1MlB5Nk9GMw?oc=5",
@@ -108,17 +119,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento deixa seis feridos na Fernão Dias - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDBEbVdMSXpObUtkaGk2ZEctaXZrelRBSFJlMDB6dFJsTnlKazFEVUJhQzE4czNZOGpmdmZaSEV3aE9wdXQwaU92SDdOWXVjbzBQaDZROGJ1TkdFNXdHSXBfN3ZPTllySWZmU2F6djRRdjV1VHVQOUROYVIzM2RXb3hnbjJIalhm?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-28T14:02:40-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "ACIDENTE NA BR-381 DEIXA UM MORTO E SETE FERIDOS EM SABARÁ - MaisVip",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVBGc0pRREFBMFZRZVBHb2xpSVhKUndsUTl6dUVlMEEwejJXM3lUWWR2RzU4bzcxdTlHaVFkV2pPbGtNZW41WVp4VGoxcmV2c3Z2QVJYVXNqVDN6S0lMY2toSVVFUFIwYlRCMlJxVUJnSUYyZHZYcnlVR3cwWWJjbGdNZWtNMHRXZGxSb043TmFtVzliRjI3Mk4ybmRiMnFB?oc=5",
       "fonte": "MaisVip",
@@ -138,6 +138,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Engavetamento deixa seis feridos na Fernão Dias - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDBEbVdMSXpObUtkaGk2ZEctaXZrelRBSFJlMDB6dFJsTnlKazFEVUJhQzE4czNZOGpmdmZaSEV3aE9wdXQwaU92SDdOWXVjbzBQaDZROGJ1TkdFNXdHSXBfN3ZPTllySWZmU2F6djRRdjV1VHVQOUROYVIzM2RXb3hnbjJIalhm0gGOAUFVX3lxTE9hZXJiRjJOd2RCUFVSN05JTlBUUlVZM0wxYXR4dUhYWTJtZWZVTWgxOW1TM1dJNDFFcHlkSGFLMk5xXzhIT2ZXU0U0OHhWMWVlQjFyTFFvMWZkc1hyYnAwVmFOOFhtdGsyam96Q3J4NVl6WTR1NU9iU0NJbHd2ZXc5Zmp3eW1YcUxRbWJ6T0E?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-28T12:47:53-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -416,17 +427,6 @@
       ]
     },
     {
-      "titulo": "Carro capota em acidente que deixou um morto e sete feridos na BR-381, em Sabará; veja fotos do resgate - Por Dentro de Tudo",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT0RreEZleW9xMUF5V3NxNUxjXzFTNFVIMXpZbzdHUC1zaXJmNnpDR2pZM1JDQnNQNUhmRHozRWd1blp2M1d3eXFTd1J2RmtaeTFpRmVCOFJJcEhPZUFCbFhwZG1PUUJBX09xZlU2dGtNRlFhUlRoejR2NndPdElCZ0t6Tjdya19qNTlDVERNaDY?oc=5",
-      "fonte": "Por Dentro de Tudo",
-      "publicado_em": "2026-12-28T10:25:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Motorista morre em batida frontal entre Montana e Tiggo na BR-277 em Cascavel - SOT",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQkRnQm5UYTZzTG9lcUpIMnJmLURNRFRYVy1BcVRtMXVFdy1QSzUwTjd4eWp0S0pXN19SdTVOdEJTOUxqLUdIRi0tTmZWY1dIcnRHRUZaT2N0V3RMNnV0UDJGaWQxZGZhT084azNXSlcwaUdoczNPUThoVGZ1SEVZYTdWbnkxNkhxNmtjcVB0cE1uSk1oVnN0eTNmM0VLcnpfdUdQemlnSG1ocEpNOXVn?oc=5",
       "fonte": "SOT",
@@ -592,6 +592,18 @@
       ]
     },
     {
+      "titulo": "BR-376 continua bloqueada e BR-463 tem passagem restrita entre Dourados e Ponta Porã - Dourados Informa",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT055dC1xSlJreFBmVjFDR0poQ01TWmZsU0Y3emNKUDBTV1hVOXBXcHVEZVM1NGJRZXlTVkpYZ0JyUlNQaG1taHhYUDRNYW5pUHcwVkFuZVNXSHp3MUg2VVM3d1JaRGxXQUtwQVE2dW04YzUtel9Wa2dma2tKcGIzcThkaHBqd05rOHR5ZXNkT0FWbVdtalFidzhjODlIMU9aSm9JZGpZOE1UOUcwNWJ4Q0hTaEVNbXRLVmtDWGhLSmcyYmNla3RFUkVUcw?oc=5",
+      "fonte": "Dourados Informa",
+      "publicado_em": "2026-12-28T07:37:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376",
+        "BR-463"
+      ]
+    },
+    {
       "titulo": "SÃO DOMINGOS: Acidente entre os bairros Moisés e Gabriel deixa motociclista morto na BR-153 - Folha do Bico",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRTMwTXR6c1cycGtQN1RYMVZvZUFsdWtRZ1M0SVVhVkFkRjMzNmstOF8tNW9SSUxVcFVPaTVHbWlfWU1DUXhMYWZkZ0J3bGVYaHJWcEZSTjdIN0RJLTUxSl93c0dTcGtvTEpWcF92UjlaZ2p1SFd6dzc3NTM0TFMxZUVKRGotaHRmOHh5UFp2V0twOEVWN1BfU1ZvOXJheFVMejJoMkNoRlE4dkRaZWsyTlZlM3JidEtNNlE?oc=5",
       "fonte": "Folha do Bico",
@@ -710,17 +722,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "GRAVE ACIDENTE NA PR-151 DEIXA UM MORTO E TRÊS FERIDOS; DOIS CARROS PEGARAM FOGO - VOZ DO POVO ARAPOTI",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSnNWWDhwNU5FWW9qaUJuOEQzWG44dkVRSXdmbWl6SDczRmdWMEJDYmc3a3FmTkJicmVQNkw5SGp2VGptcmRGT3Y5dzlsekp3SDlVclcwVU1WOGtkczVCSFVhZVdWSGxiSzQ2ZHB0NXlmNkNrM0otb3gzS1ZzX0RPMlA0RFdPUV9EZ29EUHo1YlE?oc=5",
-      "fonte": "VOZ DO POVO ARAPOTI",
-      "publicado_em": "2026-12-27T21:57:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
