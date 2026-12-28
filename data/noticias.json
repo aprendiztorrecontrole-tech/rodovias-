@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-28T07:23:29.484426-03:00",
+  "atualizado_em": "2026-12-28T07:26:53.893014-03:00",
   "estatisticas": {
-    "critico": 31,
+    "critico": 32,
     "alto": 11,
     "medio": 3,
     "baixo": 8
@@ -423,6 +423,17 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Grave acidente na BR-376 deixa dois motociclistas mortos no estado do Paraná - Diário Goianiense",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG1BeEhaa29iVV9qODVnMy16TmFObG9WS05iN1NoQktScEVXUXBjdlI3MUtPUDZtSjR6ekREcXp3d1dvQVh4ZTZUMTI4R0RpcDUtQ0NfZWRtX3B1Q2NJa0FyZ2lMVGt1UjctWmdVY1pjNTluU0xzWUxIc3ZoeC1IN21EckJMYVAzS1d0djY2VEh2Y19mUHQ4bzZ1bzlTUWs1RHp0a09tMFFQT0FWWUQ4eWtHa2JQT3AtRmVFcg?oc=5",
+      "fonte": "Diário Goianiense",
+      "publicado_em": "2026-12-27T14:33:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
