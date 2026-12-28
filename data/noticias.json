@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-28T00:21:01.549616-03:00",
+  "atualizado_em": "2026-12-28T00:23:00.756219-03:00",
   "estatisticas": {
     "critico": 35,
     "alto": 11,
-    "medio": 2,
+    "medio": 3,
     "baixo": 8
   },
   "itens": [
@@ -225,6 +225,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Volta do feriado de Natal tem trânsito intenso e chuva na BR-277 em direção a Curitiba - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkM1YVZjRW10UjIwcTNjQTh4Nl84ZlhhNzlFOGhGVlRqc0J2Tm5aWW1fRjBlYzI1NlFTbWhvTVJHenFOaXVhQWNxMVRjdmdHaE9Kd3dpNWFfdkpnSm16VFVsYW80eEdUSFNxamZkX2NXWFUzN3dzN2ttVWV5NEowQlVrR1VKbUJwUmpfeDlTQXVjbzBmRWU5SUtNVFdLMER6cUpQUTFzT1B0UUNmbkEwbDRHNTUwVEpiUlFkNVF5bl8?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-27T18:13:35-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
