@@ -1,16 +1,60 @@
 {
-  "atualizado_em": "2026-12-28T10:20:30.525341-03:00",
+  "atualizado_em": "2026-12-28T10:42:30.384491-03:00",
   "estatisticas": {
-    "critico": 36,
-    "alto": 15,
+    "critico": 37,
+    "alto": 14,
     "medio": 2,
-    "baixo": 8
+    "baixo": 10
   },
   "itens": [
     {
-      "titulo": "Motorista morre em batida frontal entre Montana e Tiggo na BR-277 em Cascavel - sot.inf.br",
+      "titulo": "Engavetamento envolvendo carreta e três carros deixa seis feridos na Fernão Dias, em Campanha, MG - G1",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaEJibXQ4MExpRUNmVk54U2hPQjBXZHJXSVF4X2FvVnBzaVlucnhBY25iQjhpejBJbXJRVTF0aVFNVzc3X09rVFBGdDlMSVF5bzc2ODdFZktaRmJYbVVMeGV5OE81QlVkQVFmTnJySm9kVmM0SGJ3Y3NSM2NCRnN2d1hMb1l1dDMycm83NlNLQU5EOFRZZ2tteWtjZDRXVFNIaXktX3NBM2cwekxpNmpQS1F2dFVZeU5MZGJCeDEtQm01ZzU0S2Vxb0RfR0tVdEQtRHRUUFl2dFFyOUdLeWhTTHdCVkM2YklLcE84Umln0gH8AUFVX3lxTFBWX0RiM2tUdFI2Nl9LSEhSV000R1JsbWRSZjk4SnE4STVYS3Z4VGpnV0ZsMmh2bkUzbXo3eFZyVXVCTUlIOFo3dzIteGEyWC0wQWdQc3RiNGxsY2p4WlhQMm9aZmRxcmVKODk3a0JkSFMzMW5DakE1cUNpcTkySWF6NEJaNzhyczl3dzJzOFRMNEZnYnM1cjR2aHB6WFFOT1NZUHRrVzllZ1dIR2JGYm5idjgteVIxNU1XeTYwQ2dWMW1pMW5YUklmMVVvUHpiTjcwWm1aT3ZuLUhxOW0zd2N6cXlBN0o2TDMwajJ5LUZDMkFVVWNfWnNCcVcwTw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-28T10:29:31-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente com capotamento deixa um morto e sete feridos na BR-381 em MG - Metrópoles",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUWk2TUdKdzBnZWRJRlpMdnFwZmFWdFhqdGU2Y1d2bDBLZG5hblh5VVYweGFIQXZzQVRvM2lBNVl3bWtNdWlIc0lRYmJHSTlJYm1FRm9lYjRKMFY2dG9POWIyTGFrXzR5Q1pWS0NISHVqMFk4U3RCR3hXWkVvdUtpOHM4aVVDUDBGSzlYM1p1MWtXQXpOaFQ5QnlhY3gzWlNCQVpHd3BoZ2dmVjZIRXYw?oc=5",
+      "fonte": "Metrópoles",
+      "publicado_em": "2026-12-28T10:27:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "“Uma das vítimas já estava em óbito”, relata Aspirante sobre colisão na BR-277 - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZWh0YjdpZWltNzRKU1FHOXAzVkYxN0N0cjhGSkpDMlI5djJndDZldEhxS2NoeERtUTBQS2dqN1FaR1Jrc0ZWckhIeDNfamNITjdPaWJsRVM5QUdxdFh2UTlSQjdDVktISWhaOUJuVHpwVWhvbXpkOGdpVE13MUtldS1ka0pHVHd4RktBV19oWmZBeGJKXzJZS28xOFpIZGVWanR1anpxSEgyQlZFcnJpSDA3V004cXNGNGFqRA?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-28T10:21:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-381 deixa um morto e sete pessoas feridas - vox97.com.br",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcW0xVXQzZkJhRHJPOTh0X21qYTlPUFpIUG9VblN0MXpYdVFOajRNdXJ6d19UM0drQ3BpRWFJdXRZemE3RFZsZFROMVVNUUwzSVl5WkQyTEh0M3d1b3RsWEY3LXlZaUhPUHlHRnQ1b2w1ZUIxNHFvamw4N2RwaFp5b28tRFpud0haZjlFRm5JNVczbEdZaEE?oc=5",
+      "fonte": "vox97.com.br",
+      "publicado_em": "2026-12-28T10:20:24-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Motorista morre em batida frontal entre Montana e Tiggo na BR-277 em Cascavel - SOT",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQkRnQm5UYTZzTG9lcUpIMnJmLURNRFRYVy1BcVRtMXVFdy1QSzUwTjd4eWp0S0pXN19SdTVOdEJTOUxqLUdIRi0tTmZWY1dIcnRHRUZaT2N0V3RMNnV0UDJGaWQxZGZhT084azNXSlcwaUdoczNPUThoVGZ1SEVZYTdWbnkxNkhxNmtjcVB0cE1uSk1oVnN0eTNmM0VLcnpfdUdQemlnSG1ocEpNOXVn?oc=5",
-      "fonte": "sot.inf.br",
+      "fonte": "SOT",
       "publicado_em": "2026-12-28T10:09:34-03:00",
       "resumo": "",
       "severidade": "critico",
@@ -41,41 +85,8 @@
       ]
     },
     {
-      "titulo": "MOTORISTA MORRE E DUAS PESSOAS FICAM FERIDAS EM GRAVE ACIDENTE NA BR-277, EM CASCAVEL - www.oesteagora.com.br",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQVNxZkZWcXdXbXhiQ09TZ1FMYXJwT0dpbm91Y2MyQzJYR2g4VHZzUHowcWVCVy00eU5CU01EWnJ5V2RqZVpXRkRHNVZOc012TXdkOG5SeHAwOGNjNHUzOGNmYXFGbjB1aTNsZ05Nb1ppbGtsUjRvcDY3cnU4LTBpb1pZNHFKbkkzN21BQnlCcHE5WHZ6akdleG1rVmlMODEzbDRXUmpyc19mdm9Pd28wa3A5TU1GOXFkUndxcDJTd1UzMXJU?oc=5",
-      "fonte": "www.oesteagora.com.br",
-      "publicado_em": "2026-12-28T09:56:45-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Homem morre em colisão frontal entre Montana e Tiggo na BR-277 - Preto no Branco",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcnRzSnk1QnlNMUhfcTRQX1NOQUozYTBFeUFrd3I0MnlxOGJFUDJoX1lkUVlpS3lwbXJyR1UyZmVsUDBMeVdxeDM1UUNubHBaN3UyRHBWWl9tdk0zQUlKaFZHNW1jRUNNS3MwY1F4Rk5KVmg5YjlnTUdDTDVnaTBaYkVITHlJQWZnVTdNbndjM3RaT2xFUlFPTnN4ZU1HY25GVEROUHVTR2k?oc=5",
-      "fonte": "Preto no Branco",
-      "publicado_em": "2026-12-28T09:54:07-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motorista morre em acidente na BR-277 em Cascavel - Tarobá",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUGVucUk3a1Q1Q2VmNzNvZHhkQ09RZ3dxWFF5eXFHV2xrN1BDWWRqc1lzQURMamt0UGNNMGxZZG45aFZObHM1c0trRUwtN0RZNGVkeng3RUxJa1ZScG5neHdhWnZrUUhJN1RNNE10ZEtiSllrWHBLRHUyMUhqbDJEV0lpd1hCSHFWMmVFajQzdXo?oc=5",
-      "fonte": "Tarobá",
-      "publicado_em": "2026-12-28T09:54:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente entre dois carros deixa um morto e sete feridos na BR-381, na Grande BH - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeW1uRmhnRDlZeXJTdWNjcVUxOGFtU1hTWV9pbk5WRkUtamNFdTlVS2Y1VlBlOUY4M2gxbkd6UjVOaHExUHZVaFpVV0RwMS01N0dRcVIwbnlLdkkxZy1oZm0xbi12cGtOdW44dWp1eDNYeHdsNFlSS3VDbFZneFVKOWtvT2t6TjdyR2pacGNZWC1kY21fVkhtdnJ3R2pPbXczMHpEbFB1WXBRdzAzMjVBZFBYVER0RFdra2lUSlJ2eFpVdHpWWVJr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUnljMGJ4bEMzbDBodTJOM0tkRDNhY1h4MEl3c2FMaUVkTmxzSXptd1J6SmF5SEdpTnRaTG9IbUhPdXhvdDA0dDNTVjJ6eWppTUFLNXpnVmhxUk94a3dRYVRXWWtVa0pnQ18weXhoY0JRNllObk1ObVQ4ME53MkU3U05JSHMxd1BsNlNwRzNsekZ1NmkxTWZ3UTRaSDhFSzRqRjFvRDdET0czYVdSc2JRUVk1a1phU1ZUWFB0NFlFSXYwV2My?oc=5",
       "fonte": "Rádio Itatiaia",
       "publicado_em": "2026-12-28T09:52:41-03:00",
       "resumo": "",
@@ -107,14 +118,14 @@
       ]
     },
     {
-      "titulo": "Motorista morre em grave acidente na BR-277, em Cascavel - CGN",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUmpVUGpOQTVETXNYZjk3NE1WeXJkZGFsNnFQMzRrTTNoNFpvM2Y4TEVJeS1Xd3dobUk2bTVPcGI1RUgwSDdLZnNFNzRKeEY2Zk9kRnRvaDRNOTM2WVR5S2dxTTl3VHMwanliY0paaGpmSE1Ga1FsbkYxZGd6cVpDVXRlQzBYNklYa3FlcHFtTzdfTEll?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-28T09:36:00-03:00",
+      "titulo": "Criança de 12 anos é resgatada com vida de batida que deixou carro irreconhecível e matou duas pessoas na BR-153, em SC - SCC10",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeDJ1U282MlNrVlJfbVg3QXFzaDBzeGNYNzNBanBYV2UwbS12ejllbzRtN3VQRTg2d3FMdDdxN1EyRVNOVGdGNG1KRXRjcmFIbllxaU5XXzZFcWRVRFdpQmtNT3BsalQwSFdxQzRwUk50WTQ5QTlYTVJSc1hGS1BYMEtMeE12TGVhd2lMbDdNbVNSenhSaXZ3VjNIS19PSjc0YlRGaDNUYjBuZjFFcld2TEFncjg1OHRfZG1wam9rYjVWSElxX3lWVnQ1UlQxWjhjRFdJeWlYaldTZVU5NFBIcDd6Y3JhcjdFR2NISktGdXlWZw?oc=5",
+      "fonte": "SCC10",
+      "publicado_em": "2026-12-28T09:37:25-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "BR-277"
+        "BR-153"
       ]
     },
     {
@@ -159,6 +170,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre após colisão com caminhonete na Rodovia dos Bandeirantes, em Sumaré - Tribuna Liberal",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTy11TEZvckZYcUNUelBtNDdWRkMyWkFpbWhabUw1d1lOZ2otVnlGRFdudE0wMVpZX1c0WkE4NVlWdmR5TnpiYm9BUC1xNktVQkJ4S2NPVG1nc3RldlpOV1BvdUg4NHJBZGdLVURBVi1WRnJlT3VNTlU4X3hrUlMtaDBzMDYwZjJyRkFqblh2QnprZkNnOXNjOTg3RWllTHoxd3JLUzI4dXowLXl1OFZGYnBiRlRKeGRheENKQTNtWTUxWC1hMlE?oc=5",
+      "fonte": "Tribuna Liberal",
+      "publicado_em": "2026-12-28T09:19:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
@@ -295,6 +317,17 @@
       ]
     },
     {
+      "titulo": "Bombeiro detalha resgate após batida que matou idoso na BR-277 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVU51NjlNazRfeWdqamFXOWsxb1FEWnlFZ2Nic2FvQ1kzVW1HZGZkRVYtMTYwQjNncUtMemJJcUQyb1I4M01qaHk1eXZvTG5mdFctbjBQNlVPdUVhNDhRREtTTzJQa0JzNlN3WkNRUkpSd19rd1Z6Nnk2VkZTNl9VbEJXU3hyZG4zQWNvVnkzWXJDaFpxV0p4TDBabkstZw?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-28T07:05:59-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Acidente na BR-376 mata dois motociclistas e deixa feridos em Apucarana - G1",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQlBnTW5ZTWdBVk5wSldjSHhYanRLWFpyNkZzb3g5SUhvZTBndThadU1ONHItVDdRaW9GTUtHc3N3Y09WNmVvYTdtMUcyS0tPTWZ3aDJhZFI5bmxNY2tRTEVfbEFteTJQSDZaY20wZUR3aTVTeGNpU3dtRExfX0pyTVpZTGVVS0xOWDFIMy1nZks3Z3VrVnlhQjNzc1hfYml2Q2g1cE1jcERUSTJ2R1V5blliSTN0aWlGalptc0YwZ2R5RXFSV1lfZV9XdkpEdVVyOG0zYnU4d2trMGxJVVHSAewBQVVfeXFMTjY3bFNlX1l5VHMzRlZvVko1T0ZOMHhQSGJSdzVLTlp1ZWdMWVUzWGRqd0QtS3cxVUp5RzQ1QmFJdVQzS3pzcEF2cWp2Tk14TjRQcEpkOUZfbzRlZE03eEc1WkhPZEhWWUQyUWJkbWNRR1BpVjlWNDZlSDZxTWh1cUpfak56LW1HWjdvcnlkWTVqTnlYNG1iTVJhbF8wRU1lMG9vUmRlY2pmV2NiWnlMalphVHNHbThMQUJqVk9yYWM3dkdfcTEzZHVQWTZVMUtJclFmNEJDZVZ4UUxsSzFKTVEyVllhM3ZrRzhCM0M?oc=5",
       "fonte": "G1",
@@ -308,6 +341,28 @@
     {
       "titulo": "Acidente na BR-277 deixa um morto em Cascavel - Catve",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUWkwQWV5NXV6UkZLTkRlVEl2OGZNV0p4V0hLZWFoSHFIYTBCZjB1OTlGQW9SaFZlcGJWa2hDOUdpbk80UUI2QjJoNExpSzlPSXFCRW95RDdyeDNkOFR1RUlpb2hqZDJ3REthcmZJelQ2bHhIVlVvNW5WZklHZHNyY19ueDhBWjA?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-28T06:36:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Batida de frente deixa um morto e dois feridos na BR-277 em Cascavel - Catve",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOanZ6aExROWhsQTVxeG1nQ2NjaEZQcXl6bmtCcThXM1NqREdDcDRJWHFRR1RqaWt6ZHJCa2FsVlUtNGxlN2prOVJQdTMzZ281SndEdHhpemxoNzVkbnc4RVFLT0dQZjA3SXpyRXRicjZPeXRTNm91VFMxRW1aa3lKbTZEUEZPRml4M1k3OG9FaFpMelFLOUJaY3JIbUNxRDc1OHJtRTZB?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-28T06:36:41-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Batida de frente deixa um morto e dois feridos na BR-277 - Catve",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFkzSUFIU2Z3TmI3blhXVW1KdGpiVVkzYzVYb2s1ekowcENoc2QxZElkdVI1Vm5rMm1iSDlwdmVZNzVFUEcyZEJyNW94UUl0eFJRdXl5aXNiR1BkM3ZuNDRYX3lCM2d2ZV82d3d5aWpsa2NGTkJpYWtDQ1l6R1dCLTVwaElneWNRUlJ6cEh6VDI1SVA0ZHc?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-28T06:36:41-03:00",
       "resumo": "",
@@ -391,6 +446,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "GRAVE ACIDENTE NA PR-151 DEIXA UM MORTO E TRÊS FERIDOS; DOIS CARROS PEGARAM FOGO - VOZ DO POVO ARAPOTI",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSnNWWDhwNU5FWW9qaUJuOEQzWG44dkVRSXdmbWl6SDczRmdWMEJDYmc3a3FmTkJicmVQNkw5SGp2VGptcmRGT3Y5dzlsekp3SDlVclcwVU1WOGtkczVCSFVhZVdWSGxiSzQ2ZHB0NXlmNkNrM0otb3gzS1ZzX0RPMlA0RFdPUV9EZ29EUHo1YlE?oc=5",
+      "fonte": "VOZ DO POVO ARAPOTI",
+      "publicado_em": "2026-12-27T21:57:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -526,17 +592,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento entre caminhão e quatro motos de alta cilindrada deixa dois mortos e dois feridos graves na BR-376, no Paraná - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZHY4MXNkenE3NXVuN3NlZ3pTOGR6T2M2MVQ1OXJPUjlBSEE3bXU5b21DakVWWndfOVpwVTIxdlY5QmktWTAwU0pyQ3RsUXNYRFk4ZzY4aExpNTI0dHptZnpJOXRmTl9kUUJZVEF2cWh6Zl9qTnh1aHBuWVBGVDctTWY2ODVNcmRKWFZuQy1NNHVBQVpmdDNrazdUZzF6SGJqSkpZbUNqbVZDN29VdnBEV0p6SXdPeXE5S1d3eVhSWDFJcHJmblM5RjE2d3ZJanFlc0ZqbGMwNjhJUHU3WGkwdQ?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-27T15:30:24-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Acidente na PR-151 deixa um morto, três feridos e carros incendiados nos Campos Gerais - D'Ponta News",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaHoyeFE4LTBpR1NjOEtnazNJM1EwWHlJLS1YUjRiSzlDUmk3MDl1T1VzUEQwODBBc0lhcWlLODlGdFZpVUhBSEhQUVNOT212LWtUdW1JMU83bjdPTm1VVGRxam5lcFk0OHRmSzFNRklLRjNqcEN5UnVQUDBuOFdLQ1UwUmttNjFrOVcxQzZhNVFQRy0wMkx1SENraV8tVGl6UzJyTVM0c0d4TWJBYThFem50Q3VjdURFUzYwT2EwU0pyNFU?oc=5",
       "fonte": "D'Ponta News",
@@ -640,39 +695,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlpmaVE5Rm1tLXpmZmd1WWVoNEVjcS12RWIzcmpkM3JqLVFHRmgtdTkzS0gwRTE5SVdHX3gxbU1UQU5xWFpFb0NuQ2lYQS1VcHJoY25BamRzLVI3VVBiRnU3Q3RUbXFjRzUtZi1GTko0QnNKRDZMR21oVS1kOGZTYnQ3TktXOTZZRUdkZ2tsa3prcnNsUGR3akdVbUFfaFoyN3ZQVkxreTBBQ3fSAbABQVVfeXFMT0wzWTRUcnRscGlfS0ZYam5BT01tdENuOVRNdDA3RnlZcVJ6QUhWeUJtMU8wOHlZMk5KLWszdlUzdWhyNTlZRnFtU1pWZzVZMDJTT1czTjNraThpY3RIRGsyR1BQNGpEamRldGMzRDBhbUluV2ZhSzVqRW5XNFY3a2xjQUtyNkRQUWxtMm5yQUJhbFNWMk5BZ016X1B3UG1WdFFmcTNVd3pHYzNBY2tPV00?oc=5",
       "fonte": "Banda B",
       "publicado_em": "2026-12-27T13:31:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Polícia - Acidente entre carro e caminhonete provoca duas mortes na BR-153 - Lê Notícias",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTZaMjgxa3g0LW9lXzB4U0J5U05zOGwxTURuM0VkVXN4M01yMUk4LWtqVE5iWEU2di1rZ2tEWG8zOEtOek9EX3dsZWRUMTlDcjFYbnV2ZS15a3hoNlFzdUxWUnV4R1lpRDRXLXB3cnVrSGFnNU9Id3BXdUdCcl9FMXRyUFUzMTB2d1F0OU12eWw0RjVBS3FxSTNnQXU0TUU2UGU5WUM0cEx3VFpY?oc=5",
-      "fonte": "Lê Notícias",
-      "publicado_em": "2026-12-27T13:08:00-03:00",
-      "resumo": "Acidente entre carro e caminhonete provoca duas mortes na BR-153",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motiva Costeira reforça orientações a turistas estrangeiros que circulam pela BR-101/SC no verão - Estradas",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMlVsaEUtUlQ5YTEtc1RSQV9scnA0U3JrdWY4T0tGUDJRWE1WYXFXTDcySjNKZ3VNenVHOVZnQkVmZmZYMVBVSGx1cWJLZXhGMkhOc0NNcnJDT1laQmxHVHVmZFVmaDhzOHlFUVRHNm94Q2p2Wms2MTFvZnZuRS1oTXZnVDJNMXZXYVJIbEo5YmRwSHJLT1JYRlRnNGNDNXRhdmk3YTZEek5xZ2Vvcmd6Uk1ERzdqLXpFUEhmWmlB?oc=5",
-      "fonte": "Estradas",
-      "publicado_em": "2026-12-27T12:18:17-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
-      "titulo": "Dois carros pegam fogo após acidente grave e PR-151 é interditada - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFhPeWRfVnY3M2RRREVrR2hEdGxDbElLSU9GTVMteDlzc3E3Q3JISi1lRHpqZFJmdlA3Y2k3Ymh0X2VLVjJGazBXOUtFRTVXcmE0RGszeUVjQ0R1M3JNUXNyOFljNldoMmo4eEhyQW44aGExZ25FWjR1SzdzWjl0Tlo0STJlbkl4Zl9ZeW12OGowX2cxMHpaclJQUHVoMDBnNGdWb1FSRHHSAbABQVVfeXFMUG5kcTJUVThnQlJOcm5jZUhobGFHd0hzbk4yV3RIaVp3UUlIN3l6YXhGalQ2NGRvQ1UzdFFlbW5KeHFpODg0eHVzVW9kMVltZlVadU5iWFB6b3RIWXdUQmRTSy1tajRaRkRrNmdEWGdEVjRrdE5yQ3pid1o4SE9tT0dCMHBlMi1ieEVyMDlKb2Z1YzNsaFlLckFhRW5mb0FZNnNmRHdxQU9iVFlHVHFEVDQ?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-27T11:52:26-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
