@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-28T18:59:31.565575-03:00",
+  "atualizado_em": "2026-12-28T19:07:43.078216-03:00",
   "estatisticas": {
-    "critico": 37,
-    "alto": 15,
+    "critico": 38,
+    "alto": 14,
     "medio": 3,
-    "baixo": 16
+    "baixo": 15
   },
   "itens": [
     {
@@ -119,17 +119,6 @@
       ]
     },
     {
-      "titulo": "Acidente na BR-381 deixa uma pessoa morta e oito feridas - Patos em Destaque",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rb3lqZVAwbHhFNW9ubTUxaF9fWFNjb1VjVzdlUW5fMXRYc1ZONTlMN2FNRXBoa3JPdXpuYjM2dGpxUVoxZGZrSGItbDEzVGE3b2lJZXljZnctZ2pXZkF4YjJuQQ?oc=5",
-      "fonte": "Patos em Destaque",
-      "publicado_em": "2026-12-28T14:16:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Motorista morre e três mulheres ficam feridas em acidente com carros incendiados na PR-151 - Rádio Paiquerê FM 98.9",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTWc1bUdHY2NVWjgzN1ZDRVUxS2p2OFJvdEpkS2pIY2x0R2ZUWGJxb0lta3RkbHl1UHZJaERXTy1PamJveGZxVlVZeTJKSlJqc2w2MS1fLW81STc2SUNPcGJTVVo5QUFULUpqQlJyd3FyU054bk8xOGJDVkZsdzdDRDgtZS1QNU1zaFFKVFhUU1lwbGZjZXNLWTdtbklZVl9EWkZtbHJRV2NwWW9CRTlfNHlMQVFkVVBQ?oc=5",
       "fonte": "Rádio Paiquerê FM 98.9",
@@ -154,7 +143,7 @@
     },
     {
       "titulo": "Engavetamento deixa seis feridos na Fernão Dias - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDBEbVdMSXpObUtkaGk2ZEctaXZrelRBSFJlMDB6dFJsTnlKazFEVUJhQzE4czNZOGpmdmZaSEV3aE9wdXQwaU92SDdOWXVjbzBQaDZROGJ1TkdFNXdHSXBfN3ZPTllySWZmU2F6djRRdjV1VHVQOUROYVIzM2RXb3hnbjJIalhm?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDBEbVdMSXpObUtkaGk2ZEctaXZrelRBSFJlMDB6dFJsTnlKazFEVUJhQzE4czNZOGpmdmZaSEV3aE9wdXQwaU92SDdOWXVjbzBQaDZROGJ1TkdFNXdHSXBfN3ZPTllySWZmU2F6djRRdjV1VHVQOUROYVIzM2RXb3hnbjJIalhm0gGOAUFVX3lxTE9hZXJiRjJOd2RCUFVSN05JTlBUUlVZM0wxYXR4dUhYWTJtZWZVTWgxOW1TM1dJNDFFcHlkSGFLMk5xXzhIT2ZXU0U0OHhWMWVlQjFyTFFvMWZkc1hyYnAwVmFOOFhtdGsyam96Q3J4NVl6WTR1NU9iU0NJbHd2ZXc5Zmp3eW1YcUxRbWJ6T0E?oc=5",
       "fonte": "Rede Moinho 24",
       "publicado_em": "2026-12-28T14:02:40-03:00",
       "resumo": "",
@@ -425,6 +414,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Uma pessoa morre e outras sete ficam feridas em acidente na BR-381, em Sabará (MG) - R7",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM3VrQ0lkaTRDeFN3bm03MHVTMXc5T28tTXpyTndEWXl2MXRGbXd6VU9NbVRNQjhOaEwzZmhySV9EVUhTTkZnSDJHTFJCQmNwYXE2Y2puUG9Sd3lzV1d6NDlZam9wZi1yNFpMOGxCZC1ZT2pNYU1LVUdFcF9JRG1fRWVvVzhtT0VCYzBYTDgyLUlJV0J3ekdxOFI3YzVlaFFiY0tCbFgzYjlSLWxCOFAxRlNCcVY1TXRqSU9iZ3pJZV9ad0xE?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-12-28T10:48:37-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -778,17 +778,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Retorno do Natal deve levar quase 303 mil veículos à Fernão Dias nesta segunda - Portal do Holanda",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQlNDR1ZPTFh5amRTR0NiUVlkTlk3V1EwNEZ3UDhySHJhS0M3cGdWNWpnYlBXeVlrNTlkc3VDV3ViYUJWNnp1dHdOVG1tb051UkdreF9jcHBEcVBDdkNVSnAwY2ZKcEJ6SzQyempsY3RwcUtaXy1vS3hhQU5JQTZjOUVnZ1BWblV3MEtVVEltYk9vQk85RzFBMVRlOVQ3cUdvMjJIM0dkMGpneWEzWHFnamk1UVd4X0p0YUZKejhrc2N3c3JxUm5MY21KTUZxUQ?oc=5",
-      "fonte": "Portal do Holanda",
-      "publicado_em": "2026-12-27T21:26:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
