@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-28T14:12:31.103771-03:00",
+  "atualizado_em": "2026-12-28T14:15:06.755411-03:00",
   "estatisticas": {
     "critico": 40,
-    "alto": 11,
+    "alto": 13,
     "medio": 1,
     "baixo": 14
   },
   "itens": [
+    {
+      "titulo": "Motorista morre e três mulheres ficam feridas em acidente com carros incendiados na PR-151 - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTWc1bUdHY2NVWjgzN1ZDRVUxS2p2OFJvdEpkS2pIY2x0R2ZUWGJxb0lta3RkbHl1UHZJaERXTy1PamJveGZxVlVZeTJKSlJqc2w2MS1fLW81STc2SUNPcGJTVVo5QUFULUpqQlJyd3FyU054bk8xOGJDVkZsdzdDRDgtZS1QNU1zaFFKVFhUU1lwbGZjZXNLWTdtbklZVl9EWkZtbHJRV2NwWW9CRTlfNHlMQVFkVVBQ?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2026-12-28T14:11:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
     {
       "titulo": "Motiva Paraná intensifica obras de recuperação do pavimento nas rodovias BR-376 e BR-369 - Motiva Rodovias",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMTM4RnZXc0lBQWlaWjlzbVFzTnFKT1BHWmpCT252NnE5M2VmYjZyQS03Y0RCRzUzaFZZa2hzQTc0TmplY0JOR2FmYWZhWlFrYkIwOGUtbHpUdmg1d1M5VVN6SThPRjZudzBPY1I2Q3pOTk5nN180UDJaaGFIZXJXM1FKcE11V0NFRzhVTDZRalJEbC1qOXREWnplT2MtUndEb0dxdlhHc0tMLTBGZFExNG5lcW1MUmtLSk1USjdCUml6VFds?oc=5",
@@ -537,6 +548,29 @@
       ]
     },
     {
+      "titulo": "BR-376 continua bloqueada e BR-463 tem passagem restrita entre Dourados e Ponta Porã - Dourados Informa",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT055dC1xSlJreFBmVjFDR0poQ01TWmZsU0Y3emNKUDBTV1hVOXBXcHVEZVM1NGJRZXlTVkpYZ0JyUlNQaG1taHhYUDRNYW5pUHcwVkFuZVNXSHp3MUg2VVM3d1JaRGxXQUtwQVE2dW04YzUtel9Wa2dma2tKcGIzcThkaHBqd05rOHR5ZXNkT0FWbVdtalFidzhjODlIMU9aSm9JZGpZOE1UOUcwNWJ4Q0hTaEVNbXRLVmtDWGhLSmcyYmNla3RFUkVUcw?oc=5",
+      "fonte": "Dourados Informa",
+      "publicado_em": "2026-12-28T07:37:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376",
+        "BR-463"
+      ]
+    },
+    {
+      "titulo": "OVALE: Colisão seguida de tombamento deixa sete feridos na Tamoios - sampi.net.br",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY2JLQms5WlRMU2xvbUhlbXh1QVRERTE4QVdZVDBQYVpUMC1TN1dWc1ROXzhSOXhHNVFiaE9xVERxWml6X2FSTjFEdm5QdHV5M3JIRTAtTVJuV2ZXVlNNN3JqUnZ2aFJGUm40NnlZMFJKOFo3SlN1elprZ1ppRklNMHdwVlRRb05qS2N4Qm9XWlJZa3VJY2ZSdGNQenNTTmxYRmI3LUdiUDdHOFZsNWFLZTdudUV6d2pBeHNpc2ItazZvVkYxVXc?oc=5",
+      "fonte": "sampi.net.br",
+      "publicado_em": "2026-12-28T07:30:35-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-99"
+      ]
+    },
+    {
       "titulo": "Colisão entre carretas provoca lentidão na BR 101 em Rio Novo do Sul - A Gazeta",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
       "fonte": "A Gazeta",
@@ -567,17 +601,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motociclistas mortos em acidente na BR-376, em Apucarana, são identificados - CRN1.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaG4zZTAzWDh5VFNtVFh4cDRjV0J0SS1JbmMycE84N2dxY2RHaVNvN0xIaW45d3BGWFNKVUlwV2ZjeTZWcUtIM0N5b0RmamUzLXA1NjdsM2lIQjV2eVZGR0NNaURWcm4yUDBUU0VHdFNvRHVrX0lTR3dxVGhxQVJVb25RVW5FSlNqWkJpOWh4TU9RQjViQ3NLejFPdE1mYWVEajU4?oc=5",
-      "fonte": "CRN1.com",
-      "publicado_em": "2026-12-28T06:17:09-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
