@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T12:13:36.314494-03:00",
+  "atualizado_em": "2026-12-28T12:20:54.212017-03:00",
   "estatisticas": {
     "critico": 38,
     "alto": 13,
@@ -23,17 +23,6 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1hFV0pGMUJ0YXlCRElEdlZQTmhQeGVmdWRlX1dFUHlDT1ZlSjItbWc2aXFvQlA3UnVPeUpra3BTN0w2ZlVXcnctN0VWcjdDb0lDYU1Mbi1sbU56a0FuVXMzVmNFYjcwb1BFaHNDbDRUUWx6N2czMkRqWFpfRmFRSFF0ZzlKVmh3eTZMUm54aWxhcEEtbkVYckNRbw?oc=5",
       "fonte": "DeFato Online",
       "publicado_em": "2026-12-28T11:41:53-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Sete sobreviventes de acidente na BR-381 são levados a hospitais em Belo Horizonte e Caeté - Plox",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkNrV01fTXBDa1o2cXhTRWtpVmY5eHI5bXBQUUtZYkNIVGNUalZkQzBVUDNRd2xrRkYwbHFXOWtYTW9KZW1acjRVRkRPcHNlRENaYUR0WUtERkdET0QzNnpqWnJBSGllbDgwX0g1N2daUDZDU1IwX2E2dXBaaEswSUFmZ3FPejliaDBpN0hLNW4?oc=5",
-      "fonte": "Plox",
-      "publicado_em": "2026-12-28T11:38:00-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
@@ -232,6 +221,17 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUWk2TUdKdzBnZWRJRlpMdnFwZmFWdFhqdGU2Y1d2bDBLZG5hblh5VVYweGFIQXZzQVRvM2lBNVl3bWtNdWlIc0lRYmJHSTlJYm1FRm9lYjRKMFY2dG9POWIyTGFrXzR5Q1pWS0NISHVqMFk4U3RCR3hXWkVvdUtpOHM4aVVDUDBGSzlYM1p1MWtXQXpOaFQ5QnlhY3gzWlNCQVpHd3BoZ2dmVjZIRXYw?oc=5",
       "fonte": "Metrópoles",
       "publicado_em": "2026-12-28T10:27:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carro capota em acidente que deixou um morto e sete feridos na BR-381, em Sabará; veja fotos do resgate - Por Dentro de Tudo",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT0RreEZleW9xMUF5V3NxNUxjXzFTNFVIMXpZbzdHUC1zaXJmNnpDR2pZM1JDQnNQNUhmRHozRWd1blp2M1d3eXFTd1J2RmtaeTFpRmVCOFJJcEhPZUFCbFhwZG1PUUJBX09xZlU2dGtNRlFhUlRoejR2NndPdElCZ0t6Tjdya19qNTlDVERNaDY?oc=5",
+      "fonte": "Por Dentro de Tudo",
+      "publicado_em": "2026-12-28T10:25:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -482,6 +482,17 @@
       ]
     },
     {
+      "titulo": "OVALE: Colisão seguida de tombamento deixa sete feridos na Tamoios - sampi.net.br",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY2JLQms5WlRMU2xvbUhlbXh1QVRERTE4QVdZVDBQYVpUMC1TN1dWc1ROXzhSOXhHNVFiaE9xVERxWml6X2FSTjFEdm5QdHV5M3JIRTAtTVJuV2ZXVlNNN3JqUnZ2aFJGUm40NnlZMFJKOFo3SlN1elprZ1ppRklNMHdwVlRRb05qS2N4Qm9XWlJZa3VJY2ZSdGNQenNTTmxYRmI3LUdiUDdHOFZsNWFLZTdudUV6d2pBeHNpc2ItazZvVkYxVXc?oc=5",
+      "fonte": "sampi.net.br",
+      "publicado_em": "2026-12-28T07:30:35-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "SP-99"
+      ]
+    },
+    {
       "titulo": "Acidente na BR-376 mata dois motociclistas e deixa feridos em Apucarana - G1",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQlBnTW5ZTWdBVk5wSldjSHhYanRLWFpyNkZzb3g5SUhvZTBndThadU1ONHItVDdRaW9GTUtHc3N3Y09WNmVvYTdtMUcyS0tPTWZ3aDJhZFI5bmxNY2tRTEVfbEFteTJQSDZaY20wZUR3aTVTeGNpU3dtRExfX0pyTVpZTGVVS0xOWDFIMy1nZks3Z3VrVnlhQjNzc1hfYml2Q2g1cE1jcERUSTJ2R1V5blliSTN0aWlGalptc0YwZ2R5RXFSV1lfZV9XdkpEdVVyOG0zYnU4d2trMGxJVVHSAewBQVVfeXFMTjY3bFNlX1l5VHMzRlZvVko1T0ZOMHhQSGJSdzVLTlp1ZWdMWVUzWGRqd0QtS3cxVUp5RzQ1QmFJdVQzS3pzcEF2cWp2Tk14TjRQcEpkOUZfbzRlZE03eEc1WkhPZEhWWUQyUWJkbWNRR1BpVjlWNDZlSDZxTWh1cUpfak56LW1HWjdvcnlkWTVqTnlYNG1iTVJhbF8wRU1lMG9vUmRlY2pmV2NiWnlMalphVHNHbThMQUJqVk9yYWM3dkdfcTEzZHVQWTZVMUtJclFmNEJDZVZ4UUxsSzFKTVEyVllhM3ZrRzhCM0M?oc=5",
       "fonte": "G1",
@@ -504,14 +515,14 @@
       ]
     },
     {
-      "titulo": "Batida de frente deixa um morto e dois feridos na BR-277 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFkzSUFIU2Z3TmI3blhXVW1KdGpiVVkzYzVYb2s1ekowcENoc2QxZElkdVI1Vm5rMm1iSDlwdmVZNzVFUEcyZEJyNW94UUl0eFJRdXl5aXNiR1BkM3ZuNDRYX3lCM2d2ZV82d3d5aWpsa2NGTkJpYWtDQ1l6R1dCLTVwaElneWNRUlJ6cEh6VDI1SVA0ZHc?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-28T06:36:41-03:00",
+      "titulo": "Motociclistas mortos em acidente na BR-376, em Apucarana, são identificados - CRN1.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaG4zZTAzWDh5VFNtVFh4cDRjV0J0SS1JbmMycE84N2dxY2RHaVNvN0xIaW45d3BGWFNKVUlwV2ZjeTZWcUtIM0N5b0RmamUzLXA1NjdsM2lIQjV2eVZGR0NNaURWcm4yUDBUU0VHdFNvRHVrX0lTR3dxVGhxQVJVb25RVW5FSlNqWkJpOWh4TU9RQjViQ3NLejFPdE1mYWVEajU4?oc=5",
+      "fonte": "CRN1.com",
+      "publicado_em": "2026-12-28T06:17:09-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
-        "BR-277"
+        "BR-376"
       ]
     },
     {
@@ -600,17 +611,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Identificados os dois motociclistas de Maringá mortos em grave acidente na BR-376 - GMC Online",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWU5yMXFMZzNocGVUeEIwMTNkRzBLbnVFcTNNcWh4NzdTVEdHMEZfTHh5bGNSUVZNYXl6VnhCd0F0SWM3UGs3TC1EaWZ0TVdKRXlHOXVfbUU3YmthVng1SlRPTVhvd2kzRkpJeWdmcXd0dmF0LW5yU1YyMUh6Um9MRVlMOFZvcVItQkJSVEVVcnRHcFFiaDJVTWQzS1J1Tmpyczh3SS1rR3hNRDRFV29PV2xhSnE0cWp3MTBXVnZtT2TSAcYBQVVfeXFMTzk1YlhkNVBlMm9fSEhCRlhzeWlHUlJieDBsVjBFY05nLVJZNVFpRDhyN1ZhTUI1dGQ0VGkyS094R3FQNHIzZFhkR05lZ2xYU2c0RmRJb0p4TFNXTXFxZkNQSm83NU16bXpuLTdaOW1NMGhiQmFRbG1IQ29VbXh0YjNKTWxkTjYtU05EWkxzbHdMeTYzZVZjVEg1VzBxbjRha0FhWXppVEJhUkhnRHI5ZV83MXRyNGpEUUowaE9CTkVmSEVwVkpB?oc=5",
-      "fonte": "GMC Online",
-      "publicado_em": "2026-12-27T21:44:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
