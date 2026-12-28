@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-28T00:23:00.756219-03:00",
+  "atualizado_em": "2026-12-28T00:36:50.099586-03:00",
   "estatisticas": {
-    "critico": 35,
-    "alto": 11,
+    "critico": 33,
+    "alto": 12,
     "medio": 3,
-    "baixo": 8
+    "baixo": 7
   },
   "itens": [
     {
@@ -350,7 +350,7 @@
     },
     {
       "titulo": "Homem e criança morrem em grave acidente na BR-153, em União da Vitória - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUXk2NlhqU2g0cVFuWVRXeUl2TDlfTnQyeE9NQjFmLUVfNEc0V1hsekluNHpVSER5M04tX2VsNUJtQTQzYy1DUzg0YXFsSHRoV19PZWtkNTBxVFFIUjVtYzNVYzRJQlVXclphVnBrcUM2aXZaLXJmUFhfczU0Z0FkR2tSLW01azZWemtqM0xpNTJwWkI3UDcwR1hkcnJqMFVjbVo3X3RYd1c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kb01xLVdNZVZqYTR6OC1qX1NKb3Z3Yk5fNkt4anM3MXROMDJtTjc0SkZfenNfMU50TjJPclRINDBWVUc1ZzgyOW15OA?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-27T15:02:36-03:00",
       "resumo": "",
@@ -404,17 +404,6 @@
       ]
     },
     {
-      "titulo": "Grave acidente entre motos e caminhão deixa dois mortos na BR-376 - Capital Política",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55R0t6ajdMRW4zWVhnLUx1RmpmNHpLeG9RUm1jLTdMNlpteWF6TzZfTm5QanE3Y3FFT0lfdE0yUXM4SDlITnc2TEFCMERid1pEZEVQYndXVHZIUUVheXJGNlg2aFRzMzBuZ2ww?oc=5",
-      "fonte": "Capital Política",
-      "publicado_em": "2026-12-27T14:25:26-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Pedestre morre após ser atropelado por caminhão na BR-376, em Curitiba - SOT",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONWI1eWFwV2lvZ3RVbkZpbDNiWU9ja05BSHhSRTYwY0FXT1B0bkRTUm5aTDdhSHZ5NFI2aU91WGxIWXQ4MDVMbk9hZEtzbGdadjExeGdxUXBUME8wLVFoQWdhSnNCZDlLXzVuZW93VWgtbmtFaS1aczVLbWRzZVVWOXZuRVJjeTEyOFlud3BDVUloVzZCSXFEMG5nc1dNakZ3aWFsdw?oc=5",
       "fonte": "SOT",
@@ -434,6 +423,17 @@
       "severidade": "alto",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Jovem que perdeu o pai e o irmão em acidente na BR-277 permanece sedada na UTI e precisa de doações de sangue - Rádio Cultura Foz",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaUlZX3dUc0RPNDl5cmpyTi1jcDJRdFhGS1E0c1BPdVY0djhZUlQ3SnBnbzFzblVaV2NwdWhjMjF0RVpJN3hhSkZOZHFvZXVxTFBXV2tYTk05U0VoZXZPYXRYSnNxMUFXNzZmbW0xUjhQQ0ZqU3paOWdOMkJQMl9VSDA4NWJZTnFNNTVLNkVWQkJjb0xwbG1ITndpSGdSSUVDZjN2REJjMXhSejE3Y2QxVHFzNk12S2FOVDBfVUhGck9oSnZrSVhIcHpZMEVfN1JFME9QTmhqRlNiYzJtdFdubjg0RjlFSUpnZFFkdtIB8gFBVV95cUxNTDNjQTVWcDE3QzdGUVJyc2tyXzVUNTlFbkcwamN0M1d6b09faW5JSXR1blRLbGp4MUhFTkEwRjAzNk84WER6eEFZcGZyOEczUHZsOWpreWpVSUZ1WnI0RXNDN3VOakFJNVpvcTR2WWVSdE5sRVVOX1l3bHhWV0VCWXE5NHUwQUpER3ZldTJoRmNaOWZTc084YThrcmF4VXpkSlN1UTFvZzNDTS1QME9TOHA0LUtacEdjVFE3WXNub0xzQzRTdHY2SkdrdFYyMjJMa3N1S1Z3OU9iaC0yel92UnBBdU40cTY4NzNWdUdvZjhFZw?oc=5",
+      "fonte": "Rádio Cultura Foz",
+      "publicado_em": "2026-12-27T14:15:46-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -536,17 +536,6 @@
       ]
     },
     {
-      "titulo": "Pedestre morre após ser atropelado por caminhão na BR-376, em Curitiba - CGN",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXNhb0tjdkZHZ2RiWTJpa1R2OXJPZ1lsMmoxbjY3ZDFUdWdxRGtGQVQ1eXRtc3pGaU5wczJqcG9FMXVKTFVsMko1UmtweWdteUJLQ1IxZ0lxYlIydFRDX3ZrZU53TDdrUXdIczlpNk5ILVZwaDQtWDRJbnFVaFN6VlVzdDZGV2ZoR0pUTE4xWkZRcDlydm1aclZKZ0pOQnJ2dG5XNlpPQQ?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-27T10:07:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Colisão transversal deixa quatro pessoas feridas e uma morta na BR-277, em Irati - nossagente.info",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcXV2dnJOTkJDaVozS3dGNDAyQUlQMDQ3aXg2b1d2YUtYdXMwZUE0MGNwaWt3UFBxVDdBUmJ6NlpOMGY1ZEJBU1Q1X2FWUEVONHFlVjU2bWFNQWh2Mnh4ZWdrQTgtOXBUQWpJM2FSNko4aHJ5aWQwNHdSVWlCaUlNeGlqLUxOZ1RlVTNVTEl5VGlfOFVIajFmcHhpTXRwdDdXMmFjQm01WHJiV0cyX2c?oc=5",
       "fonte": "nossagente.info",
@@ -621,17 +610,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Mais de 730 mil veículos devem passar pela BR-277 entre Curitiba e o Litoral nas festas de fim de ano - Folha do Litoral",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVlJMcUFDSWttTjFHc2RRdXJWWDI4UmVmbW5RbkdWbURJeS16UWF1SlFVNWpzOVRrODlZcFFwX1NoNFdGRUlONkNUa2VzNk1Da3daTDVtTzhJSGhJLTRBVTVkTURrY3gtdTNLa2FTZW8ydkdYbVlBbTNMaFFqQ2JYYjJ6dlhfSjdtOW5MQnJ5NXFiRWMtdTBxaFE0SERIakVPSjVMVzBrNThGUTBuTGVkSTFralVWMXBGbTlZMGcwOWpPZElXbVhjNnNNMU5yUHloOUN6WmNfZnZEOHQ2TFluWWF1eGMwdw?oc=5",
-      "fonte": "Folha do Litoral",
-      "publicado_em": "2026-12-27T00:23:24-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
