@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-28T18:24:36.367613-03:00",
+  "atualizado_em": "2026-12-28T18:28:03.936040-03:00",
   "estatisticas": {
-    "critico": 36,
-    "alto": 14,
+    "critico": 37,
+    "alto": 15,
     "medio": 2,
     "baixo": 14
   },
@@ -141,17 +141,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento deixa seis feridos na Fernão Dias - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDBEbVdMSXpObUtkaGk2ZEctaXZrelRBSFJlMDB6dFJsTnlKazFEVUJhQzE4czNZOGpmdmZaSEV3aE9wdXQwaU92SDdOWXVjbzBQaDZROGJ1TkdFNXdHSXBfN3ZPTllySWZmU2F6djRRdjV1VHVQOUROYVIzM2RXb3hnbjJIalhm?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-28T14:02:40-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "ACIDENTE NA BR-381 DEIXA UM MORTO E SETE FERIDOS EM SABARÁ - MaisVip",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVBGc0pRREFBMFZRZVBHb2xpSVhKUndsUTl6dUVlMEEwejJXM3lUWWR2RzU4bzcxdTlHaVFkV2pPbGtNZW41WVp4VGoxcmV2c3Z2QVJYVXNqVDN6S0lMY2toSVVFUFIwYlRCMlJxVUJnSUYyZHZYcnlVR3cwWWJjbGdNZWtNMHRXZGxSb043TmFtVzliRjI3Mk4ybmRiMnFB?oc=5",
       "fonte": "MaisVip",
@@ -171,6 +160,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Engavetamento deixa seis feridos na Fernão Dias - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDBEbVdMSXpObUtkaGk2ZEctaXZrelRBSFJlMDB6dFJsTnlKazFEVUJhQzE4czNZOGpmdmZaSEV3aE9wdXQwaU92SDdOWXVjbzBQaDZROGJ1TkdFNXdHSXBfN3ZPTllySWZmU2F6djRRdjV1VHVQOUROYVIzM2RXb3hnbjJIalhm0gGOAUFVX3lxTE9hZXJiRjJOd2RCUFVSN05JTlBUUlVZM0wxYXR4dUhYWTJtZWZVTWgxOW1TM1dJNDFFcHlkSGFLMk5xXzhIT2ZXU0U0OHhWMWVlQjFyTFFvMWZkc1hyYnAwVmFOOFhtdGsyam96Q3J4NVl6WTR1NU9iU0NJbHd2ZXc5Zmp3eW1YcUxRbWJ6T0E?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-28T12:47:53-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -416,6 +416,17 @@
       ]
     },
     {
+      "titulo": "Motorista que morreu em acidente na BR-277 morava próximo ao local da colisão, confirma PRF - CGN",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOGZ3Wks5Sk1RSHMtc2R3dHBQczVUakZ1WkNIeUVQQXgzb1RPOVJZQzh2YmV6YWljSXZ3eVk5NG1TWEZ0V1hFQkpxWTZlYmFXcUhpTS1tMGVja2VPWHZOU1phZ0RxY214Q0V1V2ItS05yUlVVV3ZtUjlmNGNzRlFXdTdZUEhZN0FmTVppVzFzYjJ3ZThoZnpXN1UyV05ZN3lkQ09jMlhuQkZhOTdzTERGNmpMLTR4a0ZTVFZkRmpzek10MU0?oc=5",
+      "fonte": "CGN",
+      "publicado_em": "2026-12-28T10:38:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Engavetamento envolvendo carreta e três carros deixa seis feridos na Fernão Dias, em Campanha, MG - G1",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaEJibXQ4MExpRUNmVk54U2hPQjBXZHJXSVF4X2FvVnBzaVlucnhBY25iQjhpejBJbXJRVTF0aVFNVzc3X09rVFBGdDlMSVF5bzc2ODdFZktaRmJYbVVMeGV5OE81QlVkQVFmTnJySm9kVmM0SGJ3Y3NSM2NCRnN2d1hMb1l1dDMycm83NlNLQU5EOFRZZ2tteWtjZDRXVFNIaXktX3NBM2cwekxpNmpQS1F2dFVZeU5MZGJCeDEtQm01ZzU0S2Vxb0RfR0tVdEQtRHRUUFl2dFFyOUdLeWhTTHdCVkM2YklLcE84Umln0gH8AUFVX3lxTFBWX0RiM2tUdFI2Nl9LSEhSV000R1JsbWRSZjk4SnE4STVYS3Z4VGpnV0ZsMmh2bkUzbXo3eFZyVXVCTUlIOFo3dzIteGEyWC0wQWdQc3RiNGxsY2p4WlhQMm9aZmRxcmVKODk3a0JkSFMzMW5DakE1cUNpcTkySWF6NEJaNzhyczl3dzJzOFRMNEZnYnM1cjR2aHB6WFFOT1NZUHRrVzllZ1dIR2JGYm5idjgteVIxNU1XeTYwQ2dWMW1pMW5YUklmMVVvUHpiTjcwWm1aT3ZuLUhxOW0zd2N6cXlBN0o2TDMwajJ5LUZDMkFVVWNfWnNCcVcwTw?oc=5",
       "fonte": "G1",
@@ -600,6 +611,18 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "BR-376 continua bloqueada e BR-463 tem passagem restrita entre Dourados e Ponta Porã - Dourados Informa",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT055dC1xSlJreFBmVjFDR0poQ01TWmZsU0Y3emNKUDBTV1hVOXBXcHVEZVM1NGJRZXlTVkpYZ0JyUlNQaG1taHhYUDRNYW5pUHcwVkFuZVNXSHp3MUg2VVM3d1JaRGxXQUtwQVE2dW04YzUtel9Wa2dma2tKcGIzcThkaHBqd05rOHR5ZXNkT0FWbVdtalFidzhjODlIMU9aSm9JZGpZOE1UOUcwNWJ4Q0hTaEVNbXRLVmtDWGhLSmcyYmNla3RFUkVUcw?oc=5",
+      "fonte": "Dourados Informa",
+      "publicado_em": "2026-12-28T07:37:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376",
+        "BR-463"
       ]
     },
     {
