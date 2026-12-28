@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-27T23:41:16.924103-03:00",
+  "atualizado_em": "2026-12-28T00:14:48.959749-03:00",
   "estatisticas": {
-    "critico": 34,
-    "alto": 12,
+    "critico": 33,
+    "alto": 11,
     "medio": 3,
     "baixo": 8
   },
   "itens": [
+    {
+      "titulo": "Acidente deixa pai e filho mortos na BR-153, em União da Vitória - Canoinhas Online",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNblB3d245TGE1OG9ybENGQzVtSXdjZTc0RDhkbXNkNmY3UVEtU2xHY0ZHXzNJcjBfWmpDY2dJM3ZpcC1ueGtqbHRGX3RXajl0ZkxTc25LSnJxZWhRb3R0dmlyZ1BDdDN3ejRvc2haN1JlaEtOb0ptdkpOUDRRYmh6clBB?oc=5",
+      "fonte": "Canoinhas Online",
+      "publicado_em": "2026-12-27T23:48:28-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Pai e filho de 10 anos morrem em acidente envolvendo três carros na BR-277 no Paraná - Goionews",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd2Y5NGdiQ011UVlPdUhMcTFXN1ZjWXpUUWNMLU1JTFNTMGp0UHBDWEt1RVMyUFlLQU5CZjdzZG8yd185QlpUS1FIcnJQZUZZcDdMcnNwcG9GMmZaQnFZRWFOTWtzZlV6NW53UHVyckhLLXUtQVQ0ZnJlYnYtdjktQ19acFNyXzMwWWlIdUZFUElSWEVBQXlxU1J1MDJrNm9MNFhPM1ZxblFJNWhTaUJTVXNybldlM1ZGbEh6bEIxVQ?oc=5",
@@ -16,6 +27,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Vídeo mostra caminhoneiro dirigindo de forma imprudente antes de acidente fatal na BR-116 - R7",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZnIxdUwtcmNrVzRmMnduZXpaanN4eFZGanN6MzFVQ1BlWkhRUllwUHVZZWtZSDR2ZUNxLS1DNldlb0NPQzdIS0ZKdGpBSml6V3ZzZDZpQ2FTZW5YZjJJVFBqRm9Fc2RGSE83Uldqc2V3SC04bWktekhETHpBT1JJc19jMmotLUpiMGdlSWxITXUyekxIemxQcWd6azcwLXRpend6VDVDZ2VuUk9STWtNQ3R2YkVGN3R6X3JlSHNqbDhFNlhVWVlpYlg3YVFkWlAwVjlkTWJiV2Z6WUoxbEFSUQ?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-12-27T23:01:31-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -49,17 +71,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Vídeo mostra caminhoneiro dirigindo de forma imprudente antes de acidente fatal na BR-116 - R7",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZnIxdUwtcmNrVzRmMnduZXpaanN4eFZGanN6MzFVQ1BlWkhRUllwUHVZZWtZSDR2ZUNxLS1DNldlb0NPQzdIS0ZKdGpBSml6V3ZzZDZpQ2FTZW5YZjJJVFBqRm9Fc2RGSE83Uldqc2V3SC04bWktekhETHpBT1JJc19jMmotLUpiMGdlSWxITXUyekxIemxQcWd6azcwLXRpend6VDVDZ2VuUk9STWtNQ3R2YkVGN3R6X3JlSHNqbDhFNlhVWVlpYlg3YVFkWlAwVjlkTWJiV2Z6WUoxbEFSUQ?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2026-12-27T22:07:23-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -137,17 +148,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente deixa pai e filho mortos na BR-153, em União da Vitória - Canoinhas Online",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNblB3d245TGE1OG9ybENGQzVtSXdjZTc0RDhkbXNkNmY3UVEtU2xHY0ZHXzNJcjBfWmpDY2dJM3ZpcC1ueGtqbHRGX3RXajl0ZkxTc25LSnJxZWhRb3R0dmlyZ1BDdDN3ejRvc2haN1JlaEtOb0ptdkpOUDRRYmh6clBB?oc=5",
-      "fonte": "Canoinhas Online",
-      "publicado_em": "2026-12-27T19:49:40-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -525,17 +525,6 @@
       ]
     },
     {
-      "titulo": "Pedestre morre após ser atropelado por caminhão na BR-376, em Curitiba - CGN",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXNhb0tjdkZHZ2RiWTJpa1R2OXJPZ1lsMmoxbjY3ZDFUdWdxRGtGQVQ1eXRtc3pGaU5wczJqcG9FMXVKTFVsMko1UmtweWdteUJLQ1IxZ0lxYlIydFRDX3ZrZU53TDdrUXdIczlpNk5ILVZwaDQtWDRJbnFVaFN6VlVzdDZGV2ZoR0pUTE4xWkZRcDlydm1aclZKZ0pOQnJ2dG5XNlpPQQ?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-27T10:07:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Colisão transversal deixa quatro pessoas feridas e uma morta na BR-277, em Irati - nossagente.info",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcXV2dnJOTkJDaVozS3dGNDAyQUlQMDQ3aXg2b1d2YUtYdXMwZUE0MGNwaWt3UFBxVDdBUmJ6NlpOMGY1ZEJBU1Q1X2FWUEVONHFlVjU2bWFNQWh2Mnh4ZWdrQTgtOXBUQWpJM2FSNko4aHJ5aWQwNHdSVWlCaUlNeGlqLUxOZ1RlVTNVTEl5VGlfOFVIajFmcHhpTXRwdDdXMmFjQm01WHJiV0cyX2c?oc=5",
       "fonte": "nossagente.info",
@@ -619,17 +608,6 @@
       "publicado_em": "2026-12-27T00:23:24-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "BR 277 - Pai e filho de 10 anos são as vítimas identificadas de acidente entre três carros no Paraná - Portal Guaíra",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY2h3bzNKV2wydkF2YTdGOHhINThha2lYeUNpWFJ6bUtZdW5rUnVScnhZYXdzVWFfZU52UWJWV2dheTFjekZ0c0tZNFd5OG8tUzAtNWNDMHd1NFJSWk9GWHdldC01Vmx0N1liaExLWUhxVEROYUNadEUwa1ZNbHJIWFZUMUkzRElUMjhLaUhNdllzWktsbkxPMXdQa05IWWZuR0NmamIwbW1iN0ZwdEtsMDIzcTYxLWJGakI3djMwUWk?oc=5",
-      "fonte": "Portal Guaíra",
-      "publicado_em": "2026-12-26T23:59:49-03:00",
-      "resumo": "Pai e filho de 10 anos são as vítimas identificadas de acidente entre três carros no Paraná",
-      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
