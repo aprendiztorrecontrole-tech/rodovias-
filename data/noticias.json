@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-28T15:07:40.633575-03:00",
+  "atualizado_em": "2026-12-28T15:24:35.514755-03:00",
   "estatisticas": {
-    "critico": 37,
-    "alto": 14,
+    "critico": 35,
+    "alto": 13,
     "medio": 1,
     "baixo": 13
   },
   "itens": [
+    {
+      "titulo": "Acidente na Fernão Dias deixa seis feridos em Campanha - ONDA SUL",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZFllMktsYkdJZTRUYVVmQ3hQNkVMSXFXdks4Z2duVTRhNmw5THdqZzAyQmpCY0ZDXzlVVk9pblZ2U2ktaG1oT1p1MGJxdnk1a0JlN0w0azAwR2N1RzRCUklrck14eC1mZGVqc1c4T2g3bkpUX29TbFVDdi1GZmJ6eUFJU00tTEhnTlFsb05rc3dDUQ?oc=5",
+      "fonte": "ONDA SUL",
+      "publicado_em": "2026-12-28T15:14:54-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Mulher atropelada ao prestar socorro na BR-116 no Vale do Sinos segue em estado grave, fará nova cirurgia e precisa de doação de sangue - DuduNews",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUHZTT0V5YUlXMVB2VXQ2Q3NIZVVseVdaemtjUTFJNTJDU19Oc0pzVGhua0d1WjlwN1Z2WExpbVIzV2NPcjYya0pfeUJQVVIzVUxLZy1KeDNyVDZGUEhJOXkxVU0yZUxvVVYwVzV5aEREc1Q4d210VmNlVFhlcGJEQ05uUlJxMzlyZUxGYmxqb09QUEZVc05MRkxNa19xSWRWRU5WVEN1cjY3X3o2WGp0YjJtMzQ5SldGdWd1RVFHM2t3RF9GblRNaVJER050dWZ3UUoyWXVnMUM3UEtFSHczRUNBLURMbElTY1kyei1JQmQ?oc=5",
@@ -16,17 +27,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-381 deixa uma pessoa morta e oito feridas - Patos em Destaque",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rb3lqZVAwbHhFNW9ubTUxaF9fWFNjb1VjVzdlUW5fMXRYc1ZONTlMN2FNRXBoa3JPdXpuYjM2dGpxUVoxZGZrSGItbDEzVGE3b2lJZXljZnctZ2pXZkF4YjJuQQ?oc=5",
-      "fonte": "Patos em Destaque",
-      "publicado_em": "2026-12-28T14:16:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -50,6 +50,17 @@
       "eixos": [
         "BR-376",
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "ACIDENTE NA BR-381 DEIXA UM MORTO E SETE FERIDOS EM SABARÁ - MaisVip",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVBGc0pRREFBMFZRZVBHb2xpSVhKUndsUTl6dUVlMEEwejJXM3lUWWR2RzU4bzcxdTlHaVFkV2pPbGtNZW41WVp4VGoxcmV2c3Z2QVJYVXNqVDN6S0lMY2toSVVFUFIwYlRCMlJxVUJnSUYyZHZYcnlVR3cwWWJjbGdNZWtNMHRXZGxSb043TmFtVzliRjI3Mk4ybmRiMnFB?oc=5",
+      "fonte": "MaisVip",
+      "publicado_em": "2026-12-28T13:45:58-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -226,17 +237,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Idoso de 78 anos que morreu em acidente na BR-277 é identificado oficialmente - CGN",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVkxFUGc1QVVuOFZmeG9lY25OVnl6aTJCYW4tT21OLXFPbHRFNzd0em1lNTZNSmszYk9vMnA0MjBianNyakRMbVFoMlllUklOZVlsMmhPR0RySUNTdmpUdXZKQVN0VFpzUDZNWlktMHlaMk1HSGZGeWliOEhydW9ZVXJRbUFWbG1ZdEljTUJmc1VuTkpkSVFiWHNoSnFFd2xZY0lUWkxRbVpHTGE0R210UVln?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-28T11:02:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -689,39 +689,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre após colisão com Hilux na Rodovia dos Bandeirantes, em Sumaré - RCA1",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONS1wWDRpTDJuZEFpQ05MWWg3SlhlT0IwTlRkZFpUeWpnenRFd3FvSVluYlJxaEdEbUo0NHVCNGNBenZkLXZLelZ3R0k5SHM2anRKeGhJVGtMTjRJcXlndHZiODlCdnpwWmF3LUJjeVpGcTdEVklNeVhLNDNHUW9FMXRzOHk3SGw5bjFHaXdtLTRKYmZtZ0FCbFd0U1d6dEkzRGfSAaIBQVVfeXFMTjUtcFg0aUwybmRBaUNOTFloN0pYZU9CME5UZGRaVHlqZ3p0RXdxb0lZbmJScWhHRG1KNDR1QjRjQXp2ZC12S3pWd0dJOUhzNmp0SnhoSVRrTE40SXF5Z3R2Yjg5QnZ6cFphdy1CY3laRnE3RFZJTXlYSzQzR1FvRTF0czh5N0hsOW4xR2l3bS00SmJmbWdBQmxXdFNXenRJM0Rn?oc=5",
-      "fonte": "RCA1",
-      "publicado_em": "2026-12-27T18:50:24-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-348"
-      ]
-    },
-    {
-      "titulo": "Tombamento seguido de colisão mobiliza equipes de socorro na BR-476 - Portal Vvale",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0JJVlFnTG9HbEhVYnY4UU1OWXBTS1B6YlNMX01kcmUyT091aUExajZnSkw1R1pNSk40aGEtbWpQaHY3U2RWZ0JpRUJlSnVkVTBXT1k4c2pHaV93elpNRVlCYmF5Mk1wY1cwNjY2c0VvRHVxZnZLa29JdWxvYXUtRjM5cGpHWk9wWlVZVEJQWnVYRFZpNzU2N0cxTWxmSHFreUVEdw?oc=5",
-      "fonte": "Portal Vvale",
-      "publicado_em": "2026-12-27T18:41:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-476"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal entre dois veículos na BR-153 deixa dois mortos e uma criança ferida em Água Doce - Rádio Rural",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSWpUZ0FJRlZfdE1TRG9GOXg4SWhmZW9XYWtXQ0NaMDVteW42Z1RXSUVJRXA5WElXX1pDaS1kcjZqbWNQM1RHblBLTUZVR08zdy1DelVIbVhnZGxEaEJxaUVSd19zQmZOM0tyX0lGVV8wVFNaOVN3MF8tZ0dja0Z5NkFQUFlxdzlFa2lQb081Xy1PZlZUeHZLQnpsLVRrQlNhdFRfMXkyeG5wUm5JckJFZDlPN2M5VkZsSTZLWDRYc1ZvbFlYWmdOX1I5d1ZZTk9QUHo2d2RaWVhwUQ?oc=5",
-      "fonte": "Rádio Rural",
-      "publicado_em": "2026-12-27T18:33:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
