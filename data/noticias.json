@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-28T15:47:34.396381-03:00",
+  "atualizado_em": "2026-12-28T15:54:16.483194-03:00",
   "estatisticas": {
-    "critico": 38,
+    "critico": 37,
     "alto": 13,
     "medio": 2,
-    "baixo": 13
+    "baixo": 14
   },
   "itens": [
     {
@@ -86,6 +86,17 @@
       ]
     },
     {
+      "titulo": "Engavetamento deixa seis feridos na Fernão Dias - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDBEbVdMSXpObUtkaGk2ZEctaXZrelRBSFJlMDB6dFJsTnlKazFEVUJhQzE4czNZOGpmdmZaSEV3aE9wdXQwaU92SDdOWXVjbzBQaDZROGJ1TkdFNXdHSXBfN3ZPTllySWZmU2F6djRRdjV1VHVQOUROYVIzM2RXb3hnbjJIalhm0gGOAUFVX3lxTE9hZXJiRjJOd2RCUFVSN05JTlBUUlVZM0wxYXR4dUhYWTJtZWZVTWgxOW1TM1dJNDFFcHlkSGFLMk5xXzhIT2ZXU0U0OHhWMWVlQjFyTFFvMWZkc1hyYnAwVmFOOFhtdGsyam96Q3J4NVl6WTR1NU9iU0NJbHd2ZXc5Zmp3eW1YcUxRbWJ6T0E?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-28T12:47:53-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Acidente entre carros deixa dois mortos e uma criança ferida na BR-153 em Santa Catarina - CNN Brasil",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcm16RmdJTUlPNWJURUNLODBmQmtYRTY1cDZHNU1RaG13MWxWT29mUzNMbG9vb1prNHdpcnpKV2N2cXo3ZzljM1hzSmNreU1jUm82X0RlNUZpSHU3SDA2a095bEp5dGt1U3JZR2szeWNDWXhUQkhnR180aG55M3RVR3Rlbjl6eTNiS21RVXBkUmNCQ3dXSUVWQXdycHVnTF8yMl9BaEJnbHNQNm94UmVabnJqemV2RzlDazJYeWdMb1JxbmRzYUItazNobFpZUkU?oc=5",
       "fonte": "CNN Brasil",
@@ -138,17 +149,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Confira os horários de pico na BR-277 entre Curitiba e o Litoral do Paraná no feriado de Ano Novo - XV Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRU1UaDVfZ0hyUzFwRk9qX19YaXdNaldJUFBTMHFVZm5GZHdnalJfZ3hWSmZreTFMVjB5QWdwS1U1MlE4OFhUbnF6Ul9UbmpsdTlUdmRGWVR2bWJNRmZBeWhpSVhpS2FrRmxWek5Cb2t5T3g0Q0l4UkZPVlJyOERVZHRBcWs1Y2E3UUhMOGRBZ1hZUzVodjZ2ajhNTm5Tc05TUVBfZC02SWFySHpXeVBCclVkWWpMTWRiZC15WmkzbENPZw?oc=5",
-      "fonte": "XV Curitiba",
-      "publicado_em": "2026-12-28T11:53:39-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -248,17 +248,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Idoso de 78 anos que morreu em acidente na BR-277 é identificado oficialmente - CGN",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVkxFUGc1QVVuOFZmeG9lY25OVnl6aTJCYW4tT21OLXFPbHRFNzd0em1lNTZNSmszYk9vMnA0MjBianNyakRMbVFoMlllUklOZVlsMmhPR0RySUNTdmpUdXZKQVN0VFpzUDZNWlktMHlaMk1HSGZGeWliOEhydW9ZVXJRbUFWbG1ZdEljTUJmc1VuTkpkSVFiWHNoSnFFd2xZY0lUWkxRbVpHTGE0R210UVln?oc=5",
-      "fonte": "CGN",
-      "publicado_em": "2026-12-28T11:02:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -538,7 +527,7 @@
     },
     {
       "titulo": "PRF aponta possível falha em travessia como causa de acidente fatal na BR-277 - Catve",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTctaXE4OV9SakNEUWh1ekptTlNjcXp3Q0o4YVU1aE5zVmVmeFJDWTZoRmltaFJ0enhzd1BRMTh3WGdrdE9rMFpzSEZVaXZhVFhFV0JDWG5tWHVRS0hmcVJYMmVhNXBFYk1ZQUN3aDFiaFAxcjJGV0pDR01XSmdETVdnNDVVajEtbGNpY3I4R2drQkJNQWt4VExQWTZNbll2WlNDbHJiUWVfbEtJeTNQNEp3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ubGlLb2E0Z25uNDRhTHBjeTdOdXNYLXhxS0x6enZyV3A2VXRRblVHUmpqS2hjejk3VDkwcUc4UmI2LTJBQW41elpjOA?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-28T08:01:43-03:00",
       "resumo": "",
@@ -722,6 +711,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-348"
+      ]
+    },
+    {
+      "titulo": "Menino de 13 anos é resgatado das ferragens de caminhão que capotou na BR-116, em Curitibanos - CLICSC",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcFZDWWV3XzhlQnQteUdCR1dJN2ZuMWNKV3o0MW1XU0dtWkhCNS1BZkJ3Z05rdXFuY0k5TF9HWl9NS3kzQmJCdk9MQ2JOM193cVcyZndXR2ZMSzd1NUNKRjRobmlOOWxEWGxsX1ZSSjg0SHpJRHBXVmpCM3FqQnRMZENBTWZjTFFxTWc?oc=5",
+      "fonte": "CLICSC",
+      "publicado_em": "2026-12-27T19:51:11-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
