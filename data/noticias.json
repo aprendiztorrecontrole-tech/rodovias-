@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-28T01:49:46.105573-03:00",
+  "atualizado_em": "2026-12-28T02:34:59.596006-03:00",
   "estatisticas": {
     "critico": 34,
     "alto": 12,
     "medio": 3,
-    "baixo": 6
+    "baixo": 7
   },
   "itens": [
     {
@@ -19,6 +19,17 @@
       ]
     },
     {
+      "titulo": "Vídeo mostra caminhoneiro dirigindo de forma imprudente antes de acidente fatal na BR-116 - R7",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZnIxdUwtcmNrVzRmMnduZXpaanN4eFZGanN6MzFVQ1BlWkhRUllwUHVZZWtZSDR2ZUNxLS1DNldlb0NPQzdIS0ZKdGpBSml6V3ZzZDZpQ2FTZW5YZjJJVFBqRm9Fc2RGSE83Uldqc2V3SC04bWktekhETHpBT1JJc19jMmotLUpiMGdlSWxITXUyekxIemxQcWd6azcwLXRpend6VDVDZ2VuUk9STWtNQ3R2YkVGN3R6X3JlSHNqbDhFNlhVWVlpYlg3YVFkWlAwVjlkTWJiV2Z6WUoxbEFSUQ?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-12-27T23:37:26-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Pai e filho de 10 anos morrem em acidente envolvendo três carros na BR-277 no Paraná - Goionews",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd2Y5NGdiQ011UVlPdUhMcTFXN1ZjWXpUUWNMLU1JTFNTMGp0UHBDWEt1RVMyUFlLQU5CZjdzZG8yd185QlpUS1FIcnJQZUZZcDdMcnNwcG9GMmZaQnFZRWFOTWtzZlV6NW53UHVyckhLLXUtQVQ0ZnJlYnYtdjktQ19acFNyXzMwWWlIdUZFUElSWEVBQXlxU1J1MDJrNm9MNFhPM1ZxblFJNWhTaUJTVXNybldlM1ZGbEh6bEIxVQ?oc=5",
       "fonte": "Goionews",
@@ -27,17 +38,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Vídeo mostra caminhoneiro dirigindo de forma imprudente antes de acidente fatal na BR-116 - R7",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZnIxdUwtcmNrVzRmMnduZXpaanN4eFZGanN6MzFVQ1BlWkhRUllwUHVZZWtZSDR2ZUNxLS1DNldlb0NPQzdIS0ZKdGpBSml6V3ZzZDZpQ2FTZW5YZjJJVFBqRm9Fc2RGSE83Uldqc2V3SC04bWktekhETHpBT1JJc19jMmotLUpiMGdlSWxITXUyekxIemxQcWd6azcwLXRpend6VDVDZ2VuUk9STWtNQ3R2YkVGN3R6X3JlSHNqbDhFNlhVWVlpYlg3YVFkWlAwVjlkTWJiV2Z6WUoxbEFSUQ?oc=5",
-      "fonte": "R7",
-      "publicado_em": "2026-12-27T23:01:31-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -93,6 +93,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Retorno do Natal deve levar quase 303 mil veículos à Fernão Dias nesta segunda - Portal do Holanda",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQlNDR1ZPTFh5amRTR0NiUVlkTlk3V1EwNEZ3UDhySHJhS0M3cGdWNWpnYlBXeVlrNTlkc3VDV3ViYUJWNnp1dHdOVG1tb051UkdreF9jcHBEcVBDdkNVSnAwY2ZKcEJ6SzQyempsY3RwcUtaXy1vS3hhQU5JQTZjOUVnZ1BWblV3MEtVVEltYk9vQk85RzFBMVRlOVQ3cUdvMjJIM0dkMGpneWEzWHFnamk1UVd4X0p0YUZKejhrc2N3c3JxUm5MY21KTUZxUQ?oc=5",
+      "fonte": "Portal do Holanda",
+      "publicado_em": "2026-12-27T21:26:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -371,6 +382,17 @@
       ]
     },
     {
+      "titulo": "Batida frontal seguida de incêndio bloqueia a PR-151 entre Piraí do Sul e Jaguariaíva - P1 News",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjJPYW1sV0hBWS1rRmg3Z1FMdVBMYmRpTFdxS25zWXl4UzdLbGR3VU5uREI5eUtQQ05Lekk5Xzk5RG9jVGVIZXlja0FPZzFoSERDMFlwZThXdnlGb0RLYTN6MEhSaEhyUkxCMmU4cV9oR2ltM3lQZmdjVGFWa1dhTXlFU2plRkxDR1pVZHQ0Wms0TTBrZ0czRWkxWk5GMTAzS2JUUDJ1YWNLRGNLcEN4QjFPdnlGTDh5?oc=5",
+      "fonte": "P1 News",
+      "publicado_em": "2026-12-27T14:39:24-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Veículos pegam fogo após acidente na PR-151 entre Jaguariaíva e Piraí do Sul - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbVFsd1V1MUphQ1l4ZDh0ZW5XTy1mS1NOUTlkeG8tUW1BS2Z4cllhZC1CWjVpdFl0N2hBb0h4alVtQlpLWlloTUNFNEZIUkFPSE95RWs5YW50UjB4ZS1NVXRENjRJZXo5NzYzeDdjai1RTER2dWdpOENTQzhfZHh2dlBZVDd3aElfdUw2T3hzUUhnYzJNc3RydXU0Z0hsbFdZdDQydQ?oc=5",
       "fonte": "BNT - Boca no Trombone",
@@ -382,6 +404,17 @@
       ]
     },
     {
+      "titulo": "Grave acidente na BR-376 deixa dois motociclistas mortos no estado do Paraná - Diário Goianiense",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG1BeEhaa29iVV9qODVnMy16TmFObG9WS05iN1NoQktScEVXUXBjdlI3MUtPUDZtSjR6ekREcXp3d1dvQVh4ZTZUMTI4R0RpcDUtQ0NfZWRtX3B1Q2NJa0FyZ2lMVGt1UjctWmdVY1pjNTluU0xzWUxIc3ZoeC1IN21EckJMYVAzS1d0djY2VEh2Y19mUHQ4bzZ1bzlTUWs1RHp0a09tMFFQT0FWWUQ4eWtHa2JQT3AtRmVFcg?oc=5",
+      "fonte": "Diário Goianiense",
+      "publicado_em": "2026-12-27T14:33:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Motorista morre e três pessoas ficam feridas em acidente na PR-151 - Catve",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zV1lfSzNpa1piRWVWTFZNcF9UNjNpbWdwaVdIR0dxZy1qelQ1QmxXbi01aWpPOE1CRUVFN252ajVkc3VMRjJlQ292bw?oc=5",
       "fonte": "Catve",
@@ -390,17 +423,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Grave acidente entre motos e caminhão deixa dois mortos na BR-376 - Capital Política",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55R0t6ajdMRW4zWVhnLUx1RmpmNHpLeG9RUm1jLTdMNlpteWF6TzZfTm5QanE3Y3FFT0lfdE0yUXM4SDlITnc2TEFCMERid1pEZEVQYndXVHZIUUVheXJGNlg2aFRzMzBuZ2ww?oc=5",
-      "fonte": "Capital Política",
-      "publicado_em": "2026-12-27T14:25:26-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -566,17 +588,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Motociclista de 20 anos morre após ser atingido por carro na PR-151, em Piraí do Sul - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUpwZjlmbFE4WTVKZ0otdkxEa0lnNzZEUG1LVnR3WUl4V0Z0c2gzMlVFenFxUTlLQjRZNzk1RlhITUZEWHE0VkRxaWdkWXNVcVY3clRVRUw2QktqSnBZMUZoX0ZFSHlXblp4STFuV2pTTktFN2RIcEIxUi1uTy1yaURjbzRBUnZHSDczbklPblFmRldMZER1N3dsbGlvam1tNWZzOXFVTGZUUFNH?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-27T08:20:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     },
     {
