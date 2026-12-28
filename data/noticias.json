@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-28T17:05:36.445919-03:00",
+  "atualizado_em": "2026-12-28T17:08:19.021890-03:00",
   "estatisticas": {
-    "critico": 37,
+    "critico": 36,
     "alto": 12,
     "medio": 2,
-    "baixo": 14
+    "baixo": 13
   },
   "itens": [
     {
@@ -86,17 +86,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento deixa seis feridos na Fernão Dias - Rede Moinho 24",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDBEbVdMSXpObUtkaGk2ZEctaXZrelRBSFJlMDB6dFJsTnlKazFEVUJhQzE4czNZOGpmdmZaSEV3aE9wdXQwaU92SDdOWXVjbzBQaDZROGJ1TkdFNXdHSXBfN3ZPTllySWZmU2F6djRRdjV1VHVQOUROYVIzM2RXb3hnbjJIalhm?oc=5",
-      "fonte": "Rede Moinho 24",
-      "publicado_em": "2026-12-28T14:02:40-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "ACIDENTE NA BR-381 DEIXA UM MORTO E SETE FERIDOS EM SABARÁ - MaisVip",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVBGc0pRREFBMFZRZVBHb2xpSVhKUndsUTl6dUVlMEEwejJXM3lUWWR2RzU4bzcxdTlHaVFkV2pPbGtNZW41WVp4VGoxcmV2c3Z2QVJYVXNqVDN6S0lMY2toSVVFUFIwYlRCMlJxVUJnSUYyZHZYcnlVR3cwWWJjbGdNZWtNMHRXZGxSb043TmFtVzliRjI3Mk4ybmRiMnFB?oc=5",
       "fonte": "MaisVip",
@@ -116,6 +105,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Engavetamento deixa seis feridos na Fernão Dias - Rede Moinho 24",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDBEbVdMSXpObUtkaGk2ZEctaXZrelRBSFJlMDB6dFJsTnlKazFEVUJhQzE4czNZOGpmdmZaSEV3aE9wdXQwaU92SDdOWXVjbzBQaDZROGJ1TkdFNXdHSXBfN3ZPTllySWZmU2F6djRRdjV1VHVQOUROYVIzM2RXb3hnbjJIalhm0gGOAUFVX3lxTE9hZXJiRjJOd2RCUFVSN05JTlBUUlVZM0wxYXR4dUhYWTJtZWZVTWgxOW1TM1dJNDFFcHlkSGFLMk5xXzhIT2ZXU0U0OHhWMWVlQjFyTFFvMWZkc1hyYnAwVmFOOFhtdGsyam96Q3J4NVl6WTR1NU9iU0NJbHd2ZXc5Zmp3eW1YcUxRbWJ6T0E?oc=5",
+      "fonte": "Rede Moinho 24",
+      "publicado_em": "2026-12-28T12:47:53-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -582,17 +582,6 @@
       ]
     },
     {
-      "titulo": "Colisão entre carretas provoca lentidão na BR 101 em Rio Novo do Sul - A Gazeta",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
-      "fonte": "A Gazeta",
-      "publicado_em": "2026-12-28T07:29:29-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
       "titulo": "Bombeiro detalha resgate após acidente que matou idoso na BR-277 - Catve",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aWExZcy0xZzdkcldEbTltdGF1RzFnakJpVGNxNkZpR2hwWVpmZVdhcjMzN0l5TE1SRlI4Y29QNmRNQnllcGd5dVhoYw?oc=5",
       "fonte": "Catve",
@@ -711,17 +700,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Retorno do Natal deve levar quase 303 mil veículos à Fernão Dias nesta segunda - Portal do Holanda",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQlNDR1ZPTFh5amRTR0NiUVlkTlk3V1EwNEZ3UDhySHJhS0M3cGdWNWpnYlBXeVlrNTlkc3VDV3ViYUJWNnp1dHdOVG1tb051UkdreF9jcHBEcVBDdkNVSnAwY2ZKcEJ6SzQyempsY3RwcUtaXy1vS3hhQU5JQTZjOUVnZ1BWblV3MEtVVEltYk9vQk85RzFBMVRlOVQ3cUdvMjJIM0dkMGpneWEzWHFnamk1UVd4X0p0YUZKejhrc2N3c3JxUm5MY21KTUZxUQ?oc=5",
-      "fonte": "Portal do Holanda",
-      "publicado_em": "2026-12-27T21:26:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
