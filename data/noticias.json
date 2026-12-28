@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T14:43:18.283622-03:00",
+  "atualizado_em": "2026-12-28T14:59:28.254907-03:00",
   "estatisticas": {
     "critico": 39,
     "alto": 13,
@@ -7,17 +7,6 @@
     "baixo": 13
   },
   "itens": [
-    {
-      "titulo": "Acidente na BR-381 deixa uma pessoa morta e oito feridas - Patos em Destaque",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rb3lqZVAwbHhFNW9ubTUxaF9fWFNjb1VjVzdlUW5fMXRYc1ZONTlMN2FNRXBoa3JPdXpuYjM2dGpxUVoxZGZrSGItbDEzVGE3b2lJZXljZnctZ2pXZkF4YjJuQQ?oc=5",
-      "fonte": "Patos em Destaque",
-      "publicado_em": "2026-12-28T14:16:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
     {
       "titulo": "Motorista morre e três mulheres ficam feridas em acidente com carros incendiados na PR-151 - Rádio Paiquerê FM 98.9",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTWc1bUdHY2NVWjgzN1ZDRVUxS2p2OFJvdEpkS2pIY2x0R2ZUWGJxb0lta3RkbHl1UHZJaERXTy1PamJveGZxVlVZeTJKSlJqc2w2MS1fLW81STc2SUNPcGJTVVo5QUFULUpqQlJyd3FyU054bk8xOGJDVkZsdzdDRDgtZS1QNU1zaFFKVFhUU1lwbGZjZXNLWTdtbklZVl9EWkZtbHJRV2NwWW9CRTlfNHlMQVFkVVBQ?oc=5",
@@ -39,6 +28,17 @@
       "eixos": [
         "BR-376",
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "ACIDENTE NA BR-381 DEIXA UM MORTO E SETE FERIDOS EM SABARÁ - MaisVip",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVBGc0pRREFBMFZRZVBHb2xpSVhKUndsUTl6dUVlMEEwejJXM3lUWWR2RzU4bzcxdTlHaVFkV2pPbGtNZW41WVp4VGoxcmV2c3Z2QVJYVXNqVDN6S0lMY2toSVVFUFIwYlRCMlJxVUJnSUYyZHZYcnlVR3cwWWJjbGdNZWtNMHRXZGxSb043TmFtVzliRjI3Mk4ybmRiMnFB?oc=5",
+      "fonte": "MaisVip",
+      "publicado_em": "2026-12-28T13:45:58-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -108,6 +108,17 @@
       ]
     },
     {
+      "titulo": "Confira os horários de pico na BR-277 entre Curitiba e o Litoral do Paraná no feriado de Ano Novo - XV Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRU1UaDVfZ0hyUzFwRk9qX19YaXdNaldJUFBTMHFVZm5GZHdnalJfZ3hWSmZreTFMVjB5QWdwS1U1MlE4OFhUbnF6Ul9UbmpsdTlUdmRGWVR2bWJNRmZBeWhpSVhpS2FrRmxWek5Cb2t5T3g0Q0l4UkZPVlJyOERVZHRBcWs1Y2E3UUhMOGRBZ1hZUzVodjZ2ajhNTm5Tc05TUVBfZC02SWFySHpXeVBCclVkWWpMTWRiZC15WmkzbENPZw?oc=5",
+      "fonte": "XV Curitiba",
+      "publicado_em": "2026-12-28T11:53:39-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Batida de frente deixa um morto e dois feridos na BR-277 - Portal Costa Oeste",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc283ckpjcWRfT2pZdXN1Z0RKWW5rR1lNMmtrZGRwSFhaWjRIU212bEJSUlo1RkVTQnJyd0FJWnJVNXVoenRIQ1BsZjgxbzRLUWdodWRKTlVjZlpfbTFUdjJyRnNmcUVOM1E0V1h2NUhUcW15YWpiZXdmRzQ1WjVIenhsUzdxRWlESGxJbDhxVHRKbWlfSmlsdms4WjhLNzRZdWFBOXlhcldWSUZIX3lKSVd3aFRyUjZvUlJpSXFlVERtNE5kZ0hvUzVB0gHPAUFVX3lxTFA3Z0dtOGJWNkI0bndlUHBCRkcxdTFoOV83d0pxcEJNWFR1Sjhnd1dzX3RzZU1vcFVubC1xc2cydjJ5MjdJQzE1RXBHWjk4ZjBJYnFsX3pKSnpXZDRObmZ6WmFBWEZabGdVY01yUGlMM05TNVl3SmZLNjVKWlY4YkRta0FwU0E5STZKMEFpakFPVmRPVXJmSzlUc2p6UUc2UXpfRk9DWkNMY0xYRnpSbGFfaFMzbkE4UXQya0ZYdWw3bmF0Z1lpU0ZBa2Rza0ZDYw?oc=5",
       "fonte": "Portal Costa Oeste",
@@ -153,7 +164,7 @@
     },
     {
       "titulo": "Colisão frontal entre caminhonete e carro deixa um morto e duas pessoas gravemente feridas na BR-277 em Cascavel - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSTkzYXk4aXBiTlpCN2Z2MVJCNkhIeVhqSWp1cnB3dlY5R1Q5MjJLZzVrb0NxNTRpeHRpTFJuTGN0UGpnbE5zWmx3R0ppUW9YQkplYmJIQS1HVGRFUlhXOVBPN2xwTkhjdV9ydjNZekUtQndWMl9MZE04RUJlcUh0STIxVzdXRlk4YUhQWTl4R1dDY3VLQmlTM1FDSGM0cWxaS0FZWC1veTY4cm0ydXhud3NZNnpsaEo2bHBSbHhERlVLS1NSOHpVck9JcE92Uk8xR3J0YXZyZW1GbmI2Z1lKN3IyR0NOclJCUXYxQUlSYlc4Zw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWFJxdll2UTVyWWRYOUNwY1dYQTNTVHU4eXd5NEpIbjlfNDU4enVOYnR6NXBWSlUyODJqVXBaNjFqNFZkX3l6cnpKZ3ZWb2oxSmRHWGFqRUFJTThFWFJFQzE4QjhubFM0TUVER2cxX2ttdEZjLVAwOWpQVzIxYjVDYVVaeTAxSUxORzFBaml5MWthc2g2V0JqZjdScXM4TzdZaVFxdEl1dnlHRE8wSWZ5Rk0wMk5la3ZSVnVpdjFnVHZFRTJnenFVMENIaTFybWpTSEMyakgzeklUaTJ5T0RwSTFvczJucmxocEhnaU9CekdIWG4xM2Vr?oc=5",
       "fonte": "RRMAIS",
       "publicado_em": "2026-12-28T11:16:00-03:00",
       "resumo": "",
@@ -339,17 +350,6 @@
       ]
     },
     {
-      "titulo": "Dois motociclistas de Maringá morrem em grave acidente na BR-376 - Maringá Manchete",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWDhLOHhzWUR4MF9mNzhXSjdDYWhEVEttNEZMNFdFWk4yWE5sSjdNakxoODVLOHdxSDRLUzdVWDNfQ1czeUVqLWZEOTRidG02Snk4T2syNnhqeWktQmRMRWJmU3FRTjlHcUxkUWRZTUFvcHdVcUpxbllUQmFtNnNoQVdpUk53eWJSVUY2WTd5bWQ4bXlNRDNCcWl3NjRJLXpLdGc?oc=5",
-      "fonte": "Maringá Manchete",
-      "publicado_em": "2026-12-28T10:07:06-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Jovem morre após batida entre moto e caminhonete na BR-116, em Manhuaçu - G1",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWVg0a3VIYmk0ajFuV0EzM3RpbWt4TzZwdUF2UVhzamNtNTU3ckZKeHNQTjAzdVBlTU0tNmY5VlJxYUI4bmo5c0hFRkV1UUczVUpHS1dCLWQzb01McWpLZ3I1YUlpV1F2ZzluaGt2VEZjam4zMXhQR3AtQ0RuNy1vN2lSTndrNnR3WmFST1M2d2RXUmVEWEtJMGRJWC1ZX0xhWjNuWEJSNHpfaC0zVEltQW5TNGU1aE5CMk5JeE84SHIyRXBQYkl30gHWAUFVX3lxTE5ZSVlaX245a0YyS0diRXpGMVo1b2t0U2NwNVJMbjM0cUJTTHozNFh0VzNOREUwdlhQM2tDajlYNnpDNVBBWWZkMGx1ZS1HV2dweGxTczkzdE9MZFkxblJiZUtHVkNQNFlqUkNBbmUyWXBNYnltSkEtUVhSQ3UteERjdzRXSnhKampMLUlLU2E1SmNUczhVYkl2SFdTVlY4LU5kTEVfeHJ0Rm9oMW9iWFFFbGtPcmZtSGFib0xDRnRaQ0E2TGw3bXZjcnM3WEFSVjhtYVZqaXc?oc=5",
       "fonte": "G1",
@@ -402,17 +402,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Motociclista sofre queda na BR-277, em Cascavel - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd2xvZGkyLWY2MlB1LXQwejZ1aUJOUTh3ODFuVTg1VTFEWWdCYU9HZjcxYzlKOEhhd2xPX1d0eDlLZWVMeUYxY05xTDhiZmMxQWdRbDB0X1kwM1g2RGVwUW94UmNNMHRlMDJIUVMwUnI3ck0tMWtGWDVOd2FsYUJjcTJSb09EN0Q3ZlZ6NkhTY19LcGc?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-28T09:21:47-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -526,14 +515,15 @@
       ]
     },
     {
-      "titulo": "Colisão entre carretas provoca lentidão na BR 101 em Rio Novo do Sul - A Gazeta",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
-      "fonte": "A Gazeta",
-      "publicado_em": "2026-12-28T07:29:29-03:00",
+      "titulo": "BR-376 continua bloqueada e BR-463 tem passagem restrita entre Dourados e Ponta Porã - Dourados Informa",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT055dC1xSlJreFBmVjFDR0poQ01TWmZsU0Y3emNKUDBTV1hVOXBXcHVEZVM1NGJRZXlTVkpYZ0JyUlNQaG1taHhYUDRNYW5pUHcwVkFuZVNXSHp3MUg2VVM3d1JaRGxXQUtwQVE2dW04YzUtel9Wa2dma2tKcGIzcThkaHBqd05rOHR5ZXNkT0FWbVdtalFidzhjODlIMU9aSm9JZGpZOE1UOUcwNWJ4Q0hTaEVNbXRLVmtDWGhLSmcyYmNla3RFUkVUcw?oc=5",
+      "fonte": "Dourados Informa",
+      "publicado_em": "2026-12-28T07:37:00-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "alto",
       "eixos": [
-        "BR-101"
+        "BR-376",
+        "BR-463"
       ]
     },
     {
@@ -611,6 +601,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Colisão entre carretas provoca lentidão na BR 101 em Rio Novo do Sul - A Gazeta",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
+      "fonte": "A Gazeta",
+      "publicado_em": "2026-12-27T23:29:50-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
