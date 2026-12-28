@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T05:02:47.112651-03:00",
+  "atualizado_em": "2026-12-28T05:04:31.527636-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -326,6 +326,24 @@
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
+      "cidade": "Guararema",
+      "uf": "SP",
+      "temp": 21.1,
+      "sensacao": 25.4,
+      "umidade": 100,
+      "chuva_mm": 0.0,
+      "vento_kmh": 0.6,
+      "codigo": 45,
+      "condicao": "Nevoeiro",
+      "icone": "🌫️",
+      "max": 32.2,
+      "min": 20.7,
+      "prob_chuva": 100,
+      "chuva_prevista_mm": 1.4,
+      "vento_max": 11.6,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Candiota",
       "uf": "RS",
       "temp": 17.1,
@@ -360,24 +378,6 @@
       "chuva_prevista_mm": 14.3,
       "vento_max": 14.5,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
-    },
-    {
-      "cidade": "Itajaí",
-      "uf": "SC",
-      "temp": 22.2,
-      "sensacao": 26.0,
-      "umidade": 100,
-      "chuva_mm": 0.7,
-      "vento_kmh": 8.8,
-      "codigo": 63,
-      "condicao": "Chuva",
-      "icone": "🌧️",
-      "max": 26.5,
-      "min": 22.1,
-      "prob_chuva": 41,
-      "chuva_prevista_mm": 12.4,
-      "vento_max": 13.9,
-      "alerta": null
     },
     {
       "cidade": "Betim",
