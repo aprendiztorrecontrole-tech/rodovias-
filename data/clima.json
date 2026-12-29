@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T05:38:00.067742-03:00",
+  "atualizado_em": "2026-12-29T05:39:55.201420-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -308,6 +308,24 @@
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
+      "cidade": "Jacareí",
+      "uf": "SP",
+      "temp": 21.9,
+      "sensacao": 26.1,
+      "umidade": 100,
+      "chuva_mm": 0.0,
+      "vento_kmh": 4.8,
+      "codigo": 45,
+      "condicao": "Nevoeiro",
+      "icone": "🌫️",
+      "max": 34.2,
+      "min": 21.8,
+      "prob_chuva": 20,
+      "chuva_prevista_mm": 0.8,
+      "vento_max": 9.2,
+      "alerta": null
+    },
+    {
       "cidade": "Guararema",
       "uf": "SP",
       "temp": 21.2,
@@ -342,24 +360,6 @@
       "chuva_prevista_mm": 1.7,
       "vento_max": 18.2,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
-    },
-    {
-      "cidade": "Esteio",
-      "uf": "RS",
-      "temp": 22.3,
-      "sensacao": 26.3,
-      "umidade": 96,
-      "chuva_mm": 0.0,
-      "vento_kmh": 4.6,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 27.4,
-      "min": 22.1,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 24.8,
-      "vento_max": 11.2,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Itajaí",
