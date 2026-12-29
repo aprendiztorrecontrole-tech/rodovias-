@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-29T16:24:37.559409-03:00",
+  "atualizado_em": "2026-12-29T16:27:50.568208-03:00",
   "estatisticas": {
     "critico": 29,
     "alto": 18,
     "medio": 7,
-    "baixo": 25
+    "baixo": 23
   },
   "itens": [
     {
@@ -52,6 +52,17 @@
       ]
     },
     {
+      "titulo": "Carreta bate em sete veículos e deixa três feridos na BR-376; veja vídeo - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVWNjUTZXRXdMVTVncWhrRUJrVEsxaDN2ZnZpeWVpNkJTYTFnR3hjOEFwVVB3ckFhbS1RaVljZFZIVXdNazRxUGh3dVVlM0JrdU1mLUVNWFF5czZxd0x0RmJWMXRUc2pRaFhfU2xIeDh3a2JhM2ZfWlliVzJQQWNFY2FyUzh1MldvSDFkTG5vSnlMcWFIUTFTTVpsWTh1VDh2eE9nZnlQZEFQTWPSAbMBQVVfeXFMUFJ2RE84XzFkRE1oMmZUVUVOOE5ieVRfRWhod1dNSmp2S2ptelQxQnVYRjJLTUk1UEY5TWJKUFhuQUc2WG56LWpjNUg0UVV5NUdsbzF6UFlnVGRMMGkxLUttX1hSN19vUFBBVk15b2NVdG00bjh4WnM5cjJ6SXl5Zm5NaktxdnFQeThOTnhUMkFFYkNpV1BIeEszcENqeVlRR2p3ZERLTTJDWDV6WVoxcU5uSjA?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-29T15:48:23-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Engavetamento com oito veículos deixa três feridos na BR-376, em Guaratuba - Band",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmdZZWJTcHFnSldIUlpleEdtdEhrLUlzeUNiUTdyWUctd0N4ZUd0SkRqbjU3bk00VTBHbnJoN3JoTjJzdEhRTTdKTEhTa25EU3p3S1JqblhScE1qQmJPaTIxYTJlX3pHNU1oYjZOTnItM3J1UzBnNFpTbTAyV1N4eTZBREZsZVdRaUl5LWRNZ3ozUjFza2x4b0NVT21PQ0kxN21RZDAxRVFuRTlUckE?oc=5",
       "fonte": "Band",
@@ -80,17 +91,6 @@
       "publicado_em": "2026-12-29T15:15:26-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Vídeo! Engavetamento entre carreta e sete carros deixa feridos e causa filas na BR-376, em Guaratuba - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNclFBWWpLUjhVMkJXWTY0N09BRzYwampLTEYzRnh3TFl3NkthNDZBZnNqUmxhdjhHSGdmT0NpQTRJZGJkN0ZrRE9xSVlWN0loOXZtdzNaOTdIZWotbEF5WXhjekpKT1ZpVUphV05GakRsbGlDR1FuMHBiMFB3dTFjVHpGRXFuUHN1YkF3M21HWG03RFZRRWE4cWVnNjQtMFZ4c2RaZTJVekRBWllwQ1dpRGEzYWxENURCY21ZQUVKaEVYQdIBxwFBVV95cUxPYVBGWno3bHlSVkd3OXNfYUh1QktpaTUwQncyTWZYeXdmV1lZd21fUUw4SC1kM2wwYzl1LVNTV2o3SFZ0NlRPRTQ4NE1WeUJYeTBLSXVyMmk2OU8tTVZvNkR2ZEJ5Q3EtU0htbjRpYzlVVzJYWWMxS3hFVXBhRVpLR05XNXBQVWlrWVZtdzNZM2ZOM09WeXRJR2ZMVmtQdXBpTXVpRzM5YWJIaE11ZWJJYzBma0tfSTB6MEIyRGxOUHBVNHFRcGVj?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-29T15:07:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
       "eixos": [
         "BR-376"
       ]
@@ -390,17 +390,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Governo federal autoriza desapropriar imóveis para via marginal da BR-277 em Guarapuava; obra é da EPR Iguaçu - Jornal Plural",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWl1bVUwR09kR1VUU3B4dGdzQ09WamVpYjQ5SjVSNl9rOEZqc3N4Y2R6LVo2NzZLZzRVb2c5M2lJekFibkJGX2QybnVXTXE4TDBFZ2UtWV9vR3diZDc1emFlc3ktTVpna2JTYVdpOXc2OGNwcHBoYzR1em9FV2VIMkZQSFNaWVBGVVhmTlNfUzFEdw?oc=5",
-      "fonte": "Jornal Plural",
-      "publicado_em": "2026-12-29T11:00:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -865,17 +854,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Passados quase 20 dias, jovem atropelada na BR-116 passará por nova cirurgia e precisa de doações de sangue - abc+",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS3hPLTNPOXdQdXJsLU1CcEdPU0o0ZE0xbHF6TDIwR210aGRRMzI5TGQ1YkNQT1dxNE5zY2lFdUlueVV5enR2S0NPc3o4dlpwY0gtSHdyZzhjNDJjUndYRWF3SF9WaUJMMU52ZkttVjBXSkFfTUhoZXNidkI4TVBGVDE4al9NRVZ2anAzeUVaR3NpckFUNElkLUJ4SDJHaWd2M1R2S1F1clN2ZUg5aXB5dThFUDJnZkZKQTVhVlpOaktyWlpGcEhsUUJLbzM1MlB5Nk9GMw?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-28T17:08:03-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
