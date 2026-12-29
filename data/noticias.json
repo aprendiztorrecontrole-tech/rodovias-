@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-29T09:45:51.182491-03:00",
+  "atualizado_em": "2026-12-29T09:56:01.700950-03:00",
   "estatisticas": {
-    "critico": 28,
+    "critico": 29,
     "alto": 17,
     "medio": 4,
-    "baixo": 18
+    "baixo": 19
   },
   "itens": [
+    {
+      "titulo": "Vídeo mostra acidente que matou dois motociclistas na BR-376, em Apucarana - www.band.com.br",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLXFab2U5NVdWZTRGempBQUhtSjBoakZkWF9VZExJWGVyX1ljTlZ1OTZsdGE2TDBhQ0NYbzJVdjM1bGZ6WXU0WXZNaTNjbV9BTE9fSXpEMG8zZVJhWGZ0c0VQNGtHMFc3UmlVd1kwZFBRUHRRNWw1SC1GMEVOY3JzaTBoU3hCMVpqaVRUUUU1YVNjc1ZKZDFFRU5HZzZOY3htYzV1RnJhSFFEbDdaTlE?oc=5",
+      "fonte": "www.band.com.br",
+      "publicado_em": "2026-12-29T09:41:28-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Condutor de caminhão-tanque morre em acidente na BR-381, no Vale do Aço; rodovia está completamente interditada desde o final - radiomundomelhor.com.br",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZjVFbGhXZW53OHhPWmY4V29tbklrTlBxWlBqTkZ3Tm1nZXFjTF9saGlVcjR2bGJjN3NxaFVZY1loRmRXMjhGeEIzbEJYYm1VMHgtNjA2V2NiRXVxX1BLNmI4aEtIeThBWEh6MUpOclNHTm5wcXo5RXh3SGpKeDAtdHhzMnliclc2TklOMkdpZGxRdlE3aU1Ub3ZKQzN5MVZZUVkwQm5HQjFzbFhBcmFLUUdUeVd5d2poX1Y5YUZFZTlJT3JMUEc5cmdHLWhGUTRRS0thNWlxNGxlOGMtdmZTVXJwc1NpdzRoSjdMSGRkaWdtb3V5LUg2TnAxWWExX2hXQ3R6WV80TUtpUExLNEN3?oc=5",
@@ -27,6 +38,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente seguido de explosão deixa um morto e bloqueia a BR-381 - Estado de Minas",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSFNsWFVFTnpaRGxDYmp5SDRIaHVPX0k0enVuVlhmUFZYd1dja1htLTJrX0dzdS1kdWFVSmtwSV9USHFqX2R4MGhQMUN3NW80OEhwbkpmNDhDWFlHQmtXanAweHExY1JtSmlsTlFmNnhPMnhQMHpBVmFuZzdxeElGSThmRWtkcFNITGoxeHlQdF9TdEdvaDdZd2RrTkhVRjZZQ0JEbkQ1SnlaeWtyRkxYM2dFQdIBuAFBVV95cUxPRHdEU0lMY3dGSXNPMFlZM05kQWR3RzgtRFRTN0wxWm1LdGxULTFxUDZ0bERxMlk2UGVOcUs2WEdYdXFVWXowekNhMzB0bjBmMXBxaEk4eEQycGxDODBBVTZxSlJNV3AzLXl0czJzNXRQVkd1YW50Y0xxYVFQZVZvUEl2c2FDbXk2eXg4SzFFRncxVWlENmJpTjBRcy1STXhQM2M3U1gwVGkwNEdjQm9Xc25mV0ZrcFJ5?oc=5",
+      "fonte": "Estado de Minas",
+      "publicado_em": "2026-12-29T09:15:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -130,18 +152,7 @@
       ]
     },
     {
-      "titulo": "Vídeo registra acidente que matou dois motociclistas de Maringá na BR-376, em Apucarana - CRN1.com",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHViNzcyMzhOdTdjb2hYRG9EUlZ5dFo0M3kzblVqQ0JfeEVJYjhyc05Ca2JMUmlvVm9xanMwX0d1eXJzR2RfRjBTOWYzcGotbGRzLV9YOEtUZXJRekdycGR1c0RuN2V0YmF0d2dsbnQ2TkFWRkhhRkJReWRSV0dvTURvN083UHBDbVI1aXJfVDRhcXVGT2p5VjlFcmlfTXNLY2ZkeUNORUV6NnpScDhKaGFKR1o4UXhMZ3c?oc=5",
-      "fonte": "CRN1.com",
-      "publicado_em": "2026-12-29T08:12:39-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "PRF flagra veículos a mais de 170 km/h na Dutra durante retorno do Natal - Costa Norte",
+      "titulo": "PRF flagra veículos a mais de 170km/h na Dutra durante retorno do Natal - Costa Norte",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ3hFV29hSW5HY0xNQXZoVF9YNnh3NXk3S0ZqZ19sZnd3TUxTOV82cDhJR0xJZFh5RW1MeWJ4RktjSGJidDBrUGZYcVZ4SThmZzFTWHlMTDJXWUViUUNnY2ZWZUo1WEdsRDJMSmxTZVJNV2dCSlBwQ05laHgtS01iR1ctYWFDNjdXc2RudUlzdk42WUxoaFJZQk5xLXA5S2dqSlUxclYzLXFMUnlEN2pGV29n0gG3AUFVX3lxTE9EUFFONVNHcno5NDA0MU9XWFdGV28tdTF2UjZYTnUxSVd6Qng3M2ZFb2NyTlZNUGp2eDB6ZVpiOWJuemhYVWVqRFI2amhnZDItN0h3U0tFdERSMkIxZFpKSUV0d2RzRXJ0ZXMyTVF4d0Z6aEFNVnAwWUIta1dFaTZzRVhtdUJYb00yNUYyaTBJZ01TbHdPNmZhZTU2WElJTFdnTVRLalNCWHAzNXRxVVp3NVBzX3BlWQ?oc=5",
       "fonte": "Costa Norte",
       "publicado_em": "2026-12-29T08:10:00-03:00",
@@ -317,6 +328,17 @@
       ]
     },
     {
+      "titulo": "ACIDENTE ENVOLVENDO CARRO, CAMINHÃO E ÔNIBUS MOBILIZA EQUIPES NA BR-369 - Ubiratã Online Notícias",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc1FhNGtuNUJIYUNqRUI5RndaM2hTZ2dxMnowTGJUZ3ZLbkhuZXYxalJiS25zU3REMkRqQWh3WHN3dEZvX3A3ajZDQUpVUUpMWi03Um5XeXBGUGFvOEU5Q3dyMDdEelY0TklQb2gwY2JPWm1BT1RqcjEwWE4tS0RWdEFhUl9oS2JiakhHbGR3c2FMUmIxWFdmVXNkQm1yb3NwWGc?oc=5",
+      "fonte": "Ubiratã Online Notícias",
+      "publicado_em": "2026-12-28T20:03:02-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "Acidente envolvendo carro, carreta e ônibus com trabalhadores da Unitá, deixa duas pessoas feridas na BR-369 - NOVO CANTU NOTÍCIAS",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS1hiUVNndTJUeDB2dF9sWE1SQWlCb3ZEYTlES1QxV0g1UzBvLWlCeDg4SWN2NTJUMmJpWWp6elNZVmI5VzFDRDdaTk5iRnRjN1ZSck0tRVZEYWVVOGdFSEFXMWhaQUR6QlA0cG90cHItUHNEdWNJcFc4czJrb0tMNzNyY1VZV2JsRGlpOTV1NTEzXzRSemxOQmRhTGk4TDZtUnhTbEI0ZEgwM2VIMnNYQWd4RkdPQ1JRUjJsNnpROWFQU2dmVElCQzVfYmctbzR5WExaT0ZWSjVOSVg3VWZN?oc=5",
       "fonte": "NOVO CANTU NOTÍCIAS",
@@ -370,6 +392,17 @@
       "eixos": [
         "BR-376",
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Casal fica ferido após carro bater em mureta e capotar na BR-116 - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmVwTmJUM3ZuNkhaQTgzMkFXLWFEMVVIQkQ5VlF6T0tqY0xHd0ZDdzYzV2JlZ0ZDMVJvUW44UWRhakJHeXc5MzducVVaRW5FNkFlVGNFU1Vkekp3VlJSSDR3SE5DRDFLbS15SzRaRWdaM0s5Mmt2d1lWblI2TFlGaExydW8zMHVvN0FqVHVpajZQalByZmhuVU1tUHFKbUN3elExSm5R0gGuAUFVX3lxTE5ZZWlwTEdOMFhfdFo3UG5Wb1lZQ3psanI5YndvanEtQXVFa2JFMmNwNXhEdUFvRXNZbXhFYnAzeVJIcjY3QlAtY05YUWRDemFkbGpQSU1wZE5Gcl9JcWs5Z3dwN2dzXzM5TE5ZZWFneE1peTlRTVV3RlpmQlJsYXhXd0M2VkdOTUU3cGJqdEkwMWw0azNSS0xYVWM2QjlPeVduRklVWDRGX21GNWtMdw?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-28T18:22:49-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -547,17 +580,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Acidente na BR-381 deixa uma pessoa morta e oito feridas - Estado de Minas",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGRmaXBsTFhCX2RvWkNscEd2bDc3TjhrNHV3VHNwQ0dMWjBQVFd2TElCZk1jWDVjaVlCSV9pbHJfd1NYSW9xeDluWDlkcTBGelJFX1VnUjBxUkJkSWpVS0VUcU0xQnlIcElyLW83TjNpR3V5a2VCRHoxcnhEdVlRUXU4eVRaSS0tMExNOUNqcjZEUWhnN3c4aFhMY2lDbndmVFY1Vi11MUFXZ9IBrwFBVV95cUxOejlucFlyQ1hMN0hwQmZiZFlZTGtRRnNFOU9LOWRUckp3UHZkRVQ5SFNuX1g3WHNUMzBuU3NRWnlMQVp5bEJ1UHltMzRuSXlxZ1pJV3g4VjZ0LXdoQk9ZLWQtNEJBR2xJSXBlcmEyX1FDU3NqeDI4ZnBHX2c4U2lsQjVJblRUWldmaW41RVhhZllsTUY3Tm14d1pwdklnVWZQd2Qza3FNSGxaZktHYVBz?oc=5",
-      "fonte": "Estado de Minas",
-      "publicado_em": "2026-12-28T12:23:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
