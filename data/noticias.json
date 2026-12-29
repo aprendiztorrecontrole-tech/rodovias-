@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-29T08:52:27.213599-03:00",
+  "atualizado_em": "2026-12-29T08:59:59.926296-03:00",
   "estatisticas": {
     "critico": 30,
-    "alto": 14,
+    "alto": 15,
     "medio": 4,
     "baixo": 18
   },
   "itens": [
+    {
+      "titulo": "Acidente com carreta mata pedestre e bloqueia a Dutra no Rio - Portal iG",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSktmbmNDbWhyV1ZQbV9VRzBidlFfRVl6T0dLZnMzR2xVcUNIbTcyTHAwR0xDZmhkZGUxNmR5UlhlRlRCTHpCY2hveV9pdDJISnc2MzR1VmlUZkVRNG5qTVdkLTI1WlNXcERoVFNnQTZfQzdSZGlaeWFGQ3BSZjFWZE55UUlwckp1ZFp6aXRQd0JIbXBiVTBwN2NyWTBTX19GQTJMWHNBWUFBTERz0gGyAUFVX3lxTE9BVlVYMVJ4REozblFRM19YcHlzQXdYSVNIZGpZeHF4TVNLZ1lMR3Ytc0w5aXJpOGY1Y20wVHRXdHJfeUVjQ1d1M01XRnpPY1loTWM1ZS1OSFVVNUJLV1llWmtpNVNBYUhFTmpTV0l2SUxfelVzX1NuRGp0Q2trOVo4Q1d3MjhQTzlqWFl6YV84MjZVaXFFSi1pekxjV1ZRVnp3dUhTU2hxZG9RUmc5TkRaYWc?oc=5",
+      "fonte": "Portal iG",
+      "publicado_em": "2026-12-29T08:47:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "DNIT ratifica emergência para obras na BR-463 e na BR-376 em MS - A Crítica de Campo Grande",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcVhLMU5UMGZqVXpKMTI5RHBGUHE2Wk5BMEhoczhmX0o4OXJWVkdvSWpmNDN1UXpvbVRBZU5uZnhRVmtRMTVTaGlqN1dUQlgwREJEZE1LVUhLZlpLanh6ZHFUSmF4UlhRdWFqb1I3UXpyeGNtdjNBaDdUSFcwR1JpWkVaSm0?oc=5",
@@ -517,6 +528,17 @@
       ]
     },
     {
+      "titulo": "ATUALIZAÇÃO: PRE confirma morte e envolvimento de carreta em acidente que incendiou dois carros na PR-151 - MZ Notícia",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRjJ6WGxFVzc0cS1odFdXMnlzcktOaHRfSGNKVF9ERlVkYTRKLVZSLWdIY05mVklXZTVHVDIwR1RQVHpTRFl3Y1B0WThJTVVHNDVUY3ZYMC1VZUJVZVdtRV9mUzY2Q3p2dDg4aF8yUXFaSndGb0tQWDhNSDdTbGNteVMzRjVsME5lQi1WMXdxSTNRb0RyQ0NHMGhEc0FrRENmMHRjNVh6REtvTTNmdHdMbUNQU2g0ZXpUVi1yZmVQUVNBNFdjdWtnMTNB?oc=5",
+      "fonte": "MZ Notícia",
+      "publicado_em": "2026-12-28T11:32:48-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Colisão frontal entre caminhonete e carro deixa um morto e duas pessoas gravemente feridas na BR-277 em Cascavel - RRMAIS",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSTkzYXk4aXBiTlpCN2Z2MVJCNkhIeVhqSWp1cnB3dlY5R1Q5MjJLZzVrb0NxNTRpeHRpTFJuTGN0UGpnbE5zWmx3R0ppUW9YQkplYmJIQS1HVGRFUlhXOVBPN2xwTkhjdV9ydjNZekUtQndWMl9MZE04RUJlcUh0STIxVzdXRlk4YUhQWTl4R1dDY3VLQmlTM1FDSGM0cWxaS0FZWC1veTY4cm0ydXhud3NZNnpsaEo2bHBSbHhERlVLS1NSOHpVck9JcE92Uk8xR3J0YXZyZW1GbmI2Z1lKN3IyR0NOclJCUXYxQUlSYlc4Zw?oc=5",
       "fonte": "RRMAIS",
@@ -690,17 +712,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-476"
-      ]
-    },
-    {
-      "titulo": "Velório de motociclistas de Maringá que morreram em acidente na BR-376 acontece nesta segunda-feira (28) - Maringá Post",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTXgyb0YtWWVhdUZzampobXh2Q19JM3RNZWt2YlBUbWh1ejBPRHhmaWEzWW5DRGZsTTRNdkEzTTZSQzI1bzBGc09xWWstdjlpLWlmVXZlZUlqZWJmUHZRbjE2NTZFUThvOElERTdhb3hnSi1vVjRxR2JFTU12eHo4cUxEaWxrVDZDVkVpSkxWVnI4WllKRndnemVQUUZ5M2psamNvbUdxQ3pxMXVDeWxQdFV5Q2hzOTlxcDVDTGhTSk1wVFpZT2ktdE12SEFtOFgtcUpQdE1n?oc=5",
-      "fonte": "Maringá Post",
-      "publicado_em": "2026-12-28T09:24:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
