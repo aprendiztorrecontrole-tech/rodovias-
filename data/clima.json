@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T09:07:46.527262-03:00",
+  "atualizado_em": "2026-12-29T09:10:18.959536-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -290,6 +290,24 @@
       "alerta": null
     },
     {
+      "cidade": "Cubatão",
+      "uf": "SP",
+      "temp": 30.3,
+      "sensacao": 37.5,
+      "umidade": 75,
+      "chuva_mm": 0.0,
+      "vento_kmh": 5.1,
+      "codigo": 1,
+      "condicao": "Predominantemente limpo",
+      "icone": "🌤️",
+      "max": 31.3,
+      "min": 25.8,
+      "prob_chuva": 96,
+      "chuva_prevista_mm": 0.5,
+      "vento_max": 10.3,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
       "cidade": "Jacareí",
       "uf": "SP",
       "temp": 26.9,
@@ -324,24 +342,6 @@
       "chuva_prevista_mm": 0.2,
       "vento_max": 9.4,
       "alerta": null
-    },
-    {
-      "cidade": "Candiota",
-      "uf": "RS",
-      "temp": 24.6,
-      "sensacao": 27.7,
-      "umidade": 81,
-      "chuva_mm": 0.0,
-      "vento_kmh": 8.8,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 27.2,
-      "min": 19.8,
-      "prob_chuva": 100,
-      "chuva_prevista_mm": 1.7,
-      "vento_max": 18.2,
-      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Esteio",
