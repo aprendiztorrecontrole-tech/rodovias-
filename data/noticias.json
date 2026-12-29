@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-29T08:09:30.536634-03:00",
+  "atualizado_em": "2026-12-29T08:12:59.957380-03:00",
   "estatisticas": {
-    "critico": 33,
-    "alto": 16,
+    "critico": 31,
+    "alto": 17,
     "medio": 4,
-    "baixo": 19
+    "baixo": 18
   },
   "itens": [
+    {
+      "titulo": "Após nove dias de bloqueio, BR-376 é parcialmente liberada em Fátima do Sul - www.capitalnews.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0syUnJOY2FrQWM3VzhLazROUHlramhiVkQxZ1ZQSkQxbEVRMTJCSE5sRzhfeXl2N2lYME1Xa2sxM3FJaTRJaEVaa2lUTW1kTEc4N01weEpNczg2V1RDVWo0Ui1kbWNOZXNwM3pKaE5mNEY5dl9CaWVvRlM5cEhxZjVUUWRfdUt1ZG94b3BteTBRYmJSSUxoQ2c0WGp1RjBTTnlEMjZhZi1pNDRsaG84UXNmcFpmeFE1QXFsemtYbjFCVmNKdTUyYmluYw?oc=5",
+      "fonte": "www.capitalnews.com.br",
+      "publicado_em": "2026-12-29T08:02:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "BR-381 é interditada após incêndio de caminhão-tanque e morte de motorista - O Tempo",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPV0lKYllLSlZ4Wi1tSHlnUG5rS0RmdDVoSFR6bkFUQVBFdTNmMEN0Z3dkVjRTVmZRR3llWWtwN0Z3a3ZvdENkb3hXS1JScWgwY1JKZGFpUUctR3J5NVY4M3Nzc0VoMlZ0UXpyLXJvU3RSbUJ2dEdTejdMZWdnVUhJNDJnTlk1TjEzWU5DcUhIeHdmSkI4NVpvSVBGZFpSTXZFclZkM0UwOEFpVXA3SjBZV2xLdzRJd1FYdW1FWmxPbExTcFNDYXhWRDA1X2tKYjl1UjhEVzlzdFlpNkE4aURCSlhmQUpVdHpQaXlXalREekhJMm4zbWwyaVE1TjFKTEVmTklv?oc=5",
@@ -483,17 +494,6 @@
       ]
     },
     {
-      "titulo": "ATUALIZAÇÃO: PRE confirma morte e envolvimento de carreta em acidente que incendiou dois carros na PR-151 - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRjJ6WGxFVzc0cS1odFdXMnlzcktOaHRfSGNKVF9ERlVkYTRKLVZSLWdIY05mVklXZTVHVDIwR1RQVHpTRFl3Y1B0WThJTVVHNDVUY3ZYMC1VZUJVZVdtRV9mUzY2Q3p2dDg4aF8yUXFaSndGb0tQWDhNSDdTbGNteVMzRjVsME5lQi1WMXdxSTNRb0RyQ0NHMGhEc0FrRENmMHRjNVh6REtvTTNmdHdMbUNQU2g0ZXpUVi1yZmVQUVNBNFdjdWtnMTNB?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-28T11:32:48-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Colisão frontal entre caminhonete e carro deixa um morto e duas pessoas gravemente feridas na BR-277 em Cascavel - RRMAIS",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSTkzYXk4aXBiTlpCN2Z2MVJCNkhIeVhqSWp1cnB3dlY5R1Q5MjJLZzVrb0NxNTRpeHRpTFJuTGN0UGpnbE5zWmx3R0ppUW9YQkplYmJIQS1HVGRFUlhXOVBPN2xwTkhjdV9ydjNZekUtQndWMl9MZE04RUJlcUh0STIxVzdXRlk4YUhQWTl4R1dDY3VLQmlTM1FDSGM0cWxaS0FZWC1veTY4cm0ydXhud3NZNnpsaEo2bHBSbHhERlVLS1NSOHpVck9JcE92Uk8xR3J0YXZyZW1GbmI2Z1lKN3IyR0NOclJCUXYxQUlSYlc4Zw?oc=5",
       "fonte": "RRMAIS",
@@ -777,28 +777,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Acidente na PR-151 em Jaguariaíva deixa um morto e três feridos - Diário do Estado",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUJvUlJLa2VhRUNvSzNGRkp1enZoX3pCSUJNeHFSSmlPQm1aMU00dVY3UWJUTmtJZDFNaGxVZlZrR3ltN3JOZVhHdFBoTTB0NkFKdGhfUmdrNmd1Z0RRRXJVZFN3SUJMT0ZQdFFMbkgwekgxSGhpa05ZTkRESkRDY2xTUnFYM0Z1U2pOVkJDOWZtODNYZ1pxZ0FBZ3c?oc=5",
-      "fonte": "Diário do Estado",
-      "publicado_em": "2026-12-28T08:23:23-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Caminhão capota na BR-116 e adolescente fica preso às ferragens em Curitibanos - Jornal A Semana",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVU1QYm9FeVEzaFo3VjBzbFRKclYwdDQyZGZNZi1pb2t1VUpjSWo4V2xIa0JrOHgzbXBCMjhrU0JQRXAyd1VtX2FPb00tZVRINzIwTjVJV0NtTUlYQjRHU1VzaHJsZXlZYjctN3ItZXB4VEVCemkwOEJsc0FqVmRrQkN3M0dFZFl4bFp1bnhyRDZYWnpUenBRUzk4c3VoWk1WaHFfU29lU21mSkIxWXFMeVN0TnFJN3lUWFFyQ19B?oc=5",
-      "fonte": "Jornal A Semana",
-      "publicado_em": "2026-12-28T08:15:26-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
