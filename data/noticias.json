@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-29T15:08:51.511281-03:00",
+  "atualizado_em": "2026-12-29T15:14:01.220845-03:00",
   "estatisticas": {
-    "critico": 31,
-    "alto": 21,
-    "medio": 7,
+    "critico": 30,
+    "alto": 20,
+    "medio": 8,
     "baixo": 21
   },
   "itens": [
@@ -129,17 +129,6 @@
       ]
     },
     {
-      "titulo": "BR-381: após 14 horas de interdição, trânsito começa a ser liberado na rodovia, em Belo Oriente - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTEJPWHNRMTJzZ1E1b0ZZeGUwQTJmeXg0NjFRY0RwWXRuaDZVVXg4OVljOGU1bXVsbkRuNTY0ZUxseWZoQXFndV9JQmxBN2NVcm14UzlBNmZoZHNKWVI1ZkRUY3BMcjlyUWtKdXgtX3MybWp2Ulp6Nmg4WmdFV2dISXY0bTVJNlQ3T1FHTkhGSDFSZTUxMENTMEExX0tCaUFPOFdDS2FwMGxnZnVhTXZlVW45RXVhVEs2YlNCQmdPNXBCOXcyVmRhV1htN3FRVjFfTmxYRlR3?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-29T13:36:01-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Colisão traseira seguida de atropelamento mata homem na BR-277 - Tribuna do Paraná",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOck9GbFlaaHFqWGFoWFhxaHk2bjgxSHlaUG1VYXd6Si1UdkNBNmpjWVN1S2JZdC0talZvSDJfdTJ4MzJ1NjY0XzlPTmxhX0NwdE10MmxqNnJzcUtFV0dXRUVsTTk4MUpqS3JGY3dSdHJLNFB1WUtlQjE3NkxBNXBSYlp1YnhURmxNMWc5all1QVBWMl9ZWlhuZFFZOExiMjFlTW5ydXpPbFY2TGkt0gGyAUFVX3lxTE9kWGdOVEpVQkxMWEthbzFUZk5IWlo5aWI1TlNrUDYxVHVWT2FHLXFxTGF4WGt6TjQxUmN2aG0xRS1SYjBLcE84elFJT2hQVURwb015U3JPbVJTM1ZOeWsycllhSnRURE8ta3NBakRaakpHQjNWOXZyY3RrUkw4R05DcEFRazBKTFpFSFBWa0VYS0M0MWNnR196ZXdscjkwcWwzYVVKNTlaaEtlallxX2FzalE?oc=5",
       "fonte": "Tribuna do Paraná",
@@ -250,14 +239,14 @@
       ]
     },
     {
-      "titulo": "Carreta carregada com materiais recicláveis tomba e pega fogo na BR-153, em Mallet - Rádio Najuá",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2FlR0hkdV9NNW5RYUhXX2tSbExWdHVmaER5eVB4cnEzUm1QcTZ1bHlrZE5jY0I0dzNIcFRQUjNUTHhkbENaV3hEdnBJUTBvalVpdzZueVNxaEU0RE40XzRkaXJMak9MR1Z6WU5CdGpuUEVGRS1CSkZJNEVEeVlCMTFhV0JuRW5yUFJ2X2J6d3RPaS03RGNwNFJqejlaNkM4UU5uVVFPeGh0aVJTTnVzUA?oc=5",
-      "fonte": "Rádio Najuá",
-      "publicado_em": "2026-12-29T11:59:00-03:00",
+      "titulo": "BR-277 registra 13 quilômetros de lentidão na descida para o Litoral do Paraná - XV Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdHp6bW1PTEczblZsM0szLURvSURwQWtNVVV5bVN2RXNSQXQteUpRQ3hldlNfZC0tU3ZXbWJwS0xQR3lyNHpzVi1Hd1hUV21sY2V0OGpUZXJ2SnJLY2Y5OXFZVkQzYm5vQWdEWDVwRk1PUmZNMnhGeFhCbzBMYWk5VVl5ZTFYQ1dCNGNYX3NaN1JCVVJJWm10WUpEVzUxemlWWUUwWHo0ZVc?oc=5",
+      "fonte": "XV Curitiba",
+      "publicado_em": "2026-12-29T11:54:50-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "medio",
       "eixos": [
-        "BR-153"
+        "BR-277"
       ]
     },
     {
@@ -500,17 +489,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Dois passageiros morrem em batida entre Palio e Jeep na BR-101, em Araquari - CBN Total",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcUQ5ZWhPRWFmMEhSaTR5ZWtoWTZINHBYNm1fc2dJUlJsaUQwbGNSVS14Um44NUc0TG5haEQtRnM2MjVBQ0tYWmt6aDUyUU50Tl93ak9KT2hDdW5sTmRaWTduWVpfV2hOTFNIaVpHSHpyQUprb05mRUp3VzNpemFXNU1nd0ZnQVRTQmd2RmR3YXlCU0czX3hIVlZKZUFuYU5uZERDaWJMeVpaUEk?oc=5",
-      "fonte": "CBN Total",
-      "publicado_em": "2026-12-29T08:50:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-101"
       ]
     },
     {
@@ -865,6 +843,17 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Passados quase 20 dias, jovem atropelada na BR-116 passará por nova cirurgia e precisa de doações de sangue - abc+",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS3hPLTNPOXdQdXJsLU1CcEdPU0o0ZE0xbHF6TDIwR210aGRRMzI5TGQ1YkNQT1dxNE5zY2lFdUlueVV5enR2S0NPc3o4dlpwY0gtSHdyZzhjNDJjUndYRWF3SF9WaUJMMU52ZkttVjBXSkFfTUhoZXNidkI4TVBGVDE4al9NRVZ2anAzeUVaR3NpckFUNElkLUJ4SDJHaWd2M1R2S1F1clN2ZUg5aXB5dThFUDJnZkZKQTVhVlpOaktyWlpGcEhsUUJLbzM1MlB5Nk9GMw?oc=5",
+      "fonte": "abc+",
+      "publicado_em": "2026-12-28T17:08:03-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
