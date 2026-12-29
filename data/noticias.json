@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-29T13:31:22.722628-03:00",
+  "atualizado_em": "2026-12-29T13:32:32.123825-03:00",
   "estatisticas": {
-    "critico": 27,
-    "alto": 16,
-    "medio": 2,
-    "baixo": 19
+    "critico": 26,
+    "alto": 19,
+    "medio": 7,
+    "baixo": 21
   },
   "itens": [
+    {
+      "titulo": "Últimas notícias | Engavetamento provoca lentidão na BR-376 sentido litoral - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQWU2UTF4STMtTVQxTWl1enFYOGx2UUNCUC1kTmdDQndLY2JpT1RCZmZnSXlCaE1XSUtRT1g3VnBBdjhuRVZfdldiTm9uV1VzeDVTY1plQXg1ZFhQR1RXV3lyenItbE0yN1lYNlhiMHY4b0pILUNFd1VGUUpiOEkxM2FHZTFNMGpLVjNvWGNyLTB2Zw?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2026-12-29T13:28:22-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre em acidente na BR-277 em Paranaguá - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vQ2xZeUdGWXo2Q3BvZ3dhTUlkNWdkY2NXSWxtc0M3Nl91YU83M3VVZkxJOUpua3NqOEdWMHM5Vmw3V3FVdmszVXV6LUJ5dllpY0tULXI0MXdBc0pmVU03R05ZMHhJbndmbDZTWGx2dnVsWlhhQjkwUjJ1WdIBgAFBVV95cUxQWnhhYVVNNHk4REswU2VnMTM5cjdSYVFGZkhjNHdYTWRYb0VKVGVYdUNxTXhNYzcyblR2RE5yc1plV00xbjhjeFliRXdvc2VfTDZLQjJQc2c1Vm1ZOFlKX0hVNEtad010Ql9veS0xQmxHMm1NNER3elhDR3JFejZ4VA?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado_em": "2026-12-29T13:13:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "Carreta-cegonha com oito veículos tomba na Anhanguera, em Americana - G1",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbUswdlh1bmlraGgzaU5LNmUxYVhjcGszcmRLNnRuLUcwa29DRUk3OHV5OUpfTXF2aUpKckRkRE8yZ0x4VEVDSWRYa0hRLThPY29PUU9zeHdmYXJoSGFDVWFQSTAtc09CZlcwNlY4aDNQSlFaVU02MUhWRk9zWGtqb2pUelo1NHZoVXhha01JZjl5WENKc2d4Z1ZEcjlwemdLMmttdk51RkVZX003dW5GNEdjZTZYdEtDbUczaU8yNHpGQU1YU3h2SS1WTTN6SS1mU2pKS0EyNUlhWHdmUlBvQ0daMlFpdjRKOFJrR0xjeGg0eV9MNXZKRjBzYTVLRVByNlZjODVVNGlvWmhm0gGbAkFVX3lxTE9oOWY1Wko0RWx1eFNfc25lZlRhbm1zT3o3UEN6S1h0eXItTmF3NEJsVVFRdENESGp5NW9YQ2hzb0VjNzZwTXRDYjNSSkQ2dzcyR3J0WEkxNFVFTjN2bDIxb3JkT2hOX2tnRnoxTTVocFU4UE52LWxUNnBEdVZpZVFvNi1yODVWT05tcEpxWUVZMjJrWWgxRTVxY1lLLXBLWWJKUlE0M0ZFN0NvdUd3X190Q0c0dkRON29iRldyVUlDS2gybm91aVN6dmt4WGUwUXU2NHBwNWpfSGdLT2JOY3BSdVFqLUVUUnd6WjZVa2o3OUU2RGUySUszZnBMZXpkR0J1NldFMUJBLTlLbG1VUlExMTg3Q2NuZnVDUlk?oc=5",
@@ -16,6 +38,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Empresa divulga trechos da BR-376 em obras e diz que calendário segue até sábado - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JQjljU0U2a0wtZHdSVUpldUNDYkRJREpBXzNsb3pLZ1J0RlowMUZrWDVvdFBSdjU4MVVzSWhCRE1HZ014QmpFdVpSdXpnN1JqR2N1eGR2YkxjSUxWa0JSSThyNEk3RzYxMUHSAW9BVV95cUxNSWcwTEFUaUY1T2N1WWRHODZZWW5yakpfQWY5MWJ6VDJOUWQyRzd5bEl1WXUtWk13OEdsUjZqRWRodXdJNVpBVTF5RkNFdEZHRy1mM1U0dExpalhVOUNIN1FWMkZ3RU1iNm1aSUlBLUE?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado_em": "2026-12-29T13:04:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -71,6 +104,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "BR-153 ganha 60 quilômetros de pistas duplicadas em Goiás e no Tocantins - Jornal Opção",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY2R1U2tHSGpoVkZoUFd4UFF3WnYzOHZsUkVVdkliUU15aDFaQkVfWWh0REs1VTZBamtDc1BOa1hMdFk1Q0FqbHZJS1RUbll3MG42Ukh2STVlenRoWVA3M2FCR2hvUXFsNEVhSllhWEt4WXFHQ0UxeHBzQ0VvYXZZMjBOYjFFcFlDeDFXZk5ZcTB5NEoxc1NNcTZEb0ZZMDJMeVJNRXJYMVFiS3VvZHB2UVVUeGtKNzdzZG9wTnd1UUtMOVFXMnFJ?oc=5",
+      "fonte": "Jornal Opção",
+      "publicado_em": "2026-12-29T11:59:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -170,6 +214,28 @@
       "severidade": "critico",
       "eixos": [
         "BR-290"
+      ]
+    },
+    {
+      "titulo": "Após nove dias de bloqueio, BR-376 é parcialmente liberada em Fátima do Sul - Região News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQakVEUHhvcXlaV1JNR2FSN2lnc0s4bHFUUkNFS19tRkREZTg3UWhGcnJ0dTQtTFYxR08wYkRfUHU1eEJaQ3NWdkFfQ19LVGg1U09XTXBWRXgtY1B1LUcwLXlwdmcxaDBrYlhhay1xenlDMVBGalVfc2xGU0pmdnRwQWVKVDNNSlAzT01xdVNiNVREOW9IMVczYnQ1MktBX1JJanhReTBzZ05tMmQ3QTBLbi1tYw?oc=5",
+      "fonte": "Região News",
+      "publicado_em": "2026-12-29T10:18:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Ecovias Araguaia libera 60 quilômetros de pistas duplicadas na BR-153 em Goiás e no Tocantins - Conexão Tocantins",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVm9RMUpWcEFkNzhLRDRrRVNMdlFTZGFCV1VabmdoeDJ1YmVRSWF6cm1fMEtYcnRqZUlLMEZUd3RvTW1wZDNCaTBoYlZSTG5pYTFsb0lOVkRFQmhSdUpVZU5fa2tHNkdEejRXMEVFX3FYcFkwb2ZyRDZaNHNwOVJiSThuWml6a0U3ekhvektDbndLQmxmSHphMzNMQ01SRzdUbnFqbF9EY0w4WkJDVE1FaEpFN04xdndoTVI5UUEwS2g2UFZFaHl5TA?oc=5",
+      "fonte": "Conexão Tocantins",
+      "publicado_em": "2026-12-29T10:12:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -294,6 +360,18 @@
       ]
     },
     {
+      "titulo": "DNIT ratifica emergência para obras na BR-463 e na BR-376 em MS - A Crítica de Campo Grande",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcVhLMU5UMGZqVXpKMTI5RHBGUHE2Wk5BMEhoczhmX0o4OXJWVkdvSWpmNDN1UXpvbVRBZU5uZnhRVmtRMTVTaGlqN1dUQlgwREJEZE1LVUhLZlpLanh6ZHFUSmF4UlhRdWFqb1I3UXpyeGNtdjNBaDdUSFcwR1JpWkVaSm0?oc=5",
+      "fonte": "A Crítica de Campo Grande",
+      "publicado_em": "2026-12-29T08:43:13-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-463",
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "MG: BR-381 é interditada após caminhão-tanque pegar fogo e deixar um morto - Metrópoles",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdlUxRjV3OXFFY2lNaXFoTm9KWlMxMTRBOXBZX2RnQUM5OEY4bVR0Y1h1RllwNFBGNXFGVGhsUWI4ZDFLWWdoNDk3SlZVaFFIUlA0UHN4bE5lTXQ1YVBhUkFWUndQd1BPRDlxOW9xdzZRYWQ5Mnc2cGVvUXVpc2xlQ1BrWUJ1dU9tWi1TZ2FCdUtubjBvYVh0UlNpWmd4dWFKVTJpN05qZkVRRWZuTUs2bUZwOA?oc=5",
       "fonte": "Metrópoles",
@@ -324,6 +402,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "BR-376 é liberada em meia pista na ponte sobre o Rio Dourados; tráfego opera em pare e siga - HoraMS",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVjVZRVo5T3BsMXMtXzEwYWpuenJ2UGpoRE1TZ3FGWkZjcnVoblZWeU5hRkZ1NzNEVmRyRXYyX1dMcTJjWV9QOUN3c1k5anRNZElzZXJ1ZThFQTl4Y1ROQ1JvMzJmcGJBVzEtS2xUUFBGLThxVzJ6UENKQ3hFTTBzTklaZFRsOXc?oc=5",
+      "fonte": "HoraMS",
+      "publicado_em": "2026-12-29T08:32:10-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -437,14 +526,14 @@
       ]
     },
     {
-      "titulo": "Motorista de carreta morre carbonizado após acidente na BR-381 - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmlIVEZoVG0xLVhYOUI0Ni1jNTdfZGY1d0drck41cFZTS1JZMnp6WGtHazB1UE55YlFuMm5HY0NqYUs1YnJYSVpuQXFuSVpqUDZfN2hVOHAzbkt4eUdRRzc3M1Eya1prQmgxLWY3Z0lHS214RmlMcHJ5RUZiYzgzQjJobWdQdVFGZkpxZHU1TEJiZlNsYUc0WnVNSDVaY3UwWGV1a3dWcno5YnVINUE?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-29T07:24:01-03:00",
+      "titulo": "Colisão entre carro, carreta e ônibus na BR-369 deixa dois feridos perto de Campo Mourão - Ubiratã Online Notícias",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWUstRk9qNUJzWWNSRFNfMTJwUlhZdVFXRWRReUE3bC0xY1JhNkZCTm9wRVU1YjgwMjhGNEUxcUUwV01YWHlTdDBiNFZfdTVMYkxhSk12UmxVa1BEUlp2UkNNcXlRY0FSOU1EZzhITmNnWDBqM2ZOSFZPR2MzWVdaZXdtX2xWeG1CNzdpVGFaNXdTNE9NMFVhdVFScDJDQUl3OUNpZkFYVG94SWVVNUxURU1FRm1KMDFC?oc=5",
+      "fonte": "Ubiratã Online Notícias",
+      "publicado_em": "2026-12-29T07:25:42-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
-        "BR-381"
+        "BR-369"
       ]
     },
     {
@@ -514,36 +603,59 @@
       ]
     },
     {
-      "titulo": "Câmera instalada em carreta registra exato momento de acidente na BR-376 que matou empresário e pintor de Maringá - GMC Online",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbUx1RDN6NVNhYkFyT1Z1bUc2NUVTY2FNRXNiTU04RmkySmtVQUlQdlE4QmhEN2poMnBEQjhobElzdGd1VGdpZlppVlB1NXhiM0xtMU5qQ0ROc1VHdjFkckZTaW05SUcwc3o5cVhSX3VSdG84by1zd0tTODlzM1RDcTYxTEdaZTh0YnMzZkR3djhYR2NmUVp3Qms0cUtGNFFudS1YNEtDTFJ0VmxrUzFQalAwVmQxeEIwYWg4elR2ZHlCbTBmN2NHV2Exemp3SVlFQjBzcnJZbjh0M1NLblVYMTJrSmNGYUt0Yk1R0gHwAUFVX3lxTE9VM0ROZTFQYk52NC1YeWpLTUtIb0dvOTlOMHZUeTFxWEZUWWVZbDlDZUdLUHlzLWxDek5vVDYwcnlxZmZfeDBuRkxkU1FaNU9PN0Ztb0lEOTdsLUQ5V18zNWwwYkVnQ3UyQk1oZmlfTFV0UlRyQkZpU2g0VktzbjduNE9xSzZ0U1dNSzgxT3NkM0RYR2dVXzRzMTU3VlpPRk5oYnJIZTNHN29GeEJGUG5pZC1IZUVac0JNanExRG4tQ0J4cG5TVC1vd3ZfWDJaYlJ0ZlFkLTFGTjAzaThqT2FrM3lfSl9oeGRwbzRkZ0pjeQ?oc=5",
-      "fonte": "GMC Online",
-      "publicado_em": "2026-12-28T20:50:00-03:00",
+      "titulo": "ACIDENTE ENVOLVENDO CARRO, CAMINHÃO E ÔNIBUS MOBILIZA EQUIPES NA BR-369 - Ubiratã Online Notícias",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc1FhNGtuNUJIYUNqRUI5RndaM2hTZ2dxMnowTGJUZ3ZLbkhuZXYxalJiS25zU3REMkRqQWh3WHN3dEZvX3A3ajZDQUpVUUpMWi03Um5XeXBGUGFvOEU5Q3dyMDdEelY0TklQb2gwY2JPWm1BT1RqcjEwWE4tS0RWdEFhUl9oS2JiakhHbGR3c2FMUmIxWFdmVXNkQm1yb3NwWGc?oc=5",
+      "fonte": "Ubiratã Online Notícias",
+      "publicado_em": "2026-12-28T20:03:02-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
-        "BR-376"
+        "BR-369"
       ]
     },
     {
-      "titulo": "“Coração está partido”: motociclistas mortos em grave acidente na BR-376 são homenageados em Maringá - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNME1RLS1XVWNmT0cxVUZDMEo0RUxTR2FVY0NlNkJPUVozb1puMlNNU3R3ZnVGQnE5amRSaWFXaWlWX3A5TUN5Sy1MZ1NwMmhnWEF1QmNQb01pX1B1S3hWNDkwSDFMLXRwYzFWOGk0SmMzV0xfUXRGeG9TSjJKaWhOc1d4aS1qWnRwOFRGUUhsdFRaYTJfd09XeUU3YkRTb0xaMHZadV83N29SOE16N3k1Qi1TYWpiVzJPSGY2MVBSZXhHUdIBxwFBVV95cUxQMEVlX084eUttVVh0SXNmM3lfQ09ldzVoTzYtWmwtQUlMZV9oWXkwT3dkZXNHcGJ0MHh4ZUJRamJjVDhrWkpwLXBvclk1Y2c2eFFCckJpVEVfV2FxVTdURzlvNVRNYTlCZEVyUk02bVZYZ254UnpiaTVIbDgxWDF0eTlRUkxmTTBkbl9FTEg1c044eERQa3BRYTUyU1RPM25VWjNoNE1TU1JVZDZ4b0dTbnFiWnp6VUVoOVFrZ01TdGJZS0JwSnJV?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-28T18:56:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Motociclista sofre fratura exposta após acidente na BR-277, em Cascavel - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc3MySjVMVjFpc045LTUxN1kxMzlGbzVIUzhTV0hHdHZrcU8zM2JJVDl0bE5tZVBtWHRQVkhqNDlPTEJQQ0NnRTNlMU5YUG00RVZ6bHE0akVyMTF6R1NXOWl0SUtpQXptZy1fZVpHUU1qZEhGRFFIdjBEUkFMSFZoMWk1S0wzenE5U0NidlhDTmNNNmdNOTE1bXo5cGcwYXEwSjVBajR0anpkV2xjNTRLM3ZlZw?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-28T17:44:05-03:00",
+      "titulo": "Acidente envolvendo carro, carreta e ônibus com trabalhadores da Unitá, deixa duas pessoas feridas na BR-369 - NOVO CANTU NOTÍCIAS",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS1hiUVNndTJUeDB2dF9sWE1SQWlCb3ZEYTlES1QxV0g1UzBvLWlCeDg4SWN2NTJUMmJpWWp6elNZVmI5VzFDRDdaTk5iRnRjN1ZSck0tRVZEYWVVOGdFSEFXMWhaQUR6QlA0cG90cHItUHNEdWNJcFc4czJrb0tMNzNyY1VZV2JsRGlpOTV1NTEzXzRSemxOQmRhTGk4TDZtUnhTbEI0ZEgwM2VIMnNYQWd4RkdPQ1JRUjJsNnpROWFQU2dmVElCQzVfYmctbzR5WExaT0ZWSjVOSVg3VWZN?oc=5",
+      "fonte": "NOVO CANTU NOTÍCIAS",
+      "publicado_em": "2026-12-28T19:50:52-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
-        "BR-277"
+        "BR-369"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro, caminhão e ônibus deixa dois feridos na BR-369 - Tribuna do Interior",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd0I1MUFEY1NpSENHRXRreVJod1E1R3dMSzh1X0JfLVhHdkV3ZG9NaFp2Q0pTMjVvZW5xcWdHY1drby1yVm5tYTM5QkRXRDNTaFpJQUJQMTVlbVhSNFVBcE41Q3J5eVUyMEFEVTd3UXhFTGxKa3FUM2cyUWdYYnpwVDVYalBQaEg3RXFEbHNCQ0pGdHRXSnBnMkVONzR5YnlJbVJFMDdaZVlqLThKQ0ltS2wyclJRdnpsSnc?oc=5",
+      "fonte": "Tribuna do Interior",
+      "publicado_em": "2026-12-28T19:31:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
+      "titulo": "Motiva Paraná faz obras de recuperação do pavimento na BR-376 e na BR-369 - Diário de Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRW40bVllV0JMb2RlcGhfN0JCOFhkQkM4ZGpxNnlkWnJYYlI2TWtjQVkxY2dSV2pvMTFQbUpyWkVSZE9SOTZYekRTZXYtTFU0ZVpMN1RlTnBVLVVkMzNUczNKbGFVcF9iNGtBWEphVVBTNy11alVjdXczMENfTzRMRmNiM1JLTDhZMVlJTF9IZXc1QTBQUHVGQjYyYmJ3WHI5eWdfd1IwOGdET0wzTUJkTTRCZFI?oc=5",
+      "fonte": "Diário de Curitiba",
+      "publicado_em": "2026-12-28T18:37:03-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-376",
+        "BR-369"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro e ônibus deixa três feridos na rodovia BR-369 - Tásabendo",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZlJhcTAwYXhvOU54aVJfSmJmUVVfa3BWaHd6Ukk2a2ltaHJTQmQ2Z3FrLW8wODVXaXVZZGZDcExxTDdzXzg0cHhzbUxGeVpFZllYSUllMHRMN2Jtc2F3S3hPMlI5WUtEQWFLeWRWa29VZFlXdVJkYVZkWmozM2JJUEFzeWhmV1R1UGM0ckdhZS1TZXVPTTJqYnZ6SVY5ZkxKc1JYR3NtZ0hwamRiQURudg?oc=5",
+      "fonte": "Tásabendo",
+      "publicado_em": "2026-12-28T17:42:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -613,28 +725,6 @@
       ]
     },
     {
-      "titulo": "Motorista morre em acidente na BR-277 em Cascavel - Oeste Notícias",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaG1sWkgtMV9DT3FITnFuVE1FWmVlZXFGcWlsYW9KVFRtRURnaW9ZX0JaTzBSTUo0cHNEeDFRMEN5ekhlazN3WXFFOVFnQzdJVFBETEdqbktLY3BxeWZPa1h6Z1R6UEk2cDBpaG43SGwzQjcxbXU0Mm5aNlVHMlhYb3VERndyX0pydVpMVThTeDNPdmlNc1E?oc=5",
-      "fonte": "Oeste Notícias",
-      "publicado_em": "2026-12-28T16:25:47-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motociclistas de Maringá mudaram destino da viagem antes de acidente que vitimou empresário e pintor na BR-376; vídeo mostra grupo - GMC Online",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdjRHMTBMVVpWcjQyaHFBc3JQRlhyMDd1WTc2SzhjdDF4aXBCQlpVcWhTQ0t5TXNOd1JFOGNwMGhZRl9kNGRNejBkYlAxZzN1dW9rZjEtNFlIN1ZIUElRMWNFU2pUdF80UUpXaFFZeUFQdm1XVnh6R2M3ajJ3bi1kLVJIX3VGa1ZwdHU1bUI2SDR1M2V1aVIzWnJubm5ZRHZPUGVaaDZOLW8zaFo1ZFB6SXlyMEZyZW8yQlZJMVhFRGlweVBVeG5VTnNWZ2JBSGp6M2EtcTJJdHBOYzNPRWdad2pyWHVraDDSAewBQVVfeXFMTVVjOERraFNkTmlWc0pYUUh4bEdreG9ZRDRrNkdBR0FobXFmUGx0ZVFiZHdtcldjaGV3c0JRTlVfZS13eWxYTjFlQW9BcFkzTV9OT0I5N25GTTEzUWpQX1o4OVdKSVlGcG1oQk5TcnlGRFJtU0hXZ0x4bzdTREgzSC1TamhaY2RsSkNWMlBVVUZnVkY5LUYwRk5GZEJhc2dHQTBDZUNrRlpTdHpVeDlqb2RNR0dWam8yRkU5TGlqalN5TU1DQzdNaTlhTGF3OWY0ck56UEw4Nldqcmg0MlltN290bW5xZ3IwUXd3RUo?oc=5",
-      "fonte": "GMC Online",
-      "publicado_em": "2026-12-28T15:54:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Identificados pai e filho de 4 anos que morreram em acidente na BR-153 - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdmNUS0tnN1VkTXZMbUJ3azkyNmgzSjNWWXFzWm5sY3R6Y3YyTTJSZjVBdUpPdGRqd1NDVm5oazhxb0R1bUlNbTJ6QkEyWkxSczlCYndXSXF3NjdUYklPYmIxTWtvVVFwRm42YXlDRjZSZkVYcUZIQmdYMW00d1FhR0VibzIxQ3Uway1SVU5SY0tWbXlPQzdZTkFHX1g5R0ktRzNCaXotRkYxTF9MQTQ3aUxIZw?oc=5",
       "fonte": "Marechal News",
@@ -698,6 +788,18 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
+      ]
+    },
+    {
+      "titulo": "Motiva Paraná intensifica obras de recuperação do pavimento nas rodovias BR-376 e BR-369 - Motiva Rodovias",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMTM4RnZXc0lBQWlaWjlzbVFzTnFKT1BHWmpCT252NnE5M2VmYjZyQS03Y0RCRzUzaFZZa2hzQTc0TmplY0JOR2FmYWZhWlFrYkIwOGUtbHpUdmg1d1M5VVN6SThPRjZudzBPY1I2Q3pOTk5nN180UDJaaGFIZXJXM1FKcE11V0NFRzhVTDZRalJEbC1qOXREWnplT2MtUndEb0dxdlhHc0tMLTBGZFExNG5lcW1MUmtLSk1USjdCUml6VFds?oc=5",
+      "fonte": "Motiva Rodovias",
+      "publicado_em": "2026-12-28T14:05:37-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-376",
+        "BR-369"
       ]
     },
     {
