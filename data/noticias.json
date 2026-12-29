@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-29T19:29:30.068786-03:00",
+  "atualizado_em": "2026-12-29T19:31:41.829070-03:00",
   "estatisticas": {
     "critico": 31,
-    "alto": 18,
+    "alto": 17,
     "medio": 5,
-    "baixo": 27
+    "baixo": 28
   },
   "itens": [
     {
@@ -159,6 +159,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Engavetamento com oito veículos deixa três feridos na BR-376, em Guaratuba - Band",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmdZZWJTcHFnSldIUlpleEdtdEhrLUlzeUNiUTdyWUctd0N4ZUd0SkRqbjU3bk00VTBHbnJoN3JoTjJzdEhRTTdKTEhTa25EU3p3S1JqblhScE1qQmJPaTIxYTJlX3pHNU1oYjZOTnItM3J1UzBnNFpTbTAyV1N4eTZBREZsZVdRaUl5LWRNZ3ozUjFza2x4b0NVT21PQ0kxN21RZDAxRVFuRTlUckE?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-29T15:27:46-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -346,6 +357,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Empresa divulga trechos da BR-376 em obras e diz que calendário segue até sábado - Bem Paraná",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JQjljU0U2a0wtZHdSVUpldUNDYkRJREpBXzNsb3pLZ1J0RlowMUZrWDVvdFBSdjU4MVVzSWhCRE1HZ014QmpFdVpSdXpnN1JqR2N1eGR2YkxjSUxWa0JSSThyNEk3RzYxMUHSAW9BVV95cUxNSWcwTEFUaUY1T2N1WWRHODZZWW5yakpfQWY5MWJ6VDJOUWQyRzd5bEl1WXUtWk13OEdsUjZqRWRodXdJNVpBVTF5RkNFdEZHRy1mM1U0dExpalhVOUNIN1FWMkZ3RU1iNm1aSUlBLUE?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado_em": "2026-12-29T13:04:00-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -569,28 +591,6 @@
       ]
     },
     {
-      "titulo": "Homem de 53 anos morre ao bater carro na traseira de caminhão na Régis Bittencourt - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEZZWjE1eDVBWWs1WXFZVlVQZFlLM1pHOEotYmZySnhmNG4wVzNNS1hVbGdOTXlNOUtRZC1Cc2o2Nzg5MW56ZjlrNk1XN3BIOTVaaFlyRnZ6OG5aLTV3Vk9sVlA0b2stREVOX2hTcGdGUTBQWlJTZ1pkMU00NXBhel9QYnhzMjAzUXc1ZUFRX2FfWExZdm5qVU4tNHVxQTZpZWxwc0JkRVl3LTg3R2NQdGZQb2VwQ2VuQzQ4?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-12-29T09:43:41-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Vídeo mostra acidente que matou dois motociclistas na BR-376, em Apucarana - Band",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLXFab2U5NVdWZTRGempBQUhtSjBoakZkWF9VZExJWGVyX1ljTlZ1OTZsdGE2TDBhQ0NYbzJVdjM1bGZ6WXU0WXZNaTNjbV9BTE9fSXpEMG8zZVJhWGZ0c0VQNGtHMFc3UmlVd1kwZFBRUHRRNWw1SC1GMEVOY3JzaTBoU3hCMVpqaVRUUUU1YVNjc1ZKZDFFRU5HZzZOY3htYzV1RnJhSFFEbDdaTlE?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-29T09:41:28-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Condutor de caminhão-tanque morre em acidente na BR-381, no Vale do Aço; rodovia está completamente interditada desde o final da noite de segunda-feira - Rádio Mundo Melhor 97,7FM e 93,5FM",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZjVFbGhXZW53OHhPWmY4V29tbklrTlBxWlBqTkZ3Tm1nZXFjTF9saGlVcjR2bGJjN3NxaFVZY1loRmRXMjhGeEIzbEJYYm1VMHgtNjA2V2NiRXVxX1BLNmI4aEtIeThBWEh6MUpOclNHTm5wcXo5RXh3SGpKeDAtdHhzMnliclc2TklOMkdpZGxRdlE3aU1Ub3ZKQzN5MVZZUVkwQm5HQjFzbFhBcmFLUUdUeVd5d2poX1Y5YUZFZTlJT3JMUEc5cmdHLWhGUTRRS0thNWlxNGxlOGMtdmZTVXJwc1NpdzRoSjdMSGRkaWdtb3V5LUg2TnAxWWExX2hXQ3R6WV80TUtpUExLNEN3?oc=5",
       "fonte": "Rádio Mundo Melhor 97,7FM e 93,5FM",
@@ -687,18 +687,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "DNIT ratifica emergência para obras na BR-463 e na BR-376 em MS - A Crítica de Campo Grande",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcVhLMU5UMGZqVXpKMTI5RHBGUHE2Wk5BMEhoczhmX0o4OXJWVkdvSWpmNDN1UXpvbVRBZU5uZnhRVmtRMTVTaGlqN1dUQlgwREJEZE1LVUhLZlpLanh6ZHFUSmF4UlhRdWFqb1I3UXpyeGNtdjNBaDdUSFcwR1JpWkVaSm0?oc=5",
-      "fonte": "A Crítica de Campo Grande",
-      "publicado_em": "2026-12-29T08:43:13-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-463",
-        "BR-376"
       ]
     },
     {
@@ -816,6 +804,17 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSk15N3ZtTVJQcmJFLTJTakdwdklRT3dzUG80OVRoZWl0RGIzeUFoektyMnR2UWZhS1ZSUjU4dnpmSUdTSFM3dUh2X3NONWZ3blRzVVZKcklobDdMMWJMOS15ei1BUExUQmpjVjhuelp1WlNDb2JlOFZvcUJ6dE8yYVNVOWdWLUZjbFdDNzN1NW5VeXFhOTRVQkM2Rl9NenVPQkFwdGN5c2FuX3BCOVZ4QdIBuAFBVV95cUxPR1RyNExfRFNhZEQyT3hIOG4xNHRZeEhIUHBmTTFpZVZDcV9SSGtKV2VLems5UmNnSW9SWm1BdDJwYUJ1VWFOaW5ERF9jeV9UQy1NUTlpcVBPUmRFZm4teGRMS2I5Rl94X0hxdUl1NzJ3dFBvVEc3ZVdhMjlxQk1Sd2xtS3NOUE5qQjB0RVhBd1lHWUp5MHRaX3dOSl9iVjBYNTZsd195M0JteTFUbzhvc3U5Z1BlR3Rq?oc=5",
       "fonte": "aRede",
       "publicado_em": "2026-12-29T07:37:39-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Motociclista é morto em acidente com carreta na Dutra e rodovia fica interditada - Agenda do Poder",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUW9xNVVyNkNIX3pEUUIySDhIOUpJUU5GdEY2eFhfb19obDBMMjV0MVRzVVlTcV80S25QRjh5OHZNOTFkRU9LNlBSRkZpWWVNdHB3dm1mQVdIaHZrbXVqMGhrVl9Za2twX2Q3WFpTN3VqdnVFcEV5Q0dYbENSV2NwLUlUQnJ4QXdjVXJueVZ6dkRTTTdaTHAtWHVmNUJWSnljX290bVRFLWRuckFiWFdv?oc=5",
+      "fonte": "Agenda do Poder",
+      "publicado_em": "2026-12-29T07:37:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
