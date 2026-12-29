@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-29T06:14:47.132627-03:00",
+  "atualizado_em": "2026-12-29T06:25:44.307893-03:00",
   "estatisticas": {
     "critico": 32,
-    "alto": 15,
+    "alto": 17,
     "medio": 4,
-    "baixo": 20
+    "baixo": 17
   },
   "itens": [
+    {
+      "titulo": "BR-381 tem horas de interdição total após acidente com caminhão-tanque - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRHprZ2ZZZm9uMVBibHdlUEFfWUkzZ1ZuXzJRc3RSMEdqR2pTRlBSYlQ3dldjYkRyelZlaGJwY1NHNUdObFp5dC0xUzlwbkpTYzBERmtQWFBCWmlMNTRjRTVQdWNNeHBUNEFZb2UteUdzNHRTakx4T3Z4ZVlOOTQ2TWFWS282UFdGRFdFOVRnQ19JMk9SOWRoRi1sMC13V0VIUjJOS2YxV1pZUC1HMnk0UzNKaHNMWEF6?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2026-12-29T06:21:32-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Colisão com objeto deixa caminhoneiro ferido na BR-277, na Serra da Esperança - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdTVBenFaWF9acUxEcFJBTmZVSE9tMVg5enl0QjFTOTRmakJZTG9NVXJ6VlhuS3ZfZ0xpT1p2RDVJQ3RXb3JQMzBnWnpVN1pzcjhGWXBuOUxZRGk1NXMzeXZUN2xndWw4aXpiQldudy1wUnNoN1VSWWdnZzdaNk5heUpQbmNUMmtCQ09WNUhIcHJxUEgwdnBGcURUSjM4cXpBYlZ3YXhMcDVLa1JBUlpmSXpTZlBfQTZPVnZr?oc=5",
@@ -16,28 +27,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de segunda-feira, 28 de dezembro de 2026 - Lance Goias",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYmdPV1VTekJacTRjT1Z1OWpzNVRMbWxoVTNkN0tyc05PdVEtMDI2X0djbUpPSjZCVHNOMlFweTlSVGdCLXZIT25RemljLUc4cWZaaG8teEhIcHo3NmdfTGtQV3FMa1Rld25hVVJvcVBTYnZURjY4OUstMHhpcmoyWXB2WHUtNElNM1VzNHluRzJJMkkxa0w0SDNVQWhIc2xWenlkblZBMzlweHRYTGd6aXdUUQ?oc=5",
-      "fonte": "Lance Goias",
-      "publicado_em": "2026-12-29T00:11:50-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Carreta pega fogo e fecha BR-381 no interior de MG; veja vídeo - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUUpHeGROSU5ReVFlcnVzQjk3bE52bV9odlhsSTN1WnFqYUd3UE1wQzlpZ3VCeW13NHVVclI5OWZhaS1JT09BT1M4eHlOTmY5Tkgxa01ad01GWi05R2xRdk95dXhzV3FyVWVfVHZ1TXRHNno0ZTF5bE1YblVlQTZLT0tYNEV5NzV6R081T3lLQ2M4QXQwckRWV1BDdERQdkU1ZFFnYzlaYmhFNGZQ?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-29T00:05:51-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -178,17 +167,6 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmVwTmJUM3ZuNkhaQTgzMkFXLWFEMVVIQkQ5VlF6T0tqY0xHd0ZDdzYzV2JlZ0ZDMVJvUW44UWRhakJHeXc5MzducVVaRW5FNkFlVGNFU1Vkekp3VlJSSDR3SE5DRDFLbS15SzRaRWdaM0s5Mmt2d1lWblI2TFlGaExydW8zMHVvN0FqVHVpajZQalByZmhuVU1tUHFKbUN3elExSm5R0gGuAUFVX3lxTE5ZZWlwTEdOMFhfdFo3UG5Wb1lZQ3psanI5YndvanEtQXVFa2JFMmNwNXhEdUFvRXNZbXhFYnAzeVJIcjY3QlAtY05YUWRDemFkbGpQSU1wZE5Gcl9JcWs5Z3dwN2dzXzM5TE5ZZWFneE1peTlRTVV3RlpmQlJsYXhXd0M2VkdOTUU3cGJqdEkwMWw0azNSS0xYVWM2QjlPeVduRklVWDRGX21GNWtMdw?oc=5",
       "fonte": "aRede",
       "publicado_em": "2026-12-28T18:22:49-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "OVALE: PRF flagra carros a mais de 170 km/h na Via Dutra, em Jacareí - sampi.net.br",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSUFXdEtsQ3plOGlOWHQtclhmcDJHT01uQmlNVTY5SHhUVmlvc2JKM3A5SjhUX0V5YzlSSUF4MmQwN0xvNk5ySzJpU3BpZWZzSE9EOWU2SkV1ekI2Uk1waXJYeTVjcjlZcGZFOUo3Q0Z3QnhFLTFoY29hZFdnV3Naam45WVBFb3VmRFUxM0ZBUjFOdUZQMml3cUdFZVJlWmE3b016ekp1cktfRGhFVnZoZDROX1NQVDh0OUFKaUR1OTZEWVM5eEJJ?oc=5",
-      "fonte": "sampi.net.br",
-      "publicado_em": "2026-12-28T18:07:17-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -788,6 +766,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Acidente na BR-376 mata dois motociclistas e deixa feridos em Apucarana - G1",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQlBnTW5ZTWdBVk5wSldjSHhYanRLWFpyNkZzb3g5SUhvZTBndThadU1ONHItVDdRaW9GTUtHc3N3Y09WNmVvYTdtMUcyS0tPTWZ3aDJhZFI5bmxNY2tRTEVfbEFteTJQSDZaY20wZUR3aTVTeGNpU3dtRExfX0pyTVpZTGVVS0xOWDFIMy1nZks3Z3VrVnlhQjNzc1hfYml2Q2g1cE1jcERUSTJ2R1V5blliSTN0aWlGalptc0YwZ2R5RXFSV1lfZV9XdkpEdVVyOG0zYnU4d2trMGxJVVHSAewBQVVfeXFMTjY3bFNlX1l5VHMzRlZvVko1T0ZOMHhQSGJSdzVLTlp1ZWdMWVUzWGRqd0QtS3cxVUp5RzQ1QmFJdVQzS3pzcEF2cWp2Tk14TjRQcEpkOUZfbzRlZE03eEc1WkhPZEhWWUQyUWJkbWNRR1BpVjlWNDZlSDZxTWh1cUpfak56LW1HWjdvcnlkWTVqTnlYNG1iTVJhbF8wRU1lMG9vUmRlY2pmV2NiWnlMalphVHNHbThMQUJqVk9yYWM3dkdfcTEzZHVQWTZVMUtJclFmNEJDZVZ4UUxsSzFKTVEyVllhM3ZrRzhCM0M?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-28T06:39:32-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     }
   ]
