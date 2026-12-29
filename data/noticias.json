@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-29T18:08:06.847420-03:00",
+  "atualizado_em": "2026-12-29T18:13:11.594204-03:00",
   "estatisticas": {
-    "critico": 32,
-    "alto": 19,
-    "medio": 6,
-    "baixo": 25
+    "critico": 31,
+    "alto": 20,
+    "medio": 4,
+    "baixo": 26
   },
   "itens": [
     {
@@ -415,17 +415,6 @@
       ]
     },
     {
-      "titulo": "BR-277 registra 13 quilômetros de lentidão na descida para o Litoral do Paraná - XV Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdHp6bW1PTEczblZsM0szLURvSURwQWtNVVV5bVN2RXNSQXQteUpRQ3hldlNfZC0tU3ZXbWJwS0xQR3lyNHpzVi1Hd1hUV21sY2V0OGpUZXJ2SnJLY2Y5OXFZVkQzYm5vQWdEWDVwRk1PUmZNMnhGeFhCbzBMYWk5VVl5ZTFYQ1dCNGNYX3NaN1JCVVJJWm10WUpEVzUxemlWWUUwWHo0ZVc?oc=5",
-      "fonte": "XV Curitiba",
-      "publicado_em": "2026-12-29T11:54:50-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "BR-376 volta a ligar Fátima do Sul a Dourados após nove dias de bloqueio - Folha MS",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaW5ZTTREVVVtTmk3M3B6QWNZLTYtWkFsR0hEekExU3NxNklXOFJyVG5WMV9kSEF3VlE1M1kzRXg2ZGxwejBiZC1IYzM2M25zYUFfSEJFUzNjUGhqTFVMUHJ4ZTVHbVI5aUY3R3NUVUU1ZUwwZlJOc25VdmRoeVloYkN4WmpGeWRtbTZ6UWxIaw?oc=5",
       "fonte": "Folha MS",
@@ -434,6 +423,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Caminhão cegonha tomba e interdita pista na rodovia Anhanguera - THMais",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOXZsZUx5QjF0czl0XzZpN3Z0OFdiU1RoNDRtV2xHWjFzZFFBbHpOazBSNEQ4c1JNdlBMNzJhRlZpbU1ValU1RGMyRXdtdVVPdW1wdFZubkFFeV9wTklERTQwQ1p6UC1NVTYxaXhhTVEzVjNkN1dFVGpWS0xxSUx4YUNvRkVLcTk5aHpLUXVSTFV4YmdFdUxabXZLMFhzeU0yZWx5S1h2VmtKdlZZVHBkczhnUGNsbmd1blY2Z1pB?oc=5",
+      "fonte": "THMais",
+      "publicado_em": "2026-12-29T11:48:48-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -580,17 +580,6 @@
       ]
     },
     {
-      "titulo": "Condutor de caminhão-tanque morre em acidente na BR-381, no Vale do Aço; rodovia está completamente interditada desde o final da noite de segunda-feira - Rádio Mundo Melhor 97,7FM e 93,5FM",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZjVFbGhXZW53OHhPWmY4V29tbklrTlBxWlBqTkZ3Tm1nZXFjTF9saGlVcjR2bGJjN3NxaFVZY1loRmRXMjhGeEIzbEJYYm1VMHgtNjA2V2NiRXVxX1BLNmI4aEtIeThBWEh6MUpOclNHTm5wcXo5RXh3SGpKeDAtdHhzMnliclc2TklOMkdpZGxRdlE3aU1Ub3ZKQzN5MVZZUVkwQm5HQjFzbFhBcmFLUUdUeVd5d2poX1Y5YUZFZTlJT3JMUEc5cmdHLWhGUTRRS0thNWlxNGxlOGMtdmZTVXJwc1NpdzRoSjdMSGRkaWdtb3V5LUg2TnAxWWExX2hXQ3R6WV80TUtpUExLNEN3?oc=5",
-      "fonte": "Rádio Mundo Melhor 97,7FM e 93,5FM",
-      "publicado_em": "2026-12-29T09:41:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Motorista morre em acidente na BR-116 - G1",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlhZTVRmcm1saGxMbkdCQnA0bVZBYXBMb25EMW95Wm1aNnJXaDkwZEcwLU9OQ1JaOC0tdC1vOS1iU1BrZ1RnX1ZJMklOZ0V5VVQ2OERlcDA0ZW9wcDdXOEQwbEVvSjNHMEtiNnBIeVVmdmdicWJRSm9wQnluSmQ1VGhCT0pURHhpaW9scm1VQXdyU3BQdVAwVks0cGthdEFxRmsxdGNMdGsxNGpOUUktN9IBvwFBVV95cUxNSW5oZ1laSkxSajJZWTNteHRiRW1rT29Yak1NeUQ3T3JXdS1lVDAyZ2lYZjBqSGt3ZnN1MS1ZZEVGNW8ya0dhUTI0SHJScXl5c0JteG5RZzhlakxpNE9DWDVNMFVmV2lxTmwxSkRhSVBSQ3o4VVNZcnJCOW4zSS1Jdkk1eUpiQXJ6eVdvUHF5OVl4QlNSbFV1ZzVBZV9ibFFfWGNMbkZwNV9EWHkxSTRxQ2RpbXhuREtFQ2JzS1l5dw?oc=5",
       "fonte": "G1",
@@ -665,6 +654,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente interdita BR-381/MG por horas após acidente com caminhão-tanque, em Belo Oriente - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnd0RVk4OXZCd1BPeC1xYldNbHRhNmtlX2J0VUhoZ1VQdWFfTDBaTXBBeGlUOHBVSnN0TzBhNUx3UE41V0taaVVhWHRrczN4T2pCNmVxaUZmNTg4ZGFSZWVEclVoOTNNYllvRFhsLVhKU2N2T2dHR3VENlNIampkMDF2RWc5S2RBbEF1VmhROGtsSjE2WURXMjRoYldCQm8wdS0wUGN3eGtIZ1h5RWtUa2tWZw?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-29T08:45:15-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -895,18 +895,6 @@
       "resumo": "",
       "severidade": "alto",
       "eixos": [
-        "BR-369"
-      ]
-    },
-    {
-      "titulo": "Motiva Paraná faz obras de recuperação do pavimento na BR-376 e na BR-369 - Diário de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRW40bVllV0JMb2RlcGhfN0JCOFhkQkM4ZGpxNnlkWnJYYlI2TWtjQVkxY2dSV2pvMTFQbUpyWkVSZE9SOTZYekRTZXYtTFU0ZVpMN1RlTnBVLVVkMzNUczNKbGFVcF9iNGtBWEphVVBTNy11alVjdXczMENfTzRMRmNiM1JLTDhZMVlJTF9IZXc1QTBQUHVGQjYyYmJ3WHI5eWdfd1IwOGdET0wzTUJkTTRCZFI?oc=5",
-      "fonte": "Diário de Curitiba",
-      "publicado_em": "2026-12-28T18:37:03-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-376",
         "BR-369"
       ]
     }
