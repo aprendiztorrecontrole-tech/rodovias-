@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-29T01:46:38.356845-03:00",
+  "atualizado_em": "2026-12-29T01:50:23.026574-03:00",
   "estatisticas": {
-    "critico": 35,
+    "critico": 36,
     "alto": 16,
     "medio": 4,
-    "baixo": 19
+    "baixo": 18
   },
   "itens": [
     {
@@ -163,17 +163,6 @@
       ]
     },
     {
-      "titulo": "Casal passa por susto após carro bater contra mureta e capotar na BR-116, em Fazenda Rio Grande - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbU9sTzg2WEpuOFFMRVJWUkZhRllxS3BOaWNPNTZXZDRXcE5KS3B0enZ1S3ZKOVJRWnFHdFNpenJwVVpaRXhlcU5IUnBJZDVUNzNNM0MyVHkzakl2UDVvZHU4Ym5tTElDbFpLXzdZdzUxQ0ZKSDdXQ1dGNDVSNVFwczc1ZGdjU0dYX1ZxTmpBZTNvR2p3YnlOYlFISHdIbk9XaXRFTVVYd01idkdIdDlxRFRPbjZkMzJLTmFMX0RzcTVCQdIBxwFBVV95cUxPS1NBck15U3FNWll1dTJEOEFTRjdiLTFtSmkzaVdyZjNpT2Z3VjBQM1NGVGdQeVNzQUpPS1k0R0IyUHNZOG5vc0ZycnlGOTV1cWlLa1daQUF2VUxRcmExNjZJU0V1cHFRYXdNMjZrcnVuaWRYNHNZVGdfWUFfMVpHa3ZwQ29iNUlJSlowWGFoM0hqMlJ1OUJvUnJ6WmV2VEhWblNzYlZKQ1NsbzB1aEQtNmYxR25oYklhQmhMRmhLV2VMSDhoR0dR?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-28T17:45:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "Acidente entre carro e ônibus deixa três feridos na rodovia BR-369 - Tásabendo",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZlJhcTAwYXhvOU54aVJfSmJmUVVfa3BWaHd6Ukk2a2ltaHJTQmQ2Z3FrLW8wODVXaXVZZGZDcExxTDdzXzg0cHhzbUxGeVpFZllYSUllMHRMN2Jtc2F3S3hPMlI5WUtEQWFLeWRWa29VZFlXdVJkYVZkWmozM2JJUEFzeWhmV1R1UGM0ckdhZS1TZXVPTTJqYnZ6SVY5ZkxKc1JYR3NtZ0hwamRiQURudg?oc=5",
       "fonte": "Tásabendo",
@@ -248,6 +237,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Confira as condições da rodovia Presidente Dutra nesta segunda (28) - Costa Norte",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSUJZcE4xOGdrMm1QVl9OS1RiYUcya3FZQlo1NFh6dTNvTHRxY2UyTWZxSWJ5OEd6a284QU1pTm1YUVh3YkxMdzA1R2V2d0pHeUsxbVZFQTJTOFJrS2hnWE8wVjRhYV9yTnhWRnp6dmFSdkctWkw3clVuR29ORzdTWWp6aFRNekVmSC1rcDF3ZTl4WUpvX1R5TjZXTlZ1RmJXWG96R0JpWS1qVFoxUnRJTXdjVkxwUFY5X3fSAb8BQVVfeXFMTVBiVkpOZS1Ka3U2aV8tSHZhSVlveEhZWlEyOVhOYjZEQlAzWEZHUGdMR1lyMERLV01nUXp4V0xtUURyc29Eano4TjdtaDBCTVF2RGNHT1pkLS00dWJxNEE2dUQ3TWdLRHRtVHI2WWZWaF9pRGxtVl9hMjhLMFl3Q2tacWlXb01VUVJJN29LOTVMU2I5U0ZfemlmTWwzSC1NRksyd1lTOTgwX3pzS2NTUkN3SFZESjE0dGxmNUgwZWM?oc=5",
+      "fonte": "Costa Norte",
+      "publicado_em": "2026-12-28T15:20:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -447,6 +447,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Homem morre em acidente na BR-116 em Jaguaribara - G1",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQU1XcWtSdG1EUmFyQkozYnI3YXJEVTdNcDVIaHZSTkhPTHR3bURBc21QT25DbThTT1kyLTN0bEVfanRkS2g2SVE4YjkxQ0ptU3dVWXhxaG5BOFZFMGJ2RW1Rc053U0lHVUtxa19SS2tPYTJiTFVsQUdXOV9TcXFpajBaRHBNMHVfZnJuNmdVRi1rZU8zbXpoS081NjdjVTU0alY5QXB2NjBZVjR2ME9CNXhUOTA1YUU1Y0lpatIBywFBVV95cUxPamZRdE8wNVZpeWExWG1hd0NRNXdPNHVuYjJfMTd1MEljdFlUdE5LY2wtb00wc09fZ1RYcS1fR3V5akJuUmJOMTlmYVZSLXRzVjdHTExuSHZlTVZMVGhaZmZETkdKemIwWlZpUGNTTHVkNzNwUGE1WFhoVDZnN3VPZHNzUDhNaW5XUjFKRTAzbkFpSVIxNFp5MGQwSHB2cGplSDJyWmlWQllJMlFwYk9fZjM3SzB1dUxiQTFZSS1Bcy02ZWEyemVwRTc3dw?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-28T11:02:51-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -722,17 +733,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Caminhão capota na BR-116 e adolescente fica preso às ferragens em Curitibanos - Jornal A Semana",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVU1QYm9FeVEzaFo3VjBzbFRKclYwdDQyZGZNZi1pb2t1VUpjSWo4V2xIa0JrOHgzbXBCMjhrU0JQRXAyd1VtX2FPb00tZVRINzIwTjVJV0NtTUlYQjRHU1VzaHJsZXlZYjctN3ItZXB4VEVCemkwOEJsc0FqVmRrQkN3M0dFZFl4bFp1bnhyRDZYWnpUenBRUzk4c3VoWk1WaHFfU29lU21mSkIxWXFMeVN0TnFJN3lUWFFyQ19B?oc=5",
-      "fonte": "Jornal A Semana",
-      "publicado_em": "2026-12-28T08:15:26-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
