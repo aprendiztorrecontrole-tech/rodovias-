@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-29T15:14:01.220845-03:00",
+  "atualizado_em": "2026-12-29T15:15:23.486622-03:00",
   "estatisticas": {
-    "critico": 30,
+    "critico": 29,
     "alto": 20,
     "medio": 8,
-    "baixo": 21
+    "baixo": 22
   },
   "itens": [
     {
@@ -239,6 +239,17 @@
       ]
     },
     {
+      "titulo": "Carreta carregada com materiais recicláveis tomba e pega fogo na BR-153, em Mallet - Rádio Najuá",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2FlR0hkdV9NNW5RYUhXX2tSbExWdHVmaER5eVB4cnEzUm1QcTZ1bHlrZE5jY0I0dzNIcFRQUjNUTHhkbENaV3hEdnBJUTBvalVpdzZueVNxaEU0RE40XzRkaXJMak9MR1Z6WU5CdGpuUEVGRS1CSkZJNEVEeVlCMTFhV0JuRW5yUFJ2X2J6d3RPaS03RGNwNFJqejlaNkM4UU5uVVFPeGh0aVJTTnVzUA?oc=5",
+      "fonte": "Rádio Najuá",
+      "publicado_em": "2026-12-29T11:59:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "BR-277 registra 13 quilômetros de lentidão na descida para o Litoral do Paraná - XV Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdHp6bW1PTEczblZsM0szLURvSURwQWtNVVV5bVN2RXNSQXQteUpRQ3hldlNfZC0tU3ZXbWJwS0xQR3lyNHpzVi1Hd1hUV21sY2V0OGpUZXJ2SnJLY2Y5OXFZVkQzYm5vQWdEWDVwRk1PUmZNMnhGeFhCbzBMYWk5VVl5ZTFYQ1dCNGNYX3NaN1JCVVJJWm10WUpEVzUxemlWWUUwWHo0ZVc?oc=5",
       "fonte": "XV Curitiba",
@@ -272,7 +283,7 @@
       ]
     },
     {
-      "titulo": "Motociclista morre após caminhão passar por cima dele na BR-277, em Morretes - Banda B",
+      "titulo": "Motociclista morre após caminhão passar por cima dele na BR-277, em Paranaguá - Banda B",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSXlZM202NEhKZnIwNzdqTTFHWkw5dnFpV3hEVGppQnVKRGtmcGdUSmlaSDFGbnk0ZlJDczBwc2NoRlBQMTA3blMxUFZfei1tVFpoSmk2bUJsSDdXQ2ExTmtibGFzYU15MFlVQl9zbzdPOGJ0Q0NVb3phU29nSG5wREtDSGtpc1lIOFJETG5oZE9XV3NuVkhrLVhTSkVyRktQN3A0MzJBNnkwVTZhN0YzbGZ6cVRnWkRfSEhXVG1ZQkRNUTJNRW14bGFaSzLSAdIBQVVfeXFMTmN0ZEFVQkJpaVpna0hRU190c3pHYUNZc1lGcll4ZkZ1OTRGNTQ2cVg4Q1BMZUp0OU1IandqUFVKS2JtUER0V210TnNzYzl2UExDZW52UTJ2ZkUtenp2WlBEU0Q1X1VQeDBVYWNoQUdoc1JEZnJJY2Y0R05YMFBRVzhZdVBncDdJX3p6YnhhT1d4Y3pRa19XUHBFUnJtRUx1MWozMWtVNUJhRUU4NjIzWWFRaVc2dTJ2OEtiWk9VUVZPQVVNVkNBQ25oRE81ZldBNlVB?oc=5",
       "fonte": "Banda B",
       "publicado_em": "2026-12-29T11:36:00-03:00",
@@ -810,17 +821,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Família de motorista morto na BR-116 lamenta acidente causado por caminhoneiro flagrado com o pé ao lado do volante: “Era tudo para mim” - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbS1URmN5WVpZUU04bXVtbTctRTVHb2VnWU05NFprYnVEUkdfNkRCQ0daVms5aUh6MHlHVmFJMGxkNkVIcU9qRU9KUmVWYVBEYU5wa1dfSmxIYVNIaVIybUNkWWc4ZWpURDVRNUVJUE9VUXM1cEF6TGVqWnFmMVUyUG01aFhsM1hId1J0Zkc3d0ZsTWl5bDFaYzhPZjVIVnE3MnFBbTh5ZzROUzdEY1lLdzVsOUp2NWhmenhraU5xSUNncDjSAcgBQVVfeXFMTi12R3JEUzNxeXdwS01lenlNSEMwUVN0MDZjQ2VzR1Y0SHVlVEpkUmEzOTVqQjZGMkxMSnJMZTl3VlhyUFZJM1VRX1VLY3A1YkN4OWlNLVpFSjM5dWQ0RFVQODZQbllGZTU5YkZIclVKN1RWR3dpMzBFVkFXRWpRTUpKQktjMXVqUmNINE9sU0xCMndLNmRXQXRycTNHaHd4aG1hQ3lPSGhyUllUalM3N1FoN244bHphZkNOU1pwaW5PaGlfeTRUQ1c?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-28T17:29:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
