@@ -1,16 +1,49 @@
 {
-  "atualizado_em": "2026-12-29T11:30:34.423779-03:00",
+  "atualizado_em": "2026-12-29T11:52:15.379539-03:00",
   "estatisticas": {
-    "critico": 25,
-    "alto": 20,
+    "critico": 24,
+    "alto": 21,
     "medio": 4,
-    "baixo": 21
+    "baixo": 19
   },
   "itens": [
     {
-      "titulo": "Carreta cegonha com oito veículos tomba na Anhanguera em Americana - www.band.com.br",
+      "titulo": "Motociclista morre após caminhão passar por cima dele na BR-277, em Paranaguá - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSXlZM202NEhKZnIwNzdqTTFHWkw5dnFpV3hEVGppQnVKRGtmcGdUSmlaSDFGbnk0ZlJDczBwc2NoRlBQMTA3blMxUFZfei1tVFpoSmk2bUJsSDdXQ2ExTmtibGFzYU15MFlVQl9zbzdPOGJ0Q0NVb3phU29nSG5wREtDSGtpc1lIOFJETG5oZE9XV3NuVkhrLVhTSkVyRktQN3A0MzJBNnkwVTZhN0YzbGZ6cVRnWkRfSEhXVG1ZQkRNUTJNRW14bGFaSzLSAdIBQVVfeXFMTmN0ZEFVQkJpaVpna0hRU190c3pHYUNZc1lGcll4ZkZ1OTRGNTQ2cVg4Q1BMZUp0OU1IandqUFVKS2JtUER0V210TnNzYzl2UExDZW52UTJ2ZkUtenp2WlBEU0Q1X1VQeDBVYWNoQUdoc1JEZnJJY2Y0R05YMFBRVzhZdVBncDdJX3p6YnhhT1d4Y3pRa19XUHBFUnJtRUx1MWozMWtVNUJhRUU4NjIzWWFRaVc2dTJ2OEtiWk9VUVZPQVVNVkNBQ25oRE81ZldBNlVB?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-29T11:36:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Câmera de carreta registra colisão que matou dois motociclistas na BR-376, em Apucarana (PR) - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ1huVklYLXpRbHZRdnd5QkR4Zi1DSmVPVlRoaGh5NmJJZmZnbndsaXg3NllqaDVKUEdUZHVTeDNUSmZuTnA0VTgzTER0RzhGWWxJM2FySkM5WVNONkRjNXJvbHFhTHFDcmtITlVIR3Y1cFdsalpJRjRmQjFCcVh1X1FTX1VKVGd4VDVBb1d6MXZYRUt6ejRqRlJRMUl6bURFUFE4LVBleDl6RHo5QUlHMC1ISGVkX1JpclFKTEp5ZTE4LU9vb1lPY01ZNGZxem5UNWJXYXFvUVhERjRy0gHnAUFVX3lxTE1VMFc1czk4NUxPTk9pb2VlQ0psSXdBUzA3VVJ1UDVRaXlPX1BUdmVibHAxVUttZjlOemFIZnRhTU1mZXNrM2M0Ui01UFp4NnZxRWxPRlM1QldZSVFLU3lfM0VkTE5jWXpvM3lyRG8wbzNZcjdOa0RVdWhXYWlETWNxV3p5WE9LS0lxX05FMnJEU0kwNEJqbXIxNnIyZnFPNWlYNFVvRzlicFNjZW5RYU80Zko2NWlkQkJlVEppNnRNY2I4MFFxN050dVR0RHdKaExyaWpoQkZyaVJvOXI2SDg4Y3FyWTZidw?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-29T11:33:49-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Homem morre após ser ejetado de carro em acidente na BR-116 no Paraná - OBemdito",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXNINFd1WktYNHY4UzJiTU1QZUx5S09nb1RsVWxEWFE2UU1ZbTJaSFg3MlNQN2FfYmZNbkdyUWtoSDVSVTJudlA0UERMa2pQdzVtSy1ySHpjYVliUF82VDRVNDcwTTdoZWc3SFpBQUZHbjJzZ3pyYnduWWZoLU9GcnNFNi1TQWRUd1AyOG02QjAyRG5wNU51dk1aWlFoakNIQjJlV0l6dlo1NXBV0gGyAUFVX3lxTE5QRzJIRTlDTHA0Vk1Ydi1OZ2xhM2R3bnJFRzJEYWpLNDB3QzRUUkV6aGoyYzR5TVZ5dTRTNUVxT2pUc2s3VlBOUW9zcWdIc1g4SURpQWJXLWk3T3hZMG5Xc1VHX0RjR082VVg5dVNHV2hQTDBGUkdUTC02TUlyRk9vSnpJVENuQm0zVFdmTC1IbUdPUV9TbFZ0dVB5dFBqSENsajY4UHVSVTdFdmxIMENsaEE?oc=5",
+      "fonte": "OBemdito",
+      "publicado_em": "2026-12-29T11:29:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Carreta cegonha com oito veículos tomba na Anhanguera em Americana - Band",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYllXNWdsMnQ5djZWX3JEUGljTWJfWlR6RHFFbzEzVG5EdFBoaUQyTVpuQklma0V3azlmYWhTS1JCU1BkV0lzR1FKMWd2M0pZVGtiRmZrQnNyaFBvaWJ6S0FYY21qYk9qOUQweWx2NlJmOGJTa1RiWjVmblpRYW1tUkpjUmVYOV9ieWRZUy1RbzZuaGtDYkpZck5ucUxNT2tnbEN2OQ?oc=5",
-      "fonte": "www.band.com.br",
+      "fonte": "Band",
       "publicado_em": "2026-12-29T11:21:19-03:00",
       "resumo": "",
       "severidade": "baixo",
@@ -240,17 +273,6 @@
       ]
     },
     {
-      "titulo": "Motorista morre e BR-381 fica interditada após acidente com caminhão-tanque - n3news.com.br",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeFFYSXlxcnFUTXBsbThrMkhob2RqLW9tU29MUVVZdDJlMWh5eGZaRmZkRWpDa0lPX0U4NFo3YVhKeWxFQ0ZJNktwVTNNMUlVeHRLUzdmOFh5c3h5aktUWlBzTkVtcHJpNEo3WnBUS011M3RVcTZfNHVOZ1A4QlpFdlpZNDY1OVk4cnhJMUp2VXNrUGNGX0Njamp1ajk1cWtsVmpEbGVtZzNBZmVnTXc?oc=5",
-      "fonte": "n3news.com.br",
-      "publicado_em": "2026-12-29T08:39:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Vai descer para o Litoral? BR-277 terá trânsito intenso no Ano Novo - leojunior.com.br",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRzkxZjJ0ZTB2QWh6YUtpOHNUV0ZxUGJfSm9tRl9NbXczMDRlQ0d0dWVKSzljLTd3TkhweE8tSkNPcHBXbzRiYkFGWXRCb0VqdmdqT0lLNUVDVC1TWjRaUlNSdktyNUh2WEhuZjlZQ0VHZWE0VXpBNkZCRDlOb0h5cmYtT0VpRkdrNlFkT05UWHU5M0xabTdj?oc=5",
       "fonte": "leojunior.com.br",
@@ -288,17 +310,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR0tGNDBzOEF2ZlJka09pMC05emlaUXlaLTQ1M2hKc1RxLU5TenRvY19BVjkyY0EtOFhZWEgzZXpRODRMSEk4VkRybUx5eFVySkNXNy1fOXg3WHhuVTM2YjZONWlOR0NCelRhS3VINVdJeFlPeUZvX1g3VzVTUWlsdU55X3BxZ1NDcDBteWJMeXB0TFVaMTJaYjNyY0ZIYzhDN3RlOGZuWXdsYzBHdFJpVkhRZDktNUN6VVRJ?oc=5",
       "fonte": "Estradas",
       "publicado_em": "2026-12-29T08:32:04-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-290"
-      ]
-    },
-    {
-      "titulo": "Motorista morre após Porsche aquaplanar na BR-290 - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQenM5RHpGbThJc3lERk5Tcm1XbTV0VUlIWUZ6bVVDdzZtYXV2NWduRFhad2hIa0NHVERBLXpNY013d0tTVDIyNS1ycHFYeGtiV1AtTXlZbVhJN2Zwbi1KeGJ5YUN4MnpaQW5KVm1lcnh3OU50dzdmbFhteV9VZ3I5SWlvT0pRY2J0UUZZa1RfUzNNWGVVbVNTNGtFUFFkOVdRNktDTHdKQdIBsgFBVV95cUxPcTV1MU1GVmJDWjQ4ZmhMM3VNdlhGNzVtTFZTSjhpTVpWRU12MzNfd09XaTdHWE1Mcmx4WWpDbEJyNG9oY2l6MnprV1Q0d3JqLURBR1M2bERXUnNuLUFqUEQ3N1lybWdPNDJOUTMwYVNXd2pidDhrMWFqVm4zWlNfSEo0NGt2bnVIYjFqQXNaS1JUMUFYbmxxUV9lMHRwTi1sNHk2eU5ZaEZBWElyekF2WjBR?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-29T08:30:40-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -369,6 +380,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "BR-381 é interditada após incêndio de caminhão-tanque e morte de motorista - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTY2Qm9OVkd4Z1lOQVpWTlZqaXNnZVc4eEp0bUo2Tm5ScTBlcFBkXzBZZHIxU0NmcEliQjFmVWttRVF3dEY1NkMyZXM2dkYxX0NaeHlDMUdCc08zRlNuRi04dmdhQjJkZkUzQ1hhLUpIaHgyU1ZkR0tkUHVwdWVCbzllNDZ1QlpsbTQ3QmNOUDhfRDROYU5xM21FUFNrcXdEckJRX21ISXFQZU12aVdSeHh6anJ1TVFpaFFZ?oc=5",
+      "fonte": "O Tempo",
+      "publicado_em": "2026-12-29T07:58:30-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -446,6 +468,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "BR 277 - Motorista morre em acidente em Cascavel - Portal Guaíra",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tRThBQVhBVnQzdXphazd6MVhQeWktaUE1T1hjV3ZwckpVeDlDOTVPdmxZUEF1NEZsLXRrQWpPbjNHVFdXWDJiVlpaNWF0SFpaclFnbVp4NzBxM3dUVkM1UHB4M05OWU01bVNVSlNsOFQwa2dQN3J2MEE3cw?oc=5",
+      "fonte": "Portal Guaíra",
+      "publicado_em": "2026-12-29T05:00:00-03:00",
+      "resumo": "Motorista morre em acidente em Cascavel",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -535,17 +568,6 @@
       "eixos": [
         "BR-376",
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Casal fica ferido após carro bater em mureta e capotar na BR-116 - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmVwTmJUM3ZuNkhaQTgzMkFXLWFEMVVIQkQ5VlF6T0tqY0xHd0ZDdzYzV2JlZ0ZDMVJvUW44UWRhakJHeXc5MzducVVaRW5FNkFlVGNFU1Vkekp3VlJSSDR3SE5DRDFLbS15SzRaRWdaM0s5Mmt2d1lWblI2TFlGaExydW8zMHVvN0FqVHVpajZQalByZmhuVU1tUHFKbUN3elExSm5R0gGuAUFVX3lxTE5ZZWlwTEdOMFhfdFo3UG5Wb1lZQ3psanI5YndvanEtQXVFa2JFMmNwNXhEdUFvRXNZbXhFYnAzeVJIcjY3QlAtY05YUWRDemFkbGpQSU1wZE5Gcl9JcWs5Z3dwN2dzXzM5TE5ZZWFneE1peTlRTVV3RlpmQlJsYXhXd0M2VkdOTUU3cGJqdEkwMWw0azNSS0xYVWM2QjlPeVduRklVWDRGX21GNWtMdw?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-28T18:22:49-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -734,50 +756,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Confira os horários de pico na BR-277 entre Curitiba e o Litoral do Paraná no feriado de Ano Novo - XV Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRU1UaDVfZ0hyUzFwRk9qX19YaXdNaldJUFBTMHFVZm5GZHdnalJfZ3hWSmZreTFMVjB5QWdwS1U1MlE4OFhUbnF6Ul9UbmpsdTlUdmRGWVR2bWJNRmZBeWhpSVhpS2FrRmxWek5Cb2t5T3g0Q0l4UkZPVlJyOERVZHRBcWs1Y2E3UUhMOGRBZ1hZUzVodjZ2ajhNTm5Tc05TUVBfZC02SWFySHpXeVBCclVkWWpMTWRiZC15WmkzbENPZw?oc=5",
-      "fonte": "XV Curitiba",
-      "publicado_em": "2026-12-28T11:53:39-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Batida de frente deixa um morto e dois feridos na BR-277 - Portal Costa Oeste",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc283ckpjcWRfT2pZdXN1Z0RKWW5rR1lNMmtrZGRwSFhaWjRIU212bEJSUlo1RkVTQnJyd0FJWnJVNXVoenRIQ1BsZjgxbzRLUWdodWRKTlVjZlpfbTFUdjJyRnNmcUVOM1E0V1h2NUhUcW15YWpiZXdmRzQ1WjVIenhsUzdxRWlESGxJbDhxVHRKbWlfSmlsdms4WjhLNzRZdWFBOXlhcldWSUZIX3lKSVd3aFRyUjZvUlJpSXFlVERtNE5kZ0hvUzVB0gHPAUFVX3lxTFA3Z0dtOGJWNkI0bndlUHBCRkcxdTFoOV83d0pxcEJNWFR1Sjhnd1dzX3RzZU1vcFVubC1xc2cydjJ5MjdJQzE1RXBHWjk4ZjBJYnFsX3pKSnpXZDRObmZ6WmFBWEZabGdVY01yUGlMM05TNVl3SmZLNjVKWlY4YkRta0FwU0E5STZKMEFpakFPVmRPVXJmSzlUc2p6UUc2UXpfRk9DWkNMY0xYRnpSbGFfaFMzbkE4UXQya0ZYdWw3bmF0Z1lpU0ZBa2Rza0ZDYw?oc=5",
-      "fonte": "Portal Costa Oeste",
-      "publicado_em": "2026-12-28T11:48:45-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Idoso de 78 anos que morreu em acidente na BR-277 é identificado como Teófilo Beleski - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQejh2NTJsWFRjQ3lCY3ZaWnE0TndibU1NbXl3bUtUVXhNNERVSkVEMUxoRVgwaVU2V1dZOG1OWGNKZHdvRE9Nd29RY1AzX0taZl9vUmNkQWZEQXY2UGQxNEczVUxYRkd6RkM4dU04eW5hU2wycWdxLS1Mcnh3cnJ6QnMwdDFCcE1FSkI5Sm9pc2dnODVmLXctYlpyZDhvWHFvX19TRHVkeGRxQlFyYUJ5Zl8ySlo1UU45RFJFZjRDbmVFTElqYUFZ?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-28T11:45:03-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "ATUALIZAÇÃO: PRE confirma morte e envolvimento de carreta em acidente que incendiou dois carros na PR-151 - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRjJ6WGxFVzc0cS1odFdXMnlzcktOaHRfSGNKVF9ERlVkYTRKLVZSLWdIY05mVklXZTVHVDIwR1RQVHpTRFl3Y1B0WThJTVVHNDVUY3ZYMC1VZUJVZVdtRV9mUzY2Q3p2dDg4aF8yUXFaSndGb0tQWDhNSDdTbGNteVMzRjVsME5lQi1WMXdxSTNRb0RyQ0NHMGhEc0FrRENmMHRjNVh6REtvTTNmdHdMbUNQU2g0ZXpUVi1yZmVQUVNBNFdjdWtnMTNB?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-28T11:32:48-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
       ]
     }
   ]
