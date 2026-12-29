@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-29T19:48:31.688288-03:00",
+  "atualizado_em": "2026-12-29T19:53:28.386723-03:00",
   "estatisticas": {
     "critico": 30,
-    "alto": 18,
+    "alto": 17,
     "medio": 4,
-    "baixo": 30
+    "baixo": 31
   },
   "itens": [
     {
@@ -135,6 +135,17 @@
       "publicado_em": "2026-12-29T16:22:00-03:00",
       "resumo": "",
       "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Engavetamento entre carreta e sete carros deixa três feridos e provoca filas na BR-376, no Paraná - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQXlWRm1UZDB1R1RNdWY4UFp3d3dibFE2OGNoRFRIcXItcU5LUUJ2U2hfZnBrWVdMaThjTTI4TDJ0VzY2OTdNeFlyT3V4QUp2aTJLay1NWDNxNTFtWDNMam9zMG1xcnRIRFkzRDRHZGsyQ3JFbmY2QUJabVJNbnhFQ19lYV8wZGFhZnQ1OEx5d1hONDByd0NFcVFrVjZIVTNuZnEzNXJrZnJFV2pKaWZBbE5maHRSOGplOVYyLXctUmNCV3ltWHVTMGZRZEo4OTc0OV8zX3lSUGlsZE9TdURUWWFB0gHsAUFVX3lxTFBmZm9vdzRZVjBGXzBXQzV2NENpcjlYVFowLUkybDlFelBLWVFlX0swRjJXVTNfRl8yTkxMeDhadjVrXy05Z2dYdVJ5eUtPZ0kzSXBHWTFyS2dud08xT1FHYWszSEptazVwZm9QZUxuRGtJSFhrWWRuT2lzbnlFWWZsTDd6YmJ5ZF9ITTYyUjYzdW1HZVM2RWhuMEEtemdrdGswd0lpUVA2RjE5SGN3RGtBTlYtNXg4bVI4eTFuOHdoVHFKNU9tNG45Rmo2WjMtVW5Ub3hJYXhfS0JKeUUtRDQzLWV2elRYTWRUeW94?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-29T16:17:50-03:00",
+      "resumo": "",
+      "severidade": "baixo",
       "eixos": [
         "BR-376"
       ]
@@ -896,17 +907,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "ACIDENTE ENVOLVENDO CARRO, CAMINHÃO E ÔNIBUS MOBILIZA EQUIPES NA BR-369 - Ubiratã Online Notícias",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc1FhNGtuNUJIYUNqRUI5RndaM2hTZ2dxMnowTGJUZ3ZLbkhuZXYxalJiS25zU3REMkRqQWh3WHN3dEZvX3A3ajZDQUpVUUpMWi03Um5XeXBGUGFvOEU5Q3dyMDdEelY0TklQb2gwY2JPWm1BT1RqcjEwWE4tS0RWdEFhUl9oS2JiakhHbGR3c2FMUmIxWFdmVXNkQm1yb3NwWGc?oc=5",
-      "fonte": "Ubiratã Online Notícias",
-      "publicado_em": "2026-12-28T20:03:02-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-369"
       ]
     }
   ]
