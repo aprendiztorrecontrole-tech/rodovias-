@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-29T12:42:26.212876-03:00",
+  "atualizado_em": "2026-12-29T12:49:04.485910-03:00",
   "estatisticas": {
-    "critico": 25,
+    "critico": 26,
     "alto": 21,
     "medio": 5,
-    "baixo": 21
+    "baixo": 20
   },
   "itens": [
     {
@@ -151,17 +151,6 @@
       ]
     },
     {
-      "titulo": "Engavetamento deixa seis feridos na Fernão Dias - Poços Já",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeEZrbFpkUlgtMzNMTGl6aEQ0aXJMWWpfY1V6MVN6YzB1ZEtmbkh3dk9zdVpkaDdKVFhoV1FtUGNrV3V4U0doUFhvOXJjZGcweFVqdWlwRW9wT3doZzJkRVYxRUxKeUQ4VF92NUpQSDhWbk5rbFRjc1JkOUYyRDRIczBWWnFWbVFFNnM5dnQwT3oyQkVoTkhUZjhB?oc=5",
-      "fonte": "Poços Já",
-      "publicado_em": "2026-12-29T10:51:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Ex-participante do The Voice Brasil morre após acidente na BR-290, no RS - CNN Brasil",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUU1MnR2MG43aDh4QnNsR0NwVE0tZ1pnYlhsTzFraVRkM0htS1hHa1RlQnRsblVpZmdNNmRTYU5DblVCUGlLOE8tSFBmSm9JOVI0dzN1UjZnYk9BZ0tLaDlhbjl0Rm9UY0R5dUYzeTRCWXdHT0xkdFFqSEE5bW9PNEU1VzNSdEoxUEgyRHUxT2pIUGtDclBQUWUxNEhaekFjbTlXeXRGWExfX3hsWGdEc1FBV0VFTno2bEE?oc=5",
       "fonte": "CNN Brasil",
@@ -280,6 +269,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Carros pegam fogo após batida com carreta e motorista morre na PR-151 em Jaguariaíva - Portal da Cidade - Jacarezinho / PR",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbjNDTUpXMVlPM1NNWC00bGlhSEJxQ0pRbHVjWU9XZ1lsOTRjR2l5ZlhmQlRLa3ZXRnRFdHBHODBYRFlPNDhJQmkweHF3WkpzdjVtcFYyckdrTm1CR2xzdlJUc0xtTjBmdEhRRUk3SzBUSnJQXzgzam1SM1VRMXZsS19kbTB2QUgxTjJkbjg5VXROZUlENmdpVUtiV05qNFpiOHd6b0g2dFVqZ05PUDVPRzdRZnc0N18tN2tHN1ZmRmJtRFJ6UFNZODlMRWl2anllU3JOVlBWYlRfSFJ1emhN?oc=5",
+      "fonte": "Portal da Cidade - Jacarezinho / PR",
+      "publicado_em": "2026-12-29T09:15:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -626,6 +626,17 @@
       ]
     },
     {
+      "titulo": "Casal fica ferido após carro bater em mureta e capotar na BR-116 - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmVwTmJUM3ZuNkhaQTgzMkFXLWFEMVVIQkQ5VlF6T0tqY0xHd0ZDdzYzV2JlZ0ZDMVJvUW44UWRhakJHeXc5MzducVVaRW5FNkFlVGNFU1Vkekp3VlJSSDR3SE5DRDFLbS15SzRaRWdaM0s5Mmt2d1lWblI2TFlGaExydW8zMHVvN0FqVHVpajZQalByZmhuVU1tUHFKbUN3elExSm5R0gGuAUFVX3lxTE5ZZWlwTEdOMFhfdFo3UG5Wb1lZQ3psanI5YndvanEtQXVFa2JFMmNwNXhEdUFvRXNZbXhFYnAzeVJIcjY3QlAtY05YUWRDemFkbGpQSU1wZE5Gcl9JcWs5Z3dwN2dzXzM5TE5ZZWFneE1peTlRTVV3RlpmQlJsYXhXd0M2VkdOTUU3cGJqdEkwMWw0azNSS0xYVWM2QjlPeVduRklVWDRGX21GNWtMdw?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-28T18:22:49-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Motociclista sofre fratura exposta após acidente na BR-277, em Cascavel - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc3MySjVMVjFpc045LTUxN1kxMzlGbzVIUzhTV0hHdHZrcU8zM2JJVDl0bE5tZVBtWHRQVkhqNDlPTEJQQ0NnRTNlMU5YUG00RVZ6bHE0akVyMTF6R1NXOWl0SUtpQXptZy1fZVpHUU1qZEhGRFFIdjBEUkFMSFZoMWk1S0wzenE5U0NidlhDTmNNNmdNOTE1bXo5cGcwYXEwSjVBajR0anpkV2xjNTRLM3ZlZw?oc=5",
       "fonte": "Marechal News",
@@ -645,6 +656,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carros deixa dois mortos e uma criança ferida na BR-153 em Santa Catarina - Vanguarda do Norte",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQmpHcGZGRVhaMTRxTDRiQTh5LVlhOW5fVzFMb3hjZENpaG9MWnQteF9DM3FZSXBpQTExbnltOHZkdlA5LVRkZ01INkdCRGZtaUxYT2pDRTNxR3k4VWViLUxvcnplRHNqX3BSc0NTSGNIMUNCaWtjeld5d3JDdndyZWFsbDNMeGZoSlo5VVFyMHkzTHh6ZlhCRXpyTFA4b2ZGNzhnYmNFYzlyYVFvQUc2c2NkT0xFLUdQbnZKdUpfMUMwVXhEMDlyTg?oc=5",
+      "fonte": "Vanguarda do Norte",
+      "publicado_em": "2026-12-28T17:41:17-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -689,17 +711,6 @@
       "severidade": "critico",
       "eixos": [
         "PR-151"
-      ]
-    },
-    {
-      "titulo": "Passados quase 20 dias, jovem atropelada na BR-116 passará por nova cirurgia e precisa de doações de sangue - abc+",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS3hPLTNPOXdQdXJsLU1CcEdPU0o0ZE0xbHF6TDIwR210aGRRMzI5TGQ1YkNQT1dxNE5zY2lFdUlueVV5enR2S0NPc3o4dlpwY0gtSHdyZzhjNDJjUndYRWF3SF9WaUJMMU52ZkttVjBXSkFfTUhoZXNidkI4TVBGVDE4al9NRVZ2anAzeUVaR3NpckFUNElkLUJ4SDJHaWd2M1R2S1F1clN2ZUg5aXB5dThFUDJnZkZKQTVhVlpOaktyWlpGcEhsUUJLbzM1MlB5Nk9GMw?oc=5",
-      "fonte": "abc+",
-      "publicado_em": "2026-12-28T17:08:03-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -789,17 +800,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Acidente entre carros deixa dois mortos e uma criança ferida na BR-153 em Santa Catarina - CNN Brasil",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcm16RmdJTUlPNWJURUNLODBmQmtYRTY1cDZHNU1RaG13MWxWT29mUzNMbG9vb1prNHdpcnpKV2N2cXo3ZzljM1hzSmNreU1jUm82X0RlNUZpSHU3SDA2a095bEp5dGt1U3JZR2szeWNDWXhUQkhnR180aG55M3RVR3Rlbjl6eTNiS21RVXBkUmNCQ3dXSUVWQXdycHVnTF8yMl9BaEJnbHNQNm94UmVabnJqemV2RzlDazJYeWdMb1JxbmRzYUItazNobFpZUkU?oc=5",
-      "fonte": "CNN Brasil",
-      "publicado_em": "2026-12-28T12:42:44-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     }
   ]
