@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-29T08:21:46.068714-03:00",
+  "atualizado_em": "2026-12-29T08:23:17.343874-03:00",
   "estatisticas": {
-    "critico": 32,
+    "critico": 34,
     "alto": 16,
     "medio": 4,
-    "baixo": 18
+    "baixo": 17
   },
   "itens": [
+    {
+      "titulo": "Acidente entre carro, caminhão e carreta de combustível interdita BR-381 e mata motorista em MG - G1",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYzRvSWtRNl8tWFl0WmFleXRlVVByeTJGVTVkUjFnY05EZ09DQUk5RGNKYW5ycGY4bXFQM0cyU2hpS2wyaTJwTWNwTHBkWG9wd2JKNFRYNmRhUVAyTDVVOUNfZTRvZVNUaWJPaXk2cU5Ca1RzTW5Ea0VncnhhNlN0b1VTTXctY3FScm5tYnZqN3ZWWlhsT1gtRVB4ZlBUNV8wUVdSY2tpWnNSejFmVDJrMUpXcHNVejBCcDloQ25seGNJY1NOdjd6Wm9ac29nMDV5clpIMEJQTkRzdU3SAeoBQVVfeXFMTWZ6NWNvSmFyVms2bkp0RFIzbGwxZzJyWmozTVc1R1FqTHpObEZQRmhURzRiYWlGMW5JcXU4WHF1QTd0OGl0RGhOcXhjbFRDVzJGSGZtUnlGejZ1amdIRHdEcVowM0VaMmVmbkpIM0ZSSEg2LXVMNEVYTjRQaEM3T0RtYU1ZSlZSMHFteEM4RFhRdUtVekk3ZW5jOElhU194OGxuU0NxaWhDMWE1UmJUOEs2SkVYanZkaVVBY1F2UXl0ejdRcW9lMjU0OXJFNWJDaVo4X3NmbTVqaWpoYmxtT2UzbmRDSjdsRGN3?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-29T08:09:17-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Após nove dias de bloqueio, BR-376 é parcialmente liberada em Fátima do Sul - www.capitalnews.com.br",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0syUnJOY2FrQWM3VzhLazROUHlramhiVkQxZ1ZQSkQxbEVRMTJCSE5sRzhfeXl2N2lYME1Xa2sxM3FJaTRJaEVaa2lUTW1kTEc4N01weEpNczg2V1RDVWo0Ui1kbWNOZXNwM3pKaE5mNEY5dl9CaWVvRlM5cEhxZjVUUWRfdUt1ZG94b3BteTBRYmJSSUxoQ2c0WGp1RjBTTnlEMjZhZi1pNDRsaG84UXNmcFpmeFE1QXFsemtYbjFCVmNKdTUyYmluYw?oc=5",
@@ -472,17 +483,6 @@
       ]
     },
     {
-      "titulo": "Acidente na BR-381 deixa uma pessoa morta e sete feridas em Sabará - DeFato Online",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1hFV0pGMUJ0YXlCRElEdlZQTmhQeGVmdWRlX1dFUHlDT1ZlSjItbWc2aXFvQlA3UnVPeUpra3BTN0w2ZlVXcnctN0VWcjdDb0lDYU1Mbi1sbU56a0FuVXMzVmNFYjcwb1BFaHNDbDRUUWx6N2czMkRqWFpfRmFRSFF0ZzlKVmh3eTZMUm54aWxhcEEtbkVYckNRbw?oc=5",
-      "fonte": "DeFato Online",
-      "publicado_em": "2026-12-28T11:41:53-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Homem morre após carro capotar em acidente na BR-381, em Caeté - BHAZ",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXFURjd5NFZWVjFUSTdYMHJLT0RuYl9qeUNmbGFKb3Y0T0xyWWx5N1A2R2t5V2xkWTl1Um9FZFcxY3Y5dzloMVVWd0lWTmlpMWhJUkhJWXFCYjR2X09Vb0xMWTJyQzRjREhHOGZQTnk1X1gycTU3eFpsOGNjSGNkN3VBR3c0dmJsOVdFS1hSU3pDc2FZdVBYbzdwX0tnUWE1RjNPY05FYw?oc=5",
       "fonte": "BHAZ",
@@ -670,6 +670,17 @@
       ]
     },
     {
+      "titulo": "Homem morre em colisão frontal entre Montana e Tiggo na BR-277 - Preto no Branco",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcnRzSnk1QnlNMUhfcTRQX1NOQUozYTBFeUFrd3I0MnlxOGJFUDJoX1lkUVlpS3lwbXJyR1UyZmVsUDBMeVdxeDM1UUNubHBaN3UyRHBWWl9tdk0zQUlKaFZHNW1jRUNNS3MwY1F4Rk5KVmg5YjlnTUdDTDVnaTBaYkVITHlJQWZnVTdNbndjM3RaT2xFUlFPTnN4ZU1HY25GVEROUHVTR2k?oc=5",
+      "fonte": "Preto no Branco",
+      "publicado_em": "2026-12-28T09:54:07-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Criança de 12 anos é resgatada com vida de batida que deixou carro irreconhecível e matou duas pessoas na BR-153, em SC - SCC10",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeDJ1U282MlNrVlJfbVg3QXFzaDBzeGNYNzNBanBYV2UwbS12ejllbzRtN3VQRTg2d3FMdDdxN1EyRVNOVGdGNG1KRXRjcmFIbllxaU5XXzZFcWRVRFdpQmtNT3BsalQwSFdxQzRwUk50WTQ5QTlYTVJSc1hGS1BYMEtMeE12TGVhd2lMbDdNbVNSenhSaXZ3VjNIS19PSjc0YlRGaDNUYjBuZjFFcld2TEFncjg1OHRfZG1wam9rYjVWSElxX3lWVnQ1UlQxWjhjRFdJeWlYaldTZVU5NFBIcDd6Y3JhcjdFR2NISktGdXlWZw?oc=5",
       "fonte": "SCC10",
@@ -700,17 +711,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Motociclista sofre queda na BR-277, em Cascavel - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd2xvZGkyLWY2MlB1LXQwejZ1aUJOUTh3ODFuVTg1VTFEWWdCYU9HZjcxYzlKOEhhd2xPX1d0eDlLZWVMeUYxY05xTDhiZmMxQWdRbDB0X1kwM1g2RGVwUW94UmNNMHRlMDJIUVMwUnI3ck0tMWtGWDVOd2FsYUJjcTJSb09EN0Q3ZlZ6NkhTY19LcGc?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-28T09:21:47-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -777,6 +777,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Uma pessoa morre e outras três ficam feridas em grave acidente na PR-151 - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQk5pdDFLY2dMeENtVzNJZUtvUUJ5a2hLc1JOVVZGaV9hUUJMbzA1QTdXYkJoT2FyRWxLbWR4ZGtDQzhmZWpzNmF4RnVPNVp3QjBWUm03b2ZDVUN4alQ2eFoxdnlEd2plTFZFLS1BR0Nlc3liX0tZOEhLNFdHcWV1UDM3clFjVkJWQmVCQ1U5RnlDVHFkdjBzSnhGQ1lMZ0U?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-28T08:25:59-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     }
   ]
