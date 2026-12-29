@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-29T16:49:28.360405-03:00",
+  "atualizado_em": "2026-12-29T16:59:32.445200-03:00",
   "estatisticas": {
-    "critico": 30,
-    "alto": 19,
-    "medio": 6,
-    "baixo": 27
+    "critico": 29,
+    "alto": 18,
+    "medio": 7,
+    "baixo": 26
   },
   "itens": [
     {
@@ -316,17 +316,6 @@
       ]
     },
     {
-      "titulo": "Veja os principais destaques do Jornal Anhanguera 1ª edição - G1",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRHAtd0RJbk5wZnRfdTFLY29kbGNnM3ItMHktektfLWoteW5uNW92ckFoN0FqUy1FOU1EQndlRlRvdFpFT3FRREJ5WU1nLVJENEx0cC14d1I0T1BSYUVVb3lHeVBZbkdjYzk0T1FoT2g5eGhMSzBDRWsxSUN4NVVTNk9CUmtUWlhrclk0WnhxVThKbkJOODh2c08yd2p3bHNlQ1hHQjJvLUJXT3F5YWF1ZHQxaS1oMjJDVjJiVTFVSlJNNWZlcEVRMtIB1wFBVV95cUxOcUxra2otY1liYWY4RXpjM0owWWROUUpNUXhLQjIzaTd3cTlDOE9WWDBJOERNUXBTWGRaZWtESWJRaElqYlFrcUk5SFNCNXhzZzltSGhkYldMSHdZeGxxYlBwVnlxMFZJZG42SmkwSGdQZlJtdUVYQ2pyOWpMeWJtNEtUUXpBc2FSajVpNjZPbDRveEM1RU5DaEVmWXd2dHFQREk4VGlLYWNQSmNFZ2d4TWdpQ0lRYlBwNGdETTdrRVVaNXZoVXo4anBlR3dibVVQY1JwTF9SOA?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-29T12:47:12-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
       "titulo": "Pedestre morre após carreta atravessar pistas da Rodovia Presidente Dutra, no Rio - Diário de Petrópolis",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY2hncHVNcy1LX3huUXdtTW5XcTFpVjR3VzlpNVc0ZGViZWlXdTJldVpzQUxwTmVoSkxQZ0JiQVhKUnNwc2NJMDNaY2dEU0lURVNza29wYUFzeWN5MUFGS3JvLWNGTUZzUVU0RHNsRVdiMUhDb0hUb25SY3VwcGtacUtmdXd1MjBSYjBDbDZBYVE1T0lrbXlEemNOOTBjclN4Uko1WW1hY1NnSFpwZUhqb1JHbmdWQU1LT3Q0SUFDaWwwZF9BRFhv?oc=5",
       "fonte": "Diário de Petrópolis",
@@ -613,14 +602,15 @@
       ]
     },
     {
-      "titulo": "Acidente interdita BR-381/MG por horas após acidente com caminhão-tanque, em Belo Oriente - Estradas",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnd0RVk4OXZCd1BPeC1xYldNbHRhNmtlX2J0VUhoZ1VQdWFfTDBaTXBBeGlUOHBVSnN0TzBhNUx3UE41V0taaVVhWHRrczN4T2pCNmVxaUZmNTg4ZGFSZWVEclVoOTNNYllvRFhsLVhKU2N2T2dHR3VENlNIampkMDF2RWc5S2RBbEF1VmhROGtsSjE2WURXMjRoYldCQm8wdS0wUGN3eGtIZ1h5RWtUa2tWZw?oc=5",
-      "fonte": "Estradas",
-      "publicado_em": "2026-12-29T08:45:15-03:00",
+      "titulo": "DNIT ratifica emergência para obras na BR-463 e na BR-376 em MS - A Crítica de Campo Grande",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcVhLMU5UMGZqVXpKMTI5RHBGUHE2Wk5BMEhoczhmX0o4OXJWVkdvSWpmNDN1UXpvbVRBZU5uZnhRVmtRMTVTaGlqN1dUQlgwREJEZE1LVUhLZlpLanh6ZHFUSmF4UlhRdWFqb1I3UXpyeGNtdjNBaDdUSFcwR1JpWkVaSm0?oc=5",
+      "fonte": "A Crítica de Campo Grande",
+      "publicado_em": "2026-12-29T08:43:13-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "medio",
       "eixos": [
-        "BR-381"
+        "BR-463",
+        "BR-376"
       ]
     },
     {
@@ -643,6 +633,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "VÍDEO: Caminhão-tanque pega fogo e interdita BR-381 em Belo Oriente, em MG - BHAZ",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWGpUbUFVZWxiaHF2XzktRTkxdXdyMUJCY2dncWh6amZoNkJVS1RrdWhSQkhrdk15R2lKTWd6UWtBTVhFYTdhMXR2NWlUanN6Q09BTG0tU0E0X190b3d6RjR1WTBIRElfVFF4WlBENnZ1UlZqTkpXR2poWmtGMUlHSFl2S3BvSWdGZlI3VEFaY1RFbkFmUWZPT3V1YTRWTlprU0p4OTRRUHhLdF9ma2NLcllGMFJ1T3BsLVh0V3FnOV9fWmlXRWVrQW1GakE3UQ?oc=5",
+      "fonte": "BHAZ",
+      "publicado_em": "2026-12-29T08:35:06-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -882,28 +883,6 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQmpHcGZGRVhaMTRxTDRiQTh5LVlhOW5fVzFMb3hjZENpaG9MWnQteF9DM3FZSXBpQTExbnltOHZkdlA5LVRkZ01INkdCRGZtaUxYT2pDRTNxR3k4VWViLUxvcnplRHNqX3BSc0NTSGNIMUNCaWtjeld5d3JDdndyZWFsbDNMeGZoSlo5VVFyMHkzTHh6ZlhCRXpyTFA4b2ZGNzhnYmNFYzlyYVFvQUc2c2NkT0xFLUdQbnZKdUpfMUMwVXhEMDlyTg?oc=5",
       "fonte": "Vanguarda do Norte",
       "publicado_em": "2026-12-28T17:41:17-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "BR-376: Motiva prevê reparos na região de Ponta Grossa - Jornal Ponta Grossa",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaGdDN3RHTF9HengxZEc5cC1uVTNqVThpLTIyM2pRSmdMNU5hSm5zenhDNHVTbHRrdUFWTWFCQ3FHRWtPOWZOUktRcERCLWRQU2gwcUVxa0cwdEtrSldkck0xWHdnSk41V2F3UTBFOGtjblAxUFNpOUdCX1lhdTVEbzdUQXlFdmxnY3RqMzF1MC1jU3hDMHFqUjQwTUZfYVkxWVlCNDNlTlQ?oc=5",
-      "fonte": "Jornal Ponta Grossa",
-      "publicado_em": "2026-12-28T17:34:12-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal na BR-153 deixa dois mortos e criança ferida em SC - ND Mais",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN09zSXdCYWtISUpkWFBCNWE4djNRVWVqdEpoTFZHNEgtRC1NQ3d0SjJ4dnpyMjFrdDYya3YxQWFBUVpCSGhYMkowTjB5bW1FR2RzZmFyNXdaZ1ZJZm8zZlEyUmNma1RsQTVrZXZ6NnFkT3huS28yWDZpc1lDcWZuOVE3eXFWSlhpc1FCVlJ3cTJVQmJVTTk1WUdTOA?oc=5",
-      "fonte": "ND Mais",
-      "publicado_em": "2026-12-28T17:14:38-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
