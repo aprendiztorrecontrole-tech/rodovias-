@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-29T17:47:09.764580-03:00",
+  "atualizado_em": "2026-12-29T17:59:52.143723-03:00",
   "estatisticas": {
-    "critico": 30,
-    "alto": 20,
+    "critico": 31,
+    "alto": 19,
     "medio": 6,
-    "baixo": 24
+    "baixo": 26
   },
   "itens": [
+    {
+      "titulo": "Carreta carregada com carros tomba e interdita Fernão Dias, na Grande BH - Por Dentro de Minas",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZi1YWjFHbXBBTXM4QmtWZGRYX1ItMi1aTzBucWtOei1vb01pWlk3LVJUdHk0M2xJWmpNM090V1VyQWxJSXpFWFc5R3pZMUpzejhIY080bWFSTEpheUx1R3BZczh6MmUzdXdCOFN5cVIzSE1GV3dBNzU3ZFJ4cU1FcEJ1Um5YbnJTS09oUFpYTm5lM1QzSlRfVkpOTHJnd0RFaWtWQkw3Tm5WSlBtYlZSZDNScVM0LXZMbnhkRF9ZbnlWSjU2QU1r?oc=5",
+      "fonte": "Por Dentro de Minas",
+      "publicado_em": "2026-12-29T17:57:38-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
     {
       "titulo": "Motorista morre após caminhão-tanque pegar fogo na BR-381 - Carta de Notícias",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRXNWc2Y0NVJWTHgzdHZncHE4ckREbUpJdWh2S1J4Z3hKeG9zaEJTQ2pFSlM1NlBvQ2Q1S3p4WTNOZFRjMGpOQ0tXTGUxanFYYXhzZFF4ZXlvdzZaaExlVV94YWNFVl9FT3hlT0pOd0RKMmtvdExZVDNpbGdVNzkyWXRhRjFNZVBERmVTY01qSl83REtCdVFWTmZ0bWNBRE1XV0NSM25vUjJXam0ySllOakRpemNsVTdraVk2TEdTTHBGV1Zvem5IYnloajVQZFlDMjZiOQ?oc=5",
@@ -184,6 +195,17 @@
       ]
     },
     {
+      "titulo": "Acidente com morte na BR-277 provoca mais de 15 km de lentidão no sentido Paranaguá - CBN Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFV3Y2RUZGFxWksyZTNVbXBaOFdqMlY3ZWI2S0lHR254a29VMkRzN0MtckJzWUZWakEzY04tTTFwRVlIWXE4VlRmZFhQX0pJMG5Sb1BydlpfdER0cDR4ZG9ZQjlXRVZkNHNjd1JFOXFXYnlZazRHZ0lfLU1ZM0Y1UFZHbEVlZ0d0RDByUDFWdlQyVnhKaWpMSA?oc=5",
+      "fonte": "CBN Curitiba",
+      "publicado_em": "2026-12-29T14:43:29-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Motociclista morre após colisão e atropelamento na BR-277, em Paranaguá - Band",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTDA2ZVZ4NUZrb0gwLTgxbXZSalZxMzJGWl83bnp0YTM1WXd2S3FCakJmTWlPX3lrbDhVRUZBYUpSQ3NNZVBTZDdIYkZoQ0FMMHhYcnlaQ0RvU2FRb0xERmNvd0J0Z3dvSHlYc3lPOTlaM0lxMy1jUUZMbzMwRDVyV19FOEZ1UDNGbzViQzFVUWVLOU9wMFk0MTM2YXdueWRKbW5LZllTbUdfZw?oc=5",
       "fonte": "Band",
@@ -245,17 +267,6 @@
       "publicado_em": "2026-12-29T13:50:53-03:00",
       "resumo": "",
       "severidade": "medio",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Engavetamento causa interdição na BR-376 sentido litoral - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFV3Y2RUZGFxWksyZTNVbXBaOFdqMlY3ZWI2S0lHR254a29VMkRzN0MtckJzWUZWakEzY04tTTFwRVlIWXE4VlRmZFhQX0pJMG5Sb1BydlpfdER0cDR4ZG9ZQjlXRVZkNHNjd1JFOXFXYnlZazRHZ0lfLU1ZM0Y1UFZHbEVlZ0d0RDByUDFWdlQyVnhKaWpMSA?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-12-29T13:50:07-03:00",
-      "resumo": "",
-      "severidade": "alto",
       "eixos": [
         "BR-376"
       ]
@@ -393,6 +404,17 @@
       ]
     },
     {
+      "titulo": "Carreta carregada com materiais recicláveis tomba e pega fogo na BR-153, em Mallet - Rádio Najuá",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2FlR0hkdV9NNW5RYUhXX2tSbExWdHVmaER5eVB4cnEzUm1QcTZ1bHlrZE5jY0I0dzNIcFRQUjNUTHhkbENaV3hEdnBJUTBvalVpdzZueVNxaEU0RE40XzRkaXJMak9MR1Z6WU5CdGpuUEVGRS1CSkZJNEVEeVlCMTFhV0JuRW5yUFJ2X2J6d3RPaS03RGNwNFJqejlaNkM4UU5uVVFPeGh0aVJTTnVzUA?oc=5",
+      "fonte": "Rádio Najuá",
+      "publicado_em": "2026-12-29T11:59:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "BR-277 registra 13 quilômetros de lentidão na descida para o Litoral do Paraná - XV Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdHp6bW1PTEczblZsM0szLURvSURwQWtNVVV5bVN2RXNSQXQteUpRQ3hldlNfZC0tU3ZXbWJwS0xQR3lyNHpzVi1Hd1hUV21sY2V0OGpUZXJ2SnJLY2Y5OXFZVkQzYm5vQWdEWDVwRk1PUmZNMnhGeFhCbzBMYWk5VVl5ZTFYQ1dCNGNYX3NaN1JCVVJJWm10WUpEVzUxemlWWUUwWHo0ZVc?oc=5",
       "fonte": "XV Curitiba",
@@ -489,17 +511,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Ex-participante do The Voice Brasil morre após acidente na BR-290, no RS - CNN Brasil",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUU1MnR2MG43aDh4QnNsR0NwVE0tZ1pnYlhsTzFraVRkM0htS1hHa1RlQnRsblVpZmdNNmRTYU5DblVCUGlLOE8tSFBmSm9JOVI0dzN1UjZnYk9BZ0tLaDlhbjl0Rm9UY0R5dUYzeTRCWXdHT0xkdFFqSEE5bW9PNEU1VzNSdEoxUEgyRHUxT2pIUGtDclBQUWUxNEhaekFjbTlXeXRGWExfX3hsWGdEc1FBV0VFTno2bEE?oc=5",
-      "fonte": "CNN Brasil",
-      "publicado_em": "2026-12-29T10:18:32-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-290"
       ]
     },
     {
@@ -632,6 +643,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Homem morre em acidente com carreta na Dutra, na Zona Norte do Rio; trânsito na rodovia fica travado - Nova Iguassu Online",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGJlb0xqVm1lWVFPOG00WjdaVXRXVXhPdTU2M3k5VXVIOWdQN3AwVVBQcDZaUWR4RTJlazhtd0FFX2dsWDh4STc4a21ranpzY0xsRW1aTjVfOXRMOE9sWUp2ZkNwNjlzUDFWNDhRbTlLNTBvck43QlFuNFhpaFR1cWRVM0d6blBZZThJcklSdXRuc0JrYXQzSW5RUnNqaklMQUVkWFFlS1pBcThDN1NWYTNtRnRwMUtTa0FrUDBLTTNMM01YeDRNeFdZOUPSAdIBQVVfeXFMTk4tQXlwNGp1UlRIWEEybkQtVkZPejlkVmNTeFdlZ2J4clY2bUx6VjFLRG05amVOdjNyNDJmdWY5V3BleTFrY2I2WXc4djZaWU9hZXRyMHpXM2hITDhYcVlvMTVSRU1TUGFhYUNIT002VmtyZU1CUzZ6N0ZqdmVCeGdDQ3VNUENmYmxtTmxkREptRDhrdWZveVptRzVQRHotY1MzTmpzYkVUaFRqeDMzc1pabkhxenF1RTBUOFk4elZvWFUtUUJZcEFsNU1rUTN4OEF3?oc=5",
+      "fonte": "Nova Iguassu Online",
+      "publicado_em": "2026-12-29T08:47:48-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
