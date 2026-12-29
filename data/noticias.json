@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-28T23:30:38.180599-03:00",
+  "atualizado_em": "2026-12-28T23:41:06.385601-03:00",
   "estatisticas": {
-    "critico": 35,
+    "critico": 36,
     "alto": 16,
     "medio": 4,
-    "baixo": 16
+    "baixo": 17
   },
   "itens": [
     {
@@ -160,6 +160,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "BR-376: Motiva prevê reparos na região de Ponta Grossa - Jornal Ponta Grossa",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaGdDN3RHTF9HengxZEc5cC1uVTNqVThpLTIyM2pRSmdMNU5hSm5zenhDNHVTbHRrdUFWTWFCQ3FHRWtPOWZOUktRcERCLWRQU2gwcUVxa0cwdEtrSldkck0xWHdnSk41V2F3UTBFOGtjblAxUFNpOUdCX1lhdTVEbzdUQXlFdmxnY3RqMzF1MC1jU3hDMHFqUjQwTUZfYVkxWVlCNDNlTlQ?oc=5",
+      "fonte": "Jornal Ponta Grossa",
+      "publicado_em": "2026-12-28T17:34:12-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -678,6 +689,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Boletim da PRE confirma morte e aponta carreta no acidente com incêndio na PR-151, em Jaguariaíva - P1 News",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNmVqdmlHQ3pfZmh5Nnl1UmhjcHo4U0xXV1NoWXlXRVl2VDZRbnVJYi1qbU0zME51bmpFX3JPTkNzQ1gzYWxSTXdpY1JiWWNVdzJNVVhkREhMcnVsb19EcHhTbnV1WndpZ2JxWXNvNHNNNWRvZ3hJb0s1ci13ZjY5ajdtUWxucDNDdElnbG04ZHVuc1VPSTZYenVWUmpOMEVzT0NQZVhWMXBqTmFqYllERXNKR1ZnZ2xWNkdIZDRMVkZ2M0NRcDVr?oc=5",
+      "fonte": "P1 News",
+      "publicado_em": "2026-12-28T08:25:32-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
