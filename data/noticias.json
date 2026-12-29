@@ -1,12 +1,67 @@
 {
-  "atualizado_em": "2026-12-29T11:59:01.370098-03:00",
+  "atualizado_em": "2026-12-29T12:24:00.791122-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 22,
-    "medio": 4,
-    "baixo": 20
+    "critico": 25,
+    "alto": 20,
+    "medio": 5,
+    "baixo": 19
   },
   "itens": [
+    {
+      "titulo": "Pedestre morre após carreta atravessar pistas da Rodovia Presidente Dutra, no Rio - Diário de Petrópolis",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY2hncHVNcy1LX3huUXdtTW5XcTFpVjR3VzlpNVc0ZGViZWlXdTJldVpzQUxwTmVoSkxQZ0JiQVhKUnNwc2NJMDNaY2dEU0lURVNza29wYUFzeWN5MUFGS3JvLWNGTUZzUVU0RHNsRVdiMUhDb0hUb25SY3VwcGtacUtmdXd1MjBSYjBDbDZBYVE1T0lrbXlEemNOOTBjclN4Uko1WW1hY1NnSFpwZUhqb1JHbmdWQU1LT3Q0SUFDaWwwZF9BRFhv?oc=5",
+      "fonte": "Diário de Petrópolis",
+      "publicado_em": "2026-12-29T12:12:12-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre após ser atingido por caminhão na BR-277 - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcEhKUFdCYWg5VVMxeDFRUXluQV9zYVBCN0Fub01qeG03dmdvYS1UT3g0SUpSYkZaUzZUVU5FanZhMkNJYThhYlVrV2tOb1UzdUxkazJiNDBTTUhsM2ZlUUVXZkktNzFhSWhWZ3JLenliT01hZWg3eGVuNFJCemFfRmtIQVZfYkpRZ3VmU0xwU3piMVd1OVZ2WXZmUdIBowFBVV95cUxPWk5VbWNMS2F4VUVwM08yVDZEYkhxM0hCd09QRy1BYlJZVlQ3NmxGakhrMUtCVEVFenRiTkNlQ0lyN2tLb2plLS1STmxEUHlpbWNIMUZFNXplYWZOODZiT01qWjJacnpIV3FsQ2t2VWlqSE1WTGVWNVhkNERHMlNUZWg3S0tJVWVXTUxJMURLRjZtX0NVSk03a3UwcHRoVExzOWZn?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-29T12:00:40-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motociclista morre após acidente com carro e caminhão no sentido praias da BR-277, em Morretes - Portal Nosso Dia",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS0RqZ3FDYzU5U1gxbWtYVDFHN0JoM1Y4d1VGU00xN0lxTjEwOWpiMzdwNFByLWx2eHM2Nml4VzBZajdkMmNoQ1hpcE1FRUxrZ1Z1YmE2US1PRlMwcHRoT2I3enBQeGdxcFZ4MDlFUUNmLXB6Q2RKWnctTkMwblhRWU1LTGF6bjBRYVlMdmItUjd6WHVNVWd6eDFtcjFjTTdzVDBrc0NLc2xRTm1ObDZzcFA1TGJwT1FYQ1E?oc=5",
+      "fonte": "Portal Nosso Dia",
+      "publicado_em": "2026-12-29T12:00:15-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "BR-153 ganha 60 quilômetros de pistas duplicadas em Goiás e no Tocantins - Jornal Opção",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY2R1U2tHSGpoVkZoUFd4UFF3WnYzOHZsUkVVdkliUU15aDFaQkVfWWh0REs1VTZBamtDc1BOa1hMdFk1Q0FqbHZJS1RUbll3MG42Ukh2STVlenRoWVA3M2FCR2hvUXFsNEVhSllhWEt4WXFHQ0UxeHBzQ0VvYXZZMjBOYjFFcFlDeDFXZk5ZcTB5NEoxc1NNcTZEb0ZZMDJMeVJNRXJYMVFiS3VvZHB2UVVUeGtKNzdzZG9wTnd1UUtMOVFXMnFJ?oc=5",
+      "fonte": "Jornal Opção",
+      "publicado_em": "2026-12-29T11:59:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "BR-277 registra 13 quilômetros de lentidão na descida para o Litoral do Paraná - XV Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdHp6bW1PTEczblZsM0szLURvSURwQWtNVVV5bVN2RXNSQXQteUpRQ3hldlNfZC0tU3ZXbWJwS0xQR3lyNHpzVi1Hd1hUV21sY2V0OGpUZXJ2SnJLY2Y5OXFZVkQzYm5vQWdEWDVwRk1PUmZNMnhGeFhCbzBMYWk5VVl5ZTFYQ1dCNGNYX3NaN1JCVVJJWm10WUpEVzUxemlWWUUwWHo0ZVc?oc=5",
+      "fonte": "XV Curitiba",
+      "publicado_em": "2026-12-29T11:54:50-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
+      ]
+    },
     {
       "titulo": "BR-376 volta a ligar Fátima do Sul a Dourados após nove dias de bloqueio - Folha MS",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaW5ZTTREVVVtTmk3M3B6QWNZLTYtWkFsR0hEekExU3NxNklXOFJyVG5WMV9kSEF3VlE1M1kzRXg2ZGxwejBiZC1IYzM2M25zYUFfSEJFUzNjUGhqTFVMUHJ4ZTVHbVI5aUY3R3NUVUU1ZUwwZlJOc25VdmRoeVloYkN4WmpGeWRtbTZ6UWxIaw?oc=5",
@@ -41,17 +96,6 @@
       ]
     },
     {
-      "titulo": "Câmera de carreta registra colisão que matou dois motociclistas na BR-376, em Apucarana (PR) - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ1huVklYLXpRbHZRdnd5QkR4Zi1DSmVPVlRoaGh5NmJJZmZnbndsaXg3NllqaDVKUEdUZHVTeDNUSmZuTnA0VTgzTER0RzhGWWxJM2FySkM5WVNONkRjNXJvbHFhTHFDcmtITlVIR3Y1cFdsalpJRjRmQjFCcVh1X1FTX1VKVGd4VDVBb1d6MXZYRUt6ejRqRlJRMUl6bURFUFE4LVBleDl6RHo5QUlHMC1ISGVkX1JpclFKTEp5ZTE4LU9vb1lPY01ZNGZxem5UNWJXYXFvUVhERjRy0gHnAUFVX3lxTE1VMFc1czk4NUxPTk9pb2VlQ0psSXdBUzA3VVJ1UDVRaXlPX1BUdmVibHAxVUttZjlOemFIZnRhTU1mZXNrM2M0Ui01UFp4NnZxRWxPRlM1QldZSVFLU3lfM0VkTE5jWXpvM3lyRG8wbzNZcjdOa0RVdWhXYWlETWNxV3p5WE9LS0lxX05FMnJEU0kwNEJqbXIxNnIyZnFPNWlYNFVvRzlicFNjZW5RYU80Zko2NWlkQkJlVEppNnRNY2I4MFFxN050dVR0RHdKaExyaWpoQkZyaVJvOXI2SDg4Y3FyWTZidw?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-29T11:33:49-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Homem morre após ser ejetado de carro em acidente na BR-116 no Paraná - OBemdito",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXNINFd1WktYNHY4UzJiTU1QZUx5S09nb1RsVWxEWFE2UU1ZbTJaSFg3MlNQN2FfYmZNbkdyUWtoSDVSVTJudlA0UERMa2pQdzVtSy1ySHpjYVliUF82VDRVNDcwTTdoZWc3SFpBQUZHbjJzZ3pyYnduWWZoLU9GcnNFNi1TQWRUd1AyOG02QjAyRG5wNU51dk1aWlFoakNIQjJlV0l6dlo1NXBV0gGyAUFVX3lxTE5QRzJIRTlDTHA0Vk1Ydi1OZ2xhM2R3bnJFRzJEYWpLNDB3QzRUUkV6aGoyYzR5TVZ5dTRTNUVxT2pUc2s3VlBOUW9zcWdIc1g4SURpQWJXLWk3T3hZMG5Xc1VHX0RjR082VVg5dVNHV2hQTDBGUkdUTC02TUlyRk9vSnpJVENuQm0zVFdmTC1IbUdPUV9TbFZ0dVB5dFBqSENsajY4UHVSVTdFdmxIMENsaEE?oc=5",
       "fonte": "OBemdito",
@@ -82,17 +126,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "PRF flagra carros a mais de 170 km/h na Dutra, em Jacareí - G1",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON3hxU0tkdHRsY2F6SjFwQUY3ZzdDOWRKazZTZzN3VUZwVGs2TnJnSXRHQjRIRVJQdjluZTNtX3R3MEdvTEFYcDZqQ1FaT3JIdzFCM0NwLWRuTkNIODNRc3hSeElOOWFreXRLQWszV1NaVzVDLUFuSHRsZEliZTNQUXdlVnU2X0taUWtjM3R3c3lHUUlLVjg2Y084Ry1QZXYzaHhxV2wyRGduS2lsZXVxMEFDWHhSYWtKVDdLVFkzUl9VU3p6MmfSAdQBQVVfeXFMTjJQb0l0SVlvOHRzUG0zMVY0Z3FySE9PYmwzTXJHR2QzQUFKZmhVOEZaRG81SGhrdXpYVHRyTkRzMkdNU2ItTzNJRmRSQnhKbjZwQXI3bzFUaHBCMDljaDdhUnQ1THRsaVdPZi1ldnFnamNZRFBNdE9qRjBYRFN4SHl4VG5LdG1WMXdOTVR2TDh5ZVVKeGEwNU0yZWhibXBFZ08zbUkwZjI2MUd5SW5DMFl5MjF1NllZVndwV19wYlZ1cHphWkk4SVFVMlhqZ2szTkVLM24?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-29T10:19:23-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -328,17 +361,6 @@
       ]
     },
     {
-      "titulo": "Ex-The Voice morre após sobreviver a acidente, descer de van e ser atropelado na Freeway (BR-290) - Estradas",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR0tGNDBzOEF2ZlJka09pMC05emlaUXlaLTQ1M2hKc1RxLU5TenRvY19BVjkyY0EtOFhZWEgzZXpRODRMSEk4VkRybUx5eFVySkNXNy1fOXg3WHhuVTM2YjZONWlOR0NCelRhS3VINVdJeFlPeUZvX1g3VzVTUWlsdU55X3BxZ1NDcDBteWJMeXB0TFVaMTJaYjNyY0ZIYzhDN3RlOGZuWXdsYzBHdFJpVkhRZDktNUN6VVRJ?oc=5",
-      "fonte": "Estradas",
-      "publicado_em": "2026-12-29T08:32:04-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-290"
-      ]
-    },
-    {
       "titulo": "Motociclista de 21 anos fica ferido após queda de moto na PR-151, em Carambeí - P1 News",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPckpKTUtwa251R3YzcE9ZdjVndEppS214Q0pWMUxfOHo5RDJIUkNjRjZwLTFZMldOSy0wSzBFdTQ5ZE1iLTRoWk1sbzFpMmI4cmtNLV9uekFEdGcxM0V0NDZoWFBIc2Z2emlTaXJzYTN5YWIwV0xneldzTS1ZeTJPOTZvWUM1dnFkczY4aFpYdGs1Q2laZGhNTlBMZmM0S3dEeUFYSC13OEI2a2lp?oc=5",
       "fonte": "P1 News",
@@ -493,14 +515,14 @@
       ]
     },
     {
-      "titulo": "BR 277 - Motorista morre em acidente em Cascavel - Portal Guaíra",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tRThBQVhBVnQzdXphazd6MVhQeWktaUE1T1hjV3ZwckpVeDlDOTVPdmxZUEF1NEZsLXRrQWpPbjNHVFdXWDJiVlpaNWF0SFpaclFnbVp4NzBxM3dUVkM1UHB4M05OWU01bVNVSlNsOFQwa2dQN3J2MEE3cw?oc=5",
-      "fonte": "Portal Guaíra",
-      "publicado_em": "2026-12-29T05:00:00-03:00",
-      "resumo": "Motorista morre em acidente em Cascavel",
+      "titulo": "Incêndio atinge ônibus com 39 passageiros em SC, mas ação rápida do motorista livra vítimas e bloqueio da BR-101 - ND Mais",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT2RFSXRuNmZqTzJIYW9DbHVadm15TkRRSnpiVlVjRUJFNVpMTU5CeVZBWmJ3dF9Jb0VUZ1RiYkdNV1NYXy1ueWhLZHFkc0ZpSlBlNDlOczFfblR5clN5OWRvLURRNTJWWDVuUVNvSWdUNnp1OXNJQnYyZUE2MzVlUVdVeXUxbGdnNWhoZE9xZlJ2S19GbDlxTEVaWmZ6UXlKanpDNnNzYmhaQ3FGY2JJdHpOZlM0aXJETU5acWg5N0lHUUg1UUItbFNueEdSV0ZLUk5rWF9vUHRMV3c?oc=5",
+      "fonte": "ND Mais",
+      "publicado_em": "2026-12-29T00:08:03-03:00",
+      "resumo": "",
       "severidade": "critico",
       "eixos": [
-        "BR-277"
+        "BR-101"
       ]
     },
     {
@@ -590,17 +612,6 @@
       "eixos": [
         "BR-376",
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Motociclista sofre fratura exposta após acidente na BR-277, em Cascavel - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc3MySjVMVjFpc045LTUxN1kxMzlGbzVIUzhTV0hHdHZrcU8zM2JJVDl0bE5tZVBtWHRQVkhqNDlPTEJQQ0NnRTNlMU5YUG00RVZ6bHE0akVyMTF6R1NXOWl0SUtpQXptZy1fZVpHUU1qZEhGRFFIdjBEUkFMSFZoMWk1S0wzenE5U0NidlhDTmNNNmdNOTE1bXo5cGcwYXEwSjVBajR0anpkV2xjNTRLM3ZlZw?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-28T17:44:05-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
@@ -756,17 +767,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Engavetamento na Fernão Dias em Campanha deixa 6 feridos - Varginha Online",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWTlvWkJNTFdmQnJhT3cxeFNnZjF4eUZOQS1WX0txU3YyN2s3dy14M2loZXd4VVlGZlZKNk1uUGZZTWExeFlGUjZrNGY3NkJWbUZ2WFRrQWRvNzZwYzRJMGNmWXFCbDZHTFhmODZOM1NBbUNiY3RqZ2FCVjQ2NmpJSm5vc3JtUF9Bc09VNzYyZ29xYXpZX20yZWF4NUlqdw?oc=5",
-      "fonte": "Varginha Online",
-      "publicado_em": "2026-12-28T12:20:16-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
