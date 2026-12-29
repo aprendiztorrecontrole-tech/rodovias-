@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-29T08:24:10.433528-03:00",
+  "atualizado_em": "2026-12-29T08:28:13.193772-03:00",
   "estatisticas": {
-    "critico": 34,
-    "alto": 16,
+    "critico": 31,
+    "alto": 15,
     "medio": 4,
-    "baixo": 17
+    "baixo": 18
   },
   "itens": [
     {
@@ -339,6 +339,17 @@
       ]
     },
     {
+      "titulo": "Identificados pai e filho de 4 anos que morreram em acidente na BR-153 - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdmNUS0tnN1VkTXZMbUJ3azkyNmgzSjNWWXFzWm5sY3R6Y3YyTTJSZjVBdUpPdGRqd1NDVm5oazhxb0R1bUlNbTJ6QkEyWkxSczlCYndXSXF3NjdUYklPYmIxTWtvVVFwRm42YXlDRjZSZkVYcUZIQmdYMW00d1FhR0VibzIxQ3Uway1SVU5SY0tWbXlPQzdZTkFHX1g5R0ktRzNCaXotRkYxTF9MQTQ3aUxIZw?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-28T15:50:57-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Obras na Fernão Dias podem fechar faixas no Sul de Minas até quarta-feira - Gazeta De Varginha",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd2hfYlBoZG1aSWxtQ3Qwbk1tQ1F1cmhtc2t5eHRKLXNmQmpNVlBZRWVqQ3NnY3hPUUVUS0VuTHJqTVBOdldCS0lQanhEZmtBRHJaakJpeXJYd0h5cDNQcHh5R2RuUDFpUDZmYlM4N0p4NUtXb3NQLUVHdUh5a2NMUFZvTnV5elBYSW1uS3Z1SnptX2dmaktyX0VobGc5bU5aMDVjRFJvZ1l2NlNYcHhaSFQzLTJ3bGR4Y3pXRmllbmdYdw?oc=5",
       "fonte": "Gazeta De Varginha",
@@ -494,17 +505,6 @@
       ]
     },
     {
-      "titulo": "ATUALIZAÇÃO: PRE confirma morte e envolvimento de carreta em acidente que incendiou dois carros na PR-151 - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRjJ6WGxFVzc0cS1odFdXMnlzcktOaHRfSGNKVF9ERlVkYTRKLVZSLWdIY05mVklXZTVHVDIwR1RQVHpTRFl3Y1B0WThJTVVHNDVUY3ZYMC1VZUJVZVdtRV9mUzY2Q3p2dDg4aF8yUXFaSndGb0tQWDhNSDdTbGNteVMzRjVsME5lQi1WMXdxSTNRb0RyQ0NHMGhEc0FrRENmMHRjNVh6REtvTTNmdHdMbUNQU2g0ZXpUVi1yZmVQUVNBNFdjdWtnMTNB?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-28T11:32:48-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
       "titulo": "Colisão frontal entre caminhonete e carro deixa um morto e duas pessoas gravemente feridas na BR-277 em Cascavel - RRMAIS",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSTkzYXk4aXBiTlpCN2Z2MVJCNkhIeVhqSWp1cnB3dlY5R1Q5MjJLZzVrb0NxNTRpeHRpTFJuTGN0UGpnbE5zWmx3R0ppUW9YQkplYmJIQS1HVGRFUlhXOVBPN2xwTkhjdV9ydjNZekUtQndWMl9MZE04RUJlcUh0STIxVzdXRlk4YUhQWTl4R1dDY3VLQmlTM1FDSGM0cWxaS0FZWC1veTY4cm0ydXhud3NZNnpsaEo2bHBSbHhERlVLS1NSOHpVck9JcE92Uk8xR3J0YXZyZW1GbmI2Z1lKN3IyR0NOclJCUXYxQUlSYlc4Zw?oc=5",
       "fonte": "RRMAIS",
@@ -579,17 +579,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Pai e filho de quatro anos morrem após grave colisão entre carro e caminhonete na BR-153 - 180graus",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZjNmNkU4X1pvZVZPVDRDX05BLWFrVHdIQU1weVRmdUx3WnNYS0ltVmJ5dXphZnNaMWRVUF80dmVQYmctRjROZWtkMnBDWGdHVnNpazJqMk04YkNtQVZXaGprU1VoLW40Vm9YMm1pcHM5b25BZ2tRY0NQMHVicjBoTGMxY2MyUVgwcVZ6X2dfWTRKcGNWUkRHMzJmeXV4VFNTM1ZkNFdYcjcwVXNEV00tZHBLOGh1TlZ0YVo4?oc=5",
-      "fonte": "180graus",
-      "publicado_em": "2026-12-28T10:57:11-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -670,17 +659,6 @@
       ]
     },
     {
-      "titulo": "Homem morre em colisão frontal entre Montana e Tiggo na BR-277 - Preto no Branco",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcnRzSnk1QnlNMUhfcTRQX1NOQUozYTBFeUFrd3I0MnlxOGJFUDJoX1lkUVlpS3lwbXJyR1UyZmVsUDBMeVdxeDM1UUNubHBaN3UyRHBWWl9tdk0zQUlKaFZHNW1jRUNNS3MwY1F4Rk5KVmg5YjlnTUdDTDVnaTBaYkVITHlJQWZnVTdNbndjM3RaT2xFUlFPTnN4ZU1HY25GVEROUHVTR2k?oc=5",
-      "fonte": "Preto no Branco",
-      "publicado_em": "2026-12-28T09:54:07-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Criança de 12 anos é resgatada com vida de batida que deixou carro irreconhecível e matou duas pessoas na BR-153, em SC - SCC10",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeDJ1U282MlNrVlJfbVg3QXFzaDBzeGNYNzNBanBYV2UwbS12ejllbzRtN3VQRTg2d3FMdDdxN1EyRVNOVGdGNG1KRXRjcmFIbllxaU5XXzZFcWRVRFdpQmtNT3BsalQwSFdxQzRwUk50WTQ5QTlYTVJSc1hGS1BYMEtMeE12TGVhd2lMbDdNbVNSenhSaXZ3VjNIS19PSjc0YlRGaDNUYjBuZjFFcld2TEFncjg1OHRfZG1wam9rYjVWSElxX3lWVnQ1UlQxWjhjRFdJeWlYaldTZVU5NFBIcDd6Y3JhcjdFR2NISktGdXlWZw?oc=5",
       "fonte": "SCC10",
@@ -711,6 +689,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Motociclista sofre queda na BR-277, em Cascavel - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd2xvZGkyLWY2MlB1LXQwejZ1aUJOUTh3ODFuVTg1VTFEWWdCYU9HZjcxYzlKOEhhd2xPX1d0eDlLZWVMeUYxY05xTDhiZmMxQWdRbDB0X1kwM1g2RGVwUW94UmNNMHRlMDJIUVMwUnI3ck0tMWtGWDVOd2FsYUJjcTJSb09EN0Q3ZlZ6NkhTY19LcGc?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-28T09:21:47-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -764,28 +753,6 @@
       "publicado_em": "2026-12-28T08:57:00-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Identificadas as vítimas fatais do acidente na BR-153 em União da Vitória - Portal da Cidade - União da Vitória / PR",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV2hyTEVGZWVWVnBlMFJvVFBydzJQOEQzMGk2ZVVUZ3BlRVUySElaZ0F4MFllWTBZMEk0RmpjNElTdHdzSEMwSVhZTWRSZGp1X3EzYVZuRjBCTVdBcW1paVg3VXRiWWxqclNRSmE4NnEwelhKRmZxS2RoR2Q0RTNqdmFsMnVENFg1SnQ1SHpFaGJsN2dlM3NHSFljbk5kWVVTUEcwYWl6cWp5UGdqRklUOExXaHdlb1I1OFlhYUtXUVJHNUl4eVVTQnRlVUNyZUhvVENmNQ?oc=5",
-      "fonte": "Portal da Cidade - União da Vitória / PR",
-      "publicado_em": "2026-12-28T08:51:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Uma pessoa morre e outras três ficam feridas em grave acidente na PR-151 - Portal Nosso Dia",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQk5pdDFLY2dMeENtVzNJZUtvUUJ5a2hLc1JOVVZGaV9hUUJMbzA1QTdXYkJoT2FyRWxLbWR4ZGtDQzhmZWpzNmF4RnVPNVp3QjBWUm03b2ZDVUN4alQ2eFoxdnlEd2plTFZFLS1BR0Nlc3liX0tZOEhLNFdHcWV1UDM3clFjVkJWQmVCQ1U5RnlDVHFkdjBzSnhGQ1lMZ0U?oc=5",
-      "fonte": "Portal Nosso Dia",
-      "publicado_em": "2026-12-28T08:25:59-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "PR-151"
       ]
