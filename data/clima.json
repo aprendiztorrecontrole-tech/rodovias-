@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T12:41:31.817654-03:00",
+  "atualizado_em": "2026-12-29T12:43:02.383141-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -380,22 +380,22 @@
       "alerta": "Tempestade na região — reduza a velocidade e avalie parada segura"
     },
     {
-      "cidade": "Itajaí",
-      "uf": "SC",
-      "temp": 30.8,
-      "sensacao": 37.4,
-      "umidade": 66,
+      "cidade": "Betim",
+      "uf": "MG",
+      "temp": 33.1,
+      "sensacao": 36.6,
+      "umidade": 36,
       "chuva_mm": 0.0,
-      "vento_kmh": 6.0,
-      "codigo": 3,
-      "condicao": "Encoberto",
-      "icone": "☁️",
-      "max": 30.9,
-      "min": 23.8,
-      "prob_chuva": 84,
-      "chuva_prevista_mm": 1.6,
-      "vento_max": 14.2,
-      "alerta": "Chance alta de chuva — atenção em curvas e serras"
+      "vento_kmh": 11.1,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 34.3,
+      "min": 21.8,
+      "prob_chuva": 4,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 16.8,
+      "alerta": null
     }
   ]
 }
