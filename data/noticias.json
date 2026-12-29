@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-28T21:24:44.879340-03:00",
+  "atualizado_em": "2026-12-28T21:28:44.293289-03:00",
   "estatisticas": {
-    "critico": 34,
+    "critico": 35,
     "alto": 18,
     "medio": 3,
     "baixo": 15
@@ -777,6 +777,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Dois motociclistas morrem e dois ficam feridos em acidente na BR-376 - Maringa FM",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMWtrSFp0cWN4ZURsbDMzc19OTUY0OEZRY1dZS1MxeUNDdF9VZE44RWlWSHY1a3Z5Q25ndktocWlabGk4cngwRXFNWlM2Y1R0Y090MXFiaUFHLS1tdlVjeDZzVHdoU3R5bW1YTUhJZVVPN24xQmxWYTdiSU1zZTV1dFRpR3dRYjg5X2VEYlZFd2RFR09kWTRGcXktd3dvV3NJUFZj?oc=5",
+      "fonte": "Maringa FM",
+      "publicado_em": "2026-12-27T22:50:51-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     }
   ]
