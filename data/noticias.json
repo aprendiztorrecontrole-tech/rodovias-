@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-29T10:06:08.927372-03:00",
+  "atualizado_em": "2026-12-29T10:08:08.079268-03:00",
   "estatisticas": {
-    "critico": 30,
-    "alto": 17,
-    "medio": 4,
-    "baixo": 18
+    "critico": 33,
+    "alto": 18,
+    "medio": 1,
+    "baixo": 19
   },
   "itens": [
+    {
+      "titulo": "Caminhão-cegonha tomba na Rodovia Anhanguera, em Americana - liberal.com.br",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGVRdUhBOUZ6aERYSkgtYS00Q19zajFkUll2dEhEZlA3WGxwV0t5OFhiLTFkeXJ5dUJRRlo3OHlZaHZkMHdFT0J5c0dfeEFkVE9TT1NOUWVSdnRwNmc5TGp5WnlTV3M5SW4wTUdockQxSS1aWmJJTzltMzcxTEZPM0s2VTlueF9vNnhFem53dlcxdEYySDB4WlpscU5tYVk?oc=5",
+      "fonte": "liberal.com.br",
+      "publicado_em": "2026-12-29T10:04:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-330"
+      ]
+    },
     {
       "titulo": "Acidente na BR-101 deixa dois mortos em Araquari - TV Brusque",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeVRaOVUzclR5cHZBLUJ4T2ZPY3ludGxBQjVjeEM1QmI1dGsyWFVZY2IzbVotYkM5ekU4YzVqckpoMHpRTFhxc0pMOUVmdFdNeU5PdzBOeDVBR05Ra1ZZVmRka1IzcFhvRzFCN0ZNUjFHQjhtU3A0V2FQVG1VUnlqYUpnQmVkMUFzOXBDQjN6ZGhjY2VraXdZ?oc=5",
@@ -96,18 +107,6 @@
       ]
     },
     {
-      "titulo": "DNIT ratifica emergência para obras na BR-463 e na BR-376 em MS - A Crítica de Campo Grande",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcVhLMU5UMGZqVXpKMTI5RHBGUHE2Wk5BMEhoczhmX0o4OXJWVkdvSWpmNDN1UXpvbVRBZU5uZnhRVmtRMTVTaGlqN1dUQlgwREJEZE1LVUhLZlpLanh6ZHFUSmF4UlhRdWFqb1I3UXpyeGNtdjNBaDdUSFcwR1JpWkVaSm0?oc=5",
-      "fonte": "A Crítica de Campo Grande",
-      "publicado_em": "2026-12-29T08:43:13-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-463",
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "MG: BR-381 é interditada após caminhão-tanque pegar fogo e deixar um morto - Metrópoles",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdlUxRjV3OXFFY2lNaXFoTm9KWlMxMTRBOXBZX2RnQUM5OEY4bVR0Y1h1RllwNFBGNXFGVGhsUWI4ZDFLWWdoNDk3SlZVaFFIUlA0UHN4bE5lTXQ1YVBhUkFWUndQd1BPRDlxOW9xdzZRYWQ5Mnc2cGVvUXVpc2xlQ1BrWUJ1dU9tWi1TZ2FCdUtubjBvYVh0UlNpWmd4dWFKVTJpN05qZkVRRWZuTUs2bUZwOA?oc=5",
       "fonte": "Metrópoles",
@@ -141,14 +140,14 @@
       ]
     },
     {
-      "titulo": "BR-376 é liberada em meia pista na ponte sobre o Rio Dourados; tráfego opera em pare e siga - HoraMS",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVjVZRVo5T3BsMXMtXzEwYWpuenJ2UGpoRE1TZ3FGWkZjcnVoblZWeU5hRkZ1NzNEVmRyRXYyX1dMcTJjWV9QOUN3c1k5anRNZElzZXJ1ZThFQTl4Y1ROQ1JvMzJmcGJBVzEtS2xUUFBGLThxVzJ6UENKQ3hFTTBzTklaZFRsOXc?oc=5",
-      "fonte": "HoraMS",
-      "publicado_em": "2026-12-29T08:32:10-03:00",
+      "titulo": "Motorista morre após Porsche aquaplanar na BR-290 - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQenM5RHpGbThJc3lERk5Tcm1XbTV0VUlIWUZ6bVVDdzZtYXV2NWduRFhad2hIa0NHVERBLXpNY013d0tTVDIyNS1ycHFYeGtiV1AtTXlZbVhJN2Zwbi1KeGJ5YUN4MnpaQW5KVm1lcnh3OU50dzdmbFhteV9VZ3I5SWlvT0pRY2J0UUZZa1RfUzNNWGVVbVNTNGtFUFFkOVdRNktDTHdKQdIBsgFBVV95cUxPcTV1MU1GVmJDWjQ4ZmhMM3VNdlhGNzVtTFZTSjhpTVpWRU12MzNfd09XaTdHWE1Mcmx4WWpDbEJyNG9oY2l6MnprV1Q0d3JqLURBR1M2bERXUnNuLUFqUEQ3N1lybWdPNDJOUTMwYVNXd2pidDhrMWFqVm4zWlNfSEo0NGt2bnVIYjFqQXNaS1JUMUFYbmxxUV9lMHRwTi1sNHk2eU5ZaEZBWElyekF2WjBR?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2026-12-29T08:30:40-03:00",
       "resumo": "",
-      "severidade": "alto",
+      "severidade": "critico",
       "eixos": [
-        "BR-376"
+        "BR-290"
       ]
     },
     {
@@ -182,17 +181,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Policial de folga reage a assalto e mata ladrão na Anhanguera - sampi.net.br",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV1FXWEFBZDhKSmphbmljSDFZN2RLdlZBM2RrcGM1dTltcTczMzBxdmR2Y2J3TEt2QUk1OUVpUFVmR0tKWk9SVHhGMXQyaVlBZzlBS3JhYW5pdFZuOXczOUFhaFBoaDEwT3pXNGNCX2IwUEF4bUU3OFFIQnIwTlhrQVV1SldleHZxNWlxUXZyQk9ZWXF6cTE0Z2h1TDg3QUtfbk1LaWN4b1k3eUR6ajhuN2E1MXNGdUkxLVdwcFFDZDJuaVU?oc=5",
-      "fonte": "sampi.net.br",
-      "publicado_em": "2026-12-29T08:02:16-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
       ]
     },
     {
@@ -372,6 +360,28 @@
       ]
     },
     {
+      "titulo": "Acidente entre carro e ônibus deixa três feridos na BR-369, entre Campo Mourão e Ubiratã - Ubiratã Online Notícias",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbF9xNEdvMlBFZ1BzbHdZNEJQelJNOFdUOGtrNXpCZTh4LXdJc1lHeEotZVlsX0piU29odHdCYXNHblB0c3pxYWdfWjh1WWRYN002dVlYRE1oY3A4cFFSY1cwSDN4Y3BpZTdUbmZpaDNoR01SanczMUwxWUlYQVJhMGhCbzNPYUJ2Nmd0YTViN0s4aDhIaW45UGJEYkQ3WndRbjBfdHNseG1HNTJpcjM0OE9HREQ3Tm9h?oc=5",
+      "fonte": "Ubiratã Online Notícias",
+      "publicado_em": "2026-12-28T19:09:03-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
+      "titulo": "Atropelada ao prestar socorro na BR-116, jovem fará nova cirurgia e precisa de sangue - Berlinda News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkNFWllRbTJadDJGRUxHeEwwSjNmUWNKUm1qMi10bmo0b2pHcVFTV05nZGR4bFZtNW5mdmMyUEZqbnZnYzhBLVdsZ015UmtBeFhHVFlTNnpyWkVyNGVHZzQtd1dBNm1ScDV3N0wzd21vUnRpWEM4THhsejRjMWtZSE1LQkNQTGdLSndoWm5UNDdZZENOLUdrS2dZT2JLbTlVcXV5aVY1OHdmTGZ2Q0tlYm96OU0?oc=5",
+      "fonte": "Berlinda News",
+      "publicado_em": "2026-12-28T18:58:53-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "“Coração está partido”: motociclistas mortos em grave acidente na BR-376 são homenageados em Maringá - Banda B",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNME1RLS1XVWNmT0cxVUZDMEo0RUxTR2FVY0NlNkJPUVozb1puMlNNU3R3ZnVGQnE5amRSaWFXaWlWX3A5TUN5Sy1MZ1NwMmhnWEF1QmNQb01pX1B1S3hWNDkwSDFMLXRwYzFWOGk0SmMzV0xfUXRGeG9TSjJKaWhOc1d4aS1qWnRwOFRGUUhsdFRaYTJfd09XeUU3YkRTb0xaMHZadV83N29SOE16N3k1Qi1TYWpiVzJPSGY2MVBSZXhHUdIBxwFBVV95cUxQMEVlX084eUttVVh0SXNmM3lfQ09ldzVoTzYtWmwtQUlMZV9oWXkwT3dkZXNHcGJ0MHh4ZUJRamJjVDhrWkpwLXBvclk1Y2c2eFFCckJpVEVfV2FxVTdURzlvNVRNYTlCZEVyUk02bVZYZ254UnpiaTVIbDgxWDF0eTlRUkxmTTBkbl9FTEg1c044eERQa3BRYTUyU1RPM25VWjNoNE1TU1JVZDZ4b0dTbnFiWnp6VUVoOVFrZ01TdGJZS0JwSnJV?oc=5",
       "fonte": "Banda B",
@@ -380,18 +390,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Motiva Paraná faz obras de recuperação do pavimento na BR-376 e na BR-369 - Diário de Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRW40bVllV0JMb2RlcGhfN0JCOFhkQkM4ZGpxNnlkWnJYYlI2TWtjQVkxY2dSV2pvMTFQbUpyWkVSZE9SOTZYekRTZXYtTFU0ZVpMN1RlTnBVLVVkMzNUczNKbGFVcF9iNGtBWEphVVBTNy11alVjdXczMENfTzRMRmNiM1JLTDhZMVlJTF9IZXc1QTBQUHVGQjYyYmJ3WHI5eWdfd1IwOGdET0wzTUJkTTRCZFI?oc=5",
-      "fonte": "Diário de Curitiba",
-      "publicado_em": "2026-12-28T18:37:03-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-376",
-        "BR-369"
       ]
     },
     {
@@ -483,6 +481,28 @@
       ]
     },
     {
+      "titulo": "Motorista morre em acidente na BR-277 em Cascavel - Oeste Notícias",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaG1sWkgtMV9DT3FITnFuVE1FWmVlZXFGcWlsYW9KVFRtRURnaW9ZX0JaTzBSTUo0cHNEeDFRMEN5ekhlazN3WXFFOVFnQzdJVFBETEdqbktLY3BxeWZPa1h6Z1R6UEk2cDBpaG43SGwzQjcxbXU0Mm5aNlVHMlhYb3VERndyX0pydVpMVThTeDNPdmlNc1E?oc=5",
+      "fonte": "Oeste Notícias",
+      "publicado_em": "2026-12-28T16:25:47-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Motociclistas de Maringá mudaram destino da viagem antes de acidente que vitimou empresário e pintor na BR-376; vídeo mostra grupo - GMC Online",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdjRHMTBMVVpWcjQyaHFBc3JQRlhyMDd1WTc2SzhjdDF4aXBCQlpVcWhTQ0t5TXNOd1JFOGNwMGhZRl9kNGRNejBkYlAxZzN1dW9rZjEtNFlIN1ZIUElRMWNFU2pUdF80UUpXaFFZeUFQdm1XVnh6R2M3ajJ3bi1kLVJIX3VGa1ZwdHU1bUI2SDR1M2V1aVIzWnJubm5ZRHZPUGVaaDZOLW8zaFo1ZFB6SXlyMEZyZW8yQlZJMVhFRGlweVBVeG5VTnNWZ2JBSGp6M2EtcTJJdHBOYzNPRWdad2pyWHVraDDSAewBQVVfeXFMTVVjOERraFNkTmlWc0pYUUh4bEdreG9ZRDRrNkdBR0FobXFmUGx0ZVFiZHdtcldjaGV3c0JRTlVfZS13eWxYTjFlQW9BcFkzTV9OT0I5N25GTTEzUWpQX1o4OVdKSVlGcG1oQk5TcnlGRFJtU0hXZ0x4bzdTREgzSC1TamhaY2RsSkNWMlBVVUZnVkY5LUYwRk5GZEJhc2dHQTBDZUNrRlpTdHpVeDlqb2RNR0dWam8yRkU5TGlqalN5TU1DQzdNaTlhTGF3OWY0ck56UEw4Nldqcmg0MlltN290bW5xZ3IwUXd3RUo?oc=5",
+      "fonte": "GMC Online",
+      "publicado_em": "2026-12-28T15:54:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Identificados pai e filho de 4 anos que morreram em acidente na BR-153 - Marechal News",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdmNUS0tnN1VkTXZMbUJ3azkyNmgzSjNWWXFzWm5sY3R6Y3YyTTJSZjVBdUpPdGRqd1NDVm5oazhxb0R1bUlNbTJ6QkEyWkxSczlCYndXSXF3NjdUYklPYmIxTWtvVVFwRm42YXlDRjZSZkVYcUZIQmdYMW00d1FhR0VibzIxQ3Uway1SVU5SY0tWbXlPQzdZTkFHX1g5R0ktRzNCaXotRkYxTF9MQTQ3aUxIZw?oc=5",
       "fonte": "Marechal News",
@@ -538,18 +558,6 @@
       ]
     },
     {
-      "titulo": "Motiva Paraná intensifica obras de recuperação do pavimento nas rodovias BR-376 e BR-369 - Motiva Rodovias",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMTM4RnZXc0lBQWlaWjlzbVFzTnFKT1BHWmpCT252NnE5M2VmYjZyQS03Y0RCRzUzaFZZa2hzQTc0TmplY0JOR2FmYWZhWlFrYkIwOGUtbHpUdmg1d1M5VVN6SThPRjZudzBPY1I2Q3pOTk5nN180UDJaaGFIZXJXM1FKcE11V0NFRzhVTDZRalJEbC1qOXREWnplT2MtUndEb0dxdlhHc0tMLTBGZFExNG5lcW1MUmtLSk1USjdCUml6VFds?oc=5",
-      "fonte": "Motiva Rodovias",
-      "publicado_em": "2026-12-28T14:05:37-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-376",
-        "BR-369"
-      ]
-    },
-    {
       "titulo": "Engavetamento deixa seis feridos na Fernão Dias - Rede Moinho 24",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDBEbVdMSXpObUtkaGk2ZEctaXZrelRBSFJlMDB6dFJsTnlKazFEVUJhQzE4czNZOGpmdmZaSEV3aE9wdXQwaU92SDdOWXVjbzBQaDZROGJ1TkdFNXdHSXBfN3ZPTllySWZmU2F6djRRdjV1VHVQOUROYVIzM2RXb3hnbjJIalhm0gGOAUFVX3lxTE9hZXJiRjJOd2RCUFVSN05JTlBUUlVZM0wxYXR4dUhYWTJtZWZVTWgxOW1TM1dJNDFFcHlkSGFLMk5xXzhIT2ZXU0U0OHhWMWVlQjFyTFFvMWZkc1hyYnAwVmFOOFhtdGsyam96Q3J4NVl6WTR1NU9iU0NJbHd2ZXc5Zmp3eW1YcUxRbWJ6T0E?oc=5",
       "fonte": "Rede Moinho 24",
@@ -580,6 +588,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Motociclistas mortos em engavetamento na BR-376, em Apucarana, são identificados - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHJGV1NHSUpUNjUwQkxmbW1BZThXRnFOZ2JDam1STzZlQUxLN2tqZm02cUpmMk5weWs5cGtqTjdFNV96MF9ia1RSd2FjZU5sd01YTnVPeERqbzFSc1B3SndlbkpTS0tSckZuTU83b2lHN1E1TU1YLU5mTHBFa1ZQdlAwWUd6dmVuTFlZMlF4OXJkM1VienVwMnJLVzZsRDRYOUtXbDY5RWdtWGRLeUxuenVvNjjSAbwBQVVfeXFMUGJGZFRuSXktczMtX0FfWkJnaGg5bzJ2SDFqV3MtSGc5dEhTYXRlanhKcnZpYXd0LUdRUHdpQ1RSSXNxdEp6OXZFa1M2RDJBNkFraGNfZnpkczJjSm9oWWhKWHluNzNJem5uRUE0eWFYRERuOFA0bW5SekRnUXBfQ1FKeElQTnNhS0RYRDJ4TUwwbDk0ZC1lTGxfY2E3Z0N1cHNuZ0REaTA2MUwtLUwxbHhMa2dnLXlIRUtoNlE?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-28T12:33:12-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
