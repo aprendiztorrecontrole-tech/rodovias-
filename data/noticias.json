@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-29T23:16:06.183874-03:00",
+  "atualizado_em": "2026-12-29T23:24:34.922166-03:00",
   "estatisticas": {
-    "critico": 29,
+    "critico": 30,
     "alto": 18,
     "medio": 3,
-    "baixo": 26
+    "baixo": 27
   },
   "itens": [
     {
@@ -49,6 +49,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Uma pessoa morre e outra fica ferida em grave acidente na Rodovia Anhanguera - RCA1",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWUp4UFNRa01ETjRxNi1iV3p3ODBqcXI4MFVsdVQ4dHFlaGZZYUIwdkcyMzhGS0I0TG1TQ1Y0ckhxNU1wWnhnWTlXei1IbVpKNF8xVWZ1OFA0SUJTMkhZM2k5anFydmNIbm8zNFdjbzh2YXRsS3g2NmlaVGlxWllWeDJuRkdmZk1feUZ0ZEY2U0JfOGc4TmNJV3Z0ZEdIUdIBngFBVV95cUxQWUp4UFNRa01ETjRxNi1iV3p3ODBqcXI4MFVsdVQ4dHFlaGZZYUIwdkcyMzhGS0I0TG1TQ1Y0ckhxNU1wWnhnWTlXei1IbVpKNF8xVWZ1OFA0SUJTMkhZM2k5anFydmNIbm8zNFdjbzh2YXRsS3g2NmlaVGlxWllWeDJuRkdmZk1feUZ0ZEY2U0JfOGc4TmNJV3Z0ZEdIUQ?oc=5",
+      "fonte": "RCA1",
+      "publicado_em": "2026-12-29T19:02:10-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -291,6 +302,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Engavetamento deixa três pessoas feridas na BR-376 - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUGJOU0lTeVk4Y0JBM2NSZXB0WnFDcWpCaF9UR1I5QUZEdXE5ZFUyRUlQVXdXN3g5R2x4Xy1HSFA1TGFUNUYwS3ZMTGVGUzRZcHhkUlI2S3VhLXA1WkRGTm1CQXZWa3JteVl3ZTdYT0RULS1Xc3J3bXhITE1NMS1tNk5KRXZzVFJxLVE?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2026-12-29T14:57:18-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
