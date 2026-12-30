@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-30T17:03:51.772371-03:00",
+  "atualizado_em": "2026-12-30T17:09:34.808969-03:00",
   "estatisticas": {
     "critico": 18,
     "alto": 8,
-    "medio": 8,
-    "baixo": 20
+    "medio": 7,
+    "baixo": 21
   },
   "itens": [
     {
@@ -281,6 +281,17 @@
       "severidade": "medio",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Caminhão tomba en la BR-277 en Palmeira y espalha carga en la pista - bntonline.com.br",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVEtaal8wMGtjX252MkFIb1JWOG1VTEtzcE55ZmVqcGlzYm96aFIwZ0hqT09WSUZ4VnAyY2FSS2J2dFdvMzh0cmVXT3pvRHdSa093UDgxZFhWX2ZycF9RZnA5ZTNtaGNHLTMzckNSNjlhSWFjR3NiVFVCWXF3aEk0Sk9LbG9LVWlhWWVNeHowSm0xdlZ0azV1c2IyaHpubHowb3ltZnVn?oc=5",
+      "fonte": "bntonline.com.br",
+      "publicado_em": "2026-12-30T09:31:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -587,17 +598,6 @@
       "publicado_em": "2026-12-29T17:57:38-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Obras na Fernão Dias alteram trânsito no Contorno de Betim até esta quarta (30) - O TEMPO Betim",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWUxDUUd0NThzbkI5Z2tkOElOcjVhXzZ6cmgxUS1sMVhSVWhIeVFlbFhoRHNDd0RmU0RabGFyRVBlNVp6aGpJbEFYWGo4amM0ODVwMjh4TFhTc19JNjZqSnY3aVM5RVF5Q0lZM2s5dW96a1pPWXVsMm1hWXk1TWhTSVlsZGMyUHd1VWNYdFBPUUhFa3NlMnpwTURUUFlvaWxLTGpJYXIyT2xMWklaSk5SVXExRW5NUmo3OW45VEM1bVBpTDdhcnfSAcsBQVVfeXFMTjRTaU5NZWZFRWhoOVhVQWhDZ2dHTnkwZXNGaFVLR0JGdjl2M0g5TTEzUmY0ZmNDRUFpcUFTTHRiRzE2Y3VNbGp4ZkZTTTl0aXItRFc2M1huMU9FYnZ2c2VRY3hJV2pQaFZ6azhOT2xKTW9kczNpVThTd2ZZT3NYZzExQUFNaGp0NUtaM0pleVNldW41TGlwRm5KU3ozYi1SWG11enppS0dFNm8ybGhxNFFhMTl0YTUwQmNha2JWb2FWR0o0bHZyT3VQb2s?oc=5",
-      "fonte": "O TEMPO Betim",
-      "publicado_em": "2026-12-29T17:55:16-03:00",
-      "resumo": "",
-      "severidade": "medio",
       "eixos": [
         "BR-381"
       ]
