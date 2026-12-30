@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-30T15:23:46.215654-03:00",
+  "atualizado_em": "2026-12-30T15:58:35.647085-03:00",
   "estatisticas": {
-    "critico": 22,
-    "alto": 10,
-    "medio": 6,
-    "baixo": 23
+    "critico": 20,
+    "alto": 9,
+    "medio": 8,
+    "baixo": 26
   },
   "itens": [
     {
@@ -27,6 +27,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Carreta com algodão tomba na Fernão Dias e interdita faixas em Extrema - ONDA SUL",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdndVY2lRQ3diUVRfTlJBN29KZm1xTkpFX0lqVXZBcGNCUnU3S2p0OUNPSXhBcHVQOGk2WEc4aVF2Z0JXb0M2Yjh5V21XSFlHMVVCMlZwX0tyT3JnU0ZxbWlnb3FXNW1kZElGWnFTRUlMdWQtc3I4WXZzM251MUVlS2hrRkQ0czdGb1FteGs2VTdPMXdOTHFsZDhIS0dTSzl2M0hzR041QQ?oc=5",
+      "fonte": "ONDA SUL",
+      "publicado_em": "2026-12-30T14:35:25-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -85,17 +96,6 @@
       ]
     },
     {
-      "titulo": "Pedra lançada em roçada trinca para-brisa na BR-277, e motorista alerta para risco de acidentes graves - SOT",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaWpJeFR2YW1JQllhcmZMNU40WTJoUGF3ZGVSeXctb0FJdllTTi1GUDRhTkdGZkhLcE9heTRMd1FNNS1JSF9lZUt4dlZ1NEZFRFFwSjhoZnhBc2taZ2FVSHdMeGs0VFZKNWwyeWxINUFWR3hvdzVzcEViLTJhVVVQR0RadUJXemVZMXFXOG9jbXNva2RtZlhFSXIzcE83UFY0bk41LVZiWVRkS0NSVlB3ZDdYSl9mVkNIUG1reG1KSWZKMUE2Q0pVbGxGYk5wRFU?oc=5",
-      "fonte": "SOT",
-      "publicado_em": "2026-12-30T12:30:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Menino de 11 anos que morreu após eucalipto cair sobre carro na BR-376 é identificado - Rádio Paiquerê FM 98.9",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY2ViQUJpbUwyWU5scmxsNzdnZXd5TzMzYk1BS0lUNGdCcjZvMXFwbzN1QmVFV1RFdWM3NEp0T3dVT0gtVExabUo0b3NnU1RHaWlLaWZXaFI4ZWtSSC1JTUhBeDJvWG8zbHEzWV9Fc2dwdnhnd0xqMWlqWTltYm1ZZnc4NWh2dGxZR21QdlRPd2ItdzFUd2JmeEZWbFZ0WENSNDNraWpUQTFsbUI0TVlXNmZB?oc=5",
       "fonte": "Rádio Paiquerê FM 98.9",
@@ -126,6 +126,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Pedra lançada em roçada trinca para-brisa na BR-277, e gera alerta para risco de acidentes graves - Blog do Doc.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX29PaG1NcmZDeEhiTnl0aTdfdGctaTljR3BueU1tcFYwVW43X3NWV3JZYkZ5QjA4RzBnajBBQVM2dnNSMjY3ckI3Y2IwWElsZHE4NFpxTFNJWjNiYXhlYm5FSFU2czBoeG0yanA4b1hVZWhTVnhYWXMzTS1STllhVXlseFMxcWRiNVBweE1lbEU3VHFRQll5N0JHX2pLT0xxTnFsaldkSlI1WmdOM2pSRHlxb1Z4aWVyNWdfQm1SazBxZUMzNnllYw?oc=5",
+      "fonte": "Blog do Doc.com",
+      "publicado_em": "2026-12-30T10:57:57-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -170,6 +181,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Prefeitura de Goiânia entrega 58 novos veículos para o trânsito e autoriza uso de taser por agentes - Rádio Bandeirantes Goiânia",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ0NueWdvNkQtNjZOek14bW9VTGw0MjNpUnI1V0F1OUkzUG1LUlJTNkFPNVEwc3RER1M1b3VVMWtmdFVDUmM3czRmbjQ5NW96TmRaYjg3UDBtbGk4UC1IU2U5Y0pGcVowM3FueTZiOXRLU0JiQ21jT3RzaU1TQWgzcUg2UGtmbUNnM1VCd01GeHdYbl9ZVHREMzd4aUtiOHBaY2VJRTNrbVktY2RuUm1NY1pLdS1KSy1XQTROOEV5V2lnUmRrSzVDYUxxQzN0bFJXY3BxRG9aaw?oc=5",
+      "fonte": "Rádio Bandeirantes Goiânia",
+      "publicado_em": "2026-12-30T10:17:18-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "SP-348"
       ]
     },
     {
@@ -226,6 +248,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Obras na BR-376 podem provocar interdições entre Ponta Grossa e Apucarana nesta quarta-feira - MZ Notícia",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY21WdW9KUWFkRjJHMjR6aXM1MlI3UzJ6YzVpWnk2b011MW02NGg0UVVaSWJxclJ5R2JGNTdkRDVUQUVnWWsydW9DVUxOMUtMLTd1YThCT1hZYnVEMWVBNGRoejVmWVVrMVVBT1I4djhlbUk3ZUVxV2pINVZwaGV6OGNobzNQUGNmRGt1VnpSZkM0aXJjdEYxb1pIT05uclRxZGliVTlKZzZZeDMtVThfb0RLR0Zva3lwbFE?oc=5",
+      "fonte": "MZ Notícia",
+      "publicado_em": "2026-12-30T09:39:54-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -356,6 +389,17 @@
       "publicado_em": "2026-12-30T04:27:40-03:00",
       "resumo": "",
       "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Caminhão tomba na BR-277 e deixa trânsito lento na região de Ibema - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0wzYXB4bzMwYkFObXJ0OEdOQU52d05pM1FfUF9GWFpXd1gxeU9zTzBtVnZSTF9ERGxMX21UNGNfc0hMMHp3blFwa0dScUJwT1htOTQya1lDdDVULUlMdDI0SkgySEh1YzVFWHA3N05OYkJvYnN1bnBQYjFZekNNUzdnMVRCMXJzMGJpQ09FbHhqdEhaZTJNWUhiMk45WTBGUktr?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-30T04:27:40-03:00",
+      "resumo": "",
+      "severidade": "medio",
       "eixos": [
         "BR-277"
       ]
@@ -548,6 +592,17 @@
       ]
     },
     {
+      "titulo": "BR-116 espera 284,5 mil veículos no retorno do Ano-Novo - Portal ABC do ABC",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XNXg1YzUwb0pCSlJvd3I2YzhQTEU1akZwZVdiX09jSHRfU2czMVpPQjUyT2hmTnMwMXJoMXFjR3llQk9SM3NONnBvWThNOW40cFVwZlc5aDg5X0tNTTJtZ0o3V1djR2hsTU9aeFVSQ2pUaTdmZE5KNG93?oc=5",
+      "fonte": "Portal ABC do ABC",
+      "publicado_em": "2026-12-29T16:48:24-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "A duplicação da BR-153 avançou em Goiás e no Tocantins com a liberação de aproximadamente 60 quilômetros de pistas duplicadas. Ao longo dos últimos meses, a Ecovias Araguaia realizou as entregas em diferentes trechos da rodovia. Segundo a conce - Instagram",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NMUVsakpyOUpYSU1hbFc0MG5kNGhiUFpaNlgyN0ZaU1lxSnRSMEJNWm8zSkR4VXZxYkVTUGRwR1pnTE1iUGxCY1FyanVEQnFtNEE?oc=5",
       "fonte": "Instagram",
@@ -644,39 +699,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Problema mecânico em caminhão na BR-116 deixa pista interditada - G1",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUktHbXZEdHFORThteDB2M1lmSjBlalZTbkFuaUIzN1hSN3FhM01xdUFtaEQ5c1pOcmRsM0JaenU3cGw1MW5RTjlFRG1rTWFKVFRtd1Q3SV9ySUhJOFNfLTNJMXFvc0ZTazQyOW5OU05aLUdpek80b3VLZUM2by1lS2V6OTBfU3dWbjdFUC1FVWpDQ3BrMGhUZi1VTHpwMl93T04zSFk3bE5XMEQ5eFNVN0xqTTJkMFphbEZEakNfbDhBdTR2dFdYN1dNclLSAdsBQVVfeXFMUDBTRkVUTE5Hc1I3OHhmQVMwY1F3TVpZOFc2TTdlUGk0MmdMYkltOElGcEtEbkVNaHFqX3BWM1l5UGRoZ19rOGlwaTdqbmF4TVFpWHpCbmFLOFFsWWFUNXNWaXJtTXFhWlBMNFB1SUJxVHR6T1NYWGVsWGJ3X01yWllKVnRNZW1uQXN5d3RqcVhkVUxxbzZ1RDBOLWhXMkt3LUl5NjJTclRrN1U3aUdGU09WQjdDWWpaOWJyT0VjMFJJdGF1LVJnNTQyMlUyTTJ4cHBuRlJYZk0weWtR?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-29T15:38:34-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "BR-381 começa a ser liberada 14 horas após acidente seguido de explosão - Estado de Minas",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON05PbDBpNFRPTW5XZTBjbi1TMGQtNFR3NktxZkNSY2xDZE01ZDVjanhaXzUySU9HSkY5OTZfTjluc2hPcDN1TDQwVGdGVkk0bkxnaUNDMzE2Z05pN1lmRzRpaEtOY0xyOUlaODdCY0ZBRFJMWEhndFRLMmxEaS1QakVaYTdnSk16Zk1ycGpTdVJuTDZySVNSZUduRTVobF9jMHhzTl9zdUVvS2swY1RKeHlRV0M2eFR5MUtlbFBn0gHDAUFVX3lxTE5EZzJFWU5TOHRwOHBsOVMxRnpnSVhCaXh3dDB2aEdOSVRPMWdSNndvMkQ1djV6ZHZPNVU3bDdvc0hXVllUQTlfc2NPOENnVmVlb1lsVzZkS1VUSmpLTi16UDJLWkJMOGVsN25hWnpHRzFxNDJrUEUxWnBac05EVTVoY2FHYTJFOE1Sc1h3dDdOTTJHS0VUeHpBN1ZDZVg5MmZUdF9jR2JyTVpkdjRkdkU4RFdzYl92R0pGdERCU2JEdWxNdw?oc=5",
-      "fonte": "Estado de Minas",
-      "publicado_em": "2026-12-29T15:32:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Caminhoneiro morre em acidente na BR-381 - G1",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNkhWLW1VQlJsLWI0REFsQ1RKNjAwc21XWVBlWmpjaHlQNkl6Wm5kTVNySUxyUy1uNHJqbGpMRVZVcG1ad09XbGU5Q0FyNElERmR2RTJCOWVuZ3ZOYXVpOHRGT2RWOUFxRUNBWUotZUx5dHdqYUx6ZWxMWFhfQ2FPYU5wc3VDQ0hubk9hMkZWOHRoV0JBaUp3ejZ2UW9vRUphcUlGR1ZZWnRzSHRRV3fSAbwBQVVfeXFMTVUxZXduOUdLREN0a2hXSDU4c19jRE1PTUdtRS1pSS13dmdsWFlHMkNvbFNXT0hDZmF4WS14RVZGcGdTazFLS1JHUDIzcWVHcnRsN3FibWVrTWtsREhVZ2pWd2ZDMW9xM2pDbnhGYVBDVlRzQXlwSGN5WFp6dGNxVU9uemd4RTNiel9Hd1YxRkdvRDA0WEE0QnUwSW5vLVhOODI0YlJSYkltUkRmQmR6U1JvRFFGbWxYcnlxc1c?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-29T15:28:44-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
