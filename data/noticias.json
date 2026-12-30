@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-29T21:19:57.724348-03:00",
+  "atualizado_em": "2026-12-29T21:28:13.106912-03:00",
   "estatisticas": {
-    "critico": 30,
+    "critico": 31,
     "alto": 16,
-    "medio": 4,
-    "baixo": 28
+    "medio": 3,
+    "baixo": 29
   },
   "itens": [
     {
@@ -102,17 +102,6 @@
       "publicado_em": "2026-12-29T17:57:38-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Obras na Fernão Dias alteram trânsito no Contorno de Betim até esta quarta (30) - O TEMPO Betim",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWUxDUUd0NThzbkI5Z2tkOElOcjVhXzZ6cmgxUS1sMVhSVWhIeVFlbFhoRHNDd0RmU0RabGFyRVBlNVp6aGpJbEFYWGo4amM0ODVwMjh4TFhTc19JNjZqSnY3aVM5RVF5Q0lZM2s5dW96a1pPWXVsMm1hWXk1TWhTSVlsZGMyUHd1VWNYdFBPUUhFa3NlMnpwTURUUFlvaWxLTGpJYXIyT2xMWklaSk5SVXExRW5NUmo3OW45VEM1bVBpTDdhcnfSAcsBQVVfeXFMTjRTaU5NZWZFRWhoOVhVQWhDZ2dHTnkwZXNGaFVLR0JGdjl2M0g5TTEzUmY0ZmNDRUFpcUFTTHRiRzE2Y3VNbGp4ZkZTTTl0aXItRFc2M1huMU9FYnZ2c2VRY3hJV2pQaFZ6azhOT2xKTW9kczNpVThTd2ZZT3NYZzExQUFNaGp0NUtaM0pleVNldW41TGlwRm5KU3ozYi1SWG11enppS0dFNm8ybGhxNFFhMTl0YTUwQmNha2JWb2FWR0o0bHZyT3VQb2s?oc=5",
-      "fonte": "O TEMPO Betim",
-      "publicado_em": "2026-12-29T17:55:16-03:00",
-      "resumo": "",
-      "severidade": "medio",
       "eixos": [
         "BR-381"
       ]
@@ -852,6 +841,28 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
+      ]
+    },
+    {
+      "titulo": "Fernão Dias: quarta (30) terá pico de tráfego na saída para o Ano-Novo - Por Dentro de Tudo",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeTVfUi1adzBXTFVtckJpNHdJXzA2Q1ZSWV9ZdDRJNzNlVVFUcHNPRUJWWlUwMmRENURSLVNhQ2FDQk1MYTdQRHNVQlFnV21ENE5pSGx2ZGIxaFhJZUpIM0ZSYVItRV8zUFRJQXhGY3FiZ1ZOV19pUTk5RWNhX3owT3dHUU1wVjlpdGRxS2NzYUxLSURlcnlYM2V3?oc=5",
+      "fonte": "Por Dentro de Tudo",
+      "publicado_em": "2026-12-29T07:10:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Grave acidente na BR-381 com bitrem de combustível e carro provoca incêndio de grandes proporções e fecha rodovia - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSXBVWU9odUNrWEpiVzZQZWxTVnV2VDlsaG5QX0tXMnowS0NSNHlzZzQ3NnlzSGw0WFA1RU1GLTRhUERSenJQVUwzUGx1OUJMMG14MkZkX0pkdlB2ZlR1d1hNU2ktLUJTU1gtbWk2S1piREhUMko0eDFlSFZFNGZwRDVKZjJRVkxHanR1a1VPX01GM283VnZBaUtQLW16S29lUG51RnJleElWOURodWpFVWhyeTRlZ3VpcjZKWnEtUUJmb1ZTcUhESUR0VVYxZnN1NjVpTUpDSUxkY2g1SnBr?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2026-12-28T23:59:21-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
       ]
     },
     {

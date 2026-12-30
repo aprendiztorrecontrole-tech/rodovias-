@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T21:21:02.658081-03:00",
+  "atualizado_em": "2026-12-29T21:28:49.060854-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -35,6 +35,24 @@
       "prob_chuva": 98,
       "chuva_prevista_mm": 0.8,
       "vento_max": 10.6,
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
+    },
+    {
+      "cidade": "Paranaguá",
+      "uf": "PR",
+      "temp": 26.4,
+      "sensacao": 33.0,
+      "umidade": 97,
+      "chuva_mm": 0.0,
+      "vento_kmh": 5.3,
+      "codigo": 2,
+      "condicao": "Parcialmente nublado",
+      "icone": "⛅",
+      "max": 31.6,
+      "min": 23.7,
+      "prob_chuva": 90,
+      "chuva_prevista_mm": 2.0,
+      "vento_max": 13.2,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
@@ -254,6 +272,24 @@
       "alerta": null
     },
     {
+      "cidade": "Conchal",
+      "uf": "SP",
+      "temp": 27.4,
+      "sensacao": 29.9,
+      "umidade": 66,
+      "chuva_mm": 0.0,
+      "vento_kmh": 11.4,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 35.2,
+      "min": 21.8,
+      "prob_chuva": 10,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 11.3,
+      "alerta": null
+    },
+    {
       "cidade": "Cubatão",
       "uf": "SP",
       "temp": 28.2,
@@ -360,24 +396,6 @@
       "chuva_prevista_mm": 2.2,
       "vento_max": 13.6,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
-    },
-    {
-      "cidade": "Betim",
-      "uf": "MG",
-      "temp": 25.5,
-      "sensacao": 25.1,
-      "umidade": 45,
-      "chuva_mm": 0.0,
-      "vento_kmh": 8.9,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 33.5,
-      "min": 21.8,
-      "prob_chuva": 0,
-      "chuva_prevista_mm": 0.0,
-      "vento_max": 14.7,
-      "alerta": null
     }
   ]
 }
