@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-29T21:28:13.106912-03:00",
+  "atualizado_em": "2026-12-29T21:57:44.548806-03:00",
   "estatisticas": {
-    "critico": 31,
+    "critico": 32,
     "alto": 16,
     "medio": 3,
-    "baixo": 29
+    "baixo": 28
   },
   "itens": [
+    {
+      "titulo": "VÍDEO | Crianças sobrevivem a acidente grave na BR-153, em Porangatu - Prensa Mercosur",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPekExcWZSYzRIZm5lUXJHSjlWdzFsdXFlUHg3S2ZQd3pKUHFYX0pKY3R3dUYybmVIVEVyQVhXZGxfWm9DOWVaLXFkS2Zidl9yLUliN09hcVN0SjJqOEFITGhvT2RQRVFfb19SMTlZTERMdXRzZDljWWNkZDdTam00TGxsZ2xrNW40OGR6WjJlTmx0RFo4M25VOXhsUk9HeFBJcTVjdjFkVQ?oc=5",
+      "fonte": "Prensa Mercosur",
+      "publicado_em": "2026-12-29T21:45:28-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Criança de 11 anos morre após árvore cair sobre carro na BR-376, no Paraná - Tribuna do Paraná",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX09rVkNpa3pENXRGSFIycVZzR0RQYXlzRzFZbDJHbldxcXlDNkYzYktRR0ZjOUE2WXlPbDRVUkVkZzNlRVh6eGZ3RlFzcnlfVGRoZjVpY0FVTmpyWWdfcWRsUDh4VG5fZ3dGQS1HRTgzNFRHTmJSYmEyQTJyTFFvUlhUd1JpVDVKdTNNOXkzUGFCa0pZS2g2M2kwLXN1T3lrUzFsdk5DcGZScGhzQ3fSAbMBQVVfeXFMTmF4YkZTQTI2czJwUnlEM1RoYkxXLWRsNUtlOHJuWjJieGpiUHN4QU83akRLaF9HRGplOFpoODJ2cHNsSFU3NTAzN284XzVuRC1KOGR5UmxhUEhTdEFnWnVnUmpGTFB2VklIODlMS0dlTmJCd3ZJSnk0NjNvbzViZnJLZWt3X3ZUQW9VY1VyZERpR2VKX3pvakhfeV9tOHpQZENxMU1mWFdnWGlzV2tVNm5kRkE?oc=5",
@@ -236,6 +247,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Engavetamento com oito veículos deixa três feridos na BR-376, em Guaratuba - Band",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmdZZWJTcHFnSldIUlpleEdtdEhrLUlzeUNiUTdyWUctd0N4ZUd0SkRqbjU3bk00VTBHbnJoN3JoTjJzdEhRTTdKTEhTa25EU3p3S1JqblhScE1qQmJPaTIxYTJlX3pHNU1oYjZOTnItM3J1UzBnNFpTbTAyV1N4eTZBREZsZVdRaUl5LWRNZ3ozUjFza2x4b0NVT21PQ0kxN21RZDAxRVFuRTlUckE?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-29T15:27:46-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -547,17 +569,6 @@
       ]
     },
     {
-      "titulo": "Governo federal autoriza desapropriar imóveis para via marginal da BR-277 em Guarapuava; obra é da EPR Iguaçu - Jornal Plural",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWl1bVUwR09kR1VUU3B4dGdzQ09WamVpYjQ5SjVSNl9rOEZqc3N4Y2R6LVo2NzZLZzRVb2c5M2lJekFibkJGX2QybnVXTXE4TDBFZ2UtWV9vR3diZDc1emFlc3ktTVpna2JTYVdpOXc2OGNwcHBoYzR1em9FV2VIMkZQSFNaWVBGVVhmTlNfUzFEdw?oc=5",
-      "fonte": "Jornal Plural",
-      "publicado_em": "2026-12-29T11:00:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Engavetamento deixa seis feridos na Fernão Dias - Poços Já",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeEZrbFpkUlgtMzNMTGl6aEQ0aXJMWWpfY1V6MVN6YzB1ZEtmbkh3dk9zdVpkaDdKVFhoV1FtUGNrV3V4U0doUFhvOXJjZGcweFVqdWlwRW9wT3doZzJkRVYxRUxKeUQ4VF92NUpQSDhWbk5rbFRjc1JkOUYyRDRIczBWWnFWbVFFNnM5dnQwT3oyQkVoTkhUZjhB?oc=5",
       "fonte": "Poços Já",
@@ -566,6 +577,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Ex-participante do The Voice Brasil morre após acidente na BR-290, no RS - CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUU1MnR2MG43aDh4QnNsR0NwVE0tZ1pnYlhsTzFraVRkM0htS1hHa1RlQnRsblVpZmdNNmRTYU5DblVCUGlLOE8tSFBmSm9JOVI0dzN1UjZnYk9BZ0tLaDlhbjl0Rm9UY0R5dUYzeTRCWXdHT0xkdFFqSEE5bW9PNEU1VzNSdEoxUEgyRHUxT2pIUGtDclBQUWUxNEhaekFjbTlXeXRGWExfX3hsWGdEc1FBV0VFTno2bEE?oc=5",
+      "fonte": "CNN Brasil",
+      "publicado_em": "2026-12-29T10:18:32-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-290"
       ]
     },
     {
@@ -610,17 +632,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Vídeo mostra acidente que matou dois motociclistas na BR-376, em Apucarana - Band",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLXFab2U5NVdWZTRGempBQUhtSjBoakZkWF9VZExJWGVyX1ljTlZ1OTZsdGE2TDBhQ0NYbzJVdjM1bGZ6WXU0WXZNaTNjbV9BTE9fSXpEMG8zZVJhWGZ0c0VQNGtHMFc3UmlVd1kwZFBRUHRRNWw1SC1GMEVOY3JzaTBoU3hCMVpqaVRUUUU1YVNjc1ZKZDFFRU5HZzZOY3htYzV1RnJhSFFEbDdaTlE?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-29T09:41:28-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -841,17 +852,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Fernão Dias: quarta (30) terá pico de tráfego na saída para o Ano-Novo - Por Dentro de Tudo",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeTVfUi1adzBXTFVtckJpNHdJXzA2Q1ZSWV9ZdDRJNzNlVVFUcHNPRUJWWlUwMmRENURSLVNhQ2FDQk1MYTdQRHNVQlFnV21ENE5pSGx2ZGIxaFhJZUpIM0ZSYVItRV8zUFRJQXhGY3FiZ1ZOV19pUTk5RWNhX3owT3dHUU1wVjlpdGRxS2NzYUxLSURlcnlYM2V3?oc=5",
-      "fonte": "Por Dentro de Tudo",
-      "publicado_em": "2026-12-29T07:10:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
