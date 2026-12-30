@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-30T13:53:12.404794-03:00",
+  "atualizado_em": "2026-12-30T14:00:52.800889-03:00",
   "estatisticas": {
     "critico": 24,
     "alto": 10,
-    "medio": 8,
-    "baixo": 25
+    "medio": 7,
+    "baixo": 24
   },
   "itens": [
     {
@@ -38,6 +38,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "PRF inicia fiscalização do transporte coletivo na BR-381 em Sabará - RCWTV",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTkc5UTVFcl8zUElZSFBrNmxRYmxRTkF4QkxELWk0bnZQQ2RsV0hzUlNFaW1pU2NCVmFzMWxIMlBpVEtvaDVYMTlDMHl6UG1jeG15SE9Hc0s5THJWaWVYMnh3RThVYU9Ib3VPZndMRFBUTWdoLUpqRkpVaURRZFhBeGJLQ2R6Wjk1ZFBYWkRYbDhkN2Zia1lTWTNZeXJfUQ?oc=5",
+      "fonte": "RCWTV",
+      "publicado_em": "2026-12-30T12:00:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -581,17 +592,6 @@
       ]
     },
     {
-      "titulo": "Problema mecânico em caminhão na BR-116 deixa pista interditada - G1",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUktHbXZEdHFORThteDB2M1lmSjBlalZTbkFuaUIzN1hSN3FhM01xdUFtaEQ5c1pOcmRsM0JaenU3cGw1MW5RTjlFRG1rTWFKVFRtd1Q3SV9ySUhJOFNfLTNJMXFvc0ZTazQyOW5OU05aLUdpek80b3VLZUM2by1lS2V6OTBfU3dWbjdFUC1FVWpDQ3BrMGhUZi1VTHpwMl93T04zSFk3bE5XMEQ5eFNVN0xqTTJkMFphbEZEakNfbDhBdTR2dFdYN1dNclLSAdsBQVVfeXFMUDBTRkVUTE5Hc1I3OHhmQVMwY1F3TVpZOFc2TTdlUGk0MmdMYkltOElGcEtEbkVNaHFqX3BWM1l5UGRoZ19rOGlwaTdqbmF4TVFpWHpCbmFLOFFsWWFUNXNWaXJtTXFhWlBMNFB1SUJxVHR6T1NYWGVsWGJ3X01yWllKVnRNZW1uQXN5d3RqcVhkVUxxbzZ1RDBOLWhXMkt3LUl5NjJTclRrN1U3aUdGU09WQjdDWWpaOWJyT0VjMFJJdGF1LVJnNTQyMlUyTTJ4cHBuRlJYZk0weWtR?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-29T15:38:34-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
       "titulo": "BR-381 começa a ser liberada 14 horas após acidente seguido de explosão - Estado de Minas",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON05PbDBpNFRPTW5XZTBjbi1TMGQtNFR3NktxZkNSY2xDZE01ZDVjanhaXzUySU9HSkY5OTZfTjluc2hPcDN1TDQwVGdGVkk0bkxnaUNDMzE2Z05pN1lmRzRpaEtOY0xyOUlaODdCY0ZBRFJMWEhndFRLMmxEaS1QakVaYTdnSk16Zk1ycGpTdVJuTDZySVNSZUduRTVobF9jMHhzTl9zdUVvS2swY1RKeHlRV0M2eFR5MUtlbFBn0gHDAUFVX3lxTE5EZzJFWU5TOHRwOHBsOVMxRnpnSVhCaXh3dDB2aEdOSVRPMWdSNndvMkQ1djV6ZHZPNVU3bDdvc0hXVllUQTlfc2NPOENnVmVlb1lsVzZkS1VUSmpLTi16UDJLWkJMOGVsN25hWnpHRzFxNDJrUEUxWnBac05EVTVoY2FHYTJFOE1Sc1h3dDdOTTJHS0VUeHpBN1ZDZVg5MmZUdF9jR2JyTVpkdjRkdkU4RFdzYl92R0pGdERCU2JEdWxNdw?oc=5",
       "fonte": "Estado de Minas",
@@ -611,17 +611,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Engavetamento com carreta e sete carros na BR-376 provoca 18 km de fila no caminho para SC - TopElegance",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMTM0dXB4cFRCUkpmZi10d3BIU08xSjNiM3BIam5kTjVBaUMzRmY2TTA0UEZmeHZYRTlaY2dWMFBPYUxkblp3Q1lBSnF2S2M3Zlc0VERYdHlYMU9WOG5aNjU3SENveTdjYjNkM2R3Ymxsdi1oMWpRZXdRTFN2c1MyU1BJWFBlb0xUdEJFeGxGc3VPb3RBdmwwVVpFd3JnV2IzUktzRXRINWVnOE83Y2RiN2p3aWlNMUVESmtsTFE1S21ZV3BuSDZOcjZB?oc=5",
-      "fonte": "TopElegance",
-      "publicado_em": "2026-12-29T15:25:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -730,17 +719,6 @@
       "publicado_em": "2026-12-29T14:14:00-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Trânsito na BR 381 começa a ser liberado, no sistema pare e siga em Belo Oriente - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQnJLN083ZkU2M1N5eENjSGdGUDBWMWdFRHp4Q2FkUU5tNmVVZEI0ZzFJMmttN3Bka1V0Tkc2U2xwYmFYMDh5T01TUGtmNnExTnI0U2RiOTFHcDE3UDdHTm1weXQyZ0dLWmh6S1RkZnlVbXphNDBlX2FtNjlkVklrNUkweElkNDBXT0hUUGZidnNBRGU0RVkyZE81bVo5dFZoc2hCU2hNeUNKOE9INVZacXlqYWxEcnBJQ2c?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-29T13:54:40-03:00",
-      "resumo": "",
-      "severidade": "medio",
       "eixos": [
         "BR-381"
       ]
