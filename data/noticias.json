@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-30T02:36:44.248306-03:00",
+  "atualizado_em": "2026-12-30T03:10:47.795308-03:00",
   "estatisticas": {
     "critico": 30,
-    "alto": 18,
+    "alto": 19,
     "medio": 3,
-    "baixo": 31
+    "baixo": 29
   },
   "itens": [
     {
@@ -327,17 +327,6 @@
       ]
     },
     {
-      "titulo": "Carreta tomba e pega fogo na BR-153, em Mallet - Portal da Cidade - União da Vitória / PR",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdnB3SDNQQjF6RWdJaHZoeTNPanJqa3VaZ0U4WlkyMTdUWGtWZVlzQ3o2RkFGWHFFMDRBM3ljYWt0OEU0elFLdTUzV3pTOWo5RkdyOVJMOWNiVXRBSUdpNDVTcFhDdzdXeThReThrU3ROOWZEakpMeUxZbW5XeGM1ZHgweVRHV2pVODFBVm92elY5bUFCZG9vR0VyQjkyU21LdGdQd2ZFYmpDSlh2SXMtckV5VTFjUQ?oc=5",
-      "fonte": "Portal da Cidade - União da Vitória / PR",
-      "publicado_em": "2026-12-29T15:04:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "BR-381 começa a ser liberada após 14 horas de interdição em Belo Oriente - DeFato Online",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV2FkLUM2Z0dfTV9odU9WaGk3NFpGSkk2VzV0a053NEo0UXdxaWtfbkpBMExSc3RFMDJxT2QxU2dzRlppd0tkbVJMWEZfMjVnTFZPWmEzOHBXSE12MHYtdElPOGpfeWZLWG5iUjRMa0NlMlNiZWV4MENOUU9iVy14ZmotbUpBV1J3XzJKWjVLVW5yWVR5XzZzUXRZR3VqQnFtRUh3?oc=5",
       "fonte": "DeFato Online",
@@ -528,17 +517,6 @@
       "titulo": "BR-153 ganha 60 quilômetros de pistas duplicadas em Goiás e no Tocantins - Jornal Opção",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY2R1U2tHSGpoVkZoUFd4UFF3WnYzOHZsUkVVdkliUU15aDFaQkVfWWh0REs1VTZBamtDc1BOa1hMdFk1Q0FqbHZJS1RUbll3MG42Ukh2STVlenRoWVA3M2FCR2hvUXFsNEVhSllhWEt4WXFHQ0UxeHBzQ0VvYXZZMjBOYjFFcFlDeDFXZk5ZcTB5NEoxc1NNcTZEb0ZZMDJMeVJNRXJYMVFiS3VvZHB2UVVUeGtKNzdzZG9wTnd1UUtMOVFXMnFJ?oc=5",
       "fonte": "Jornal Opção",
-      "publicado_em": "2026-12-29T11:59:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Carreta carregada com materiais recicláveis tomba e pega fogo na BR-153, em Mallet - Rádio Najuá",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2FlR0hkdV9NNW5RYUhXX2tSbExWdHVmaER5eVB4cnEzUm1QcTZ1bHlrZE5jY0I0dzNIcFRQUjNUTHhkbENaV3hEdnBJUTBvalVpdzZueVNxaEU0RE40XzRkaXJMak9MR1Z6WU5CdGpuUEVGRS1CSkZJNEVEeVlCMTFhV0JuRW5yUFJ2X2J6d3RPaS03RGNwNFJqejlaNkM4UU5uVVFPeGh0aVJTTnVzUA?oc=5",
-      "fonte": "Rádio Najuá",
       "publicado_em": "2026-12-29T11:59:00-03:00",
       "resumo": "",
       "severidade": "baixo",
@@ -852,6 +830,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro e carreta de combustível interdita BR-381 e mata motorista em MG - G1",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYU5DeXkyR1R2bkZCTkR1TTZQZDg4NzBkSndNZEE5VUFHTmdtQ0pqNV9YR0FDZ2xEMWNJZmxCanpDb01vdDlGdlBiYUtBWUswblRMSllQMHM3RGpsdjMzZHVXc2p5a2JlMXZSejZCQVNlcnItSURRQkFWRTIzVUphWUJnSFpWZ1VMQUlrRlJ1QjBnZ3BXRTFtVnlCYzdtY29SYkhMWUJlQ1V6NE9YQnNaVUFSZjZVeDdVdEFNSkV2OHVUazVqbjIzOUxtTDY5bklYSTVDLWZB0gHkAUFVX3lxTE5Lc082VUhyQ3lGLW9SNmxnRjdJTkhkaGw5dlJGNmhOSmhUbzZhU2xpcFZWSXlFcWREenlOZ1FRdGVQMGlxNW1lV1M2VWlDX0RWWG5ZQU1vQnRkdGVJNU9QMVZpWXBNVmVPaFRtN1FIS1EyY2dVXy1RbjREQzM1X2FnNlkzOHJIZl9WT3ZrZG8xdTl2alNrYUdWdlgxZHMzYUQzbU0tenlGMmItVnFQQTVOY3NfYURUMWg1QWZmVlMta0pScjZVVDJYTXFnUHZJenpQd0FlOFh6SmdUUWlCdU5MWi12cA?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-29T08:01:19-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
