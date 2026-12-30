@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T21:08:11.213497-03:00",
+  "atualizado_em": "2026-12-29T21:12:09.480332-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -272,6 +272,24 @@
       "alerta": null
     },
     {
+      "cidade": "Conchal",
+      "uf": "SP",
+      "temp": 27.1,
+      "sensacao": 30.9,
+      "umidade": 74,
+      "chuva_mm": 0.0,
+      "vento_kmh": 8.0,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 34.5,
+      "min": 21.8,
+      "prob_chuva": 10,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 9.3,
+      "alerta": null
+    },
+    {
       "cidade": "Cubatão",
       "uf": "SP",
       "temp": 27.7,
@@ -378,24 +396,6 @@
       "chuva_prevista_mm": 1.8,
       "vento_max": 13.2,
       "alerta": "Chance alta de chuva — atenção em curvas e serras"
-    },
-    {
-      "cidade": "Betim",
-      "uf": "MG",
-      "temp": 26.2,
-      "sensacao": 25.8,
-      "umidade": 43,
-      "chuva_mm": 0.0,
-      "vento_kmh": 7.9,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 33.6,
-      "min": 21.8,
-      "prob_chuva": 0,
-      "chuva_prevista_mm": 0.0,
-      "vento_max": 16.3,
-      "alerta": null
     }
   ]
 }
