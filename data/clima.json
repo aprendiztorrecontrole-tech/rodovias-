@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T05:36:44.544171-03:00",
+  "atualizado_em": "2026-12-30T05:39:29.194642-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -326,24 +326,6 @@
       "alerta": null
     },
     {
-      "cidade": "Guararema",
-      "uf": "SP",
-      "temp": 21.4,
-      "sensacao": 25.0,
-      "umidade": 97,
-      "chuva_mm": 0.0,
-      "vento_kmh": 5.2,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 34.4,
-      "min": 21.1,
-      "prob_chuva": 0,
-      "chuva_prevista_mm": 0.0,
-      "vento_max": 6.6,
-      "alerta": null
-    },
-    {
       "cidade": "Candiota",
       "uf": "RS",
       "temp": 20.9,
@@ -395,6 +377,24 @@
       "prob_chuva": 14,
       "chuva_prevista_mm": 3.9,
       "vento_max": 15.0,
+      "alerta": null
+    },
+    {
+      "cidade": "Betim",
+      "uf": "MG",
+      "temp": 21.2,
+      "sensacao": 21.5,
+      "umidade": 77,
+      "chuva_mm": 0.0,
+      "vento_kmh": 14.7,
+      "codigo": 0,
+      "condicao": "Céu limpo",
+      "icone": "☀️",
+      "max": 33.0,
+      "min": 21.1,
+      "prob_chuva": 0,
+      "chuva_prevista_mm": 0.0,
+      "vento_max": 15.8,
       "alerta": null
     }
   ]
