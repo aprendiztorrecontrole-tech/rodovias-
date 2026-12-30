@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T08:01:00.479346-03:00",
+  "atualizado_em": "2026-12-30T08:02:36.031120-03:00",
   "cidades": [
     {
       "cidade": "Araucária",
@@ -14,10 +14,10 @@
       "icone": "⛅",
       "max": 31.9,
       "min": 19.5,
-      "prob_chuva": 29,
+      "prob_chuva": 86,
       "chuva_prevista_mm": 3.5,
       "vento_max": 18.1,
-      "alerta": null
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Curitiba",
@@ -32,10 +32,10 @@
       "icone": "☁️",
       "max": 31.8,
       "min": 19.2,
-      "prob_chuva": 33,
+      "prob_chuva": 92,
       "chuva_prevista_mm": 10.0,
       "vento_max": 16.2,
-      "alerta": null
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Paranaguá",
@@ -50,10 +50,10 @@
       "icone": "🌤️",
       "max": 33.6,
       "min": 23.5,
-      "prob_chuva": 18,
+      "prob_chuva": 98,
       "chuva_prevista_mm": 5.1,
       "vento_max": 12.4,
-      "alerta": null
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Balsa Nova",
@@ -68,10 +68,10 @@
       "icone": "⛅",
       "max": 32.7,
       "min": 19.7,
-      "prob_chuva": 41,
+      "prob_chuva": 84,
       "chuva_prevista_mm": 2.8,
       "vento_max": 17.8,
-      "alerta": null
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "Contenda",
@@ -86,10 +86,10 @@
       "icone": "🌤️",
       "max": 32.2,
       "min": 19.5,
-      "prob_chuva": 27,
+      "prob_chuva": 96,
       "chuva_prevista_mm": 2.0,
       "vento_max": 18.1,
-      "alerta": null
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Campo Largo",
@@ -104,10 +104,10 @@
       "icone": "⛅",
       "max": 31.7,
       "min": 19.3,
-      "prob_chuva": 29,
+      "prob_chuva": 86,
       "chuva_prevista_mm": 5.5,
       "vento_max": 17.9,
-      "alerta": null
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Lapa",
@@ -122,10 +122,10 @@
       "icone": "🌤️",
       "max": 31.1,
       "min": 19.5,
-      "prob_chuva": 29,
+      "prob_chuva": 89,
       "chuva_prevista_mm": 1.7,
       "vento_max": 19.9,
-      "alerta": null
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Quitandinha",
@@ -140,10 +140,10 @@
       "icone": "☀️",
       "max": 31.9,
       "min": 19.8,
-      "prob_chuva": 27,
+      "prob_chuva": 96,
       "chuva_prevista_mm": 1.9,
       "vento_max": 18.6,
-      "alerta": null
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Irati",
@@ -158,7 +158,7 @@
       "icone": "☀️",
       "max": 31.8,
       "min": 19.1,
-      "prob_chuva": 25,
+      "prob_chuva": 55,
       "chuva_prevista_mm": 2.1,
       "vento_max": 19.7,
       "alerta": null
@@ -176,10 +176,10 @@
       "icone": "☀️",
       "max": 31.4,
       "min": 18.8,
-      "prob_chuva": 33,
+      "prob_chuva": 71,
       "chuva_prevista_mm": 5.2,
       "vento_max": 17.4,
-      "alerta": null
+      "alerta": "Chance alta de chuva — atenção em curvas e serras"
     },
     {
       "cidade": "São Mateus do Sul",
@@ -194,7 +194,7 @@
       "icone": "🌤️",
       "max": 32.5,
       "min": 19.3,
-      "prob_chuva": 27,
+      "prob_chuva": 61,
       "chuva_prevista_mm": 2.4,
       "vento_max": 18.9,
       "alerta": null
@@ -212,7 +212,7 @@
       "icone": "☀️",
       "max": 37.6,
       "min": 25.9,
-      "prob_chuva": 4,
+      "prob_chuva": 12,
       "chuva_prevista_mm": 0.1,
       "vento_max": 14.7,
       "alerta": null
@@ -230,7 +230,7 @@
       "icone": "☀️",
       "max": 34.1,
       "min": 22.1,
-      "prob_chuva": 0,
+      "prob_chuva": 2,
       "chuva_prevista_mm": 0.0,
       "vento_max": 5.4,
       "alerta": null
@@ -248,7 +248,7 @@
       "icone": "☀️",
       "max": 34.1,
       "min": 23.5,
-      "prob_chuva": 6,
+      "prob_chuva": 20,
       "chuva_prevista_mm": 0.0,
       "vento_max": 13.4,
       "alerta": null
@@ -266,7 +266,7 @@
       "icone": "☀️",
       "max": 33.1,
       "min": 23.4,
-      "prob_chuva": 2,
+      "prob_chuva": 20,
       "chuva_prevista_mm": 0.0,
       "vento_max": 10.3,
       "alerta": null
@@ -284,7 +284,7 @@
       "icone": "☀️",
       "max": 34.0,
       "min": 22.2,
-      "prob_chuva": 0,
+      "prob_chuva": 4,
       "chuva_prevista_mm": 0.0,
       "vento_max": 12.9,
       "alerta": null
@@ -302,27 +302,9 @@
       "icone": "☀️",
       "max": 32.6,
       "min": 26.5,
-      "prob_chuva": 2,
+      "prob_chuva": 10,
       "chuva_prevista_mm": 0.0,
       "vento_max": 8.8,
-      "alerta": null
-    },
-    {
-      "cidade": "Jacareí",
-      "uf": "SP",
-      "temp": 26.5,
-      "sensacao": 31.1,
-      "umidade": 78,
-      "chuva_mm": 0.0,
-      "vento_kmh": 3.5,
-      "codigo": 0,
-      "condicao": "Céu limpo",
-      "icone": "☀️",
-      "max": 34.8,
-      "min": 22.6,
-      "prob_chuva": 0,
-      "chuva_prevista_mm": 0.0,
-      "vento_max": 7.7,
       "alerta": null
     },
     {
@@ -338,7 +320,7 @@
       "icone": "☀️",
       "max": 34.4,
       "min": 21.1,
-      "prob_chuva": 0,
+      "prob_chuva": 4,
       "chuva_prevista_mm": 0.0,
       "vento_max": 6.6,
       "alerta": null
@@ -374,7 +356,7 @@
       "icone": "☁️",
       "max": 33.0,
       "min": 22.2,
-      "prob_chuva": 96,
+      "prob_chuva": 100,
       "chuva_prevista_mm": 28.4,
       "vento_max": 19.6,
       "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
@@ -392,10 +374,10 @@
       "icone": "☁️",
       "max": 32.1,
       "min": 23.9,
-      "prob_chuva": 14,
+      "prob_chuva": 96,
       "chuva_prevista_mm": 3.9,
       "vento_max": 15.0,
-      "alerta": null
+      "alerta": "Chuva forte prevista — pista escorregadia, aumente a distância"
     },
     {
       "cidade": "Betim",
@@ -410,7 +392,7 @@
       "icone": "☀️",
       "max": 33.0,
       "min": 21.1,
-      "prob_chuva": 0,
+      "prob_chuva": 2,
       "chuva_prevista_mm": 0.0,
       "vento_max": 15.8,
       "alerta": null
