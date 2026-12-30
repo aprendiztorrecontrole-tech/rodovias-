@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-30T08:51:14.790433-03:00",
+  "atualizado_em": "2026-12-30T09:01:03.628649-03:00",
   "estatisticas": {
-    "critico": 29,
-    "alto": 15,
-    "medio": 3,
+    "critico": 28,
+    "alto": 16,
+    "medio": 5,
     "baixo": 25
   },
   "itens": [
@@ -16,6 +16,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "BR-116: Grave acidente envolvendo dois carros e um caminhão deixa carro irreconhecível na BR-116 - www.abcmais.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWNQN080bUxUc01iX1c2RXU4U0stMEl1MFloeGtsYWVmVXR2SXNSNUZKZENIMk4xZHUxTW5ncXRfVExCZmtpQlgtb1ZuT2JVQ3ktRjlnSDlIWTF4bEgzWmhLVUxGZ2ZDY1VNajFERUExUlhrVkQyQzEwMnVadTRseUp0d2VRN1F2bTk4Z2NVTGRIZFZMVldhMm9DanFBNHVWVkR2YzBSU1UzT1JvLV9tZUhQcTZKU1huT1BNX0VBQTFrejhPeEE?oc=5",
+      "fonte": "www.abcmais.com",
+      "publicado_em": "2026-12-30T08:30:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -104,17 +115,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Criança de 11 anos morre após árvore cair sobre carro na BR-376, no Paraná - Tribuna do Paraná",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX09rVkNpa3pENXRGSFIycVZzR0RQYXlzRzFZbDJHbldxcXlDNkYzYktRR0ZjOUE2WXlPbDRVUkVkZzNlRVh6eGZ3RlFzcnlfVGRoZjVpY0FVTmpyWWdfcWRsUDh4VG5fZ3dGQS1HRTgzNFRHTmJSYmEyQTJyTFFvUlhUd1JpVDVKdTNNOXkzUGFCa0pZS2g2M2kwLXN1T3lrUzFsdk5DcGZScGhzQ3fSAbMBQVVfeXFMTmF4YkZTQTI2czJwUnlEM1RoYkxXLWRsNUtlOHJuWjJieGpiUHN4QU83akRLaF9HRGplOFpoODJ2cHNsSFU3NTAzN284XzVuRC1KOGR5UmxhUEhTdEFnWnVnUmpGTFB2VklIODlMS0dlTmJCd3ZJSnk0NjNvbzViZnJLZWt3X3ZUQW9VY1VyZERpR2VKX3pvakhfeV9tOHpQZENxMU1mWFdnWGlzV2tVNm5kRkE?oc=5",
-      "fonte": "Tribuna do Paraná",
-      "publicado_em": "2026-12-29T20:01:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -470,6 +470,17 @@
       ]
     },
     {
+      "titulo": "BR-376 nos Campos Gerais tem obras de pavimento nesta terça-feira; veja trechos - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUmFQTVZOMGxITzBOXzUzSk9zaXY4MmpZdVBBU1VmemJZdXM2c3NUQmRzUGRYZDludUY3YnRhUkNRRjBDbmdUS3dlWU5IYmRjaGF2XzU2Yy1qbVNXSXBEWFRodXE0MXAxVnhSMmJuT01lNmNiNjBZb1ZZem1LZElKc3VIdEw2QlplOEkwdlh6cUlEWmE4TDFtVm5CYlBBMExsMEpxZTdZWFlSU1I1RnZpZ2wzTjBKS3hkVUHSAcIBQVVfeXFMTk9ZYkpuSTRZM3FJTndMbzZZT1BpVGo5dnp0T1FocDBmcTZmNnMycVdmNzhsV1JzMFlaNjJGb1RoTkV5ZS1ld29xd3BuNjR2Z1M4VDRuUEVoZmh4eGRka2Q1azdEWlI2UWVYRlJ6YVFCUE5TQkp4aEVDbnlwZ0Fwc1daSWUwWXRIM0M3ZGd4MzZicUhhQ0VLNU1UMEd2NGpScEVfRUo2NWRrOGhzYmF0UzR6WnRPNTNvSFRTNWhia3U0RXc?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-29T13:50:53-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Caminhão bate em carreta na BR-153, em Professor Jamil - G1",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdnNoaVhXbXZGYmNnMFh4ODJRZE0yMlBqb2ZWNFZBZGtQdUZsSk5iVC1KbXRTQnJXLWZ4VTZsZVRvdVFicmtYMEl4QWNFakFjVVZ3MXdPT1ZKR0dBaVg2VmdkVmZNd2dFeUNlSGZUbGItQzJHdWY5cGs1MjZuWG10WVlTN3NKTlo4SUNfc2N3WmZTU0pzREJ3T1dPa19abnhaQW5OX2Nzckk3M3ZPZV9uUGZyTUx2Q0FtcjBCZ2tiYzHSAc8BQVVfeXFMUGdyTTA0TXItRUxqOTRiWUdYRkFveVpjT3ZSYVVyUHR2Z3RZNlEwWC1rYXpNUC1tVTZlRnJqUG81cXVQTFR5czRrREV2bWxLZWgzUmhULXB3WDB4VFdCOXhaRjBxMEtseGJ4UkJNaU9JQjlXMy1CSTdHUmppNVhSQ1pkZDZDTkJPamV3NG14Y2Q1ajNaZ0FkbGRNakNpTjFXWExscTRxTng5d2Rxa1I5Rlh5U0pBTGFVMUJYUmRZVTFBRk1nLS1wSUFoT1ZiX25R?oc=5",
       "fonte": "G1",
@@ -610,6 +621,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "BR-277 registra 13 quilômetros de lentidão na descida para o Litoral do Paraná - XV Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdHp6bW1PTEczblZsM0szLURvSURwQWtNVVV5bVN2RXNSQXQteUpRQ3hldlNfZC0tU3ZXbWJwS0xQR3lyNHpzVi1Hd1hUV21sY2V0OGpUZXJ2SnJLY2Y5OXFZVkQzYm5vQWdEWDVwRk1PUmZNMnhGeFhCbzBMYWk5VVl5ZTFYQ1dCNGNYX3NaN1JCVVJJWm10WUpEVzUxemlWWUUwWHo0ZVc?oc=5",
+      "fonte": "XV Curitiba",
+      "publicado_em": "2026-12-29T11:54:50-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
