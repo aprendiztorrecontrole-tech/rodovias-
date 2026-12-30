@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-30T16:15:01.443523-03:00",
+  "atualizado_em": "2026-12-30T16:16:50.638384-03:00",
   "estatisticas": {
     "critico": 20,
-    "alto": 9,
-    "medio": 8,
+    "alto": 10,
+    "medio": 7,
     "baixo": 24
   },
   "itens": [
@@ -104,6 +104,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Pedra lançada em roçada trinca para-brisa na BR-277, e motorista alerta para risco de acidentes graves - SOT",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaWpJeFR2YW1JQllhcmZMNU40WTJoUGF3ZGVSeXctb0FJdllTTi1GUDRhTkdGZkhLcE9heTRMd1FNNS1JSF9lZUt4dlZ1NEZFRFFwSjhoZnhBc2taZ2FVSHdMeGs0VFZKNWwyeWxINUFWR3hvdzVzcEViLTJhVVVQR0RadUJXemVZMXFXOG9jbXNva2RtZlhFSXIzcE83UFY0bk41LVZiWVRkS0NSVlB3ZDdYSl9mVkNIUG1reG1KSWZKMUE2Q0pVbGxGYk5wRFU?oc=5",
+      "fonte": "SOT",
+      "publicado_em": "2026-12-30T12:30:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -394,17 +405,6 @@
       ]
     },
     {
-      "titulo": "Caminhão tomba na BR-277 e deixa trânsito lento na região de Ibema - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0wzYXB4bzMwYkFObXJ0OEdOQU52d05pM1FfUF9GWFpXd1gxeU9zTzBtVnZSTF9ERGxMX21UNGNfc0hMMHp3blFwa0dScUJwT1htOTQya1lDdDVULUlMdDI0SkgySEh1YzVFWHA3N05OYkJvYnN1bnBQYjFZekNNUzdnMVRCMXJzMGJpQ09FbHhqdEhaZTJNWUhiMk45WTBGUktr?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-30T04:27:40-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Acidente com morte na BR-277 provoca mais de 15 km de lentidão no sentido Paranaguá - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFV3Y2RUZGFxWksyZTNVbXBaOFdqMlY3ZWI2S0lHR254a29VMkRzN0MtckJzWUZWakEzY04tTTFwRVlIWXE4VlRmZFhQX0pJMG5Sb1BydlpfdER0cDR4ZG9ZQjlXRVZkNHNjd1JFOXFXYnlZazRHZ0lfLU1ZM0Y1UFZHbEVlZ0d0RDByUDFWdlQyVnhKaWpMSA?oc=5",
       "fonte": "CBN Curitiba",
@@ -428,9 +428,9 @@
     },
     {
       "titulo": "Criança de 11 anos morre após árvore cair sobre carro na BR-376, no Paraná - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTU5hVHFuZ2paeU9EMm1PSHhSMHB6aG9mLTExTEVpYkhUdHVFQ2s1eXlkSGxfR3hfNFZmSXp1di11dnNyMzAxNkR2elFXS3lETlZHVWNCcFI5OVpiVXdXeFNPOHU0MWJPYWMxYU8ybzhfWEVaeUV5ZEozeGJwU09VQ2paWVVuRF9rd3RDMjd2elJ5WEFlQzZtZk1CTmk4ZE9nM2pmUjl1TmUwY2pzTm0zcjdxVDVXc2tHZEEyRU44RmzSAcABQVVfeXFMT01OYVRxbmdqWnlPRDJtT0h4UjBwemhvZi0xMUxFaWJIVHR1RUNrNXl5ZEhsX0d4XzRWZkl6dXYtdXZzcjMwMTZEdnpRV0t5RE5WR1VjQnBSOTlaYlV3V3hTTzh1NDFiT2FjMWFPMm84X1hFWnlFeWRKM3hicFNPVUNqWllVbkRfa3d0QzI3dnpSeVhBZUM2bWZNQk5pOGRPZzNqZlI5dU5lMGNqc05tM3I3cVQ1V3NrR2RBMkVOOEZs?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ2swQVpOQXdBejFxVlZWcTVTVUJPQ3ZfS3Y4c212RVdfYnk0TWx0bmxkbklXa2JCZ2NzbjNZVXgxaXgtd2dYMU9zWnd1WDhOMkUyS2UxMW5ZLXZENjlpUHkyTUhXNEJwVU9vTWkxYmpJaGZ1WVcwaHgyaGZNMXREUURIbGF4RTBmbC1nYU9XWVh4ZjlFaGh3ZHRYd1BuZHRTdC1YRWxoS3E0dUFIVW0yYkdJTjdUcnJ5S3hr0gHAAUFVX3lxTE9NTmFUcW5nalp5T0QybU9IeFIwcHpob2YtMTFMRWliSFR0dUVDazV5eWRIbF9HeF80VmZJenV2LXV2c3IzMDE2RHZ6UVdLeUROVkdVY0JwUjk5WmJVd1d4U084dTQxYk9hYzFhTzJvOF9YRVp5RXlkSjN4YnBTT1VDalpZVW5EX2t3dEMyN3Z6UnlYQWVDNm1mTUJOaThkT2czamZSOXVOZTBjanNObTNyN3FUNVdza0dkQTJFTjhGbA?oc=5",
       "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-29T20:45:50-03:00",
+      "publicado_em": "2026-12-29T20:45:00-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
