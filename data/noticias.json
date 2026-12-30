@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-29T22:14:56.975139-03:00",
+  "atualizado_em": "2026-12-29T22:30:04.877312-03:00",
   "estatisticas": {
     "critico": 30,
     "alto": 17,
     "medio": 3,
-    "baixo": 29
+    "baixo": 28
   },
   "itens": [
     {
@@ -34,6 +34,17 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzhVMmVEU3hRZFNBR0ZOd1pJMUdmMG0tTjBoWlJSWGJhbV9GRnJKRWVtMi0yeDA2dHBqQW1LQ2hMUXF0QnJuQlRJT3QtVUVfRVhpcnMtQ29PTEQ1eWd3ajZ6TWNUcnpERDBEZWE4TG0yNExLOHEzS2Q5Rjl6SEdPR1Q0VU9valRVazlIU0s0ZVlGSnNIODJlVUc3QkszTXBFUWZEdGFlVEVuT01kVDNFWVNWTkowZE95THRiZ3RvMlhzSGNITktN0gHWAUFVX3lxTE1DcVZXbXhaTHhxbVpzVjR2X2dhbmZmb29CanlVVmxXTjVHWEF2ZXA1eHJoVGFsdXhYYV9PMU9VNzZubEVNalpUb3RsX3FrRi1OamRXTEdodm1oU1M1cHlfSTF0SlZ1Mm1vMWJyeXdGSEp5Vm5xdmZZUkdGWTZzT1JNOEJXakIyenNHb2h5cTZjbHNnQTVHVXI5MHk3MjEtN0haM0VFY1dYTnlDa2pDS1VBb3BCVDFfYnBaalBWdlhpT2pQQTVsUVVVdDhjLWNFV09aZUJlM0E?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-29T19:56:56-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Criança morre após árvore cair sobre carro na BR-376, em Mandaguari - Jornal Noroeste",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSGtyNGROZ1gxbXVnT01meW1TYkdvcEpKYktubHBiaGlLemRyb3c5OWVnQjNHX3FqWXRNX2ZUcUZ6U203Rlk1UGZTR0lsSEs1SmVaV3BTVThDVXRyV0tjV0M4VWllUnlnUkFHVXRILVVVZVNCTVZjTmt6NG1PRTQzTlZ2M0lZdXF4Vy13c1BWQU5GRHhQOUFXZWVtZ0cxaDRVb0tmZ1RlS24?oc=5",
+      "fonte": "Jornal Noroeste",
+      "publicado_em": "2026-12-29T19:33:08-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -192,17 +203,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-101"
-      ]
-    },
-    {
-      "titulo": "Ecovias Araguaia libera 60 quilômetros de pistas duplicadas na BR-153 em Goiás e no Tocantins - Conexão Tocantins",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVm9RMUpWcEFkNzhLRDRrRVNMdlFTZGFCV1VabmdoeDJ1YmVRSWF6cm1fMEtYcnRqZUlLMEZUd3RvTW1wZDNCaTBoYlZSTG5pYTFsb0lOVkRFQmhSdUpVZU5fa2tHNkdEejRXMEVFX3FYcFkwb2ZyRDZaNHNwOVJiSThuWml6a0U3ekhvektDbndLQmxmSHphMzNMQ01SRzdUbnFqbF9EY0w4WkJDVE1FaEpFN04xdndoTVI5UUEwS2g2UFZFaHl5TA?oc=5",
-      "fonte": "Conexão Tocantins",
-      "publicado_em": "2026-12-29T16:05:03-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -569,14 +569,14 @@
       ]
     },
     {
-      "titulo": "Ex-participante do The Voice Brasil morre após acidente na BR-290, no RS - CNN Brasil",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUU1MnR2MG43aDh4QnNsR0NwVE0tZ1pnYlhsTzFraVRkM0htS1hHa1RlQnRsblVpZmdNNmRTYU5DblVCUGlLOE8tSFBmSm9JOVI0dzN1UjZnYk9BZ0tLaDlhbjl0Rm9UY0R5dUYzeTRCWXdHT0xkdFFqSEE5bW9PNEU1VzNSdEoxUEgyRHUxT2pIUGtDclBQUWUxNEhaekFjbTlXeXRGWExfX3hsWGdEc1FBV0VFTno2bEE?oc=5",
-      "fonte": "CNN Brasil",
-      "publicado_em": "2026-12-29T10:18:32-03:00",
+      "titulo": "Ecovias Araguaia libera 60 quilômetros de pistas duplicadas na BR-153 em Goiás e no Tocantins - Conexão Tocantins",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVm9RMUpWcEFkNzhLRDRrRVNMdlFTZGFCV1VabmdoeDJ1YmVRSWF6cm1fMEtYcnRqZUlLMEZUd3RvTW1wZDNCaTBoYlZSTG5pYTFsb0lOVkRFQmhSdUpVZU5fa2tHNkdEejRXMEVFX3FYcFkwb2ZyRDZaNHNwOVJiSThuWml6a0U3ekhvektDbndLQmxmSHphMzNMQ01SRzdUbnFqbF9EY0w4WkJDVE1FaEpFN04xdndoTVI5UUEwS2g2UFZFaHl5TA?oc=5",
+      "fonte": "Conexão Tocantins",
+      "publicado_em": "2026-12-29T10:12:00-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "BR-290"
+        "BR-153"
       ]
     },
     {
@@ -852,17 +852,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Fernão Dias: quarta (30) terá pico de tráfego na saída para o Ano-Novo - Por Dentro de Tudo",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeTVfUi1adzBXTFVtckJpNHdJXzA2Q1ZSWV9ZdDRJNzNlVVFUcHNPRUJWWlUwMmRENURSLVNhQ2FDQk1MYTdQRHNVQlFnV21ENE5pSGx2ZGIxaFhJZUpIM0ZSYVItRV8zUFRJQXhGY3FiZ1ZOV19pUTk5RWNhX3owT3dHUU1wVjlpdGRxS2NzYUxLSURlcnlYM2V3?oc=5",
-      "fonte": "Por Dentro de Tudo",
-      "publicado_em": "2026-12-29T07:10:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
