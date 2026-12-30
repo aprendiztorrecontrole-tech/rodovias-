@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-29T22:42:32.162385-03:00",
+  "atualizado_em": "2026-12-29T23:03:54.722791-03:00",
   "estatisticas": {
-    "critico": 29,
-    "alto": 17,
+    "critico": 30,
+    "alto": 18,
     "medio": 3,
-    "baixo": 28
+    "baixo": 27
   },
   "itens": [
     {
@@ -38,6 +38,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Uma pessoa morre e outra fica ferida em grave acidente na Rodovia Anhanguera - RCA1",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWUp4UFNRa01ETjRxNi1iV3p3ODBqcXI4MFVsdVQ4dHFlaGZZYUIwdkcyMzhGS0I0TG1TQ1Y0ckhxNU1wWnhnWTlXei1IbVpKNF8xVWZ1OFA0SUJTMkhZM2k5anFydmNIbm8zNFdjbzh2YXRsS3g2NmlaVGlxWllWeDJuRkdmZk1feUZ0ZEY2U0JfOGc4TmNJV3Z0ZEdIUdIBngFBVV95cUxQWUp4UFNRa01ETjRxNi1iV3p3ODBqcXI4MFVsdVQ4dHFlaGZZYUIwdkcyMzhGS0I0TG1TQ1Y0ckhxNU1wWnhnWTlXei1IbVpKNF8xVWZ1OFA0SUJTMkhZM2k5anFydmNIbm8zNFdjbzh2YXRsS3g2NmlaVGlxWllWeDJuRkdmZk1feUZ0ZEY2U0JfOGc4TmNJV3Z0ZEdIUQ?oc=5",
+      "fonte": "RCA1",
+      "publicado_em": "2026-12-29T19:02:10-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
       ]
     },
     {
@@ -214,17 +225,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Engavetamento com oito veículos deixa três feridos na BR-376, em Guaratuba - Band",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmdZZWJTcHFnSldIUlpleEdtdEhrLUlzeUNiUTdyWUctd0N4ZUd0SkRqbjU3bk00VTBHbnJoN3JoTjJzdEhRTTdKTEhTa25EU3p3S1JqblhScE1qQmJPaTIxYTJlX3pHNU1oYjZOTnItM3J1UzBnNFpTbTAyV1N4eTZBREZsZVdRaUl5LWRNZ3ozUjFza2x4b0NVT21PQ0kxN21RZDAxRVFuRTlUckE?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-29T15:27:46-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -610,6 +610,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Vídeo mostra acidente que matou dois motociclistas na BR-376, em Apucarana - Band",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLXFab2U5NVdWZTRGempBQUhtSjBoakZkWF9VZExJWGVyX1ljTlZ1OTZsdGE2TDBhQ0NYbzJVdjM1bGZ6WXU0WXZNaTNjbV9BTE9fSXpEMG8zZVJhWGZ0c0VQNGtHMFc3UmlVd1kwZFBRUHRRNWw1SC1GMEVOY3JzaTBoU3hCMVpqaVRUUUU1YVNjc1ZKZDFFRU5HZzZOY3htYzV1RnJhSFFEbDdaTlE?oc=5",
+      "fonte": "Band",
+      "publicado_em": "2026-12-29T09:41:28-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
