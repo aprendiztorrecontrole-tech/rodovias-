@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-29T23:33:46.935955-03:00",
+  "atualizado_em": "2026-12-29T23:51:29.288750-03:00",
   "estatisticas": {
     "critico": 30,
-    "alto": 18,
+    "alto": 19,
     "medio": 3,
-    "baixo": 28
+    "baixo": 24
   },
   "itens": [
     {
@@ -71,6 +71,17 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Vídeo registra imprudência antes de acidente fatal na BR-116 | #DomingoEspetacular #shorts - R7",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcFF0dHdTOFZvWDUwdDY0RFJ5Y3dnQlA1LVlvLWV3dl9Pd3lfckxfMFVRS0xQVVhXMlRFcTRsUVVNZGVuNmNfaHV2OWJiRTBlbDc3ZkFnLWhaVVRHeXFvVXdHbEVJTk00ajNCeUs5cklmUnpodkZ4a3R2ckttdkxKTVJ6WTBoN1I2M0g0U2ZBdjMxZjZfMVA3Q3RlOU9raVk0TlRSZUc4SE9NQjNZc2twNU9BLWJqUnFRUElLRzNmY0c4SkFTYjRXSzBRSXVTbm81ckZnZA?oc=5",
+      "fonte": "R7",
+      "publicado_em": "2026-12-29T18:57:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -159,28 +170,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "A duplicação da BR-153 avançou em Goiás e no Tocantins com a liberação de aproximadamente 60 quilômetros de pistas duplicadas. Ao longo dos últimos meses, a Ecovias Araguaia realizou as entregas em diferentes trechos da rodovia. Segundo a conce - Instagram",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NMUVsakpyOUpYSU1hbFc0MG5kNGhiUFpaNlgyN0ZaU1lxSnRSMEJNWm8zSkR4VXZxYkVTUGRwR1pnTE1iUGxCY1FyanVEQnFtNEE?oc=5",
-      "fonte": "Instagram",
-      "publicado_em": "2026-12-29T16:37:55-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Goiás concentra quase 90% dos novos trechos duplicados da BR-153; veja onde - Tribuna do Planalto",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2RjZ3RpekFkMEJiMmpKcGF6MU1UQjBycFBlMjNEZ2E3eUhIc3VYWW9JMmpDczA5Y3hFeDdGUVdqcUFXNEd1WHFsbVdjdmxuVGRnaGEzQWtsamw5Q21OMm5KdWxQT2k0X215SFJLVl81R0tXY29WMmJQSVZQNnBOZzVZdG9tRVhfcDVnQVNPdnNTSGlWSXZBV0ZMNzcySUJPUi1lQnRuZFplX0E?oc=5",
-      "fonte": "Tribuna do Planalto",
-      "publicado_em": "2026-12-29T16:36:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -492,17 +481,6 @@
       ]
     },
     {
-      "titulo": "BR-153 ganha 60 quilômetros de pistas duplicadas em Goiás e no Tocantins - Jornal Opção",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY2R1U2tHSGpoVkZoUFd4UFF3WnYzOHZsUkVVdkliUU15aDFaQkVfWWh0REs1VTZBamtDc1BOa1hMdFk1Q0FqbHZJS1RUbll3MG42Ukh2STVlenRoWVA3M2FCR2hvUXFsNEVhSllhWEt4WXFHQ0UxeHBzQ0VvYXZZMjBOYjFFcFlDeDFXZk5ZcTB5NEoxc1NNcTZEb0ZZMDJMeVJNRXJYMVFiS3VvZHB2UVVUeGtKNzdzZG9wTnd1UUtMOVFXMnFJ?oc=5",
-      "fonte": "Jornal Opção",
-      "publicado_em": "2026-12-29T11:59:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Carreta carregada com materiais recicláveis tomba e pega fogo na BR-153, em Mallet - Rádio Najuá",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU2FlR0hkdV9NNW5RYUhXX2tSbExWdHVmaER5eVB4cnEzUm1QcTZ1bHlrZE5jY0I0dzNIcFRQUjNUTHhkbENaV3hEdnBJUTBvalVpdzZueVNxaEU0RE40XzRkaXJMak9MR1Z6WU5CdGpuUEVGRS1CSkZJNEVEeVlCMTFhV0JuRW5yUFJ2X2J6d3RPaS03RGNwNFJqejlaNkM4UU5uVVFPeGh0aVJTTnVzUA?oc=5",
       "fonte": "Rádio Najuá",
@@ -588,17 +566,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Ecovias Araguaia libera 60 quilômetros de pistas duplicadas na BR-153 em Goiás e no Tocantins - Conexão Tocantins",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVm9RMUpWcEFkNzhLRDRrRVNMdlFTZGFCV1VabmdoeDJ1YmVRSWF6cm1fMEtYcnRqZUlLMEZUd3RvTW1wZDNCaTBoYlZSTG5pYTFsb0lOVkRFQmhSdUpVZU5fa2tHNkdEejRXMEVFX3FYcFkwb2ZyRDZaNHNwOVJiSThuWml6a0U3ekhvektDbndLQmxmSHphMzNMQ01SRzdUbnFqbF9EY0w4WkJDVE1FaEpFN04xdndoTVI5UUEwS2g2UFZFaHl5TA?oc=5",
-      "fonte": "Conexão Tocantins",
-      "publicado_em": "2026-12-29T10:12:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -720,6 +687,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Acidente interdita BR-381/MG por horas após acidente com caminhão-tanque, em Belo Oriente - Estradas",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnd0RVk4OXZCd1BPeC1xYldNbHRhNmtlX2J0VUhoZ1VQdWFfTDBaTXBBeGlUOHBVSnN0TzBhNUx3UE41V0taaVVhWHRrczN4T2pCNmVxaUZmNTg4ZGFSZWVEclVoOTNNYllvRFhsLVhKU2N2T2dHR3VENlNIampkMDF2RWc5S2RBbEF1VmhROGtsSjE2WURXMjRoYldCQm8wdS0wUGN3eGtIZ1h5RWtUa2tWZw?oc=5",
+      "fonte": "Estradas",
+      "publicado_em": "2026-12-29T08:45:15-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -863,17 +841,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "BR-381 tem horas de interdição total após acidente com caminhão-tanque - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRHprZ2ZZZm9uMVBibHdlUEFfWUkzZ1ZuXzJRc3RSMEdqR2pTRlBSYlQ3dldjYkRyelZlaGJwY1NHNUdObFp5dC0xUzlwbkpTYzBERmtQWFBCWmlMNTRjRTVQdWNNeHBUNEFZb2UteUdzNHRTakx4T3Z4ZVlOOTQ2TWFWS282UFdGRFdFOVRnQ19JMk9SOWRoRi1sMC13V0VIUjJOS2YxV1pZUC1HMnk0UzNKaHNMWEF6?oc=5",
-      "fonte": "Rádio Itatiaia",
-      "publicado_em": "2026-12-29T06:21:32-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
