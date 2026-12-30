@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-30T13:07:25.814854-03:00",
+  "atualizado_em": "2026-12-30T13:14:09.850660-03:00",
   "estatisticas": {
-    "critico": 25,
+    "critico": 23,
     "alto": 10,
     "medio": 7,
-    "baixo": 24
+    "baixo": 26
   },
   "itens": [
+    {
+      "titulo": "Motorista morre após carro capotar na SP-330 - Jornal Primeira Página",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaThsRklyNnJTcEV3U1Vjd09Xdk9tUlQxdWJrdE5LaDF4U0c4M3k0VWZrSlRSMFoxdHJKV0ZDckNLcFlkRnRZc25sVXlnYnZLWkZxWFhlTVZYWkI3NEdVNi1QZGhOeHZlbk9HNU9ORXpYMDZxbUl3N1pxM0g5S3ljeElINmhWTjJmNl9RRWcxbw?oc=5",
+      "fonte": "Jornal Primeira Página",
+      "publicado_em": "2026-12-30T13:04:09-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
+      ]
+    },
     {
       "titulo": "Motorista morre após carro capotar na SP-330 - São Carlos Agora",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUxtbkx5NzZJRW9xX2tPTDd4LTZWWGtuUmtoc05HWUE4ZGVYR21wZkZHR2VKU0xGVWRIMDl4U3dyVXNld1lwQmRkd1VBZTJ2NGJoeElYVDVfRFluMEJYWkJCY1QwUm9sZmJWb2ZHT2pzOFhUdWNfNEl2Zm5QREhPOTkwVUpEU3JEb28zRFN3MUN0V2FNbXg0Q21PY0M4cGJNcHZr?oc=5",
@@ -152,6 +163,17 @@
       ]
     },
     {
+      "titulo": "Tristeza sem fim! Queda de árvore que matou menino de 11 anos na BR-376 aconteceu no dia do aniversário da mãe - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUG5JUldVRENGQkZEbE1JM2ZFUlFjS0NxeUw5UlpITTlUQWMtWjRKZVFYT1VvUGpQdDR1VlVMY3VPSGstYlRhS0RzeFRra2pwNnNyTERxMWZqZmh4LVBBaFphU0VPWnRjd3FNaHptdkgxbEoyQkRleFhVU2pxb29nNDBkVllWZFo00gGOAUFVX3lxTE1abnNIOUUwOUlLM0o3b1R5RHM1dzNvRC1UY2dnb2lxNzNTM1VncXhOZlg1dUs3NEgteUo1dnVyYVRPLWRLZzZCMWVGUTJsTmlyRUpoVHZtWU1odnRvM2VIWjFJdnFSb241bUdQeFBLUkxBbGh5Nl9oeFZTcy1ydkdHMVhJaFVuZEo0MFpYV2c?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-30T09:33:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Caminhão tomba na BR-277 em Palmeira e espalha carga na pista - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYUNSS0lGZXJVWjVOWDJCeGpxcjZHSHVYQThCNUl3b29qdEtzMkVRNDR2dlJKZnF2dmZBNUF5SEdISlROeC1BdmJRRlhfeTJlTjdZbmhiNDdYM1lzOVpBSi1VY09fMEhBUXBEWVlWYzZ3c0J2OTZwa2RGOURMeDRfQnBqZlR5VWcycHZqS3dXRks?oc=5",
       "fonte": "BNT - Boca no Trombone",
@@ -230,7 +252,7 @@
     },
     {
       "titulo": "Carreta com contêiner carregado de tecidos tomba na BR-277 em Ibema; motorista fica ferido - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSGJDYjNPbVFXR0VTUmR3dlY1dS0wdTRTOEVKSlQtbldLVjdjVVU5WU02OVItYUVyV0djcE4yUnBGZ2xMM1IwSG5mci14ZzRCLUcwb2p0MGZYejV6dXlfQVB3SjBIaHhkbXkzTUtITnBaWTBJdDUwWFoyTm5jSi0xZnlBMkJOandxd0IyaXZTMDFOUTF2TFQwREpscTJELWU2LTk3bXRrcmJQTHR2WW1nblJNS18wZ2JoYjRWeFdxQVVhRlFFYUQ0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWlFNYnNNOUhvaW0xNjh6TWF3eEJwVVdYUUFoLVp4X3hqaFdxbTQxYlR3ZWNkSjZRSWpaNXNrS2dDWXd5RHRyWDI0VnFxWnMydmg1Z0FrUTl4WEVZU1lMeFpCVVlwblZ2dzB3ZVJiZm05dzJxdVRtd3lOS2pWMlZYbTlETGFHX2RtWnlTdG84aThxbmF4VUNUVk5acm1CV2FyNTJZS2lqQzVrNUdWNUt1YlRfUmJBNnhzbndoVHlQcE9YV1lTb3ltVVFuOW5tcjQ?oc=5",
       "fonte": "RRMAIS",
       "publicado_em": "2026-12-30T08:14:00-03:00",
       "resumo": "",
@@ -259,17 +281,6 @@
       "severidade": "critico",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Tragédia! Criança de 11 anos morre após árvore cair sobre carro durante viagem em família na BR-376, no Paraná - Banda B",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ3BZcHlTQU5seVFKUjNRbnBKNm1zQ09xeWJDSjlFaUlteGVDMmlvUWVHcFU2VnA0aEl1SnFXcUJSZDFTcUNDUGpZZnAteWFIVU1DVlhXTUhqU251SmhNdWxuNUtjeENWaGhIdHA5ZUQtUVVoNVAtNVcyd3ZNNTNRYkN5LWNlNDJsbm1xTkZjZ2VxVnR0RHN4aVZpbVpsMnYxREFIYkxmVkJMSXFKc3JFbW84eXdkRERFMW1nc1JNbTItc25wUW1Z0gHMAUFVX3lxTE9UcWFlR0pqUmw4WjNPa3ZFOFdOWHRMZHZ4MHFMWnU3SEV3bkhpX2hiMHJQTHk2MkQ0QUdyYVd2T3N3bno4cHEtMUxNQ29SZTFySnRoMWNaekduYnlzMTVNLTRIMm1LYXZrRXBRekJwRGV2Q2VHVzJsclJEOENSckhPQllyRk5qZmYwT1BiNlV6b2ptNE1Ca2lEanYwZkEwUU9BS0F4VVBLTzAteE9Jbk90cDNYb3hmSlVLalVwRGtUcGVJTmYwZENGSUJ1LQ?oc=5",
-      "fonte": "Banda B",
-      "publicado_em": "2026-12-30T06:52:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -343,17 +354,6 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzhVMmVEU3hRZFNBR0ZOd1pJMUdmMG0tTjBoWlJSWGJhbV9GRnJKRWVtMi0yeDA2dHBqQW1LQ2hMUXF0QnJuQlRJT3QtVUVfRVhpcnMtQ29PTEQ1eWd3ajZ6TWNUcnpERDBEZWE4TG0yNExLOHEzS2Q5Rjl6SEdPR1Q0VU9valRVazlIU0s0ZVlGSnNIODJlVUc3QkszTXBFUWZEdGFlVEVuT01kVDNFWVNWTkowZE95THRiZ3RvMlhzSGNITktN0gHWAUFVX3lxTE1DcVZXbXhaTHhxbVpzVjR2X2dhbmZmb29CanlVVmxXTjVHWEF2ZXA1eHJoVGFsdXhYYV9PMU9VNzZubEVNalpUb3RsX3FrRi1OamRXTEdodm1oU1M1cHlfSTF0SlZ1Mm1vMWJyeXdGSEp5Vm5xdmZZUkdGWTZzT1JNOEJXakIyenNHb2h5cTZjbHNnQTVHVXI5MHk3MjEtN0haM0VFY1dYTnlDa2pDS1VBb3BCVDFfYnBaalBWdlhpT2pQQTVsUVVVdDhjLWNFV09aZUJlM0E?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-29T19:56:56-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Criança de 11 anos morre após árvore cair sobre carro na BR-376 durante vendaval no PR - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcnJIZGlHcXYwUEJJbW8zY29KcF9oU2I3bWlBZ1d1WU5xaGg4d1JFSnBkY2lfUDhrd19FenJUSmFLeElHeWJLdjQxbFlBS0NPTEVYTWpKcnBndy0zUVFEMHR6VUZnVmUtNDd6SjQ0QS1TOWpKcG1mOTNPekhMX2x5czFQUVhDTVRrZVFoU2pBMDdjdnppN1FlRTlSeV96UmhpRnBWelEwNS14dGJ1TUE2dlFIeEVPUnVFNlExb2x0elBfMlRTcHh4MmRpVFZWVjd1cjhlUNIB3wFBVV95cUxQSzFoUWVQemhET3o3a3g5dGQ5OFppaEN5UlpHd1NvSDRwMWFCZzVVTzF2WXp6RjJtdHBwdVZLUU5uVFF0UE5MQlktNzhPa1Q4RGR0NkVpSzdqTUpIN05oS2JLRllXLWJKM05VNWhuanNGRGlKYWFFQlA4bVlPY3lSUlRHeGpNSDhQdGZUcHdqdnJoZmtRUTNQcDBhTGhlMzBOYVBBNUJnZmViMTcwR0g4T0s1ck1UNUt5bTlMcy1LNVQ3dEtzQ1d1UFlUbHBaX0FDbzBob2MzeU1yZThqd2JR?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-29T19:25:38-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -625,6 +625,17 @@
       ]
     },
     {
+      "titulo": "Mãe fica em estado grave após Jeep capotar e atingir árvore na BR-153 próximo a Porangatu; filhos sofrem escoriações - Jornal Somos",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeU5BMEZpTGVEVV9aVWllMGFYMlYzUktlb2dHdDg4bzVwMTVmZ1UwVnhfUWJETTRfVFpmUVFtSlZJM1Yxb1dydUdHWTFMMnhoR3NjSDFsY2l2ZnFzZmdNS3hVdXlsZExHM2ZJX09zTjdRX2tpNkJQUmg0T3F6X0dQMXRSLVJqSHpWUlN2ZGtxTG1VWHRKc055eFFObGVTQ19IV1VvcDBBU2VyaFNXdks1N25jNmhrNnVGZ05NckFkVElKZi1uaktFbC05cGVTZUdhNU0wVWFJVXVrUkdDMWo2NFpUZWNTTEc4T1dNZ3pITXdoQQ?oc=5",
+      "fonte": "Jornal Somos",
+      "publicado_em": "2026-12-29T14:46:25-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Motociclista morre após colisão e atropelamento na BR-277, em Paranaguá - Band",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTDA2ZVZ4NUZrb0gwLTgxbXZSalZxMzJGWl83bnp0YTM1WXd2S3FCakJmTWlPX3lrbDhVRUZBYUpSQ3NNZVBTZDdIYkZoQ0FMMHhYcnlaQ0RvU2FRb0xERmNvd0J0Z3dvSHlYc3lPOTlaM0lxMy1jUUZMbzMwRDVyV19FOEZ1UDNGbzViQzFVUWVLOU9wMFk0MTM2YXdueWRKbW5LZllTbUdfZw?oc=5",
       "fonte": "Band",
@@ -721,17 +732,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre em acidente na BR-277 em Paranaguá - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vQ2xZeUdGWXo2Q3BvZ3dhTUlkNWdkY2NXSWxtc0M3Nl91YU83M3VVZkxJOUpua3NqOEdWMHM5Vmw3V3FVdmszVXV6LUJ5dllpY0tULXI0MXdBc0pmVU03R05ZMHhJbndmbDZTWGx2dnVsWlhhQjkwUjJ1WdIBgAFBVV95cUxQWnhhYVVNNHk4REswU2VnMTM5cjdSYVFGZkhjNHdYTWRYb0VKVGVYdUNxTXhNYzcyblR2RE5yc1plV00xbjhjeFliRXdvc2VfTDZLQjJQc2c1Vm1ZOFlKX0hVNEtad010Ql9veS0xQmxHMm1NNER3elhDR3JFejZ4VA?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-29T13:13:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
       ]
     }
   ]
