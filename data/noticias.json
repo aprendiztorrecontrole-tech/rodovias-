@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-30T19:09:07.545482-03:00",
+  "atualizado_em": "2026-12-30T19:24:43.936559-03:00",
   "estatisticas": {
     "critico": 17,
     "alto": 8,
-    "medio": 7,
-    "baixo": 21
+    "medio": 8,
+    "baixo": 20
   },
   "itens": [
     {
@@ -195,17 +195,6 @@
       ]
     },
     {
-      "titulo": "BR-277 já registra milhares de veículos em direção às praias do Paraná - JB Litoral",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdzNLbDVBZTAyQXRpenl0TVBOZzRNLWJDYlQ5R0ZfZjFDdUN4Z1RjbWxuWDJiRDdOODh5WGpVOHEtQWMzdUwtYi1YSE8zQWxqSnRzOV8tTG8zaDZCUjVXZkdTYXJ2NUtpUlNmcFlYWEdfUXJfYkdjbWVTOXdjTjdJM2NjaWJXcnRqeEYwS0lFa085RXVEUTRvSU41bTZkV2E0TGM4QWc0T2hQVG5PTTRSSWxvejlRWEk?oc=5",
-      "fonte": "JB Litoral",
-      "publicado_em": "2026-12-30T11:39:30-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Carro capota na BR-116 em Fazenda Rio Grande e deixa casal ferido - União Metropolitana Curitiba",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkxOdTlqaXlwVGFSb1YxV2VtX3VJa3liOG9pRFZlMHVGdUFzZktKb3QtNEhnUG1JdHpOT3M0VThHVzlrZ1RQcFRzR1BPemdodGoyNlNKRUtJcE1QeXBGV3FraXN4TmZVMVZWS21PTUxXUWJYZ3RvMW43U1ByZFA4RUQxb1pJT24zbTNodE1vVG9lOUJDRXpuNEYyN2lXSkw4bkE?oc=5",
       "fonte": "União Metropolitana Curitiba",
@@ -214,6 +203,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Caminhão tomba na BR-277 e provoca lentidão no trânsito em Palmeira - MZ Notícia",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQklyYW1WWXplb1hFNU1BTkZQbklOaE1YVmFvQnU5bEMwWHR5c0JYTUNJU29OeEFKbWVvV3pXYlFvVlBWZ1JkV0c3Mkl2X000YUl0QkFYT1h5ZWRDUzRmT1N4WjFXa1pRM0NVM2VqTHJQcEhJNkFQQ2YwdnBvSjliOFBYU0VYM0RtTVphaTZPRkF3MmdfS1ZHTA?oc=5",
+      "fonte": "MZ Notícia",
+      "publicado_em": "2026-12-30T10:38:16-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
