@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-30T19:24:43.936559-03:00",
+  "atualizado_em": "2026-12-30T19:48:07.964775-03:00",
   "estatisticas": {
-    "critico": 17,
+    "critico": 16,
     "alto": 8,
-    "medio": 8,
+    "medio": 7,
     "baixo": 20
   },
   "itens": [
@@ -206,28 +206,6 @@
       ]
     },
     {
-      "titulo": "Caminhão tomba na BR-277 e provoca lentidão no trânsito em Palmeira - MZ Notícia",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQklyYW1WWXplb1hFNU1BTkZQbklOaE1YVmFvQnU5bEMwWHR5c0JYTUNJU29OeEFKbWVvV3pXYlFvVlBWZ1JkV0c3Mkl2X000YUl0QkFYT1h5ZWRDUzRmT1N4WjFXa1pRM0NVM2VqTHJQcEhJNkFQQ2YwdnBvSjliOFBYU0VYM0RtTVphaTZPRkF3MmdfS1ZHTA?oc=5",
-      "fonte": "MZ Notícia",
-      "publicado_em": "2026-12-30T10:38:16-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "PRF prende motorista com 90 quilos de maconha na BR-101, em Tubarão - TopElegance",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQU5KSHIxRjFFeWVmNUJnX0pYeWRJVlNjUG1XOWs0VEQ2MEl6WjJYanIyRXp1YXdoZVdtMVp0X1VHenU4NVFJMDBmV1VFZ0htZk5aOThsZXFJNzAzd1JHeDNINEJtOF9zQVdCb0V5SU9jNEd1cDQ0WjFsZkZ3RVhKRHdMeURQTWJRWURmWExjazBLeElGR3pEN1VhbUh4QmRRaUdVcmFWYXNfUHM?oc=5",
-      "fonte": "TopElegance",
-      "publicado_em": "2026-12-30T10:31:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
       "titulo": "Menino de 11 anos morre em acidente na BR-376, em Mandaguari - G1",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNlVjUFhXUzc5N0FlalFLQkJHMkJoY1o2TjVBdXpfQWN5RmRKem8xaTVka0ZQOXJXeVgzakM3WEh1TlNqX1hXRFNPMlpXdlBQVU00MnpSN2Uxc3ZUU3JUTW81YjRkOXpSZDZHRjdDbXFaV3d3clItRTVVblJhR2xBMTc5TEFQbk40QTdfQ0JYZ0M3VFV1Y3dmN183WUE3M1RWX3BfbUhMV2pRd0hsc0VHQWJGT1hGUktFbUFMS2RwZ3RneG5ZYjNWdThvS0Z4QdIB3AFBVV95cUxQYWUyWmdwQl92TjZXUUZraFdMWXFLalZTVVlhUUItR2hEVXVBQUd1RjhZMnVxMHRxblNRNTB6LXBnT0FWUVhqT0kwTngyYUFXYW9Wc19RR3pvMVZJYkZhV1RBdzRkT3R1bjdhQU50ZVV4c3BaWHltR1l6aU4xellWbDc0cmZGMnFIaWtrYWtfVVZ3dFp2U25qMjE0UnFoRGVhNE9USGRKSFVZU3IyRWhWQlRUclhsSXcydmVPaVU4YzA4SXFvOEMxc0tCNFpzN092eU9qRFRLcWlYTG1z?oc=5",
       "fonte": "G1",
@@ -325,6 +303,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Carreta com carga de materiais recicláveis sai da pista e pega fogo na BR-153, em Mallet - Folha de Irati",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVZtVkQyX2ZfUlBoQW85bFVtc29zUmpPaWwxeVBfOWdpaHZqaF9PV2RRWmhJRUxBMVE2RFl1NlUyc0lOVE1TWEtuaDV0Vm5wLUhNZU1ha1pHa0F5dmVhRUlkVTYzS1lsVFJ1SkZPR241NTN5ODBReUFwVmJGYkZZczd6dXdFb3dtZmtlajYxT0gyUEx2UzVNMU5HNXRDTnpDdnVuVTk0czN3THJDenpLTFotc3BJSVk?oc=5",
+      "fonte": "Folha de Irati",
+      "publicado_em": "2026-12-30T09:53:56-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
       ]
     },
     {
@@ -574,17 +563,6 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzhVMmVEU3hRZFNBR0ZOd1pJMUdmMG0tTjBoWlJSWGJhbV9GRnJKRWVtMi0yeDA2dHBqQW1LQ2hMUXF0QnJuQlRJT3QtVUVfRVhpcnMtQ29PTEQ1eWd3ajZ6TWNUcnpERDBEZWE4TG0yNExLOHEzS2Q5Rjl6SEdPR1Q0VU9valRVazlIU0s0ZVlGSnNIODJlVUc3QkszTXBFUWZEdGFlVEVuT01kVDNFWVNWTkowZE95THRiZ3RvMlhzSGNITktN0gHWAUFVX3lxTE1DcVZXbXhaTHhxbVpzVjR2X2dhbmZmb29CanlVVmxXTjVHWEF2ZXA1eHJoVGFsdXhYYV9PMU9VNzZubEVNalpUb3RsX3FrRi1OamRXTEdodm1oU1M1cHlfSTF0SlZ1Mm1vMWJyeXdGSEp5Vm5xdmZZUkdGWTZzT1JNOEJXakIyenNHb2h5cTZjbHNnQTVHVXI5MHk3MjEtN0haM0VFY1dYTnlDa2pDS1VBb3BCVDFfYnBaalBWdlhpT2pQQTVsUVVVdDhjLWNFV09aZUJlM0E?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-29T19:56:56-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Criança de 11 anos morre após árvore cair sobre carro na BR-376 durante vendaval no PR - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcnJIZGlHcXYwUEJJbW8zY29KcF9oU2I3bWlBZ1d1WU5xaGg4d1JFSnBkY2lfUDhrd19FenJUSmFLeElHeWJLdjQxbFlBS0NPTEVYTWpKcnBndy0zUVFEMHR6VUZnVmUtNDd6SjQ0QS1TOWpKcG1mOTNPekhMX2x5czFQUVhDTVRrZVFoU2pBMDdjdnppN1FlRTlSeV96UmhpRnBWelEwNS14dGJ1TUE2dlFIeEVPUnVFNlExb2x0elBfMlRTcHh4MmRpVFZWVjd1cjhlUNIB3wFBVV95cUxQSzFoUWVQemhET3o3a3g5dGQ5OFppaEN5UlpHd1NvSDRwMWFCZzVVTzF2WXp6RjJtdHBwdVZLUU5uVFF0UE5MQlktNzhPa1Q4RGR0NkVpSzdqTUpIN05oS2JLRllXLWJKM05VNWhuanNGRGlKYWFFQlA4bVlPY3lSUlRHeGpNSDhQdGZUcHdqdnJoZmtRUTNQcDBhTGhlMzBOYVBBNUJnZmViMTcwR0g4T0s1ck1UNUt5bTlMcy1LNVQ3dEtzQ1d1UFlUbHBaX0FDbzBob2MzeU1yZThqd2JR?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2026-12-29T19:25:38-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
