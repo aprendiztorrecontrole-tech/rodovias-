@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-30T18:13:09.726827-03:00",
+  "atualizado_em": "2026-12-30T18:25:26.712080-03:00",
   "estatisticas": {
-    "critico": 18,
-    "alto": 9,
-    "medio": 9,
-    "baixo": 22
+    "critico": 19,
+    "alto": 10,
+    "medio": 8,
+    "baixo": 21
   },
   "itens": [
     {
@@ -34,6 +34,28 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb0UwMFNzaDVXalJNNERhYklxT0ZxdzhpWlZXWV9COEE2bXM2VW9rTGFsRzdELTJJclctOUdKd3l3NDRfb3VhNWprOHladzA0SlFqRldiczZXcEdtRDZ3LXdsUTZzTndfV0VHUU1fcXlCRzI0ZlBfdUpjYTZwM3d6aE1pblhNNGhwTEY1bXhZNGNEbUJ5Q0Y5RE1qZVZ3dHhvdzFOLTM5M25zS2RwVzQzb2kzZGtvRGlqUkxtdzNEWGPSAc8BQVVfeXFMTWVOU0lSeWY1X1FTT2RaSTlGMEtCeWdBTXJxd1F6Vk1iN2hmbVlRTXpDTEpOVks1U0djU2pKeVZIMF9GbmNqOEtESzVQZ2JuYnFndmdsSEJXQ29qeE1LV0JieVRUT1E0NzZtRElTZUFvdmZpbi1UWnAxNUlEaGJYYW01OHk0d2czbnRsZ2RWa1FYbzNjRE9oMzFhbVY0M3lLQk1mQWxOV2JTc2RLUVc0WGs0WTBrR09ydFMtei00UW5wMkZ3OW5ENEtrajltTXJZ?oc=5",
       "fonte": "G1",
       "publicado_em": "2026-12-30T16:37:17-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "PRF começa Operação Ano-Novo à 0h desta quinta; acidentes na BR-101 caíram 20,9% no Natal - TopElegance",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaUZZTk5xOFZVaFA4RU9qTXE5U19XeHhVeXZKWEs1b2VPMFVkYVV3UFM3VmNpaU0xSEt0bUFaeDl1N2pJdGVCSnl4X3huMjNIcmdMVGpFZW0wYTlJUlhieE1fbm5KRDR3dFFHeVFsZmVtTURuRm1ocEJMXzNrRnN1UWx6Vk5nNHFId2s0V280TEpVOXBZMVo1TlZFNUJPQ2F2YV9PMmxHYUJsT2JPNFpHMDFqc2ZZTllGODFINzJZZTRlV2pjVFE?oc=5",
+      "fonte": "TopElegance",
+      "publicado_em": "2026-12-30T16:24:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-101"
+      ]
+    },
+    {
+      "titulo": "Carreta-cegonha tomba e interdita totalmente a BR-381, em Rio Manso - BH 24 Horas",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYk9hUkRMdVJEbTZKVEJjS3BQTEtWWjFBc3h3MExFVjVOS0JIZWx3X3FwM2pSa1A5WHNmbEdlWndUMm1kUnBoZTl6UVVEdk9MaGF0bDNhWUdfeVRldzQ1Vy1sOXpIZUhwTGhDYnByNF91OVBTYVB3RlB2SlNyNHZsMnpraXU1Qk1hRkdfZmhDT05zbEx6aThtWDdZZDhFM1dBQ3NlMDBmeWc?oc=5",
+      "fonte": "BH 24 Horas",
+      "publicado_em": "2026-12-30T16:07:30-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -306,17 +328,6 @@
       ]
     },
     {
-      "titulo": "Carreta com carga de materiais recicláveis sai da pista e pega fogo na BR-153, em Mallet - Folha de Irati",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVZtVkQyX2ZfUlBoQW85bFVtc29zUmpPaWwxeVBfOWdpaHZqaF9PV2RRWmhJRUxBMVE2RFl1NlUyc0lOVE1TWEtuaDV0Vm5wLUhNZU1ha1pHa0F5dmVhRUlkVTYzS1lsVFJ1SkZPR241NTN5ODBReUFwVmJGYkZZczd6dXdFb3dtZmtlajYxT0gyUEx2UzVNMU5HNXRDTnpDdnVuVTk0czN3THJDenpLTFotc3BJSVk?oc=5",
-      "fonte": "Folha de Irati",
-      "publicado_em": "2026-12-30T09:53:56-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Obras na BR-376 podem provocar interdições entre Ponta Grossa e Apucarana nesta quarta-feira - MZ Notícia",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY21WdW9KUWFkRjJHMjR6aXM1MlI3UzJ6YzVpWnk2b011MW02NGg0UVVaSWJxclJ5R2JGNTdkRDVUQUVnWWsydW9DVUxOMUtMLTd1YThCT1hZYnVEMWVBNGRoejVmWVVrMVVBT1I4djhlbUk3ZUVxV2pINVZwaGV6OGNobzNQUGNmRGt1VnpSZkM0aXJjdEYxb1pIT05uclRxZGliVTlKZzZZeDMtVThfb0RLR0Zva3lwbFE?oc=5",
       "fonte": "MZ Notícia",
@@ -435,6 +446,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Criança de 11 anos morre após árvore cair sobre carro durante vendaval na BR-376, no Paraná - CRN1.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVHhuamItQTR5QVdXLUduc2lodk1FSzdub29xa3hUT2RhMlkxUHItOFdnRVZJQWpISC1MdDhKcVU5aVozSzhidXkyUEZEc1Nzd1l4bmVHUnFwNGtuYlFJMDNtMmNnd0QtTjhrT3doUE9veGp2Q2lvYVZQM2s0TE0tVDBFQWY5WGF3djVJMHQ1TExWandxTjVKaDRfc3dEQjVXVFBMcm1pRk4tbXFMWk5NRFUtMXNidUl0bFg4QWhPMA?oc=5",
+      "fonte": "CRN1.com",
+      "publicado_em": "2026-12-30T07:49:06-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -620,28 +642,6 @@
       "publicado_em": "2026-12-29T18:36:10-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Carreta atinge 7 veículos na BR-376 e fere três em Guaratuba - Blog do Esmael",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTzJLVzhtbWRQN0hvWC1JNzJWM1lzQU8wbklSbVFvWkJwY0E5aXNMZV83ZUlUY1JKeS1fVlF1SU5RMHgyR05SN1JKWE1yOFlDb3FuQ2FBTEZTbVAwdm1yRFJKS0RWZUlkQUhmZTVodzhSNHlRUEJxWTVrdmhsYmh4cEJuSkdxSUU?oc=5",
-      "fonte": "Blog do Esmael",
-      "publicado_em": "2026-12-29T18:19:15-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Carreta carregada com algodão tomba na Fernão Dias e provoca congestionamento em Extrema, MG - G1",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZEZMV3ZkOHRCOTdILVJkLW9EZV9lRzhqQkJnQ0M2OWFPenBRZEVPaUU4MjN6U3JxWkJ3RzdMb05yckduNU55czlKYUZCcUxMZlRlbWNDZE9kMWdOcGlzMXJ2MmwtTHk4UXowckVDT0xIallHWWJiOFdHcGQ5Ym9MZXZWdzdCbmNpbEg1S0ZiaW9XZDkzcmRKWFZzZEw3SGhvUlFGTVZJZkVqWU5uT0FCWmtHX1lKaEZoR1oxQ2p3c05TUGIyRFlWVEYzckswUGk4R1NGOWtuZElnMXJBelhHODVJYzI4OUJv0gH3AUFVX3lxTE5hYXBEcVFiU3V5UkZwUm0wbGRpcVJHR3c3czRfVVhjMHdMN29JSE5SaGpaMmRPb09xeXMtSHc0UlhRUWpIQXZ0TmxYME52VmFEVl9iTDg1TXVESDVNZXYtYW5YRGZIYlVVN3d0aEgzUjZCUmkxdVlETFpyMWhiaDRpdGdsV1doQ09sc0hubnQ1Q2hvVGMyeVBsd0hSY0lnUUl0VnVvelFJcGNlSW5uWWk2NTVlTFR5SXBVeWtVZEhIVllLWDFScGNRZVllTkpzbnBBVUZ2X2RjM0VCa05IdzQyOVViLUgwelJfUnZvLWIwVm9SM1Z2VFk?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-29T18:19:00-03:00",
-      "resumo": "",
-      "severidade": "medio",
       "eixos": [
         "BR-381"
       ]
