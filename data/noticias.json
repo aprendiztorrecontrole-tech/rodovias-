@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2026-12-30T09:01:03.628649-03:00",
+  "atualizado_em": "2026-12-30T09:23:38.667896-03:00",
   "estatisticas": {
     "critico": 28,
-    "alto": 16,
-    "medio": 5,
+    "alto": 15,
+    "medio": 6,
     "baixo": 25
   },
   "itens": [
+    {
+      "titulo": "BR-277 terá movimento intenso na virada; veja os dias de pico - União Metropolitana Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMHFHMkJla0N4bDB3dmtCMmdKUTFyZjRhMmFteHBUTzZ5b21JVlhXa1A1QWg3UDFCTldsenc2MkV5eW1ucjM1eTFiSHVvdWRySmxQVWF6QlExY243dUJEbE1NTFI5TTZsTjBmVmhxV2d5bmdjdms5WEJpZTRsZ25Fc2lqZWlaaVY5Z3pYbnpEZkF5ZmVBa21ROUdyRQ?oc=5",
+      "fonte": "União Metropolitana Curitiba",
+      "publicado_em": "2026-12-30T09:02:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "BR-376 terá obras de recuperação nesta quarta-feira - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOWRwbmhObk5BUGdGNFBhUWZyYTRheXV1WWwzZVktNVQweDBMbkpwS25jN3ZoOWNSQVN2UUp1VUNqd2RldUxyOW9NWUR0aS1tT3NWUjQxbnBIWF9HZjJkQ0g2X1VuODhtb203aHN3N0kwZ0cyVVhaZjZjQ2tXQWFCRk5adXZoakVNZUhocTd3aTfSAZgBQVVfeXFMTldSRnJxV1JqelYyYmI0RUF6TkdaQWFoTDQ5QU8wUzZxOU5JckpzZ3pWMk44cjhuWlJRNVRUeDhOOEUxYm9tbFdObEhQR0VLYnViemlzVTNteEFUazR6aGhhZ001Y1k0ZFFycmdaY2JMVHBwdFVnTnFORmZLQ01qa0RkMUFNM2o0YnY3R0lDc05fX3ZpbWNVczA?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-30T09:01:09-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Menino de 11 anos morre após árvore cair sobre carro durante temporal na BR-376 - Portal da Cidade - Paranavaí / PR",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ0E5UExfc1kzV0hBNzNaRVRWTEF1SEczSUR5eDY4VGxEMW85OWdvZmdkY0ZEVVZ2X3lfSVdTT0tZVUZyQklsNkd1SmIxREYwcG42aElZZmtKSXBfT3Q1UWh3TlZ3OExRY3dlRFN3VWt2X0tGcjJ2cWY5RGtORHJxdjRwQmlwclpHSmRRM0FmNXhJM2QwOEJLX29wX1ZueW9PMEhaa0E2YXBnb3ZIRUhaYnduZGJMZl9TcTY0bkpyVXM1MXY5c2RjZzBmYjNNRFZCcWpJ?oc=5",
@@ -19,9 +41,9 @@
       ]
     },
     {
-      "titulo": "BR-116: Grave acidente envolvendo dois carros e um caminhão deixa carro irreconhecível na BR-116 - www.abcmais.com",
+      "titulo": "BR-116: Grave acidente envolvendo dois carros e um caminhão deixa carro irreconhecível na BR-116 - abc+",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWNQN080bUxUc01iX1c2RXU4U0stMEl1MFloeGtsYWVmVXR2SXNSNUZKZENIMk4xZHUxTW5ncXRfVExCZmtpQlgtb1ZuT2JVQ3ktRjlnSDlIWTF4bEgzWmhLVUxGZ2ZDY1VNajFERUExUlhrVkQyQzEwMnVadTRseUp0d2VRN1F2bTk4Z2NVTGRIZFZMVldhMm9DanFBNHVWVkR2YzBSU1UzT1JvLV9tZUhQcTZKU1huT1BNX0VBQTFrejhPeEE?oc=5",
-      "fonte": "www.abcmais.com",
+      "fonte": "abc+",
       "publicado_em": "2026-12-30T08:30:00-03:00",
       "resumo": "",
       "severidade": "alto",
@@ -52,6 +74,17 @@
       ]
     },
     {
+      "titulo": "Carro capota na SP 330 e acidente registra morte - São Carlos em Rede - São Carlos em Rede",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUjA0dm5adDd4TVZhZWEwR1hadXlwTFlfQmViYlZmTE44UC1EVzVEcWZmLTQyTWE2SGpxekZCWkxja2tGWnZIdml3cjA3VUdmdkJ4UFNEdHNmOE1yVWxZYnlpUUMyMTJyOU1sVXd0VkxXWDNrOHBibEllUDJxUUVNQmdtRnlCVWvSAYwBQVVfeXFMTWZnYmgtSGFYaUZ5c3d2NjNCT2k0aVFrZ1NqX3BjRlkydE5GdnRBM1NjdDh4bjNBdENwZ0hoT3JpTzJUNmpWc09DNWVqQW1WekVPdTNPUHR1c05nSUZnYW5qU080ZjVHRE16MU1UdjNKWmZta0pfWF9ESm41azF2X1otckRBSzhoaG9nY1U?oc=5",
+      "fonte": "São Carlos em Rede",
+      "publicado_em": "2026-12-30T07:32:28-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "SP-330"
+      ]
+    },
+    {
       "titulo": "Tragédia! Criança de 11 anos morre após árvore cair sobre carro durante viagem em família na BR-376, no Paraná - Banda B",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ3BZcHlTQU5seVFKUjNRbnBKNm1zQ09xeWJDSjlFaUlteGVDMmlvUWVHcFU2VnA0aEl1SnFXcUJSZDFTcUNDUGpZZnAteWFIVU1DVlhXTUhqU251SmhNdWxuNUtjeENWaGhIdHA5ZUQtUVVoNVAtNVcyd3ZNNTNRYkN5LWNlNDJsbm1xTkZjZ2VxVnR0RHN4aVZpbVpsMnYxREFIYkxmVkJMSXFKc3JFbW84eXdkRERFMW1nc1JNbTItc25wUW1Z0gHMAUFVX3lxTE9UcWFlR0pqUmw4WjNPa3ZFOFdOWHRMZHZ4MHFMWnU3SEV3bkhpX2hiMHJQTHk2MkQ0QUdyYVd2T3N3bno4cHEtMUxNQ29SZTFySnRoMWNaekduYnlzMTVNLTRIMm1LYXZrRXBRekJwRGV2Q2VHVzJsclJEOENSckhPQllyRk5qZmYwT1BiNlV6b2ptNE1Ca2lEanYwZkEwUU9BS0F4VVBLTzAteE9Jbk90cDNYb3hmSlVLalVwRGtUcGVJTmYwZENGSUJ1LQ?oc=5",
       "fonte": "Banda B",
@@ -60,6 +93,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Caminhão tomba na BR-277 e deixa trânsito lento na região de Ibema - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0wzYXB4bzMwYkFObXJ0OEdOQU52d05pM1FfUF9GWFpXd1gxeU9zTzBtVnZSTF9ERGxMX21UNGNfc0hMMHp3blFwa0dScUJwT1htOTQya1lDdDVULUlMdDI0SkgySEh1YzVFWHA3N05OYkJvYnN1bnBQYjFZekNNUzdnMVRCMXJzMGJpQ09FbHhqdEhaZTJNWUhiMk45WTBGUktr?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-30T04:27:40-03:00",
+      "resumo": "",
+      "severidade": "medio",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -280,17 +324,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Câmera de carreta registra acidente que matou dois motociclistas na BR-376; veja vídeo - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTVBLU2ZrejY4dkEtUkVCTVRaX01kNlQxb21XYWpodFFEd2lVYUxqNm9pcnN4TDNHUU05cE12NUlMbVhpcmVFd2JnVkhSUEdvRXVOaUpackNSZnJ6QW05VWFoZHhaNmgyOGNPRUdQOEZUOHdWM0JfS1o0LXJVMS12QUdHVl9UejV5MldoVXZyb1NrQTRHRjZOdEdPXzNrTVQtcUxYTFQ1SlBxLU9CNDNFNW5WLVVOSXlacE5GZlRB0gHGAUFVX3lxTE5yS1lBdFN2Y2ZhSzdGcG83TDdPelNSck1nd1lhNU81Vks3Mi1fQjVINUJBZXNJYXoyUHN5Z3dFZW1seTA2a2pLakVjUWsxZHY2LUpxZ2FNSDhGb05rZXFkZ0pJLVJRMU50VFlmRC1HejlEX0c2dlQtS2c0eEpXSlNXSWhGcXNodHJWVUhoNWZsV2w2YkRESERGcHcyM3Z0X0x6azdnMDc1Q0RNUmFleFZTbjFKZDBpVlZud1pLcDQ3bWI3bFJLZw?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2026-12-29T16:32:56-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
@@ -624,17 +657,6 @@
       ]
     },
     {
-      "titulo": "BR-277 registra 13 quilômetros de lentidão na descida para o Litoral do Paraná - XV Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdHp6bW1PTEczblZsM0szLURvSURwQWtNVVV5bVN2RXNSQXQteUpRQ3hldlNfZC0tU3ZXbWJwS0xQR3lyNHpzVi1Hd1hUV21sY2V0OGpUZXJ2SnJLY2Y5OXFZVkQzYm5vQWdEWDVwRk1PUmZNMnhGeFhCbzBMYWk5VVl5ZTFYQ1dCNGNYX3NaN1JCVVJJWm10WUpEVzUxemlWWUUwWHo0ZVc?oc=5",
-      "fonte": "XV Curitiba",
-      "publicado_em": "2026-12-29T11:54:50-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "BR-376 volta a ligar Fátima do Sul a Dourados após nove dias de bloqueio - Folha MS",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaW5ZTTREVVVtTmk3M3B6QWNZLTYtWkFsR0hEekExU3NxNklXOFJyVG5WMV9kSEF3VlE1M1kzRXg2ZGxwejBiZC1IYzM2M25zYUFfSEJFUzNjUGhqTFVMUHJ4ZTVHbVI5aUY3R3NUVUU1ZUwwZlJOc25VdmRoeVloYkN4WmpGeWRtbTZ6UWxIaw?oc=5",
       "fonte": "Folha MS",
@@ -797,28 +819,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Carros pegam fogo após batida com carreta e motorista morre na PR-151 em Jaguariaíva - Portal da Cidade - Jacarezinho / PR",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbjNDTUpXMVlPM1NNWC00bGlhSEJxQ0pRbHVjWU9XZ1lsOTRjR2l5ZlhmQlRLa3ZXRnRFdHBHODBYRFlPNDhJQmkweHF3WkpzdjVtcFYyckdrTm1CR2xzdlJUc0xtTjBmdEhRRUk3SzBUSnJQXzgzam1SM1VRMXZsS19kbTB2QUgxTjJkbjg5VXROZUlENmdpVUtiV05qNFpiOHd6b0g2dFVqZ05PUDVPRzdRZnc0N18tN2tHN1ZmRmJtRFJ6UFNZODlMRWl2anllU3JOVlBWYlRfSFJ1emhN?oc=5",
-      "fonte": "Portal da Cidade - Jacarezinho / PR",
-      "publicado_em": "2026-12-29T09:15:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "PR-151"
-      ]
-    },
-    {
-      "titulo": "Caminhão-cegonha tomba na Anhanguera em Americana após motorista dormir ao volante - Tribuna Liberal",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbmZ1aDRfelNSd2J0d1lkX2hUTURaNkRSRkVLTkFoZ3llREF6LVRPRnYzMHV6NzgzbUgyaGtRVVFDWlVmanRMUEFnRkNBRW4tamJiRVN3OUVjeE9ocVhzbGNROTM5NzlMRlloeW4wWkszSDA0dEZiaHlZdllvdG9kcnlfVmZqSHhWSnJ6bk1TY0pOX3lLSjdmVkR4Ujk1T1dxUUtfYkxMamdMSjdtWUMyMDBwYXk0OFRKV3JTV1RGMnRxdw?oc=5",
-      "fonte": "Tribuna Liberal",
-      "publicado_em": "2026-12-29T09:04:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
       ]
     }
   ]
