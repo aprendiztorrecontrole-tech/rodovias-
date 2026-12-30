@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-30T06:34:56.105963-03:00",
+  "atualizado_em": "2026-12-30T07:15:00.395097-03:00",
   "estatisticas": {
     "critico": 30,
     "alto": 18,
-    "medio": 4,
+    "medio": 3,
     "baixo": 30
   },
   "itens": [
+    {
+      "titulo": "Tragédia! Criança de 11 anos morre após árvore cair sobre carro durante viagem em família na BR-376, no Paraná - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ3BZcHlTQU5seVFKUjNRbnBKNm1zQ09xeWJDSjlFaUlteGVDMmlvUWVHcFU2VnA0aEl1SnFXcUJSZDFTcUNDUGpZZnAteWFIVU1DVlhXTUhqU251SmhNdWxuNUtjeENWaGhIdHA5ZUQtUVVoNVAtNVcyd3ZNNTNRYkN5LWNlNDJsbm1xTkZjZ2VxVnR0RHN4aVZpbVpsMnYxREFIYkxmVkJMSXFKc3JFbW84eXdkRERFMW1nc1JNbTItc25wUW1Z0gHMAUFVX3lxTE9UcWFlR0pqUmw4WjNPa3ZFOFdOWHRMZHZ4MHFMWnU3SEV3bkhpX2hiMHJQTHk2MkQ0QUdyYVd2T3N3bno4cHEtMUxNQ29SZTFySnRoMWNaekduYnlzMTVNLTRIMm1LYXZrRXBRekJwRGV2Q2VHVzJsclJEOENSckhPQllyRk5qZmYwT1BiNlV6b2ptNE1Ca2lEanYwZkEwUU9BS0F4VVBLTzAteE9Jbk90cDNYb3hmSlVLalVwRGtUcGVJTmYwZENGSUJ1LQ?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-30T06:52:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Acidente com morte na BR-277 provoca mais de 15 km de lentidão no sentido Paranaguá - CBN Curitiba",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFV3Y2RUZGFxWksyZTNVbXBaOFdqMlY3ZWI2S0lHR254a29VMkRzN0MtckJzWUZWakEzY04tTTFwRVlIWXE4VlRmZFhQX0pJMG5Sb1BydlpfdER0cDR4ZG9ZQjlXRVZkNHNjd1JFOXFXYnlZazRHZ0lfLU1ZM0Y1UFZHbEVlZ0d0RDByUDFWdlQyVnhKaWpMSA?oc=5",
@@ -135,17 +146,6 @@
       "publicado_em": "2026-12-29T17:57:38-03:00",
       "resumo": "",
       "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Obras na Fernão Dias alteram trânsito no Contorno de Betim até esta quarta (30) - O TEMPO Betim",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWUxDUUd0NThzbkI5Z2tkOElOcjVhXzZ6cmgxUS1sMVhSVWhIeVFlbFhoRHNDd0RmU0RabGFyRVBlNVp6aGpJbEFYWGo4amM0ODVwMjh4TFhTc19JNjZqSnY3aVM5RVF5Q0lZM2s5dW96a1pPWXVsMm1hWXk1TWhTSVlsZGMyUHd1VWNYdFBPUUhFa3NlMnpwTURUUFlvaWxLTGpJYXIyT2xMWklaSk5SVXExRW5NUmo3OW45VEM1bVBpTDdhcnfSAcsBQVVfeXFMTjRTaU5NZWZFRWhoOVhVQWhDZ2dHTnkwZXNGaFVLR0JGdjl2M0g5TTEzUmY0ZmNDRUFpcUFTTHRiRzE2Y3VNbGp4ZkZTTTl0aXItRFc2M1huMU9FYnZ2c2VRY3hJV2pQaFZ6azhOT2xKTW9kczNpVThTd2ZZT3NYZzExQUFNaGp0NUtaM0pleVNldW41TGlwRm5KU3ozYi1SWG11enppS0dFNm8ybGhxNFFhMTl0YTUwQmNha2JWb2FWR0o0bHZyT3VQb2s?oc=5",
-      "fonte": "O TEMPO Betim",
-      "publicado_em": "2026-12-29T17:55:16-03:00",
-      "resumo": "",
-      "severidade": "medio",
       "eixos": [
         "BR-381"
       ]
@@ -896,17 +896,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Colisão entre carro, carreta e ônibus na BR-369 deixa dois feridos perto de Campo Mourão - Ubiratã Online Notícias",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWUstRk9qNUJzWWNSRFNfMTJwUlhZdVFXRWRReUE3bC0xY1JhNkZCTm9wRVU1YjgwMjhGNEUxcUUwV01YWHlTdDBiNFZfdTVMYkxhSk12UmxVa1BEUlp2UkNNcXlRY0FSOU1EZzhITmNnWDBqM2ZOSFZPR2MzWVdaZXdtX2xWeG1CNzdpVGFaNXdTNE9NMFVhdVFScDJDQUl3OUNpZkFYVG94SWVVNUxURU1FRm1KMDFC?oc=5",
-      "fonte": "Ubiratã Online Notícias",
-      "publicado_em": "2026-12-29T07:25:42-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-369"
       ]
     }
   ]
