@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-30T08:42:09.194596-03:00",
+  "atualizado_em": "2026-12-30T08:45:31.233303-03:00",
   "estatisticas": {
     "critico": 31,
-    "alto": 16,
+    "alto": 17,
     "medio": 4,
-    "baixo": 25
+    "baixo": 24
   },
   "itens": [
     {
@@ -19,12 +19,12 @@
       ]
     },
     {
-      "titulo": "Carreta com contêiner carregado de tecidos tomba na BR-277 em Ibema; motorista fica ferido - RRMAIS",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTk9URmZ3NXgxQjJqMmUwSmlGclVPVjE1YWVFSi1OYm94U0dHRktFR3VkT19tWFR6NnQzMzdYT09oOTFhRXA0bEhqZGN1a3NWRmVqQmpLT1hLSmx6V3VVWENyam0wUmlhZV84N1JGQTJCZkVZR1FSUjI1ZXRURHMwRFQyLWJqc2xYQ0hSRkwtcG9SNW1tVFRYUHNmQ1ZxMVlSbXJ3TThfZ0piUlJ4Vkt5V3dONE9EeTRpRDFCNVlWMEFLR1lVSWVBYU04SkNwQVZXdnlXRw?oc=5",
-      "fonte": "RRMAIS",
-      "publicado_em": "2026-12-30T08:14:00-03:00",
+      "titulo": "Atenção! Carreta tomba e deixa BR-277 parcialmente interditada em Ibema - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV2psRkVlWEFLNnZvYTdsVnVEMmxuWnZLR2xybWtnWjdtVm1NUjhBeHk5cGF1alByaE53NGFfWWNoRy1YRDVYdjJXVlR3QmtGZXprZnUxY3RuQjVpcERPWjQyX1VvRlp3Zm1pbDN6QmtfMWFuOUZULTNmTEY0enp4c3k5aXlqVTVRTmUxUURpQ1JIVmIzdFdRdXRfbVVGUFJUVlJXMnloT1lJeEFHTkhKN2VMbw?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-30T07:49:33-03:00",
       "resumo": "",
-      "severidade": "baixo",
+      "severidade": "alto",
       "eixos": [
         "BR-277"
       ]
@@ -580,6 +580,17 @@
       ]
     },
     {
+      "titulo": "Mais de 12h após caminhão-tanque pegar fogo, BR-381 segue interditada em Belo Oriente - Hoje em Dia",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdEJway1JQ3gyQi1mOXRIRTBPa3V5UUJPV18weGVUMzRKYlZ4eGRHWjQzdHE5MThHODNyWHlSeWtjQ05kSkcwMHUxZEV2bVhYTmdPSGpWSGYxakdlYTVjRWpoR2xfdG80eW92Q05PcjFCRnBTZG1vVmRZVndsR2NCYjNZUGszdnlXVUwteG5xRE44X3ZSNDBIaGwzb2MybGtFMUwzUFBSd05FTkh4Y0g1S2dZcWNVYXEyaXdJcTgzYjFycUpNR2U3cw?oc=5",
+      "fonte": "Hoje em Dia",
+      "publicado_em": "2026-12-29T12:10:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Motociclista morre após ser atingido por caminhão na BR-277 - aRede - aRede",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcEhKUFdCYWg5VVMxeDFRUXluQV9zYVBCN0Fub01qeG03dmdvYS1UT3g0SUpSYkZaUzZUVU5FanZhMkNJYThhYlVrV2tOb1UzdUxkazJiNDBTTUhsM2ZlUUVXZkktNzFhSWhWZ3JLenliT01hZWg3eGVuNFJCemFfRmtIQVZfYkpRZ3VmU0xwU3piMVd1OVZ2WXZmUdIBowFBVV95cUxPWk5VbWNMS2F4VUVwM08yVDZEYkhxM0hCd09QRy1BYlJZVlQ3NmxGakhrMUtCVEVFenRiTkNlQ0lyN2tLb2plLS1STmxEUHlpbWNIMUZFNXplYWZOODZiT01qWjJacnpIV3FsQ2t2VWlqSE1WTGVWNVhkNERHMlNUZWg3S0tJVWVXTUxJMURLRjZtX0NVSk03a3UwcHRoVExzOWZn?oc=5",
       "fonte": "aRede",
@@ -830,17 +841,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Acidente interdita BR-381/MG por horas após acidente com caminhão-tanque, em Belo Oriente - Estradas",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnd0RVk4OXZCd1BPeC1xYldNbHRhNmtlX2J0VUhoZ1VQdWFfTDBaTXBBeGlUOHBVSnN0TzBhNUx3UE41V0taaVVhWHRrczN4T2pCNmVxaUZmNTg4ZGFSZWVEclVoOTNNYllvRFhsLVhKU2N2T2dHR3VENlNIampkMDF2RWc5S2RBbEF1VmhROGtsSjE2WURXMjRoYldCQm8wdS0wUGN3eGtIZ1h5RWtUa2tWZw?oc=5",
-      "fonte": "Estradas",
-      "publicado_em": "2026-12-29T08:45:15-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
