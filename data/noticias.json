@@ -1,12 +1,45 @@
 {
-  "atualizado_em": "2026-12-30T20:10:59.615410-03:00",
+  "atualizado_em": "2026-12-30T22:46:38.034080-03:00",
   "estatisticas": {
     "critico": 15,
     "alto": 7,
-    "medio": 7,
-    "baixo": 22
+    "medio": 6,
+    "baixo": 23
   },
   "itens": [
+    {
+      "titulo": "GUARULHOS | Um ônibus pegou fogo na pista expressa da Rodovia Presidente Dutra, no sentido Rio de Janeiro, na altura da empresa Karina, em Guarulhos.\n\nDevido ao incêndio, a Dutra está fechada para o trânsito um pouco antes da ponte estaiada. Motoristas que seguem no sentido Rio devem redobrar a atenção e, se possível, buscar rotas alternativas.\n\nAinda não há informações sobre feridos nem sobre as causas do incêndio. Equipes de emergência foram acionadas para controlar as chamas e liberar a pista.\n\n#G7News #Guarulhos #Dutra #Trânsito - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaEFCNElEMkZXUEJrLVJUNWgwdUc1S3lzQTR0QXBfR3Q3aWZZZjk4Vkg3V1JxOW82bEFyNWxWMmdYcFJPN1hjdDZmMklNV0NoaF9MSnI4aXY1aEp1TWZuOE0zdDRQeDdZTTNzYlp5anVIMVhldXJKSDVhTzRHbmNUZnNiTWNacGFZZ0J3Y3lGTlJ4Ml9HYmFMcXRmUExtcDhNNG41VEd6Vzk3MVRHMm9WQWNVYnp0Q283OFZyVWRSTy1mRWRvR0Z1NElEb0VzQ0JEbUt6NE1HNlBnZF9D?oc=5",
+      "fonte": "Facebook",
+      "publicado_em": "2026-12-30T22:26:28-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Após 11 dias de restrições, BR-376 volta a ter trânsito nos dois sentidos - Campo Grande News",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdE5rQ2lYOURJdWxRQVpVWjRBNGJlMlRWSlpvWThxdHFOY18wRmMtRzJza1VKQWh6d0laQlI4Q0gzb3hQVXpQbndOWWxjT0F0OUpCZHFFWndSMXEzOWNqOGUyWFlkMDVlREtLNUxKcE1XOE1hU0VGbkVHb2dXcGpjUEhVSWRTdkItc1ZodEx4YzJmUHU4NERFVkw1dlNTU3JLcVZqWDBGVzNIWEZkSFFjdVhKMkQwbEVHamRsNVJYMmZTQQ?oc=5",
+      "fonte": "Campo Grande News",
+      "publicado_em": "2026-12-30T20:51:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Temporal causa interdição parcial na BR-116 em São Marcos e queda de árvores na ERS-122 - Rádio Caxias",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWHowTzRFZDF0Q2FSejl3OUNRWGhEWF9Bc0xVMHJiMnNBTE9ncENFbzdTb1dnNFJ0SjNkbkNFZ2NnMnFaQjVwdl83OFl4UmhqY0hvQnJzcEZyNkhBS3d1MFlscU5EWkZJZk90aEh4cXlObUdEMlFWbkx1Q0Rnc2tsQkdtNlNSbXcxRlFjQ01GRzd2ZS1lRnJDbktBYXdQYnR5UGtVYlFKcWhtVjVkM0h1RF9SWFpqZGxmZzZFVWZGNA?oc=5",
+      "fonte": "Rádio Caxias",
+      "publicado_em": "2026-12-30T20:30:51-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Vai pegar a BR-153 no Ano-Novo? Veja o que muda nas estradas de Goiás - Mais Goiás",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSURnaThNdTdpU1pRS2FlVkJGR2FfeW1VVy1wQlgydlJPaFl4MFJGWld0Q2dEUFBzd0FpNVBDUDlJMDBRODg5aGxkQ1dFR29uUGN5QlV0Vk5pMXZkOEZubWxsVE5hUHdReTVEM0xWanZ5cnM4VFE0Nkh3cWFRNi1uTXVCQVBPNkRudVF1ZGFuS2pjRDFEMnF4UnBjZkRqY0tsRFFsRUg5Uy1QTlFwUVlTTi16VjQ2Z21faGVaWVpoYS1XdjF3b0JSeWdn?oc=5",
@@ -16,17 +49,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Temporal causa interdição parcial na BR-116 em Caxias do Sul e queda de árvores na ERS-122 - Rádio Caxias",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWHowTzRFZDF0Q2FSejl3OUNRWGhEWF9Bc0xVMHJiMnNBTE9ncENFbzdTb1dnNFJ0SjNkbkNFZ2NnMnFaQjVwdl83OFl4UmhqY0hvQnJzcEZyNkhBS3d1MFlscU5EWkZJZk90aEh4cXlObUdEMlFWbkx1Q0Rnc2tsQkdtNlNSbXcxRlFjQ01GRzd2ZS1lRnJDbktBYXdQYnR5UGtVYlFKcWhtVjVkM0h1RF9SWFpqZGxmZzZFVWZGNA?oc=5",
-      "fonte": "Rádio Caxias",
-      "publicado_em": "2026-12-30T17:16:03-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -66,7 +88,7 @@
       "titulo": "Carreta-cegonha tomba e interdita totalmente a BR-381, em Rio Manso - BH 24 Horas",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYk9hUkRMdVJEbTZKVEJjS3BQTEtWWjFBc3h3MExFVjVOS0JIZWx3X3FwM2pSa1A5WHNmbEdlWndUMm1kUnBoZTl6UVVEdk9MaGF0bDNhWUdfeVRldzQ1Vy1sOXpIZUhwTGhDYnByNF91OVBTYVB3RlB2SlNyNHZsMnpraXU1Qk1hRkdfZmhDT05zbEx6aThtWDdZZDhFM1dBQ3NlMDBmeWc?oc=5",
       "fonte": "BH 24 Horas",
-      "publicado_em": "2026-12-30T16:07:30-03:00",
+      "publicado_em": "2026-12-30T16:11:58-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -82,6 +104,17 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Luto em Poá: medalhista de ouro da Matemática, Lorenzo Vernizzi morre em acidente na BR-376 no Paraná - poá com acento",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNT0RENEtuX1BIcFAxSlNuZUZ5VUtTbl9PSGp6cWNCdnk3VE90ZkNiT3pDSTlhSjR4YTZ2MHllYkQxdGpfLWNkTmpsNXBtY3RMaHpZb3lEakxRWmVmYjFSWk5Cbl9waTJTb0V2XzZGX3N5b2I5S2c4T3dMWTJ0RkRUQmZhNmdpN3FTYkRLT2RoOXpScGZKci1kcHEyWWhXS1lDQkJUckhzVHMxcGJPOWxiQjlCcHIzSkxjTmUyRkVpbnpMWUE5NkhVQzJsTTdPRVBFUTZBcUpRVzBucGVWaVlNYmNEdzd2VUdVNlRVa0V2SmlIX0NRVXBwV2JXYVhVdWJTdHdJSW5YY1hCZUZ6aHhvNFRUUk9CdkU0aGw4c29KamVKZUh6aS12S2lQM18zV3gwQUM3eW1uRWg?oc=5",
+      "fonte": "poá com acento",
+      "publicado_em": "2026-12-30T15:17:50-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -130,7 +163,7 @@
     },
     {
       "titulo": "Identificado menino de 11 anos vítima de acidente com eucalipto na BR-376 - OBemdito",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdVNvMFFYVWFKVTdVdTVqVW9mQkVCSDFWMTRRUmdWLWJPVDFxZnFBbU1KdWt5R0x0YkJPaklEZXNkbnN1em9adDROMDlWTDVUQjhRQVNJUC1melhrMG04U2tyWDNJRS1xWUwyTWxDeFBLYjdTZzdvbWFaQkhnN0dURzBFbDRTZ1V2LWNCaDBTZVB3YTFnaExoRVFfek81ZUV1ZkJWNlA1bXdqRUhXYlpqN2dR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdVNvMFFYVWFKVTdVdTVqVW9mQkVCSDFWMTRRUmdWLWJPVDFxZnFBbU1KdWt5R0x0YkJPaklEZXNkbnN1em9adDROMDlWTDVUQjhRQVNJUC1melhrMG04U2tyWDNJRS1xWUwyTWxDeFBLYjdTZzdvbWFaQkhnN0dURzBFbDRTZ1V2LWNCaDBTZVB3YTFnaExoRVFfek81ZUV1ZkJWNlA1bXdqRUhXYlpqN2dR0gG3AUFVX3lxTE5YSnJxbVNWd0MwSkNNa1FBLWU1ZDM4dFltUElBa0h2VUEwVFJiUndXcEV5RlZQSHo1NGNIZFdEZnl6X2tiRXNBcVJUeFZkSXl5ZzM1TDRPVW96blJmNUlmRl9lUE9INXMzLXpNUEp4akEyT09acS1rb19XbHF1WFpxb1JtYlJvSVRjNDRVZnZHaFRGdUNzRHp1N3ZLUlVYQXctWXVfTGdDVjlnRWtJU3VPejFxb2tfRQ?oc=5",
       "fonte": "OBemdito",
       "publicado_em": "2026-12-30T14:18:00-03:00",
       "resumo": "",
@@ -225,6 +258,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Pedra lançada em roçada trinca para-brisa na BR-277, e gera alerta para risco de acidentes graves - Blog do Doc.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX29PaG1NcmZDeEhiTnl0aTdfdGctaTljR3BueU1tcFYwVW43X3NWV3JZYkZ5QjA4RzBnajBBQVM2dnNSMjY3ckI3Y2IwWElsZHE4NFpxTFNJWjNiYXhlYm5FSFU2czBoeG0yanA4b1hVZWhTVnhYWXMzTS1STllhVXlseFMxcWRiNVBweE1lbEU3VHFRQll5N0JHX2pLT0xxTnFsaldkSlI1WmdOM2pSRHlxb1Z4aWVyNWdfQm1SazBxZUMzNnllYw?oc=5",
+      "fonte": "Blog do Doc.com",
+      "publicado_em": "2026-12-30T10:57:57-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-277"
       ]
     },
     {
@@ -328,17 +372,6 @@
       ]
     },
     {
-      "titulo": "Carreta com carga de materiais recicláveis sai da pista e pega fogo na BR-153, em Mallet - Folha de Irati",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVZtVkQyX2ZfUlBoQW85bFVtc29zUmpPaWwxeVBfOWdpaHZqaF9PV2RRWmhJRUxBMVE2RFl1NlUyc0lOVE1TWEtuaDV0Vm5wLUhNZU1ha1pHa0F5dmVhRUlkVTYzS1lsVFJ1SkZPR241NTN5ODBReUFwVmJGYkZZczd6dXdFb3dtZmtlajYxT0gyUEx2UzVNMU5HNXRDTnpDdnVuVTk0czN3THJDenpLTFotc3BJSVk?oc=5",
-      "fonte": "Folha de Irati",
-      "publicado_em": "2026-12-30T09:53:56-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
       "titulo": "Obras na BR-376 podem provocar interdições entre Ponta Grossa e Apucarana nesta quarta-feira - MZ Notícia",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY21WdW9KUWFkRjJHMjR6aXM1MlI3UzJ6YzVpWnk2b011MW02NGg0UVVaSWJxclJ5R2JGNTdkRDVUQUVnWWsydW9DVUxOMUtMLTd1YThCT1hZYnVEMWVBNGRoejVmWVVrMVVBT1I4djhlbUk3ZUVxV2pINVZwaGV6OGNobzNQUGNmRGt1VnpSZkM0aXJjdEYxb1pIT05uclRxZGliVTlKZzZZeDMtVThfb0RLR0Zva3lwbFE?oc=5",
       "fonte": "MZ Notícia",
@@ -364,6 +397,17 @@
       "titulo": "Caminhão tomba na BR-277 em Palmeira e espalha carga na pista - BNT - Boca no Trombone",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYUNSS0lGZXJVWjVOWDJCeGpxcjZHSHVYQThCNUl3b29qdEtzMkVRNDR2dlJKZnF2dmZBNUF5SEdISlROeC1BdmJRRlhfeTJlTjdZbmhiNDdYM1lzOVpBSi1VY09fMEhBUXBEWVlWYzZ3c0J2OTZwa2RGOURMeDRfQnBqZlR5VWcycHZqS3dXRks?oc=5",
       "fonte": "BNT - Boca no Trombone",
+      "publicado_em": "2026-12-30T09:31:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Truck overturns on BR-277 in Palmeira and spreads cargo on the road - bntonline.com.br",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV1k2eldHZDFVV2FhUkF4enRaSzU4SUVvUUlQcnhodU5DZjlTX00xbW4xUWFEV3NsbDBiSU9Zc3p3WjIwYlczdnhkdGxPYnpUYmt3ZXpoQnlLbE1NSndRREJiU0h1M2FWTGhEU0NoUUJWWlhaZ2FsTmhGQnVzeC1Lb3JCTVhYeWtWOE9DYXRrajFMUHVvRGJwN1NaMUhDYlBNVWE3SlZB?oc=5",
+      "fonte": "bntonline.com.br",
       "publicado_em": "2026-12-30T09:31:00-03:00",
       "resumo": "",
       "severidade": "baixo",
@@ -460,17 +504,6 @@
       ]
     },
     {
-      "titulo": "Criança de 11 anos morre após árvore cair sobre carro durante vendaval na BR-376, no Paraná - CRN1.com",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVHhuamItQTR5QVdXLUduc2lodk1FSzdub29xa3hUT2RhMlkxUHItOFdnRVZJQWpISC1MdDhKcVU5aVozSzhidXkyUEZEc1Nzd1l4bmVHUnFwNGtuYlFJMDNtMmNnd0QtTjhrT3doUE9veGp2Q2lvYVZQM2s0TE0tVDBFQWY5WGF3djVJMHQ1TExWandxTjVKaDRfc3dEQjVXVFBMcm1pRk4tbXFMWk5NRFUtMXNidUl0bFg4QWhPMA?oc=5",
-      "fonte": "CRN1.com",
-      "publicado_em": "2026-12-30T07:49:06-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Colisão entre Saveiro e carreta deixa motorista gravemente ferido na BR-116 - Clic Camaquã",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdV9HdXVJbVhfX2U1bVhUbWNVZ0xvQm5SWEJOMzhibkNfTDhVRjR2R2JhYzVsbVY1MlRxajlQWW1rY2ctenNoLTYtTmhyaU9HMDdoZGJlVzNNOUcxWkFxNDdvZ1BMcWdONGROS243LU85aWp2YWlGOWZqVG1CazFrSmlidjFISlZvdWFRVmtSaVhzNUVNektfNy1MeE9Pb3FsTVhNSXE1MzVUUQ?oc=5",
       "fonte": "Clic Camaquã",
@@ -479,6 +512,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Motorista sem habilitação foge de abordagem na BR-101 e tomba picape em Araranguá - Correio SC",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT2Y2RWRYaHlwQWhvelpUdGhJYW9NaU1feGxEVVFnZDVIYVdWa3pVaC1sWEpxcHZueDlXdGhLTWNfVnNsRXJqUDJiV2ZFc2Z6b18yT3poaTdDRVFidURGM2VzU2htdzV2ZXprQ0JtRnBPU1RmcFFHTWRzRXBJbldGTXVIMV9pQVVRbDVkOWxVb01fT2Jf?oc=5",
+      "fonte": "Correio SC",
+      "publicado_em": "2026-12-30T07:36:35-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-101"
       ]
     },
     {
@@ -504,69 +548,25 @@
       ]
     },
     {
+      "titulo": "Menino de 11 anos morre após árvore cair sobre carro durante temporal na BR-376 - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaG1ZNDdmYnBpVm1FVWFmSzAwVEpuMTVHYV9OTnpVM2lsbTdwNmhxUHYwMDR5R0plWm5La2tiUlMxUVd4elZ1VkVOYjcwNHNWYWJwY1V2aXZQTi1MOVExUnZ5bDlXY2stVFdYVGJwaFUtWkZTWC1GeXVBUjBBNkY3OHRqZjNUYW16S2NPdHlTa2tSa1dzYWl0Yk1jZmZVS1BScEYzYzJkY18xV0tEc3VuaHNKZEpqUG5qb1QyTGxRbw?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-30T04:44:29-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Carreta com contêiner carregado de tecidos tomba na BR-277 em Ibema - Catve",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOU5aVlAyU2loOTk5YWc4M0N1ZjZqa1htNmRVbnJROXQwSjRySUNtMnZ2cTkxT2Q0eHpCay00akRuZUVLRG94dTRwbmVSTTdzcW5LemdIQy1XQjlrOEZqeXJVamJNQko2TW5nYmNpVy0wSjR3dDdtYzlveHZINVVFY0R3d3NIbkt0eUUwM2pxTEExTUt1RFVwQ2ctbEFvWjF4WXJpbg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUWGY4YktNa0xma2w3dmhVcGctS29MX3hmWi1VZzVvQXdaUHZzNkpaMkJSVm9VSkFUQ3M4UDYzWDRIc2tGeVpBbFlScw?oc=5",
       "fonte": "Catve",
       "publicado_em": "2026-12-30T04:27:40-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Caminhão tomba na BR-277 e deixa trânsito lento na região de Ibema - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0wzYXB4bzMwYkFObXJ0OEdOQU52d05pM1FfUF9GWFpXd1gxeU9zTzBtVnZSTF9ERGxMX21UNGNfc0hMMHp3blFwa0dScUJwT1htOTQya1lDdDVULUlMdDI0SkgySEh1YzVFWHA3N05OYkJvYnN1bnBQYjFZekNNUzdnMVRCMXJzMGJpQ09FbHhqdEhaZTJNWUhiMk45WTBGUktr?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-30T04:27:40-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Acidente com morte na BR-277 provoca mais de 15 km de lentidão no sentido Paranaguá - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFV3Y2RUZGFxWksyZTNVbXBaOFdqMlY3ZWI2S0lHR254a29VMkRzN0MtckJzWUZWakEzY04tTTFwRVlIWXE4VlRmZFhQX0pJMG5Sb1BydlpfdER0cDR4ZG9ZQjlXRVZkNHNjd1JFOXFXYnlZazRHZ0lfLU1ZM0Y1UFZHbEVlZ0d0RDByUDFWdlQyVnhKaWpMSA?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-12-29T22:18:45-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "VÍDEO | Crianças sobrevivem a acidente grave na BR-153, em Porangatu - Prensa Mercosur",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPekExcWZSYzRIZm5lUXJHSjlWdzFsdXFlUHg3S2ZQd3pKUHFYX0pKY3R3dUYybmVIVEVyQVhXZGxfWm9DOWVaLXFkS2Zidl9yLUliN09hcVN0SjJqOEFITGhvT2RQRVFfb19SMTlZTERMdXRzZDljWWNkZDdTam00TGxsZ2xrNW40OGR6WjJlTmx0RFo4M25VOXhsUk9HeFBJcTVjdjFkVQ?oc=5",
-      "fonte": "Prensa Mercosur",
-      "publicado_em": "2026-12-29T21:45:28-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Criança de 11 anos morre após árvore cair sobre carro na BR-376, no Paraná - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTU5hVHFuZ2paeU9EMm1PSHhSMHB6aG9mLTExTEVpYkhUdHVFQ2s1eXlkSGxfR3hfNFZmSXp1di11dnNyMzAxNkR2elFXS3lETlZHVWNCcFI5OVpiVXdXeFNPOHU0MWJPYWMxYU8ybzhfWEVaeUV5ZEozeGJwU09VQ2paWVVuRF9rd3RDMjd2elJ5WEFlQzZtZk1CTmk4ZE9nM2pmUjl1TmUwY2pzTm0zcjdxVDVXc2tHZEEyRU44RmzSAcABQVVfeXFMT01OYVRxbmdqWnlPRDJtT0h4UjBwemhvZi0xMUxFaWJIVHR1RUNrNXl5ZEhsX0d4XzRWZkl6dXYtdXZzcjMwMTZEdnpRV0t5RE5WR1VjQnBSOTlaYlV3V3hTTzh1NDFiT2FjMWFPMm84X1hFWnlFeWRKM3hicFNPVUNqWllVbkRfa3d0QzI3dnpSeVhBZUM2bWZNQk5pOGRPZzNqZlI5dU5lMGNqc05tM3I3cVQ1V3NrR2RBMkVOOEZs?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-29T20:45:50-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Árvore cai sobre veículo na BR-376 e mata menino de 11 anos - OFATOMARINGA.COM",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOTJZUU8tXzcwRkh3YjBWQ0FTSWNjV3JhUDNkLWotNnpDOHZ2ZkZZcVpfMklXSVYzRUNhczZTSDlZS25JNjFhYll2cDVQcjZETEI4ZXdQU2J5ZEJ6TklzOHozTXFubjhNeG8xeEhoRk04bVQ3Y0Y2VzFtUWZFSGlBcF9SZ1ZrT0llRW1RdlZ30gGTAUFVX3lxTE5Dd2l5dThoM1MxUkczcl9Xc0lpbjRMR1oyak9uV3pYTHpONHhyTVVHckFMS0oxSC1lMGN5NENDS1VuLU54Ql9ReFJuR19WR0FwZjBQcjlxNzVNNlNEYmtMS2cweDhqRlB5TElXV2F5aVJ1MDl3SVlPRHY1ZklsNzRwU0RLdEF2aGtxWW5yMGtxbmlrYw?oc=5",
-      "fonte": "OFATOMARINGA.COM",
-      "publicado_em": "2026-12-29T20:44:45-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
