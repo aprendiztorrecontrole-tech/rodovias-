@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-31T06:16:51.562402-03:00",
+  "atualizado_em": "2026-12-31T07:51:58.622241-03:00",
   "estatisticas": {
-    "critico": 16,
+    "critico": 13,
     "alto": 6,
     "medio": 6,
-    "baixo": 24
+    "baixo": 21
   },
   "itens": [
+    {
+      "titulo": "Carro é atingido por outro veículo e arremessado para fora da pista na BR-376; acidente deixa três feridos graves e trecho interditado - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQakpoakZjS3ZOcGJvb25aSGp4MmRKWGlzbExVTEZvOG1uZG9NSWNLanlSWk03NnNYMk1aTmZ4YzBaTTNocjJfcl9FSGkwNjlLTzJkT1hmdkxFRGk1SUxHcjNxNF90aFZjZ3RBRUx1X2FxRjVfSkZJLVprSk5ZS3E4RlMxaENvakNjT3JrLUktVzZNdmFYRHZSODU3OW85a3lfMXlzcW9JV1BKNFJmWXVYVG1ZRGptY3RYc29sMXJFb0Qydm9tRWdRTEpVSzNncVhKZElWVUdac0wzcGo2U1VYY050STJIZTA0YlNkMk5ObU9TQdIB9wFBVV95cUxQaW9Jcm8xUjF1cGR2ekRZOVIxMWpyMEhhMXZVdnk5SEJERWF2Vzl4MV9qVURxU2loRnpZZmF4eXMtT05GWWV3Y0JPMXQ2Mk0wYXBMckUyMHRSNDAxeWNSblBUcFdPcHdJdFE3TU1fWm5fRkQzN1FUcnVJcmNlZ21mR2Jhb3VkTjRQc0NncFlTMk55TW0wa2VFMjUyQUJlbk1QdnZGelhjU1Vha2dIalR4dlF2S0pQU3lUMkt5dXdHTFV1U05WVl9kV3VrQmltemZybzlZNm1mZkNsVDhsMmwyamZNZU1VZGRGNEM5MXVrMFRRNUstdEVF?oc=5",
+      "fonte": "Banda B",
+      "publicado_em": "2026-12-31T07:11:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "Acidente entre caminhonete do Dnit e carro de passeio deixa ferida na BR-116 em Jaguaquara - O Eco Jornal Online",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQVmJxRkl4V2tsd3VRcENqWjJBcjlyZGVOQk1HXzRMc1BlV3c0aGJEbG8yYUdSQnB3c1ZaaEEyN1h2dW1CaVRUSjlMUWdNdnZLQWxXYUZMc3pONFdwcW9yVjlmWHJtS0Nh?oc=5",
@@ -118,17 +129,6 @@
       ]
     },
     {
-      "titulo": "Luto em Poá: medalhista de ouro da Matemática, Lorenzo Vernizzi morre em acidente na BR-376 no Paraná - poá com acento",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNT0RENEtuX1BIcFAxSlNuZUZ5VUtTbl9PSGp6cWNCdnk3VE90ZkNiT3pDSTlhSjR4YTZ2MHllYkQxdGpfLWNkTmpsNXBtY3RMaHpZb3lEakxRWmVmYjFSWk5Cbl9waTJTb0V2XzZGX3N5b2I5S2c4T3dMWTJ0RkRUQmZhNmdpN3FTYkRLT2RoOXpScGZKci1kcHEyWWhXS1lDQkJUckhzVHMxcGJPOWxiQjlCcHIzSkxjTmUyRkVpbnpMWUE5NkhVQzJsTTdPRVBFUTZBcUpRVzBucGVWaVlNYmNEdzd2VUdVNlRVa0V2SmlIX0NRVXBwV2JXYVhVdWJTdHdJSW5YY1hCZUZ6aHhvNFRUUk9CdkU0aGw4c29KamVKZUh6aS12S2lQM18zV3gwQUM3eW1uRWg?oc=5",
-      "fonte": "poá com acento",
-      "publicado_em": "2026-12-30T15:17:50-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
       "titulo": "Carga excedente pode impactar o trânsito na BR-116, em São José dos Pinhais, neste sábado (2) - Arteris S.A.",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUVVEcVB6MVdjNGtOdFJwMVJ0ZlkyZWVuX09lQ0RiNnVvdUlBcW9RLVNtWHJ2YXVyVUVCcjJLMmxMVjNDTUNweThIYkNiQjBvWXQzQUw1OFdDeGJBZC1NbnJscW1PYzJidGJCMGFBRTJvOXJ4TTJjUnFqQmNqZFZLVjAyNGtaU0RsSjhMTzlkZHZNM3pvRFk1WFRRV3N5OFpwb1FuRXU2QkJuR3FFTUU1OUt2d2tjZ0JIUGRrQ212UHVFV2IzcFZYRExFX1JrS3QtVnNVQU4tMDdLWnhTbDNETWxIa2VFVHc1c2c?oc=5",
       "fonte": "Arteris S.A.",
@@ -137,6 +137,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
+      ]
+    },
+    {
+      "titulo": "Luto em Poá: medalhista de ouro da Matemática, Lorenzo Vernizzi morre em acidente na BR-376 no Paraná - poá com acento",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMVdoWmc2RHNfczNSTlNKOW5oSkpGei1nTk1UTmpfeVZyYXo2bjdPX3NxQ1phc29IZ2llR2lRaUl2MTR3cm5qMXk4TWkxVS1NYWpDN3lPNEo3MmttcUdnRlVGdGZjQUk2YlNxUG9na2hZZVdVeWJOQkQ1S2ZtTEZBX21NT2kzazNUQ0daMUFXeTBuZzJUTVZ1b2RBM3Ayc3RZVkR5a29JaEx6SmppM244SEFYNkNFVEFUekYxUnJSNHlZa2pXNktFSEh2aGJicDVoTmc?oc=5",
+      "fonte": "poá com acento",
+      "publicado_em": "2026-12-30T15:12:49-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -203,17 +214,6 @@
       "severidade": "medio",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Uma pessoa morre após carro capotar na Rodovia Anhanguera - Portal SCDN - Porque a informação não para!",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS013Y2RNdnlCVWhfWGxDRlptcGxpNUdLVHYwdzgyek1IR0pYalJWUzN5ODFhaTlhMk9CbldNZGlHVWhScWtJVUJZYnhPYldnQTcwZmZBbGlSRE0zWDhCQWZncGdIdUJMaWVCWWFGcERQT043V2xKQm1nM3Ntb2RQeWtmZ29GLVRkS1VPTnN6bGt3aFRfMXpxMHF1YUtjVGpu?oc=5",
-      "fonte": "Portal SCDN - Porque a informação não para!",
-      "publicado_em": "2026-12-30T13:04:58-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
       ]
     },
     {
@@ -416,17 +416,6 @@
       ]
     },
     {
-      "titulo": "Caminhão tomba na BR-277 em Palmeira e espalha carga na pista - BNT - Boca no Trombone",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYUNSS0lGZXJVWjVOWDJCeGpxcjZHSHVYQThCNUl3b29qdEtzMkVRNDR2dlJKZnF2dmZBNUF5SEdISlROeC1BdmJRRlhfeTJlTjdZbmhiNDdYM1lzOVpBSi1VY09fMEhBUXBEWVlWYzZ3c0J2OTZwa2RGOURMeDRfQnBqZlR5VWcycHZqS3dXRks?oc=5",
-      "fonte": "BNT - Boca no Trombone",
-      "publicado_em": "2026-12-30T09:31:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
       "titulo": "Truck overturns on BR-277 in Palmeira and spreads cargo on the road - bntonline.com.br",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV1k2eldHZDFVV2FhUkF4enRaSzU4SUVvUUlQcnhodU5DZjlTX00xbW4xUWFEV3NsbDBiSU9Zc3p3WjIwYlczdnhkdGxPYnpUYmt3ZXpoQnlLbE1NSndRREJiU0h1M2FWTGhEU0NoUUJWWlhaZ2FsTmhGQnVzeC1Lb3JCTVhYeWtWOE9DYXRrajFMUHVvRGJwN1NaMUhDYlBNVWE3SlZB?oc=5",
       "fonte": "bntonline.com.br",
@@ -523,61 +512,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Carreta com carga de tecido tomba e interdita faixa da BR-277 em Ibema - Preto no Branco",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUlVd1JwSEZZaW9vZllnWlJUSlpGTmoyWENOQlo5OGNFSFp2VGp2OU5RekZoWV9ybE5Ndjl2YUx1aThpN2xEd0l6RnJxdC15SVM0ci1lWEhWa0RMTkgzc2pXR05wWVlHY2hnZnZIMXpRM083Y0tNYWtlTTgwN2h1bENURjU3MXhLQUxScHl0ZXNMSHJ2QjJWQVMxakhZcHEwNjZKVmVsV0pua3E5eGotZE1Dbw?oc=5",
-      "fonte": "Preto no Branco",
-      "publicado_em": "2026-12-30T08:04:05-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Criança de 11 anos morre após árvore cair sobre carro durante vendaval na BR-376, no Paraná - CRN1.com",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVHhuamItQTR5QVdXLUduc2lodk1FSzdub29xa3hUT2RhMlkxUHItOFdnRVZJQWpISC1MdDhKcVU5aVozSzhidXkyUEZEc1Nzd1l4bmVHUnFwNGtuYlFJMDNtMmNnd0QtTjhrT3doUE9veGp2Q2lvYVZQM2s0TE0tVDBFQWY5WGF3djVJMHQ1TExWandxTjVKaDRfc3dEQjVXVFBMcm1pRk4tbXFMWk5NRFUtMXNidUl0bFg4QWhPMA?oc=5",
-      "fonte": "CRN1.com",
-      "publicado_em": "2026-12-30T07:49:06-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Colisão entre Saveiro e carreta deixa motorista gravemente ferido na BR-116 - Clic Camaquã",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdV9HdXVJbVhfX2U1bVhUbWNVZ0xvQm5SWEJOMzhibkNfTDhVRjR2R2JhYzVsbVY1MlRxajlQWW1rY2ctenNoLTYtTmhyaU9HMDdoZGJlVzNNOUcxWkFxNDdvZ1BMcWdONGROS243LU85aWp2YWlGOWZqVG1CazFrSmlidjFISlZvdWFRVmtSaVhzNUVNektfNy1MeE9Pb3FsTVhNSXE1MzVUUQ?oc=5",
-      "fonte": "Clic Camaquã",
-      "publicado_em": "2026-12-30T07:46:52-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motorista sem habilitação foge de abordagem na BR-101 e tomba picape em Araranguá - Correio SC",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT2Y2RWRYaHlwQWhvelpUdGhJYW9NaU1feGxEVVFnZDVIYVdWa3pVaC1sWEpxcHZueDlXdGhLTWNfVnNsRXJqUDJiV2ZFc2Z6b18yT3poaTdDRVFidURGM2VzU2htdzV2ZXprQ0JtRnBPU1RmcFFHTWRzRXBJbldGTXVIMV9pQVVRbDVkOWxVb01fT2Jf?oc=5",
-      "fonte": "Correio SC",
-      "publicado_em": "2026-12-30T07:36:35-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-101"
-      ]
-    },
-    {
-      "titulo": "Carro capota na SP 330 e acidente registra morte - São Carlos em Rede - São Carlos em Rede",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUjA0dm5adDd4TVZhZWEwR1hadXlwTFlfQmViYlZmTE44UC1EVzVEcWZmLTQyTWE2SGpxekZCWkxja2tGWnZIdml3cjA3VUdmdkJ4UFNEdHNmOE1yVWxZYnlpUUMyMTJyOU1sVXd0VkxXWDNrOHBibEllUDJxUUVNQmdtRnlCVWvSAYwBQVVfeXFMTWZnYmgtSGFYaUZ5c3d2NjNCT2k0aVFrZ1NqX3BjRlkydE5GdnRBM1NjdDh4bjNBdENwZ0hoT3JpTzJUNmpWc09DNWVqQW1WekVPdTNPUHR1c05nSUZnYW5qU080ZjVHRE16MU1UdjNKWmZta0pfWF9ESm41azF2X1otckRBSzhoaG9nY1U?oc=5",
-      "fonte": "São Carlos em Rede",
-      "publicado_em": "2026-12-30T07:32:28-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "SP-330"
       ]
     }
   ]
