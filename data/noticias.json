@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2026-12-31T13:47:15.664084-03:00",
+  "atualizado_em": "2026-12-31T14:24:21.808491-03:00",
   "estatisticas": {
-    "critico": 5,
-    "alto": 17,
+    "critico": 9,
+    "alto": 15,
     "medio": 0,
-    "baixo": 21
+    "baixo": 22
   },
   "itens": [
+    {
+      "titulo": "Ônibus pega fogo durante reparo mecânico na BR-153; motorista inala fumaça - Votunews",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS2dNMzk2bmctNmVwSXZqNXlHdXZ6bGc5ZDNVcHBlWWVOZmpyUTZRWWZVbjJOOUt1aVM3Zkx1aTdJbGwxVUpnOElWUzBQbGpjQUZ2cE9BMkxuV3pqQ0Y0TjVkR3lfN1dEbHdFNXVMQnlROW82VTNIcXZEVUJUQV81VmxGZGdvdE9UUFdsZlFHby1BSWxQczhDU2tmeV9sd21Dc0pDag?oc=5",
+      "fonte": "Votunews",
+      "publicado_em": "2026-12-31T14:08:36-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Carreta bate em barreira de concreto e provoca colisões na Anhanguera, em Sumaré - Comando Notícia",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYm4yeXRpc1FrdU01NFpXbVVkQkdNcWNWOUtIS3dBS3ZZZ2JQMW8wb1QzQ1B0R2RLTlk1TllGZkxNaTFGU1VUNnItQTdSMUpFQkFLVEQ2eF9na1g5ckQ4dDljX2VzRHNvc0lxYm1aTjRMVC15WVhSMjNvUV9kS3FMT01yUV94aWJfOTNiOHhRMUU2ODlnMklJSS1iRXRiSnlqd29tN24wRXotVUhSWVpJ?oc=5",
@@ -82,6 +93,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Bombeiros atendem capotamento na PR-151 e dois homens ficam feridos em Palmeira - Rádio Ipiranga",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQzNyUVZBVmNrWlZGdUlpZXg4UGhCVkFDX29Pdm5QYmFmVTVNTFFwcW5kdGp2a3FpVzA0eFhfNFZ6NXVYNVNxaDB0RGxnbkczdkxGRlJQbVA5dzd4dnlQNEtNQlh6SDVNT19GQWJ0ZDNOakVGRWlpNEFzelVBSHhKa1lwWXVmeGQ0bHZaWGM4WlRudHYtelFHNmFzVWJVeWJOTUNuWnBydzMtOTlnZ1hnZDZISjcyVEdDRG5QaQ?oc=5",
+      "fonte": "Rádio Ipiranga",
+      "publicado_em": "2026-12-31T11:19:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -317,17 +339,6 @@
       ]
     },
     {
-      "titulo": "Polícia Militar faz operação na BR 381, em Ipatinga, para reforçar a fiscalização e combater crimes - vox97.com.br",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOekN6MHAyZzNuVGJvdDJwMEdrNVplRVdjRkMzVkpWQzhnR0V1ZU9vckdoSERmN3NUN3ZVYUg0VmRwc0lZZnZ2RTczNVZKbWY2Yk94UElNQjNlREFzNDFkWnhucERla3Bndk82enByYnpGSDJyTHZ4WllsRzVualNadGtPcmFKa1BQcmVEVGFDalVxV2lEcWRVNzcxN2JwZldYV0dlOFNzZGRKQWlYeEszZG5BeXRJc2d0YlJWNjh2NzFxYWxMaTlQeC1lMUU?oc=5",
-      "fonte": "vox97.com.br",
-      "publicado_em": "2026-12-31T07:13:36-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Carro é atingido por outro veículo e arremessado para fora da pista na BR-376; acidente deixa três feridos graves e trecho interditado - Banda B",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQakpoakZjS3ZOcGJvb25aSGp4MmRKWGlzbExVTEZvOG1uZG9NSWNLanlSWk03NnNYMk1aTmZ4YzBaTTNocjJfcl9FSGkwNjlLTzJkT1hmdkxFRGk1SUxHcjNxNF90aFZjZ3RBRUx1X2FxRjVfSkZJLVprSk5ZS3E4RlMxaENvakNjT3JrLUktVzZNdmFYRHZSODU3OW85a3lfMXlzcW9JV1BKNFJmWXVYVG1ZRGptY3RYc29sMXJFb0Qydm9tRWdRTEpVSzNncVhKZElWVUdac0wzcGo2U1VYY050STJIZTA0YlNkMk5ObU9TQdIB9wFBVV95cUxQaW9Jcm8xUjF1cGR2ekRZOVIxMWpyMEhhMXZVdnk5SEJERWF2Vzl4MV9qVURxU2loRnpZZmF4eXMtT05GWWV3Y0JPMXQ2Mk0wYXBMckUyMHRSNDAxeWNSblBUcFdPcHdJdFE3TU1fWm5fRkQzN1FUcnVJcmNlZ21mR2Jhb3VkTjRQc0NncFlTMk55TW0wa2VFMjUyQUJlbk1QdnZGelhjU1Vha2dIalR4dlF2S0pQU3lUMkt5dXdHTFV1U05WVl9kV3VrQmltemZybzlZNm1mZkNsVDhsMmwyamZNZU1VZGRGNEM5MXVrMFRRNUstdEVF?oc=5",
       "fonte": "Banda B",
@@ -416,6 +427,17 @@
       ]
     },
     {
+      "titulo": "Capotamento deixa motorista ferida na PR-151 entre São João do Triunfo e Palmeira - JMais",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHZlSTFjbWtHZnN0WEc5LU5jTHRVYXhyZDlUTUljOFhBaFBOWWdEajVfWGVMemVRQmgybVRTcFRPQ1lydXh3cXdVaFZJRmVJU3VUU2VVQXlwSWhMOWxINmZRQkhrMVgxUGozaGZUZzEzZWh1VXBnQ3VhQ3BwcUhZYkpHcHdyZV9sUEQtOFNITHhNUW44MjZrcmhkcXgzcGRBdnFlSTVHYmZNWnc?oc=5",
+      "fonte": "JMais",
+      "publicado_em": "2026-12-30T16:44:27-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Carreta-cegonha tomba e interdita totalmente a BR-381, em Rio Manso - BH 24 Horas",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYk9hUkRMdVJEbTZKVEJjS3BQTEtWWjFBc3h3MExFVjVOS0JIZWx3X3FwM2pSa1A5WHNmbEdlWndUMm1kUnBoZTl6UVVEdk9MaGF0bDNhWUdfeVRldzQ1Vy1sOXpIZUhwTGhDYnByNF91OVBTYVB3RlB2SlNyNHZsMnpraXU1Qk1hRkdfZmhDT05zbEx6aThtWDdZZDhFM1dBQ3NlMDBmeWc?oc=5",
       "fonte": "BH 24 Horas",
@@ -424,6 +446,17 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
+      ]
+    },
+    {
+      "titulo": "Capotamento na PR-151 deixa motorista ferida nesta quarta-feira - Portal Vvale",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVXZVNjY3b0kza2I0cDRwck5nd0xfZlJ3dHVkS3d6ZTZTbzNIcGwydzRFTlZwMTF6Z3VRbWdjSnFhSGpzQzBDUHU1cUlvcU4ta2JtLUxhMHRYWXRmdS1Eb2lMWDhTeFZsU3FJWGRsQ2gxMTd6Y1FpTi1XYm1zZ1R3QzNUNndfRE1JVkNhWUhHX0dqazJBZ1dlOGNRNVMyWG8?oc=5",
+      "fonte": "Portal Vvale",
+      "publicado_em": "2026-12-30T16:11:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
       ]
     },
     {
@@ -449,6 +482,17 @@
       ]
     },
     {
+      "titulo": "Capotamento mobiliza Corpo de Bombeiros na PR-151 entre PG e Palmeira - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmppN3lubzZ5cVBTQ2pKS21td0hJVUd4ME9rWE5LTUZTWmdqUWdVWHpnXzJkbkVfUGdoWVJkd2w0RE1HdkdVTUhqb1pvUU5pRUpTd3g1TDE4SVUtUFNjUVhrT09meDNVSUQybjg0LXBQWndyZk5WcWJKVmlyM1RHTmdJRUJOSGwyTHNldWtjUTE0VTNMTjVYTkh0Nk83bVp4U2tyaEdZdEFxZ01EakHSAbYBQVVfeXFMTTVfZmNRdXk1aFZTSzdLSk1kNXMzSFNIZkxrWFBQYzFpMVVDY1V5ZGNyOUJMSVdpM0Z0OVF6aFdtTzY3WW5mTXNkVlV2c0xPeGU0QzhSaTMzM05GdWt6aVBpZjFVOHVadmcyaHRRT3ZWOExndUVCN05SbXkyak1XT0pkcV9sQmlfUHQyT3hKS3o1SXUtVHp5b3FQeGhuOXBqUTZoQjZfTUZ1QzMzQVBYSFZCNmN2RlE?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2026-12-30T15:01:38-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
       "titulo": "Duplicação da BR-153 prevê cinco passarelas em Jacarezinho; veja em quais trechos - Portal da Cidade - Jacarezinho / PR",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYWcxeGg4UDJGWUlVSWF6eGVJZXp6MEgzSnpGNFJWZzZ4Qm9WSVZsV2xwa1BoeTdPNU1zV3hWa2x2YjRtRVJlQnJya1QySUpzR2V2VWlVaW9nc2hwWEpjenFHZUltcVhvdzFGU3A4Q0ZUZmxRYnBSTXFoMXNtMU5keGhLeUlMOTFIc1dtZUxjNWhVdTNzdVdKMGdScUtsOWxsaGMtSTVYWmhhYzVVTXViYWRCT29ybHM2Z0ZpWXJKemZ3Um1FUUhmS1JEVHg5U0Z0LWhCckVLNA?oc=5",
       "fonte": "Portal da Cidade - Jacarezinho / PR",
@@ -468,17 +512,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Identificado menino de 11 anos vítima de acidente com eucalipto na BR-376 - OBemdito",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdVNvMFFYVWFKVTdVdTVqVW9mQkVCSDFWMTRRUmdWLWJPVDFxZnFBbU1KdWt5R0x0YkJPaklEZXNkbnN1em9adDROMDlWTDVUQjhRQVNJUC1melhrMG04U2tyWDNJRS1xWUwyTWxDeFBLYjdTZzdvbWFaQkhnN0dURzBFbDRTZ1V2LWNCaDBTZVB3YTFnaExoRVFfek81ZUV1ZkJWNlA1bXdqRUhXYlpqN2dR0gG3AUFVX3lxTE5YSnJxbVNWd0MwSkNNa1FBLWU1ZDM4dFltUElBa0h2VUEwVFJiUndXcEV5RlZQSHo1NGNIZFdEZnl6X2tiRXNBcVJUeFZkSXl5ZzM1TDRPVW96blJmNUlmRl9lUE9INXMzLXpNUEp4akEyT09acS1rb19XbHF1WFpxb1JtYlJvSVRjNDRVZnZHaFRGdUNzRHp1N3ZLUlVYQXctWXVfTGdDVjlnRWtJU3VPejFxb2tfRQ?oc=5",
-      "fonte": "OBemdito",
-      "publicado_em": "2026-12-30T14:18:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
       ]
     }
   ]
