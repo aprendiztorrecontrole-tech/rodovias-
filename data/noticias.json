@@ -1,12 +1,45 @@
 {
-  "atualizado_em": "2027-01-01T13:12:11.642603-03:00",
+  "atualizado_em": "2027-01-01T15:35:24.345807-03:00",
   "estatisticas": {
-    "critico": 15,
-    "alto": 12,
+    "critico": 20,
+    "alto": 8,
     "medio": 0,
-    "baixo": 13
+    "baixo": 9
   },
   "itens": [
+    {
+      "titulo": "Mulher morre em grave acidente na BR-381, em Nova União - ItabiraNet",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFN5Rm1OWWZNcDM2YW1DSF9nbUJpNWxDY2gwRWVPR2FJS093TFVsd1pUanJUQktnYTR2OTRGWnp4aklySnVjcmpSX1hTQUxvb1VHMkNkQmpjUlA5VDBaSmRFdUUyNXFORVRzVXJWMVByblJYZHNUVjBzTVBadFpPWTN6UWEyU2JQ?oc=5",
+      "fonte": "ItabiraNet",
+      "publicado_em": "2027-01-01T15:09:33-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carretas e carro deixa dois mortos na BR-153, em Onda Verde - Surgiu",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTnItaGZQb3VOM1FtcVFFM01LcUFGajloMllUQUExamhzY0N2X1RGRXRTSWZiODhRamgzWjYxS1RTbHg2eFp5MkVlUDlfLURRVTZfS2c1SWhUTWNHYkZCQjRvX0hyc0c0Z3RXcmVIbzhCQXI0WnRiblM3by10eGlsejg0ZERDQVBUdTZyQjJzOGtFbmlfcWozRWFGdTJOLWZXMDFIMHJqMXhmQkk?oc=5",
+      "fonte": "Surgiu",
+      "publicado_em": "2027-01-01T13:55:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro e duas carretas deixa dois mortos na BR-153 em Onda Verde - G1",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOZTFScXNNTjNqRVpmd1VrVEJlMG5pbElZRHNMM2d5U2VEQlB0RU9ZVi1fYkFCZjlfUEs0QWJ2eUEzbGRzZktGUnladXlJTFZ3ODdEcDZlbEtKc2JUek1YRi1zUk5PUllNX09YS0xKNC1lcFJscGg3UE1ka20zaDBaVDUtNVpIUzZPSlZKR1JRTnhPQVdKRE5kSHYzTzdyTmRaZXZNWVhLN3J6WGhzSklZZEpqTV9ZOVJyTTA2UWNMX3RoOFlqNlQ5YVFDb2t2amJTNzF2SW14d2VNZF9pUUc4ejdqMVdjaGpUcGE1NWRwckh6RXBoWmxuTGd1UXctY052WVFLVk9RdkdqRzlRNmJkeGFR0gGgAkFVX3lxTFBlTkhwNGl2OTFITEptYkZfN2JKUG1BdVBkSENNaEpjMHMtVFplMnp1akVlZlltRUREdm5Ld3VsWjJLN19jaUloOEJJTWt4SnpwSjhZS2lEU3BkVFc5MEgyN2pqYUVyQ29DYTdjZWFVUER1cElSbmZpX1p6cjVNX0k1SlFRVXk0QXhEcVEwVUVSbzFNRmd4NTAxcDFFS2E1VXIwSFYxcmxVY0htNTRFdlRINFRKbXJPQWFhZjB0cV9xTldPSmltb3dXUWlpU0pyNVZLMXdjMVlXVFNUSnVTbTBGZlFuUTBtVUJtN3otN3ZsSTZYYVFJMUFCZ2YtWU9nVG5jUFQ0OVM0LUd5eHZWOUUxRTBQMktRZktfNnpXRHZ4bA?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2027-01-01T13:48:40-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "BR 376 - Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI - Portal Guaíra",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVHNuMWRRMHU2bTlnZzRweDYtWThuZmxUajlvdDhNQnZkeWFjaDRGWTI1eDVRTFJwaVJhS2NxZnNQb2ZWT1hrU1ZBOTFjNkxkMmNGQmlnUGlORDZPTUFLaGtLOTdKaF9pV1FQMGE0cm9vamhKM1RPZ3JZMGJUbW5BRTZiTndpOE91eDZ4WnVYbXlpUkx5ZVZtU0g2Yy1EWWxxeFBxRWVTTXFjdU0wODFfbEdVclM0NVh0c0NnNnQtLUlZUDNzTVVlaHlHbkdrV2tOcmlUVHNRcjFvSXpYTWNuZHFSZi1ZMV81dEt3QTh1WUtrQlVqUDEyV1dhNU40SVE?oc=5",
@@ -63,6 +96,17 @@
       ]
     },
     {
+      "titulo": "Motorista de veículo atingido por condutor embriagado morre após acidente na BR-376 em Guaratuba - TVCI",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNTF2c3VBcHR4c3FQeExGTFNScUJxVmQ4QjVvM3czQlN2TkpxM1ZmYy00VllERVFpVGgwenlQQk95OWxfRC1nVl82LUYxUVZyeTktODNpaDB5M3daXzVQMUppMk9qNGF1WHRreDJOWE9hbjRTVVdxQmZyXzFlbklHeUNRYmc1OUxfMnp1LW82dGtrbkNMZTg2X0FZbGM4YWg0MUJSNVE0YzU5eVozVThnbWhpazF1VTcyTnE2Z29VX25GYVBx?oc=5",
+      "fonte": "TVCI",
+      "publicado_em": "2027-01-01T11:23:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Motorista morre no hospital após grave acidente na BR-376; condutor suspeito de causar acidente tinha sinais de embriaguez - Banda B",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMEcyMDJDczNwaEpyY0dURGlzMDdvUUtuTk42YnJPTUhZVVMzZVNncGNwZHY2U0gxcWdXZWNwQzJ2TnJRcDNhcXRIcXBZZWpUVkhxVjJrenlxUDhJQUN5UDhlUXh3X0dmNnNjYWpKOU1wVVpDQ2Y3M1oyYXljQnpGNU5UUzVlTWVBd29iV1lMekctUmRQYVQxQkVHb0l1RmxZWlFlU2h4d1FobUtLZEpXMFFwdVhSUTlXWERFb1Z2X1I5dW5HaW9wNjltZzdPa0hpa1FnZUdnblJ0MWJ0SV9Ha1pBMktkZEhVUHVwY9IB8gFBVV95cUxOSGtNTGFxYTFJcXJzRnlhNTFmTEdTeE1WdkFxTjZVaGpNaExUVW0temRNOUp6LUh5NzBjeF9HZTMwS3BnQ1p3NTFKS3ZVbGxGSXY2Vy1UVGg3M21lTzYxaWxZT1lDbFp5ODBHamY5Rm9iU0NvTXQ0c2J1cTZVRTN1UXZzZmdJQndSVjJ5OFlOdHZWQ3NmVmpyUlFsdzNyS3ZYSEFoYWx3UGNtaW1PaDJkSGJaNDBsdXRTMnVRMHUydGxNVVFmVGRJR0ptNjJyWDRPbU12Tk12a05qb2diOEhwTWhTZnNZZnVQbF9VRGhhMlJoZw?oc=5",
       "fonte": "Banda B",
@@ -82,17 +126,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Primeiro bebê de 2027 é de família residente em Bandeirantes, mas nasceu na Santa Casa da Capital - Enfoque MS",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdVFJLTFnMHVpSng5N1gxeWtJZ2FFMmJsY1JfUWJnUEwzWVpSYUZSNE1VU2VLQWRPZlduNk5pNTRQT1NDVmFvWkswdXJJanN6eVhDWER0Q0FybXJVd213M1Eyb2RYX2tWMGFOS2g0YTVHUFRBellMdjlDR25aanJIa1ZNZkdNdDd6THRNU3EtTElNenJEQ1RQRXdjc3VmRVA2LU1iR1VnalNpUm5vS2VMdTByRnVsV0lHT2oyczZPZVlvTWoy?oc=5",
-      "fonte": "Enfoque MS",
-      "publicado_em": "2027-01-01T10:28:10-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-348"
       ]
     },
     {
@@ -206,6 +239,17 @@
       ]
     },
     {
+      "titulo": "Motorista morre no hospital após batida na BR-376 e condutor estava bêbado e com CNH cassada - Surgiu",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZjB1clhtUGYzU3hNVG9STlpCRWo5bzNBVnJsYl9Ob0dETG81MXJtTmFvRWUxd1V0UGlWOUwxeGpIdjhPNXppQzhuMlFMOC1YeTd4bzN6cXhlNDhEUTZMUks4TnFueG5Qb2RWWXN3SURNeUdHM2RkRkJTTDVZdw?oc=5",
+      "fonte": "Surgiu",
+      "publicado_em": "2027-01-01T06:32:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Pai e filho de 10 anos morrem em acidente envolvendo três carros na BR-277 no Paraná - Goionews",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU3hFalVlcGpSaVF6RXM1Rjg3aENROGFBWjZ6aE1YMEo1dXhsbmYtTnhDTkg4ckphM2FyWGhkemZhTVNYYkxPWC1jdFZERTN4OHVVZHdiSGlaOHZPRzhGcG96R3NqNHVyUWs2dDNiTHVodFlpUFNibG1nWW1uOC1Qd1Zyc1FEV1hfNS1nRWE4eng5UDFXUjRxWk9sNGhHWm5Fd3Rob1lmVGIwUXF6R0t4Wmw0NXpGajl1cXVwWmUybw?oc=5",
       "fonte": "Goionews",
@@ -283,6 +327,17 @@
       ]
     },
     {
+      "titulo": "Guaratuba: PRF prende motorista após colisão na BR-376 - Real News",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeUxTVElnbHFfdVRnTHkyblJ0X0pVRy1YY1gtYUtxeU5UUHFFMUc4RFlLanRhWXNfdkhjWHRHNjNiNElMSDVVUFNfNlBvZGE0OUJEWXNiX3dIUzN4emhBVVhaa21INTlIejhYU19teFRzT0xraWoyRVlvOGw1MGVFT2w0Q1FZbzItcUtZZ3UzaHZ2cmZTemppcWZLMTY0Ym9LVEIybmpWS1pFbnp6ZjgxU1Q5RWFfdjFtME9VU19na3dZT1VYWWUyZTVSRzZCdHNuZk9DV0NvUE5fdnN5VHNObU9zWTkzZE5PRmNfbWxEa21ERk1DZ3psVkNn?oc=5",
+      "fonte": "Real News",
+      "publicado_em": "2026-12-31T20:05:42-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Bebê está na UTI após acidente na BR-376; fogo atinge pousada - Blog do Esmael",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORHgwc1hibHRyY2VuME41TGUyYVJKbzRad3lkZE95ZTdScnZWSXBkeWpmYWRFTnozSnBKLTgyZnB2Z2x3MTVZS1BacDRYWTFERzB0dThIUnk4d2Y1SmNOQjJaaTR0OGY4UXQtZl90c3RMWTdXbC1vNGVUb1dlZEhPZVlyenQ?oc=5",
       "fonte": "Blog do Esmael",
@@ -357,94 +412,6 @@
       "severidade": "baixo",
       "eixos": [
         "BR-116"
-      ]
-    },
-    {
-      "titulo": "Motorista com CNH cassada provoca acidente na BR-376; bebê está na UTI - Jornal SERRANOSSA",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CcVNWVFNybWdpdkY3RFVsNUFkZ0pVQXY0MmdEcUpFODNweXp1Ujh6WkpKWFo4U2M2NkxoSmt0VHNVLTRHMkJXcmdOMmtkNTFmLUpGNkJXVEFlT2dTZGppeUtqQWQtUQ?oc=5",
-      "fonte": "Jornal SERRANOSSA",
-      "publicado_em": "2026-12-31T15:20:40-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente na Anhanguera em Sumaré causa colisões e congestionamento - Correio do Povo Penedo",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc1hyeWZ1U1U2ellhNGhRa2EyWFRnYUdPYXVWRk03SHdQS2hTTFF1dzluNWVvVkJqWnNvRk5zWnFhMmFJeEc3blZPNTRhSlNKU3pPbm5wV2ZDNWxmMGgybjVpYzhCUkVvM3hTWjVmams4dE1ZTlVLV0RIVmNoZ2VzMUNJbXlQakhKUFh2eUN0cDVVcGNoWDdNQWtGbV9jVkR1Q24yX0VUSEdTNVZaUHZtMlVTME80R1Bq?oc=5",
-      "fonte": "Correio do Povo Penedo",
-      "publicado_em": "2026-12-31T15:14:04-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Região: Acidente com carro do Dnit na BR-116 - Notícias VCA",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbWwtTEMwTnFaekFldTZfQWhUZ3oxN2QzVFVNRlF6QVRuazJpRUZTNUhFeHFpa0pWQVYyc2NsNmRXeE5IbWplTGlfRi1yclpuRk1uWkdYbVhab0hWZFdObUhBbzVNNTZRQ0dObXNzR1JiTUk5eFE5SS1yMy1tWk9YLXBxWTFNOHFpR0E?oc=5",
-      "fonte": "Notícias VCA",
-      "publicado_em": "2026-12-31T15:11:39-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "PRF prende motorista com CNH cassada após engavetamento deixar três vítimas em estado gravíssimo na BR-376 - Jornal Noroeste",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQakdyRGJMdEU4X3Q3Y1hhZlVEWkFBR05CbHVxXzZYNmJ3Q1hWMFBYTTNlbnpNcy12aGREQm1EVTNBYTJIV2lsVW5BT3VqTnhmTFZ0SG8xZExxeDMyeFRobURSWktERzFraXFwTzRFN09wcklETS1ya2xheHdDQzNQSDZ1UUt2RHQzSmNodEtJT1B5N00zc3RhdWNFdFdBTmkyV01YZUVvRlVMX2Zib3pDLUg3Z25UdFdXaFFEemlWREhtU1A2TnpvX004N0dudXIweGI5Qy1MUWFzUTVqQ3c?oc=5",
-      "fonte": "Jornal Noroeste",
-      "publicado_em": "2026-12-31T14:58:47-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "DNIT alerta para interdição de via marginal na BR-116, em Feira de Santana - www.gov.br",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT2VSNC10TkxRdjJtblpFSVd6UDBiVFMxaEF4RUZHN1RUNVVDbXF4NHZRdUZ1eF9obm4wSGhXd3NYZUtjdHB5NDh4NUtiSFJQV2EtWnZDc0dlRDdmV3JoaW1ENG1hbTlza1lzMUJxUjhuYXE5a2pVSkQ0OXdfOGlHWUZOaEdWa2V5U25qZFBZWU92ZFFDSFJ5dHZoZW41ajlqY1NBRVJmbWhNTUZMbG9CNmVOaWRTM2hXV2EwOFQwRk90dk9QeVVWbEREbC1rOS1oeW16OUdtTUFKUjhLVnA4LXlsQkJROUU?oc=5",
-      "fonte": "www.gov.br",
-      "publicado_em": "2026-12-31T14:46:03-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "BR-153 interditada foi a notícia mais lida de 2026 no Portal; relembre as quatro primeiras - Portal da Cidade - Jacarezinho / PR",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbFZGR3NIZGhXMFBXWFU1REpvVjdiaHlhS1BxUUxHTVBtR0VlemVtb2FTZlVBTVo2Wjl0cjJ6MGNybno1MUtiVDBBUE9YR2ltamtlblZKU3M3djJSZFZLdmdDTTg4MFlCOUVxS0lOTVozR2xCVTRudklWWWlRajg5VjhpNFZ4YW1yWENsbVpHNlR3dWUwUHhpWmZFOVBrOXNSQXZNSHRjT2xVREY5Wnh0ZjA3RkgwYV9jRmRhWXZhV2FmSlpNMXhaWWxRWm5RSnQ1TjZ2RkxhWDNqeVYxRlVJZURVaw?oc=5",
-      "fonte": "Portal da Cidade - Jacarezinho / PR",
-      "publicado_em": "2026-12-31T14:30:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "PRF prende motorista bêbado e com a carteira cassada que deixou três vítimas em estado gravíssimo na BR-376 em Guaratuba - Marechal News",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZjBCdHNXSURLWGVRYUlWQWx0Sk5GNTVEU3Y5cVFaWklpaHd4X3dJVC1ma2NrbnlkMjRNMW12VTRSTWpuV0VMWHJQUWhWRFFZTlp3TGlIMjhLWEp5cEtMSnNFRU9fT2s3aEVIUXoxU245dTZoU3RVdUxSZnBhUTFmX1BLbUxLUHA1ZE9MWUNRaHRmOFB2MUVWV2ZCVDF1YmJ6dDQ3Sm03cUZqT0Q2bVkyd2hQUElWRW83OHRlaExJWk9GbG51Ynk3NmNnOVplNlRCQ3RhOER3blJJVTlmZGpyeVBpTC00cWRCVXZxcXk0YjhJQ1QwbUE?oc=5",
-      "fonte": "Marechal News",
-      "publicado_em": "2026-12-31T14:14:40-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Carro capota na BR-381, em Betim, e motorista sai ileso - O TEMPO Betim",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRDY1UGVlRHVGbFE0alhmdWpUUEtCNnIyS2dnNjIxV0VreGxURllKc3RjOExSaTljR1IydUpnMXpGMk9ILTJDcGZSZmZaekk0bkt1NTFFS3pfM2dkSjlsd3pKWEt4aUdkeFlrQ0dHc0Y3cWVCdGR0SHdzcm9Sb0tRX0g4QzU2NUtNOHVmTmVLbHdxMmRSeTN6UWVlVFR2UEdWb2ZzQzBn0gGrAUFVX3lxTE1ZcWtmQkRwLUQzRmtsUjZMMmZjSFcyazIwUkliM0dFQkhsd2FpeGZDMXFlUXhNSVpLUm5aSEptNjUteE54RVd6QmV1QnN1Y21zM1Y5U0Jmb1RMNjVDVDFJVk5rOWhFeHd3NXZ6SHZMTU01Q0lWRlNGWnNoWlpFSGtfbURidnY4eG5zRTF0dDVScWM4SnNYamlGb2FvWFo3MUxlZDFrZWI5NlNCdw?oc=5",
-      "fonte": "O TEMPO Betim",
-      "publicado_em": "2026-12-31T13:20:12-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
