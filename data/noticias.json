@@ -1,14 +1,69 @@
 {
-  "atualizado_em": "2027-01-01T08:46:07.939643-03:00",
+  "atualizado_em": "2027-01-01T09:45:25.724551-03:00",
   "estatisticas": {
-    "critico": 11,
-    "alto": 21,
+    "critico": 12,
+    "alto": 19,
     "medio": 0,
-    "baixo": 18
+    "baixo": 12
   },
   "itens": [
     {
-      "titulo": "Acidente na BR-153 em Onda Verde deixa dois mortos e interdita rodovia - Diário da Região",
+      "titulo": "Acidente na BR-153 deixa dois mortos em Onda Verde - Gazeta do Interior",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVUxpUTl0eTQ4ZXRhbVJqTHhzTFRIQ1dxQ3dENEsxQmw4cGZiSEtGd1c1ZVBIM3ZQWU5QU2ttbUJaNVJfSW1BOG1pM2N0cjItWUg4Tk9COEFIQ1NkZmxKdHYxWE1BWG9LUFhMQTFQYzFDdHNDa0tzWnJfRnowSVBUYTdzbWU1M1M1MG9zMUVSQTdPdw?oc=5",
+      "fonte": "Gazeta do Interior",
+      "publicado_em": "2027-01-01T09:34:11-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Pedágio sem cancela na BR-153 em Jacarezinho já cobra? Veja como vai funcionar - Portal da Cidade - Jacarezinho / PR",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSV9vcjFZYm4wVEVJb0s5MTduUXNIa29iYjYwU0Y2ZkthaThLYXN4d2NPd1RsekIzQlJ0SU9lU0xCLUVmYU1MNU9TZXQzekJGTVRDbk5TMTBOdXE3QXRKMkF0WEtwbFBxZVZSS1FmOWk4cEVMRGVoR19aTDlBYTRTRUFYQllnYUU5QTFZOEs4Vjlqa2pHaFhrb24yeW05R3dDdzBTS21JdGhSRDZ4STRwRGhiYi1oVGFNOWROb3JZbzBWZjEyWFpBd0RBRGRfdk4tbEtB?oc=5",
+      "fonte": "Portal da Cidade - Jacarezinho / PR",
+      "publicado_em": "2027-01-01T09:11:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Acidente com três veículos deixa dois mortos e interdita BR-153 em Onda Verde - Gazeta de Rio Preto",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdnVvUnVldzdmemZyYVBMc1FzRFVseDFFeGs5bkZkR2xoRkJnam55alotaUVnb0tjSm9PLXJDVUowM1oybzBieEhVRWgtTkZoNmswM09UMHRyS01FRXY0TmozVkpqNjFHVE1MZ2FfR20yNVF6VXdZLVQwM3Rid1lhM1VoOXJXV3BaaEpqOURlUkdvYkdWYllEV05Mby1pTEdTVVJzZ20waHRhamlxSG9NdS00UFo?oc=5",
+      "fonte": "Gazeta de Rio Preto",
+      "publicado_em": "2027-01-01T09:09:11-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "BR-116 em Feira de Santana: marginal terá bloqueio - Relata Bahia",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWklmdDVmV3k2c3pIWnlpX3BxQjdaZDVJanBRSXcydUlVNWt2OVU3bUZMWVNnRktHTkIwMEpIeVRZT3FIWVloX3JuTE5TanN4b2NWRnZheHFEd3ZGb0N4SDBaQ0wzMmdnYmh2dlZGVG1vZWw0UmpMRnVPVWhLSVVSdURycDQ?oc=5",
+      "fonte": "Relata Bahia",
+      "publicado_em": "2027-01-01T09:07:21-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
+      "titulo": "Dois motoristas morrem e duas pessoas ficam feridas em acidente na BR-153 - Dhoje Interior",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWkpvUVFLVnFURlhFbTRhQU9zc0ZLWEtjbVJBVE9EeHllVE1abEJ1U3l1ekdxWC1yZE5uQmVzVkNUdlNKMC1NYkxNek1GYW40bUt4djZ1TkRLdFNRbnlQbUxadzJOZUUtVXVWNXk1aEtTOURmcEQzZzZrX2NwbVJtRnpoOGFySkZkQml0NTk2eFhjckZ4SUhrR1FzUTlpMDlzQ3M0TEhxcGJINnhx?oc=5",
+      "fonte": "Dhoje Interior",
+      "publicado_em": "2027-01-01T08:51:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Acidente deixa dois mortos e interdita a BR-153 em Onda Verde - Diário da Região",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFlPR3hHb19YQnhLUVVKVEFDeFFUNlhsdk9ZalVXQlZxeDFTQ3puYjFWWEk1dmVBbVJJc2lZMVgzMXlVZEUzcS1NeHNQVmNXdVlPREtBZjJBcFl6MWxhVzRpYnBrVkpINkNpS2IxZ002ZFM2d2pMU1JkN3ducjgyMFFvRkNuQUtVcFV5bDIwMlJyNU1QT1lpNlpOM2Mydm01ZVlNVWRKRnczc2JDN3F0ZQ?oc=5",
       "fonte": "Diário da Região",
       "publicado_em": "2027-01-01T08:27:14-03:00",
@@ -173,6 +228,17 @@
       ]
     },
     {
+      "titulo": "DNIT interdita via marginal da BR-116 em Feira de Santana por risco de deslizamento - página da notícia",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeHhHbDhPMVNNLU5nOFNOa29UeEgtNHRvZzl0ek1DQmhzOTZ5bG1kY0xMRHgtdm1zVVNSVTV5RUdPNlRJVU9WcHItX2ZKczk3RTYwa1hxUTdtdHdHanMyazJ2QU1ieHA1Zk9mUkptZEdrRzZEbDhNZlAtaGlQRjJVNUFWWXNiUFVJcWJzdWl4b01XZ2RPcmNLdXhna1FQYm0yMV9QQlJBNlJaekxrY3BOOXF5ckE5WXkxaHhSWlZ3bXNxYmVLbzdtb3N2Q3QtZw?oc=5",
+      "fonte": "página da notícia",
+      "publicado_em": "2026-12-31T17:35:50-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Dutra e Rio-Santos esperam mais de 2 milhões de veículos no Ano Novo - Portal AquiVale",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNazBhNHVHSGVLU3kwbF9yZjMwSURYb2NIeVlSZmpPUHZQWUxza2RQMTFHWVM2dmliQzE1SzRMMy00d2FPR19KR0gzdlB5Mm5Ja3hmTUZoeTd1dEYxZ2NNaUhQSEMtaTNCS2hMbFVzVWE1dHNjdHIzeEJFaWpzTXlESDZjZ01BSlU0NjFtRmQtcFgyM19xVkpyRXpudlBGclU?oc=5",
       "fonte": "Portal AquiVale",
@@ -305,14 +371,14 @@
       ]
     },
     {
-      "titulo": "Ecovias Araguaia libera 60 quilômetros de pistas duplicadas na BR-153 em Goiás e no Tocantins - Portal Agora Tocantins",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2VUenVGZmdTbkpFWTdkWkJTTS1VOW5fQWtaS3BpUnBUSUVtaXBJdk53NDRlVjFCZkJrd05BNllSZV9lOEtyRW1mVVYxcmZodW5DYWVRU0U4M09peHZ3X292bWdsM3hhaE1DVUdaYTBhQ3plZm5lY3oyX0pBSXZ0Z3kxS1g5eTkzeVdISGZla0lXNWgybHp0NFFPbGZ2QkFJeWptREVuUHVrNUlqQ0FaaEdlY2NEeE1wMXc?oc=5",
-      "fonte": "Portal Agora Tocantins",
-      "publicado_em": "2026-12-31T12:42:26-03:00",
+      "titulo": "Movimento tranquilo no início da tarde na saída da BR-381 - G1",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSmpxWmthS0VWMXdQbnJnSjFqT09YcGVrTGxfckVaM1V5REpLVDh0MnBxUjNWd2I2eEstM0YwcXd0ZC1Wd211T1dlRk40VlJGMG92emFKdWdMaEw5VUNrM3UzLUFLTFF6LUV5bF9HZWNmbERtUnR6S3RoRU8zV0tfWWVYc0EwWXk5aDdZUUJTSF80QzJxWVBKOENfQXgwVDVqYWxYR2ZxR2RjamQ0QkxZb2FGNWg5bExteDZR0gHKAUFVX3lxTE9GbVQzalVBMzJXby1mMnAzQjdkTk9qbzNjWTE4cW1FZloxTTYzWWRqOWx6ek8tdG5FZXBIM1pnb3VZblkzTzBoalFBOGNNRDFSWU0xRGNpRTBLNFFZd25VT3FUbFZyQ3M1NzZldnp0dzJ4bk40am1sQjRNd0dYbnJIano4TGMxR2FKNDRlUjR4MlNiM0VySm1FVlhhSF9sMDdCQjJXQUo1S0xhbU9mYkZXNnZyNHAxQ3pnM1MzTW1IUjZQeXJIX192N0E?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-31T12:32:20-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
-        "BR-153"
+        "BR-381"
       ]
     },
     {
@@ -335,17 +401,6 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
-      ]
-    },
-    {
-      "titulo": "Confira condições da rodovia Presidente Dutra nesta véspera de Ano-Novo - Costa Norte",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaXZYeGFLM3BCdmswX0JTRkVTa3JUVjZ2eW1fNzVsanptSVl3bkVsT1ZqcWxCRFRkYS1fREkxRU9LeU54T2QxTkx2dHphdkxpSmd2R1Bqc0VfQWwtN1Z5dkNWODRvb2NmUVl3ZXF3cFVOTF93NU1Dc0xmcElZOVRKVlowQXloSk5fS1VNMmdzR3ViWTVOM0ZHU09mRUxjbzVCYTgyTG1FM3Y5X3hyWDlqbm9ueFZpbGJwN1dPRW9IWEd1Z9IBxwFBVV95cUxQeEdveC1DWEhtLTQxSThPQ3owSk5fbWx5UDRMUjNKcHhVZ255RlhPOUtmaktVcEJ2ZHdsRWJ5RFpEUHI4QThKTjAwNTZVS1J3bDd6ZVhBQWZOWnJaSkJBSlpqOFBiakZ2YkIwam9tbHJwNTFZQzRQckV0eFRQQWYzSGVLdmN3UWstZEloTTlKV0hiUWY3TzViaEdZeXFmSl90OGMtWDBBQ3JzdWU5a2hSN2JIVkZ2QUtYZV9wVEF3OENpMVYwQjY4?oc=5",
-      "fonte": "Costa Norte",
-      "publicado_em": "2026-12-31T11:29:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
       ]
     },
     {
@@ -420,138 +475,6 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZkNXbEJKWk9GVUJNMzNiXzBEZEFYRmxSSlJQdnY1R3pCS01EU3l6ZGM4LXl6dXZWWjREejYwVFEwODRDWU1LN2lRWFZnZ2dDMldNWGx5WTRwOG9GbU01UUhtQnE4dVc4VHRqUlV6YV90MDl0MXhHS1Y4cWxxOXFpSnpsU1VGVV9HQldKcXhfOWNGUG9hdkx4c3VJSUFNR3FFSnVMQTVn?oc=5",
       "fonte": "Band",
       "publicado_em": "2026-12-31T09:54:38-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Carreta bate em barreira da Rodovia Anhanguera, em Sumaré - Band",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVdYcGJGRk51TmFOTnh4anZfTmRBM183OEVtVUlmSUxJdkNYWXpTY01yNXc1SUNnODNGWFozdWhnVUdhMGctcGpLa1dxQmdVV3ktOUVQb3MwTmVOQ2xURXRQRXhDLTd2LUxKVHF6ZjFyX25hckN4cS1GLUpFbzRmbFgwTEtCUS1ZY3NDU2k1TWRSVVZHWDlN?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-31T09:42:31-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Motorista bêbado e com CNH cassada provoca acidente com cinco veículos na BR-376; bebê de oito meses está na UTI - JB Litoral",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVURFQjJBTUF6VGctMXpxb2xaU1BybUlITThvLXQxRUI1RnZZeUhfd1JhWXRCbUFYMzdDSG1zNU1WbDI4ZkJmRzJ6TEZzdjBkdVhBRy1aem9IZ2U3Rm82eWduM0gyTEk3NFlWTE5iZTBWQl9WMGJqcjJuOEttYlg0NmJwSDNCckhRUzF3T1VLTl83aDFkaklJdVV0Um5peHFhRzhSNVJaTWwzeTlqX1RpUTVBMC02bnBHMTlmRWpmSy15ZGpYUTNVVm9XQTBSSUhzSm5qZW9zUGVZa2M4X1E?oc=5",
-      "fonte": "JB Litoral",
-      "publicado_em": "2026-12-31T09:40:15-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "BR-277 tem tráfego intenso rumo ao Litoral do Paraná no último dia do ano - XV Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR254Zmx6R0ktYXhIS0g4UU1mNGlGX3lXNm80XzNJX1NXaUdKejRRbHpxNS1jb0Ytb1pQRG1FMlg4RG5GTXo4WDh5S05DZ0x3Q3N1N1kxNlZWSHdsV1ppdEZTR2JBaWlsTnhXU0tSendrQ21PWTEtRlVabVZEZ2RfWi14MklRQjZjWXRxaFFnQUY5Zkp0bWFJTzFyTmRYdG82RXc?oc=5",
-      "fonte": "XV Curitiba",
-      "publicado_em": "2026-12-31T09:37:37-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motorista com sinais de embriaguez provoca batida frontal grave na BR-381, em Ipatinga, e é preso - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSHo5VnBYS1hsV0lqcC1yTkpnN1R0dDhad1d2U2hXSWEwVTNRMld6SFdJczRENlhEb3ZrdXROZXB5TDZFQkNjUDlJYVdxNVJDMFNLSDM1YWVPallBMEFEVmJoWVUxNExKQmY0UF9CTWhzcUJ2WmExNXNLUDRCTWJPZUhxckZ6OGdOSHgtWkpEMmNScGFFVjlWUEpUWVRxbDZ0QXlId3dpR1dwVU90cDd6MWNiemMxd3NzeGtJeGt4bURPT1RoOUpF?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-31T09:29:46-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Motorista com sinais de embriaguez é preso após acidente na BR-381, em Ipatinga - G1",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbVJGbnYyMF9lbENrbTFpZWxJa0p3eFZ6TkR6MnpkbXYwSExZb2ltMXNvN0k3MG51QnJSMkFYVzNwSEFOMWpIT2JRYVNkUmZ1c0NtMUJHRkx1dzd1UVpwWXZHYlVhcWxtNUpKNWo2OENETjRMOTYyT1BxWWc5VThtWjNjODJGRFNmRDZrUjdtcG1NWlc5amc5Y2NJMDZRRTZRUk5lZUZETkJuSzRVZTVDYlMzNU9nTU0weldkYnBSZzFvTTZLTWdhOUZtaXVnYXJRUWfSAeABQVVfeXFMTnp1TDJEYnI4V1J3TUNKaTBsNUlWWkRXWU01RW9LYXNuQ2FnWXNGY20wVEJsU1pFN1NRTDFmZ3ZzZVNPOWpQNGNJeFo0UF9GX0xJbm00cE5yYTRRYnlXVXdsaEZ2alVSbHY5ck1nZ3d3OHZTdUR4cnYtNTRaTko0WUZJNmJDdFhJTHB0aGh1YUlKZEc0Rk91Uk8xX1VIbFFKaFNCcWFOSERTMlpmdkNnTVk3X0tUV3Z4UncwU2N0Y3Y2RUluQTBpT2FyZjBpOVJGcEFYdDlsdlFuYXFOYmJ6RHI?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-31T09:24:49-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "PRF prende motorista bêbado após acidente deixar três pessoas em estado gravíssimo na BR-376 - OBemdito",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRlJnMk9FX1RGaXlBWnRvdW96STJVNzcyZ01GZ2Q3SnU3cDNacTF0elVETFU4cXNZVklXMzNJdnpvUVIxQmFZSWw5NllSdXQ0cGhpTEoyQWpvYmlRaFlBYWpSLUhkNUxNb2dzUkpSV0ZQcDNEUGQzQm1aXy15V3FjOEtXTW5OT093SF9tQ2tTSFFsekJDSVJhamgzbHpfeWVQbW1wQW5FVGFldWZHSHJCdGpkLTFZNzRnQ1lKMUlOcmpWT2o3cldiNVJSNNIB0AFBVV95cUxQc0FYQU5vM2lLM285RGZBXzZqcUlfZFdqaFRob0V6N2Flby1mT0RCUlkwc01XVlNOd2FwYVc3d0lFemFkS0JNUnlMZ1BCS0F0QW1yMHBPRFV5QVF5SUpMRVp1b1FIV0V3SWFvQUNZNnZ1MmxSZXZMcHpFWjVZejlMTTdjVFVNQk51ZWJFV25lTjNFa3EzUms5YUprRUZFSDlXOWpSVWVSR0pmNnFhQTM2WjU2V3VIYVJrM1Bmcjdoc2RLNEpMaV9icVk0WTV3SFpj?oc=5",
-      "fonte": "OBemdito",
-      "publicado_em": "2026-12-31T09:22:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal entre dois carros deixa homem gravemente ferido na BR-381, em Ipatinga - Portal Diário do Aço",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdjU5WFJFQ0RnWkk2NkhRWXNFMGk5WVdoSFZzbmNVN3BGckE3Mmp3NFRiREVLMldTTXIySUE4UG9kRW1WQUZxVDExLV92X3FQNkxCT2xFYmJWOU9oSnl3bm9TaVEwYTBLWTZtTFJkUjNQR3FwaHZ1VnpRV09PcUdrMUlpUG5XRXRqWkNkNnpKYTFzMEJXbnJpbEVRTnc4OWdzdzRtUkNpcmxRQTJjMjFEall2N0JUMXNock8xdU1HemJUYzJsd3F3LVVySQ?oc=5",
-      "fonte": "Portal Diário do Aço",
-      "publicado_em": "2026-12-31T09:22:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Colisão frontal na BR-381, em Ipatinga, deixa motorista em estado grave - vox97.com.br",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdURKbTNPSWRqMHBTbnNHMmstMDNCbW85ekxjTlBENEVBVDVDUEwySDJMM2x2M0JyVFhjWUpnUHpmLXV5cGdxOFFFN3FONzFkMkdZbWhWamtBSUJ6WVRJVlZ5ODdDa1JMZWdBVVhaMUNwYXQyVGtfVUpBNGpDLWtoT0dlZ2tKRHpsV0RiZmwwOEs4bGdnWVlJN1AxNl9pWEFxUjR1YWF2TQ?oc=5",
-      "fonte": "vox97.com.br",
-      "publicado_em": "2026-12-31T09:16:24-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Motorista bêbado causa engavetamento na BR-376 e deixa quatro pessoas feridas no Litoral - Diário dos Campos",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeHVBMm1xWHJvYm43Qnl1c1pzbHBpQks1bXpSZVdDa2hJOVFGVEZBRXlkb3o3aG1fT3hWYV9Ham56eFpseG8xN3BVLWJVdFc1R2doeXo2dXh1ajdCQ2p6YTJISDUwVU5Tb0hRZlowMUs3RVJaX09jeVp3aFBuNndPbGkzREVvbzd6b2w5aDRVZnZmQ3JxS0ZfdUhtdTctNWRSRWJ6dzFtSGo2enNtazM2TjRDT2Npd09nMEHSAb8BQVVfeXFMTUVQMWxaQlc5OF9YV0hZT2Q3aG9GNnB2TFZmYXQxTTFHRUhfazhzUjBJOWJOX2ZodGNTMUQzeGU1TGsyOGpTZVpsZURPT3JyS1pybDFWbmRVM0lFTllVWGl1dl9xLVcwUTJ0N0Q4Z2YzUHhzSDBNSnY3ZXdFV05oSDhEWi15T2FaWkVXTWs0b3pOUEhSdC1VOG9BUHllMUxvZDEtWDZsd1drY3hqc0tkdWY2bjlGR0JTYUhLQWhERUE?oc=5",
-      "fonte": "Diário dos Campos",
-      "publicado_em": "2026-12-31T09:13:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Réveillon intensifica movimento na BR-277 e 27 mil veículos devem seguir ao Litoral nesta quinta-feira - Portal Notícia da Região",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZTlKeFVocF9YeXNPbGhENW9FVWtoRzRudnAyLWNZdkdkOF9HeGdYZlhSQVJ3NDNJc2xsMEMyQjI4X1ViOTZZQ1BCQ3d0Uld2QWhYaHVyNTYwcS1waWpORzZCWldLNnljcUVFTGlrcHJSVWloQmhUTE9fcnJmMjhlMEhzTXp4NWhjam5rS1Fzb2ZCRnVGOUswVGhzUjRoWWtUNjVBYi1VdkpJbzVJMTZtMC1nb2FpZXdBc1pQdXVwUGJUNE1CMnZQS05ocVp0aUx0MUZoQmcwenZoQUlk?oc=5",
-      "fonte": "Portal Notícia da Região",
-      "publicado_em": "2026-12-31T09:08:19-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Réveillon: BR-277 tem trânsito intenso rumo ao Litoral do Paraná - Band",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeXZRV202Tno0Uk5PYVdfMkV2Q3Exc29SQkNrbnBpdlBNbzZnNW9sMWkzUGtRQkJHZ3Vmc1ZKRGYweGlBeDQtMkE2TGlmcGZpTkIwUEJZR0Z0X0VueHVYdEliZE5nWF9yek5nY1JNWXFhQWtfSDlvVEJ4enVLZ1phWTdXWnY0UEF1LU0xaWVOTlYxeFRFWk5SZDhUMVprT2ZQ?oc=5",
-      "fonte": "Band",
-      "publicado_em": "2026-12-31T08:57:12-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motorista bêbado provoca acidente na BR-376 e deixa quatro feridos, entre eles bebê e criança - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaWhGSXFONDEzc0VqcUZSYlYtTUFudG9pN0tLWHJIeWtLaDE4VWZJTFhVb3dsYzJvenBtTEthdlUtTnhqN2dPZWxwZFhfc3BHdTl6MlVWLVhGZWtKMm15VzZFN0JnaFV5SkhicWo5U3Radi0wT2hyaFNpVGhYbjlQZHhkM19sT3Z5SWhOOGVocFlYOE1qS0loblNxX3RhNTEwcWtYc3dJSlBTQ3E5OE1WYTVNa05zcFRlTmRBendDZlUxMjl1a1UyNnJtZHZqMUJPSjVYadIB2gFBVV95cUxOR0JWUUxGZ3RwYndzUE1qcVJpakdmcnZSak1fVU5UR2NOaDg1SlRaZzc0akhST0pCemRleThzdU85X1NqTmszU2dWQWRISEgwN09FSVBzRUNUS25ZYVRUSDluYVczSktQVWNqRW9ZSllwdHJuU1NPZkI2c2ZtUkI4MlJwYTFGNHJ4WlMtRUhwUXRLT0RFSWtReTc5M01ZMlpXUU1rdjhxQ0c1OERfQkFZRnVuVWkwLTA0WVhSSlNIRUlaOHVRNkxEeENjU0tRQ1ZucEQ3Q3RuTDZ1UQ?oc=5",
-      "fonte": "Bem Paraná",
-      "publicado_em": "2026-12-31T08:51:00-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
