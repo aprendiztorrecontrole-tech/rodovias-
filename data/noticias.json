@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2027-01-01T08:35:20.897172-03:00",
+  "atualizado_em": "2027-01-01T08:46:07.939643-03:00",
   "estatisticas": {
-    "critico": 10,
-    "alto": 20,
+    "critico": 11,
+    "alto": 21,
     "medio": 0,
-    "baixo": 19
+    "baixo": 18
   },
   "itens": [
     {
@@ -16,6 +16,28 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
+      ]
+    },
+    {
+      "titulo": "Grave acidente na BR-381 com bitrem de combustível e carro provoca incêndio de grandes proporções e fecha rodovia - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSXBVWU9odUNrWEpiVzZQZWxTVnV2VDlsaG5QX0tXMnowS0NSNHlzZzQ3NnlzSGw0WFA1RU1GLTRhUERSenJQVUwzUGx1OUJMMG14MkZkX0pkdlB2ZlR1d1hNU2ktLUJTU1gtbWk2S1piREhUMko0eDFlSFZFNGZwRDVKZjJRVkxHanR1a1VPX01GM283VnZBaUtQLW16S29lUG51RnJleElWOURodWpFVWhyeTRlZ3VpcjZKWnEtUUJmb1ZTcUhESUR0VVYxZnN1NjVpTUpDSUxkY2g1SnBr?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2027-01-01T08:06:54-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "BR 376 - Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI - Portal Guaíra",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVHNuMWRRMHU2bTlnZzRweDYtWThuZmxUajlvdDhNQnZkeWFjaDRGWTI1eDVRTFJwaVJhS2NxZnNQb2ZWT1hrU1ZBOTFjNkxkMmNGQmlnUGlORDZPTUFLaGtLOTdKaF9pV1FQMGE0cm9vamhKM1RPZ3JZMGJUbW5BRTZiTndpOE91eDZ4WnVYbXlpUkx5ZVZtU0g2Yy1EWWxxeFBxRWVTTXFjdU0wODFfbEdVclM0NVh0c0NnNnQtLUlZUDNzTVVlaHlHbkdrV2tOcmlUVHNRcjFvSXpYTWNuZHFSZi1ZMV81dEt3QTh1WUtrQlVqUDEyV1dhNU40SVE?oc=5",
+      "fonte": "Portal Guaíra",
+      "publicado_em": "2027-01-01T07:00:00-03:00",
+      "resumo": "Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
       ]
     },
     {
@@ -479,17 +501,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-381"
-      ]
-    },
-    {
-      "titulo": "Mulher tem traumatismo craniano e homem fica ferido em queda de moto na marginal da BR-277 - Tarobá",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcmRCQXAyeEhsYzVYSldQbWNiLTB0ZUYtZzlsTVVlZkpWeEJsSFp6bUFBOEIxZjdkZ2lUY3VtZUhwWlIyRFlXczlyVVBSb0NjbXhJLXZmeURmaFoxd3MyNGVSMHlUVmdjYTJqSG9DUTg5NTBoWE1HcG9GcGJvdVFDaHRQT1F2eHlON1g4WE5ibFVzTm5neGc3WWZTNUJLTmZXemlUYXdQeTFKcDJwS1IwYy1oa0RUQlllSmJMOFp6RC1oczlybnB3?oc=5",
-      "fonte": "Tarobá",
-      "publicado_em": "2026-12-31T09:21:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-277"
       ]
     },
     {
