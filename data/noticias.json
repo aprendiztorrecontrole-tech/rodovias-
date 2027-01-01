@@ -1,15 +1,59 @@
 {
-  "atualizado_em": "2027-01-01T17:34:04.542307-03:00",
+  "atualizado_em": "2027-01-01T19:19:57.331815-03:00",
   "estatisticas": {
-    "critico": 21,
-    "alto": 9,
+    "critico": 20,
+    "alto": 8,
     "medio": 0,
-    "baixo": 10
+    "baixo": 12
   },
   "itens": [
     {
+      "titulo": "BR 376 - Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI - Portal Guaíra",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVHNuMWRRMHU2bTlnZzRweDYtWThuZmxUajlvdDhNQnZkeWFjaDRGWTI1eDVRTFJwaVJhS2NxZnNQb2ZWT1hrU1ZBOTFjNkxkMmNGQmlnUGlORDZPTUFLaGtLOTdKaF9pV1FQMGE0cm9vamhKM1RPZ3JZMGJUbW5BRTZiTndpOE91eDZ4WnVYbXlpUkx5ZVZtU0g2Yy1EWWxxeFBxRWVTTXFjdU0wODFfbEdVclM0NVh0c0NnNnQtLUlZUDNzTVVlaHlHbkdrV2tOcmlUVHNRcjFvSXpYTWNuZHFSZi1ZMV81dEt3QTh1WUtrQlVqUDEyV1dhNU40SVE?oc=5",
+      "fonte": "Portal Guaíra",
+      "publicado_em": "2027-01-01T19:00:05-03:00",
+      "resumo": "Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "PRF apreende quase 200 quilos de maconha após fuga de motorista na BR-376 - Jornal Noroeste",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWFJhZnE0NHhVQjJ1Ull6Z3FpQ0tkSGxPczVISnJ1a25DTnlPVWRTdHl5SEM3TzNMWHU5R2RKS2M2SE9GSHpjZURXeVVYcGZodGpJQVBENHVEMkFnWHhNQXBVSkN4UGZOWmlObmFKMEREdENycWVPaFVLbVpfMHdUbFRQTHhzVDhGcGpkWG1FR0RmbjhDWjhEVDlISTJaVnNIclBUYU9tazk4cXdOWDBWeUlR?oc=5",
+      "fonte": "Jornal Noroeste",
+      "publicado_em": "2027-01-01T18:47:50-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Homem de 32 anos fica ferido após queda em valeta de posto na BR-277 em Cascavel - paranahoje.com.br",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdEtxNmhDVlFfcDU5Q0ZROTBEeDdndGtsSk1qanNib25UZXRtVGh6VlhLTTRHZGFabHgtRVh3dUtaMjU3ZWgwbW8tcEJPaWVGY3NiYUh4Q2FtS0VOeF91U1FBRnBxS0NFYk5NN28xcjhsckVvcGdzTWhHZnVtbG9nUlVZaVFvU3R1cERrd1Y4LWpJYUNTS0x2WFh0dDlMNzhtUVpwekx4SFlmRGM?oc=5",
+      "fonte": "paranahoje.com.br",
+      "publicado_em": "2027-01-01T18:02:14-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Carreta na contramão bate em van na Fernão Dias - Poços Já",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdzB4cDlxc3dGblFwZTlSVG5rTFdWbnF1enA2MVFEdFZvQW9EbkpTVDZybFRXeTI2OWVTOFVMZFFhdWRGQkxJeDBDV25rUUhfQzdSS3JEbXpuWjhzQ09hSldXNlFfYmh5d0txYlYwVEpkT1N0dEwzZm1rZGlVYXJURVBWTnYtU2xZQ2RQSG5wbTJlcE9zeG00RWpMWDc5WW9rUWxN?oc=5",
+      "fonte": "Poços Já",
+      "publicado_em": "2027-01-01T17:47:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
       "titulo": "Motorista de carreta é preso por embriaguez após bater de frente com van e deixar três feridos na Fernão Dias, em MG - G1",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRkphSTRudU8weDlpbXdzY1NYTDBHTlBMYXl0R2Uwal9lU3pnZ05ZUE1nQVFEYlBSelN4cW1tblpQRFNydG04c1JjMFlxWlkycV96Z2JkaHJfWVl5Y2lKOGFnaENPZGVJVjRnaWpXS0NfVU0tWGh6QnZmazQtRk9nTTlEWkd3a3dzQkZpMHZiUmRRSEthLVYwZzJEamNSMEMtOUJzWEVTVWg2TWszZmM1OGdfUmJMTHVhMUJMeFpJRklxRUtnQ093UXRVU21oUjhyWkRVcDdZVUIyLWpZLVNvSFB4R1JUNXQyVmhhaUJiQllHQlZleVZHdlhJNTJEQnBJdGdqMFZmM3Q?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRkphSTRudU8weDlpbXdzY1NYTDBHTlBMYXl0R2Uwal9lU3pnZ05ZUE1nQVFEYlBSelN4cW1tblpQRFNydG04c1JjMFlxWlkycV96Z2JkaHJfWVl5Y2lKOGFnaENPZGVJVjRnaWpXS0NfVU0tWGh6QnZmazQtRk9nTTlEWkd3a3dzQkZpMHZiUmRRSEthLVYwZzJEamNSMEMtOUJzWEVTVWg2TWszZmM1OGdfUmJMTHVhMUJMeFpJRklxRUtnQ093UXRVU21oUjhyWkRVcDdZVUIyLWpZLVNvSFB4R1JUNXQyVmhhaUJiQllHQlZleVZHdlhJNTJEQnBJdGdqMFZmM3TSAZcCQVVfeXFMUGptUHJ0U3FaRUNkUkZ0M0hDRkZvMEhkUk5CVVhPWV9OTnptMU5FalRuMWtiNDJPUkc3akZmNDlGbmZTZnZlWkpHMklsZnNhSjNscWx5Z2hiRUFOQzZ4Y1BsOEt1dDl1SmJ3NnBlZ3o4SjRjU19tYUFaUi1uWGx2b0JENXlHODZza21EZnkyMW1BLTVTeXNrYTZvVmtTSmtGQWgzcTJjMXJERUVUNUNLUUw0Q09yckxRVW9MUnhha21iT3hrUE8ydFFtWTBPc1c4VUhUVUNGanU0ajZoR1RUOU5hV3NZb25CRUxITmMtdEFEb2NsWE9OTW15NEJsWlhtanRIUlpHajJLUDl5RkpKV2c1TG5PLTk4?oc=5",
       "fonte": "G1",
       "publicado_em": "2027-01-01T16:48:40-03:00",
       "resumo": "",
@@ -22,19 +66,8 @@
       "titulo": "Motorista envolvido em acidente na BR-376 tinha histórico de embriaguez ao volante - G1",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOU2U3aEFDQU9VdnVDaGEzWXp0aUJnMHpuczFMbzA4MlhndEc3cEEtdTB6Z1F2ZGNWTlZfSDlEQm9ZVjZLT3VtMDRpWXFVU2Q0VEhFYk90M1h1QjhCcmJOYkZHRW43LWJCQ3lpNU5YbGZ0VFJYXy1tRWFEZF9TR0pxaF9ZSjJHR09qT2JHVE94T0RVb2pMOXdRbHNvUUVwdEJuaHFtanVtM0pFeW9COFBhSGNpQUJTeUFkSDVtMVM2ZEhHQXh5V0lKX3NtWnFIMmZ1RjNDZV9JaW94WWpxNGFXalpJVzRJdHVnRUZVQkV30gH8AUFVX3lxTE8tSUotQ1d3SGthRVFpWUdPWGs1bjR2RnNoakkyV2N1NS05Rms0WkNKNF92N0hCNUVmc3FVWER4QU5zbTFIQTZxZHlMR2EyMEFTdGRlbGlVT3RJRXdzZHdqZFlva3JjTWZJVTAzWldHc1BXMnplSWVjN2RPd3pCaDRrLUEwTV9SWDh0SlpNR05aTTRQcnJUUEZwN3FoV2tyUnNsRThNZXVXYlFVYllMR25TZWJxV2tYblIzY2JYSHJqaHRSYWJVZGljN09zZjhKLXhKNHE2RlZPUUNnYlJhT2VvSEU0UUk3cWFnSmNCOGMyUXp1Z1VOeFByTGhwSQ?oc=5",
       "fonte": "G1",
-      "publicado_em": "2027-01-01T16:17:09-03:00",
+      "publicado_em": "2027-01-01T16:04:11-03:00",
       "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "BR 376 - Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI - Portal Guaíra",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVHNuMWRRMHU2bTlnZzRweDYtWThuZmxUajlvdDhNQnZkeWFjaDRGWTI1eDVRTFJwaVJhS2NxZnNQb2ZWT1hrU1ZBOTFjNkxkMmNGQmlnUGlORDZPTUFLaGtLOTdKaF9pV1FQMGE0cm9vamhKM1RPZ3JZMGJUbW5BRTZiTndpOE91eDZ4WnVYbXlpUkx5ZVZtU0g2Yy1EWWxxeFBxRWVTTXFjdU0wODFfbEdVclM0NVh0c0NnNnQtLUlZUDNzTVVlaHlHbkdrV2tOcmlUVHNRcjFvSXpYTWNuZHFSZi1ZMV81dEt3QTh1WUtrQlVqUDEyV1dhNU40SVE?oc=5",
-      "fonte": "Portal Guaíra",
-      "publicado_em": "2027-01-01T15:37:09-03:00",
-      "resumo": "Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI",
       "severidade": "alto",
       "eixos": [
         "BR-376"
@@ -283,6 +316,17 @@
       ]
     },
     {
+      "titulo": "Agricultor de Juranda morre aos 55 anos depois de passar mal quando dirigia pela BR-369 - Goionews",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUdTczhYV2pVb2NZQWp4NEVCbHNnZ213eURaU3p0R295TGFzSmZtdWdKRE03NWQxNzVEbjVJSEdCa015RVlQNF9fN3prVW4zeFRQNlBzU1lUUTJDbVFDWTY4aGdJb1d6MHZ5QVJiY09EMmx0RUhRZUN5UlVqRHpUM1FJbGcxeGJFY0VFaUwtMlhYaGUzblNidkE1LUpOSy1vTmxCOFlmY0NIY3ZKcXoyV05YOU4wQXc0RkJoRDJfRFIza2s?oc=5",
+      "fonte": "Goionews",
+      "publicado_em": "2027-01-01T00:57:19-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
+      ]
+    },
+    {
       "titulo": "Pai e filho de 10 anos morrem em acidente envolvendo três carros na BR-277 no Paraná - Goionews",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU3hFalVlcGpSaVF6RXM1Rjg3aENROGFBWjZ6aE1YMEo1dXhsbmYtTnhDTkg4ckphM2FyWGhkemZhTVNYYkxPWC1jdFZERTN4OHVVZHdiSGlaOHZPRzhGcG96R3NqNHVyUWs2dDNiTHVodFlpUFNibG1nWW1uOC1Qd1Zyc1FEV1hfNS1nRWE4eng5UDFXUjRxWk9sNGhHWm5Fd3Rob1lmVGIwUXF6R0t4Wmw0NXpGajl1cXVwWmUybw?oc=5",
       "fonte": "Goionews",
@@ -382,14 +426,14 @@
       ]
     },
     {
-      "titulo": "Morre homem ferido em grave acidente na BR-376, em Guaratuba - G1",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2VsNGdSdWJGeWo2cjlZRGQzbGxSQWNnV1dXUzQ4OVJkbjdocVgtM2VBVEtOQTllamwzYTdSSGlOYzR0NFlOdkRpcEhzRms5WHEtVk15UVNyVVVIYXdEeU8zUXdWN3FyUkFYbkM3VjFMRHdLdE5QWmdaUGd5Ym9tdngxSS1pTXY4VG40WWlKNzhFZFRBbWg3dTh3V0V3YXEtbkFnVWRsWW4tLWt2WUR4WHpyRlUxaDdVT2NNV3lHd1RzTXZkb0hQVDU0ajRqU01Y0gHfAUFVX3lxTE5aT0Nwdnl1YkVnRjhVRGhXX3Z5U3N5ZGtNWFdmNXJ5MEZzQ01NVTctTE9EZFY4TFVPeGRPRFlzUWdlaGlDcGs5czcwZ21sT1lHQXp6ZTIzUTdNUzFZdll4Sl84YjZsX1RLVWlmcXVqYnliUnhMUkVjYnppVk1JdHAwM0tQS3JTemJuQzhhOVJJa3pSTTd5ZjJ4dzE5SmZ4aVZaWllPNExkc3REQmhJcHcyYlRWRzVvM1dPVE5QYktpa1RDSGNXdGFfXzdONGhDLXJVYkY0QVVBUnZVMlhaQzg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-31T20:04:02-03:00",
+      "titulo": "PRF de Salgueiro (PE) apreende 26 Kg da supermaconha “skunk* em carro capotado na BR-116, em Chorrochó (BA) - Edenevaldo Alves",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd01OQkVIcGktME1KRzE1X1FwZ2xxMjJMYkwyOEVrckJSa21rTjBmMGJMdEpjOVo5OGlMR1ZMWnVXbUpvYThRejJLT2hsVk5YdWI4cjI2aFVXTDN4YndHYlhxSHFHdDVMLVBRMk8yeG1HSXBoODM0YVU1LU0ycldsUHNlT0hxeElvb05EU1BHYVlseXNucjRvUGFPeE1Rei16eFRLcl9sUGw0OEdfUXhfeU5OQkVGcGVfSk4zZTlhN3hnamtPMEJGOXh6ZTE?oc=5",
+      "fonte": "Edenevaldo Alves",
+      "publicado_em": "2026-12-31T20:00:37-03:00",
       "resumo": "",
-      "severidade": "critico",
+      "severidade": "baixo",
       "eixos": [
-        "BR-376"
+        "BR-116"
       ]
     },
     {
@@ -401,50 +445,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Carreta bate contra barreira de concreto e provoca interdições na Anhanguera em Sumaré - Hortonews",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQODNoUW1BOG5jUlR1Y3N2YnFBUzF4YllpMVR6ZjJxUjFQdmF4RjJiRF9taDh2VkpsRUZMUVRjbWNrM2JITlNIcVRCWE1PZzZ1SHpOX0FLQ0taN1VnT0xnR1dqNFpINlpOb3RTRGFFa3VBSDNFdXlaUFlIV3NaT3YxeXFqdXdGRFJiYUhJZHRPSVdJYzVFNzdnWVExM0c4MWVJdUljZWRMeG9NYUlLVlNFZEkyeWRLcHJmbzgzcTZOakVCTHM?oc=5",
-      "fonte": "Hortonews",
-      "publicado_em": "2026-12-31T18:56:39-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "PRF apreende 26 Kg de skunk em carro capotado na BR-116; Ninguém foi localizado próximo ao veículo - Blog do Didi Galvão",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdTE4cnRXdWQ1N05telR2OGJUNU42ektNV3FTTGF3Z2dpTnQwek5XdEoyQ0pQOV9hejU1Vkh2RHhwcE5QblhxRWg2UHNWTHZid0E0RVIybUhBVnVVakRnd29zQWZJaEk5RVV6UHNSRTZfNURtZGRWd2Y0NmNXcElIejJDZktmOGVLUzY1ZVViekU1eXJWVVRyVHQzNVZVZV9nSTNCUWlqSlVMQVEtdElHMUdUbXNwMEJ1M3lIc19JclZWUQ?oc=5",
-      "fonte": "Blog do Didi Galvão",
-      "publicado_em": "2026-12-31T17:44:01-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "BR 376 - Criança morre após carro da família ser atingido por eucalipto no Paraná - Portal Guaíra",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeE14aGwtWlhSU2pMLTRHSndKMGVTTDFRUG92NnlkWTZEejFGV3AwTVRELVBFaHRxeUZmVEJGYkowSlYyMEZPSzBia0lSZ1BienctZnNablhLWHJ3bEVCa2JkQ1F6S1I5aE5WSWIxZmRRLV85bTZhcVI2aGpVZTR6YlVJNFpfeW5mTUhNOEpfejh4LWppZEpSZ2t2ZHVlWm1CNFo1ZDZ2TQ?oc=5",
-      "fonte": "Portal Guaíra",
-      "publicado_em": "2026-12-31T17:43:50-03:00",
-      "resumo": "Criança morre após carro da família ser atingido por eucalipto no Paraná",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "DNIT interdita via marginal da BR-116 em Feira de Santana por risco de deslizamento - página da notícia",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeHhHbDhPMVNNLU5nOFNOa29UeEgtNHRvZzl0ek1DQmhzOTZ5bG1kY0xMRHgtdm1zVVNSVTV5RUdPNlRJVU9WcHItX2ZKczk3RTYwa1hxUTdtdHdHanMyazJ2QU1ieHA1Zk9mUkptZEdrRzZEbDhNZlAtaGlQRjJVNUFWWXNiUFVJcWJzdWl4b01XZ2RPcmNLdXhna1FQYm0yMV9QQlJBNlJaekxrY3BOOXF5ckE5WXkxaHhSWlZ3bXNxYmVLbzdtb3N2Q3QtZw?oc=5",
-      "fonte": "página da notícia",
-      "publicado_em": "2026-12-31T17:35:50-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
       ]
     }
   ]
