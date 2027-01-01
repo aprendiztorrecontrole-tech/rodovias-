@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2027-01-01T01:08:16.324049-03:00",
+  "atualizado_em": "2027-01-01T04:45:48.717302-03:00",
   "estatisticas": {
-    "critico": 11,
-    "alto": 16,
+    "critico": 9,
+    "alto": 17,
     "medio": 0,
-    "baixo": 20
+    "baixo": 21
   },
   "itens": [
     {
@@ -16,6 +16,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente entre carro e carreta de combustível interdita BR-381 e mata motorista em MG - G1",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYU5DeXkyR1R2bkZCTkR1TTZQZDg4NzBkSndNZEE5VUFHTmdtQ0pqNV9YR0FDZ2xEMWNJZmxCanpDb01vdDlGdlBiYUtBWUswblRMSllQMHM3RGpsdjMzZHVXc2p5a2JlMXZSejZCQVNlcnItSURRQkFWRTIzVUphWUJnSFpWZ1VMQUlrRlJ1QjBnZ3BXRTFtVnlCYzdtY29SYkhMWUJlQ1V6NE9YQnNaVUFSZjZVeDdVdEFNSkV2OHVUazVqbjIzOUxtTDY5bklYSTVDLWZB0gHkAUFVX3lxTE5Lc082VUhyQ3lGLW9SNmxnRjdJTkhkaGw5dlJGNmhOSmhUbzZhU2xpcFZWSXlFcWREenlOZ1FRdGVQMGlxNW1lV1M2VWlDX0RWWG5ZQU1vQnRkdGVJNU9QMVZpWXBNVmVPaFRtN1FIS1EyY2dVXy1RbjREQzM1X2FnNlkzOHJIZl9WT3ZrZG8xdTl2alNrYUdWdlgxZHMzYUQzbU0tenlGMmItVnFQQTVOY3NfYURUMWg1QWZmVlMta0pScjZVVDJYTXFnUHZJenpQd0FlOFh6SmdUUWlCdU5MWi12cA?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2027-01-01T00:08:51-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
       ]
     },
     {
@@ -58,17 +69,6 @@
       "publicado_em": "2026-12-31T20:04:50-03:00",
       "resumo": "",
       "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Morre homem ferido em grave acidente na BR-376, em Guaratuba - G1",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2VsNGdSdWJGeWo2cjlZRGQzbGxSQWNnV1dXUzQ4OVJkbjdocVgtM2VBVEtOQTllamwzYTdSSGlOYzR0NFlOdkRpcEhzRms5WHEtVk15UVNyVVVIYXdEeU8zUXdWN3FyUkFYbkM3VjFMRHdLdE5QWmdaUGd5Ym9tdngxSS1pTXY4VG40WWlKNzhFZFRBbWg3dTh3V0V3YXEtbkFnVWRsWW4tLWt2WUR4WHpyRlUxaDdVT2NNV3lHd1RzTXZkb0hQVDU0ajRqU01Y0gHfAUFVX3lxTE5aT0Nwdnl1YkVnRjhVRGhXX3Z5U3N5ZGtNWFdmNXJ5MEZzQ01NVTctTE9EZFY4TFVPeGRPRFlzUWdlaGlDcGs5czcwZ21sT1lHQXp6ZTIzUTdNUzFZdll4Sl84YjZsX1RLVWlmcXVqYnliUnhMUkVjYnppVk1JdHAwM0tQS3JTemJuQzhhOVJJa3pSTTd5ZjJ4dzE5SmZ4aVZaWllPNExkc3REQmhJcHcyYlRWRzVvM1dPVE5QYktpa1RDSGNXdGFfXzdONGhDLXJVYkY0QVVBUnZVMlhaQzg?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2026-12-31T20:04:02-03:00",
-      "resumo": "",
-      "severidade": "critico",
       "eixos": [
         "BR-376"
       ]
@@ -306,6 +306,17 @@
       ]
     },
     {
+      "titulo": "Descida do PR pela BR-376 para SC tem filas de 23 km no último dia do ano - ND Mais",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPems4NjFKRS05Nk5aZENaSVJFZXFWYkIyYzFnRU9BRnVEcXNtU3VOdkhOd3EwU2FpYVJqZkNPbGhIV2thZk5CdXNKNkR1dU9fY1laaHlUaGJPMHNOS25INk02UTItaXN4ZWVWVS0yMFpoM0psMjBORkg1UTlHb1VVc1FZcEx5eDJWZjN3V0MyMTlzc2JzaXprdUxpX0xjNUwtV2ZObGlrWlE?oc=5",
+      "fonte": "ND Mais",
+      "publicado_em": "2026-12-31T10:57:33-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Ônibus pega fogo durante reparo mecânico na BR-153; motorista inala fumaça - Região Noroeste",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYy1rR3VMNlQ2eEhreWN0SG90cUNVSGpudlo2VVBIRWFEYU5OaGhPSjF0NzRoQWk5aklrdEQtdHpBYU1rTWZLc2V3YkNXeVdfSUo3dkd2VThNOWdfb2puZ0NtbEtvcHF6NEZ5MEFMOWxlR0p2MUJCUHYxTEdEOWdUSUNxUUJaOEl4RlN5aWZGTXpTdWFDZGhZZkhKN2lVU3dvZ2pF?oc=5",
       "fonte": "Região Noroeste",
@@ -405,17 +416,6 @@
       ]
     },
     {
-      "titulo": "Motorista com sinais de embriaguez é preso após colisão frontal que deixa ferido grave na BR-381, em Ipatinga - Plox",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSERzNTFJank0clZoX011MUR6bWtYTi03ZkRUTWM0Z2FEUXlzQjhoYkhaRXgzQ1JudDgxMlU5a1NSV184UXNEaFRRMzZvMlpFMFhoMHZyQk1qcHZOV2dXZlM4UnVyRG9FZDhuTDhrZ3lTeDFjMHBOZFY4clZNX1BnaWlpRlN3bkVESS1UcHUzVDJYWGdGNUw1eTVvVWVLYTAydUVKeldYTQ?oc=5",
-      "fonte": "Plox",
-      "publicado_em": "2026-12-31T09:22:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
       "titulo": "Colisão frontal na BR-381, em Ipatinga, deixa motorista em estado grave - vox97.com.br",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdURKbTNPSWRqMHBTbnNHMmstMDNCbW85ekxjTlBENEVBVDVDUEwySDJMM2x2M0JyVFhjWUpnUHpmLXV5cGdxOFFFN3FONzFkMkdZbWhWamtBSUJ6WVRJVlZ5ODdDa1JMZWdBVVhaMUNwYXQyVGtfVUpBNGpDLWtoT0dlZ2tKRHpsV0RiZmwwOEs4bGdnWVlJN1AxNl9pWEFxUjR1YWF2TQ?oc=5",
       "fonte": "vox97.com.br",
@@ -504,10 +504,10 @@
       ]
     },
     {
-      "titulo": "Mulher de 25 anos sofre traumatismo craniano após queda de moto na marginal da BR-277 em Cascavel - Ubiratã Online Notícias",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdHN6eFo5N2pLdWNONW12dlFzS3lKTElRNDFPWUZILU9KNlNINGgtOFBNN3ZhMzB1NUdwdGVBRE5UNEpVZ1BKODYzUXhPbVliamR2RkZTVkZ4TkRLamJqTDdIX19qWDR1czIzU1YzbG1sdmNsQl9Sc2RIbS1wUXBxQjRXOUt6NWpnWmdqMmZYeTVYeUw2MXZDbUdKT0RJOXFTR0Npc056Y3RvSG9va2g0bjZyNWhqLVV4ZENycWhPT0RDMi03Vnc?oc=5",
-      "fonte": "Ubiratã Online Notícias",
-      "publicado_em": "2026-12-31T06:37:55-03:00",
+      "titulo": "Moto bate no meio-fio na marginal da BR-277, e casal fica ferido em Cascavel - Catve",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCMFhjUUM3MDB1dGVOMldjRk5MdnpxSHFIRlE2al93T3BiRWxsc0pCaGFfanFzZmlEMDBFa0tHR1VvRGswQmMzTzZ2Yw?oc=5",
+      "fonte": "Catve",
+      "publicado_em": "2026-12-31T06:21:33-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
@@ -515,10 +515,10 @@
       ]
     },
     {
-      "titulo": "Moto bate no meio-fio na marginal da BR-277, e casal fica ferido em Cascavel - Catve",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCMFhjUUM3MDB1dGVOMldjRk5MdnpxSHFIRlE2al93T3BiRWxsc0pCaGFfanFzZmlEMDBFa0tHR1VvRGswQmMzTzZ2Yw?oc=5",
-      "fonte": "Catve",
-      "publicado_em": "2026-12-31T06:21:33-03:00",
+      "titulo": "Mulher sofre traumatismo craniano após queda de moto na marginal da BR-277, em Cascavel - Marechal News",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZjg2WVRrSXVVajBnMWZyWGp0Tnd0N0d6R3hHbUJxUmxtZGpyNEIwaHZiZGxaNWdwMUNxT3NvZzl3UzJEemhmRHlhRVlaZUFBdk5aYm5PZ3NTNUhHZmlMNXdVX0Zjak9vdUprS1hrUHpPT1NSQW9TRUY2TC1OOUdVS0RDVExoOGlUSHVia29helI4VVFXc3ZYc1JYcDVDWTJOR3gtMmtvem9IWDlVd2c2ZUdfTDVQbXR4SWlka0ZCV3NnVFpnc1l2MQ?oc=5",
+      "fonte": "Marechal News",
+      "publicado_em": "2026-12-31T05:32:44-03:00",
       "resumo": "",
       "severidade": "baixo",
       "eixos": [
