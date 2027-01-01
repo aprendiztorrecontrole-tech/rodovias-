@@ -1,21 +1,21 @@
 {
-  "atualizado_em": "2027-01-01T07:45:45.591519-03:00",
+  "atualizado_em": "2027-01-01T08:35:20.897172-03:00",
   "estatisticas": {
-    "critico": 8,
-    "alto": 21,
+    "critico": 10,
+    "alto": 20,
     "medio": 0,
-    "baixo": 18
+    "baixo": 19
   },
   "itens": [
     {
-      "titulo": "BR 376 - Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI - Portal Guaíra",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVHNuMWRRMHU2bTlnZzRweDYtWThuZmxUajlvdDhNQnZkeWFjaDRGWTI1eDVRTFJwaVJhS2NxZnNQb2ZWT1hrU1ZBOTFjNkxkMmNGQmlnUGlORDZPTUFLaGtLOTdKaF9pV1FQMGE0cm9vamhKM1RPZ3JZMGJUbW5BRTZiTndpOE91eDZ4WnVYbXlpUkx5ZVZtU0g2Yy1EWWxxeFBxRWVTTXFjdU0wODFfbEdVclM0NVh0c0NnNnQtLUlZUDNzTVVlaHlHbkdrV2tOcmlUVHNRcjFvSXpYTWNuZHFSZi1ZMV81dEt3QTh1WUtrQlVqUDEyV1dhNU40SVE?oc=5",
-      "fonte": "Portal Guaíra",
-      "publicado_em": "2027-01-01T07:00:00-03:00",
-      "resumo": "Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI",
-      "severidade": "alto",
+      "titulo": "Acidente na BR-153 em Onda Verde deixa dois mortos e interdita rodovia - Diário da Região",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFlPR3hHb19YQnhLUVVKVEFDeFFUNlhsdk9ZalVXQlZxeDFTQ3puYjFWWEk1dmVBbVJJc2lZMVgzMXlVZEUzcS1NeHNQVmNXdVlPREtBZjJBcFl6MWxhVzRpYnBrVkpINkNpS2IxZ002ZFM2d2pMU1JkN3ducjgyMFFvRkNuQUtVcFV5bDIwMlJyNU1QT1lpNlpOM2Mydm01ZVlNVWRKRnczc2JDN3F0ZQ?oc=5",
+      "fonte": "Diário da Região",
+      "publicado_em": "2027-01-01T08:27:14-03:00",
+      "resumo": "",
+      "severidade": "critico",
       "eixos": [
-        "BR-376"
+        "BR-153"
       ]
     },
     {
@@ -107,6 +107,17 @@
       ]
     },
     {
+      "titulo": "Morre homem ferido em grave acidente na BR-376, em Guaratuba - G1",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2VsNGdSdWJGeWo2cjlZRGQzbGxSQWNnV1dXUzQ4OVJkbjdocVgtM2VBVEtOQTllamwzYTdSSGlOYzR0NFlOdkRpcEhzRms5WHEtVk15UVNyVVVIYXdEeU8zUXdWN3FyUkFYbkM3VjFMRHdLdE5QWmdaUGd5Ym9tdngxSS1pTXY4VG40WWlKNzhFZFRBbWg3dTh3V0V3YXEtbkFnVWRsWW4tLWt2WUR4WHpyRlUxaDdVT2NNV3lHd1RzTXZkb0hQVDU0ajRqU01Y0gHfAUFVX3lxTE5aT0Nwdnl1YkVnRjhVRGhXX3Z5U3N5ZGtNWFdmNXJ5MEZzQ01NVTctTE9EZFY4TFVPeGRPRFlzUWdlaGlDcGs5czcwZ21sT1lHQXp6ZTIzUTdNUzFZdll4Sl84YjZsX1RLVWlmcXVqYnliUnhMUkVjYnppVk1JdHAwM0tQS3JTemJuQzhhOVJJa3pSTTd5ZjJ4dzE5SmZ4aVZaWllPNExkc3REQmhJcHcyYlRWRzVvM1dPVE5QYktpa1RDSGNXdGFfXzdONGhDLXJVYkY0QVVBUnZVMlhaQzg?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2026-12-31T20:04:02-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Morre no hospital motorista de carro atingido na BR-376; condutor que provocou acidente estava com CNH cassada e com suspeita de embriaguez - G1",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHBTNXl2V0dQWXFCQURBTW9XeG5iUzdCN1lEOWVMbGU2ME9GUjBLYW9IRE93WTVjWE5VS1lTWlV6cHNFaEN1cXpuVl9XUlJfX0JRLVoxWkFFS2FXVTZUOXlGakxkMXpWNS1jNk5YaGxXTlZqX2N4Vy1ybExBY19PbWdiYmrSAZMBQVVfeXFMTVJKUmU5YmdTSXpCRF9raDRkcGJLdk1maU1jMTFLczJvUUR6UnNrY2ZWQU1kQmxoOUhNWDZLMTg2VHRLdDZyMDJFMUxiVFBhUUM3Z1lTUWN3b1FhWC1TQklwckNhWHdXaDFvMmo4Z2xzRHNGZThZa094OFBnQi1Zd3FvaWU2X1Z6QWpLWFFYNWw5TDRN?oc=5",
       "fonte": "G1",
@@ -170,6 +181,17 @@
       "severidade": "alto",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "Região: Acidente com carro do Dnit na BR-116 - Notícias VCA",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbWwtTEMwTnFaekFldTZfQWhUZ3oxN2QzVFVNRlF6QVRuazJpRUZTNUhFeHFpa0pWQVYyc2NsNmRXeE5IbWplTGlfRi1yclpuRk1uWkdYbVhab0hWZFdObUhBbzVNNTZRQ0dObXNzR1JiTUk5eFE5SS1yMy1tWk9YLXBxWTFNOHFpR0E?oc=5",
+      "fonte": "Notícias VCA",
+      "publicado_em": "2026-12-31T15:11:39-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
@@ -361,6 +383,17 @@
       ]
     },
     {
+      "titulo": "Acidente em perigoso cruzamento entre a BR-116 e a BA-250 em Jaguaquara envolve carro com família e caminhonete do DNIT - Criativa On Line",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOVFFOE92ZTNzd3poemFILTRlZ25QUmNFbnpXelFibmVVVFlDdFlJdUFqR3BLanFDblY5ckt4Y2JWQ29ZNDlCUkpYVFExc0t0Y0lvWll2UlZtaWlmbUhLb0RLdE1fcGpNSW9ySlJKMjhEOTFnY2VMT2ZOWWNRS0otREdNMjhndzNtWDM1NUhIZ1N0ek5pcnI5QnYzMWU2Q3p2UUI0Q2p2Y25CYkl0WnhxZmdlU3BrS1NySEJQTlhvN3ZZN2VtdkJSNTdQS1lfdHhVek14T0EtdzFkcUNQT3lQTU54MEo?oc=5",
+      "fonte": "Criativa On Line",
+      "publicado_em": "2026-12-31T10:14:37-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-116"
+      ]
+    },
+    {
       "titulo": "Motorista com CNH cassada causa acidente na BR-376; bebê está na UTI - Band",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZkNXbEJKWk9GVUJNMzNiXzBEZEFYRmxSSlJQdnY1R3pCS01EU3l6ZGM4LXl6dXZWWjREejYwVFEwODRDWU1LN2lRWFZnZ2dDMldNWGx5WTRwOG9GbU01UUhtQnE4dVc4VHRqUlV6YV90MDl0MXhHS1Y4cWxxOXFpSnpsU1VGVV9HQldKcXhfOWNGUG9hdkx4c3VJSUFNR3FFSnVMQTVn?oc=5",
       "fonte": "Band",
@@ -449,6 +482,17 @@
       ]
     },
     {
+      "titulo": "Mulher tem traumatismo craniano e homem fica ferido em queda de moto na marginal da BR-277 - Tarobá",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcmRCQXAyeEhsYzVYSldQbWNiLTB0ZUYtZzlsTVVlZkpWeEJsSFp6bUFBOEIxZjdkZ2lUY3VtZUhwWlIyRFlXczlyVVBSb0NjbXhJLXZmeURmaFoxd3MyNGVSMHlUVmdjYTJqSG9DUTg5NTBoWE1HcG9GcGJvdVFDaHRQT1F2eHlON1g4WE5ibFVzTm5neGc3WWZTNUJLTmZXemlUYXdQeTFKcDJwS1IwYy1oa0RUQlllSmJMOFp6RC1oczlybnB3?oc=5",
+      "fonte": "Tarobá",
+      "publicado_em": "2026-12-31T09:21:00-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
       "titulo": "Colisão frontal na BR-381, em Ipatinga, deixa motorista em estado grave - vox97.com.br",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdURKbTNPSWRqMHBTbnNHMmstMDNCbW85ekxjTlBENEVBVDVDUEwySDJMM2x2M0JyVFhjWUpnUHpmLXV5cGdxOFFFN3FONzFkMkdZbWhWamtBSUJ6WVRJVlZ5ODdDa1JMZWdBVVhaMUNwYXQyVGtfVUpBNGpDLWtoT0dlZ2tKRHpsV0RiZmwwOEs4bGdnWVlJN1AxNl9pWEFxUjR1YWF2TQ?oc=5",
       "fonte": "vox97.com.br",
@@ -497,28 +541,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaWhGSXFONDEzc0VqcUZSYlYtTUFudG9pN0tLWHJIeWtLaDE4VWZJTFhVb3dsYzJvenBtTEthdlUtTnhqN2dPZWxwZFhfc3BHdTl6MlVWLVhGZWtKMm15VzZFN0JnaFV5SkhicWo5U3Radi0wT2hyaFNpVGhYbjlQZHhkM19sT3Z5SWhOOGVocFlYOE1qS0loblNxX3RhNTEwcWtYc3dJSlBTQ3E5OE1WYTVNa05zcFRlTmRBendDZlUxMjl1a1UyNnJtZHZqMUJPSjVYadIB2gFBVV95cUxOR0JWUUxGZ3RwYndzUE1qcVJpakdmcnZSak1fVU5UR2NOaDg1SlRaZzc0akhST0pCemRleThzdU85X1NqTmszU2dWQWRISEgwN09FSVBzRUNUS25ZYVRUSDluYVczSktQVWNqRW9ZSllwdHJuU1NPZkI2c2ZtUkI4MlJwYTFGNHJ4WlMtRUhwUXRLT0RFSWtReTc5M01ZMlpXUU1rdjhxQ0c1OERfQkFZRnVuVWkwLTA0WVhSSlNIRUlaOHVRNkxEeENjU0tRQ1ZucEQ3Q3RuTDZ1UQ?oc=5",
       "fonte": "Bem Paraná",
       "publicado_em": "2026-12-31T08:51:00-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Acidente com carreta bloqueia três faixas da Anhanguera - sampi.net.br",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcDdmei1jRU01dW8wMjBQLV9VS3lZNWZvZ2dkMURPWFFOZVUxOVc0YllPSWVjV1F3Qmxzc3JGcWpuckVkdjEzNWlxU25Jb1N5VFFhMDh1YXJqR1VveFgxaEZPYmxBUDdxc21iZWVPdWtpekR2VzRLa212NXJjekdLM0tJLUltWmQ2Rkd1am5iSXlVazBDYm1WNVlNV3ZfOTRvQmlvTTNRTXFxejh6dkVtOTRVLUZPQkN5eDZj?oc=5",
-      "fonte": "sampi.net.br",
-      "publicado_em": "2026-12-31T08:31:31-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "SP-330"
-      ]
-    },
-    {
-      "titulo": "Preso motorista embriagado, que “costurou” trânsito e causou acidente com três vítimas graves na BR-376 - CBN Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSDNmZUdYbHF6cHNWek5kcVFqZXNOMnhVUEwzUHZsWUh6VE54dUFqamRyS3Z0RFJSMnB1YnYwUGwzUjNmSjVBaDlPOTdRU3VkbW9JWlozcGZaNjF2UUFGY2t5LTlIRVdTQTVBNlowRm5ENGVZbFJCak5uZ1VHWkdtMVUyVzNaX09wYmVSVWZ6dUp3QkdSM1o1dlIwZmtBaUdFam13eEJNd1lUN3VqOS1RR3hYc2RodW95Z0FjT3V2eXVSejdiZS0xTHlGSVVuV3JmSTFz?oc=5",
-      "fonte": "CBN Curitiba",
-      "publicado_em": "2026-12-31T08:30:42-03:00",
       "resumo": "",
       "severidade": "alto",
       "eixos": [
