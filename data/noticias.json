@@ -1,12 +1,34 @@
 {
-  "atualizado_em": "2027-01-01T16:14:19.328781-03:00",
+  "atualizado_em": "2027-01-01T17:34:04.542307-03:00",
   "estatisticas": {
-    "critico": 20,
-    "alto": 8,
+    "critico": 21,
+    "alto": 9,
     "medio": 0,
-    "baixo": 8
+    "baixo": 10
   },
   "itens": [
+    {
+      "titulo": "Motorista de carreta é preso por embriaguez após bater de frente com van e deixar três feridos na Fernão Dias, em MG - G1",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRkphSTRudU8weDlpbXdzY1NYTDBHTlBMYXl0R2Uwal9lU3pnZ05ZUE1nQVFEYlBSelN4cW1tblpQRFNydG04c1JjMFlxWlkycV96Z2JkaHJfWVl5Y2lKOGFnaENPZGVJVjRnaWpXS0NfVU0tWGh6QnZmazQtRk9nTTlEWkd3a3dzQkZpMHZiUmRRSEthLVYwZzJEamNSMEMtOUJzWEVTVWg2TWszZmM1OGdfUmJMTHVhMUJMeFpJRklxRUtnQ093UXRVU21oUjhyWkRVcDdZVUIyLWpZLVNvSFB4R1JUNXQyVmhhaUJiQllHQlZleVZHdlhJNTJEQnBJdGdqMFZmM3Q?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2027-01-01T16:48:40-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Motorista envolvido em acidente na BR-376 tinha histórico de embriaguez ao volante - G1",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOU2U3aEFDQU9VdnVDaGEzWXp0aUJnMHpuczFMbzA4MlhndEc3cEEtdTB6Z1F2ZGNWTlZfSDlEQm9ZVjZLT3VtMDRpWXFVU2Q0VEhFYk90M1h1QjhCcmJOYkZHRW43LWJCQ3lpNU5YbGZ0VFJYXy1tRWFEZF9TR0pxaF9ZSjJHR09qT2JHVE94T0RVb2pMOXdRbHNvUUVwdEJuaHFtanVtM0pFeW9COFBhSGNpQUJTeUFkSDVtMVM2ZEhHQXh5V0lKX3NtWnFIMmZ1RjNDZV9JaW94WWpxNGFXalpJVzRJdHVnRUZVQkV30gH8AUFVX3lxTE8tSUotQ1d3SGthRVFpWUdPWGs1bjR2RnNoakkyV2N1NS05Rms0WkNKNF92N0hCNUVmc3FVWER4QU5zbTFIQTZxZHlMR2EyMEFTdGRlbGlVT3RJRXdzZHdqZFlva3JjTWZJVTAzWldHc1BXMnplSWVjN2RPd3pCaDRrLUEwTV9SWDh0SlpNR05aTTRQcnJUUEZwN3FoV2tyUnNsRThNZXVXYlFVYllMR25TZWJxV2tYblIzY2JYSHJqaHRSYWJVZGljN09zZjhKLXhKNHE2RlZPUUNnYlJhT2VvSEU0UUk3cWFnSmNCOGMyUXp1Z1VOeFByTGhwSQ?oc=5",
+      "fonte": "G1",
+      "publicado_em": "2027-01-01T16:17:09-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
     {
       "titulo": "BR 376 - Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI - Portal Guaíra",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVHNuMWRRMHU2bTlnZzRweDYtWThuZmxUajlvdDhNQnZkeWFjaDRGWTI1eDVRTFJwaVJhS2NxZnNQb2ZWT1hrU1ZBOTFjNkxkMmNGQmlnUGlORDZPTUFLaGtLOTdKaF9pV1FQMGE0cm9vamhKM1RPZ3JZMGJUbW5BRTZiTndpOE91eDZ4WnVYbXlpUkx5ZVZtU0g2Yy1EWWxxeFBxRWVTTXFjdU0wODFfbEdVclM0NVh0c0NnNnQtLUlZUDNzTVVlaHlHbkdrV2tOcmlUVHNRcjFvSXpYTWNuZHFSZi1ZMV81dEt3QTh1WUtrQlVqUDEyV1dhNU40SVE?oc=5",
@@ -209,7 +231,7 @@
       "titulo": "Dois motoristas morrem e duas pessoas ficam feridas em acidente na BR-153 - Dhoje Interior",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWkpvUVFLVnFURlhFbTRhQU9zc0ZLWEtjbVJBVE9EeHllVE1abEJ1U3l1ekdxWC1yZE5uQmVzVkNUdlNKMC1NYkxNek1GYW40bUt4djZ1TkRLdFNRbnlQbUxadzJOZUUtVXVWNXk1aEtTOURmcEQzZzZrX2NwbVJtRnpoOGFySkZkQml0NTk2eFhjckZ4SUhrR1FzUTlpMDlzQ3M0TEhxcGJINnhx?oc=5",
       "fonte": "Dhoje Interior",
-      "publicado_em": "2027-01-01T08:55:25-03:00",
+      "publicado_em": "2027-01-01T08:53:57-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -247,6 +269,17 @@
       "severidade": "critico",
       "eixos": [
         "BR-376"
+      ]
+    },
+    {
+      "titulo": "Morador da região de Goioerê morre após passar mal enquanto dirigia pela rodovia BR-369 - Goionews",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFpWWXNxV2p0cG9yZEJ0ZXFMcmtZUnNRbFB0VnlMLXVJTW1xVmVhcWtCVTgxLXU4d0plTHdUejQ1Z1NtQXZ6OXNfVDdIRjlMQUN0b2NqNUl1bW9xdFMzVjRyWndvSlNCdUszVDNDdWZNeEpjb1lFM0dwUWtZN2NGSkVZRmNRZThRNGY4dl9QU2ZuUlZhZmQ2X1VFTjhLNWs2amR2dW1OY2h1ckd0emotTDVsV3puUUlKMWlTOG0yUk9FTDQ?oc=5",
+      "fonte": "Goionews",
+      "publicado_em": "2027-01-01T01:12:19-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-369"
       ]
     },
     {
@@ -379,6 +412,17 @@
       "severidade": "baixo",
       "eixos": [
         "SP-330"
+      ]
+    },
+    {
+      "titulo": "PRF apreende 26 Kg de skunk em carro capotado na BR-116; Ninguém foi localizado próximo ao veículo - Blog do Didi Galvão",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdTE4cnRXdWQ1N05telR2OGJUNU42ektNV3FTTGF3Z2dpTnQwek5XdEoyQ0pQOV9hejU1Vkh2RHhwcE5QblhxRWg2UHNWTHZid0E0RVIybUhBVnVVakRnd29zQWZJaEk5RVV6UHNSRTZfNURtZGRWd2Y0NmNXcElIejJDZktmOGVLUzY1ZVViekU1eXJWVVRyVHQzNVZVZV9nSTNCUWlqSlVMQVEtdElHMUdUbXNwMEJ1M3lIc19JclZWUQ?oc=5",
+      "fonte": "Blog do Didi Galvão",
+      "publicado_em": "2026-12-31T17:44:01-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-116"
       ]
     },
     {
