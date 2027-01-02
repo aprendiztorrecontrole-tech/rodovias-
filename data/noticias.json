@@ -1,17 +1,160 @@
 {
-  "atualizado_em": "2027-01-02T06:43:35.642858-03:00",
+  "atualizado_em": "2027-01-02T10:15:35.003306-03:00",
   "estatisticas": {
-    "critico": 30,
-    "alto": 4,
+    "critico": 25,
+    "alto": 10,
     "medio": 1,
-    "baixo": 11
+    "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Motorista de carreta morre em acidente na BR-381, em Caeté, na Grande BH - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaU4zQndnT1hmWXFiVlpnOFhLVmxLOHEtc3hsLVcwN2xVZ2VBM294ajcweVQxdVE0ZkNCcEJIMGphNF9pMEc5SUs4NmVuaEJ6a0o1eVZ4c2lFUHYxRjhxbV81SjBoeDNBUVhKYVNiNDF4TTdJT09zOUtwSXFnb0VCUnJvZ3BzbDJTS0Q4UDFoTXh2bzJ6TlpldzhFLTVXODYxMjVaeS1SSVVPSUIzQW9EWklfQkM3clQ2?oc=5",
+      "fonte": "Rádio Itatiaia",
+      "publicado_em": "2027-01-02T10:09:10-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Passageira morre ao ser ejetada de carreta em acidente na BR-381 em MG - Metrópoles",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2ZhWlMyZlRNWVNXdlhGcEI4dUIwQmFtLV9tR3JNSHFUYnhZclBWQkZEZ1ZwMC1kRGRFWHd5Q2tTZnpMUHdXU3hfNnU1cE80N1l4bHBSZ2JLUlo1dkk1czAwcGlVLU5uTVprM0NTeXMzYzZBRC14YWc2MkxtOW5zYmdsOWszcGIzWFBpVUxOTHRhTUM0aTE1V1JZNjBnUDJFWm9DWG51M2NCSFNacWdB?oc=5",
+      "fonte": "Metrópoles",
+      "publicado_em": "2027-01-02T10:03:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "BR-381 fica totalmente interditada em Caeté, sentido BH, após acidente com veículo de carga próximo à pedágio - radioeducadoramg.com.br",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPemxrc3pOTFRpZ1dhRVktSjF0N0R4R2tkelF6VW9ZUFVIZHRHeFNBX1Z1Zm82bmx2VFdNZXpwYU1nZWJCVWN4X3gtdTltUTNKVk94eXBzRmtEN2RCcjdNakdEbldEWU9laFp0YjNGdDJBVU9iUHd0d2hCSnVSaXIzaFV1ZXBQMkMyVm5zdDB6RTdMalBWT3dseVpCbDBOVWdFWl9aNTZydzM5WEM3VE9WcVM3eXBSRm9ocGxCWGdTbVlZRmQxblhMY3puQk9UZzQweklKTmY5Yw?oc=5",
+      "fonte": "radioeducadoramg.com.br",
+      "publicado_em": "2027-01-02T09:50:21-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Retorno do Litoral deve levar 69 mil veículos à BR-277 neste fim de semana - HojePR",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ09yWUowYlJIdUpIMjQ5QTNDRnFCTkw0azI0eUFNc1JDMDhhazNVeWZzWWtHOFVUOXhsSk1pcERmLUxOdlRBMUVqRkRKb1I2c05zd1c1aFY3YlpvLXdFdFVicmxDM29TX2hqVUZ1bG9ZdS1rMXpPR0dKUS1vN2tybV82UnhUWWZjcUdJSE1iR1kxX0U2alBQTEZ3?oc=5",
+      "fonte": "HojePR",
+      "publicado_em": "2027-01-02T09:48:39-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "acidente na Fernão Dias em São Gonçalo do Sapucaí - Jornal Panorama Minas",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaXJ3OUhlMFVpSDZyMFkxM1d6ajJraUhpWUprZWxGdWJGTjg4Nm5RM3N4cjBEMFE4V3h0Y2ptX0EyMVBMRno0amZUb3V0dzZVN2VZV1VtY055N21DNHZkZUtQNVlROHFhWkZMbVpVUVVZN3VsVUdBMjRDZ2FlcVExX1E3VGkyMWZNMmtWOWh2M3UtTTM1RXVzTW15U0E3T0p3QTVoREYwYUttZDZtVGVidlloejFVUnJraXkzNUVtOA?oc=5",
+      "fonte": "Jornal Panorama Minas",
+      "publicado_em": "2027-01-02T09:30:12-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Motorista de carreta morre e acidente interdita BR-381, na Grande BH - Por Dentro de Minas",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSndLZF9QNC15cUhFaVR1SFNJdkpBSEI3eW1NanZxUUk5U1RRczdTcExTVG01M0VDSWFSejZSeHlhc3VveTFuUU5aT3NqLVgtb1psVjJzZHg1ZXZHNjlGUG1ENXRLcnJMaF9Wb2c1TE1ETm9EbFJwUnhPTVNUZnJ3NDNnU21QVkl6Wm1XYjlCeHZoUkNGTVNYTTJQRFJaVlF6MS1MSGJrTFRjQnlwS1Q1SHZuNjNJTTFVUlFQX3BQV0tZQQ?oc=5",
+      "fonte": "Por Dentro de Minas",
+      "publicado_em": "2027-01-02T09:30:05-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Movimento na BR-277 deve ser alto neste sábado - Band News FM Curitiba",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU3NQTkFHVXhrZ1NTU0QyLUx1RUR3aHdyUGFLbHVjUWpsWnl2NndxcGtJQkNJejNCMTk5eFA4dXFPWlByR0VlUUE5VXlMakdZU2ZVdjhSY2dhUzFZa1Vud2hFSWl2VEhpQTlzSDNXQXB5NVVJOUVSM3pPNEJxbTBrVkxuQ3A?oc=5",
+      "fonte": "Band News FM Curitiba",
+      "publicado_em": "2027-01-02T09:19:46-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Acidente envolvendo três carros deixa cinco feridos na BR-153, em Irani - Diário do Iguaçu",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORG44c0hjSXMyTjVsaV9yYnZHaFJGRmUxWW1lQ0NfMUZTZGdzcVY2Q0thSDd1bURhMUt4dDRIZEhJMXRCSDdwek9IWXZXMnY2UmZJSFNRUm15V3JTYmQtUVJPbnE0ZFFZZFJwdmNDN05ZSUNLOFlZYWRIV0piOUxCTzA0eXRIWEpzb2YxRDZ2SHItdlppTnlVRG9NWF80TlpTYmhJVmpPU3Q0Z3VRdXVzRHpkbTFHazcyV2NqWDRleEtrX2ZaaGxtR180Qk0?oc=5",
+      "fonte": "Diário do Iguaçu",
+      "publicado_em": "2027-01-02T09:11:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "'Um grande livramento': casal registra alagamento na PR-151 durante temporal em PG - aRede - aRede",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWmhOc1huby1qUE80NE5lZl9KaXBVbXVXSmIyZnpKYkhYYWJ1M2gyNmZPUXdWbTh5MWctRE1JLUthWmtrQjA4RDNPUmJxbkJxOWlxams0OEI5bHd2Z29sRzZ2RXN5bTNtSm1wWVhPVXk5TExKSWtXYmZwSlZzd0tDYkNjakpZUGJ4Q0p1a1pNdUhwb0o2cm5vT2FHdVEtR2FnUXJGNXVCeGlsc1Mtam1NbzRJVVdFdUVQVFHSAcIBQVVfeXFMT2had2FqZXlfbHF5WGROdEdrM1F2VktZYXNVOF9jT2VOTEJHemRadXd4ZkxmMU9SWW1TeFZfSGtzdHN4YkxOV3pDRzJFUm9WMFhmMGRWVGNlNmtGNmNzdXo2ZmVGMXd3ckR0YTZYX3U0VEhzMHU4NWdFMEhZT2JDVzc2d0lXNW5hYk1mQTFfNjdUejF0ZEhITE1SVEdmNW1QR0QzZFowT3Y2dnBDNWN4UVhzSFJJX2FCVjItX0d2MDg0X2c?oc=5",
+      "fonte": "aRede",
+      "publicado_em": "2027-01-02T08:56:15-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "PR-151"
+      ]
+    },
+    {
+      "titulo": "Mulher morre após acidente durante ultrapassagem na BR-381 - Vertentes das Gerais",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcTdPUWR6dGVlN25YNnU0dUlzSHF0bXlrZGFJQ1NraW1VYXQwYmZobWZ3dmxjT1pMNmVDOXQyUjBBaGZyN0owRDluM0FEYm94YW1xTHlZLVczeGdvVnp6cXBwaHhPQXJQeVFLMGlDRnk5bndORlhLRjhaSXY4bmdoc0NvYUpNT1hqQlc2VkxGTFZ2YmxqVUtHb1BEWERUTnJ1S2cwWHYxOXlNalFJYmp4SnplVzNOR0wt?oc=5",
+      "fonte": "Vertentes das Gerais",
+      "publicado_em": "2027-01-02T08:39:17-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Motorista admite ter bebido antes de acidente que matou jovem na BR-376, no Paraná - Rádio Paiquerê FM 98.9",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQczhXcGhpaUdjN05HRmhoeHlmcmJ1bmJnMEUtbzBsOHRwVzlpTVIxMzZLN0djRjNWMW0ydG1vMFZTYlk0SURLRHlMYjVfNlRJRGpvS2RuOVVaaWU3Y2lWUEl0MURodFR1QXh3WS1nNDNMQV9vRXVUNnBZUjR5TmIzTm9xWTd6d3RhY0hSbmRnek9tUlZLd1NCVGw0SFNhRnVwWHpvQ0FzRi1GTzhu?oc=5",
+      "fonte": "Rádio Paiquerê FM 98.9",
+      "publicado_em": "2027-01-02T08:26:00-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
+      "titulo": "Acidente entre três carros deixa cinco feridos na BR-153 em Irani - Oeste Mais",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaklkdlh3YUdxd0t1ajhidjBXbURqQ202cWlPZWM0c3lZdXF6OTdWOUdRaWd5bDNPUEpOUmpVM29ubE9RVlB6LU5VVC1JS3Q0QUhDOUctUWFfS3BpeVBkcjh2TGdYZFRBa3hXZ0Y1dzZDQnBGLWtyemwyTDNGNGtVMG5yQVBiczFKLUhQX01rSzRLTnZPVUkxZmhxWE94T2RiaWV2c0gwd1lMRkp2ZVhBdlRn?oc=5",
+      "fonte": "Oeste Mais",
+      "publicado_em": "2027-01-02T08:01:47-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Um ano depois, tragédia na BR-116 ainda deixa marcas - A Hora do Sul",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVBqYm1TekhjT1ZmdkQwODFsTy1wdGp0RWIxMmhuTnd5eEpZbkJHR1ZlVEx5anM3VUViRjI2YU1iLWl6RU9GSHZDWVhrZmVuYzFwMEpqd1FmdkZHbWI1X2NxWEprdWxvbXpoZHB2bzlHY1hkOTJxSlhzOXVCWlN6Y01xd1FtSlF1V0hOQWlsMEFydzkxSFFvZFNmNWRNSW13?oc=5",
+      "fonte": "A Hora do Sul",
+      "publicado_em": "2027-01-02T08:00:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-116"
+      ]
+    },
     {
       "titulo": "Um ano após tragédia que matou 11 pessoas na BR-116, caso segue sem conclusão na Justiça - GZH",
       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPbm1STW94azVKYU9STmZ5cDAzcFF1STFBb1o0MG5LVlcyWFBUVHJYZnZmQTJ5dzJZQURWLWZkbUVVOGxyWFRvbzFmMjk0ZTZHMENkd3VJd1VmMW03d0tlY1ZQSHhLME44dThmUFlFb3I1bWl6cXFGZHE4YV9jZmxPZW44RzlqS0lHRnBjM2ZncC1GMUpwNnR3MnVuNnJHN0daWnhqTERBVTFXNFY4Y19ZRm12SEIxZVB0SkJkSGZWMHFvYk5lY1A0R1RUSF9SVzlLS1ZHMTBPaVRRNDFwcDE0YzRzTFdWLVZkSjRkNXB0STNVYnRMQVFCVjRiZjZqZU1vcmV1eVVEM01ibnFRTVE?oc=5",
       "fonte": "GZH",
-      "publicado_em": "2027-01-02T04:01:36-03:00",
+      "publicado_em": "2027-01-02T04:52:32-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -38,17 +181,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "MG: mulher morre após carro deixar pista durante ultrapassagem na BR-381 - BossaNews Brasil",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaDFHaVRyaWp6YVZpeUlHQ2d0LXd0b3dhck42UzZxU1Q0eGxJekVyUG5WZjZnUUtRai1hZTlHaFB3NVpaVFVuNWY2OVBzam1yWDRyd3piM2VXTTJHQnhzZzRCN1BfTi10RHFIVW1aNTVJUHFkc1JtdGp3Sl81UlpYdkFNYjZ2blBSa09ray1QeHFqbmdaRXJhOHhuUHRWdw?oc=5",
-      "fonte": "BossaNews Brasil",
-      "publicado_em": "2027-01-02T01:09:08-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -85,21 +217,21 @@
       ]
     },
     {
+      "titulo": "Acidente envolvendo três veículos deixa cinco pessoas feridas na BR-153, em Irani - Atual FM",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZDlSZmEzS2RrYUdBVXFJZExPSl9hR3NiWFR0MVVyN0hYMVVFMTdDTFBkTUl2Yl9KZ2lFMWJ2UXNEOXBueTB5aVozLU9JVXd3YzFheDAtNFNVOWxfSVlSdFN6amkwNE5lb05rb3RRc3N4YW5INUFzZzdvLThFU25ZalJhVTRia0FGSzBCX1NERXhUeV9uc0xyZnRaREtsWmt3QmFZS1ZWYw?oc=5",
+      "fonte": "Atual FM",
+      "publicado_em": "2027-01-01T21:46:21-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
       "titulo": "Motorista morre carbonizado em acidente na BR-381 com bitrem de combustível; pista segue totalmente interditada nesta terça (29) - radioeducadoramg.com.br",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY0VHbm1aQU1uSHZGYlIzcUdZVzVCdjYydzktalZ6cFJ5Y2tMdEJiWEdhRTN1Nm44YzNNUmVQWExubjUxMkdQWThVc1M1Nm4yY0pmOHZ5bzFpbTZaeG0zNkR6UlFtSlV5Z05pVEo0UTltcjMwdWNyXy1NZ0NfUHM1VmdUQ3N1b2lkU1NCNXdhNDgzTDVBMnlVQ2c2TTJTTjVaLW45dmhNN2d5UTJ4WDdad18zbFJ6ak5mWjlUMy1vRUh1NV9ZSzRRZk9EZXU1cS1tVGlpdDhBZDV4MDQ1WFhXalYzeWFvU081bmFlOWk0aw?oc=5",
       "fonte": "radioeducadoramg.com.br",
       "publicado_em": "2027-01-01T21:34:23-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Vídeo – Grave acidente na BR-381 termina com morte após capotamento - Itabira Online",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPM1lHNWRWeXE0aTJNSklJeUV6dTVIOTVYZ0l1QlM1WHlfZDFoMktTSXFSQ1BvbHVleWp0dmtudHkzcFlTU09TVmh5UHh2ZEZaZjEyT242TU9iVDJRb2dwdDg3NUE3S0NxR3Rkc1JOemdpZlZZS0lkNkJjQXN2TFhhdzlSUEdmenlKMWlVd09kdE8yNmxuX0x1YjN0TVc0eUtEd29lVWpXNTljVDRlQ3F5NVE0MnVYYmlMM0phLUZGc1hQUkZfbF80Q2MzbWJTX0VmOGYzQy11cVR3N1ZmVERrT1JZWQ?oc=5",
-      "fonte": "Itabira Online",
-      "publicado_em": "2027-01-01T20:41:10-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -133,17 +265,6 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVN1RE9TWmxYVFNmN193UUhVY2Y4MVBEblNDTzlOQklURGlUWHBkNkpERG5SbzE5MXV4RVBkaHlxRjQ5T012UHJXMnRtQW52MUJIQzVXbmxqVW9rcW9FbVBIRkRzZzA1M1E4aUk4X0NzYXM2NFFvemtHZEZQdTJhUk5NYzI5dnZoTm5lWmVFLVJlVjlZRXRqU1ZmYmx3UGxtVFpfaHd5aFU4NFFuekRjaDhR?oc=5",
       "fonte": "Metrópoles",
       "publicado_em": "2027-01-01T19:53:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
-      ]
-    },
-    {
-      "titulo": "Homem morre após carro sair da pista durante ultrapassagem na BR-381, em Nova União - Por Dentro de Minas",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcEFzMGdFR2FPRm1oZmVRZEtUbVVLN3MzM1pGMXBSWXhEbmdqcnV1ZGk5NHluaWh6cEhTRU5PY0J5YXJJU0tiUUVRS2hvSnBhOHJCaEJELXhrSGxjYURubEtyX2kyb2xsOVRsY0FrRU1ab0doVWV5Y05jUlJJOEFMdE5vc2E3alNaYkVoSC1QZTJBYW9BNWRLYjJmeHFHcFlEOG5NTkpNa3BjNEc1bG1TX2NMblJ3eGFVYllGQU4zdExMZnI0SHA3SHMtemphbXlfdTNqZWZR?oc=5",
-      "fonte": "Por Dentro de Minas",
-      "publicado_em": "2027-01-01T19:38:07-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -258,17 +379,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-376"
-      ]
-    },
-    {
-      "titulo": "Mulher morre em grave acidente na BR-381, em Nova União - ItabiraNet",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFN5Rm1OWWZNcDM2YW1DSF9nbUJpNWxDY2gwRWVPR2FJS093TFVsd1pUanJUQktnYTR2OTRGWnp4aklySnVjcmpSX1hTQUxvb1VHMkNkQmpjUlA5VDBaSmRFdUUyNXFORVRzVXJWMVByblJYZHNUVjBzTVBadFpPWTN6UWEyU2JQ?oc=5",
-      "fonte": "ItabiraNet",
-      "publicado_em": "2027-01-01T15:09:33-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     },
     {
@@ -423,94 +533,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Duas pessoas morrem após batida frontal entre carretas e carro na BR-153 em Onda Verde - G1",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORzYzem9zMEIwX1o3bjZwMm1CQWZaVkdIcVFyTzhFUHZZMGY2VlV3ZVM4OGdibWdIR01wLTJVbkpBTnpPZDFuS1BTZHNzUTUzcEhiQ0pvWkxnVTFhVXJlalZWbjVkZFU0LVk5Z2s3WW9CNW1FdXdfWDdvckxHa2NfdzlEbTI1ZVlzdzJrcEZJVUpPbVMtQkNTY0dTcTFiRzhPZHY4RTZWOF9BQkhLSDh2WUdZTURtbWxLcV96cE5jSzRfRTFhOTNGMUFMeTNrTXUwaUFRalUwOFVsc2ZzT2pBUHhrdTdTSGpsVmZjQ29aYk1Rcm1GMWZnOVVhVdIBigJBVV95cUxQVDJZOEk2RUw4UWdMSWVJeUFOTTZ4ZmNkRmllc05vM2VyLXU5eHJPR0syNC1tUlU3WVV1NVlNTklDc2FvZDNaRWFnd1Awd2sxemtvYTdXWVd0YXd1M1RENWZmNHVlTWRWYk9majlNZWlDcTR1eUF2WTBXWjFwSUhFdVJRRjI1aXpOWTQxUVJScGkyX1BfUk1oa2ZjVEVzRmt6dndUZ0JZYVlQWDl0LVhBNUZhRDJNakpwdzlIMUljMkhlN29UdDBqN0FYWnBmQTBSSFRHRUhSQjE2WXFmOHphNG94YjFnUmljeXpVZXdwYzhXTTRGOF91anlBSEVnejIySEE2LUZsM0ItQQ?oc=5",
-      "fonte": "G1",
-      "publicado_em": "2027-01-01T09:41:09-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Pedágio sem cancela na BR-153 em Jacarezinho já cobra? Veja como vai funcionar - Portal da Cidade - Jacarezinho / PR",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSV9vcjFZYm4wVEVJb0s5MTduUXNIa29iYjYwU0Y2ZkthaThLYXN4d2NPd1RsekIzQlJ0SU9lU0xCLUVmYU1MNU9TZXQzekJGTVRDbk5TMTBOdXE3QXRKMkF0WEtwbFBxZVZSS1FmOWk4cEVMRGVoR19aTDlBYTRTRUFYQllnYUU5QTFZOEs4Vjlqa2pHaFhrb24yeW05R3dDdzBTS21JdGhSRDZ4STRwRGhiYi1oVGFNOWROb3JZbzBWZjEyWFpBd0RBRGRfdk4tbEtB?oc=5",
-      "fonte": "Portal da Cidade - Jacarezinho / PR",
-      "publicado_em": "2027-01-01T09:11:00-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Acidente com três veículos deixa dois mortos e interdita BR-153 em Onda Verde - Gazeta de Rio Preto",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdnVvUnVldzdmemZyYVBMc1FzRFVseDFFeGs5bkZkR2xoRkJnam55alotaUVnb0tjSm9PLXJDVUowM1oybzBieEhVRWgtTkZoNmswM09UMHRyS01FRXY0TmozVkpqNjFHVE1MZ2FfR20yNVF6VXdZLVQwM3Rid1lhM1VoOXJXV3BaaEpqOURlUkdvYkdWYllEV05Mby1pTEdTVVJzZ20waHRhamlxSG9NdS00UFo?oc=5",
-      "fonte": "Gazeta de Rio Preto",
-      "publicado_em": "2027-01-01T09:09:11-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Via marginal da BR-116 em Feira de Santana será interditada por risco de deslizamento - Relata Bahia",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWklmdDVmV3k2c3pIWnlpX3BxQjdaZDVJanBRSXcydUlVNWt2OVU3bUZMWVNnRktHTkIwMEpIeVRZT3FIWVloX3JuTE5TanN4b2NWRnZheHFEd3ZGb0N4SDBaQ0wzMmdnYmh2dlZGVG1vZWw0UmpMRnVPVWhLSVVSdURycDQ?oc=5",
-      "fonte": "Relata Bahia",
-      "publicado_em": "2027-01-01T09:07:21-03:00",
-      "resumo": "",
-      "severidade": "alto",
-      "eixos": [
-        "BR-116"
-      ]
-    },
-    {
-      "titulo": "Dois motoristas morrem e duas pessoas ficam feridas em acidente na BR-153 - Dhoje Interior",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWkpvUVFLVnFURlhFbTRhQU9zc0ZLWEtjbVJBVE9EeHllVE1abEJ1U3l1ekdxWC1yZE5uQmVzVkNUdlNKMC1NYkxNek1GYW40bUt4djZ1TkRLdFNRbnlQbUxadzJOZUUtVXVWNXk1aEtTOURmcEQzZzZrX2NwbVJtRnpoOGFySkZkQml0NTk2eFhjckZ4SUhrR1FzUTlpMDlzQ3M0TEhxcGJINnhx?oc=5",
-      "fonte": "Dhoje Interior",
-      "publicado_em": "2027-01-01T08:53:57-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Acidente deixa dois mortos e interdita a BR-153 em Onda Verde - Diário da Região",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFlPR3hHb19YQnhLUVVKVEFDeFFUNlhsdk9ZalVXQlZxeDFTQ3puYjFWWEk1dmVBbVJJc2lZMVgzMXlVZEUzcS1NeHNQVmNXdVlPREtBZjJBcFl6MWxhVzRpYnBrVkpINkNpS2IxZ002ZFM2d2pMU1JkN3ducjgyMFFvRkNuQUtVcFV5bDIwMlJyNU1QT1lpNlpOM2Mydm01ZVlNVWRKRnczc2JDN3F0ZQ?oc=5",
-      "fonte": "Diário da Região",
-      "publicado_em": "2027-01-01T08:27:14-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
-      ]
-    },
-    {
-      "titulo": "Vítima de engavetamento na BR-376 morre após sofrer traumatismo craniano - Band News FM Curitiba",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX2lOV0x4a2VfNnNvckJBYVEzNXcxblNGTEFuOW15YU5hZUJGRXgyanhGc0JVZG9iOHlKY0xHUnhLYUdjTHV0amw2Mk5ia09jeUFMOFlsYUpwTm5HSGd6eC1qVGdUdWxDbTJUYl9Xek1Fdkw0cjBUTFpQa0FLSENIaW1fTjFpTW9FbGVxSXZlUFNzaGtvR0FHVGV4bmdGXzA4NlcyY1V1bw?oc=5",
-      "fonte": "Band News FM Curitiba",
-      "publicado_em": "2027-01-01T08:19:42-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-376"
-      ]
-    },
-    {
-      "titulo": "Grave acidente na BR-381 com bitrem de combustível e carro provoca incêndio de grandes proporções e fecha rodovia - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSXBVWU9odUNrWEpiVzZQZWxTVnV2VDlsaG5QX0tXMnowS0NSNHlzZzQ3NnlzSGw0WFA1RU1GLTRhUERSenJQVUwzUGx1OUJMMG14MkZkX0pkdlB2ZlR1d1hNU2ktLUJTU1gtbWk2S1piREhUMko0eDFlSFZFNGZwRDVKZjJRVkxHanR1a1VPX01GM283VnZBaUtQLW16S29lUG51RnJleElWOURodWpFVWhyeTRlZ3VpcjZKWnEtUUJmb1ZTcUhESUR0VVYxZnN1NjVpTUpDSUxkY2g1SnBr?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2027-01-01T08:06:54-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
