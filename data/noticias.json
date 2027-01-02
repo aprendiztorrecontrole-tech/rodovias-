@@ -1,12 +1,45 @@
 {
-  "atualizado_em": "2027-01-02T11:33:55.691871-03:00",
+  "atualizado_em": "2027-01-02T11:44:15.773344-03:00",
   "estatisticas": {
-    "critico": 23,
-    "alto": 10,
-    "medio": 2,
-    "baixo": 10
+    "critico": 22,
+    "alto": 12,
+    "medio": 1,
+    "baixo": 11
   },
   "itens": [
+    {
+      "titulo": "Acidente entre três carros deixa cinco pessoas feridas na BR-153, em Irani - ClicRDC",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY1dBSmMzb3lKV2NHWDI4dnplbTFrSlRHQXZBVXFaUHk2UExONE9fRllsYUk2V2ZsekpaSndDUUp2Vnh3MUZqRjNGTDQyczJfQmNEU3RXYWxNNC1qa1BLWlZqNTcxT2JjVVllcUF4eExrTmxBd1drTnlzTmRFMk51aEVsdVF5WWVqN2Q1MTR5MThlTGhIS0xqQ2xCWktySDJGZmNzMGpDc3NSdw?oc=5",
+      "fonte": "ClicRDC",
+      "publicado_em": "2027-01-02T11:36:14-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
+    {
+      "titulo": "Retorno do Litoral intensifica tráfego na BR-277 e entre praias no Paraná - TNOnline",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOW1GamxOM29QcWpyNzVKb25GcERrTEp6eXhHUExCSVNiVWlhVWpBZFQwaU9TN052bUNvSk5LaEgyOFNmdDlOeF9wVllsZk9NVVdlRHRWS1NMN1p1d28xOEtNSnV2VXpNZ2pPNENkRFVJOEwwamhxNzdKZm5xUVdWNjhha2lycldTYVZXSmlDUUcyRmRFREZyX1owbGZCS2hubERyQWJmU21OT0E5STBXdWsySlZ4R05iWW1Sc3JBTlpVRG_SAc4BQVVfeXFMUE83a1NVb1dmUzRYU3Z1OVVxaVJfd1p2bDBscXp3eGp2WE1xVUozZHZKamZWNFVjdVh6LVpmUG42dlcwRHpOUmZvUjZlUkp0TGVfTGhJZkRJbDlSRzZvR2U4VWNaSDNmSkY5aXBwWFBfX2JpT3lwQmI2Wjh6MU5aYy1wbkRUTWRVd1p2WGR5SmFob1cyd0hNTWJvQUhtak1HRm5wSktiQjlCV0JWVlJIVUlLMXZ4SzB4UnZHaThBVUZFV3VUaWpsSm4tN3MxaXc?oc=5",
+      "fonte": "TNOnline",
+      "publicado_em": "2027-01-02T11:31:13-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-277"
+      ]
+    },
+    {
+      "titulo": "Carreta carregada com cosméticos tomba na BR-153 e deixa motorista ferido - JMais",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdU5mSmNTaFcxa2FWT1g5bHJQdUtkUl93STNTdE9yZ05vendnNi1YTkdvUGd5QnNZR2dZZ0x0Um5UZTRvQTgxOXVZeHZKa1JsQzAyLWE3T3FBTlQweHdvYzhvcE9mTWNLYUlsdjd3V0oxYmMxRHppSDRCb2VMLS1IWXN6NzVqQ0FYdF9sTUJVemotUUZMeHFpazVwalZyalhC?oc=5",
+      "fonte": "JMais",
+      "publicado_em": "2027-01-02T11:23:14-03:00",
+      "resumo": "",
+      "severidade": "baixo",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Mãe de caminhoneiro morre em acidente na BR-381, em Caeté - tmc.com.br",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPekxJaklWWEFJXzNweHpjUnJIbzdhdUZIcC1tbC1NYUU0STNYQ3JwTlFNeHJSZFdNRFhUVDFWZkdCU2ZqNnFDYkZNaUtUNFBGakRxNjBSR21tVnlGblJ2Snp2M3hiUUN6a250b01abWJCWW9TblVyYks1Ym9ua1ZiWlVrcmJ6Vmd0UXFR?oc=5",
@@ -63,18 +96,6 @@
       ]
     },
     {
-      "titulo": "Obras provocam interdições na BR-376 e na PR-445 neste sábado (02) - TNOnline",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1pNX19QVTdXWG53azJTY0swNzRpVWl4ejNoemg0SFZZZ3VmdFU0ZkJCU2loejZOMm01em5TWndVZGlUcTdTLXQtMnBEV2dCSEF6d3pHSDBHLXB4a21lZ2x4TzFQLS12RUVfbW5TZ1RRYzEyNUlYTE9ydHc1QlZWSHVlWmFCdlhTalJTajVzeHJZcFdjd3lxR3ZGX0Z4RXdwekN5aHJldElxUVp4aDlTR3E4MERPS03SAcIBQVVfeXFMTTFJMExhVHpYTXFfWGdYaW8zdHJFZURBRjFjX1FRT0JRNUlHOTVJSTRDOWc1LW5EOGxYdThsT3hkczFtUUJmcHE4WkVOWTlCU29nWHZva3Fqd2tCOWVHSXNrVHZrQkQ3YTNRX09LWlZfWkFBWUtMSnh3Nk90cDdEenRVRFVjUnFZZUp4YjJteXdnejNtOFVvUXh6TEp4aWtjU1QyRWFtM1pRdVg0dFE2TEJ3Uy1JTmRkb0xicF9wUDl5NXc?oc=5",
-      "fonte": "TNOnline",
-      "publicado_em": "2027-01-02T10:19:21-03:00",
-      "resumo": "",
-      "severidade": "medio",
-      "eixos": [
-        "BR-376",
-        "PR-445"
-      ]
-    },
-    {
       "titulo": "Motorista de carreta morre em acidente e interdita BR-381 em Caeté - BHAZ",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdGoxcDdTaEV1d1FVc1FwM2w3bUhob19URW12ckhrdkdpMzZ0Mm5yWVNvU3JXd0dHN1BCeTZIMVAyZGxsQkFxX2FTZmE1TU1TWF95VHlmR0FfSDNJVGdIZ0VkbmNxeWk4bkV0bVpYNWx0YlAyVGlia1Rsbm5zYWxwRXJTeURoQmRTQWIwcmRzMlJ6Smc3NEl1bnlMMXZDZw?oc=5",
       "fonte": "BHAZ",
@@ -86,8 +107,8 @@
       ]
     },
     {
-      "titulo": "Passageira de carreta morre em acidente na BR-381, em Caeté, na Grande BH - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbFFjd0U2eTMxanBObGhjVnJ1TmR2TTNYeXNHSmZUQ19odTB4YWt1Z0x4QXVaRF9PSXNzSXZabWhNYS1NT3pjekpNUWNMS3ZtZ0pBYXIzbjJ1WERBenRMUjhPa0pVd0V4dE9FR3kwUjR1RU1CN2tqMmZQRm51UWE4SGZoQVZmVlFrWmQ0QnNpZ0ctRkt0RVB0SHRySGJxdGVScFIxaG0tcTBCRWZyNzBRelRnOGdacURRVEE?oc=5",
+      "titulo": "Motorista de carreta morre em acidente na BR-381, em Caeté, na Grande BH - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaU4zQndnT1hmWXFiVlpnOFhLVmxLOHEtc3hsLVcwN2xVZ2VBM294ajcweVQxdVE0ZkNCcEJIMGphNF9pMEc5SUs4NmVuaEJ6a0o1eVZ4c2lFUHYxRjhxbV81SjBoeDNBUVhKYVNiNDF4TTdJT09zOUtwSXFnb0VCUnJvZ3BzbDJTS0Q4UDFoTXh2bzJ6TlpldzhFLTVXODYxMjVaeS1SSVVPSUIzQW9EWklfQkM3clQ2?oc=5",
       "fonte": "Rádio Itatiaia",
       "publicado_em": "2027-01-02T10:09:10-03:00",
       "resumo": "",
@@ -97,8 +118,8 @@
       ]
     },
     {
-      "titulo": "Motorista de carreta morre em acidente na BR-381, em Caeté, na Grande BH - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaU4zQndnT1hmWXFiVlpnOFhLVmxLOHEtc3hsLVcwN2xVZ2VBM294ajcweVQxdVE0ZkNCcEJIMGphNF9pMEc5SUs4NmVuaEJ6a0o1eVZ4c2lFUHYxRjhxbV81SjBoeDNBUVhKYVNiNDF4TTdJT09zOUtwSXFnb0VCUnJvZ3BzbDJTS0Q4UDFoTXh2bzJ6TlpldzhFLTVXODYxMjVaeS1SSVVPSUIzQW9EWklfQkM3clQ2?oc=5",
+      "titulo": "Passageira de carreta morre em acidente na BR-381, em Caeté, na Grande BH - Rádio Itatiaia",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbFFjd0U2eTMxanBObGhjVnJ1TmR2TTNYeXNHSmZUQ19odTB4YWt1Z0x4QXVaRF9PSXNzSXZabWhNYS1NT3pjekpNUWNMS3ZtZ0pBYXIzbjJ1WERBenRMUjhPa0pVd0V4dE9FR3kwUjR1RU1CN2tqMmZQRm51UWE4SGZoQVZmVlFrWmQ0QnNpZ0ctRkt0RVB0SHRySGJxdGVScFIxaG0tcTBCRWZyNzBRelRnOGdacURRVEE?oc=5",
       "fonte": "Rádio Itatiaia",
       "publicado_em": "2027-01-02T10:09:10-03:00",
       "resumo": "",
@@ -207,6 +228,17 @@
       ]
     },
     {
+      "titulo": "Motorista bêbado provoca acidente fatal na BR-376, PR - Diário do Estado",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSWFrbk1fR0VvM1RlYVAxQWhTWndsVUptTUl0VHVlTElLMFRaWnlSQkl5cDZpcmN2UzVVUHVvTTBuTUNnT2R2amE1X18xYTBLcDJKRVlWYXBuRzd6N0lxTmt1c0JlRncyVGhjeHNrVVNyV0FDSER0RVVTbVNpbUNodE00OGpwU0FZeEUxMGZ3?oc=5",
+      "fonte": "Diário do Estado",
+      "publicado_em": "2027-01-02T08:23:24-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-376"
+      ]
+    },
+    {
       "titulo": "Acidente entre três carros deixa cinco feridos na BR-153 em Irani - Oeste Mais",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaklkdlh3YUdxd0t1ajhidjBXbURqQ202cWlPZWM0c3lZdXF6OTdWOUdRaWd5bDNPUEpOUmpVM29ubE9RVlB6LU5VVC1JS3Q0QUhDOUctUWFfS3BpeVBkcjh2TGdYZFRBa3hXZ0Y1dzZDQnBGLWtyemwyTDNGNGtVMG5yQVBiczFKLUhQX01rSzRLTnZPVUkxZmhxWE94T2RiaWV2c0gwd1lMRkp2ZVhBdlRn?oc=5",
       "fonte": "Oeste Mais",
@@ -292,17 +324,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-369"
-      ]
-    },
-    {
-      "titulo": "Colisão entre três veículos deixa cinco feridos na BR-153, em Irani - No Vale Notícias",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUx2a282QVpOb1hEeF9kaVlDczI3azdPdGRmSEpFOEFNSkIzdEx0SmpRSmtCVDUyWHhKQ2ZIcXVrV0JEOTEtWjIzTTBFdnFSTDJ1Zjd4ZE92ZWUyUnFZMU12eDBTY0V2R0JBQVR5YkNwR3lUT3MyVkRIVmZadFQyX3Q2dGdiQzdPbE96R0FkSXc0d2NFM3hreFRGdWZoUQ?oc=5",
-      "fonte": "No Vale Notícias",
-      "publicado_em": "2027-01-01T23:00:00-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-153"
       ]
     },
     {
@@ -479,17 +500,6 @@
       "severidade": "critico",
       "eixos": [
         "BR-153"
-      ]
-    },
-    {
-      "titulo": "Motiva faz reparos na BR-376 em Ponta Grossa e Ortigueira neste sábado (2) - aRede - aRede",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVnFLMXFOTGY0LTNBVXdJcGFmSlZmdDhQTmlIZUh1NkgwcmxBbUF5Z0hnbXBMMGZvellnbzREeDhvVmdoMGlnMnVjQzFxR3lPQmxIZF9fckFIRkI4c2RoRkxOVWI0Y2hrQkZFRlZTM3h0dlI5Z0MwVk1hd2FsQTlFWGh3aW1SSWZEUWRBbEpXdUlYd1o0VTdibVNobHlCZzBEUmN5emJVaWw2ZUt5RERiMmln0gG6AUFVX3lxTFBQTDZLUjFYeXRyN045d2hySkNqUXN0eXhkMWExVFp6NlpEVUVkU3ZvbGJNR1hhTDlWNEkxQXFVYmR3WmhkV09fblhzQVU3SS1HemIxY0tqbF9tb1dlRjVzSkNtOFZyVE03MVpta25kYlc2dXNUMTJmbnUzZXhEbnJZNFcybkdoSDNDUWgyekxEMHU4amVPS1Y0UXlBNGNjalhCMG82ZWU0ZG83NWFUVTA2WkV4OUtZXzY5Zw?oc=5",
-      "fonte": "aRede",
-      "publicado_em": "2027-01-01T12:21:49-03:00",
-      "resumo": "",
-      "severidade": "baixo",
-      "eixos": [
-        "BR-376"
       ]
     },
     {
