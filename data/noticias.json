@@ -1,12 +1,23 @@
 {
-  "atualizado_em": "2027-01-01T21:49:22.219027-03:00",
+  "atualizado_em": "2027-01-01T22:37:47.696004-03:00",
   "estatisticas": {
     "critico": 27,
-    "alto": 6,
+    "alto": 7,
     "medio": 1,
     "baixo": 12
   },
   "itens": [
+    {
+      "titulo": "Acidente envolvendo três veículos deixa cinco pessoas feridas na BR-153, em Irani - Atual FM",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZDlSZmEzS2RrYUdBVXFJZExPSl9hR3NiWFR0MVVyN0hYMVVFMTdDTFBkTUl2Yl9KZ2lFMWJ2UXNEOXBueTB5aVozLU9JVXd3YzFheDAtNFNVOWxfSVlSdFN6amkwNE5lb05rb3RRc3N4YW5INUFzZzdvLThFU25ZalJhVTRia0FGSzBCX1NERXhUeV9uc0xyZnRaREtsWmt3QmFZS1ZWYw?oc=5",
+      "fonte": "Atual FM",
+      "publicado_em": "2027-01-01T21:46:21-03:00",
+      "resumo": "",
+      "severidade": "alto",
+      "eixos": [
+        "BR-153"
+      ]
+    },
     {
       "titulo": "Mulher morre em acidente na BR-381 em Nova União, MG - Diário do Estado",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmJKS3pPd05kSzhhWWZsYXVDdG1EY09JOFFObm1hbFYtS240NE9vRU56NlBvU1hDTXd2Wml3R05YUW9sSFl1OHltbFpjTkRYRHNMMkFhRzAtOXdjY0lPSFV6WGNVdjBGdWd1a2FBWDNYcUVqQktPYUNzNkF0d0JMVnFWLTJpaGYtNHhQTQ?oc=5",
@@ -67,6 +78,17 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVN1RE9TWmxYVFNmN193UUhVY2Y4MVBEblNDTzlOQklURGlUWHBkNkpERG5SbzE5MXV4RVBkaHlxRjQ5T012UHJXMnRtQW52MUJIQzVXbmxqVW9rcW9FbVBIRkRzZzA1M1E4aUk4X0NzYXM2NFFvemtHZEZQdTJhUk5NYzI5dnZoTm5lWmVFLVJlVjlZRXRqU1ZmYmx3UGxtVFpfaHd5aFU4NFFuekRjaDhR?oc=5",
       "fonte": "Metrópoles",
       "publicado_em": "2027-01-01T19:53:00-03:00",
+      "resumo": "",
+      "severidade": "critico",
+      "eixos": [
+        "BR-381"
+      ]
+    },
+    {
+      "titulo": "Homem morre após carro sair da pista durante ultrapassagem na BR-381, em Nova União - Por Dentro de Minas",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcEFzMGdFR2FPRm1oZmVRZEtUbVVLN3MzM1pGMXBSWXhEbmdqcnV1ZGk5NHluaWh6cEhTRU5PY0J5YXJJU0tiUUVRS2hvSnBhOHJCaEJELXhrSGxjYURubEtyX2kyb2xsOVRsY0FrRU1ab0doVWV5Y05jUlJJOEFMdE5vc2E3alNaYkVoSC1QZTJBYW9BNWRLYjJmeHFHcFlEOG5NTkpNa3BjNEc1bG1TX2NMblJ3eGFVYllGQU4zdExMZnI0SHA3SHMtemphbXlfdTNqZWZR?oc=5",
+      "fonte": "Por Dentro de Minas",
+      "publicado_em": "2027-01-01T19:38:07-03:00",
       "resumo": "",
       "severidade": "critico",
       "eixos": [
@@ -500,17 +522,6 @@
       "severidade": "alto",
       "eixos": [
         "BR-277"
-      ]
-    },
-    {
-      "titulo": "Motorista morre carbonizado em acidente na BR-381 com bitrem de combustível; pista segue totalmente interditada nesta terça (29) - radioeducadoramg.com.br",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY0VHbm1aQU1uSHZGYlIzcUdZVzVCdjYydzktalZ6cFJ5Y2tMdEJiWEdhRTN1Nm44YzNNUmVQWExubjUxMkdQWThVc1M1Nm4yY0pmOHZ5bzFpbTZaeG0zNkR6UlFtSlV5Z05pVEo0UTltcjMwdWNyXy1NZ0NfUHM1VmdUQ3N1b2lkU1NCNXdhNDgzTDVBMnlVQ2c2TTJTTjVaLW45dmhNN2d5UTJ4WDdad18zbFJ6ak5mWjlUMy1vRUh1NV9ZSzRRZk9EZXU1cS1tVGlpdDhBZDV4MDQ1WFhXalYzeWFvU081bmFlOWk0aw?oc=5",
-      "fonte": "radioeducadoramg.com.br",
-      "publicado_em": "2026-12-31T22:23:11-03:00",
-      "resumo": "",
-      "severidade": "critico",
-      "eixos": [
-        "BR-381"
       ]
     }
   ]
